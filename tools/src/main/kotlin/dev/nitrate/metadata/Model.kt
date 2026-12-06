@@ -1,0 +1,176 @@
+package dev.nitrate.metadata
+
+import kotlinx.serialization.KSerializer
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.builtins.MapSerializer
+import kotlinx.serialization.encoding.Decoder
+import kotlinx.serialization.encoding.Encoder
+
+// The data files, as documented in docs/data-format.md. Field names are snake_case in JSON (see Json.kt).
+// Every map is written with its keys sorted, so a file has exactly one canonical form.
+
+/** Text per language, keyed by language tag (`en`, `pt-BR`, `zh-Hant`). */
+typealias Localized = @Serializable(SortedMapSerializer::class) Map<String, String>
+
+/** A map from a string key, written with its keys sorted. */
+typealias SortedMap<V> = @Serializable(SortedMapSerializer::class) Map<String, V>
+
+@Serializable
+data class Series(
+    val id: String,
+    val title: Localized,
+    val originalLanguage: String,
+    val aliases: List<Alias> = emptyList(),
+    val overview: Localized = emptyMap(),
+    val status: SeriesStatus? = null,
+    val firstAired: String? = null,
+    val lastAired: String? = null,
+    val countries: List<String> = emptyList(),
+    val networks: List<String> = emptyList(),
+    val genres: List<String> = emptyList(),
+    val runtimeMinutes: Int? = null,
+    /** Rating per country (ISO 3166-1 alpha-2), e.g. `US` → `TV-MA`. */
+    val contentRatings: SortedMap<String> = emptyMap(),
+    val externalIds: SortedMap<String> = emptyMap(),
+    val credits: List<Credit> = emptyList(),
+    val episodes: List<Episode> = emptyList(),
+    /** Keyed by ordering name (see [ORDERINGS]); `aired` is required once there are episodes. */
+    val orderings: SortedMap<Ordering> = emptyMap(),
+)
+
+@Serializable
+enum class SeriesStatus {
+    @SerialName("continuing") CONTINUING,
+    @SerialName("ended") ENDED,
+    @SerialName("upcoming") UPCOMING,
+}
+
+@Serializable
+data class Episode(
+    val id: String,
+    val title: Localized = emptyMap(),
+    val overview: Localized = emptyMap(),
+    val aired: String? = null,
+    val runtimeMinutes: Int? = null,
+    val externalIds: SortedMap<String> = emptyMap(),
+    val credits: List<Credit> = emptyList(),
+)
+
+/** One way of numbering the episodes: they are numbered by their position in each season's list. */
+@Serializable
+data class Ordering(
+    val seasons: List<Season>,
+    /** Where season 0's specials fall among the regular episodes, keyed by episode id. */
+    val specials: SortedMap<SpecialPlacement> = emptyMap(),
+)
+
+@Serializable
+data class Season(
+    val number: Int,
+    val name: Localized = emptyMap(),
+    val overview: Localized = emptyMap(),
+    /** Episode ids: the first is episode 1. */
+    val episodes: List<String>,
+)
+
+/** Mirrors Jellyfin's AirsBeforeSeasonNumber, AirsBeforeEpisodeNumber and AirsAfterSeasonNumber. */
+@Serializable
+data class SpecialPlacement(
+    val airsBeforeSeason: Int? = null,
+    val airsBeforeEpisode: Int? = null,
+    val airsAfterSeason: Int? = null,
+)
+
+@Serializable
+data class Movie(
+    val id: String,
+    val title: Localized,
+    val originalLanguage: String,
+    val aliases: List<Alias> = emptyList(),
+    val overview: Localized = emptyMap(),
+    val tagline: Localized = emptyMap(),
+    val releaseDates: List<ReleaseDate> = emptyList(),
+    val runtimeMinutes: Int? = null,
+    val countries: List<String> = emptyList(),
+    val studios: List<String> = emptyList(),
+    val genres: List<String> = emptyList(),
+    val contentRatings: SortedMap<String> = emptyMap(),
+    val externalIds: SortedMap<String> = emptyMap(),
+    val credits: List<Credit> = emptyList(),
+)
+
+@Serializable
+data class ReleaseDate(
+    val country: String,
+    val date: String,
+    val type: ReleaseType,
+)
+
+@Serializable
+enum class ReleaseType {
+    @SerialName("premiere") PREMIERE,
+    @SerialName("theatrical") THEATRICAL,
+    @SerialName("digital") DIGITAL,
+    @SerialName("physical") PHYSICAL,
+    @SerialName("tv") TV,
+}
+
+@Serializable
+data class Person(
+    val id: String,
+    /** The name as written in each language or script. */
+    val name: Localized,
+    val birthDate: String? = null,
+    val deathDate: String? = null,
+    val birthPlace: String? = null,
+    val biography: Localized = emptyMap(),
+    val externalIds: SortedMap<String> = emptyMap(),
+)
+
+@Serializable
+data class Alias(
+    val lang: String,
+    val title: String,
+)
+
+/** Cast are listed in billing order. */
+@Serializable
+data class Credit(
+    val person: String,
+    val role: Role,
+    /** For actors and guest stars. */
+    val character: String? = null,
+)
+
+/** The video roles Jellyfin knows (PersonKind). */
+@Serializable
+enum class Role {
+    @SerialName("actor") ACTOR,
+    @SerialName("guest_star") GUEST_STAR,
+    @SerialName("director") DIRECTOR,
+    @SerialName("writer") WRITER,
+    @SerialName("producer") PRODUCER,
+    @SerialName("creator") CREATOR,
+    @SerialName("composer") COMPOSER,
+    @SerialName("editor") EDITOR,
+}
+
+@Serializable
+data class Genre(
+    val id: String,
+    val name: Localized,
+)
+
+/** The orderings a series may have, as Jellyfin's episode-order setting names them. */
+val ORDERINGS = setOf("aired", "dvd", "absolute", "alternate", "regional")
+
+class SortedMapSerializer<K : Comparable<K>, V>(
+    keySerializer: KSerializer<K>,
+    valueSerializer: KSerializer<V>,
+) : KSerializer<Map<K, V>> {
+    private val delegate = MapSerializer(keySerializer, valueSerializer)
+    override val descriptor = delegate.descriptor
+    override fun serialize(encoder: Encoder, value: Map<K, V>) = delegate.serialize(encoder, value.toSortedMap())
+    override fun deserialize(decoder: Decoder): Map<K, V> = delegate.deserialize(decoder)
+}

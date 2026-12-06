@@ -1,0 +1,384 @@
+package dev.nitrate.metadata
+
+import java.nio.file.Path
+import java.time.LocalDate
+import java.time.format.DateTimeParseException
+import kotlin.io.path.exists
+import kotlin.io.path.invariantSeparatorsPathString
+import kotlin.io.path.isRegularFile
+import kotlin.io.path.readText
+import kotlin.io.path.relativeTo
+import kotlin.io.path.walk
+import kotlinx.serialization.KSerializer
+import kotlinx.serialization.SerializationException
+import kotlinx.serialization.builtins.ListSerializer
+
+/** One thing wrong, in [file] (relative to the repository, e.g. `data/series/3k/tv-3k9x2m7q.json`). */
+data class Problem(val file: String, val message: String) {
+    override fun toString() = "$file: $message"
+}
+
+/** Everything under `data/` that parsed. */
+class Database(
+    val genres: List<Genre>,
+    val series: Map<String, Series>,
+    val movies: Map<String, Movie>,
+    val people: Map<String, Person>,
+)
+
+class Result(val database: Database, val problems: List<Problem>)
+
+private const val GENRES = "genres.json"
+private val ALLOWED_OTHER_FILES = setOf(GENRES, "README.md")
+
+private val LANGUAGE = Regex("^[a-z]{2,3}(-[A-Z][a-z]{3})?(-([A-Z]{2}|[0-9]{3}))?$")
+private val COUNTRY = Regex("^[A-Z]{2}$")
+private val GENRE_ID = Regex("^[a-z][a-z0-9_]*$")
+private val YEAR_OR_MONTH = Regex("^[0-9]{4}(-[0-9]{2})?$")
+private const val MAX_RUNTIME = 1000
+
+/** Which external ids each kind of entry may carry, and what each looks like. */
+private val EXTERNAL_IDS: Map<Kind, Map<String, Regex>> = run {
+    val number = Regex("^[1-9][0-9]*$")
+    val imdbTitle = Regex("^tt[0-9]{7,}$")
+    val wikidata = Regex("^Q[1-9][0-9]*$")
+    mapOf(
+        Kind.SERIES to mapOf("tvdb" to number, "tmdb" to number, "imdb" to imdbTitle, "wikidata" to wikidata, "anidb" to number, "tvmaze" to number),
+        Kind.EPISODE to mapOf("tvdb" to number, "tmdb" to number, "imdb" to imdbTitle),
+        Kind.MOVIE to mapOf("tmdb" to number, "imdb" to imdbTitle, "wikidata" to wikidata, "tvdb" to number, "anidb" to number),
+        Kind.PERSON to mapOf("tmdb" to number, "imdb" to Regex("^nm[0-9]{7,}$"), "wikidata" to wikidata, "tvdb" to number),
+    )
+}
+
+/** Checks the whole of `data/` under [root], the repository. */
+fun validate(root: Path): Result = Validator(root).run()
+
+private class Validator(private val root: Path) {
+    private val problems = mutableListOf<Problem>()
+    private val data = root.resolve("data")
+
+    private val genres = mutableListOf<Genre>()
+    private val series = linkedMapOf<String, Series>()
+    private val movies = linkedMapOf<String, Movie>()
+    private val people = linkedMapOf<String, Person>()
+
+    /** Which file each id (episodes included) and each external id was seen in. */
+    private val idFiles = hashMapOf<String, String>()
+    private val externalIdFiles = hashMapOf<Triple<Kind, String, String>, String>()
+
+    /** Credits to check once every person is known: file, context, person id. */
+    private val personRefs = mutableListOf<Triple<String, String, String>>()
+
+    fun run(): Result {
+        if (!data.exists()) {
+            problems += Problem("data", "missing: the data folder")
+        } else {
+            loadGenres()
+            data.walk().filter { it.isRegularFile() }.sortedBy { it.toString() }.forEach(::load)
+            checkReferences()
+        }
+        return Result(Database(genres, series, movies, people), problems)
+    }
+
+    private fun fileName(path: Path) = path.relativeTo(root).invariantSeparatorsPathString
+
+    private fun loadGenres() {
+        val path = data.resolve(GENRES)
+        val file = fileName(path)
+        if (!path.exists()) {
+            problems += Problem(file, "missing: the list of genres")
+            return
+        }
+        val list = decode(path, ListSerializer(Genre.serializer())) ?: return
+        val check = Checker(file)
+        val seen = hashSetOf<String>()
+        list.forEach { genre ->
+            val at = "genre ${genre.id}"
+            if (!GENRE_ID.matches(genre.id)) check.fail("$at: id must be lower case letters, digits and _")
+            if (!seen.add(genre.id)) check.fail("$at: listed twice")
+            check.localized("$at: name", genre.name, required = true)
+            if ("en" !in genre.name) check.fail("$at: name needs English (en)")
+        }
+        genres += list
+    }
+
+    private fun load(path: Path) {
+        val relative = path.relativeTo(data).invariantSeparatorsPathString
+        val folder = relative.substringBefore('/')
+        val kind = Kind.entries.firstOrNull { it.folder == folder && relative.contains('/') }
+        when {
+            relative in ALLOWED_OTHER_FILES -> Unit
+            kind == null || !relative.endsWith(".json") ->
+                problems += Problem(fileName(path), "unexpected file: data/ holds only series/, movies/, people/ (JSON files), $GENRES and README.md")
+            kind == Kind.SERIES -> decode(path, Series.serializer())?.let { checkEntry(path, relative, it.id, kind) { c -> c.series(it) }; series[it.id] = it }
+            kind == Kind.MOVIE -> decode(path, Movie.serializer())?.let { checkEntry(path, relative, it.id, kind) { c -> c.movie(it) }; movies[it.id] = it }
+            kind == Kind.PERSON -> decode(path, Person.serializer())?.let { checkEntry(path, relative, it.id, kind) { c -> c.person(it) }; people[it.id] = it }
+        }
+    }
+
+    private fun <T> decode(path: Path, serializer: KSerializer<T>): T? {
+        val file = fileName(path)
+        val text = path.readText()
+        val value = try {
+            DataJson.decodeFromString(serializer, text)
+        } catch (e: SerializationException) {
+            problems += Problem(file, "can't read: ${e.message?.lineSequence()?.first()}")
+            return null
+        } catch (e: IllegalArgumentException) {
+            problems += Problem(file, "can't read: ${e.message?.lineSequence()?.first()}")
+            return null
+        }
+        if (canonical(serializer, value) != text) {
+            problems += Problem(file, "not in canonical form (or has a repeated key): run ./gradlew :tools:run --args=format")
+        }
+        return value
+    }
+
+    private fun checkEntry(path: Path, relative: String, id: String, kind: Kind, body: (Checker) -> Unit) {
+        val check = Checker(fileName(path))
+        if (!isId(id, kind)) {
+            check.fail("id $id: not a ${kind.name.lowercase()} id (${kind.prefix}- and 8 characters; ./gradlew :tools:run --args=\"new-id ${kind.prefix}\" makes one)")
+        } else if (pathFor(id) != relative) {
+            check.fail("id $id: belongs in data/${pathFor(id)}")
+        }
+        check.claimId(id)
+        body(check)
+    }
+
+    private fun checkReferences() {
+        personRefs.forEach { (file, at, id) ->
+            if (id !in people) problems += Problem(file, "$at: no person $id in data/people")
+        }
+    }
+
+    /** Checks for one file. */
+    inner class Checker(private val file: String) {
+        fun fail(message: String) {
+            problems += Problem(file, message)
+        }
+
+        fun claimId(id: String) {
+            val earlier = idFiles.putIfAbsent(id, file)
+            if (earlier != null) fail("id $id: already used in $earlier")
+        }
+
+        fun series(s: Series) {
+            localized("title", s.title, required = true)
+            language("original_language", s.originalLanguage)
+            if (s.originalLanguage !in s.title) fail("title: needs the original language (${s.originalLanguage})")
+            aliases(s.aliases, s.title)
+            localized("overview", s.overview)
+            s.firstAired?.let { date("first_aired", it) }
+            s.lastAired?.let { date("last_aired", it) }
+            if (s.firstAired != null && s.lastAired != null && s.lastAired < s.firstAired) fail("last_aired: before first_aired")
+            countries("countries", s.countries)
+            names("networks", s.networks)
+            genres("genres", s.genres)
+            s.runtimeMinutes?.let { runtime("runtime_minutes", it) }
+            contentRatings(s.contentRatings)
+            externalIds("external_ids", Kind.SERIES, s.externalIds)
+            credits("credits", s.credits, onEpisode = false)
+
+            val episodeIds = hashSetOf<String>()
+            s.episodes.forEach { e ->
+                val at = "episode ${e.id}"
+                if (!isId(e.id, Kind.EPISODE)) fail("$at: not an episode id (ep- and 8 characters)")
+                if (episodeIds.add(e.id)) claimId(e.id) else fail("$at: listed twice")
+                localized("$at: title", e.title)
+                localized("$at: overview", e.overview)
+                e.aired?.let { date("$at: aired", it) }
+                e.runtimeMinutes?.let { runtime("$at: runtime_minutes", it) }
+                externalIds("$at: external_ids", Kind.EPISODE, e.externalIds)
+                credits("$at: credits", e.credits, onEpisode = true)
+            }
+            if (s.episodes.isNotEmpty() && "aired" !in s.orderings) fail("orderings: needs aired, the order the episodes were first broadcast in")
+            s.orderings.forEach { (name, ordering) -> ordering(name, ordering, episodeIds) }
+        }
+
+        private fun ordering(name: String, ordering: Ordering, episodeIds: Set<String>) {
+            val at = "orderings.$name"
+            if (name !in ORDERINGS) {
+                fail("$at: unknown ordering (one of ${ORDERINGS.joinToString()})")
+                return
+            }
+            val sizes = hashMapOf<Int, Int>()
+            val placed = hashMapOf<String, Int>()
+            ordering.seasons.forEach { season ->
+                val sat = "$at season ${season.number}"
+                if (season.number < 0) fail("$sat: season numbers start at 0 (specials)")
+                if (sizes.put(season.number, season.episodes.size) != null) fail("$sat: listed twice")
+                localized("$sat: name", season.name)
+                localized("$sat: overview", season.overview)
+                season.episodes.forEach { id ->
+                    if (id !in episodeIds) fail("$sat: no episode $id in this series")
+                    val earlier = placed.put(id, season.number)
+                    if (earlier != null) fail("$sat: episode $id is already in season $earlier")
+                }
+            }
+            if (name == "aired") {
+                episodeIds.filter { it !in placed }.sorted().forEach { fail("$at: episode $it is missing (every episode needs a place in aired; specials go in season 0)") }
+            }
+            if (name == "absolute" && sizes.keys.any { it != 1 }) fail("$at: absolute numbering has a single season, 1 (specials stay out of it)")
+
+            ordering.specials.forEach { (id, p) ->
+                val pat = "$at specials $id"
+                if (placed[id] != 0) fail("$pat: only season 0 episodes are placed")
+                val before = p.airsBeforeSeason != null || p.airsBeforeEpisode != null
+                when {
+                    before && p.airsAfterSeason != null -> fail("$pat: either airs_before_* or airs_after_season, not both")
+                    p.airsAfterSeason != null -> if (p.airsAfterSeason !in sizes || p.airsAfterSeason == 0) fail("$pat: airs_after_season: no season ${p.airsAfterSeason}")
+                    p.airsBeforeSeason == null -> fail("$pat: airs_before_episode needs airs_before_season")
+                    p.airsBeforeSeason !in sizes || p.airsBeforeSeason == 0 -> fail("$pat: airs_before_season: no season ${p.airsBeforeSeason}")
+                    p.airsBeforeEpisode != null && p.airsBeforeEpisode !in 1..sizes.getValue(p.airsBeforeSeason) ->
+                        fail("$pat: airs_before_episode: season ${p.airsBeforeSeason} has no episode ${p.airsBeforeEpisode}")
+                    else -> Unit
+                }
+                if (!before && p.airsAfterSeason == null) fail("$pat: needs airs_before_season or airs_after_season")
+            }
+        }
+
+        fun movie(m: Movie) {
+            localized("title", m.title, required = true)
+            language("original_language", m.originalLanguage)
+            if (m.originalLanguage !in m.title) fail("title: needs the original language (${m.originalLanguage})")
+            aliases(m.aliases, m.title)
+            localized("overview", m.overview)
+            localized("tagline", m.tagline)
+            val releases = hashSetOf<ReleaseDate>()
+            m.releaseDates.forEach { r ->
+                val at = "release_dates ${r.country} ${r.date}"
+                country(at, r.country)
+                date(at, r.date)
+                if (!releases.add(r)) fail("$at: listed twice")
+            }
+            m.runtimeMinutes?.let { runtime("runtime_minutes", it) }
+            countries("countries", m.countries)
+            names("studios", m.studios)
+            genres("genres", m.genres)
+            contentRatings(m.contentRatings)
+            externalIds("external_ids", Kind.MOVIE, m.externalIds)
+            credits("credits", m.credits, onEpisode = false)
+        }
+
+        fun person(p: Person) {
+            localized("name", p.name, required = true)
+            p.birthDate?.let { partialDate("birth_date", it) }
+            p.deathDate?.let { partialDate("death_date", it) }
+            if (p.birthDate != null && p.deathDate != null && p.deathDate < p.birthDate) fail("death_date: before birth_date")
+            p.birthPlace?.let { text("birth_place", it) }
+            localized("biography", p.biography)
+            externalIds("external_ids", Kind.PERSON, p.externalIds)
+        }
+
+        fun text(at: String, value: String) {
+            if (value.isBlank()) fail("$at: empty")
+            else if (value != value.trim()) fail("$at: starts or ends with spaces")
+        }
+
+        fun localized(at: String, value: Map<String, String>, required: Boolean = false) {
+            if (required && value.isEmpty()) fail("$at: needs at least one language")
+            value.forEach { (lang, text) ->
+                language("$at.$lang", lang)
+                text("$at.$lang", text)
+            }
+        }
+
+        fun language(at: String, tag: String) {
+            if (!LANGUAGE.matches(tag)) fail("$at: not a language tag like en, pt-BR or zh-Hant")
+        }
+
+        private fun country(at: String, code: String) {
+            if (!COUNTRY.matches(code)) fail("$at: not a country code like US or GB")
+        }
+
+        private fun countries(at: String, codes: List<String>) {
+            codes.forEach { country("$at $it", it) }
+            duplicates(at, codes)
+        }
+
+        private fun names(at: String, values: List<String>) {
+            values.forEach { text(at, it) }
+            duplicates(at, values)
+        }
+
+        private fun genres(at: String, ids: List<String>) {
+            val known = genres.mapTo(hashSetOf()) { it.id }
+            ids.filter { it !in known }.forEach { fail("$at: unknown genre $it (add it to data/$GENRES first)") }
+            duplicates(at, ids)
+        }
+
+        private fun duplicates(at: String, values: List<String>) {
+            values.groupingBy { it }.eachCount().filterValues { it > 1 }.keys.forEach { fail("$at: $it listed twice") }
+        }
+
+        private fun aliases(aliases: List<Alias>, titles: Map<String, String>) {
+            val seen = hashSetOf<Alias>()
+            aliases.forEach { a ->
+                val at = "aliases ${a.lang}"
+                language(at, a.lang)
+                text(at, a.title)
+                if (!seen.add(a)) fail("$at: \"${a.title}\" listed twice")
+                if (titles[a.lang] == a.title) fail("$at: \"${a.title}\" is already the title")
+            }
+        }
+
+        private fun date(at: String, value: String) {
+            try {
+                LocalDate.parse(value)
+            } catch (_: DateTimeParseException) {
+                fail("$at: not a date like 2008-01-20")
+            }
+        }
+
+        private fun partialDate(at: String, value: String) {
+            if (YEAR_OR_MONTH.matches(value)) {
+                if (value.length == 7 && value.substring(5).toInt() !in 1..12) fail("$at: no month ${value.substring(5)}")
+            } else {
+                try {
+                    LocalDate.parse(value)
+                } catch (_: DateTimeParseException) {
+                    fail("$at: not a date like 1956-03-07, 1956-03 or 1956")
+                }
+            }
+        }
+
+        private fun runtime(at: String, minutes: Int) {
+            if (minutes !in 1..MAX_RUNTIME) fail("$at: $minutes minutes?")
+        }
+
+        private fun contentRatings(ratings: Map<String, String>) {
+            ratings.forEach { (country, rating) ->
+                country("content_ratings.$country", country)
+                text("content_ratings.$country", rating)
+            }
+        }
+
+        private fun externalIds(at: String, kind: Kind, ids: Map<String, String>) {
+            val allowed = EXTERNAL_IDS.getValue(kind)
+            ids.forEach { (source, value) ->
+                val format = allowed[source]
+                if (format == null) {
+                    fail("$at.$source: not an id source for a ${kind.name.lowercase()} (${allowed.keys.joinToString()})")
+                } else if (!format.matches(value)) {
+                    fail("$at.$source: $value doesn't look like a $source id")
+                } else {
+                    val earlier = externalIdFiles.putIfAbsent(Triple(kind, source, value), file)
+                    if (earlier != null) fail("$at.$source: $value is already used in $earlier (a duplicate entry?)")
+                }
+            }
+        }
+
+        private fun credits(at: String, credits: List<Credit>, onEpisode: Boolean) {
+            val seen = hashSetOf<Credit>()
+            credits.forEach { c ->
+                val cat = "$at ${c.person}"
+                if (!isId(c.person, Kind.PERSON)) fail("$cat: not a person id")
+                else personRefs += Triple(file, cat, c.person)
+                if (!seen.add(c)) fail("$cat: listed twice")
+                val acting = c.role == Role.ACTOR || c.role == Role.GUEST_STAR
+                c.character?.let { if (acting) text("$cat: character", it) else fail("$cat: only actors and guest stars play characters") }
+                if (c.role == Role.GUEST_STAR && !onEpisode) fail("$cat: guest stars are credited on episodes")
+            }
+        }
+    }
+}
