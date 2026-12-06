@@ -127,6 +127,8 @@ class SuggestTest {
         assertEquals(SeriesGroup.OTHER, seriesGroup(listOf("talk show")))
         assertEquals(SeriesGroup.OTHER, seriesGroup(listOf("documentary television series")))
         assertEquals(SeriesGroup.FOCUS, seriesGroup(listOf("documentary", "historical drama")))
+        assertEquals(SeriesGroup.SCRIPTED, seriesGroup(listOf("children's television series", "adventure television series")))
+        assertEquals(SeriesGroup.SCRIPTED, seriesGroup(listOf("sitcom", "science fiction television series")))
         assertEquals(SeriesGroup.UNKNOWN, seriesGroup(emptyList()))
     }
 }

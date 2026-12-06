@@ -23,6 +23,7 @@ private val FOCUS_WORDS = listOf(
     "period", "dystopian", "space opera", "cyberpunk", "supernatural", "post-apocalyptic", "heist", "procedural", "suspense",
 )
 private val SCRIPTED_WORDS = listOf("comedy", "sitcom", "animated", "animation", "anime", "cartoon", "children", "soap opera", "telenovela", "musical", "romance", "teen", "family", "satire", "parody")
+private val KIDS_AND_SITCOM_WORDS = listOf("children", "preschool", "educational", "sitcom", "kids")
 private val REALITY_WORDS = listOf("reality", "competition", "dating")
 private val OTHER_WORDS = listOf("game show", "quiz", "talk show", "chat show", "news", "documentary", "docuseries", "variety", "sports", "award", "talent show", "cooking", "makeover", "stand-up", "late-night", "magazine")
 
@@ -33,6 +34,8 @@ internal fun seriesGroup(genres: Collection<String>): SeriesGroup = when {
     genres.isEmpty() -> SeriesGroup.UNKNOWN
     genres.mentions(REALITY_WORDS) -> SeriesGroup.REALITY
     genres.mentions(OTHER_WORDS) && !genres.mentions(FOCUS_WORDS + SCRIPTED_WORDS) -> SeriesGroup.OTHER
+    // Children's shows and sitcoms often also say "adventure" or "fantasy": they aren't the focus.
+    genres.mentions(KIDS_AND_SITCOM_WORDS) -> SeriesGroup.SCRIPTED
     genres.mentions(FOCUS_WORDS) -> SeriesGroup.FOCUS
     genres.mentions(SCRIPTED_WORDS) -> SeriesGroup.SCRIPTED
     else -> SeriesGroup.UNKNOWN
