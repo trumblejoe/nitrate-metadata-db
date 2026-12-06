@@ -1,0 +1,253 @@
+package dev.nitrate.metadata
+
+import java.nio.file.Path
+import java.time.Instant
+import java.util.concurrent.TimeUnit
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.builtins.ListSerializer
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonElement
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.jsonObject
+
+// Reviewing a change to the repository: what it changed, field by field, and whether anything in
+// it looks wrong, whether on purpose or by mistake. The Review workflow runs it on every pull
+// request, and the Audit workflow on every change to main, where it's also logged (audit/).
+//
+// Who may do what is read from the *base* of the change (its governance/), so a change can't
+// unlock an entry or trust its own author on the way in.
+
+enum class Severity { BLOCK, WARN, INFO }
+
+@Serializable
+data class Finding(val severity: Severity, val file: String, val message: String)
+
+/** What a change did to one file. */
+@Serializable
+data class FileChange(
+    val file: String,
+    /** added, modified, deleted */
+    val status: String,
+    val entry: String? = null,
+    val added: Int = 0,
+    val removed: Int = 0,
+    val changed: Int = 0,
+    /** Some of the changed fields, e.g. `overview.en`, `episodes.ep-1234abcd.aired`. */
+    val fields: List<String> = emptyList(),
+)
+
+/** One change reviewed: a line in the audit log. */
+@Serializable
+data class ReviewReport(
+    val time: String,
+    val base: String,
+    val head: String,
+    val actor: String,
+    /** owner, trusted, import (the Import workflow), or contributor */
+    val role: String,
+    val event: String? = null,
+    val files: List<FileChange>,
+    val findings: List<Finding>,
+) {
+    val blocked get() = findings.any { it.severity == Severity.BLOCK }
+}
+
+/** The account the Import workflow commits as. */
+const val IMPORT_BOT = "github-actions[bot]"
+
+private val IMPORT_SOURCES = listOf(WIKIDATA, "wikipedia")
+private val INFRASTRUCTURE = listOf(".github/", "tools/", "plugin/", "LICENSE", "LICENSES/", "CLAUDE.md", "build.gradle.kts", "settings.gradle.kts", "gradle/", "gradlew")
+
+/** Runs git in [root]; null if it fails (a file that doesn't exist at that revision). */
+private fun git(root: Path, vararg args: String): String? {
+    val process = ProcessBuilder(listOf("git", *args)).directory(root.toFile()).redirectErrorStream(false).start()
+    val out = process.inputStream.readBytes().decodeToString()
+    process.errorStream.readBytes()
+    process.waitFor(60, TimeUnit.SECONDS)
+    return out.takeIf { process.exitValue() == 0 }
+}
+
+/**
+ * Reviews the change from [base] to [head] (git revisions; [head] null for the working tree) made
+ * by [actor], a GitHub login.
+ */
+fun review(root: Path, base: String, head: String?, actor: String, event: String? = null): ReviewReport {
+    val names = git(root, "diff", "--name-status", "--no-renames", "-z", base, *listOfNotNull(head).toTypedArray())
+        ?: error("git diff $base ${head ?: ""} failed: is $base a revision here?")
+    val untracked = if (head == null) git(root, "ls-files", "--others", "--exclude-standard", "-z").orEmpty().split('\u0000').filter { it.isNotEmpty() }.map { "A" to it } else emptyList()
+    val changes = names.split('\u0000').filter { it.isNotEmpty() }.chunked(2).map { it[0] to it[1] } + untracked
+
+    fun at(revision: String?, file: String): String? =
+        if (revision == null) root.resolve(file).toFile().takeIf { it.isFile }?.readText() else git(root, "show", "$revision:$file")
+
+    val baseGovernance = governanceAt(at(base, "$GOVERNANCE_DIR/$TRUST_FILE"), at(base, "$GOVERNANCE_DIR/$LOCKS_FILE"))
+    val role = when {
+        baseGovernance.isOwner(actor) -> "owner"
+        baseGovernance.mayOverride(actor) -> "trusted"
+        actor == IMPORT_BOT -> "import"
+        else -> "contributor"
+    }
+    val findings = mutableListOf<Finding>()
+    val files = mutableListOf<FileChange>()
+    var dataFiles = 0
+
+    for ((status, file) in changes) {
+        val statusName = when (status.first()) { 'A' -> "added"; 'D' -> "deleted"; else -> "modified" }
+        when {
+            file.startsWith("$GOVERNANCE_DIR/") -> {
+                files += FileChange(file, statusName)
+                if (role != "owner") findings += Finding(Severity.BLOCK, file, "only the owner may change $GOVERNANCE_DIR/ (locks and trusted people); changed by $actor")
+                else findings += Finding(Severity.INFO, file, "governance changed by the owner")
+            }
+            INFRASTRUCTURE.any { file.startsWith(it) } -> {
+                files += FileChange(file, statusName)
+                when (role) {
+                    "owner" -> Unit
+                    "trusted" -> findings += Finding(Severity.WARN, file, "workflows, tools or plugin changed by trusted $actor: check it")
+                    else -> findings += Finding(Severity.BLOCK, file, "workflows, tools, plugin and licenses are changed only by the owner (or trusted people, with a warning); changed by $actor")
+                }
+            }
+            file.startsWith("data/") && file.endsWith(".json") -> {
+                dataFiles++
+                val old = at(base, file)?.let { runCatching { DataJson.parseToJsonElement(it).jsonObject }.getOrNull() }
+                val new = at(head, file)?.let { runCatching { DataJson.parseToJsonElement(it).jsonObject }.getOrNull() }
+                files += reviewEntry(file, statusName, old, new, role, actor, baseGovernance, findings)
+            }
+            else -> files += FileChange(file, statusName)
+        }
+    }
+    if (dataFiles > 50 && role == "contributor") findings += Finding(Severity.WARN, "data/", "$dataFiles entries changed at once by $actor")
+    return ReviewReport(Instant.now().toString(), base, head ?: "working tree", actor, role, event, files, findings.sortedBy { it.severity })
+}
+
+private fun governanceAt(trust: String?, locks: String?): Governance = Governance(
+    trust?.let { runCatching { DataJson.decodeFromString(Trust.serializer(), it) }.getOrNull() },
+    locks?.let { runCatching { DataJson.decodeFromString(ListSerializer(Lock.serializer()), it) }.getOrNull() }.orEmpty(),
+)
+
+/** An entry's values by field (`title.en`, `episodes.<id>.aired`), each with the source its provenance names (null: a contributor's). */
+private fun values(entry: JsonObject?): Map<String, Pair<JsonElement, String?>> {
+    if (entry == null) return emptyMap()
+    val result = linkedMapOf<String, Pair<JsonElement, String?>>()
+    fun add(prefix: String, obj: JsonObject) {
+        val provenance = obj["provenance"].orEmptyObject()
+        fun source(key: String) = provenance[key]?.jsonObject?.get("source")?.string()
+        obj.forEach { (field, value) ->
+            when {
+                field in setOf("provenance", "sources", "id") -> Unit
+                field == "episodes" && value is JsonArray -> value.forEach { ep ->
+                    val o = ep as? JsonObject ?: return@forEach
+                    add("${prefix}episodes.${o["id"]?.string()}.", o)
+                }
+                value is JsonObject && field in setOf("title", "overview", "tagline", "biography", "name", "content_ratings", "external_ids", "orderings") ->
+                    value.forEach { (k, v) -> result["$prefix$field.$k"] = v to source("$field.$k") }
+                else -> result["$prefix$field"] = value to source(field)
+            }
+        }
+    }
+    add("", entry)
+    return result
+}
+
+private fun strings(json: JsonElement): List<String> = when (json) {
+    is JsonPrimitive -> if (json.isString) listOf(json.content) else emptyList()
+    is JsonArray -> json.flatMap(::strings)
+    is JsonObject -> json.values.flatMap(::strings)
+}
+
+private fun isImportSource(source: String?) = source != null && IMPORT_SOURCES.any { sourceMatches(source, it) }
+
+private fun reviewEntry(
+    file: String,
+    status: String,
+    old: JsonObject?,
+    new: JsonObject?,
+    role: String,
+    actor: String,
+    governance: Governance,
+    findings: MutableList<Finding>,
+): FileChange {
+    val entry = (new ?: old)?.get("id")?.string()
+    val before = values(old)
+    val after = values(new)
+    val added = after.keys - before.keys
+    val removed = before.keys - after.keys
+    val changed = after.keys.filter { it in before && (before.getValue(it).first != after.getValue(it).first || before.getValue(it).second != after.getValue(it).second) }
+    val mayOverride = role == "owner" || role == "trusted"
+    val human = role != "import"
+
+    if (entry != null && entry in governance.lockedIds && (added.isNotEmpty() || removed.isNotEmpty() || changed.isNotEmpty() || status == "deleted")) {
+        if (mayOverride) findings += Finding(Severity.INFO, file, "locked entry $entry changed by $role $actor")
+        else findings += Finding(Severity.BLOCK, file, "$entry is locked (complete and accurate): only the owner or trusted people may change it; changed by $actor")
+    }
+    if (status == "deleted" && old != null) {
+        findings += Finding(if (mayOverride) Severity.INFO else Severity.WARN, file, "entry $entry deleted by $actor")
+    }
+    if (old != null && new != null && before.size >= 10 && removed.size * 5 > before.size) {
+        findings += Finding(if (mayOverride) Severity.INFO else Severity.WARN, file, "${removed.size} of ${before.size} values removed from $entry")
+    }
+    val removedEpisodes = removed.mapNotNull { Regex("^episodes\\.([^.]+)\\.").find(it)?.groupValues?.get(1) }.toSet() -
+        after.keys.mapNotNull { Regex("^episodes\\.([^.]+)\\.").find(it)?.groupValues?.get(1) }.toSet()
+    if (removedEpisodes.size > 5) findings += Finding(if (mayOverride) Severity.INFO else Severity.WARN, file, "${removedEpisodes.size} episodes removed from $entry")
+
+    for (key in added + changed) {
+        val (value, source) = after.getValue(key)
+        val (oldValue, oldSource) = before[key] ?: (null to null)
+        // Text that could carry code (the validator rejects it too; this names who added it).
+        strings(value).firstNotNullOfOrNull { unsafeText(it) }?.let { findings += Finding(Severity.BLOCK, file, "$key: $it (added by $actor)") }
+        if (human && isImportSource(source)) {
+            when {
+                // Said to come from Wikidata/Wikipedia, but put there by a person: the credit would be false.
+                source != oldSource -> findings += Finding(if (mayOverride) Severity.WARN else Severity.BLOCK, file, "$key: credited to $source by $actor; only imports credit sources (remove the provenance entry for your own values)")
+                value != oldValue -> findings += Finding(if (mayOverride) Severity.WARN else Severity.BLOCK, file, "$key: changed by $actor but still credited to $source; remove its provenance entry so it's credited to the contributor")
+            }
+        }
+        if (oldValue != null && key.contains("external_ids.") && value != oldValue) {
+            findings += Finding(if (mayOverride) Severity.INFO else Severity.WARN, file, "$key: changed from $oldValue to $value (matching ids decide which show a library gets)")
+        }
+    }
+    for (key in removed) {
+        if (key.contains("external_ids.")) findings += Finding(if (mayOverride) Severity.INFO else Severity.WARN, file, "$key: removed by $actor")
+        if (key.startsWith("orderings.") && !key.contains("episodes.")) findings += Finding(Severity.WARN, file, "$key: ordering removed; libraries may have it chosen")
+    }
+    val fields = (changed + added + removed).take(40)
+    return FileChange(file, status, entry, added.size, removed.size, changed.size, fields)
+}
+
+/** The report as Markdown, for a pull request or a run's summary. */
+fun ReviewReport.markdown(): String = buildString {
+    append("## Review of ${files.size} changed file(s) by $actor ($role)\n\n")
+    val blocks = findings.count { it.severity == Severity.BLOCK }
+    val warns = findings.count { it.severity == Severity.WARN }
+    append(
+        when {
+            blocks > 0 -> "**Blocked:** $blocks problem(s) must be fixed"
+            warns > 0 -> "**Needs a look:** $warns warning(s)"
+            else -> "Nothing unusual found."
+        },
+    )
+    append("\n\n")
+    if (findings.isNotEmpty()) {
+        append("| | File | Finding |\n| --- | --- | --- |\n")
+        findings.forEach { f ->
+            val mark = when (f.severity) { Severity.BLOCK -> "⛔"; Severity.WARN -> "⚠️"; Severity.INFO -> "ℹ️" }
+            append("| $mark | `${f.file}` | ${escapeMarkdown(f.message)} |\n")
+        }
+        append("\n")
+    }
+    val entries = files.filter { it.entry != null }
+    if (entries.isNotEmpty()) {
+        append("<details><summary>${entries.size} entr${if (entries.size == 1) "y" else "ies"} changed</summary>\n\n")
+        append("| Entry | Status | Added | Changed | Removed | Fields |\n| --- | --- | --- | --- | --- | --- |\n")
+        entries.take(300).forEach { c ->
+            append("| `${c.entry}` | ${c.status} | ${c.added} | ${c.changed} | ${c.removed} | ${escapeMarkdown(c.fields.take(8).joinToString())}${if (c.fields.size > 8) "…" else ""} |\n")
+        }
+        append("\n</details>\n")
+    }
+}
+
+/** Text from the data, made safe to put in a Markdown table (it's shown on GitHub). */
+private fun escapeMarkdown(text: String): String =
+    text.replace("\\", "\\\\").replace("|", "\\|").replace("<", "&lt;").replace(">", "&gt;").replace("`", "\\`")
+        .replace("@", "@​").replace("\n", " ").take(500)

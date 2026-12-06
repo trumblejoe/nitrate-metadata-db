@@ -1,0 +1,95 @@
+package dev.nitrate.metadata
+
+import java.nio.file.Path
+import java.util.concurrent.TimeUnit
+import kotlin.io.path.createDirectories
+import kotlin.io.path.writeText
+import kotlin.test.Test
+import kotlin.test.assertEquals
+import kotlin.test.assertTrue
+
+class ReviewTest {
+    private fun git(root: Path, vararg args: String) {
+        val p = ProcessBuilder(listOf("git", "-c", "user.name=t", "-c", "user.email=t@example.org", "-c", "commit.gpgsign=false", *args))
+            .directory(root.toFile()).redirectErrorStream(true).start()
+        val out = p.inputStream.readBytes().decodeToString()
+        p.waitFor(60, TimeUnit.SECONDS)
+        check(p.exitValue() == 0) { "git ${args.joinToString(" ")}: $out" }
+    }
+
+    /** A repository with the example data, the owner "boss", trusted "helper", and the example series locked. */
+    private fun base(locked: Boolean = true): Path {
+        val root = repo(series = listOf(sourced))
+        root.resolve(GOVERNANCE_DIR).createDirectories()
+        root.resolve(GOVERNANCE_DIR).resolve(TRUST_FILE).writeText("{\n  \"owner\": \"boss\",\n  \"trusted\": [\n    {\n      \"github\": \"helper\",\n      \"added\": \"2026-12-06\"\n    }\n  ]\n}\n")
+        root.resolve(GOVERNANCE_DIR).resolve(LOCKS_FILE).writeText("[]\n")
+        if (locked) lockEntry(root, SERIES, "boss", "Complete")
+        git(root, "init", "-q", "-b", "main")
+        git(root, "add", "-A")
+        git(root, "commit", "-q", "-m", "base")
+        return root
+    }
+
+    private val sourced = EXAMPLE_SERIES.copy(
+        overview = mapOf("en" to "Imported overview."),
+        sources = listOf(EntrySource("wikidata", "Q100", "2026-12-06"), EntrySource("wikipedia:en", "The Lighthouse Keepers", "2026-12-06")),
+        provenance = mapOf("overview.en" to Provenance("wikipedia:en"), "first_aired" to Provenance("wikidata")),
+    )
+
+    private fun change(root: Path, series: Series) = write(root, pathFor(series.id), Series.serializer(), series)
+
+    private fun messages(report: ReviewReport, severity: Severity) = report.findings.filter { it.severity == severity }.map { it.message }
+
+    @Test
+    fun `a locked entry may be changed only by the owner or trusted people`() {
+        val root = base()
+        change(root, sourced.copy(title = sourced.title + ("de" to "Die Leuchtturmwärter")))
+        val stranger = review(root, "HEAD", null, "stranger")
+        assertTrue(stranger.blocked)
+        assertTrue(messages(stranger, Severity.BLOCK).any { "is locked" in it }, "${stranger.findings}")
+        assertEquals(1, stranger.files.single().added)
+        assertTrue(!review(root, "HEAD", null, "helper").blocked)
+        assertTrue(!review(root, "HEAD", null, "boss").blocked)
+    }
+
+    @Test
+    fun `people can't credit their own values to an import source`() {
+        val root = base(locked = false)
+        change(root, sourced.copy(overview = mapOf("en" to "My own words."), firstAired = "2019-03-02"))
+        val report = review(root, "HEAD", null, "stranger")
+        assertTrue(messages(report, Severity.BLOCK).any { "overview.en" in it && "still credited" in it }, "${report.findings}")
+        // Done properly: the provenance entry goes with the edit.
+        change(root, sourced.copy(overview = mapOf("en" to "My own words."), provenance = sourced.provenance - "overview.en"))
+        assertTrue(!review(root, "HEAD", null, "stranger").blocked)
+        // The Import workflow updates what it imported.
+        change(root, sourced.copy(overview = mapOf("en" to "Wikipedia's new words.")))
+        assertEquals(emptyList(), review(root, "HEAD", null, IMPORT_BOT).findings)
+    }
+
+    @Test
+    fun `governance, workflows and code in text are checked`() {
+        val root = base(locked = false)
+        root.resolve(GOVERNANCE_DIR).resolve(LOCKS_FILE).writeText("[]\n\n")
+        root.resolve(".github/workflows").createDirectories()
+        root.resolve(".github/workflows/x.yml").writeText("on: push\n")
+        change(root, sourced.copy(title = sourced.title + ("fr" to "<script>alert(1)</script>")))
+        val report = review(root, "HEAD", null, "helper")
+        val blocks = messages(report, Severity.BLOCK)
+        assertTrue(blocks.any { "only the owner may change governance" in it }, "$blocks")
+        assertTrue(blocks.any { "markup" in it }, "$blocks")
+        assertTrue(messages(report, Severity.WARN).any { "workflows" in it })
+        assertTrue(review(root, "HEAD", null, "stranger").findings.any { it.severity == Severity.BLOCK && "workflows" in it.message })
+    }
+
+    @Test
+    fun `mass deletions and changed ids are flagged`() {
+        val root = base(locked = false)
+        change(root, sourced.copy(episodes = emptyList(), orderings = emptyMap(), externalIds = sourced.externalIds + ("imdb" to "tt9999999")))
+        val report = review(root, "HEAD", null, "stranger")
+        val warns = messages(report, Severity.WARN)
+        assertTrue(warns.any { "values removed" in it }, "$warns")
+        assertTrue(warns.any { "external_ids.imdb" in it }, "$warns")
+        assertTrue(warns.any { "ordering removed" in it }, "$warns")
+        assertTrue(report.markdown().contains("Needs a look"))
+    }
+}

@@ -35,6 +35,11 @@ private val USAGE = """Nitrate Metadata DB tools
   nmdb unlock <id>           take a lock off
   nmdb trust <GitHub login> [--note="…"] / nmdb untrust <GitHub login>
                              who besides the owner may change locked entries (governance/)
+  nmdb review <base> [head] --actor=<GitHub login> [--event=…] [--summary=<file>] [--audit=<dir>]
+                             what a change (git revisions; no head: the working tree) did, field
+                             by field, and anything wrong with it: locked entries, governance,
+                             false credits, code in text, mass deletions, changed ids. Exits 2
+                             when something must be fixed. --audit appends it to the audit log
   nmdb suggest-series [--limit=1000]
                              rank the best-known TV series not imported yet (by number of
                              Wikipedia editions, from Wikidata) and write them into
@@ -59,6 +64,7 @@ fun main(args: Array<String>) {
         "unlock" -> exitProcess(governance { unlockEntry(Path("."), arg(args.toList(), 1)) })
         "trust" -> exitProcess(governance { setTrusted(Path("."), arg(args.toList(), 1), true, option(args.toList(), "note")) })
         "untrust" -> exitProcess(governance { setTrusted(Path("."), arg(args.toList(), 1), false) })
+        "review" -> exitProcess(runReview(args.toList().drop(1)))
         "suggest-series" -> exitProcess(runSuggest(args.drop(1)))
         "remove-source" -> exitProcess(runRemoveSource(args.getOrNull(1), Path(args.getOrNull(2) ?: ".")))
         else -> {
@@ -175,6 +181,24 @@ private fun governance(change: () -> String): Int = try {
     println(e.message)
     1
 }
+
+private fun runReview(args: List<String>): Int {
+    val revisions = args.filterNot { it.startsWith("--") }
+    val base = revisions.getOrNull(0) ?: run { println("review needs a base revision"); return 2 }
+    val actor = option(args, "actor")?.takeIf { isGitHubLogin(it) } ?: run { println("review needs --actor=<GitHub login>"); return 2 }
+    val report = review(Path("."), base, revisions.getOrNull(1), actor, option(args, "event"))
+    val markdown = report.markdown()
+    println(markdown)
+    option(args, "summary")?.let { Path(it).toFile().appendText(markdown + "\n") }
+    option(args, "audit")?.let { dir ->
+        val folder = Path(dir).also { it.toFile().mkdirs() }
+        val line = compactJson(DataJson.encodeToString(ReviewReport.serializer(), report))
+        folder.resolve("${report.time.take(7)}.jsonl").toFile().appendText(line + "\n")
+    }
+    return if (report.blocked) 2 else 0
+}
+
+private fun compactJson(text: String) = kotlinx.serialization.json.Json.encodeToString(kotlinx.serialization.json.JsonElement.serializer(), DataJson.parseToJsonElement(text))
 
 private fun runSuggest(args: List<String>): Int {
     val limit = args.firstOrNull { it.startsWith("--limit=") }?.substringAfter('=')?.toIntOrNull() ?: 1000
