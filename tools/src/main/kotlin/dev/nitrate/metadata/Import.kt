@@ -104,6 +104,10 @@ class Importer(
     private val peopleByItem = existing.people.values.mapNotNull { p -> p.externalIds[WIKIDATA]?.let { it to p.id } }.toMap().toMutableMap()
     private val peopleToImport = linkedSetOf<String>()
 
+    /** Which series each episode's outside id (IMDb…) belongs to: those in data/, and those this run imports. */
+    private val episodeIdOwners = existing.series.values.flatMap { s -> s.episodes.flatMap { ep -> ep.externalIds.filterKeys { it != WIKIDATA }.map { it.toPair() to s.id } } }
+        .toMap().toMutableMap()
+
     private val written = mutableListOf<String>()
     private val notes = mutableListOf<String>()
 
@@ -165,8 +169,9 @@ class Importer(
             else -> null
         }?.also { p.wd("status") }
 
+        val seriesId = old?.id ?: newId(Kind.SERIES)
         val fresh = Series(
-            id = old?.id ?: newId(Kind.SERIES),
+            id = seriesId,
             title = title,
             originalLanguage = language.also { p.wd("original_language") },
             aliases = aliases(e, title).also { if (it.isNotEmpty()) p.wd("aliases") },
@@ -181,7 +186,7 @@ class Importer(
             runtimeMinutes = runtime(e)?.also { p.wd("runtime_minutes") },
             externalIds = externalIds(e, mapOf("tvdb" to "P4835", "tmdb" to "P4983", "imdb" to "P345", "anidb" to "P5646", "tvmaze" to "P8600"), p),
             credits = credits(e, p, cast = true, guests = false, "P170" to Role.CREATOR, "P57" to Role.DIRECTOR, "P58" to Role.WRITER, "P86" to Role.COMPOSER, "P162" to Role.PRODUCER),
-            episodes = freshEpisodes,
+            episodes = uniqueEpisodeIds(freshEpisodes, old?.id ?: seriesId, item, name),
             orderings = orderings,
         ).let { it.copy(sources = p.records, provenance = p.provenance) }
         if (fresh.lastAired == null && lastAired != null) note("$item ($name): end date before start date on Wikidata, left out")
@@ -301,6 +306,26 @@ class Importer(
             externalIds = externalIds(e, mapOf("imdb" to "P345"), p),
             credits = credits(e, p, cast = false, guests = true, "P57" to Role.DIRECTOR, "P58" to Role.WRITER),
         ).let { it.copy(sources = p.records, provenance = p.provenance) }
+    }
+
+    /**
+     * [episodes] without outside ids (IMDb…) that aren't unique: Wikidata sometimes gives both parts
+     * of a two-part episode, or an episode and its crossover twin in another series, the same id.
+     * Matching on such an id would pick the wrong episode, so it's left out with a note.
+     */
+    private fun uniqueEpisodeIds(episodes: List<Episode>, seriesId: String, item: String, name: String): List<Episode> {
+        episodeIdOwners.entries.removeIf { it.value == seriesId }
+        val counts = episodes.flatMap { ep -> ep.externalIds.filterKeys { it != WIKIDATA }.toList() }.groupingBy { it }.eachCount()
+        val shared = counts.filter { (id, n) -> n > 1 || (episodeIdOwners[id] ?: seriesId) != seriesId }.keys
+        shared.forEach { (source, value) ->
+            val elsewhere = episodeIdOwners[source to value]?.let { " and in $it" } ?: ""
+            note("$item ($name): $source id $value is on ${counts.getValue(source to value)} episode(s) here$elsewhere; left out")
+        }
+        return episodes.map { ep ->
+            val drop = ep.externalIds.filter { it.toPair() in shared }.keys
+            if (drop.isEmpty()) ep
+            else ep.copy(externalIds = ep.externalIds - drop, provenance = ep.provenance - drop.map { "external_ids.$it" }.toSet())
+        }.onEach { ep -> ep.externalIds.filterKeys { it != WIKIDATA }.forEach { episodeIdOwners[it.toPair()] = seriesId } }
     }
 
     /**
