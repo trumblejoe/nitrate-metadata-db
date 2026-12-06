@@ -9,7 +9,8 @@ Give Jellyfin servers a dependable, free metadata source for TV and movies, matc
 - **Stack:** Kotlin for tooling (same as Nitrate's core). The Jellyfin plugin is C# (Jellyfin plugins must be .NET).
 - **Storage:** no database server. Plain files in git are the source of truth, and CI builds a SQLite file from them (see below).
 - **Plugin:** a separate plugin in this repo, not part of Nitrate Companion.
-- **Licenses:** GPL-3.0 for the plugin (it builds on Jellyfin's libraries), AGPL-3.0 for any service code. Data license still to pick: CC0 or CC BY-SA.
+- **Licenses:** data under CC BY-SA 4.0, so no one can take it and lock it up again; GPL-3.0 for the plugin (it builds on Jellyfin's libraries); AGPL-3.0 for tooling and any service code. See `LICENSE.md`.
+- **AI training:** text and data mining rights are reserved under EU law (Article 4(3) of Directive 2019/790), so the CC BY-SA terms are the only permission to mine or train on the data. The reservation must also be machine-readable: put it in the SQLite file's metadata table, the release manifest and the data dumps, and, if there is ever a website, in `robots.txt` (blocking AI crawlers) and `/.well-known/tdmrep.json`.
 - **Hosting:** none for now. The repo is public, GitHub Actions builds and publishes, and the plugin queries a local copy of the database.
 
 ## Pieces
@@ -52,13 +53,12 @@ Lookup should also work from ids the library already has (TVDB, TMDB, IMDb ids i
 
 ## Where the data comes from
 
-- **Wikidata** (CC0) to seed series, movies, people and cross-ids.
+- **Wikidata** (CC0, so it can go into a CC BY-SA database) to seed series, movies, people and cross-ids.
 - **Community contributions** for everything else, episode data and artwork above all.
 - **User libraries**: an opt-in way for Jellyfin admins to submit corrections they made locally.
 - Data from TheTVDB, TMDB or IMDb is **not** copied: their terms forbid it, and the database would carry their restrictions. Their ids are stored only to match items.
 
 ## Open questions
 
-1. **Data license:** CC0 (like Wikidata and the core of MusicBrainz) or CC BY-SA?
-2. **Artwork:** images are too big for git and GitHub Releases. Options: link to freely licensed images where they already live (Wikimedia Commons), or host them later. Uploaded artwork also needs its own license terms.
-3. **Editing UI:** pull requests to start; later a website, inside Nitrate's admin tools, or both?
+1. **Artwork:** images are too big for git and GitHub Releases. Options: link to freely licensed images where they already live (Wikimedia Commons), or host them later. Uploaded artwork also needs its own license terms.
+2. **Editing UI:** pull requests to start; later a website, inside Nitrate's admin tools, or both?

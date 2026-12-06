@@ -18,3 +18,11 @@ Because the data goes in through the server, every Jellyfin client benefits, Nit
 ## Status
 
 Planning. See [`docs/design.md`](docs/design.md) for the draft design and open questions.
+
+## License
+
+- **Data:** [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt). Credit "Nitrate Metadata DB contributors" and keep changes to the data under the same license.
+- **Jellyfin plugin:** GPL-3.0. **Tooling and service code:** AGPL-3.0.
+- **No AI training without the license:** text and data mining rights are reserved under EU law. Training on this data, or mining it, is allowed only on CC BY-SA 4.0's terms, attribution and share-alike included.
+
+Details in [`LICENSE.md`](LICENSE.md).
