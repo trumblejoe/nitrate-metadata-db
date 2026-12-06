@@ -16,21 +16,41 @@ import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.jsonPrimitive
 
-// Reading Wikidata and Wikipedia, politely: one request at a time, with a pause between them, and
-// waiting as long as the server asks when it says to slow down (HTTP 429 and Retry-After).
+// Reading Wikidata and Wikipedia, politely: one request at a time, with a pause between requests to
+// the same site, and waiting as long as the server asks when it says to slow down (HTTP 429 and
+// Retry-After). Each site's pause adapts: it doubles after a 429 and shrinks back slowly while
+// requests go through, so a run settles just under the site's limit instead of hitting it and
+// being made to wait out a long penalty.
 
 /** Identifies the importer to Wikimedia. Their policy asks for contact details: set NMDB_USER_AGENT to include yours. */
 internal val USER_AGENT = System.getenv("NMDB_USER_AGENT")?.takeIf { it.isNotBlank() }
     ?: "nmdb-import/0.1 (open media metadata importer)"
 
+/** How long to wait between requests to one site: at least [base], doubled after each 429, down 10% after each success. */
+internal class Pace(private val base: Long, private val max: Long = 8_000) {
+    var millis = base
+        private set
+
+    fun slowDown() {
+        millis = (millis * 2).coerceIn(base, max)
+    }
+
+    fun success() {
+        millis = (millis * 9 / 10).coerceAtLeast(base)
+    }
+}
+
 class Http(private val pause: Duration = Duration.ofMillis(500)) {
     private val client = HttpClient.newBuilder().followRedirects(HttpClient.Redirect.NORMAL).connectTimeout(Duration.ofSeconds(30)).build()
-    private var last = 0L
+    private val last = hashMapOf<String, Long>()
+    private val paces = hashMapOf<String, Pace>()
 
     /** The body of [url], or null if it doesn't exist (404). */
     fun get(url: String, accept: String = "application/json"): String? {
+        val host = URI(url).host
+        val pace = paces.getOrPut(host) { Pace(pause.toMillis()) }
         repeat(8) { attempt ->
-            val wait = last + pause.toMillis() - System.currentTimeMillis()
+            val wait = (last[host] ?: 0L) + pace.millis - System.currentTimeMillis()
             if (wait > 0) Thread.sleep(wait)
             val request = HttpRequest.newBuilder(URI(url)).header("User-Agent", USER_AGENT).header("Accept", accept)
                 .timeout(Duration.ofSeconds(90)).GET().build()
@@ -41,14 +61,16 @@ class Http(private val pause: Duration = Duration.ofMillis(500)) {
                 Thread.sleep(2000L shl attempt)
                 return@repeat
             } finally {
-                last = System.currentTimeMillis()
+                last[host] = System.currentTimeMillis()
             }
             when (response.statusCode()) {
-                200 -> return response.body()
-                404 -> return null
+                200 -> return response.body().also { pace.success() }
+                404 -> return null.also { pace.success() }
                 429, 500, 502, 503, 504 -> {
-                    val seconds = response.headers().firstValue("Retry-After").map { it.toLongOrNull() }.orElse(null) ?: (2L shl attempt)
-                    System.err.println("  ${response.statusCode()} from ${URI(url).host}, waiting ${seconds}s")
+                    if (response.statusCode() == 429) pace.slowDown()
+                    val asked = response.headers().firstValue("Retry-After").map { it.toLongOrNull() }.orElse(null)
+                    val seconds = maxOf(asked ?: (2L shl attempt), 1L shl attempt)
+                    System.err.println("  ${response.statusCode()} from $host, waiting ${seconds}s (then one request every ${pace.millis} ms)")
                     Thread.sleep(seconds.coerceIn(1, 300) * 1000)
                 }
                 else -> error("HTTP ${response.statusCode()} for $url")
