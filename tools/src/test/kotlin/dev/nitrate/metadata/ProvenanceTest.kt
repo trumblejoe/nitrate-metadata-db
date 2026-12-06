@@ -174,6 +174,15 @@ class ProvenanceTest {
     }
 
     @Test
+    fun `original languages lose their region but keep their script`() {
+        assertEquals("en", withoutRegion("en-US"))
+        assertEquals("pt", withoutRegion("pt-BR"))
+        assertEquals("zh-Hant", withoutRegion("zh-Hant"))
+        assertEquals("zh-Hant", withoutRegion("zh-Hant-TW"))
+        assertEquals("es", withoutRegion("es-419"))
+    }
+
+    @Test
     fun `placeholder titles are recognized`() {
         listOf("Episode 3", "1. epizód", "Folge 12", "第3話", "Episodio 10").forEach { assertTrue(isPlaceholderTitle(it), it) }
         listOf("Chapter One: The Vanishing", "Episode", "Pilot", "22", "The 4th Episode Strikes").forEach { assertFalse(isPlaceholderTitle(it), it) }

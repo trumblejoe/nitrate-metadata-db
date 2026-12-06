@@ -49,6 +49,10 @@ private val PLACEHOLDER_WORDS = setOf(
     "第話", "第集", "第话", "화", "회", "제화", "제회", "tập", "ตอนที่", "ep",
 )
 
+/** A language tag without its region: `en-US` → `en`, `pt-BR` → `pt`, `zh-Hant` stays. */
+internal fun withoutRegion(tag: String): String =
+    tag.split('-').filterIndexed { i, part -> i == 0 || !(part.length == 2 && part.all { it.isUpperCase() } || part.all { it.isDigit() }) }.joinToString("-")
+
 /** Whether a label is a placeholder: a number and one of [PLACEHOLDER_WORDS], nothing else. */
 internal fun isPlaceholderTitle(label: String): Boolean =
     label.any { it.isDigit() } && label.lowercase().replace(Regex("[0-9\\s.:#º°,()\\-]"), "") in PLACEHOLDER_WORDS
@@ -335,9 +339,14 @@ class Importer(
         }
     }
 
+    /**
+     * The original language, without a region: Wikidata may say American English (`en-US`), but
+     * titles are labelled by language (`en`). A script is kept (`zh-Hant`).
+     */
     private fun originalLanguage(e: WdEntity): String? =
-        e.items("P364").firstNotNullOfOrNull { languageTag(it) }
-            ?: e.values("P1476").filterIsInstance<WdValue.Text>().firstNotNullOfOrNull { tag(it.language) }
+        (e.items("P364").firstNotNullOfOrNull { languageTag(it) }
+            ?: e.values("P1476").filterIsInstance<WdValue.Text>().firstNotNullOfOrNull { tag(it.language) })
+            ?.let(::withoutRegion)
 
     private fun languageTag(item: String): String? {
         val language = wikidata.entity(item) ?: return null
