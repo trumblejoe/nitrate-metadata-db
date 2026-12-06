@@ -68,6 +68,7 @@ class BuildTest {
         })
         assertEquals(listOf("2021"), strings(out, "SELECT year FROM movies WHERE id = ?", MOVIE))
         assertEquals(listOf("2019"), strings(out, "SELECT year FROM series WHERE id = ?", SERIES))
+        assertEquals(listOf("absolute", "aired", "dvd"), strings(out, "SELECT ordering FROM orderings WHERE series_id = ? ORDER BY ordering", SERIES))
         assertEquals(listOf("Specials"), strings(out, "SELECT value FROM season_texts WHERE series_id = ? AND ordering = 'aired' AND number = 0", SERIES))
     }
 

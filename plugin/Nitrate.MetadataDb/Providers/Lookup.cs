@@ -83,6 +83,8 @@ internal static class Lookup
     {
         "dvd" => "dvd",
         "absolute" => "absolute",
+        "digital" => "digital",
+        "tv" => "tv",
         "alternate" => "alternate",
         "regional" => "regional",
         _ => "aired",

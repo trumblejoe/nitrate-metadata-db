@@ -57,9 +57,17 @@ data class Episode(
     val credits: List<Credit> = emptyList(),
 )
 
-/** One way of numbering the episodes: they are numbered by their position in each season's list. */
+/**
+ * One way of numbering the episodes: they are numbered by their position in each season's list.
+ * An ordering can also be a different cut of the show, with episodes of its own (a streaming
+ * re-edit of the broadcast episodes, say), sharing the rest with other orderings.
+ */
 @Serializable
 data class Ordering(
+    /** What this ordering is, e.g. "Streaming version (re-cut)". */
+    val name: Localized = emptyMap(),
+    /** More about it: where it comes from, what differs. */
+    val description: Localized = emptyMap(),
     val seasons: List<Season>,
     /** Where season 0's specials fall among the regular episodes, keyed by episode id. */
     val specials: SortedMap<SpecialPlacement> = emptyMap(),
@@ -162,8 +170,12 @@ data class Genre(
     val name: Localized,
 )
 
-/** The orderings a series may have, as Jellyfin's episode-order setting names them. */
-val ORDERINGS = setOf("aired", "dvd", "absolute", "alternate", "regional")
+/**
+ * The orderings a series may have, as Jellyfin's episode-order setting names them: `aired` (first
+ * release), `dvd` (discs), `absolute` (one long run), `digital` (a streaming service's version),
+ * `tv` (a broadcaster's version), `alternate` and `regional`.
+ */
+val ORDERINGS = setOf("aired", "dvd", "absolute", "digital", "tv", "alternate", "regional")
 
 class SortedMapSerializer<K : Comparable<K>, V>(
     keySerializer: KSerializer<K>,

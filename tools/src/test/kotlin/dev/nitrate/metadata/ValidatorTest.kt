@@ -67,11 +67,27 @@ class ValidatorTest {
     }
 
     @Test
-    fun `every episode needs a place in the aired order`() {
+    fun `every episode needs a place in some ordering, and aired is required`() {
         val aired = EXAMPLE_SERIES.orderings.getValue("aired")
         val missing = aired.copy(seasons = aired.seasons.map { if (it.number == 2) it.copy(episodes = listOf(E3)) else it })
-        assertProblem(repo(series = listOf(withOrdering("aired", missing))), "episode $E4 is missing")
+        val withoutE4 = EXAMPLE_SERIES.copy(orderings = mapOf("aired" to missing))
+        assertProblem(repo(series = listOf(withoutE4)), "episode $E4: not in any ordering")
         assertProblem(repo(series = listOf(EXAMPLE_SERIES.copy(orderings = EXAMPLE_SERIES.orderings - "aired"))), "needs aired")
+    }
+
+    @Test
+    fun `a cut can have episodes of its own`() {
+        // A streaming re-edit: two shorter episodes in place of E1 and E2, then the shared season 2.
+        val recutA = Episode("ep-0000000a", title = mapOf("en" to "Arrival, part 1"))
+        val recutB = Episode("ep-0000000b", title = mapOf("en" to "Arrival, part 2"))
+        val recutC = Episode("ep-0000000c", title = mapOf("en" to "Fog"))
+        val digital = Ordering(
+            name = mapOf("en" to "Streaming version (re-cut)"),
+            description = mapOf("en" to "Season 1 re-edited into shorter episodes."),
+            seasons = listOf(Season(1, episodes = listOf(recutA.id, recutB.id, recutC.id)), Season(2, episodes = listOf(E3, E4))),
+        )
+        val series = EXAMPLE_SERIES.copy(episodes = EXAMPLE_SERIES.episodes + listOf(recutA, recutB, recutC))
+        assertEquals(emptyList(), problems(repo(series = listOf(series.copy(orderings = series.orderings + ("digital" to digital))))))
     }
 
     @Test
@@ -84,7 +100,7 @@ class ValidatorTest {
 
     @Test
     fun `orderings have known names and absolute has one season`() {
-        assertProblem(repo(series = listOf(withOrdering("production", Ordering(listOf(Season(1, episodes = listOf(E1))))))), "unknown ordering")
+        assertProblem(repo(series = listOf(withOrdering("production", Ordering(seasons = listOf(Season(1, episodes = listOf(E1))))))), "unknown ordering")
         val split = Ordering(seasons = listOf(Season(1, episodes = listOf(E1, E2)), Season(2, episodes = listOf(E3, E4))))
         assertProblem(repo(series = listOf(withOrdering("absolute", split))), "single season")
     }

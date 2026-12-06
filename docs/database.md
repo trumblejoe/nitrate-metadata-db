@@ -37,6 +37,8 @@ Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. I
 | `external_ids` | `entity_id`, `source`, `value` (indexed by `source, value`) |
 | `credits` | `entity_id` (series, episode or movie), `position` (billing order), `person_id`, `role`, `character` |
 | `release_dates` | `movie_id`, `position`, `country`, `date`, `type` |
+| `orderings` | `series_id`, `ordering`: the orderings each series has |
+| `ordering_texts` | `series_id`, `ordering`, `field` (`name`, `description`), `lang`, `value` |
 | `seasons` | `series_id`, `ordering`, `number` |
 | `season_texts` | `series_id`, `ordering`, `number`, `field` (`name`, `overview`), `lang`, `value` |
 | `episode_numbers` | `series_id`, `ordering`, `season`, `number`, `episode_id` |

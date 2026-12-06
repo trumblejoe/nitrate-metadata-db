@@ -22,7 +22,7 @@ dotnet test plugin/Nitrate.MetadataDb.Tests
 
 **Matching.** An item is matched by its `NitrateDb` id, else by any TheTVDB, TMDB, IMDb, TVmaze or AniDB id it already has, else by title. A title match is used automatically only when it is exact and the year is within one; otherwise *Identify* lists the candidates. People are matched by id or by a name only one person has.
 
-**Episodes** are found by season and number in the series' display order (Aired, DVD, Absolute, Alternate or Regional; a series without the chosen order uses Aired), else by their own id, else by air date. Specials get Jellyfin's *airs before/after* fields. A file holding several episodes gets all their names.
+**Episodes** are found by season and number in the series' display order (Aired, DVD, Absolute, Digital, TV, Alternate or Regional; a series without the chosen order uses Aired), else by their own id, else by air date. Specials get Jellyfin's *airs before/after* fields. A file holding several episodes gets all their names.
 
 **Languages.** Text comes in the library's metadata language, else another variant of it, else the original language, else English.
 

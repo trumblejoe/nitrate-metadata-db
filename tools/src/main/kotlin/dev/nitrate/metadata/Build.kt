@@ -155,6 +155,15 @@ private val SCHEMA = """
         PRIMARY KEY (movie_id, position)
     ) WITHOUT ROWID;
 
+    CREATE TABLE orderings (
+        series_id TEXT NOT NULL, ordering TEXT NOT NULL,
+        PRIMARY KEY (series_id, ordering)
+    ) WITHOUT ROWID;
+    -- What each ordering is: field is name or description.
+    CREATE TABLE ordering_texts (
+        series_id TEXT NOT NULL, ordering TEXT NOT NULL, field TEXT NOT NULL, lang TEXT NOT NULL, value TEXT NOT NULL,
+        PRIMARY KEY (series_id, ordering, field, lang)
+    ) WITHOUT ROWID;
     CREATE TABLE seasons (
         series_id TEXT NOT NULL, ordering TEXT NOT NULL, number INTEGER NOT NULL,
         PRIMARY KEY (series_id, ordering, number)
@@ -232,6 +241,9 @@ private class SqliteWriter(private val connection: Connection) {
             common(e.id, emptyMap(), e.externalIds, e.credits)
         }
         s.orderings.toSortedMap().forEach { (name, ordering) ->
+            insert("orderings", s.id, name)
+            ordering.name.toSortedMap().forEach { (lang, text) -> insert("ordering_texts", s.id, name, "name", lang, text) }
+            ordering.description.toSortedMap().forEach { (lang, text) -> insert("ordering_texts", s.id, name, "description", lang, text) }
             ordering.seasons.sortedBy { it.number }.forEach { season ->
                 insert("seasons", s.id, name, season.number)
                 season.name.toSortedMap().forEach { (lang, text) -> insert("season_texts", s.id, name, season.number, "name", lang, text) }

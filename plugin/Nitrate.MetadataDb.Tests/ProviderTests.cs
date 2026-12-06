@@ -156,6 +156,18 @@ public class ProviderTests
         Assert.False((await provider.GetMetadata(new PersonLookupInfo { Name = "Alice" }, default)).HasMetadata);
     }
 
+    [Theory]
+    [InlineData(null, "aired")]
+    [InlineData("", "aired")]
+    [InlineData("originalAirDate", "aired")]
+    [InlineData("dvd", "dvd")]
+    [InlineData("Digital", "digital")]
+    [InlineData("tv", "tv")]
+    [InlineData("absolute", "absolute")]
+    [InlineData("storyArc", "aired")]
+    public void JellyfinsDisplayOrdersMapToOrderings(string? displayOrder, string ordering) =>
+        Assert.Equal(ordering, Lookup.Ordering(displayOrder));
+
     [Fact]
     public void EntriesLinkToTheirFileInTheRepository()
     {

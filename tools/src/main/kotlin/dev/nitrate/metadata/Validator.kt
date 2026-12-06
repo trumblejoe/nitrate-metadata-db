@@ -191,16 +191,23 @@ private class Validator(private val root: Path) {
                 externalIds("$at: external_ids", Kind.EPISODE, e.externalIds)
                 credits("$at: credits", e.credits, onEpisode = true)
             }
-            if (s.episodes.isNotEmpty() && "aired" !in s.orderings) fail("orderings: needs aired, the order the episodes were first broadcast in")
-            s.orderings.forEach { (name, ordering) -> ordering(name, ordering, episodeIds) }
+            if (s.episodes.isNotEmpty() && "aired" !in s.orderings) fail("orderings: needs aired, the order the episodes were first released in")
+            val placedSomewhere = hashSetOf<String>()
+            s.orderings.forEach { (name, ordering) -> placedSomewhere += ordering(name, ordering, episodeIds) }
+            episodeIds.filter { it !in placedSomewhere }.sorted().forEach {
+                fail("episode $it: not in any ordering (every episode needs a place in at least one)")
+            }
         }
 
-        private fun ordering(name: String, ordering: Ordering, episodeIds: Set<String>) {
+        /** Checks an ordering, and returns the episodes it places. */
+        private fun ordering(name: String, ordering: Ordering, episodeIds: Set<String>): Set<String> {
             val at = "orderings.$name"
             if (name !in ORDERINGS) {
                 fail("$at: unknown ordering (one of ${ORDERINGS.joinToString()})")
-                return
+                return emptySet()
             }
+            localized("$at: name", ordering.name)
+            localized("$at: description", ordering.description)
             val sizes = hashMapOf<Int, Int>()
             val placed = hashMapOf<String, Int>()
             ordering.seasons.forEach { season ->
@@ -214,9 +221,6 @@ private class Validator(private val root: Path) {
                     val earlier = placed.put(id, season.number)
                     if (earlier != null) fail("$sat: episode $id is already in season $earlier")
                 }
-            }
-            if (name == "aired") {
-                episodeIds.filter { it !in placed }.sorted().forEach { fail("$at: episode $it is missing (every episode needs a place in aired; specials go in season 0)") }
             }
             if (name == "absolute" && sizes.keys.any { it != 1 }) fail("$at: absolute numbering has a single season, 1 (specials stay out of it)")
 
@@ -235,6 +239,7 @@ private class Validator(private val root: Path) {
                 }
                 if (!before && p.airsAfterSeason == null) fail("$pat: needs airs_before_season or airs_after_season")
             }
+            return placed.keys
         }
 
         fun movie(m: Movie) {

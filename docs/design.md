@@ -59,6 +59,22 @@ Lookup should also work from ids the library already has (TVDB, TMDB, IMDb ids i
 - **User libraries**: an opt-in way for Jellyfin admins to submit corrections they made locally.
 - Data from TheTVDB, TMDB or IMDb is **not** copied: their terms forbid it, and the database would carry their restrictions. Their ids are stored only to match items.
 
+## Known problems in other databases
+
+What TV metadata commonly gets wrong, and where this project stands:
+
+| Problem | Here |
+| --- | --- |
+| **Different cuts of a show** (a broadcast run later re-edited for streaming into a different number of episodes) squeezed into one episode list, so one version's files never match | Handled: each cut's episodes are separate entries with their own ordering (`digital`, `tv`, …), sharing the episodes they have in common. |
+| **Alternate orders treated as second-class**: incomplete, unnamed, or missing for whole seasons | Partly: every ordering is checked like `aired` (no duplicates, no unknown episodes, specials placed against seasons that exist) and can say what it is (`name`, `description`). Orderings may still leave episodes out; whether to require complete ones is open. |
+| **Specials floating** with no place in the story | Handled: `airs_before_*` / `airs_after_season` per ordering, checked. |
+| **Absolute numbering for anime** | Handled: the `absolute` ordering. |
+| **Titles only in one language**, or the original title lost | Handled: every text is per language, with the original language required for titles. |
+| **Seasons called something else** (Parts, Volumes, Series) | Handled: season names per ordering and language. |
+| **Air dates differ by country** | Not yet: one first-air date per episode. |
+| **Which episodes of one cut match another** (to carry watched state across cuts) | Not yet. |
+| **Choosing the cut automatically** from the files a library has | Not yet: the admin sets the series' episode order in Jellyfin. The plugin could later suggest one by comparing episode counts and runtimes. |
+
 ## Open questions
 
 1. **Artwork:** images are too big for git and GitHub Releases. Options: link to freely licensed images where they already live (Wikimedia Commons), or host them later. Uploaded artwork also needs its own license terms.
