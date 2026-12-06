@@ -11,7 +11,8 @@ Give Jellyfin servers a dependable, free metadata source for TV and movies, matc
 - **Plugin:** a separate plugin in this repo, not part of Nitrate Companion.
 - **Licenses:** data under CC BY-SA 4.0, so no one can take it and lock it up again; GPL-3.0 for the plugin (it builds on Jellyfin's libraries); AGPL-3.0 for tooling and any service code. See `LICENSE.md`.
 - **AI training:** text and data mining rights are reserved under EU law (Article 4(3) of Directive 2019/790), so the CC BY-SA terms are the only permission to mine or train on the data. The reservation must also be machine-readable: put it in the SQLite file's metadata table, the release manifest and the data dumps, and, if there is ever a website, in `robots.txt` (blocking AI crawlers) and `/.well-known/tdmrep.json`.
-- **Hosting:** none for now. The repo is public, GitHub Actions builds and publishes, and the plugin queries a local copy of the database.
+- **Hosting:** none. GitHub Actions builds and publishes, and the plugin queries a local copy of the database. The repo stays private while it is built out; contributors are invited as collaborators. It has to become public, or every server needs a token, before the plugin can be offered to Jellyfin users at large.
+- **Editing:** in Nitrate, next to its existing *Manage* metadata screen. Contributors sign in with GitHub (device flow, which suits a TV: enter a code on the phone), and Nitrate opens a pull request with the changed data files, which CI then validates.
 
 ## Pieces
 
@@ -61,4 +62,5 @@ Lookup should also work from ids the library already has (TVDB, TMDB, IMDb ids i
 ## Open questions
 
 1. **Artwork:** images are too big for git and GitHub Releases. Options: link to freely licensed images where they already live (Wikimedia Commons), or host them later. Uploaded artwork also needs its own license terms.
-2. **Editing UI:** pull requests to start; later a website, inside Nitrate's admin tools, or both?
+2. **Copied text from Nitrate:** Jellyfin's existing metadata mostly came from TheTVDB and TMDB, so Nitrate must send only what the contributor wrote or checked themselves, never fields filled in by those providers.
+3. **Review on a private repo:** collaborators on a personal account's private repo can all push, and branch protection needs a paid plan, so anyone invited could push to `main` directly. Fine for a small trusted group; revisit before inviting widely.
