@@ -54,12 +54,14 @@ jobs:
             list="$INPUT_LIST"; first="$INPUT_FIRST"
           fi
           first="${first:-0}"
+          if [ -z "$list" ]; then echo "Nothing queued."; echo "list=" >> "$GITHUB_OUTPUT"; exit 0; fi
           case "$list" in imports/*.txt) ;; *) echo "::error::Not an import list: '$list'"; exit 1 ;; esac
           [[ "$first" =~ ^[0-9]+$ ]] || { echo "::error::Not a number: '$first'"; exit 1; }
           [ -f "$list" ] || { echo "::error::No such list: $list"; exit 1; }
           echo "list=$list" >> "$GITHUB_OUTPUT"
           echo "first=$first" >> "$GITHUB_OUTPUT"
       - name: Fetch Wikipedia's episode lists
+        if: steps.what.outputs.list != ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -67,6 +69,7 @@ jobs:
           gh release download wikipedia-cache --repo "$GITHUB_REPOSITORY" --pattern 'wikipedia-en-episode-lists.sqlite' --dir .cache \
             || echo "::warning::No Wikipedia download yet (run the Wikipedia download workflow); episode lists come from Wikipedia's API instead."
       - name: Import in batches
+        if: steps.what.outputs.list != ''
         timeout-minutes: 330
         env:
           LIST: ${{ steps.what.outputs.list }}
