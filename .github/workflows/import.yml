@@ -1,0 +1,110 @@
+name: Import
+
+# Imports a list of Wikidata items (imports/<list>.txt, as `nmdb suggest-series` writes them) from
+# Wikidata and Wikipedia, in batches. Each batch is validated and committed to main on its own, so
+# a run that stops keeps what it did, and a new run on the same list carries on (--skip-existing).
+# A batch that fails validation is dropped and reported. The import notes (things a person should
+# check) are shown in the run's summary. Release then publishes the new database.
+#
+# Start it from the Actions tab (Run workflow), or by changing imports/queue.txt on main: its first
+# line that isn't a comment says what to import ("imports/scripted-focus.txt 100" for the first 100).
+
+on:
+  workflow_dispatch:
+    inputs:
+      list:
+        description: Import list
+        required: true
+        default: imports/scripted-focus.txt
+      first:
+        description: Only the first this many lines of the list (0 for all)
+        required: true
+        default: "100"
+  push:
+    branches: [main]
+    paths: [imports/queue.txt]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+      - name: What to import
+        id: what
+        env:
+          INPUT_LIST: ${{ inputs.list }}
+          INPUT_FIRST: ${{ inputs.first }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            read -r list first < <(sed 's/#.*//' imports/queue.txt | grep -v '^[[:space:]]*$' | head -n 1) || true
+          else
+            list="$INPUT_LIST"; first="$INPUT_FIRST"
+          fi
+          first="${first:-0}"
+          case "$list" in imports/*.txt) ;; *) echo "::error::Not an import list: '$list'"; exit 1 ;; esac
+          [[ "$first" =~ ^[0-9]+$ ]] || { echo "::error::Not a number: '$first'"; exit 1; }
+          [ -f "$list" ] || { echo "::error::No such list: $list"; exit 1; }
+          echo "list=$list" >> "$GITHUB_OUTPUT"
+          echo "first=$first" >> "$GITHUB_OUTPUT"
+      - name: Fetch Wikipedia's episode lists
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p .cache
+          gh release download wikipedia-cache --repo "$GITHUB_REPOSITORY" --pattern 'wikipedia-en-episode-lists.sqlite' --dir .cache \
+            || echo "::warning::No Wikipedia download yet (run the Wikipedia download workflow); episode lists come from Wikipedia's API instead."
+      - name: Import in batches
+        timeout-minutes: 330
+        env:
+          LIST: ${{ steps.what.outputs.list }}
+          FIRST: ${{ steps.what.outputs.first }}
+          NMDB_USER_AGENT: ${{ vars.NMDB_USER_AGENT || secrets.NMDB_USER_AGENT }}
+        run: |
+          set -o pipefail
+          [ -n "$NMDB_USER_AGENT" ] || echo "::warning::NMDB_USER_AGENT isn't set (Settings > Secrets and variables > Actions > Variables), so Wikimedia allows far fewer requests."
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          mkdir -p "$RUNNER_TEMP/batches"
+          sed 's/#.*//' "$LIST" | grep -E '^[[:space:]]*(series|movie)[[:space:]]+Q[0-9]+' > "$RUNNER_TEMP/all.txt" || true
+          if [ "$FIRST" -gt 0 ]; then head -n "$FIRST" "$RUNNER_TEMP/all.txt" > "$RUNNER_TEMP/todo.txt"; else cp "$RUNNER_TEMP/all.txt" "$RUNNER_TEMP/todo.txt"; fi
+          split -l 10 -d -a 4 "$RUNNER_TEMP/todo.txt" "$RUNNER_TEMP/batches/b"
+          : > "$RUNNER_TEMP/notes.txt"
+          ok=0; failed=0
+          for batch in "$RUNNER_TEMP"/batches/b*; do
+            echo "::group::$(tr '\n' ' ' < "$batch")"
+            if ./gradlew -q :tools:run --args="import list $batch --skip-existing" 2>&1 | tee "$RUNNER_TEMP/out.txt"; then
+              grep '^  - ' "$RUNNER_TEMP/out.txt" >> "$RUNNER_TEMP/notes.txt" || true
+              git add data
+              if git commit -q -m "Import from $LIST: $(grep -o 'Q[0-9]*' "$batch" | tr '\n' ' ')"; then
+                git pull -q --rebase origin main && git push -q origin HEAD:main
+              fi
+              ok=$((ok + 1))
+            else
+              echo "::warning::A batch failed and was left out: $(tr '\n' ' ' < "$batch")"
+              git checkout -q -- data && git clean -q -fd data
+              failed=$((failed + 1))
+            fi
+            echo "::endgroup::"
+          done
+          {
+            echo "## Import from $LIST"
+            echo
+            echo "$ok batch(es) imported, $failed left out."
+            echo
+            echo "### Notes for a person to look at"
+            echo
+            if [ -s "$RUNNER_TEMP/notes.txt" ]; then head -c 60000 "$RUNNER_TEMP/notes.txt"; else echo "None."; fi
+          } >> "$GITHUB_STEP_SUMMARY"

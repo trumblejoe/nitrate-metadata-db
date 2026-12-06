@@ -1,0 +1,68 @@
+name: Wikipedia download
+
+# Twice a month, after Wikimedia publishes a new download of English Wikipedia (dumps start on the
+# 1st and the 20th and take a few days), makes one pass over it (`nmdb wikipedia-download`) and
+# keeps the articles with episode tables as an asset of the "wikipedia-cache" release, which the
+# Import workflow fetches. That release is a pre-release and never "latest", so the Jellyfin plugin
+# never takes it for the database. A pass that runs out of time is saved too, and the next run
+# carries on from it.
+
+on:
+  schedule:
+    - cron: "23 7 5,24 * *"
+  workflow_dispatch:
+  # Also when this file changes, which started the first pass.
+  push:
+    branches: [main]
+    paths: [.github/workflows/wikipedia-download.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wikipedia-download
+  cancel-in-progress: false
+
+env:
+  STORE: .cache/wikipedia-en-episode-lists.sqlite
+
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Fetch the last pass
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p .cache
+          gh release download wikipedia-cache --repo "$GITHUB_REPOSITORY" --pattern "$(basename "$STORE")" --dir .cache \
+            || echo "No earlier pass; starting from scratch."
+          [ -f "$STORE" ] && sha256sum "$STORE" > .cache/before.sha256 || true
+      - name: Pass over the newest download
+        timeout-minutes: 300
+        env:
+          NMDB_USER_AGENT: ${{ vars.NMDB_USER_AGENT || secrets.NMDB_USER_AGENT }}
+        run: ./gradlew :tools:run --args="wikipedia-download"
+      - name: Save it
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f "$STORE" ] || exit 0
+          if [ -f .cache/before.sha256 ] && sha256sum --check --status .cache/before.sha256; then
+            echo "Unchanged; nothing to upload."
+            exit 0
+          fi
+          if ! gh release view wikipedia-cache --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+            gh release create wikipedia-cache --repo "$GITHUB_REPOSITORY" --prerelease --latest=false \
+              --title "Wikipedia episode lists (working data for imports)" \
+              --notes "Articles with episode tables from Wikimedia's download of English Wikipedia (CC BY-SA 4.0), kept by the Wikipedia download workflow for the Import workflow. Not the database: see the data-* releases."
+          fi
+          gh release upload wikipedia-cache "$STORE" --repo "$GITHUB_REPOSITORY" --clobber

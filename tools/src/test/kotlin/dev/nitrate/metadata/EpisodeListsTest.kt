@@ -114,3 +114,19 @@ class EpisodeListsTest {
         assertNull(seasonNumber("Episodes"))
     }
 }
+
+class SuggestTest {
+    @Test
+    fun `series are sorted by their genres`() {
+        assertEquals(SeriesGroup.FOCUS, seriesGroup(listOf("science fiction television series", "drama television series")))
+        assertEquals(SeriesGroup.FOCUS, seriesGroup(listOf("comedy drama")))
+        assertEquals(SeriesGroup.SCRIPTED, seriesGroup(listOf("sitcom")))
+        assertEquals(SeriesGroup.SCRIPTED, seriesGroup(listOf("animated sitcom", "satire")))
+        assertEquals(SeriesGroup.REALITY, seriesGroup(listOf("reality television", "game show")))
+        assertEquals(SeriesGroup.REALITY, seriesGroup(listOf("reality competition", "drama")))
+        assertEquals(SeriesGroup.OTHER, seriesGroup(listOf("talk show")))
+        assertEquals(SeriesGroup.OTHER, seriesGroup(listOf("documentary television series")))
+        assertEquals(SeriesGroup.FOCUS, seriesGroup(listOf("documentary", "historical drama")))
+        assertEquals(SeriesGroup.UNKNOWN, seriesGroup(emptyList()))
+    }
+}

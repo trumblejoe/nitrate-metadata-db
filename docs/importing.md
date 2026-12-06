@@ -47,6 +47,35 @@ The import prints notes such as:
 
 These are the places a person should check, add or correct.
 
+## Choosing what to import
+
+```bash
+./gradlew :tools:run --args="suggest-series --limit=1000"
+```
+
+ranks the best-known TV series that aren't imported yet (by how many Wikipedia editions have an article on them, from Wikidata) and sorts them by their Wikidata genres into lists in `imports/`:
+
+| List | What's in it |
+| --- | --- |
+| `scripted-focus.txt` | Scripted drama, science fiction, action and adventure, with crime, thriller, fantasy, mystery, horror, war and western |
+| `scripted-other.txt` | Other scripted series: comedy, animation, children's, soaps |
+| `reality-major.txt` | Reality and competition series |
+| `unscripted-other.txt` | Game, talk, news, documentary, variety and sports shows |
+| `unclassified.txt` | Series with no genre on Wikidata |
+
+Each line says why it's there (its name, how many Wikipedias cover it, its genres). Delete lines you don't want before importing.
+
+## Importing on GitHub
+
+Two workflows do the work on GitHub's machines, so nothing has to run on yours:
+
+- **Import** (`.github/workflows/import.yml`) imports a list in batches of 10, validates each batch and commits it to `main`, then the Release workflow publishes the new database. A batch that fails validation is left out and reported. The run's summary lists the import notes to look at. Start it from the Actions tab (Run workflow, with the list and how many of its lines to import), or by putting a line such as `imports/scripted-focus.txt 100` at the top of `imports/queue.txt` on `main`. A run skips what's already imported, so a long list can be done 100 at a time; a run is limited to about 6 hours.
+- **Wikipedia download** (`.github/workflows/wikipedia-download.yml`) makes the pass over Wikipedia's download described below on the 5th and 24th of each month, after Wikimedia publishes a new one, and keeps the result on the `wikipedia-cache` release, which Import runs fetch. That release is a pre-release and never "latest", so the Jellyfin plugin never takes it for the database.
+
+Both read `NMDB_USER_AGENT` from the repository's Actions variables (or secrets), set under Settings > Secrets and variables > Actions; see [Being polite to Wikimedia](#being-polite-to-wikimedia).
+
+Run one Import at a time (the workflow waits for a running one to finish), so two runs don't each add the same person.
+
 ## Wikipedia's download, for big imports
 
 Wikimedia publishes all of English Wikipedia twice a month as one large file (27 GB), made of small compressed blocks with an index of where each starts. One command makes a single pass over it:

@@ -36,7 +36,7 @@ internal val WIKIPEDIA_EDITIONS = linkedMapOf(
     "ja" to "ja", "ko" to "ko", "zh" to "zh",
 )
 
-private const val WIKIDATA = "wikidata"
+internal const val WIKIDATA = "wikidata"
 private const val MINUTE = "http://www.wikidata.org/entity/Q7727"
 private const val MAX_CAST = 20
 private const val MAX_CREW_PER_ROLE = 10

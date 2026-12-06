@@ -22,12 +22,17 @@ private val USAGE = """Nitrate Metadata DB tools
                              import or update entries from Wikidata and Wikipedia, with the
                              people they credit (run from the repository)
   nmdb import list <file>    the same for a file of lines like "series Q29647346"
+                             --skip-existing leaves out items already in data/ (to resume)
                              --wikipedia=en,es,fr takes summaries from only these editions
                              (faster; default: all ${WIKIPEDIA_EDITIONS.size})
   nmdb wikipedia-download    one pass over Wikimedia's download of English Wikipedia (27 GB,
                              fetched a piece at a time, nothing big kept), saving the articles
                              with episode tables into .cache/; imports then read them from there
                              instead of asking Wikipedia's API. Stops and resumes safely.
+  nmdb suggest-series [--limit=1000]
+                             rank the best-known TV series not imported yet (by number of
+                             Wikipedia editions, from Wikidata) and write them into
+                             imports/, one list per kind (scripted-focus.txt, ...)
   nmdb remove-source <source> [repo]
                              take out everything that came from a source (wikidata,
                              wikipedia, wikipedia:en, ...), keeping what contributors added
@@ -44,6 +49,7 @@ fun main(args: Array<String>) {
         "new-id" -> exitProcess(runNewId(args.getOrNull(1)))
         "import" -> exitProcess(runImport(args.drop(1)))
         "wikipedia-download" -> exitProcess(runWikipediaDownload(args.drop(1)))
+        "suggest-series" -> exitProcess(runSuggest(args.drop(1)))
         "remove-source" -> exitProcess(runRemoveSource(args.getOrNull(1), Path(args.getOrNull(2) ?: ".")))
         else -> {
             print(USAGE)
@@ -144,6 +150,14 @@ private fun runWikipediaDownload(args: List<String>): Int {
     return 0
 }
 
+private fun runSuggest(args: List<String>): Int {
+    val limit = args.firstOrNull { it.startsWith("--limit=") }?.substringAfter('=')?.toIntOrNull() ?: 1000
+    val root = Path(".")
+    val counts = writeSuggestions(root.resolve("imports"), suggestSeries(root, limit))
+    SeriesGroup.entries.forEach { println("imports/${it.file}: ${counts[it]} series (${it.description})") }
+    return 0
+}
+
 private fun runImport(all: List<String>): Int {
     val root = Path(".")
     val editionsArg = all.firstOrNull { it.startsWith("--wikipedia=") }?.substringAfter('=')?.split(',')?.map { it.trim() }?.filter { it.isNotEmpty() }
@@ -153,7 +167,7 @@ private fun runImport(all: List<String>): Int {
         return 2
     }
     val args = all.filter { !it.startsWith("--") }
-    val requests: List<Pair<String, String>> = when (args.firstOrNull()) {
+    var requests: List<Pair<String, String>> = when (args.firstOrNull()) {
         "series", "movie" -> args.drop(1).map { args[0] to it }
         "list" -> {
             val file = args.getOrNull(1)?.let { Path(it) }
@@ -177,6 +191,12 @@ private fun runImport(all: List<String>): Int {
     val storePath = defaultEpisodeListStore(root)
     val store = if (storePath.exists()) EpisodeListStore(storePath).let { if (it.completeDate != null) it else { it.close(); null } } else null
     if (store != null) println("Episode lists from the Wikipedia download of ${store.completeDate} (nmdb wikipedia-download to refresh)")
+    if ("--skip-existing" in all) {
+        val have = validate(root).database.let { db -> (db.series.values.map { it.externalIds } + db.movies.values.map { it.externalIds }).mapNotNull { it[WIKIDATA] }.toSet() }
+        val before = requests.size
+        requests = requests.filter { it.second !in have }
+        println("${before - requests.size} already imported, ${requests.size} to go")
+    }
     val importer = Importer(root, editions = editionsArg ?: WIKIPEDIA_EDITIONS.keys, episodeLists = store)
     requests.forEach { (kind, item) -> if (kind == "series") importer.series(item) else importer.movie(item) }
     store?.close()
