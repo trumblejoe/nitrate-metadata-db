@@ -11,7 +11,10 @@
 ./gradlew :tools:run --args="import series Q29647346"          # one or more Wikidata items
 ./gradlew :tools:run --args="import movie Q61448040 Q155653"
 ./gradlew :tools:run --args="import list imports/starter.txt"  # lines like "series Q1079"
+./gradlew :tools:run --args="import list imports/starter.txt --wikipedia=en,es,fr"
 ```
+
+`--wikipedia=` takes summaries from only the editions named (default: 27 major ones). Wikimedia slows down each edition separately, so fewer editions make a large import much faster. Summaries already imported from other editions are kept; import again with them later to update or add them.
 
 It writes the entries and everyone they credit into `data/`, lists notes for a person to look at, and validates the result. Open a pull request with the changes as usual.
 
@@ -26,6 +29,7 @@ It writes the entries and everyone they credit into `data/`, lists notes for a p
   - Where Wikidata groups episodes more than one way (Money Heist has both "parts" and "seasons"), each grouping is checked on its own, and only complete ones are used.
   - Placeholder titles ("Episode 3", "1. epizód") are dropped, as are labels that only repeat the original title in another language.
   - Genres are matched to `data/genres.json` by name; ones with no match are noted.
+- Credits are capped at 20 cast members and 10 people per crew role on a series or movie, and 10 guest stars per episode.
 - **Only the aired order is imported.** Other cuts (DVD, streaming versions, fan cuts) are added by people.
 
 ## Notes to look at

@@ -11,7 +11,7 @@ import kotlin.system.exitProcess
 import kotlinx.serialization.KSerializer
 import kotlinx.serialization.builtins.ListSerializer
 
-private const val USAGE = """Nitrate Metadata DB tools
+private val USAGE = """Nitrate Metadata DB tools
 
   nmdb validate [repo]       check everything under data/
   nmdb format [repo]         rewrite every data file in its canonical form
@@ -22,6 +22,8 @@ private const val USAGE = """Nitrate Metadata DB tools
                              import or update entries from Wikidata and Wikipedia, with the
                              people they credit (run from the repository)
   nmdb import list <file>    the same for a file of lines like "series Q29647346"
+                             --wikipedia=en,es,fr takes summaries from only these editions
+                             (faster; default: all ${WIKIPEDIA_EDITIONS.size})
   nmdb remove-source <source> [repo]
                              take out everything that came from a source (wikidata,
                              wikipedia, wikipedia:en, ...), keeping what contributors added
@@ -122,8 +124,15 @@ private fun runFormat(root: Path): Int {
 internal fun <T> reformat(serializer: KSerializer<T>, text: String) =
     canonical(serializer, DataJson.decodeFromString(serializer, text))
 
-private fun runImport(args: List<String>): Int {
+private fun runImport(all: List<String>): Int {
     val root = Path(".")
+    val editionsArg = all.firstOrNull { it.startsWith("--wikipedia=") }?.substringAfter('=')?.split(',')?.map { it.trim() }?.filter { it.isNotEmpty() }
+    val unknown = editionsArg.orEmpty().filter { it !in WIKIPEDIA_EDITIONS }
+    if (unknown.isNotEmpty()) {
+        println("unknown Wikipedia edition(s): ${unknown.joinToString()} (known: ${WIKIPEDIA_EDITIONS.keys.joinToString()})")
+        return 2
+    }
+    val args = all.filter { !it.startsWith("--") }
     val requests: List<Pair<String, String>> = when (args.firstOrNull()) {
         "series", "movie" -> args.drop(1).map { args[0] to it }
         "list" -> {
@@ -145,7 +154,7 @@ private fun runImport(args: List<String>): Int {
         println("import needs: series|movie followed by Wikidata items (Q29647346), or list <file>")
         return 2
     }
-    val importer = Importer(root)
+    val importer = Importer(root, editions = editionsArg ?: WIKIPEDIA_EDITIONS.keys)
     requests.forEach { (kind, item) -> if (kind == "series") importer.series(item) else importer.movie(item) }
     importer.people()
     val report = importer.report()

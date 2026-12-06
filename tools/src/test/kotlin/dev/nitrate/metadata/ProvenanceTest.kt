@@ -130,7 +130,7 @@ class ProvenanceTest {
     @Test
     fun `importing again updates only values from the same source`() {
         val notes = mutableListOf<String>()
-        val merger = ImportMerger { notes += it }
+        val merger = ImportMerger(note = { notes += it })
         // The contributor corrected the date Wikidata gave, and added a German title.
         val old = sourced.copy(
             firstAired = "2019-03-02",
@@ -158,8 +158,17 @@ class ProvenanceTest {
     }
 
     @Test
+    fun `values from sources an import didn't read are kept`() {
+        val merger = ImportMerger({ }) { it == "wikidata" } // Wikipedia left out of this import
+        val fresh = sourced.copy(overview = emptyMap(), sources = listOf(wikidataRecord), provenance = sourced.provenance - "overview.en")
+        val merged = series(merger.merge(json(sourced), json(fresh), isSeries = true, what = "test"))
+        assertEquals(sourced.overview, merged.overview)
+        assertEquals(sourced.sources, merged.sources)
+    }
+
+    @Test
     fun `importing again without changes keeps the file as it is`() {
-        val merger = ImportMerger { }
+        val merger = ImportMerger(note = { })
         val fresh = sourced.copy(sources = sourced.sources.map { it.copy(retrieved = "2027-01-01") })
         assertEquals(json(sourced), merger.merge(json(sourced), json(fresh), isSeries = true, what = "test"))
     }

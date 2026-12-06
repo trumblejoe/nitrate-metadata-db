@@ -72,7 +72,12 @@ private val GENRE_WORDS = listOf(
 class ImportReport(val written: List<String>, val notes: List<String>)
 
 /** Imports from Wikidata and Wikipedia into `data/` under [root]. */
-class Importer(private val root: Path, http: Http = Http()) {
+class Importer(
+    private val root: Path,
+    http: Http = Http(),
+    /** The Wikipedia editions to take summaries from; fewer editions make a large import much faster. */
+    private val editions: Collection<String> = WIKIPEDIA_EDITIONS.keys,
+) {
     private val wikidata = Wikidata(http, LABEL_LANGUAGES.keys)
     private val wikipedia = Wikipedia(http)
     private val today = LocalDate.now(ZoneOffset.UTC).toString()
@@ -199,7 +204,7 @@ class Importer(private val root: Path, http: Http = Http()) {
         println("People: ${items.size}")
         val entities = wikidata.entities(items)
         wikidata.entities(entities.values.flatMap { it.items("P19") })
-        prefetchSummaries(entities.values, listOf("en"))
+        prefetchSummaries(entities.values, listOf("en").filter { it in editions })
         items.forEach { item ->
             val e = entities[item] ?: return@forEach note("person $item: not found on Wikidata")
             val id = peopleByItem.getValue(item)
@@ -211,7 +216,7 @@ class Importer(private val root: Path, http: Http = Http()) {
             val birth = e.times("P569").firstNotNullOfOrNull { it.partial() }?.also { p.wd("birth_date") }
             val death = e.times("P570").firstNotNullOfOrNull { it.partial() }?.also { p.wd("death_date") }
             // Biographies only in English, to keep the number of requests down; other languages can follow.
-            val biography = e.sitelinks["enwiki"]?.let { title -> wikipedia.summary("en", title)?.let { p.record("wikipedia:en", title); p.wp("en", "biography.en"); mapOf("en" to it) } }.orEmpty()
+            val biography = e.sitelinks["enwiki"]?.takeIf { "en" in editions }?.let { title -> wikipedia.summary("en", title)?.let { p.record("wikipedia:en", title); p.wp("en", "biography.en"); mapOf("en" to it) } }.orEmpty()
             val fresh = Person(
                 id = id,
                 name = names,
@@ -292,7 +297,7 @@ class Importer(private val root: Path, http: Http = Http()) {
     }
 
     /** Fetches the Wikipedia summaries [entities] link to, in batches. */
-    private fun prefetchSummaries(entities: Collection<WdEntity>, editions: Collection<String> = WIKIPEDIA_EDITIONS.keys) {
+    private fun prefetchSummaries(entities: Collection<WdEntity>, editions: Collection<String> = this.editions) {
         editions.forEach { edition -> wikipedia.prefetch(edition, entities.mapNotNull { it.sitelinks["${edition}wiki"] }) }
     }
 
@@ -319,7 +324,7 @@ class Importer(private val root: Path, http: Http = Http()) {
 
     /** Wikipedia's article leads, as overviews. */
     private fun overviews(e: WdEntity, p: Recorder): Map<String, String> = buildMap {
-        WIKIPEDIA_EDITIONS.forEach { (edition, tag) ->
+        WIKIPEDIA_EDITIONS.filterKeys { it in editions }.forEach { (edition, tag) ->
             val title = e.sitelinks["${edition}wiki"] ?: return@forEach
             if (tag in this) return@forEach
             wikipedia.summary(edition, title)?.let {
@@ -417,7 +422,9 @@ class Importer(private val root: Path, http: Http = Http()) {
 
     private fun <T> encode(serializer: KSerializer<T>, value: T): JsonObject = DataJson.encodeToJsonElement(serializer, value).jsonObject
 
-    private val merger = ImportMerger(::note)
+    private val merger = ImportMerger(::note) { source ->
+        source == WIKIDATA || (source.startsWith("wikipedia:") && source.substringAfter(':') in editions)
+    }
 
     private fun merge(old: JsonObject?, fresh: JsonObject, isSeries: Boolean, what: String) = merger.merge(old, fresh, isSeries, what)
 
@@ -439,10 +446,13 @@ class Importer(private val root: Path, http: Http = Http()) {
 /** Collects an entry's provenance and its records in the sources. */
 private class Recorder(private val today: String) {
     val provenance = sortedMapOf<String, Provenance>()
-    val records = mutableListOf<EntrySource>()
+    private val recorded = mutableListOf<EntrySource>()
+
+    /** In a stable order (by source, then id), so files don't change when nothing else did. */
+    val records: List<EntrySource> get() = recorded.sortedWith(compareBy({ it.source }, { it.id }))
 
     fun record(source: String, id: String) {
-        if (records.none { it.source == source && it.id == id }) records += EntrySource(source, id, today)
+        if (recorded.none { it.source == source && it.id == id }) recorded += EntrySource(source, id, today)
     }
 
     fun wd(key: String) {
@@ -455,7 +465,11 @@ private class Recorder(private val today: String) {
 }
 
 /** Combines an entry in the repository with what an import just read; see [merge]. */
-internal class ImportMerger(private val note: (String) -> Unit) {
+internal class ImportMerger(
+    private val note: (String) -> Unit,
+    /** Whether this import read [source]: values from sources it didn't read (Wikipedia editions left out) are kept. */
+    private val consulted: (source: String) -> Boolean = { true },
+) {
     /**
      * Combines what's in the repository ([old]) with what was just read ([fresh]). A value is taken
      * from [fresh] where the entry has none, or where the one it has came from the same source; a
@@ -501,7 +515,8 @@ internal class ImportMerger(private val note: (String) -> Unit) {
 
         val oldKeys = provenanceKeys(old)
         val freshKeys = provenanceKeys(fresh)
-        oldKeys.filter { ours(it) && it !in freshKeys }.forEach { key ->
+        val oldSource = { key: String -> oldProvenance[key]?.jsonObject?.get("source")?.string() }
+        oldKeys.filter { ours(it) && it !in freshKeys && oldSource(it)?.let(consulted) == true }.forEach { key ->
             oldProvenance[key]?.jsonObject?.get("source")?.string()?.let { changedSources += it }
             remove(result, key)
             provenance.remove(key)
@@ -528,7 +543,8 @@ internal class ImportMerger(private val note: (String) -> Unit) {
                 val previous = oldRecords.firstOrNull { it["source"] == r["source"] && it["id"] == r["id"] }
                 if (previous != null && r["source"]?.string() !in changedSources) previous else r
             }.filter { it["source"]?.string() in used || it["source"]?.string() == WIKIDATA }
-        result.setOrRemove("sources", records.takeIf { it.isNotEmpty() }?.let { kotlinx.serialization.json.JsonArray(it) })
+        val sorted = records.sortedWith(compareBy({ it["source"]?.string() }, { it["id"]?.string() }))
+        result.setOrRemove("sources", sorted.takeIf { it.isNotEmpty() }?.let { kotlinx.serialization.json.JsonArray(it) })
         return JsonObject(result)
     }
 
