@@ -13,7 +13,7 @@ namespace Nitrate.MetadataDb.Database;
 public sealed partial class MetadataDatabase
 {
     /// <summary>The schema versions this plugin reads.</summary>
-    public const int SupportedSchemaVersion = 4;
+    public const int SupportedSchemaVersion = 5;
 
     private readonly string _path;
 

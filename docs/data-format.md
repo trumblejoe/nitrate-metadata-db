@@ -432,3 +432,17 @@ On a series, episode, movie or person:
 - **Collections** (film series) and **multi-part episodes** told apart from two-part stories.
 - **Which episodes of one cut correspond to which of another** (for carrying watched state across), and **air dates per country**.
 - An editor-friendly JSON Schema, generated from the models.
+
+## Locks and trusted people
+
+`governance/` (outside `data/`, changed only by the owner) says who may change what:
+
+- `trusted.json`: `owner`, the repository owner's GitHub login, who may always change everything, and `trusted`, the people (`github`, `added`, optional `note`) the owner trusts to change locked entries.
+- `locks.json`: series and movies considered complete and accurate (`entry`, `locked`, `by`, `reason`). Only the owner and trusted people may change a locked entry; imports leave it alone.
+
+`nmdb lock <id> --reason="…"`, `nmdb unlock <id>`, `nmdb trust <login>` and `nmdb untrust <login>` edit them. The Review workflow enforces them on every pull request and the Audit workflow on every change to `main`.
+
+## Plain text
+
+Every string in the data is plain text: no HTML or XML markup or entities, no script addresses, no links (except the sources' own addresses in `sources.json`), no control characters, and no invisible characters that change how text reads (bidirectional overrides, zero-width spaces). Apps show this text in web pages, so this keeps it from carrying code.
+

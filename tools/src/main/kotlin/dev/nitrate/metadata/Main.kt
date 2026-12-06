@@ -29,6 +29,12 @@ private val USAGE = """Nitrate Metadata DB tools
                              fetched a piece at a time, nothing big kept), saving the articles
                              with episode tables into .cache/; imports then read them from there
                              instead of asking Wikipedia's API. Stops and resumes safely.
+  nmdb lock <tv-…|mv-…> --reason="…" [--by=<GitHub login>]
+                             mark a series or movie complete and accurate: only the owner and
+                             trusted people may change it after that, and imports skip it
+  nmdb unlock <id>           take a lock off
+  nmdb trust <GitHub login> [--note="…"] / nmdb untrust <GitHub login>
+                             who besides the owner may change locked entries (governance/)
   nmdb suggest-series [--limit=1000]
                              rank the best-known TV series not imported yet (by number of
                              Wikipedia editions, from Wikidata) and write them into
@@ -49,6 +55,10 @@ fun main(args: Array<String>) {
         "new-id" -> exitProcess(runNewId(args.getOrNull(1)))
         "import" -> exitProcess(runImport(args.drop(1)))
         "wikipedia-download" -> exitProcess(runWikipediaDownload(args.drop(1)))
+        "lock" -> exitProcess(governance { lockEntry(Path("."), arg(args.toList(), 1), option(args.toList(), "by") ?: validate(Path(".")).database.governance.trust?.owner ?: "", option(args.toList(), "reason") ?: error("lock needs --reason=\"why it's complete\"")) })
+        "unlock" -> exitProcess(governance { unlockEntry(Path("."), arg(args.toList(), 1)) })
+        "trust" -> exitProcess(governance { setTrusted(Path("."), arg(args.toList(), 1), true, option(args.toList(), "note")) })
+        "untrust" -> exitProcess(governance { setTrusted(Path("."), arg(args.toList(), 1), false) })
         "suggest-series" -> exitProcess(runSuggest(args.drop(1)))
         "remove-source" -> exitProcess(runRemoveSource(args.getOrNull(1), Path(args.getOrNull(2) ?: ".")))
         else -> {
@@ -148,6 +158,22 @@ private fun runWikipediaDownload(args: List<String>): Int {
         passOverDump(store, files, fetch = { from, to -> server.range(files.data, from, to) }, index = { server.stream(files.index) }, workers = workers)
     }
     return 0
+}
+
+private fun arg(args: List<String>, n: Int): String = args.filterNot { it.startsWith("--") }.getOrNull(n) ?: error("missing an argument; see nmdb help")
+
+private fun option(args: List<String>, name: String): String? = args.firstOrNull { it.startsWith("--$name=") }?.substringAfter('=')
+
+/** Runs a governance change, printing what it did or why it couldn't. */
+private fun governance(change: () -> String): Int = try {
+    println(change())
+    0
+} catch (e: IllegalArgumentException) {
+    println(e.message)
+    1
+} catch (e: IllegalStateException) {
+    println(e.message)
+    1
 }
 
 private fun runSuggest(args: List<String>): Int {

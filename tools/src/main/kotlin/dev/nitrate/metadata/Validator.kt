@@ -26,6 +26,8 @@ class Database(
     val series: Map<String, Series>,
     val movies: Map<String, Movie>,
     val people: Map<String, Person>,
+    /** Locks and trusted people (governance/). */
+    val governance: Governance = Governance.NONE,
 )
 
 class Result(val database: Database, val problems: List<Problem>)
@@ -94,7 +96,8 @@ private class Validator(private val root: Path) {
             data.walk().filter { it.isRegularFile() }.sortedBy { it.toString() }.forEach(::load)
             checkReferences()
         }
-        return Result(Database(genres, tags, sources, series, movies, people), problems)
+        val governance = loadGovernance(root, series.keys + movies.keys, problems)
+        return Result(Database(genres, tags, sources, series, movies, people, governance), problems)
     }
 
     private fun fileName(path: Path) = path.relativeTo(root).invariantSeparatorsPathString

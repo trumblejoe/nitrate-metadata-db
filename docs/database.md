@@ -18,7 +18,7 @@ The build is **deterministic**: the same data and tools give byte-identical file
 
 Release downloads need the repository to be public.
 
-## Schema (version 4)
+## Schema (version 5)
 
 Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. Ids are the ones from the data files; an id's prefix (`tv-`, `ep-`, `mv-`, `pp-`) says what it names. Dates are ISO text (`2019-03-08`; people's dates can be `1956` or `1956-03`).
 
@@ -39,6 +39,7 @@ Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. I
 | `sources` | The sources data may come from: `id`, `name`, `license`, `url`, `attribution` |
 | `entity_sources` | Each entry's records in sources: `entity_id`, `source` (`wikidata`, `wikipedia:en`), `source_id` (item or article title), `retrieved` |
 | `provenance` | Where each value came from: `entity_id`, `field` (`first_aired`, `overview.en`), `source`, `ai_generated`. Values without a row were added by contributors. |
+| `locks` | `entity_id`, `locked` (date), `reason`: series and movies marked complete and accurate (`governance/locks.json`); only the owner and trusted people change them |
 | `content_ratings` | `entity_id`, `country`, `rating` |
 | `external_ids` | `entity_id`, `source`, `value` (indexed by `source, value`) |
 | `credits` | `entity_id` (series, episode or movie), `position` (billing order), `person_id`, `role`, `character` |

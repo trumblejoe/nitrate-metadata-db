@@ -105,6 +105,7 @@ class Importer(
     fun series(item: String) {
         val e = wikidata.entity(item) ?: return note("$item: not found on Wikidata")
         val old = existing.series.values.firstOrNull { it.externalIds[WIKIDATA] == item }
+        if (old != null && old.id in existing.governance.lockedIds) return note("$item: ${old.id} is locked (governance/locks.json), left as it is")
         val p = Recorder(today).also { it.record(WIKIDATA, item) }
         val name = e.label() ?: item
         println("Series $item, $name")
@@ -187,6 +188,7 @@ class Importer(
     fun movie(item: String) {
         val e = wikidata.entity(item) ?: return note("$item: not found on Wikidata")
         val old = existing.movies.values.firstOrNull { it.externalIds[WIKIDATA] == item }
+        if (old != null && old.id in existing.governance.lockedIds) return note("$item: ${old.id} is locked (governance/locks.json), left as it is")
         val p = Recorder(today).also { it.record(WIKIDATA, item) }
         val name = e.label() ?: item
         println("Movie $item, $name")

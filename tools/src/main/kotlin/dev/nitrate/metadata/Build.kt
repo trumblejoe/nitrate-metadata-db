@@ -20,7 +20,7 @@ import kotlinx.serialization.Serializable
 // The build is deterministic: the same data gives the same bytes (rows go in sorted, nothing
 // time- or machine-dependent is stored), so a release is only needed when the hash changes.
 
-const val SCHEMA_VERSION = 4
+const val SCHEMA_VERSION = 5
 const val DATABASE_FILE = "nitrate-metadata.sqlite"
 const val ARCHIVE_FILE = "$DATABASE_FILE.gz"
 const val MANIFEST_FILE = "nitrate-metadata.json"
@@ -180,6 +180,7 @@ private val SCHEMA = """
         entity_id TEXT NOT NULL, field TEXT NOT NULL, source TEXT NOT NULL, ai_generated INTEGER NOT NULL,
         PRIMARY KEY (entity_id, field)
     ) WITHOUT ROWID;
+    CREATE TABLE locks (entity_id TEXT PRIMARY KEY, locked TEXT NOT NULL, reason TEXT NOT NULL) WITHOUT ROWID;
     CREATE TABLE content_ratings (
         entity_id TEXT NOT NULL, country TEXT NOT NULL, rating TEXT NOT NULL,
         PRIMARY KEY (entity_id, country)
@@ -281,6 +282,7 @@ private class SqliteWriter(private val connection: Connection) {
         }
         db.series.values.sortedBy { it.id }.forEach(::series)
         db.movies.values.sortedBy { it.id }.forEach(::movie)
+        db.governance.locks.sortedBy { it.entry }.forEach { insert("locks", it.entry, it.locked, it.reason) }
         db.people.values.sortedBy { it.id }.forEach(::person)
         statements.values.forEach { it.close() }
     }
