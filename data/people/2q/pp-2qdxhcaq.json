@@ -1,0 +1,40 @@
+{
+  "id": "pp-2qdxhcaq",
+  "name": {
+    "en": "Mike Smith",
+    "uk": "Майк Сміт"
+  },
+  "birth_place": "Houston",
+  "external_ids": {
+    "imdb": "nm0809371",
+    "tmdb": "1435655",
+    "wikidata": "Q118218685"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q118218685",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "provenance": {
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.uk": {
+      "source": "wikidata"
+    }
+  }
+}
