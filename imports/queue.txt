@@ -1,3 +1,4 @@
 # What the Import workflow imports next: changing this file on main starts it.
 # The first line that isn't a comment is used: an import list, and how many of its lines to import
 # (0 for all). A run skips entries already imported, so a list can be imported in steps.
+imports/scripted-focus.txt 100
