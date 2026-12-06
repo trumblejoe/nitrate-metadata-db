@@ -1,0 +1,65 @@
+name: Review
+
+# Reviews every pull request field by field (`nmdb review`): locked entries, governance, workflows
+# and tools, false credits to Wikidata or Wikipedia, code in text, mass deletions, changed matching
+# ids. Problems fail the check, and the findings are posted on the pull request. Make "Review" a
+# required check in branch protection so a blocked change can't be merged.
+#
+# The review runs the tools from the base branch, never from the pull request, so a pull request
+# can't change the rules it's checked by. It only reads the pull request's files.
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+      - name: Fetch the pull request's commits (not checked out)
+        env:
+          NUMBER: ${{ github.event.pull_request.number }}
+        run: git fetch --no-tags origin "+refs/pull/${NUMBER}/head:refs/remotes/pr/head"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Review
+        id: review
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          PUSHER: ${{ github.actor }}
+        run: |
+          ./gradlew -q :tools:installDist
+          status=0
+          # Both the pull request's author and whoever triggered this run must be allowed.
+          for actor in $(printf '%s\n%s\n' "$AUTHOR" "$PUSHER" | sort -u); do
+            tools/build/install/nmdb/bin/nmdb review "$BASE" "$HEAD" --actor="$actor" --event=pull_request --summary="$RUNNER_TEMP/review.md" || status=$?
+          done
+          cat "$RUNNER_TEMP/review.md" >> "$GITHUB_STEP_SUMMARY"
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+      - name: Post the findings
+        if: always() && steps.review.outputs.status != ''
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          gh pr comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --edit-last --body-file "$RUNNER_TEMP/review.md" 2>/dev/null \
+            || gh pr comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/review.md"
+      - name: Fail if something must be fixed
+        if: steps.review.outputs.status != '0'
+        run: |
+          echo "::error::The review found problems that must be fixed; see the summary."
+          exit 1

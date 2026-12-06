@@ -100,6 +100,11 @@ fun review(root: Path, base: String, head: String?, actor: String, event: String
                 if (role != "owner") findings += Finding(Severity.BLOCK, file, "only the owner may change $GOVERNANCE_DIR/ (locks and trusted people); changed by $actor")
                 else findings += Finding(Severity.INFO, file, "governance changed by the owner")
             }
+            file.startsWith("audit/") -> {
+                files += FileChange(file, statusName)
+                // The audit log is written only by the Audit workflow; anyone else changing it is tampering.
+                if (actor != IMPORT_BOT) findings += Finding(if (role == "owner") Severity.WARN else Severity.BLOCK, file, "the audit log is written only by the Audit workflow; changed by $actor")
+            }
             INFRASTRUCTURE.any { file.startsWith(it) } -> {
                 files += FileChange(file, statusName)
                 when (role) {

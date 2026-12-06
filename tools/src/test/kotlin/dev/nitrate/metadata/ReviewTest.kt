@@ -70,6 +70,8 @@ class ReviewTest {
     fun `governance, workflows and code in text are checked`() {
         val root = base(locked = false)
         root.resolve(GOVERNANCE_DIR).resolve(LOCKS_FILE).writeText("[]\n\n")
+        root.resolve("audit").createDirectories()
+        root.resolve("audit/2026-12.jsonl").writeText("{}\n")
         root.resolve(".github/workflows").createDirectories()
         root.resolve(".github/workflows/x.yml").writeText("on: push\n")
         change(root, sourced.copy(title = sourced.title + ("fr" to "<script>alert(1)</script>")))
@@ -77,6 +79,7 @@ class ReviewTest {
         val blocks = messages(report, Severity.BLOCK)
         assertTrue(blocks.any { "only the owner may change governance" in it }, "$blocks")
         assertTrue(blocks.any { "markup" in it }, "$blocks")
+        assertTrue(blocks.any { "audit log" in it }, "$blocks")
         assertTrue(messages(report, Severity.WARN).any { "workflows" in it })
         assertTrue(review(root, "HEAD", null, "stranger").findings.any { it.severity == Severity.BLOCK && "workflows" in it.message })
     }
