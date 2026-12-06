@@ -1,10 +1,10 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
   "file": "nitrate-metadata.sqlite.gz",
-  "size": 6496,
-  "sha256": "e886b9bef086ab48942f5ba026eccf724bb4ac6dd164f1d31536584a561df70a",
-  "database_size": 147456,
-  "database_sha256": "7400e925c2b6437e89cb4767e4b0bf4699f26fbbed896e5869b0b45ed675ce32",
+  "size": 6860,
+  "sha256": "06bae72a629324d5f66805c366ddec24ca8ec72ac411182f10c6ebade406e6e3",
+  "database_size": 159744,
+  "database_sha256": "a52140cf5830edc3306f710702a3d28b847ced40edf331f2cae41cf13bd77dea",
   "counts": {
     "series": 1,
     "episodes": 4,
@@ -13,5 +13,14 @@
   },
   "license": "CC-BY-SA-4.0",
   "credit": "Nitrate Metadata DB contributors, CC BY-SA 4.0, https://github.com/trumblejoe/nitrate-metadata-db",
-  "tdm_reservation": "Text and data mining rights, including training of AI models, are reserved under Article 4(3) of Directive (EU) 2019/790. This data may be mined or used for training only under the terms of CC BY-SA 4.0."
+  "tdm_reservation": "Text and data mining rights, including training of AI models, are reserved under Article 4(3) of Directive (EU) 2019/790. This data may be mined or used for training only under the terms of CC BY-SA 4.0.",
+  "sources": [
+    {
+      "id": "wikipedia",
+      "name": "Wikipedia",
+      "license": "CC-BY-SA-4.0",
+      "url": "https://www.wikipedia.org",
+      "attribution": "Includes text from Wikipedia articles, by their contributors, under CC BY-SA 4.0; each entry names its articles."
+    }
+  ]
 }

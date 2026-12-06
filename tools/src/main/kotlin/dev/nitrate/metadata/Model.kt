@@ -38,6 +38,8 @@ data class Series(
     val episodes: List<Episode> = emptyList(),
     /** Keyed by a short name chosen for the series ([ORDERING_KEY]); one of type `aired` is required once there are episodes. */
     val orderings: SortedMap<Ordering> = emptyMap(),
+    val sources: List<EntrySource> = emptyList(),
+    val provenance: SortedMap<Provenance> = emptyMap(),
 )
 
 @Serializable
@@ -57,6 +59,8 @@ data class Episode(
     val tags: List<TagRef> = emptyList(),
     val externalIds: SortedMap<String> = emptyMap(),
     val credits: List<Credit> = emptyList(),
+    val sources: List<EntrySource> = emptyList(),
+    val provenance: SortedMap<Provenance> = emptyMap(),
 )
 
 /**
@@ -148,6 +152,8 @@ data class Movie(
     val contentRatings: SortedMap<String> = emptyMap(),
     val externalIds: SortedMap<String> = emptyMap(),
     val credits: List<Credit> = emptyList(),
+    val sources: List<EntrySource> = emptyList(),
+    val provenance: SortedMap<Provenance> = emptyMap(),
 )
 
 @Serializable
@@ -176,6 +182,8 @@ data class Person(
     val birthPlace: String? = null,
     val biography: Localized = emptyMap(),
     val externalIds: SortedMap<String> = emptyMap(),
+    val sources: List<EntrySource> = emptyList(),
+    val provenance: SortedMap<Provenance> = emptyMap(),
 )
 
 @Serializable
@@ -210,6 +218,47 @@ enum class Role {
 data class Genre(
     val id: String,
     val name: Localized,
+)
+
+/**
+ * A source data may come from, listed in `data/sources.json`: only openly licensed ones whose
+ * license lets their data into a CC BY-SA database.
+ */
+@Serializable
+data class Source(
+    /** How entries name it, e.g. `wikidata`. With [languageEditions], entries add the edition: `wikipedia:en`. */
+    val id: String,
+    val name: String,
+    /** SPDX id of the license, e.g. `CC0-1.0` or `CC-BY-SA-4.0`. */
+    val license: String,
+    val url: String,
+    /** Where the terms were read, and when they were last checked. */
+    val termsUrl: String,
+    val termsChecked: String,
+    /** The credit to give when its data is used. */
+    val attribution: String,
+    /** Whether it has editions per language (Wikipedia), named after a colon. */
+    val languageEditions: Boolean = false,
+)
+
+/** An entry's record in a source: which source, its id there (an item, an article title), and when it was read. */
+@Serializable
+data class EntrySource(
+    val source: String,
+    val id: String,
+    val retrieved: String,
+)
+
+/**
+ * Where one value came from, keyed by the field (`first_aired`, `genres`) or, for text and maps,
+ * the field and key (`overview.en`, `external_ids.imdb`). A value without one was added by a contributor.
+ */
+@Serializable
+data class Provenance(
+    /** A source the entry lists in its `sources`. */
+    val source: String,
+    /** Written, condensed or translated by an AI from [source]; only for overviews, taglines and biographies. */
+    val aiGenerated: Boolean = false,
 )
 
 /** A tag from `data/tags.json`: what a show or movie is about, its mood, setting or content notes. */

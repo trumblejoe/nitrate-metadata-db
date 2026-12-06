@@ -1,0 +1,50 @@
+# Importing from Wikidata and Wikipedia
+
+`nmdb import` fills the database from two openly licensed sources:
+
+| Source | License | What it gives |
+| --- | --- | --- |
+| [Wikidata](https://www.wikidata.org) | CC0 | Titles in many languages, original language, dates, countries, networks and studios, genres, runtimes, ids in other databases, cast and crew, episode lists with seasons |
+| [Wikipedia](https://www.wikipedia.org) | CC BY-SA 4.0 | Summaries: the first paragraph of each article, as overviews (and English biographies for people) |
+
+```bash
+./gradlew :tools:run --args="import series Q29647346"          # one or more Wikidata items
+./gradlew :tools:run --args="import movie Q61448040 Q155653"
+./gradlew :tools:run --args="import list imports/starter.txt"  # lines like "series Q1079"
+```
+
+It writes the entries and everyone they credit into `data/`, lists notes for a person to look at, and validates the result. Open a pull request with the changes as usual.
+
+## What it promises
+
+- **Every value says where it came from** (`provenance`), and every entry lists its records in the sources (`sources`), so the credit is always right. See [Sources and provenance](data-format.md#sources-and-provenance).
+- **People's work is never overwritten.** Importing again updates only values that came from the same source. A value a contributor added or corrected (one without provenance) stays, and the import notes where the source now differs.
+- **A source can be taken out again**: `./gradlew :tools:run --args="remove-source wikipedia"` (or `wikipedia:en`, or `wikidata`) removes every value from it and keeps what contributors added.
+- **Nothing is guessed.**
+  - Dates are used only when Wikidata knows the day (people's dates may be a month or a year).
+  - A season is numbered only when every episode in it has a number, 1, 2, 3… with no gaps or repeats. A season with gaps is left out rather than numbered wrong.
+  - Where Wikidata groups episodes more than one way (Money Heist has both "parts" and "seasons"), each grouping is checked on its own, and only complete ones are used.
+  - Placeholder titles ("Episode 3", "1. epizód") are dropped, as are labels that only repeat the original title in another language.
+  - Genres are matched to `data/genres.json` by name; ones with no match are noted.
+- **Only the aired order is imported.** Other cuts (DVD, streaming versions, fan cuts) are added by people.
+
+## Notes to look at
+
+The import prints notes such as:
+
+- a season left out because it's incomplete on Wikidata, or has no season number;
+- episodes that couldn't be numbered;
+- a genre with no match;
+- a value kept because a contributor changed it.
+
+These are the places a person should check, add or correct.
+
+## Being polite to Wikimedia
+
+The importer makes one request at a time, pauses between them, and waits as long as Wikimedia asks when it is told to slow down. Wikimedia limits clients that don't identify themselves more strictly, so a large import can take a while. Their [User-Agent policy](https://meta.wikimedia.org/wiki/User-Agent_policy) asks for a way to contact whoever runs it: set `NMDB_USER_AGENT`, for example `NMDB_USER_AGENT="nmdb-import/0.1 (you@example.org)"`.
+
+## Not imported (yet)
+
+- **TVmaze** (CC BY-SA 4.0), which would fill episode lists Wikidata lacks, such as reality and panel shows. Not added yet; see `docs/design.md`.
+- Episode summaries from Wikipedia's episode lists (only episodes with their own article get one now).
+- Artwork, content ratings and tags.

@@ -18,6 +18,13 @@ private const val USAGE = """Nitrate Metadata DB tools
   nmdb build [repo] [out]    validate, then build the SQLite database, its .gz and manifest
                              into out (default build/release)
   nmdb new-id tv|mv|pp|ep    print a new id, and where its file goes
+  nmdb import series|movie <Wikidata item>...
+                             import or update entries from Wikidata and Wikipedia, with the
+                             people they credit (run from the repository)
+  nmdb import list <file>    the same for a file of lines like "series Q29647346"
+  nmdb remove-source <source> [repo]
+                             take out everything that came from a source (wikidata,
+                             wikipedia, wikipedia:en, ...), keeping what contributors added
 
 From the repository: ./gradlew :tools:run --args="validate"
 """
@@ -29,6 +36,8 @@ fun main(args: Array<String>) {
         "format" -> exitProcess(runFormat(root))
         "build" -> exitProcess(runBuild(root, args.getOrNull(2)?.let { Path(it) } ?: root.resolve("build/release")))
         "new-id" -> exitProcess(runNewId(args.getOrNull(1)))
+        "import" -> exitProcess(runImport(args.drop(1)))
+        "remove-source" -> exitProcess(runRemoveSource(args.getOrNull(1), Path(args.getOrNull(2) ?: ".")))
         else -> {
             print(USAGE)
             exitProcess(if (args.isEmpty()) 0 else 2)
@@ -86,6 +95,7 @@ private fun runFormat(root: Path): Int {
         val serializer: KSerializer<*> = when {
             relative == "genres.json" -> ListSerializer(Genre.serializer())
             relative == "tags.json" -> ListSerializer(Tag.serializer())
+            relative == "sources.json" -> ListSerializer(Source.serializer())
             relative.startsWith("series/") -> Series.serializer()
             relative.startsWith("movies/") -> Movie.serializer()
             relative.startsWith("people/") -> Person.serializer()
@@ -109,8 +119,58 @@ private fun runFormat(root: Path): Int {
     return if (failed > 0) 1 else 0
 }
 
-private fun <T> reformat(serializer: KSerializer<T>, text: String) =
+internal fun <T> reformat(serializer: KSerializer<T>, text: String) =
     canonical(serializer, DataJson.decodeFromString(serializer, text))
+
+private fun runImport(args: List<String>): Int {
+    val root = Path(".")
+    val requests: List<Pair<String, String>> = when (args.firstOrNull()) {
+        "series", "movie" -> args.drop(1).map { args[0] to it }
+        "list" -> {
+            val file = args.getOrNull(1)?.let { Path(it) }
+            if (file == null || !file.exists()) {
+                println("import list needs a file of lines like \"series Q29647346\" or \"movie Q11621\"")
+                return 2
+            }
+            file.readText().lines().map { it.substringBefore('#').trim() }.filter { it.isNotEmpty() }.map { line ->
+                val parts = line.split(Regex("\\s+"))
+                parts[0] to parts.getOrElse(1) { "" }
+            }
+        }
+        else -> emptyList()
+    }
+    val bad = requests.filter { (kind, item) -> kind !in setOf("series", "movie") || !Regex("^Q[1-9][0-9]*$").matches(item) }
+    if (requests.isEmpty() || bad.isNotEmpty()) {
+        bad.forEach { println("not a request: ${it.first} ${it.second}") }
+        println("import needs: series|movie followed by Wikidata items (Q29647346), or list <file>")
+        return 2
+    }
+    val importer = Importer(root)
+    requests.forEach { (kind, item) -> if (kind == "series") importer.series(item) else importer.movie(item) }
+    importer.people()
+    val report = importer.report()
+    println()
+    println("${report.written.size} file(s) written.")
+    if (report.notes.isNotEmpty()) {
+        println("${report.notes.size} note(s) for a person to look at:")
+        report.notes.forEach { println("  - $it") }
+    }
+    println("Checking the result:")
+    return runValidate(root)
+}
+
+private fun runRemoveSource(source: String?, root: Path): Int {
+    if (source.isNullOrBlank()) {
+        println("remove-source needs a source, such as wikidata, wikipedia or wikipedia:en")
+        return 2
+    }
+    val report = removeSource(root, source)
+    report.deletedFiles.forEach { println("deleted $it") }
+    report.changedFiles.forEach { println("changed $it") }
+    println("Removed ${report.removedValues} value(s) from $source: ${report.changedFiles.size} file(s) changed, ${report.deletedFiles.size} deleted.")
+    println("Checking what's left:")
+    return runValidate(root)
+}
 
 private fun runNewId(prefix: String?): Int {
     val kind = prefix?.let { Kind.ofPrefix(it) }

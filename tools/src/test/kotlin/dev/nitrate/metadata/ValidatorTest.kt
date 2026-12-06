@@ -180,8 +180,8 @@ class ValidatorTest {
         fun tagged(vararg refs: TagRef) = repo(series = listOf(EXAMPLE_SERIES.copy(tags = refs.toList())))
         assertProblem(tagged(TagRef("heist")), "heist: unknown tag")
         assertProblem(tagged(TagRef("island"), TagRef("island")), "island listed twice")
-        assertProblem(tagged(TagRef("island", source = "tvdb")), "source tvdb is not one we may use")
-        assertProblem(tagged(TagRef("island", source = "wikipedia")), "source wikipedia is not one we may use")
+        assertProblem(tagged(TagRef("island", source = "tvdb")), "tvdb is not one we may use")
+        assertProblem(tagged(TagRef("island", source = "wikipedia")), "wikipedia needs its language edition")
         assertProblem(tagged(TagRef("island", aiGenerated = true)), "needs the source it was based on")
         assertEquals(emptyList(), problems(tagged(TagRef("island", source = "wikidata"), TagRef("storms", source = "wikipedia:pt-br", aiGenerated = true))))
     }

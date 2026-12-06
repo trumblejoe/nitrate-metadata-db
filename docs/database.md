@@ -6,7 +6,7 @@
 | --- | --- |
 | `nitrate-metadata.sqlite` | The database. |
 | `nitrate-metadata.sqlite.gz` | The same, compressed: this is what releases publish. |
-| `nitrate-metadata.json` | The manifest: schema version, sizes and SHA-256 of both files, counts, the commit it was built from, license, credit and the text and data mining reservation. |
+| `nitrate-metadata.json` | The manifest: schema version, sizes and SHA-256 of both files, counts, the commit it was built from, license, credit, the text and data mining reservation, and the sources the data includes, each with its license and the credit it needs. |
 
 The build is **deterministic**: the same data and tools give byte-identical files. The release workflow (`.github/workflows/release.yml`) relies on that: on each push to `main` it builds, compares the database hash with the latest release's manifest, and publishes a new release only when the data changed. Releases are tagged `data-YYYY.MM.DD-<commit>`.
 
@@ -18,7 +18,7 @@ The build is **deterministic**: the same data and tools give byte-identical file
 
 Release downloads need the repository to be public.
 
-## Schema (version 3)
+## Schema (version 4)
 
 Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. Ids are the ones from the data files; an id's prefix (`tv-`, `ep-`, `mv-`, `pp-`) says what it names. Dates are ISO text (`2019-03-08`; people's dates can be `1956` or `1956-03`).
 
@@ -36,6 +36,9 @@ Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. I
 | `aliases` | `entity_id`, `position`, `lang`, `title` |
 | `entity_values` | Ordered lists: `entity_id`, `kind` (`country`, `genre`, `network`, `studio`), `position`, `value` |
 | `entity_tags` | `entity_id` (series, episode or movie), `position`, `tag`, `source` (null: added by a contributor), `ai_generated` (1 or 0); indexed by `tag` |
+| `sources` | The sources data may come from: `id`, `name`, `license`, `url`, `attribution` |
+| `entity_sources` | Each entry's records in sources: `entity_id`, `source` (`wikidata`, `wikipedia:en`), `source_id` (item or article title), `retrieved` |
+| `provenance` | Where each value came from: `entity_id`, `field` (`first_aired`, `overview.en`), `source`, `ai_generated`. Values without a row were added by contributors. |
 | `content_ratings` | `entity_id`, `country`, `rating` |
 | `external_ids` | `entity_id`, `source`, `value` (indexed by `source, value`) |
 | `credits` | `entity_id` (series, episode or movie), `position` (billing order), `person_id`, `role`, `character` |

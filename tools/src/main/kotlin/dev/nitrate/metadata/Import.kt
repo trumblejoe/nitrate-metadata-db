@@ -1,0 +1,564 @@
+package dev.nitrate.metadata
+
+import java.nio.file.Path
+import java.time.LocalDate
+import java.time.ZoneOffset
+import kotlin.io.path.createDirectories
+import kotlin.io.path.exists
+import kotlin.io.path.readText
+import kotlin.io.path.writeText
+import kotlinx.serialization.KSerializer
+import kotlinx.serialization.json.JsonElement
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.jsonObject
+
+// Importing series, movies and people from Wikidata (CC0) and Wikipedia (CC BY-SA 4.0).
+//
+// Every value carries its provenance, and every entry its records in the sources, so the credit is
+// always right and a source's data can be taken out again (remove-source). Importing again updates
+// only values that came from the same source: what contributors added or corrected is never
+// overwritten. Nothing is guessed: dates must be known to the day (or month or year, for people),
+// and a season is numbered only when every episode in it has a known number.
+
+/** Wikidata label codes we import, and the language tags they become. */
+internal val LABEL_LANGUAGES = linkedMapOf(
+    "en" to "en", "es" to "es", "fr" to "fr", "de" to "de", "it" to "it", "pt" to "pt", "pt-br" to "pt-BR",
+    "nl" to "nl", "sv" to "sv", "da" to "da", "nb" to "nb", "fi" to "fi", "pl" to "pl", "cs" to "cs", "hu" to "hu",
+    "el" to "el", "ru" to "ru", "uk" to "uk", "tr" to "tr", "ar" to "ar", "he" to "he", "hi" to "hi", "th" to "th",
+    "vi" to "vi", "id" to "id", "ja" to "ja", "ko" to "ko", "zh" to "zh", "zh-hans" to "zh-Hans", "zh-hant" to "zh-Hant",
+)
+
+/** Wikipedia editions we take summaries from, and the language tag of their text. */
+internal val WIKIPEDIA_EDITIONS = linkedMapOf(
+    "en" to "en", "es" to "es", "fr" to "fr", "de" to "de", "it" to "it", "pt" to "pt", "nl" to "nl", "sv" to "sv",
+    "da" to "da", "no" to "nb", "fi" to "fi", "pl" to "pl", "cs" to "cs", "hu" to "hu", "el" to "el", "ru" to "ru",
+    "uk" to "uk", "tr" to "tr", "ar" to "ar", "he" to "he", "hi" to "hi", "th" to "th", "vi" to "vi", "id" to "id",
+    "ja" to "ja", "ko" to "ko", "zh" to "zh",
+)
+
+private const val WIKIDATA = "wikidata"
+private const val MINUTE = "http://www.wikidata.org/entity/Q7727"
+private const val MAX_CAST = 20
+private const val MAX_CREW_PER_ROLE = 10
+private const val MAX_GUESTS = 10
+
+/** Words that, with a number, make a placeholder rather than a title ("Episode 3", "1. epizód", "第3話"). */
+private val PLACEHOLDER_WORDS = setOf(
+    "episode", "épisode", "episodio", "episódio", "episodi", "folge", "aflevering", "afsnit", "avsnitt", "jakso", "odcinek",
+    "epizód", "epizoda", "rész", "bölüm", "серия", "эпизод", "епізод", "серія", "επεισόδιο", "פרק", "حلقة", "エピソード",
+    "第話", "第集", "第话", "화", "회", "제화", "제회", "tập", "ตอนที่", "ep",
+)
+
+/** Whether a label is a placeholder: a number and one of [PLACEHOLDER_WORDS], nothing else. */
+internal fun isPlaceholderTitle(label: String): Boolean =
+    label.any { it.isDigit() } && label.lowercase().replace(Regex("[0-9\\s.:#º°,()\\-]"), "") in PLACEHOLDER_WORDS
+private val LANGUAGE_TAG = Regex("^[a-z]{2,3}(-[A-Z][a-z]{3})?(-([A-Z]{2}|[0-9]{3}))?$")
+
+/** Wikidata genre labels (in English) to our genres. */
+private val GENRE_WORDS = listOf(
+    "action" to "action", "adventure" to "adventure", "animated" to "animation", "animation" to "animation", "anime" to "anime",
+    "biographical" to "biography", "biopic" to "biography", "children's" to "children", "children" to "children",
+    "comedy" to "comedy", "sitcom" to "comedy", "crime" to "crime", "heist" to "crime", "gangster" to "crime",
+    "police procedural" to "crime", "detective" to "crime", "documentary" to "documentary", "docuseries" to "documentary",
+    "drama" to "drama", "family" to "family", "fantasy" to "fantasy", "cooking" to "food", "food" to "food",
+    "game show" to "game_show", "quiz show" to "game_show", "historical" to "history", "history" to "history",
+    "period drama" to "history", "horror" to "horror", "martial arts" to "martial_arts", "musical" to "musical",
+    "music" to "music", "mystery" to "mystery", "news" to "news", "reality" to "reality", "romance" to "romance",
+    "romantic" to "romance", "science fiction" to "science_fiction", "sci-fi" to "science_fiction", "cyberpunk" to "science_fiction",
+    "space opera" to "science_fiction", "soap opera" to "soap", "sport" to "sport", "sports" to "sport", "talk show" to "talk_show",
+    "thriller" to "thriller", "suspense" to "thriller", "travel" to "travel", "war" to "war", "western" to "western",
+)
+
+class ImportReport(val written: List<String>, val notes: List<String>)
+
+/** Imports from Wikidata and Wikipedia into `data/` under [root]. */
+class Importer(private val root: Path, http: Http = Http()) {
+    private val wikidata = Wikidata(http, LABEL_LANGUAGES.keys)
+    private val wikipedia = Wikipedia(http)
+    private val today = LocalDate.now(ZoneOffset.UTC).toString()
+    private val data = root.resolve("data")
+    private val existing = validate(root).database
+    private val genreIds = existing.genres.mapTo(hashSetOf()) { it.id }
+
+    /** People by Wikidata item: those already in data/, and those this run creates. */
+    private val peopleByItem = existing.people.values.mapNotNull { p -> p.externalIds[WIKIDATA]?.let { it to p.id } }.toMap().toMutableMap()
+    private val peopleToImport = linkedSetOf<String>()
+
+    private val written = mutableListOf<String>()
+    private val notes = mutableListOf<String>()
+
+    fun series(item: String) {
+        val e = wikidata.entity(item) ?: return note("$item: not found on Wikidata")
+        val old = existing.series.values.firstOrNull { it.externalIds[WIKIDATA] == item }
+        val p = Recorder(today).also { it.record(WIKIDATA, item) }
+        val name = e.label() ?: item
+        println("Series $item, $name")
+
+        val episodeIds = wikidata.query("SELECT ?item WHERE { ?item wdt:P179 wd:$item; wdt:P31/wdt:P279* wd:Q1983062 }")
+        val episodes = wikidata.entities(episodeIds)
+        prefetchReferences(listOf(e) + episodes.values, listOf("P136", "P449", "P495", "P364", "P161", "P57", "P58", "P170", "P86", "P162", "P4908"))
+        prefetchSummaries(listOf(e) + episodes.values)
+
+        val language = originalLanguage(e) ?: return note("$item ($name): no original language on Wikidata, skipped")
+        val title = titles(e, language, p, "title") ?: return note("$item ($name): no title in its original language ($language), skipped")
+        val overview = overviews(e, p)
+        val seasonLists = seasons(item, name, episodes.values)
+        val unplaced = episodes.size - seasonLists.values.sumOf { it.size }
+        if (unplaced > 0) note("$item ($name): $unplaced of ${episodes.size} episodes on Wikidata couldn't be numbered and were left out")
+        val oldEpisodeByItem = old?.episodes.orEmpty().mapNotNull { ep -> ep.externalIds[WIKIDATA]?.let { it to ep.id } }.toMap()
+
+        val epId = { epItem: String -> oldEpisodeByItem[epItem] ?: newId(Kind.EPISODE) }
+        val ids = seasonLists.values.flatten().associateWith(epId)
+        val freshEpisodes = seasonLists.values.flatten().map { episode(episodes.getValue(it), ids.getValue(it), language) }
+        val orderings = if (seasonLists.isEmpty()) emptyMap() else {
+            p.wd("orderings.aired")
+            mapOf("aired" to Ordering(type = OrderingType.AIRED, seasons = seasonLists.map { (n, list) -> Season(n, episodes = list.map { ids.getValue(it) }) }))
+        }
+
+        val firstAired = (e.times("P580") + e.times("P577")).mapNotNull { it.day() }.minOrNull()?.also { p.wd("first_aired") }
+        val lastAired = e.times("P582").mapNotNull { it.day() }.maxOrNull()?.also { p.wd("last_aired") }
+        val status = when {
+            lastAired != null -> SeriesStatus.ENDED
+            firstAired != null && firstAired > today -> SeriesStatus.UPCOMING
+            else -> null
+        }?.also { p.wd("status") }
+
+        val fresh = Series(
+            id = old?.id ?: newId(Kind.SERIES),
+            title = title,
+            originalLanguage = language.also { p.wd("original_language") },
+            aliases = aliases(e, title).also { if (it.isNotEmpty()) p.wd("aliases") },
+            overview = overview,
+            status = status,
+            firstAired = firstAired,
+            lastAired = lastAired?.takeIf { firstAired == null || it >= firstAired },
+            countries = countries(e).also { if (it.isNotEmpty()) p.wd("countries") },
+            networks = e.items("P449").mapNotNull { wikidata.entity(it)?.label() }.distinct().also { if (it.isNotEmpty()) p.wd("networks") },
+            genres = genres(e, item).also { if (it.isNotEmpty()) p.wd("genres") },
+            runtimeMinutes = runtime(e)?.also { p.wd("runtime_minutes") },
+            externalIds = externalIds(e, mapOf("tvdb" to "P4835", "tmdb" to "P4983", "imdb" to "P345", "anidb" to "P5646", "tvmaze" to "P8600"), p),
+            credits = credits(e, p, cast = true, guests = false, "P170" to Role.CREATOR, "P57" to Role.DIRECTOR, "P58" to Role.WRITER, "P86" to Role.COMPOSER, "P162" to Role.PRODUCER),
+            episodes = freshEpisodes,
+            orderings = orderings,
+        ).let { it.copy(sources = p.records, provenance = p.provenance) }
+        if (fresh.lastAired == null && lastAired != null) note("$item ($name): end date before start date on Wikidata, left out")
+
+        val merged = merge(old?.let { encode(Series.serializer(), it) }, encode(Series.serializer(), fresh), isSeries = true, what = "$item ($name)")
+        save(pathFor(fresh.id), Series.serializer(), merged)
+    }
+
+    fun movie(item: String) {
+        val e = wikidata.entity(item) ?: return note("$item: not found on Wikidata")
+        val old = existing.movies.values.firstOrNull { it.externalIds[WIKIDATA] == item }
+        val p = Recorder(today).also { it.record(WIKIDATA, item) }
+        val name = e.label() ?: item
+        println("Movie $item, $name")
+        prefetchReferences(listOf(e), listOf("P136", "P272", "P495", "P364", "P161", "P57", "P58", "P86", "P162"))
+        prefetchSummaries(listOf(e))
+        val releaseCountries = e.statements("P577").mapNotNull { (it.qualifier("P291") as? WdValue.Item)?.id }
+        wikidata.entities(releaseCountries)
+
+        val language = originalLanguage(e) ?: return note("$item ($name): no original language on Wikidata, skipped")
+        val title = titles(e, language, p, "title") ?: return note("$item ($name): no title in its original language ($language), skipped")
+        val countries = countries(e)
+
+        // The earliest release is the premiere; dates for a named country are its theatrical release.
+        val dated = e.statements("P577").mapNotNull { st ->
+            val day = (st.value as? WdValue.Time)?.day() ?: return@mapNotNull null
+            val country = (st.qualifier("P291") as? WdValue.Item)?.let { wikidata.entity(it.id)?.strings("P297")?.firstOrNull() }
+            day to country
+        }.sortedBy { it.first }
+        val releases = buildList {
+            dated.firstOrNull()?.let { (day, country) -> (country ?: countries.firstOrNull())?.let { add(ReleaseDate(it, day, ReleaseType.PREMIERE)) } }
+            dated.drop(1).forEach { (day, country) -> if (country != null) add(ReleaseDate(country, day, ReleaseType.THEATRICAL)) }
+        }.distinct()
+
+        val fresh = Movie(
+            id = old?.id ?: newId(Kind.MOVIE),
+            title = title,
+            originalLanguage = language.also { p.wd("original_language") },
+            aliases = aliases(e, title).also { if (it.isNotEmpty()) p.wd("aliases") },
+            overview = overviews(e, p),
+            releaseDates = releases.also { if (it.isNotEmpty()) p.wd("release_dates") },
+            runtimeMinutes = runtime(e)?.also { p.wd("runtime_minutes") },
+            countries = countries.also { if (it.isNotEmpty()) p.wd("countries") },
+            studios = e.items("P272").mapNotNull { wikidata.entity(it)?.label() }.distinct().also { if (it.isNotEmpty()) p.wd("studios") },
+            genres = genres(e, item).also { if (it.isNotEmpty()) p.wd("genres") },
+            externalIds = externalIds(e, mapOf("tmdb" to "P4947", "imdb" to "P345"), p),
+            credits = credits(e, p, cast = true, guests = false, "P57" to Role.DIRECTOR, "P58" to Role.WRITER, "P86" to Role.COMPOSER, "P162" to Role.PRODUCER),
+        ).let { it.copy(sources = p.records, provenance = p.provenance) }
+
+        val merged = merge(old?.let { encode(Movie.serializer(), it) }, encode(Movie.serializer(), fresh), isSeries = false, what = "$item ($name)")
+        save(pathFor(fresh.id), Movie.serializer(), merged)
+    }
+
+    /** Imports (or updates) everyone the imported series and movies credit; call after them. */
+    fun people() {
+        val items = peopleToImport.toList()
+        if (items.isEmpty()) return
+        println("People: ${items.size}")
+        val entities = wikidata.entities(items)
+        wikidata.entities(entities.values.flatMap { it.items("P19") })
+        prefetchSummaries(entities.values, listOf("en"))
+        items.forEach { item ->
+            val e = entities[item] ?: return@forEach note("person $item: not found on Wikidata")
+            val id = peopleByItem.getValue(item)
+            val old = existing.people[id]
+            val p = Recorder(today).also { it.record(WIKIDATA, item) }
+            val names = labels(e).ifEmpty { e.labels["mul"]?.let { mapOf("en" to it) }.orEmpty() }
+            names.keys.forEach { p.wd("name.$it") }
+            if (names.isEmpty()) return@forEach note("person $item: no name on Wikidata")
+            val birth = e.times("P569").firstNotNullOfOrNull { it.partial() }?.also { p.wd("birth_date") }
+            val death = e.times("P570").firstNotNullOfOrNull { it.partial() }?.also { p.wd("death_date") }
+            // Biographies only in English, to keep the number of requests down; other languages can follow.
+            val biography = e.sitelinks["enwiki"]?.let { title -> wikipedia.summary("en", title)?.let { p.record("wikipedia:en", title); p.wp("en", "biography.en"); mapOf("en" to it) } }.orEmpty()
+            val fresh = Person(
+                id = id,
+                name = names,
+                birthDate = birth,
+                deathDate = death?.takeIf { birth == null || it >= birth },
+                birthPlace = e.items("P19").firstNotNullOfOrNull { wikidata.entity(it)?.label() }?.also { p.wd("birth_place") },
+                biography = biography,
+                externalIds = externalIds(e, mapOf("imdb" to "P345", "tmdb" to "P4985"), p),
+            ).let { it.copy(sources = p.records, provenance = p.provenance) }
+            val merged = merge(old?.let { encode(Person.serializer(), it) }, encode(Person.serializer(), fresh), isSeries = false, what = "person $item")
+            save(pathFor(id), Person.serializer(), merged)
+        }
+    }
+
+    fun report() = ImportReport(written, notes)
+
+    private fun episode(e: WdEntity, id: String, language: String): Episode {
+        val p = Recorder(today).also { it.record(WIKIDATA, e.id) }
+        val title = buildMap {
+            labels(e).filterValues { !isPlaceholderTitle(it) }.forEach { (lang, text) -> put(lang, text) }
+            e.values("P1476").filterIsInstance<WdValue.Text>().firstOrNull { tag(it.language) == language }?.let { put(language, it.text) }
+        }.let { titles ->
+            // Labels in other languages that only repeat the original title add nothing: Jellyfin falls back to it.
+            val original = titles[language]
+            titles.filter { (lang, text) -> lang == language || original == null || text != original }
+        }
+        title.keys.forEach { p.wd("title.$it") }
+        return Episode(
+            id = id,
+            title = title,
+            overview = overviews(e, p),
+            aired = e.times("P577").mapNotNull { it.day() }.minOrNull()?.also { p.wd("aired") },
+            runtimeMinutes = runtime(e)?.also { p.wd("runtime_minutes") },
+            externalIds = externalIds(e, mapOf("imdb" to "P345"), p),
+            credits = credits(e, p, cast = false, guests = true, "P57" to Role.DIRECTOR, "P58" to Role.WRITER),
+        ).let { it.copy(sources = p.records, provenance = p.provenance) }
+    }
+
+    /**
+     * The episodes of each season, in order. Episodes name their season (or a part of one) with a
+     * number in it; a season's own number is its ordinal in the series. Wikidata sometimes has
+     * several groupings at once (Money Heist has parts and seasons), so each grouping is checked on
+     * its own: only one whose episodes are numbered 1, 2, 3... with no gaps or repeats is used, the
+     * largest first, and never two with the same number or sharing an episode.
+     */
+    private fun seasons(series: String, name: String, episodes: Collection<WdEntity>): Map<Int, List<String>> {
+        val byContainer = hashMapOf<String, MutableList<Pair<Int, String>>>()
+        episodes.forEach { ep ->
+            ep.statements("P4908").forEach { st ->
+                val container = (st.value as? WdValue.Item)?.id ?: return@forEach
+                val number = (st.qualifier("P1545") as? WdValue.Str)?.value?.toIntOrNull() ?: return@forEach
+                byContainer.getOrPut(container) { mutableListOf() } += number to ep.id
+            }
+        }
+        val complete = byContainer.mapNotNull<String, MutableList<Pair<Int, String>>, Triple<Int, String, List<String>>> { (container, list) ->
+            val c = wikidata.entity(container)
+            val label = c?.label() ?: container
+            val number = c?.statements("P179")?.firstOrNull { (it.value as? WdValue.Item)?.id == series }
+                ?.qualifier("P1545")?.let { (it as? WdValue.Str)?.value?.toIntOrNull() }
+            val numbers = list.map { it.first }.sorted()
+            when {
+                number == null -> { note("$series ($name): \"$label\" ($container) has no season number on Wikidata, its ${list.size} episode(s) left out"); null }
+                numbers != (1..numbers.size).toList() -> { note("$series ($name): \"$label\" ($container) is incomplete or numbered twice on Wikidata (episodes ${numbers.joinToString()}), left out"); null }
+                else -> Triple(number, container, list.sortedBy { it.first }.map { it.second })
+            }
+        }
+        val seasons = sortedMapOf<Int, List<String>>()
+        val used = hashSetOf<String>()
+        complete.sortedByDescending { it.third.size }.forEach { (number, container, list) ->
+            if (number in seasons || list.any { it in used }) {
+                note("$series ($name): \"${wikidata.entity(container)?.label() ?: container}\" overlaps a larger grouping of the same episodes, not used")
+            } else {
+                seasons[number] = list
+                used += list
+            }
+        }
+        return seasons
+    }
+
+    /** Fetches the Wikipedia summaries [entities] link to, in batches. */
+    private fun prefetchSummaries(entities: Collection<WdEntity>, editions: Collection<String> = WIKIPEDIA_EDITIONS.keys) {
+        editions.forEach { edition -> wikipedia.prefetch(edition, entities.mapNotNull { it.sitelinks["${edition}wiki"] }) }
+    }
+
+    // --- Values ---
+
+    private fun labels(e: WdEntity): Map<String, String> =
+        LABEL_LANGUAGES.mapNotNull { (code, tag) -> e.labels[code]?.trim()?.takeIf { it.isNotEmpty() }?.let { tag to it } }.toMap()
+
+    /** Titles per language, sure to include [language]: from labels, the "title" statement, or the multilingual label. */
+    private fun titles(e: WdEntity, language: String, p: Recorder, field: String): Map<String, String>? {
+        val titles = labels(e).toMutableMap()
+        if (language !in titles) {
+            e.values("P1476").filterIsInstance<WdValue.Text>().firstOrNull { tag(it.language) == language }?.let { titles[language] = it.text }
+        }
+        if (language !in titles) e.labels["mul"]?.let { titles[language] = it }
+        if (language !in titles) return null
+        titles.keys.forEach { p.wd("$field.$it") }
+        return titles
+    }
+
+    private fun aliases(e: WdEntity, titles: Map<String, String>): List<Alias> =
+        LABEL_LANGUAGES.flatMap { (code, tag) -> e.aliases[code].orEmpty().take(3).map { Alias(tag, it.trim()) } }
+            .filter { it.title.isNotEmpty() && titles[it.lang] != it.title }.distinct()
+
+    /** Wikipedia's article leads, as overviews. */
+    private fun overviews(e: WdEntity, p: Recorder): Map<String, String> = buildMap {
+        WIKIPEDIA_EDITIONS.forEach { (edition, tag) ->
+            val title = e.sitelinks["${edition}wiki"] ?: return@forEach
+            if (tag in this) return@forEach
+            wikipedia.summary(edition, title)?.let {
+                put(tag, it)
+                p.record("wikipedia:$edition", title)
+                p.wp(edition, "overview.$tag")
+            }
+        }
+    }
+
+    private fun originalLanguage(e: WdEntity): String? =
+        e.items("P364").firstNotNullOfOrNull { languageTag(it) }
+            ?: e.values("P1476").filterIsInstance<WdValue.Text>().firstNotNullOfOrNull { tag(it.language) }
+
+    private fun languageTag(item: String): String? {
+        val language = wikidata.entity(item) ?: return null
+        return (language.strings("P218") + language.strings("P305")).firstNotNullOfOrNull { tag(it) }
+    }
+
+    /** A Wikidata language code as our language tag, if it is one. */
+    private fun tag(code: String): String? {
+        LABEL_LANGUAGES[code]?.let { return it }
+        val parts = code.split('-')
+        val tag = buildList {
+            add(parts[0].lowercase())
+            parts.drop(1).forEach { add(if (it.length == 4) it.lowercase().replaceFirstChar(Char::uppercase) else it.uppercase()) }
+        }.joinToString("-")
+        return tag.takeIf { LANGUAGE_TAG.matches(it) }
+    }
+
+    private fun countries(e: WdEntity): List<String> =
+        e.items("P495").mapNotNull { wikidata.entity(it)?.strings("P297")?.firstOrNull() }.filter { Regex("^[A-Z]{2}$").matches(it) }.distinct()
+
+    private fun genres(e: WdEntity, what: String): List<String> {
+        val found = linkedSetOf<String>()
+        e.items("P136").forEach { g ->
+            val label = wikidata.entity(g)?.labels?.get("en")?.lowercase() ?: return@forEach
+            val matched = GENRE_WORDS.filter { (word, _) -> Regex("(^|[^a-z'])${Regex.escape(word)}($|[^a-z])").containsMatchIn(label) }.map { it.second }
+            if (matched.isEmpty()) note("$what: genre \"$label\" ($g) has no match in data/genres.json")
+            matched.filter { it in genreIds }.forEach { found += it }
+        }
+        return found.toList()
+    }
+
+    private fun runtime(e: WdEntity): Int? =
+        e.values("P2047").filterIsInstance<WdValue.Quantity>().firstOrNull { it.unit == MINUTE }
+            ?.amount?.toDoubleOrNull()?.toInt()?.takeIf { it in 1..1000 }
+
+    private fun externalIds(e: WdEntity, properties: Map<String, String>, p: Recorder): Map<String, String> = buildMap {
+        put(WIKIDATA, e.id)
+        properties.forEach { (source, property) -> e.strings(property).firstOrNull()?.let { put(source, it) } }
+    }.filter { (source, value) -> idLooksRight(source, value) }.onEach { p.wd("external_ids.${it.key}") }
+
+    private fun idLooksRight(source: String, value: String) = when (source) {
+        "imdb" -> Regex("^(tt|nm)[0-9]{7,}$").matches(value)
+        WIKIDATA -> Regex("^Q[1-9][0-9]*$").matches(value)
+        else -> Regex("^[1-9][0-9]*$").matches(value)
+    }
+
+    /** Credits: the cast (in billing order where Wikidata has it) and each crew role, as people to import. */
+    private fun credits(e: WdEntity, p: Recorder, cast: Boolean, guests: Boolean, vararg crew: Pair<String, Role>): List<Credit> {
+        val credits = mutableListOf<Credit>()
+        if (cast || guests) {
+            val role = if (guests) Role.GUEST_STAR else Role.ACTOR
+            e.statements("P161").withIndex()
+                .sortedBy { (i, st) -> (st.qualifier("P1545") as? WdValue.Str)?.value?.toIntOrNull() ?: (10_000 + i) }
+                .take(if (guests) MAX_GUESTS else MAX_CAST)
+                .forEach { (_, st) ->
+                    val person = (st.value as? WdValue.Item)?.id ?: return@forEach
+                    val character = (st.qualifier("P4633") as? WdValue.Str)?.value
+                        ?: (st.qualifier("P453") as? WdValue.Item)?.let { wikidata.entity(it.id)?.label() }
+                    credits += Credit(personId(person), role, character?.trim()?.takeIf { it.isNotEmpty() })
+                }
+        }
+        crew.forEach { (property, role) ->
+            e.items(property).take(MAX_CREW_PER_ROLE).forEach { credits += Credit(personId(it), role) }
+        }
+        return credits.distinctBy { it.person to it.role }.also { if (it.isNotEmpty()) p.wd("credits") }
+    }
+
+    private fun personId(item: String): String {
+        peopleToImport += item
+        return peopleByItem.getOrPut(item) { newId(Kind.PERSON) }
+    }
+
+    /** Fetches the items [entities] refer to through [properties], in batches, before they're needed one by one. */
+    private fun prefetchReferences(entities: Collection<WdEntity>, properties: List<String>) {
+        val refs = entities.flatMap { e -> properties.flatMap { e.items(it) } + e.statements("P161").mapNotNull { (it.qualifier("P453") as? WdValue.Item)?.id } }
+        val fetched = wikidata.entities(refs)
+        // Countries and languages of what was found (for codes), e.g. a network's country isn't needed, only these.
+        wikidata.entities(fetched.values.flatMap { it.items("P297") })
+    }
+
+    // --- Merging and saving ---
+
+    private fun <T> encode(serializer: KSerializer<T>, value: T): JsonObject = DataJson.encodeToJsonElement(serializer, value).jsonObject
+
+    private val merger = ImportMerger(::note)
+
+    private fun merge(old: JsonObject?, fresh: JsonObject, isSeries: Boolean, what: String) = merger.merge(old, fresh, isSeries, what)
+
+    private fun <T> save(relative: String, serializer: KSerializer<T>, json: JsonObject) {
+        val path = data.resolve(relative)
+        val text = canonical(serializer, DataJson.decodeFromJsonElement(serializer, json))
+        if (path.exists() && path.readText() == text) return
+        path.parent.createDirectories()
+        path.writeText(text)
+        written += "data/$relative"
+    }
+
+    private fun note(message: String) {
+        notes += message
+        println("  note: $message")
+    }
+}
+
+/** Collects an entry's provenance and its records in the sources. */
+private class Recorder(private val today: String) {
+    val provenance = sortedMapOf<String, Provenance>()
+    val records = mutableListOf<EntrySource>()
+
+    fun record(source: String, id: String) {
+        if (records.none { it.source == source && it.id == id }) records += EntrySource(source, id, today)
+    }
+
+    fun wd(key: String) {
+        provenance[key] = Provenance(WIKIDATA)
+    }
+
+    fun wp(edition: String, key: String) {
+        provenance[key] = Provenance("wikipedia:$edition")
+    }
+}
+
+/** Combines an entry in the repository with what an import just read; see [merge]. */
+internal class ImportMerger(private val note: (String) -> Unit) {
+    /**
+     * Combines what's in the repository ([old]) with what was just read ([fresh]). A value is taken
+     * from [fresh] where the entry has none, or where the one it has came from the same source; a
+     * value a contributor added (no provenance) or another source gave is kept. Values the source no
+     * longer has are removed if they came from it. A record's `retrieved` date moves only when a
+     * value from it changed.
+     */
+    fun merge(old: JsonObject?, fresh: JsonObject, isSeries: Boolean, what: String): JsonObject {
+        if (old == null) return fresh
+        val result = mergeValues(old, fresh, what).toMutableMap()
+        if (!isSeries) return JsonObject(result)
+
+        val oldEpisodes = old["episodes"].orEmptyArray().map { it.jsonObject }
+        val freshEpisodes = fresh["episodes"].orEmptyArray().map { it.jsonObject }
+        val freshById = freshEpisodes.associateBy { it.id() }
+        val oldIds = oldEpisodes.map { it.id() }.toSet()
+        val episodes = oldEpisodes.map { e -> freshById[e.id()]?.let { mergeValues(e, it, "$what episode ${e.id()}") } ?: e } +
+            freshEpisodes.filter { it.id() !in oldIds }
+        result["episodes"] = kotlinx.serialization.json.JsonArray(episodes)
+
+        // If the aired order was kept from a contributor, new episodes have no place in it: leave them out.
+        val placedIds = result["orderings"].orEmptyObject().values.flatMap { o ->
+            o.jsonObject["seasons"].orEmptyArray().flatMap { s -> s.jsonObject["episodes"].orEmptyArray().mapNotNull { it.string() } }
+        }.toSet()
+        val dropped = episodes.filter { it.id() !in oldIds && it.id() !in placedIds }
+        if (dropped.isNotEmpty()) {
+            note("$what: the aired order was edited by a contributor, so ${dropped.size} new episode(s) from Wikidata were left out")
+            result["episodes"] = kotlinx.serialization.json.JsonArray(episodes.filter { it !in dropped })
+        }
+        return JsonObject(result)
+    }
+
+    private fun mergeValues(old: JsonObject, fresh: JsonObject, what: String): JsonObject {
+        val result = old.toMutableMap()
+        val oldProvenance = old["provenance"].orEmptyObject()
+        val freshProvenance = fresh["provenance"].orEmptyObject()
+        val provenance = oldProvenance.toMutableMap()
+        val importedSources = fresh["sources"].orEmptyArray().mapNotNull { it.jsonObject["source"]?.string() }.toSet()
+        fun ours(key: String) = oldProvenance[key]?.jsonObject?.get("source")?.string()?.let { s ->
+            sourceMatches(s, WIKIDATA) || sourceMatches(s, "wikipedia")
+        } == true
+        val changedSources = hashSetOf<String>()
+
+        val oldKeys = provenanceKeys(old)
+        val freshKeys = provenanceKeys(fresh)
+        oldKeys.filter { ours(it) && it !in freshKeys }.forEach { key ->
+            oldProvenance[key]?.jsonObject?.get("source")?.string()?.let { changedSources += it }
+            remove(result, key)
+            provenance.remove(key)
+        }
+        freshKeys.forEach { key ->
+            val source = freshProvenance[key]?.jsonObject?.get("source")?.string() ?: return@forEach
+            when {
+                key !in oldKeys || ours(key) -> {
+                    if (get(old, key) != get(fresh, key) || oldProvenance[key] != freshProvenance[key]) changedSources += source
+                    set(result, key, get(fresh, key)!!)
+                    provenance[key] = freshProvenance.getValue(key)
+                }
+                get(old, key) != get(fresh, key) -> note("$what: kept the existing $key (added by a contributor or another source); Wikidata/Wikipedia differ")
+            }
+        }
+        result.setOrRemove("provenance", provenance.takeIf { it.isNotEmpty() }?.let { JsonObject(it.toSortedMap()) })
+
+        // Records: other sources' stay; this import's are replaced, keeping the old date if nothing from them changed.
+        val oldRecords = old["sources"].orEmptyArray().map { it.jsonObject }
+        val used = provenance.values.mapNotNull { it.jsonObject["source"]?.string() }.toSet() +
+            result["tags"].orEmptyArray().mapNotNull { it.jsonObject["source"]?.string() }
+        val records = oldRecords.filter { r -> r["source"]?.string() !in importedSources && (r["source"]?.string() in used || !isImportSource(r["source"]?.string())) } +
+            fresh["sources"].orEmptyArray().map { it.jsonObject }.map { r ->
+                val previous = oldRecords.firstOrNull { it["source"] == r["source"] && it["id"] == r["id"] }
+                if (previous != null && r["source"]?.string() !in changedSources) previous else r
+            }.filter { it["source"]?.string() in used || it["source"]?.string() == WIKIDATA }
+        result.setOrRemove("sources", records.takeIf { it.isNotEmpty() }?.let { kotlinx.serialization.json.JsonArray(it) })
+        return JsonObject(result)
+    }
+
+    private fun isImportSource(source: String?) = source != null && (sourceMatches(source, WIKIDATA) || sourceMatches(source, "wikipedia"))
+
+    private fun JsonObject.id() = getValue("id").string()!!
+
+    private fun get(entry: JsonObject, key: String): JsonElement? {
+        val field = key.substringBefore('.')
+        val sub = key.substringAfter('.', "")
+        return if (sub.isEmpty()) entry[field] else entry[field].orEmptyObject()[sub]
+    }
+
+    private fun set(entry: MutableMap<String, JsonElement>, key: String, value: JsonElement) {
+        val field = key.substringBefore('.')
+        val sub = key.substringAfter('.', "")
+        if (sub.isEmpty()) entry[field] = value else entry[field] = JsonObject((entry[field].orEmptyObject() + (sub to value)).toSortedMap())
+    }
+
+    private fun remove(entry: MutableMap<String, JsonElement>, key: String) {
+        val field = key.substringBefore('.')
+        val sub = key.substringAfter('.', "")
+        if (sub.isEmpty()) entry.remove(field) else {
+            val map = entry[field].orEmptyObject() - sub
+            if (map.isEmpty()) entry.remove(field) else entry[field] = JsonObject(map)
+        }
+    }
+
+    private fun MutableMap<String, JsonElement>.setOrRemove(key: String, value: JsonElement?) {
+        if (value == null) remove(key) else this[key] = value
+    }
+
+}

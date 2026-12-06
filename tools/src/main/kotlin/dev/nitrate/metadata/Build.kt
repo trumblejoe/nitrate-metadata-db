@@ -20,7 +20,7 @@ import kotlinx.serialization.Serializable
 // The build is deterministic: the same data gives the same bytes (rows go in sorted, nothing
 // time- or machine-dependent is stored), so a release is only needed when the hash changes.
 
-const val SCHEMA_VERSION = 3
+const val SCHEMA_VERSION = 4
 const val DATABASE_FILE = "nitrate-metadata.sqlite"
 const val ARCHIVE_FILE = "$DATABASE_FILE.gz"
 const val MANIFEST_FILE = "nitrate-metadata.json"
@@ -46,7 +46,26 @@ data class Manifest(
     val license: String,
     val credit: String,
     val tdmReservation: String,
+    /** The sources the data includes, each with the credit it needs. */
+    val sources: List<ManifestSource> = emptyList(),
 )
+
+@Serializable
+data class ManifestSource(val id: String, val name: String, val license: String, val url: String, val attribution: String)
+
+/** The ids (from data/sources.json) of every source some entry or tag uses. */
+fun usedSources(db: Database): Set<String> = buildSet {
+    fun add(records: List<EntrySource>, tags: List<TagRef>) {
+        records.forEach { add(sourceBase(it.source)) }
+        tags.forEach { t -> t.source?.let { add(sourceBase(it)) } }
+    }
+    db.series.values.forEach { s ->
+        add(s.sources, s.tags)
+        s.episodes.forEach { add(it.sources, it.tags) }
+    }
+    db.movies.values.forEach { add(it.sources, it.tags) }
+    db.people.values.forEach { add(it.sources, emptyList()) }
+}
 
 @Serializable
 data class Counts(val series: Int, val episodes: Int, val movies: Int, val people: Int)
@@ -80,6 +99,9 @@ fun build(db: Database, out: Path, sourceCommit: String?): Manifest {
         license = LICENSE_ID,
         credit = CREDIT,
         tdmReservation = TDM_RESERVATION,
+        sources = usedSources(db).let { used ->
+            db.sources.filter { it.id in used }.sortedBy { it.id }.map { ManifestSource(it.id, it.name, it.license, it.url, it.attribution) }
+        },
     )
     Files.writeString(out.resolve(MANIFEST_FILE), canonical(Manifest.serializer(), manifest))
     return manifest
@@ -146,6 +168,18 @@ private val SCHEMA = """
         PRIMARY KEY (entity_id, position)
     ) WITHOUT ROWID;
     CREATE INDEX entity_tags_by_tag ON entity_tags (tag);
+    -- The sources data came from (data/sources.json), each entry's records in them, and where each value came from.
+    CREATE TABLE sources (
+        id TEXT PRIMARY KEY, name TEXT NOT NULL, license TEXT NOT NULL, url TEXT NOT NULL, attribution TEXT NOT NULL
+    ) WITHOUT ROWID;
+    CREATE TABLE entity_sources (
+        entity_id TEXT NOT NULL, source TEXT NOT NULL, source_id TEXT NOT NULL, retrieved TEXT NOT NULL,
+        PRIMARY KEY (entity_id, source, source_id)
+    ) WITHOUT ROWID;
+    CREATE TABLE provenance (
+        entity_id TEXT NOT NULL, field TEXT NOT NULL, source TEXT NOT NULL, ai_generated INTEGER NOT NULL,
+        PRIMARY KEY (entity_id, field)
+    ) WITHOUT ROWID;
     CREATE TABLE content_ratings (
         entity_id TEXT NOT NULL, country TEXT NOT NULL, rating TEXT NOT NULL,
         PRIMARY KEY (entity_id, country)
@@ -239,6 +273,7 @@ private class SqliteWriter(private val connection: Connection) {
             insert("genres", genre.id)
             texts(genre.id, "name", genre.name)
         }
+        db.sources.sortedBy { it.id }.forEach { s -> insert("sources", s.id, s.name, s.license, s.url, s.attribution) }
         db.tags.sortedBy { it.id }.forEach { tag ->
             insert("tags", tag.id, tag.category.serialName())
             tag.name.toSortedMap().forEach { (lang, text) -> insert("tag_texts", tag.id, "name", lang, text) }
@@ -260,6 +295,7 @@ private class SqliteWriter(private val connection: Connection) {
         values(s.id, "genre", s.genres)
         values(s.id, "network", s.networks)
         tags(s.id, s.tags)
+        provenance(s.id, s.sources, s.provenance)
         common(s.id, s.contentRatings, s.externalIds, s.credits)
 
         s.episodes.sortedBy { it.id }.forEach { e ->
@@ -267,6 +303,7 @@ private class SqliteWriter(private val connection: Connection) {
             texts(e.id, "title", e.title)
             texts(e.id, "overview", e.overview)
             tags(e.id, e.tags)
+            provenance(e.id, e.sources, e.provenance)
             common(e.id, emptyMap(), e.externalIds, e.credits)
         }
         s.orderings.toSortedMap().forEach { (name, ordering) ->
@@ -301,6 +338,7 @@ private class SqliteWriter(private val connection: Connection) {
         values(m.id, "genre", m.genres)
         values(m.id, "studio", m.studios)
         tags(m.id, m.tags)
+        provenance(m.id, m.sources, m.provenance)
         m.releaseDates.forEachIndexed { i, r -> insert("release_dates", m.id, i, r.country, r.date, r.type.name.lowercase()) }
         common(m.id, m.contentRatings, m.externalIds, m.credits)
     }
@@ -310,6 +348,7 @@ private class SqliteWriter(private val connection: Connection) {
         texts(p.id, "name", p.name)
         texts(p.id, "biography", p.biography)
         searchable(p.id, p.name, emptyList())
+        provenance(p.id, p.sources, p.provenance)
         common(p.id, emptyMap(), p.externalIds, emptyList())
     }
 
@@ -329,6 +368,11 @@ private class SqliteWriter(private val connection: Connection) {
 
     private fun values(id: String, kind: String, values: List<String>) {
         values.forEachIndexed { i, v -> insert("entity_values", id, kind, i, v) }
+    }
+
+    private fun provenance(id: String, sources: List<EntrySource>, provenance: Map<String, Provenance>) {
+        sources.sortedWith(compareBy({ it.source }, { it.id })).forEach { insert("entity_sources", id, it.source, it.id, it.retrieved) }
+        provenance.toSortedMap().forEach { (field, p) -> insert("provenance", id, field, p.source, if (p.aiGenerated) 1 else 0) }
     }
 
     private fun tags(id: String, tags: List<TagRef>) {

@@ -14,6 +14,7 @@ Give Jellyfin servers a dependable, free metadata source for TV and movies, matc
 - **Hosting:** none. GitHub Actions builds and publishes, and the plugin queries a local copy of the database. The repo stays private while it is built out; contributors are invited as collaborators. It has to become public, or every server needs a token, before the plugin can be offered to Jellyfin users at large.
 - **Smart tags:** series, episodes and movies carry tags from a shared list (`data/tags.json`): themes, moods, settings, eras, styles and content notes. An AI may suggest tags, but only from the openly licensed data we pulled, never from memory, and each suggestion is marked `ai_generated` with its source so people can confirm or remove it, and admins can leave AI tags out.
 - **AI-written text:** an AI may condense, fill out or translate summaries, using only facts in our openly licensed sources. Such text stays CC BY-SA, credits its source, and will be marked as AI-written (not in the format yet). No summaries are written from an AI's memory: it may misremember, and it can't show its text isn't drawn from TheTVDB or TMDB.
+- **Sources:** only openly licensed sources listed in `data/sources.json`, each checked before it's added. Every imported value carries its provenance; values without one are contributors'. Imports update only their own values.
 - **Editing:** in Nitrate, next to its existing *Manage* metadata screen. Nitrate sends edits to the plugin on the server, and the plugin, signed in to GitHub (device flow), opens the pull request, which CI then validates. All GitHub access stays in the plugin: Nitrate never holds a GitHub token.
 
 ## Pieces
@@ -57,7 +58,8 @@ Lookup should also work from ids the library already has (TVDB, TMDB, IMDb ids i
 
 ## Where the data comes from
 
-- **Wikidata** (CC0, so it can go into a CC BY-SA database) to seed series, movies, people and cross-ids.
+- **Wikidata** (CC0, so it can go into a CC BY-SA database) to seed series, movies, people, episode lists and cross-ids, and **Wikipedia** (CC BY-SA 4.0) for summaries, through `nmdb import` (see `docs/importing.md`). Every value records its source, so imports never overwrite contributors' work and a source can be taken out again (`nmdb remove-source`).
+- **TVmaze** (CC BY-SA 4.0) would fill the episode lists Wikidata lacks (reality and panel shows). Not added yet: the owner wants to start with sources run by non-profits; adding it is one entry in `data/sources.json` and an importer for its API.
 - **Community contributions** for everything else, episode data and artwork above all.
 - **User libraries**: an opt-in way for Jellyfin admins to submit corrections they made locally.
 - Data from TheTVDB, TMDB or IMDb is **not** copied: their terms forbid it, and the database would carry their restrictions. Their ids are stored only to match items, and are taken from Wikidata or TVmaze, not from their APIs.

@@ -8,6 +8,7 @@ The data is plain JSON files under `data/`, one per series, movie and person. Th
 data/
   genres.json
   tags.json
+  sources.json
   series/3k/tv-3k9x2m7q.json
   movies/8f/mv-8f2h4j6k.json
   people/a1/pp-a1b2c3d4.json
@@ -41,7 +42,7 @@ Unknown fields are errors, so a typo never silently loses data.
 | Entry | Allowed sources |
 | --- | --- |
 | Series | `tvdb`, `tmdb`, `imdb` (`tt…`), `wikidata` (`Q…`), `anidb`, `tvmaze` |
-| Episode | `tvdb`, `tmdb`, `imdb` (`tt…`) |
+| Episode | `tvdb`, `tmdb`, `imdb` (`tt…`), `wikidata` (`Q…`), `tvmaze` |
 | Movie | `tmdb`, `imdb` (`tt…`), `wikidata` (`Q…`), `tvdb`, `anidb` |
 | Person | `tmdb`, `imdb` (`nm…`), `wikidata` (`Q…`), `tvdb` |
 
@@ -59,7 +60,7 @@ Roles are Jellyfin's: `actor`, `guest_star`, `director`, `writer`, `producer`, `
 
 A series file holds the series, all of its episodes, and one or more **orderings** that number them.
 
-- `episodes` describes each episode once: title, overview, `aired`, `runtime_minutes`, `tags`, `external_ids`, `credits`. Episodes have no numbers of their own.
+- `episodes` describes each episode once: title, overview, `aired`, `runtime_minutes`, `tags`, `external_ids` (`tvdb`, `tmdb`, `imdb`, `wikidata`, `tvmaze`), `credits`, `sources`, `provenance`. Episodes have no numbers of their own.
 - `orderings` numbers the episodes. Each ordering is a list of seasons; each season lists episode ids, and **an episode's number is its position in the list** (the first is episode 1). Specials go in season 0.
 - Orderings are **keyed by a short name chosen for the series**: lower case words joined by hyphens, such as `aired`, `netflix`, `uk-discs` or `fan-condensed-v2`. The key is how a Jellyfin admin chooses one, so keep it stable once merged.
 - Each ordering has a **`type`**:
@@ -311,7 +312,7 @@ Example (a made-up series):
 
 ## Movie
 
-Fields, in order: `id`, `title`, `original_language`, `aliases`, `overview`, `tagline`, `release_dates`, `runtime_minutes`, `countries`, `studios`, `genres`, `tags`, `content_ratings`, `external_ids`, `credits`. A release date has a `country`, a `date` and a `type`: `premiere`, `theatrical`, `digital`, `physical` or `tv`.
+Fields, in order: `id`, `title`, `original_language`, `aliases`, `overview`, `tagline`, `release_dates`, `runtime_minutes`, `countries`, `studios`, `genres`, `tags`, `content_ratings`, `external_ids`, `credits`, `sources`, `provenance`. A release date has a `country`, a `date` and a `type`: `premiere`, `theatrical`, `digital`, `physical` or `tv`.
 
 ```json
 {
@@ -358,7 +359,7 @@ Fields, in order: `id`, `title`, `original_language`, `aliases`, `overview`, `ta
 
 ## Person
 
-Fields, in order: `id`, `name` (as written in each language or script), `birth_date`, `death_date`, `birth_place`, `biography`, `external_ids`.
+Fields, in order: `id`, `name` (as written in each language or script), `birth_date`, `death_date`, `birth_place`, `biography`, `external_ids`, `sources`, `provenance`.
 
 ```json
 {
@@ -395,14 +396,39 @@ An entry lists the tags that fit, most important first:
 ]
 ```
 
-- `source` says what the tag is based on: `wikidata`, `tvmaze` or `wikipedia:<language>`, the openly licensed sources we use. Leave it out when you add a tag from your own knowledge of the work.
+- `source` says what the tag is based on: one of the sources in `data/sources.json`, such as `wikidata` or `wikipedia:en` (see [Sources and provenance](#sources-and-provenance)). Leave it out when you add a tag from your own knowledge of the work.
 - `ai_generated: true` marks a tag an AI suggested, rather than one a person chose. It must name its `source`: AI suggestions are based on the data we pulled, never on what the AI remembers. A person can confirm one by removing `ai_generated`.
 - Add a new tag to `data/tags.json` before using it. Prefer an existing tag, and keep descriptions concrete, so people and the AI apply tags the same way.
+
+## Sources and provenance
+
+Every value can say where it came from, so the credit is always right, imports never overwrite people's work, and a source's data can be taken out again.
+
+**`data/sources.json`** lists the sources data may come from: only openly licensed ones whose license lets their data into a CC BY-SA database. Each has an `id`, a `name`, its `license` (SPDX), its `url`, the `terms_url` where its terms were read and the date they were last checked (`terms_checked`), the `attribution` it needs, and `language_editions: true` if it has editions per language. Today: `wikidata` (CC0) and `wikipedia` (CC BY-SA 4.0, named with its edition: `wikipedia:en`, `wikipedia:es`). Adding a source means checking its license first.
+
+On a series, episode, movie or person:
+
+```json
+"sources": [
+  { "source": "wikidata", "id": "Q29647346", "retrieved": "2026-12-06" },
+  { "source": "wikipedia:en", "id": "Money Heist", "retrieved": "2026-12-06" }
+],
+"provenance": {
+  "first_aired": { "source": "wikidata" },
+  "overview.en": { "source": "wikipedia:en" },
+  "title.es": { "source": "wikidata" }
+}
+```
+
+- `sources` are the entry's records in each source: the item or article it came from, and when values from it were last taken.
+- `provenance` says where each value came from, keyed by the field (`first_aired`, `genres`, `credits`), or for text and maps the field and its key (`overview.en`, `external_ids.imdb`, `orderings.aired`). Each must name a value the entry has and a source it lists in `sources`.
+- **A value without provenance was added by a contributor.** When you correct an imported value, remove its provenance entry: it's yours now, and imports will leave it alone.
+- `ai_generated: true` marks text an AI wrote, condensed or translated from its `source`. Only `overview`, `tagline` and `biography` may be AI-written.
+- Episodes have their own `sources` and `provenance`. Tags carry their source themselves.
 
 ## Not yet in the format
 
 - **Artwork**: waiting on the artwork decision (see `design.md`).
 - **Collections** (film series) and **multi-part episodes** told apart from two-part stories.
 - **Which episodes of one cut correspond to which of another** (for carrying watched state across), and **air dates per country**.
-- `source` and `ai_generated` on text (overviews written or translated with AI help), as on tags.
 - An editor-friendly JSON Schema, generated from the models.

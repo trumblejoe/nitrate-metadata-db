@@ -22,6 +22,7 @@ data class Problem(val file: String, val message: String) {
 class Database(
     val genres: List<Genre>,
     val tags: List<Tag>,
+    val sources: List<Source>,
     val series: Map<String, Series>,
     val movies: Map<String, Movie>,
     val people: Map<String, Person>,
@@ -31,13 +32,12 @@ class Result(val database: Database, val problems: List<Problem>)
 
 private const val GENRES = "genres.json"
 private const val TAGS = "tags.json"
-private val ALLOWED_OTHER_FILES = setOf(GENRES, TAGS, "README.md")
+private const val SOURCES = "sources.json"
+private val ALLOWED_OTHER_FILES = setOf(GENRES, TAGS, SOURCES, "README.md")
 
-/**
- * Sources an entry's tags may be based on: openly licensed ones only (docs/data-format.md, "Sources").
- * Wikipedia names its language edition, e.g. `wikipedia:en`.
- */
-private val SOURCE = Regex("^(wikidata|tvmaze|wikipedia:[a-z]{2,3}(-[a-z]+)?)$")
+/** A source's id in data/sources.json, and a language edition's code (Wikipedia's subdomain: `en`, `pt`, `zh-yue`). */
+private val SOURCE_ID = Regex("^[a-z][a-z0-9-]*$")
+private val EDITION = Regex("^[a-z]{2,3}(-[a-z]+)*$")
 
 private val LANGUAGE = Regex("^[a-z]{2,3}(-[A-Z][a-z]{3})?(-([A-Z]{2}|[0-9]{3}))?$")
 private val COUNTRY = Regex("^[A-Z]{2}$")
@@ -52,7 +52,7 @@ private val EXTERNAL_IDS: Map<Kind, Map<String, Regex>> = run {
     val wikidata = Regex("^Q[1-9][0-9]*$")
     mapOf(
         Kind.SERIES to mapOf("tvdb" to number, "tmdb" to number, "imdb" to imdbTitle, "wikidata" to wikidata, "anidb" to number, "tvmaze" to number),
-        Kind.EPISODE to mapOf("tvdb" to number, "tmdb" to number, "imdb" to imdbTitle),
+        Kind.EPISODE to mapOf("tvdb" to number, "tmdb" to number, "imdb" to imdbTitle, "wikidata" to wikidata, "tvmaze" to number),
         Kind.MOVIE to mapOf("tmdb" to number, "imdb" to imdbTitle, "wikidata" to wikidata, "tvdb" to number, "anidb" to number),
         Kind.PERSON to mapOf("tmdb" to number, "imdb" to Regex("^nm[0-9]{7,}$"), "wikidata" to wikidata, "tvdb" to number),
     )
@@ -72,6 +72,7 @@ private class Validator(private val root: Path) {
 
     private val genres = mutableListOf<Genre>()
     private val tags = mutableListOf<Tag>()
+    private val sources = mutableListOf<Source>()
     private val series = linkedMapOf<String, Series>()
     private val movies = linkedMapOf<String, Movie>()
     private val people = linkedMapOf<String, Person>()
@@ -87,12 +88,13 @@ private class Validator(private val root: Path) {
         if (!data.exists()) {
             problems += Problem("data", "missing: the data folder")
         } else {
+            loadSources()
             loadGenres()
             loadTags()
             data.walk().filter { it.isRegularFile() }.sortedBy { it.toString() }.forEach(::load)
             checkReferences()
         }
-        return Result(Database(genres, tags, series, movies, people), problems)
+        return Result(Database(genres, tags, sources, series, movies, people), problems)
     }
 
     private fun fileName(path: Path) = path.relativeTo(root).invariantSeparatorsPathString
@@ -115,6 +117,27 @@ private class Validator(private val root: Path) {
             if ("en" !in genre.name) check.fail("$at: name needs English (en)")
         }
         genres += list
+    }
+
+    private fun loadSources() {
+        val path = data.resolve(SOURCES)
+        val file = fileName(path)
+        if (!path.exists()) {
+            problems += Problem(file, "missing: the list of sources")
+            return
+        }
+        val list = decode(path, ListSerializer(Source.serializer())) ?: return
+        val check = Checker(file)
+        val seen = hashSetOf<String>()
+        list.forEach { s ->
+            val at = "source ${s.id}"
+            if (!SOURCE_ID.matches(s.id)) check.fail("$at: id must be lower case letters, digits and -")
+            if (!seen.add(s.id)) check.fail("$at: listed twice")
+            listOf("name" to s.name, "license" to s.license, "url" to s.url, "terms_url" to s.termsUrl, "attribution" to s.attribution)
+                .forEach { (field, value) -> check.text("$at: $field", value) }
+            check.date("$at: terms_checked", s.termsChecked)
+        }
+        sources += list
     }
 
     private fun loadTags() {
@@ -146,7 +169,7 @@ private class Validator(private val root: Path) {
         when {
             relative in ALLOWED_OTHER_FILES -> Unit
             kind == null || !relative.endsWith(".json") ->
-                problems += Problem(fileName(path), "unexpected file: data/ holds only series/, movies/, people/ (JSON files), $GENRES, $TAGS and README.md")
+                problems += Problem(fileName(path), "unexpected file: data/ holds only series/, movies/, people/ (JSON files), $GENRES, $TAGS, $SOURCES and README.md")
             kind == Kind.SERIES -> decode(path, Series.serializer())?.let { checkEntry(path, relative, it.id, kind) { c -> c.series(it) }; series[it.id] = it }
             kind == Kind.MOVIE -> decode(path, Movie.serializer())?.let { checkEntry(path, relative, it.id, kind) { c -> c.movie(it) }; movies[it.id] = it }
             kind == Kind.PERSON -> decode(path, Person.serializer())?.let { checkEntry(path, relative, it.id, kind) { c -> c.person(it) }; people[it.id] = it }
@@ -216,6 +239,7 @@ private class Validator(private val root: Path) {
             contentRatings(s.contentRatings)
             externalIds("external_ids", Kind.SERIES, s.externalIds)
             credits("credits", s.credits, onEpisode = false)
+            provenance("", Series.serializer(), s, s.sources, s.provenance)
 
             val episodeIds = hashSetOf<String>()
             s.episodes.forEach { e ->
@@ -229,6 +253,7 @@ private class Validator(private val root: Path) {
                 tags("$at: tags", e.tags)
                 externalIds("$at: external_ids", Kind.EPISODE, e.externalIds)
                 credits("$at: credits", e.credits, onEpisode = true)
+                provenance("$at: ", Episode.serializer(), e, e.sources, e.provenance)
             }
             val aired = s.orderings.values.count { it.type == OrderingType.AIRED }
             if (s.episodes.isNotEmpty() && aired == 0) fail("orderings: needs one of type aired, the order the episodes were first released in")
@@ -333,6 +358,7 @@ private class Validator(private val root: Path) {
             contentRatings(m.contentRatings)
             externalIds("external_ids", Kind.MOVIE, m.externalIds)
             credits("credits", m.credits, onEpisode = false)
+            provenance("", Movie.serializer(), m, m.sources, m.provenance)
         }
 
         fun person(p: Person) {
@@ -343,6 +369,39 @@ private class Validator(private val root: Path) {
             p.birthPlace?.let { text("birth_place", it) }
             localized("biography", p.biography)
             externalIds("external_ids", Kind.PERSON, p.externalIds)
+            provenance("", Person.serializer(), p, p.sources, p.provenance)
+        }
+
+        /** A source as entries name it: an id from data/sources.json, with the edition if it has editions (`wikipedia:en`). */
+        fun source(at: String, name: String) {
+            val listed = sources.firstOrNull { it.id == sourceBase(name) }
+            val edition = name.substringAfter(':', "")
+            when {
+                listed == null -> fail("$at: $name is not one we may use (only those in data/$SOURCES: ${sources.joinToString { it.id }})")
+                listed.languageEditions && !EDITION.matches(edition) -> fail("$at: $name needs its language edition, e.g. ${listed.id}:en")
+                !listed.languageEditions && ':' in name -> fail("$at: ${listed.id} has no editions")
+            }
+        }
+
+        /** The entry's [records] in sources, and where each of its values came from. */
+        private fun <T> provenance(at: String, serializer: kotlinx.serialization.KSerializer<T>, value: T, records: List<EntrySource>, provenance: Map<String, Provenance>) {
+            val seen = hashSetOf<Pair<String, String>>()
+            records.forEach { r ->
+                val rat = "${at}sources ${r.source}"
+                source(rat, r.source)
+                text("$rat: id", r.id)
+                date("$rat: retrieved", r.retrieved)
+                if (!seen.add(r.source to r.id)) fail("$rat: ${r.id} listed twice")
+            }
+            val recorded = records.mapTo(hashSetOf()) { it.source }
+            val keys = provenanceKeys(serializer, value)
+            provenance.forEach { (key, p) ->
+                val pat = "${at}provenance.$key"
+                if (key !in keys) fail("$pat: no such value in this entry")
+                source("$pat: source", p.source)
+                if (p.source !in recorded) fail("$pat: ${p.source} isn't in the entry's sources (add which record it came from)")
+                if (p.aiGenerated && key.substringBefore('.') !in AI_TEXT_FIELDS) fail("$pat: only ${AI_TEXT_FIELDS.joinToString()} may be AI-written")
+            }
         }
 
         fun text(at: String, value: String) {
@@ -387,7 +446,7 @@ private class Validator(private val root: Path) {
             refs.forEach { r ->
                 val rat = "$at ${r.tag}"
                 if (r.tag !in known) fail("$rat: unknown tag (add it to data/$TAGS first)")
-                r.source?.let { if (!SOURCE.matches(it)) fail("$rat: source $it is not one we may use (wikidata, tvmaze, wikipedia:<language>)") }
+                r.source?.let { source("$rat: source", it) }
                 if (r.aiGenerated && r.source == null) fail("$rat: an AI-suggested tag needs the source it was based on")
             }
             duplicates(at, refs.map { it.tag })
@@ -408,7 +467,7 @@ private class Validator(private val root: Path) {
             }
         }
 
-        private fun date(at: String, value: String) {
+        fun date(at: String, value: String) {
             try {
                 LocalDate.parse(value)
             } catch (_: DateTimeParseException) {
