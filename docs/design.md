@@ -58,7 +58,7 @@ Lookup should also work from ids the library already has (TVDB, TMDB, IMDb ids i
 
 ## Where the data comes from
 
-- **Wikidata** (CC0, so it can go into a CC BY-SA database) to seed series, movies, people, episode lists and cross-ids, and **Wikipedia** (CC BY-SA 4.0) for summaries and its episode lists, which number seasons Wikidata has incomplete and check Wikidata's episode counts and air dates (read through Wikipedia's API, never by scraping other sites), through `nmdb import` (see `docs/importing.md`). Every value records its source, so imports never overwrite contributors' work and a source can be taken out again (`nmdb remove-source`).
+- **Wikidata** (CC0, so it can go into a CC BY-SA database) to seed series, movies, people, episode lists and cross-ids, and **Wikipedia** (CC BY-SA 4.0) for summaries and its episode lists, which number seasons Wikidata has incomplete and check Wikidata's episode counts and air dates (read through Wikipedia's API, or for big imports from one pass over Wikimedia's twice-monthly download, never by scraping other sites), through `nmdb import` (see `docs/importing.md`). Every value records its source, so imports never overwrite contributors' work and a source can be taken out again (`nmdb remove-source`).
 - **TVmaze** (CC BY-SA 4.0) would fill the episode lists Wikidata lacks (reality and panel shows). Not added yet: the owner wants to start with sources run by non-profits; adding it is one entry in `data/sources.json` and an importer for its API.
 - **Community contributions** for everything else, episode data and artwork above all.
 - **User libraries**: an opt-in way for Jellyfin admins to submit corrections they made locally.

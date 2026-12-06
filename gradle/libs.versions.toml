@@ -2,10 +2,12 @@
 kotlin = "2.4.21"
 kotlinx-serialization = "1.12.0"
 sqlite-jdbc = "3.54.1.0"
+commons-compress = "1.28.0"
 
 [libraries]
 kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx-serialization" }
 
+commons-compress = { module = "org.apache.commons:commons-compress", version.ref = "commons-compress" }
 sqlite-jdbc = { module = "org.xerial:sqlite-jdbc", version.ref = "sqlite-jdbc" }
 
 [plugins]

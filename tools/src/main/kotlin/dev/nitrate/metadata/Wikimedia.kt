@@ -20,7 +20,7 @@ import kotlinx.serialization.json.jsonPrimitive
 // waiting as long as the server asks when it says to slow down (HTTP 429 and Retry-After).
 
 /** Identifies the importer to Wikimedia. Their policy asks for contact details: set NMDB_USER_AGENT to include yours. */
-private val USER_AGENT = System.getenv("NMDB_USER_AGENT")?.takeIf { it.isNotBlank() }
+internal val USER_AGENT = System.getenv("NMDB_USER_AGENT")?.takeIf { it.isNotBlank() }
     ?: "nmdb-import/0.1 (open media metadata importer)"
 
 class Http(private val pause: Duration = Duration.ofMillis(500)) {
@@ -169,7 +169,11 @@ class Wikidata(private val http: Http, private val languages: Collection<String>
 }
 
 /** Wikipedia article summaries: the first paragraph of each article's lead, as plain text, fetched 20 at a time. */
-class Wikipedia(private val http: Http) {
+class Wikipedia(
+    private val http: Http,
+    /** English episode lists from a finished pass over Wikimedia's download, read instead of the API. */
+    private val episodeLists: EpisodeListStore? = null,
+) {
     private val cache = hashMapOf<Pair<String, String>, String?>()
 
     /** The first paragraph of [title] in the [edition] (`en`, `es`), or null if there is none or it's a disambiguation page. */
@@ -182,6 +186,8 @@ class Wikipedia(private val http: Http) {
 
     /** The wikitext of [title] in the [edition], following redirects; null if there's no such page. */
     fun wikitext(edition: String, title: String): String? = wikitexts.getOrPut(edition to title) {
+        // The download holds every English article with an episode table: one that isn't there has none.
+        if (edition == "en" && episodeLists != null) return@getOrPut episodeLists.wikitext(title)
         val url = "https://$edition.wikipedia.org/w/api.php?action=parse&format=json&formatversion=2&redirects=1&prop=wikitext&page=" +
             URLEncoder.encode(title, Charsets.UTF_8)
         val body = http.get(url) ?: return@getOrPut null

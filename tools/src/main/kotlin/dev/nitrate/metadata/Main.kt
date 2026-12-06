@@ -24,6 +24,10 @@ private val USAGE = """Nitrate Metadata DB tools
   nmdb import list <file>    the same for a file of lines like "series Q29647346"
                              --wikipedia=en,es,fr takes summaries from only these editions
                              (faster; default: all ${WIKIPEDIA_EDITIONS.size})
+  nmdb wikipedia-download    one pass over Wikimedia's download of English Wikipedia (27 GB,
+                             fetched a piece at a time, nothing big kept), saving the articles
+                             with episode tables into .cache/; imports then read them from there
+                             instead of asking Wikipedia's API. Stops and resumes safely.
   nmdb remove-source <source> [repo]
                              take out everything that came from a source (wikidata,
                              wikipedia, wikipedia:en, ...), keeping what contributors added
@@ -39,6 +43,7 @@ fun main(args: Array<String>) {
         "build" -> exitProcess(runBuild(root, args.getOrNull(2)?.let { Path(it) } ?: root.resolve("build/release")))
         "new-id" -> exitProcess(runNewId(args.getOrNull(1)))
         "import" -> exitProcess(runImport(args.drop(1)))
+        "wikipedia-download" -> exitProcess(runWikipediaDownload(args.drop(1)))
         "remove-source" -> exitProcess(runRemoveSource(args.getOrNull(1), Path(args.getOrNull(2) ?: ".")))
         else -> {
             print(USAGE)
@@ -124,6 +129,21 @@ private fun runFormat(root: Path): Int {
 internal fun <T> reformat(serializer: KSerializer<T>, text: String) =
     canonical(serializer, DataJson.decodeFromString(serializer, text))
 
+private fun runWikipediaDownload(args: List<String>): Int {
+    val workers = args.firstOrNull { it.startsWith("--workers=") }?.substringAfter('=')?.toIntOrNull()
+        ?: (Runtime.getRuntime().availableProcessors() - 1).coerceIn(1, 6)
+    val server = DumpServer()
+    val files = server.latest("enwiki")
+    EpisodeListStore(defaultEpisodeListStore(Path("."))).use { store ->
+        if (store.completeDate == files.date) {
+            println("Already have the ${files.date} dump; nothing to do.")
+            return 0
+        }
+        passOverDump(store, files, fetch = { from, to -> server.range(files.data, from, to) }, index = { server.stream(files.index) }, workers = workers)
+    }
+    return 0
+}
+
 private fun runImport(all: List<String>): Int {
     val root = Path(".")
     val editionsArg = all.firstOrNull { it.startsWith("--wikipedia=") }?.substringAfter('=')?.split(',')?.map { it.trim() }?.filter { it.isNotEmpty() }
@@ -154,8 +174,12 @@ private fun runImport(all: List<String>): Int {
         println("import needs: series|movie followed by Wikidata items (Q29647346), or list <file>")
         return 2
     }
-    val importer = Importer(root, editions = editionsArg ?: WIKIPEDIA_EDITIONS.keys)
+    val storePath = defaultEpisodeListStore(root)
+    val store = if (storePath.exists()) EpisodeListStore(storePath).let { if (it.completeDate != null) it else { it.close(); null } } else null
+    if (store != null) println("Episode lists from the Wikipedia download of ${store.completeDate} (nmdb wikipedia-download to refresh)")
+    val importer = Importer(root, editions = editionsArg ?: WIKIPEDIA_EDITIONS.keys, episodeLists = store)
     requests.forEach { (kind, item) -> if (kind == "series") importer.series(item) else importer.movie(item) }
+    store?.close()
     importer.people()
     val report = importer.report()
     println()

@@ -47,6 +47,20 @@ The import prints notes such as:
 
 These are the places a person should check, add or correct.
 
+## Wikipedia's download, for big imports
+
+Wikimedia publishes all of English Wikipedia twice a month as one large file (27 GB), made of small compressed blocks with an index of where each starts. One command makes a single pass over it:
+
+```bash
+./gradlew :tools:run --args="wikipedia-download"
+```
+
+It fetches the file a piece at a time (about 16 MB), keeps only the articles with episode tables and the redirects to them, and throws the rest away, so it needs almost no disk: the result is a small store in `.cache/` (not committed). It takes about an hour and a half, depending on the connection; if it stops, run it again and it carries on where it left off. Once a dump has been read, running it again does nothing until Wikimedia publishes the next one.
+
+While that store is there, imports read English episode lists from it instead of asking Wikipedia's API, so a large import makes far fewer requests. The download can be up to a few weeks old, so an episode list written since then is missed until the next pass. Summaries still come from the API, which gives them as clean text.
+
+The download isn't used for Wikidata: its entries are spread across a far larger file (184 GB), so fetching them one by one from the download is slower than Wikidata's API, which returns 50 at a time.
+
 ## Being polite to Wikimedia
 
 The importer makes one request at a time, pauses between them, and waits as long as Wikimedia asks when it is told to slow down. Wikimedia limits clients that don't identify themselves more strictly, so a large import can take a while. Their [User-Agent policy](https://meta.wikimedia.org/wiki/User-Agent_policy) asks for a way to contact whoever runs it: set `NMDB_USER_AGENT`, for example `NMDB_USER_AGENT="nmdb-import/0.1 (you@example.org)"`.
@@ -55,4 +69,5 @@ The importer makes one request at a time, pauses between them, and waits as long
 
 - **TVmaze** (CC BY-SA 4.0), which would fill episode lists Wikidata lacks, such as reality and panel shows. Not added yet; see `docs/design.md`.
 - Episode lists in other Wikipedia editions, and specials.
+- Wikidata from its download (see above).
 - Artwork, content ratings, and tags other than the two styles above.

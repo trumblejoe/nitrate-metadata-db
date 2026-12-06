@@ -22,6 +22,7 @@ java {
 dependencies {
     implementation(libs.kotlinx.serialization.json)
     implementation(libs.sqlite.jdbc)
+    implementation(libs.commons.compress)
     testImplementation(kotlin("test"))
 }
 

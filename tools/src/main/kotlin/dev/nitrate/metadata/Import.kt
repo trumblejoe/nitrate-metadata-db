@@ -84,9 +84,11 @@ class Importer(
     http: Http = Http(),
     /** The Wikipedia editions to take summaries from; fewer editions make a large import much faster. */
     private val editions: Collection<String> = WIKIPEDIA_EDITIONS.keys,
+    /** English episode lists from Wikimedia's download (`nmdb wikipedia-download`), if there is a finished one. */
+    episodeLists: EpisodeListStore? = null,
 ) {
     private val wikidata = Wikidata(http, LABEL_LANGUAGES.keys)
-    private val wikipedia = Wikipedia(http)
+    private val wikipedia = Wikipedia(http, episodeLists)
     private val today = LocalDate.now(ZoneOffset.UTC).toString()
     private val data = root.resolve("data")
     private val existing = validate(root).database
