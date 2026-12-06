@@ -33,6 +33,15 @@ internal static class Lookup
             .ToArray();
     }
 
+    /// <summary>
+    /// Text safe to hand to Jellyfin (<see cref="TextSafety"/>). Localized text is cleaned as it is
+    /// read; this is for the plain strings: characters, networks, studios, places.
+    /// </summary>
+    internal static string? Safe(string? text) => TextSafety.Clean(text);
+
+    /// <inheritdoc cref="Safe(string?)"/>
+    internal static string[] Safe(IEnumerable<string> texts) => TextSafety.Clean(texts);
+
     /// <summary>Jellyfin's provider id keys for the database's external id sources.</summary>
     internal static readonly IReadOnlyDictionary<string, string> JellyfinKeys = new Dictionary<string, string>(StringComparer.Ordinal)
     {
@@ -202,7 +211,7 @@ internal static class Lookup
             {
                 Name = name,
                 Type = kind,
-                Role = kind is PersonKind.Actor or PersonKind.GuestStar ? credit.Character ?? string.Empty : string.Empty,
+                Role = kind is PersonKind.Actor or PersonKind.GuestStar ? Safe(credit.Character) ?? string.Empty : string.Empty,
                 SortOrder = order++,
                 ProviderIds = Ids(credit.PersonId, credit.PersonExternalIds),
             });

@@ -55,7 +55,7 @@ public class PersonProvider : IRemoteMetadataProvider<Person, PersonLookupInfo>
             Overview = p.Text("biography").Text(lang, null),
             PremiereDate = Lookup.Date(p.BirthDate),
             EndDate = Lookup.Date(p.DeathDate),
-            ProductionLocations = p.BirthPlace is { } place ? [place] : [],
+            ProductionLocations = Lookup.Safe(p.BirthPlace) is { } place ? [place] : [],
         };
         Lookup.SetIds(item, p.Id, p.ExternalIds);
 

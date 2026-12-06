@@ -50,7 +50,21 @@
                     <input is="emby-input" type="text" id="GitHubClientId" label="GitHub App client id" />
                     <div class="fieldDescription">The client id of the GitHub App used for signing in, with device flow turned on. It is not a secret.</div>
                 </div>
+
+                <h3>Metadata editors</h3>
+                <div class="fieldDescription">Jellyfin has no permission for editing metadata, so choose here who may review entries, on this page and in apps such as Nitrate. Administrators always may.</div>
+                <div id="MetadataEditors"></div>
                 <button is="emby-button" type="submit" class="raised button-submit block emby-button"><span>Save</span></button>
+            </form>
+
+            <form id="NitrateMetadataDbReviewForm">
+                <h3>Review an entry</h3>
+                <div class="inputContainer">
+                    <input is="emby-input" type="text" id="ReviewId" label="NitrateDb id (series, movie or person)" placeholder="tv-3k9x2m7q" autocomplete="off" spellcheck="false" />
+                    <div class="fieldDescription">Every value the entry has and where it came from ("contributor": added by a person), its records in sources, and what it's missing. The id is in the metadata editor of a series, movie or person, under External IDs.</div>
+                </div>
+                <button is="emby-button" type="submit" class="raised emby-button"><span>Review</span></button>
+                <div id="ReviewResult" style="margin-top:1em;"></div>
             </form>
         </div>
     </div>
@@ -61,6 +75,7 @@
             var checks = ['AddTags', 'AddContentNotes', 'AddAiTags'];
             var page = document.querySelector('#NitrateMetadataDbConfigPage');
             var timer = null;
+            var editorsLoaded = false;
 
             function q(id) { return page.querySelector('#' + id); }
             function api(type, path) { return ApiClient.ajax({ type: type, url: ApiClient.getUrl('NitrateMetadataDb/' + path), dataType: 'json' }); }
@@ -124,7 +139,131 @@
                 ApiClient.getPluginConfiguration(pluginId).then(function (config) {
                     texts.forEach(function (k) { q(k).value = config[k] || ''; });
                     checks.forEach(function (k) { q(k).checked = config[k] !== false; });
+                    return ApiClient.getUsers().then(function (users) { showEditors(users, config.MetadataEditors || []); });
+                }).then(null, function () {
+                    q('MetadataEditors').textContent = 'The server\'s users could not be listed.';
                 });
+            });
+
+            // Everything below builds the page with createElement and textContent only: the data
+            // shown comes from the database and the server, and is never treated as HTML.
+            function el(tag, text) {
+                var node = document.createElement(tag);
+                if (text !== undefined && text !== null) node.textContent = String(text);
+                return node;
+            }
+
+            function sameId(a, b) { return String(a).replace(/-/g, '').toLowerCase() === String(b).replace(/-/g, '').toLowerCase(); }
+
+            function showEditors(users, editors) {
+                var box = q('MetadataEditors');
+                box.textContent = '';
+                users.slice().sort(function (a, b) { return String(a.Name).localeCompare(String(b.Name)); }).forEach(function (user) {
+                    var admin = !!(user.Policy && user.Policy.IsAdministrator);
+                    var container = el('div');
+                    container.className = 'checkboxContainer';
+                    var label = el('label');
+                    var input = document.createElement('input', { is: 'emby-checkbox' });
+                    input.type = 'checkbox';
+                    input.setAttribute('data-user-id', user.Id);
+                    input.checked = admin || editors.some(function (id) { return sameId(id, user.Id); });
+                    input.disabled = admin;
+                    label.appendChild(input);
+                    label.appendChild(el('span', user.Name + (admin ? ' (administrator)' : '')));
+                    container.appendChild(label);
+                    box.appendChild(container);
+                });
+                editorsLoaded = true;
+            }
+
+            function table(headings, rows) {
+                var t = el('table');
+                t.style.cssText = 'width:100%;border-collapse:collapse;margin:.5em 0 1.5em;';
+                var head = el('tr');
+                headings.forEach(function (h) {
+                    var th = el('th', h);
+                    th.style.cssText = 'text-align:left;padding:.3em .6em;border-bottom:1px solid rgba(255,255,255,.2);';
+                    head.appendChild(th);
+                });
+                t.appendChild(head);
+                rows.forEach(function (row) {
+                    var tr = el('tr');
+                    row.forEach(function (cell) {
+                        var td = el('td');
+                        td.style.cssText = 'padding:.3em .6em;vertical-align:top;border-bottom:1px solid rgba(255,255,255,.07);white-space:pre-wrap;';
+                        if (cell instanceof Node) td.appendChild(cell); else td.textContent = cell === null || cell === undefined ? '' : String(cell);
+                        tr.appendChild(td);
+                    });
+                    t.appendChild(tr);
+                });
+                return t;
+            }
+
+            function link(text, url) {
+                // Only the https links the plugin builds (Wikidata, Wikipedia) become links.
+                if (!url || !/^https:\/\//.test(url)) return el('span', text);
+                var a = el('a', text);
+                a.href = url;
+                a.target = '_blank';
+                a.rel = 'noopener noreferrer';
+                return a;
+            }
+
+            function showReview(r) {
+                var out = q('ReviewResult');
+                out.textContent = '';
+                out.appendChild(el('h3', (r.title || r.id) + ' (' + r.kind + ', ' + r.id + ')'));
+                out.appendChild(el('div', r.locked ? 'Locked since ' + r.locked.locked + ': ' + r.locked.reason : 'Not locked.')).className = 'fieldDescription';
+                var c = r.coverage;
+                var summary = 'Completeness ' + c.score + '/100. Titles in ' + c.titleLanguages + ' language(s), overviews in ' + c.overviewLanguages + '.';
+                if (r.kind === 'series') {
+                    summary += ' ' + c.episodes + ' episodes: ' + c.episodesWithTitle + ' with a title, ' + c.episodesWithOverview + ' with an overview, '
+                        + c.episodesWithAired + ' with an air date, ' + c.episodesNumbered + ' in the aired ordering.';
+                }
+                out.appendChild(el('div', summary)).className = 'fieldDescription';
+
+                out.appendChild(el('h4', 'Missing'));
+                out.appendChild(r.gaps.length
+                    ? table(['Field', 'What'], r.gaps.map(function (g) { return [g.field, g.message]; }))
+                    : el('div', 'Nothing missing that the plugin checks for.'));
+
+                out.appendChild(el('h4', 'Values'));
+                out.appendChild(table(['Field', 'Value', 'Source', 'AI'], r.fields.map(function (f) {
+                    var value = el('span', f.value);
+                    if (f.fullText) value.title = f.fullText;
+                    return [f.field, value, f.source, f.aiGenerated ? 'AI-written' : ''];
+                })));
+
+                out.appendChild(el('h4', 'Records in sources'));
+                out.appendChild(r.records.length
+                    ? table(['Source', 'Record', 'Retrieved'], r.records.map(function (s) { return [s.source, link(s.id, s.url), s.retrieved]; }))
+                    : el('div', 'No records: everything was added by contributors.'));
+
+                if (r.episodeGaps && r.episodeGaps.length) {
+                    out.appendChild(el('h4', 'Episodes missing something' + (r.episodeGapsTruncated ? ' (the first ' + r.episodeGaps.length + ')' : '')));
+                    out.appendChild(table(['Episode', 'Number', 'Missing'], r.episodeGaps.map(function (e) {
+                        var number = e.season === null || e.season === undefined ? '' : 'S' + e.season + 'E' + e.number;
+                        return [e.id, number, e.missing.join(', ')];
+                    })));
+                }
+            }
+
+            q('NitrateMetadataDbReviewForm').addEventListener('submit', function (e) {
+                e.preventDefault();
+                var id = q('ReviewId').value.trim().toLowerCase();
+                var out = q('ReviewResult');
+                if (!/^(tv|mv|pp)-[0-9abcdefghjkmnpqrstvwxyz]{8}$/.test(id)) {
+                    out.textContent = 'Enter a series, movie or person id, like tv-3k9x2m7q.';
+                    return false;
+                }
+                out.textContent = 'Loading…';
+                api('GET', 'Entries/' + encodeURIComponent(id) + '/Review').then(showReview, function (response) {
+                    var status = response && response.status;
+                    out.textContent = status === 404 ? 'No entry has this id in the database in use.'
+                        : status === 403 ? 'Only metadata editors and administrators can review entries.'
+                        : 'The entry could not be loaded.';
+                });
+                return false;
             });
             page.addEventListener('pagehide', function () {
                 if (timer) { clearInterval(timer); timer = null; }
@@ -134,6 +273,11 @@
                 ApiClient.getPluginConfiguration(pluginId).then(function (config) {
                     texts.forEach(function (k) { config[k] = q(k).value.trim(); });
                     checks.forEach(function (k) { config[k] = q(k).checked; });
+                    if (editorsLoaded) {
+                        config.MetadataEditors = Array.prototype.map.call(
+                            q('MetadataEditors').querySelectorAll('input[data-user-id]:checked:not(:disabled)'),
+                            function (box) { return box.getAttribute('data-user-id'); });
+                    }
                     return ApiClient.updatePluginConfiguration(pluginId, config);
                 }).then(function (result) {
                     Dashboard.processPluginConfigurationUpdateResult(result);

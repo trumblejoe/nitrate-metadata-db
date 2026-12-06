@@ -57,7 +57,7 @@ public class MovieProvider : IRemoteMetadataProvider<Movie, MovieInfo>
             RunTimeTicks = Lookup.Ticks(m.RuntimeMinutes),
             Genres = m.Genres.Select(g => g.Text(lang, null)).OfType<string>().ToArray(),
             Tags = Lookup.Tags(m.Tags, lang),
-            Studios = m.Studios.ToArray(),
+            Studios = Lookup.Safe(m.Studios),
             ProductionLocations = Lookup.Countries(m.Countries),
             OfficialRating = Lookup.Rating(m.ContentRatings, info.MetadataCountryCode),
         };

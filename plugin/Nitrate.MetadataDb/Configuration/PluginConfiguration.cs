@@ -22,4 +22,11 @@ public class PluginConfiguration : BasePluginConfiguration
 
     /// <summary>Gets or sets a value indicating whether tags an AI suggested are added, not only those people chose.</summary>
     public bool AddAiTags { get; set; } = true;
+
+    /// <summary>
+    /// Gets or sets the Jellyfin user ids (as Jellyfin writes them) of the metadata editors, who may
+    /// use the review screens. Jellyfin has no permission for editing metadata, so the plugin keeps
+    /// its own list; server admins are always editors.
+    /// </summary>
+    public string[] MetadataEditors { get; set; } = [];
 }

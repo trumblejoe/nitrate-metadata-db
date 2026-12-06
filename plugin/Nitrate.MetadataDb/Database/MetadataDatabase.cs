@@ -247,6 +247,131 @@ public sealed partial class MetadataDatabase
         return new EpisodeRecord(id, seriesId, aired, runtime, Texts(c, id), ExternalIds(c, id), Credits(c, id), season, number, placement, Tags(c, id));
     });
 
+    /// <summary>Where each of an entry's values came from, by provenance key (<c>title.en</c>, <c>first_aired</c>). Values without one were added by contributors.</summary>
+    public IReadOnlyDictionary<string, ProvenanceRecord> Provenance(string id) => Read(c =>
+    {
+        using var command = Command(c, "SELECT field, source, ai_generated FROM provenance WHERE entity_id = $id ORDER BY field", ("$id", id));
+        using var r = command.ExecuteReader();
+        var rows = new Dictionary<string, ProvenanceRecord>(StringComparer.Ordinal);
+        while (r.Read())
+        {
+            rows[r.GetString(0)] = new ProvenanceRecord(r.GetString(1), r.GetInt32(2) != 0);
+        }
+
+        return rows;
+    }) ?? new Dictionary<string, ProvenanceRecord>();
+
+    /// <summary>An entry's records in sources (a Wikidata item, a Wikipedia article), by source and id.</summary>
+    public IReadOnlyList<EntrySourceRecord> EntrySources(string id) => Read(c =>
+    {
+        using var command = Command(c, "SELECT source, source_id, retrieved FROM entity_sources WHERE entity_id = $id ORDER BY source, source_id", ("$id", id));
+        using var r = command.ExecuteReader();
+        var rows = new List<EntrySourceRecord>();
+        while (r.Read())
+        {
+            rows.Add(new EntrySourceRecord(r.GetString(0), r.GetString(1), r.GetString(2)));
+        }
+
+        return rows;
+    }) ?? [];
+
+    /// <summary>The lock on a series or movie marked complete, or null.</summary>
+    public LockRecord? Lock(string id) => Read(c =>
+    {
+        using var command = Command(c, "SELECT locked, reason FROM locks WHERE entity_id = $id", ("$id", id));
+        using var r = command.ExecuteReader();
+        return r.Read() ? new LockRecord(r.GetString(0), r.GetString(1)) : null;
+    });
+
+    /// <summary>An entry's other titles, in order.</summary>
+    public IReadOnlyList<AliasRecord> Aliases(string id) => Read(c =>
+    {
+        using var command = Command(c, "SELECT lang, title FROM aliases WHERE entity_id = $id ORDER BY position", ("$id", id));
+        using var r = command.ExecuteReader();
+        var rows = new List<AliasRecord>();
+        while (r.Read())
+        {
+            rows.Add(new AliasRecord(r.GetString(0), r.GetString(1)));
+        }
+
+        return rows;
+    }) ?? [];
+
+    /// <summary>The key of a series' aired ordering (its default one if it has several), or null.</summary>
+    public string? AiredOrdering(string seriesId) =>
+        Read(c => Scalar(c, "SELECT ordering FROM orderings WHERE series_id = $s AND type = 'aired' ORDER BY is_default DESC, ordering = 'aired' DESC, ordering LIMIT 1", ("$s", seriesId)));
+
+    /// <summary>
+    /// How complete a series, movie or person is: the languages of its titles (names) and overviews
+    /// (biographies), its genres and credits, and, for a series, how many episodes have a title,
+    /// overview and air date and are numbered in the aired ordering. Null if there's no such entry.
+    /// </summary>
+    public CoverageRecord? Coverage(string id) => Read(c =>
+    {
+        var kind = id.Length > 3 ? id[..2] : string.Empty;
+        var original = kind switch
+        {
+            "tv" => Scalar(c, "SELECT original_language FROM series WHERE id = $id", ("$id", id)),
+            "mv" => Scalar(c, "SELECT original_language FROM movies WHERE id = $id", ("$id", id)),
+            "pp" => Scalar(c, "SELECT '' FROM people WHERE id = $id", ("$id", id)),
+            _ => null,
+        };
+        if (original is null)
+        {
+            return null;
+        }
+
+        var person = kind == "pp";
+        var titles = Strings(c, "SELECT lang FROM texts WHERE entity_id = $id AND field = '" + (person ? "name" : "title") + "' ORDER BY lang", id);
+        var overviews = Strings(c, "SELECT lang FROM texts WHERE entity_id = $id AND field = '" + (person ? "biography" : "overview") + "' ORDER BY lang", id);
+        var genres = IntOrNull(Scalar(c, "SELECT count(*) FROM entity_values WHERE entity_id = $id AND kind = 'genre'", ("$id", id))) ?? 0;
+        var credits = IntOrNull(Scalar(c, "SELECT count(*) FROM credits WHERE entity_id = $id", ("$id", id))) ?? 0;
+        int episodes = 0, withTitle = 0, withOverview = 0, withAired = 0, numbered = 0;
+        string? aired = null;
+        if (kind == "tv")
+        {
+            aired = Scalar(c, "SELECT ordering FROM orderings WHERE series_id = $s AND type = 'aired' ORDER BY is_default DESC, ordering = 'aired' DESC, ordering LIMIT 1", ("$s", id));
+            using var command = Command(c, EpisodeCountsSql, ("$s", id), ("$o", aired ?? string.Empty));
+            using var r = command.ExecuteReader();
+            if (r.Read())
+            {
+                episodes = r.GetInt32(0);
+                withTitle = IntOrNull(r, 1) ?? 0;
+                withOverview = IntOrNull(r, 2) ?? 0;
+                withAired = IntOrNull(r, 3) ?? 0;
+                numbered = IntOrNull(r, 4) ?? 0;
+            }
+        }
+
+        return new CoverageRecord(id, original.Length == 0 ? null : original, titles, overviews, genres, credits, aired, episodes, withTitle, withOverview, withAired, numbered);
+    });
+
+    /// <summary>
+    /// Each episode of a series: whether it has a title, an overview and an air date, and its season
+    /// and number in <paramref name="ordering"/> (none if it isn't in it); numbered ones first, in order.
+    /// </summary>
+    public IReadOnlyList<EpisodeCoverageRecord> EpisodeCoverage(string seriesId, string? ordering) => Read(c =>
+    {
+        using var command = Command(c, """
+            SELECT e.id, n.season, n.number,
+                   EXISTS (SELECT 1 FROM texts t WHERE t.entity_id = e.id AND t.field = 'title'),
+                   EXISTS (SELECT 1 FROM texts t WHERE t.entity_id = e.id AND t.field = 'overview'),
+                   e.aired IS NOT NULL AND e.aired <> ''
+            FROM episodes e
+            LEFT JOIN episode_numbers n ON n.episode_id = e.id AND n.series_id = e.series_id AND n.ordering = $o
+            WHERE e.series_id = $s
+            ORDER BY n.season IS NULL, n.season, n.number, e.aired, e.id
+            """, ("$s", seriesId), ("$o", ordering ?? string.Empty));
+        using var r = command.ExecuteReader();
+        var rows = new List<EpisodeCoverageRecord>();
+        while (r.Read())
+        {
+            rows.Add(new EpisodeCoverageRecord(r.GetString(0), IntOrNull(r, 1), IntOrNull(r, 2), r.GetInt32(3) != 0, r.GetInt32(4) != 0, r.GetInt32(5) != 0));
+        }
+
+        return rows;
+    }) ?? [];
+
     /// <summary>The database's <c>meta</c> values (license, credit, schema version, reservation).</summary>
     public IReadOnlyDictionary<string, string> Meta() =>
         Read(c => Pairs(c, "SELECT key, value FROM meta WHERE $id = $id", string.Empty)) ?? new Dictionary<string, string>();
@@ -282,6 +407,16 @@ public sealed partial class MetadataDatabase
 
         return string.Join(' ', builder.ToString().Split(' ', StringSplitOptions.RemoveEmptyEntries));
     }
+
+    private const string EpisodeCountsSql = """
+        SELECT count(*),
+               sum(EXISTS (SELECT 1 FROM texts t WHERE t.entity_id = e.id AND t.field = 'title')),
+               sum(EXISTS (SELECT 1 FROM texts t WHERE t.entity_id = e.id AND t.field = 'overview')),
+               sum(e.aired IS NOT NULL AND e.aired <> ''),
+               sum(EXISTS (SELECT 1 FROM episode_numbers n WHERE n.episode_id = e.id AND n.series_id = e.series_id AND n.ordering = $o))
+        FROM episodes e
+        WHERE e.series_id = $s
+        """;
 
     private static string? TableFor(string id) => id.Length > 3 ? id[..3] switch
     {

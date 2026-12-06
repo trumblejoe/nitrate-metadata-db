@@ -75,7 +75,7 @@ public class MetadataDbController : ControllerBase
 
         return _db.Orderings(id).Select(o => new OrderingInfo(
             o.Key, o.Type, o.IsDefault, o.Name.All, o.Description.All,
-            o.MadeBy.Select(m => m.Name ?? m.PersonName.Text(null, null) ?? m.PersonId ?? string.Empty).ToList(),
+            o.MadeBy.Select(m => TextSafety.Clean(m.Name) ?? m.PersonName.Text(null, null) ?? m.PersonId ?? string.Empty).ToList(),
             o.Version, o.Replaces, o.Released, _db.EpisodeCount(id, o.Key))).ToList();
     }
 

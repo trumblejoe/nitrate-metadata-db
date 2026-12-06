@@ -19,6 +19,7 @@ dotnet test plugin/Nitrate.MetadataDb.Tests
 | Updating it from the latest release (checked against the manifest's hashes before it replaces the copy in use) | `Database/DatabaseUpdater.cs`, the scheduled task *Update the Nitrate Metadata DB* |
 | Signing in to GitHub (device flow), kept on the server in its own owner-only file | `GitHub/` |
 | The dashboard page and the admin API (`/NitrateMetadataDb/...`) for Nitrate | `Configuration/configPage.html`, `Api/` |
+| Reviewing entries: values and their sources, gaps, coverage of the libraries | `Api/ReviewController.cs`, `Api/Review.cs` |
 
 **Matching.** An item is matched by its `NitrateDb` id, else by any TheTVDB, TMDB, IMDb, TVmaze or AniDB id it already has, else by title. A title match is used automatically only when it is exact and the year is within one; otherwise *Identify* lists the candidates. People are matched by id or by a name only one person has.
 
@@ -34,10 +35,13 @@ dotnet test plugin/Nitrate.MetadataDb.Tests
 
 ## The admin API
 
-All routes need a server admin.
+All routes need a signed-in user: the review routes a metadata editor or server admin, `Me` anyone, the rest a server admin. The review routes answer in camelCase JSON.
 
 | Route | |
 | --- | --- |
+| `GET /NitrateMetadataDb/Me` | `{ isAdmin, isEditor }` for the signed-in user, so apps know whether to offer the review screens. |
+| `GET /NitrateMetadataDb/Entries/{id}/Review` | One series, movie or person (by its `NitrateDb` id) for review: every value with its source (`contributor` when a person added it) and whether an AI wrote it, its records in sources with links, its lock, what it's missing, coverage counts and a 0–100 score; for a series also the episodes missing a title, overview, air date or aired number (up to 500). 400 for a malformed or episode id, 404 when there's no such entry. |
+| `GET /NitrateMetadataDb/Coverage?limit=100` | The series and movies in this server's libraries that have a `NitrateDb` id, least complete first (score and top gaps; at most 1000). |
 | `GET /NitrateMetadataDb/Status` | The database in use, the last update, and the GitHub sign-in. |
 | `GET /NitrateMetadataDb/Series/{id}/Orderings` | A series' orderings (by its `NitrateDb` id): key, type, default, name, description, who made it, version, release and episode count, for choosing one. |
 | `POST /NitrateMetadataDb/Database/Update` | Checks for a newer database now. |
@@ -45,6 +49,12 @@ All routes need a server admin.
 | `POST /NitrateMetadataDb/GitHub/SignOut` | Signs out. |
 
 The GitHub token never leaves the server: the apps ask the plugin, and the plugin talks to GitHub.
+
+## Review for metadata editors
+
+Jellyfin has no permission for editing metadata, so the plugin's page has a **Metadata editors** list: tick the users who may review entries (administrators always may). The review routes above are for the plugin's page (**Review an entry**) and for client apps such as Nitrate. Each review and coverage request is logged, at Information level, with the user's name and the id asked for. Editing itself, sending changes back to the repository, isn't built yet.
+
+**Text safety.** The repository rejects markup in its data, but as a second line of defence everything the plugin hands to Jellyfin (titles, overviews, taglines, biographies, names, tag names, characters, networks, studios) is cleaned by `TextSafety.cs`: anything that looks like an HTML tag, control characters other than newlines, bidirectional overrides and isolates, zero-width spaces and byte order marks are removed. The dashboard page builds everything from data with `textContent`, never as HTML.
 
 ## Setting up GitHub sign-in
 

@@ -255,4 +255,4 @@ fun ReviewReport.markdown(): String = buildString {
 /** Text from the data, made safe to put in a Markdown table (it's shown on GitHub). */
 private fun escapeMarkdown(text: String): String =
     text.replace("\\", "\\\\").replace("|", "\\|").replace("<", "&lt;").replace(">", "&gt;").replace("`", "\\`")
-        .replace("@", "@​").replace("\n", " ").take(500)
+        .replace("@", "@\u200B").replace("\n", " ").take(500)

@@ -1,6 +1,10 @@
 namespace Nitrate.MetadataDb.Database;
 
-/// <summary>Text in several languages: language tag to text.</summary>
+/// <summary>
+/// Text in several languages: language tag to text. Every text is cleaned with
+/// <see cref="TextSafety.Clean(string?)"/> as it comes in, so whatever the plugin hands on is free
+/// of markup and unsafe characters.
+/// </summary>
 public sealed class Localized
 {
     private readonly IReadOnlyDictionary<string, string> _byLanguage;
@@ -8,7 +12,10 @@ public sealed class Localized
     /// <summary>Initializes a new instance of the <see cref="Localized"/> class.</summary>
     public Localized(IReadOnlyDictionary<string, string> byLanguage)
     {
-        _byLanguage = byLanguage;
+        _byLanguage = byLanguage
+            .Select(p => (p.Key, Value: TextSafety.Clean(p.Value)))
+            .Where(p => p.Value is not null)
+            .ToDictionary(p => p.Key, p => p.Value!, StringComparer.Ordinal);
     }
 
     /// <summary>Gets nothing in any language.</summary>
@@ -171,3 +178,33 @@ public sealed record SeasonRecord(string SeriesId, string Ordering, int Number, 
 
 /// <summary>A search result: an entry, its titles in every language, and its year.</summary>
 public sealed record SearchHit(string Id, Localized Titles, int? Year, bool ExactTitle);
+
+/// <summary>Where a value came from: a source the entry lists, and whether an AI wrote it from that source.</summary>
+public sealed record ProvenanceRecord(string Source, bool AiGenerated);
+
+/// <summary>An entry's record in a source: <c>wikidata</c> and an item (<c>Q123</c>), or <c>wikipedia:en</c> and an article title.</summary>
+public sealed record EntrySourceRecord(string Source, string SourceId, string Retrieved);
+
+/// <summary>A series or movie marked complete and accurate: since when, and why.</summary>
+public sealed record LockRecord(string Locked, string Reason);
+
+/// <summary>Another title an entry is known by.</summary>
+public sealed record AliasRecord(string Language, string Title);
+
+/// <summary>How complete an entry is (<see cref="MetadataDatabase.Coverage"/>). For people, titles are names and overviews biographies.</summary>
+public sealed record CoverageRecord(
+    string Id,
+    string? OriginalLanguage,
+    IReadOnlyList<string> TitleLanguages,
+    IReadOnlyList<string> OverviewLanguages,
+    int Genres,
+    int Credits,
+    string? AiredOrdering,
+    int Episodes,
+    int EpisodesWithTitle,
+    int EpisodesWithOverview,
+    int EpisodesWithAired,
+    int EpisodesNumbered);
+
+/// <summary>What one episode has: a title, an overview, an air date, and its number in the aired ordering.</summary>
+public sealed record EpisodeCoverageRecord(string Id, int? Season, int? Number, bool HasTitle, bool HasOverview, bool HasAired);
