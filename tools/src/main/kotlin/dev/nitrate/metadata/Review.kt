@@ -132,7 +132,7 @@ private fun governanceAt(trust: String?, locks: String?): Governance = Governanc
 )
 
 /** An entry's values by field (`title.en`, `episodes.<id>.aired`), each with the source its provenance names (null: a contributor's). */
-private fun values(entry: JsonObject?): Map<String, Pair<JsonElement, String?>> {
+internal fun values(entry: JsonObject?): Map<String, Pair<JsonElement, String?>> {
     if (entry == null) return emptyMap()
     val result = linkedMapOf<String, Pair<JsonElement, String?>>()
     fun add(prefix: String, obj: JsonObject) {

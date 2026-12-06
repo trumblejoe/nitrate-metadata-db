@@ -40,6 +40,12 @@ private val USAGE = """Nitrate Metadata DB tools
                              by field, and anything wrong with it: locked entries, governance,
                              false credits, code in text, mass deletions, changed ids. Exits 2
                              when something must be fixed. --audit appends it to the audit log
+  nmdb compare <tv-…|mv-…|pp-…|Q…> [--all] [--offline] [--json]
+                             an entry field by field: our value and its source, what Wikidata
+                             and Wikipedia say now (fetched, nothing written; --offline skips
+                             that), where they differ, and what's missing
+  nmdb coverage [--limit=50] [--csv=<file>] [--json=<file>]
+                             how complete every series and movie is, least complete first
   nmdb suggest-series [--limit=1000]
                              rank the best-known TV series not imported yet (by number of
                              Wikipedia editions, from Wikidata) and write them into
@@ -65,6 +71,8 @@ fun main(args: Array<String>) {
         "trust" -> exitProcess(governance { setTrusted(Path("."), arg(args.toList(), 1), true, option(args.toList(), "note")) })
         "untrust" -> exitProcess(governance { setTrusted(Path("."), arg(args.toList(), 1), false) })
         "review" -> exitProcess(runReview(args.toList().drop(1)))
+        "compare" -> exitProcess(runCompare(args.toList().drop(1)))
+        "coverage" -> exitProcess(runCoverage(args.toList().drop(1)))
         "suggest-series" -> exitProcess(runSuggest(args.drop(1)))
         "remove-source" -> exitProcess(runRemoveSource(args.getOrNull(1), Path(args.getOrNull(2) ?: ".")))
         else -> {
@@ -199,6 +207,26 @@ private fun runReview(args: List<String>): Int {
 }
 
 private fun compactJson(text: String) = kotlinx.serialization.json.Json.encodeToString(kotlinx.serialization.json.JsonElement.serializer(), DataJson.parseToJsonElement(text))
+
+private fun runCompare(args: List<String>): Int {
+    val id = args.firstOrNull { !it.startsWith("--") } ?: run { println("compare needs an id (tv-…, mv-…, pp-…) or a Wikidata item (Q…)"); return 2 }
+    val comparison = try {
+        compareEntry(Path("."), id, fetch = "--offline" !in args)
+    } catch (e: IllegalArgumentException) {
+        println(e.message)
+        return 1
+    }
+    if ("--json" in args) println(DataJson.encodeToString(Comparison.serializer(), comparison)) else print(comparisonText(comparison, "--all" in args))
+    return 0
+}
+
+private fun runCoverage(args: List<String>): Int {
+    val report = coverageReport(validate(Path(".")).database)
+    option(args, "csv")?.let { Path(it).writeText(coverageCsv(report)) }
+    option(args, "json")?.let { Path(it).writeText(DataJson.encodeToString(kotlinx.serialization.builtins.ListSerializer(EntryCoverage.serializer()), report)) }
+    print(coverageMarkdown(report, option(args, "limit")?.toIntOrNull() ?: 50))
+    return 0
+}
 
 private fun runSuggest(args: List<String>): Int {
     val limit = args.firstOrNull { it.startsWith("--limit=") }?.substringAfter('=')?.toIntOrNull() ?: 1000

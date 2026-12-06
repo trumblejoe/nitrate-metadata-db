@@ -86,7 +86,12 @@ class Importer(
     private val editions: Collection<String> = WIKIPEDIA_EDITIONS.keys,
     /** English episode lists from Wikimedia's download (`nmdb wikipedia-download`), if there is a finished one. */
     episodeLists: EpisodeListStore? = null,
+    /** Work out what the sources say now without writing anything (nmdb compare); see [freshEntries]. */
+    private val dryRun: Boolean = false,
 ) {
+    /** In a dry run: each entry as the sources give it now, by id, before merging with what's stored. */
+    val freshEntries = linkedMapOf<String, JsonObject>()
+
     private val wikidata = Wikidata(http, LABEL_LANGUAGES.keys)
     private val wikipedia = Wikipedia(http, episodeLists)
     private val today = LocalDate.now(ZoneOffset.UTC).toString()
@@ -105,7 +110,7 @@ class Importer(
     fun series(item: String) {
         val e = wikidata.entity(item) ?: return note("$item: not found on Wikidata")
         val old = existing.series.values.firstOrNull { it.externalIds[WIKIDATA] == item }
-        if (old != null && old.id in existing.governance.lockedIds) return note("$item: ${old.id} is locked (governance/locks.json), left as it is")
+        if (!dryRun && old != null && old.id in existing.governance.lockedIds) return note("$item: ${old.id} is locked (governance/locks.json), left as it is")
         val p = Recorder(today).also { it.record(WIKIDATA, item) }
         val name = e.label() ?: item
         println("Series $item, $name")
@@ -181,6 +186,10 @@ class Importer(
         ).let { it.copy(sources = p.records, provenance = p.provenance) }
         if (fresh.lastAired == null && lastAired != null) note("$item ($name): end date before start date on Wikidata, left out")
 
+        if (dryRun) {
+            freshEntries[fresh.id] = encode(Series.serializer(), fresh)
+            return
+        }
         val merged = merge(old?.let { encode(Series.serializer(), it) }, encode(Series.serializer(), fresh), isSeries = true, what = "$item ($name)")
         save(pathFor(fresh.id), Series.serializer(), merged)
     }
@@ -188,7 +197,7 @@ class Importer(
     fun movie(item: String) {
         val e = wikidata.entity(item) ?: return note("$item: not found on Wikidata")
         val old = existing.movies.values.firstOrNull { it.externalIds[WIKIDATA] == item }
-        if (old != null && old.id in existing.governance.lockedIds) return note("$item: ${old.id} is locked (governance/locks.json), left as it is")
+        if (!dryRun && old != null && old.id in existing.governance.lockedIds) return note("$item: ${old.id} is locked (governance/locks.json), left as it is")
         val p = Recorder(today).also { it.record(WIKIDATA, item) }
         val name = e.label() ?: item
         println("Movie $item, $name")
@@ -228,6 +237,10 @@ class Importer(
             credits = credits(e, p, cast = true, guests = false, "P57" to Role.DIRECTOR, "P58" to Role.WRITER, "P86" to Role.COMPOSER, "P162" to Role.PRODUCER),
         ).let { it.copy(sources = p.records, provenance = p.provenance) }
 
+        if (dryRun) {
+            freshEntries[fresh.id] = encode(Movie.serializer(), fresh)
+            return
+        }
         val merged = merge(old?.let { encode(Movie.serializer(), it) }, encode(Movie.serializer(), fresh), isSeries = false, what = "$item ($name)")
         save(pathFor(fresh.id), Movie.serializer(), merged)
     }
