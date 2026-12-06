@@ -4,6 +4,7 @@ Everything here is under [CC BY-SA 4.0](../LICENSES/CC-BY-SA-4.0.txt), with text
 
 - `series/`, `movies/`, `people/`: one JSON file per entry, at `<folder>/<2 characters of the id>/<id>.json`.
 - `genres.json`: the genres entries may use.
+- `tags.json`: the tags entries may use (themes, moods, settings, eras, styles, content notes), each with a description of when to use it.
 
 The format is described in [`docs/data-format.md`](../docs/data-format.md). Before opening a pull request:
 

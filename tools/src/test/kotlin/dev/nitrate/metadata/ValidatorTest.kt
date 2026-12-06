@@ -176,6 +176,28 @@ class ValidatorTest {
     }
 
     @Test
+    fun `tags must be listed, open-sourced, and AI tags name their source`() {
+        fun tagged(vararg refs: TagRef) = repo(series = listOf(EXAMPLE_SERIES.copy(tags = refs.toList())))
+        assertProblem(tagged(TagRef("heist")), "heist: unknown tag")
+        assertProblem(tagged(TagRef("island"), TagRef("island")), "island listed twice")
+        assertProblem(tagged(TagRef("island", source = "tvdb")), "source tvdb is not one we may use")
+        assertProblem(tagged(TagRef("island", source = "wikipedia")), "source wikipedia is not one we may use")
+        assertProblem(tagged(TagRef("island", aiGenerated = true)), "needs the source it was based on")
+        assertEquals(emptyList(), problems(tagged(TagRef("island", source = "wikidata"), TagRef("storms", source = "wikipedia:pt-br", aiGenerated = true))))
+    }
+
+    @Test
+    fun `the tag list is checked`() {
+        val root = repo()
+        write(root, "tags.json", kotlinx.serialization.builtins.ListSerializer(Tag.serializer()), tags + Tag("Bad Id", TagCategory.MOOD, mapOf("fr" to "Mauvais")))
+        assertProblem(root, "id must be lower case")
+        assertProblem(root, "name needs English")
+        assertProblem(root, "description needs English")
+        root.resolve("data/tags.json").toFile().delete()
+        assertProblem(root, "missing: the list of tags")
+    }
+
+    @Test
     fun `people may have partial dates`() {
         assertEquals(emptyList(), problems(repo(people = listOf(alice.copy(birthDate = "1980", deathDate = "2040-01"), bruno))))
         assertProblem(repo(people = listOf(alice.copy(birthDate = "1980-13"), bruno)), "no month 13")

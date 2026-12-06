@@ -12,6 +12,8 @@ Give Jellyfin servers a dependable, free metadata source for TV and movies, matc
 - **Licenses:** data under CC BY-SA 4.0, so no one can take it and lock it up again; GPL-3.0 for the plugin (it builds on Jellyfin's libraries); AGPL-3.0 for tooling and any service code. See `LICENSE.md`.
 - **AI training:** text and data mining rights are reserved under EU law (Article 4(3) of Directive 2019/790), so the CC BY-SA terms are the only permission to mine or train on the data. The reservation must also be machine-readable: put it in the SQLite file's metadata table, the release manifest and the data dumps, and, if there is ever a website, in `robots.txt` (blocking AI crawlers) and `/.well-known/tdmrep.json`.
 - **Hosting:** none. GitHub Actions builds and publishes, and the plugin queries a local copy of the database. The repo stays private while it is built out; contributors are invited as collaborators. It has to become public, or every server needs a token, before the plugin can be offered to Jellyfin users at large.
+- **Smart tags:** series, episodes and movies carry tags from a shared list (`data/tags.json`): themes, moods, settings, eras, styles and content notes. An AI may suggest tags, but only from the openly licensed data we pulled, never from memory, and each suggestion is marked `ai_generated` with its source so people can confirm or remove it, and admins can leave AI tags out.
+- **AI-written text:** an AI may condense, fill out or translate summaries, using only facts in our openly licensed sources. Such text stays CC BY-SA, credits its source, and will be marked as AI-written (not in the format yet). No summaries are written from an AI's memory: it may misremember, and it can't show its text isn't drawn from TheTVDB or TMDB.
 - **Editing:** in Nitrate, next to its existing *Manage* metadata screen. Nitrate sends edits to the plugin on the server, and the plugin, signed in to GitHub (device flow), opens the pull request, which CI then validates. All GitHub access stays in the plugin: Nitrate never holds a GitHub token.
 
 ## Pieces
@@ -49,6 +51,7 @@ Lookup should also work from ids the library already has (TVDB, TMDB, IMDb ids i
 - **Movies**: titles, overview, tagline, release dates per country, collections, ratings, runtime, studios.
 - **People and credits**: cast with character names and order, crew with jobs, per series/episode/movie.
 - **Artwork**: typed, language-tagged, with size, uploader and vote/score.
+- **Tags**: themes, moods, settings, eras, styles and content notes, each marked with its source and whether an AI suggested it.
 - **Translations** for every text field.
 - **External ids**: TVDB, TMDB, IMDb, Wikidata, AniDB and others, so items can be matched across sources.
 

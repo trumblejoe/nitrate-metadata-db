@@ -13,7 +13,7 @@ namespace Nitrate.MetadataDb.Database;
 public sealed partial class MetadataDatabase
 {
     /// <summary>The schema versions this plugin reads.</summary>
-    public const int SupportedSchemaVersion = 2;
+    public const int SupportedSchemaVersion = 3;
 
     private readonly string _path;
 
@@ -101,7 +101,7 @@ public sealed partial class MetadataDatabase
         return new SeriesRecord(
             id, r.GetString(0), StringOrNull(r, 1), StringOrNull(r, 2), StringOrNull(r, 3), IntOrNull(r, 4), IntOrNull(r, 5),
             Texts(c, id), ExternalIds(c, id), Genres(c, id), Values(c, id, "network"), Values(c, id, "country"),
-            Pairs(c, "SELECT country, rating FROM content_ratings WHERE entity_id = $id", id), Credits(c, id));
+            Pairs(c, "SELECT country, rating FROM content_ratings WHERE entity_id = $id", id), Credits(c, id), Tags(c, id));
     });
 
     /// <summary>A movie, or null.</summary>
@@ -127,7 +127,7 @@ public sealed partial class MetadataDatabase
         return new MovieRecord(
             id, r.GetString(0), IntOrNull(r, 1), IntOrNull(r, 2), Texts(c, id), ExternalIds(c, id), Genres(c, id),
             Values(c, id, "studio"), Values(c, id, "country"),
-            Pairs(c, "SELECT country, rating FROM content_ratings WHERE entity_id = $id", id), releases, Credits(c, id));
+            Pairs(c, "SELECT country, rating FROM content_ratings WHERE entity_id = $id", id), releases, Credits(c, id), Tags(c, id));
     });
 
     /// <summary>A person, or null.</summary>
@@ -244,7 +244,7 @@ public sealed partial class MetadataDatabase
             }
         }
 
-        return new EpisodeRecord(id, seriesId, aired, runtime, Texts(c, id), ExternalIds(c, id), Credits(c, id), season, number, placement);
+        return new EpisodeRecord(id, seriesId, aired, runtime, Texts(c, id), ExternalIds(c, id), Credits(c, id), season, number, placement, Tags(c, id));
     });
 
     /// <summary>The database's <c>meta</c> values (license, credit, schema version, reservation).</summary>
@@ -416,6 +416,34 @@ public sealed partial class MetadataDatabase
 
     private static List<Localized> Genres(SqliteConnection c, string id) =>
         Values(c, id, "genre").Select(g => Localized(c, g, "name")).Where(l => l.All.Count > 0).ToList();
+
+    private static List<TagRecord> Tags(SqliteConnection c, string id)
+    {
+        var rows = new List<(string Tag, string Category, string? Source, bool Ai)>();
+        using (var command = Command(c, "SELECT t.tag, g.category, t.source, t.ai_generated FROM entity_tags t JOIN tags g ON g.id = t.tag WHERE t.entity_id = $id ORDER BY t.position", ("$id", id)))
+        using (var r = command.ExecuteReader())
+        {
+            while (r.Read())
+            {
+                rows.Add((r.GetString(0), r.GetString(1), StringOrNull(r, 2), r.GetInt32(3) != 0));
+            }
+        }
+
+        return rows.Select(row => new TagRecord(row.Tag, row.Category, TagName(c, row.Tag), row.Source, row.Ai)).ToList();
+    }
+
+    private static Localized TagName(SqliteConnection c, string tag)
+    {
+        using var command = Command(c, "SELECT lang, value FROM tag_texts WHERE tag = $t AND field = 'name'", ("$t", tag));
+        using var r = command.ExecuteReader();
+        var byLanguage = new Dictionary<string, string>(StringComparer.Ordinal);
+        while (r.Read())
+        {
+            byLanguage[r.GetString(0)] = r.GetString(1);
+        }
+
+        return new Localized(byLanguage);
+    }
 
     private static List<CreditRecord> Credits(SqliteConnection c, string id)
     {

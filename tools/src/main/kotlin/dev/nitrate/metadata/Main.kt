@@ -45,7 +45,7 @@ private fun runValidate(root: Path): Int {
     }
     val db = result.database
     val counts = "${db.series.size} series (${db.series.values.sumOf { it.episodes.size }} episodes), " +
-        "${db.movies.size} movies, ${db.people.size} people, ${db.genres.size} genres"
+        "${db.movies.size} movies, ${db.people.size} people, ${db.genres.size} genres, ${db.tags.size} tags"
     return if (result.problems.isEmpty()) {
         println("OK: $counts")
         0
@@ -85,6 +85,7 @@ private fun runFormat(root: Path): Int {
         val relative = data.relativize(path).toString().replace('\\', '/')
         val serializer: KSerializer<*> = when {
             relative == "genres.json" -> ListSerializer(Genre.serializer())
+            relative == "tags.json" -> ListSerializer(Tag.serializer())
             relative.startsWith("series/") -> Series.serializer()
             relative.startsWith("movies/") -> Movie.serializer()
             relative.startsWith("people/") -> Person.serializer()

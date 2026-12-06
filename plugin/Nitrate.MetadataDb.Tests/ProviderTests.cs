@@ -1,6 +1,8 @@
 using Jellyfin.Data.Enums;
 using MediaBrowser.Controller.Providers;
 using MediaBrowser.Model.Entities;
+using Nitrate.MetadataDb.Configuration;
+using Nitrate.MetadataDb.Database;
 using Nitrate.MetadataDb.Providers;
 using Xunit;
 
@@ -25,6 +27,7 @@ public class ProviderTests
         Assert.Equal(new DateTime(2020, 4, 10, 0, 0, 0, DateTimeKind.Utc), s.EndDate);
         Assert.Equal(["Drama", "Mystery"], s.Genres);
         Assert.Equal(["Example One"], s.Studios);
+        Assert.Equal(["Island", "Isolation"], s.Tags);
         Assert.Equal(["United Kingdom"], s.ProductionLocations);
         Assert.Equal("15", s.OfficialRating);
         Assert.Equal(TimeSpan.FromMinutes(45).Ticks, s.RunTimeTicks);
@@ -173,6 +176,22 @@ public class ProviderTests
         Assert.Equal(2021, m.ProductionYear);
         Assert.Equal("999002", m.ProviderIds["Tmdb"]);
         Assert.Equal([PersonKind.Actor, PersonKind.Director], result.People.Select(p => p.Type));
+        Assert.Equal(["Island"], m.Tags);
+    }
+
+    [Fact]
+    public void TagsFollowTheSettings()
+    {
+        var series = Example.Database().Series(Example.Series)!;
+        Assert.Equal(["Island", "Isolation"], Lookup.Tags(series.Tags, "en", new PluginConfiguration()));
+        Assert.Equal(["Island"], Lookup.Tags(series.Tags, "en", new PluginConfiguration { AddAiTags = false }));
+        Assert.Empty(Lookup.Tags(series.Tags, "en", new PluginConfiguration { AddTags = false }));
+        var isolation = series.Tags.Single(t => t.Id == "isolation");
+        Assert.Equal(("theme", "wikipedia:en", true), (isolation.Category, isolation.Source, isolation.AiGenerated));
+
+        var note = new TagRecord("flashing_lights", "content_note", new Localized(new Dictionary<string, string> { ["en"] = "Flashing lights" }), null, false);
+        Assert.Equal(["Flashing lights"], Lookup.Tags([note], "en", new PluginConfiguration()));
+        Assert.Empty(Lookup.Tags([note], "en", new PluginConfiguration { AddContentNotes = false }));
     }
 
     [Fact]

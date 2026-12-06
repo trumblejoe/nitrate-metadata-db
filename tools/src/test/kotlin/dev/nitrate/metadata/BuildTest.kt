@@ -71,6 +71,13 @@ class BuildTest {
         assertEquals(listOf("absolute absolute 1", "aired aired 1", "dvd dvd 1"), query(out, "SELECT ordering, type, is_default FROM orderings WHERE series_id = ? ORDER BY ordering", SERIES) {
             "${it.getString(1)} ${it.getString(2)} ${it.getInt(3)}"
         })
+        assertEquals(listOf("island null 0", "isolation wikipedia:en 1"), query(out, "SELECT tag, source, ai_generated FROM entity_tags WHERE entity_id = ? ORDER BY position", SERIES) {
+            "${it.getString(1)} ${it.getString(2)} ${it.getInt(3)}"
+        })
+        assertEquals(listOf("storms"), strings(out, "SELECT tag FROM entity_tags WHERE entity_id = ?", E2))
+        assertEquals(listOf("setting Île"), query(out, "SELECT category, value FROM tags JOIN tag_texts ON tag = id WHERE id = 'island' AND field = 'name' AND lang = 'fr'") {
+            "${it.getString(1)} ${it.getString(2)}"
+        })
         assertEquals(listOf("Specials"), strings(out, "SELECT value FROM season_texts WHERE series_id = ? AND ordering = 'aired' AND number = 0", SERIES))
     }
 

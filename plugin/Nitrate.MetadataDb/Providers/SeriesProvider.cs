@@ -55,6 +55,7 @@ public class SeriesProvider : IRemoteMetadataProvider<Series, SeriesInfo>
             ProductionYear = s.Year,
             RunTimeTicks = Lookup.Ticks(s.RuntimeMinutes),
             Genres = s.Genres.Select(g => g.Text(lang, null)).OfType<string>().ToArray(),
+            Tags = Lookup.Tags(s.Tags, lang),
             Studios = s.Networks.ToArray(),
             ProductionLocations = Lookup.Countries(s.Countries),
             OfficialRating = Lookup.Rating(s.ContentRatings, info.MetadataCountryCode),

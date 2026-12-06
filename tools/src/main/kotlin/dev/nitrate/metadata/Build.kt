@@ -20,7 +20,7 @@ import kotlinx.serialization.Serializable
 // The build is deterministic: the same data gives the same bytes (rows go in sorted, nothing
 // time- or machine-dependent is stored), so a release is only needed when the hash changes.
 
-const val SCHEMA_VERSION = 2
+const val SCHEMA_VERSION = 3
 const val DATABASE_FILE = "nitrate-metadata.sqlite"
 const val ARCHIVE_FILE = "$DATABASE_FILE.gz"
 const val MANIFEST_FILE = "nitrate-metadata.json"
@@ -102,6 +102,13 @@ private val SCHEMA = """
     CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL) WITHOUT ROWID;
 
     CREATE TABLE genres (id TEXT PRIMARY KEY) WITHOUT ROWID;
+    -- category is theme, mood, setting, time_period, style or content_note.
+    CREATE TABLE tags (id TEXT PRIMARY KEY, category TEXT NOT NULL) WITHOUT ROWID;
+    -- Tag names and descriptions: field is name or description.
+    CREATE TABLE tag_texts (
+        tag TEXT NOT NULL, field TEXT NOT NULL, lang TEXT NOT NULL, value TEXT NOT NULL,
+        PRIMARY KEY (tag, field, lang)
+    ) WITHOUT ROWID;
     CREATE TABLE series (
         id TEXT PRIMARY KEY, original_language TEXT NOT NULL, status TEXT,
         first_aired TEXT, last_aired TEXT, year INTEGER, runtime_minutes INTEGER
@@ -132,6 +139,13 @@ private val SCHEMA = """
         entity_id TEXT NOT NULL, kind TEXT NOT NULL, position INTEGER NOT NULL, value TEXT NOT NULL,
         PRIMARY KEY (entity_id, kind, position)
     ) WITHOUT ROWID;
+    -- Tags on series, episodes and movies. source is where the tag came from (null means a contributor),
+    -- ai_generated is 1 when an AI suggested it from that source.
+    CREATE TABLE entity_tags (
+        entity_id TEXT NOT NULL, position INTEGER NOT NULL, tag TEXT NOT NULL, source TEXT, ai_generated INTEGER NOT NULL,
+        PRIMARY KEY (entity_id, position)
+    ) WITHOUT ROWID;
+    CREATE INDEX entity_tags_by_tag ON entity_tags (tag);
     CREATE TABLE content_ratings (
         entity_id TEXT NOT NULL, country TEXT NOT NULL, rating TEXT NOT NULL,
         PRIMARY KEY (entity_id, country)
@@ -225,6 +239,11 @@ private class SqliteWriter(private val connection: Connection) {
             insert("genres", genre.id)
             texts(genre.id, "name", genre.name)
         }
+        db.tags.sortedBy { it.id }.forEach { tag ->
+            insert("tags", tag.id, tag.category.serialName())
+            tag.name.toSortedMap().forEach { (lang, text) -> insert("tag_texts", tag.id, "name", lang, text) }
+            tag.description.toSortedMap().forEach { (lang, text) -> insert("tag_texts", tag.id, "description", lang, text) }
+        }
         db.series.values.sortedBy { it.id }.forEach(::series)
         db.movies.values.sortedBy { it.id }.forEach(::movie)
         db.people.values.sortedBy { it.id }.forEach(::person)
@@ -240,12 +259,14 @@ private class SqliteWriter(private val connection: Connection) {
         values(s.id, "country", s.countries)
         values(s.id, "genre", s.genres)
         values(s.id, "network", s.networks)
+        tags(s.id, s.tags)
         common(s.id, s.contentRatings, s.externalIds, s.credits)
 
         s.episodes.sortedBy { it.id }.forEach { e ->
             insert("episodes", e.id, s.id, e.aired, e.runtimeMinutes)
             texts(e.id, "title", e.title)
             texts(e.id, "overview", e.overview)
+            tags(e.id, e.tags)
             common(e.id, emptyMap(), e.externalIds, e.credits)
         }
         s.orderings.toSortedMap().forEach { (name, ordering) ->
@@ -279,6 +300,7 @@ private class SqliteWriter(private val connection: Connection) {
         values(m.id, "country", m.countries)
         values(m.id, "genre", m.genres)
         values(m.id, "studio", m.studios)
+        tags(m.id, m.tags)
         m.releaseDates.forEachIndexed { i, r -> insert("release_dates", m.id, i, r.country, r.date, r.type.name.lowercase()) }
         common(m.id, m.contentRatings, m.externalIds, m.credits)
     }
@@ -307,6 +329,10 @@ private class SqliteWriter(private val connection: Connection) {
 
     private fun values(id: String, kind: String, values: List<String>) {
         values.forEachIndexed { i, v -> insert("entity_values", id, kind, i, v) }
+    }
+
+    private fun tags(id: String, tags: List<TagRef>) {
+        tags.forEachIndexed { i, t -> insert("entity_tags", id, i, t.tag, t.source, if (t.aiGenerated) 1 else 0) }
     }
 
     private fun searchable(id: String, titles: Map<String, String>, aliases: List<Alias>) {

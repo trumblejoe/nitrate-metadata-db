@@ -91,7 +91,8 @@ public sealed record SeriesRecord(
     IReadOnlyList<string> Networks,
     IReadOnlyList<string> Countries,
     IReadOnlyDictionary<string, string> ContentRatings,
-    IReadOnlyList<CreditRecord> Credits)
+    IReadOnlyList<CreditRecord> Credits,
+    IReadOnlyList<TagRecord> Tags)
     : Entry(Id, Texts, ExternalIds);
 
 /// <summary>A movie.</summary>
@@ -107,7 +108,8 @@ public sealed record MovieRecord(
     IReadOnlyList<string> Countries,
     IReadOnlyDictionary<string, string> ContentRatings,
     IReadOnlyList<ReleaseRecord> Releases,
-    IReadOnlyList<CreditRecord> Credits)
+    IReadOnlyList<CreditRecord> Credits,
+    IReadOnlyList<TagRecord> Tags)
     : Entry(Id, Texts, ExternalIds);
 
 /// <summary>A release of a movie.</summary>
@@ -134,8 +136,17 @@ public sealed record EpisodeRecord(
     IReadOnlyList<CreditRecord> Credits,
     int? Season,
     int? Number,
-    SpecialPlacementRecord? Placement)
+    SpecialPlacementRecord? Placement,
+    IReadOnlyList<TagRecord> Tags)
     : Entry(Id, Texts, ExternalIds);
+
+/// <summary>A tag on an entry: what it's about, its mood, setting, era, style, or a content note.</summary>
+/// <param name="Id">The tag's id, e.g. <c>heist</c>.</param>
+/// <param name="Category">theme, mood, setting, time_period, style or content_note.</param>
+/// <param name="Name">The tag's name in each language.</param>
+/// <param name="Source">The open source it is based on (wikidata, tvmaze, wikipedia:en), or null when a contributor added it.</param>
+/// <param name="AiGenerated">Whether an AI suggested it from <paramref name="Source"/>.</param>
+public sealed record TagRecord(string Id, string Category, Localized Name, string? Source, bool AiGenerated);
 
 /// <summary>Where a special falls among the regular episodes.</summary>
 public sealed record SpecialPlacementRecord(int? AirsBeforeSeason, int? AirsBeforeEpisode, int? AirsAfterSeason);

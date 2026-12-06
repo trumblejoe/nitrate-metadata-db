@@ -1,0 +1,542 @@
+[
+  {
+    "id": "ancient",
+    "category": "time_period",
+    "name": {
+      "en": "Ancient world"
+    },
+    "description": {
+      "en": "Antiquity, up to about 500 AD."
+    }
+  },
+  {
+    "id": "animal_harm",
+    "category": "content_note",
+    "name": {
+      "en": "Animal harm"
+    },
+    "description": {
+      "en": "Animals are harmed or killed on screen."
+    }
+  },
+  {
+    "id": "anthology",
+    "category": "style",
+    "name": {
+      "en": "Anthology"
+    },
+    "description": {
+      "en": "Each episode or season tells a separate story."
+    }
+  },
+  {
+    "id": "artificial_intelligence",
+    "category": "theme",
+    "name": {
+      "en": "Artificial intelligence"
+    },
+    "description": {
+      "en": "Thinking machines or AI are central."
+    }
+  },
+  {
+    "id": "based_on_book",
+    "category": "style",
+    "name": {
+      "en": "Based on a book"
+    },
+    "description": {
+      "en": "Adapted from a novel, story or comic."
+    }
+  },
+  {
+    "id": "based_on_true_story",
+    "category": "style",
+    "name": {
+      "en": "Based on a true story"
+    },
+    "description": {
+      "en": "Draws on real events or people."
+    }
+  },
+  {
+    "id": "big_city",
+    "category": "setting",
+    "name": {
+      "en": "Big city"
+    },
+    "description": {
+      "en": "The city is a big part of the story."
+    }
+  },
+  {
+    "id": "black_and_white",
+    "category": "style",
+    "name": {
+      "en": "Black and white"
+    },
+    "description": {
+      "en": "Filmed in black and white."
+    }
+  },
+  {
+    "id": "coming_of_age",
+    "category": "theme",
+    "name": {
+      "en": "Coming of age"
+    },
+    "description": {
+      "en": "Growing up: a young character's move toward adulthood."
+    }
+  },
+  {
+    "id": "competition",
+    "category": "theme",
+    "name": {
+      "en": "Competition"
+    },
+    "description": {
+      "en": "Contestants compete, as in a contest or tournament."
+    }
+  },
+  {
+    "id": "conspiracy",
+    "category": "theme",
+    "name": {
+      "en": "Conspiracy"
+    },
+    "description": {
+      "en": "A hidden plot by powerful people is uncovered."
+    }
+  },
+  {
+    "id": "cozy",
+    "category": "mood",
+    "name": {
+      "en": "Cozy"
+    },
+    "description": {
+      "en": "Gentle and comforting, low stakes."
+    }
+  },
+  {
+    "id": "dark",
+    "category": "mood",
+    "name": {
+      "en": "Dark"
+    },
+    "description": {
+      "en": "Bleak or grim in tone."
+    }
+  },
+  {
+    "id": "drug_use",
+    "category": "content_note",
+    "name": {
+      "en": "Drug use"
+    },
+    "description": {
+      "en": "Drug use is shown."
+    }
+  },
+  {
+    "id": "dystopia",
+    "category": "theme",
+    "name": {
+      "en": "Dystopia"
+    },
+    "description": {
+      "en": "A society gone badly wrong, usually by design."
+    }
+  },
+  {
+    "id": "far_future",
+    "category": "time_period",
+    "name": {
+      "en": "Far future"
+    },
+    "description": {
+      "en": "Centuries or more ahead."
+    }
+  },
+  {
+    "id": "feel_good",
+    "category": "mood",
+    "name": {
+      "en": "Feel-good"
+    },
+    "description": {
+      "en": "Upbeat and leaves you happier."
+    }
+  },
+  {
+    "id": "flashing_lights",
+    "category": "content_note",
+    "name": {
+      "en": "Flashing lights"
+    },
+    "description": {
+      "en": "Strobe or flashing light sequences that may affect photosensitive viewers."
+    }
+  },
+  {
+    "id": "found_family",
+    "category": "theme",
+    "name": {
+      "en": "Found family"
+    },
+    "description": {
+      "en": "Unrelated characters become a family to each other."
+    }
+  },
+  {
+    "id": "friendship",
+    "category": "theme",
+    "name": {
+      "en": "Friendship"
+    },
+    "description": {
+      "en": "Friendship is the heart of the story."
+    }
+  },
+  {
+    "id": "gore",
+    "category": "content_note",
+    "name": {
+      "en": "Gore"
+    },
+    "description": {
+      "en": "Blood, injury or bodily harm shown in detail."
+    }
+  },
+  {
+    "id": "graphic_violence",
+    "category": "content_note",
+    "name": {
+      "en": "Graphic violence"
+    },
+    "description": {
+      "en": "Violence shown in explicit detail."
+    }
+  },
+  {
+    "id": "heist",
+    "category": "theme",
+    "name": {
+      "en": "Heist"
+    },
+    "description": {
+      "en": "A planned robbery or con is central to the story."
+    }
+  },
+  {
+    "id": "hospital",
+    "category": "setting",
+    "name": {
+      "en": "Hospital"
+    },
+    "description": {
+      "en": "Set mostly in a hospital."
+    }
+  },
+  {
+    "id": "island",
+    "category": "setting",
+    "name": {
+      "en": "Island"
+    },
+    "description": {
+      "en": "Set mostly on an island."
+    }
+  },
+  {
+    "id": "isolation",
+    "category": "theme",
+    "name": {
+      "en": "Isolation"
+    },
+    "description": {
+      "en": "Characters are cut off from the rest of the world."
+    }
+  },
+  {
+    "id": "jump_scares",
+    "category": "content_note",
+    "name": {
+      "en": "Jump scares"
+    },
+    "description": {
+      "en": "Sudden frights designed to startle."
+    }
+  },
+  {
+    "id": "kitchen",
+    "category": "setting",
+    "name": {
+      "en": "Kitchen"
+    },
+    "description": {
+      "en": "Set in kitchens or restaurants; cooking is central."
+    }
+  },
+  {
+    "id": "medieval",
+    "category": "time_period",
+    "name": {
+      "en": "Medieval"
+    },
+    "description": {
+      "en": "Roughly 500 to 1500 AD."
+    }
+  },
+  {
+    "id": "miniseries",
+    "category": "style",
+    "name": {
+      "en": "Miniseries"
+    },
+    "description": {
+      "en": "A single, closed story told in a set number of episodes."
+    }
+  },
+  {
+    "id": "mockumentary",
+    "category": "style",
+    "name": {
+      "en": "Mockumentary"
+    },
+    "description": {
+      "en": "Fiction filmed as if it were a documentary."
+    }
+  },
+  {
+    "id": "near_future",
+    "category": "time_period",
+    "name": {
+      "en": "Near future"
+    },
+    "description": {
+      "en": "A future close to our own time."
+    }
+  },
+  {
+    "id": "non_linear",
+    "category": "style",
+    "name": {
+      "en": "Non-linear"
+    },
+    "description": {
+      "en": "Told out of chronological order."
+    }
+  },
+  {
+    "id": "politics",
+    "category": "theme",
+    "name": {
+      "en": "Politics"
+    },
+    "description": {
+      "en": "Elections, government or political power struggles."
+    }
+  },
+  {
+    "id": "prehistoric",
+    "category": "time_period",
+    "name": {
+      "en": "Prehistoric"
+    },
+    "description": {
+      "en": "Before written history."
+    }
+  },
+  {
+    "id": "prison",
+    "category": "setting",
+    "name": {
+      "en": "Prison"
+    },
+    "description": {
+      "en": "Set mostly in a prison."
+    }
+  },
+  {
+    "id": "quirky",
+    "category": "mood",
+    "name": {
+      "en": "Quirky"
+    },
+    "description": {
+      "en": "Offbeat, odd humor or style."
+    }
+  },
+  {
+    "id": "remake",
+    "category": "style",
+    "name": {
+      "en": "Remake"
+    },
+    "description": {
+      "en": "A new version of an earlier film or show."
+    }
+  },
+  {
+    "id": "revenge",
+    "category": "theme",
+    "name": {
+      "en": "Revenge"
+    },
+    "description": {
+      "en": "A character's drive for revenge shapes the story."
+    }
+  },
+  {
+    "id": "school",
+    "category": "setting",
+    "name": {
+      "en": "School"
+    },
+    "description": {
+      "en": "Set mostly at a school or university."
+    }
+  },
+  {
+    "id": "self_harm",
+    "category": "content_note",
+    "name": {
+      "en": "Self-harm"
+    },
+    "description": {
+      "en": "Self-harm or suicide is shown or discussed."
+    }
+  },
+  {
+    "id": "sexual_content",
+    "category": "content_note",
+    "name": {
+      "en": "Sexual content"
+    },
+    "description": {
+      "en": "Sex scenes or explicit sexual content."
+    }
+  },
+  {
+    "id": "small_town",
+    "category": "setting",
+    "name": {
+      "en": "Small town"
+    },
+    "description": {
+      "en": "Set in a small town or village."
+    }
+  },
+  {
+    "id": "space",
+    "category": "setting",
+    "name": {
+      "en": "Space"
+    },
+    "description": {
+      "en": "Set in outer space or on other planets."
+    }
+  },
+  {
+    "id": "strong_language",
+    "category": "content_note",
+    "name": {
+      "en": "Strong language"
+    },
+    "description": {
+      "en": "Frequent swearing."
+    }
+  },
+  {
+    "id": "survival",
+    "category": "theme",
+    "name": {
+      "en": "Survival"
+    },
+    "description": {
+      "en": "Staying alive against nature, disaster or pursuers."
+    }
+  },
+  {
+    "id": "tense",
+    "category": "mood",
+    "name": {
+      "en": "Tense"
+    },
+    "description": {
+      "en": "Suspenseful; keeps you on edge."
+    }
+  },
+  {
+    "id": "the_1920s",
+    "category": "time_period",
+    "name": {
+      "en": "1920s"
+    },
+    "description": {
+      "en": "Set in the 1920s."
+    }
+  },
+  {
+    "id": "the_1960s",
+    "category": "time_period",
+    "name": {
+      "en": "1960s"
+    },
+    "description": {
+      "en": "Set in the 1960s."
+    }
+  },
+  {
+    "id": "the_1980s",
+    "category": "time_period",
+    "name": {
+      "en": "1980s"
+    },
+    "description": {
+      "en": "Set in the 1980s."
+    }
+  },
+  {
+    "id": "thought_provoking",
+    "category": "mood",
+    "name": {
+      "en": "Thought-provoking"
+    },
+    "description": {
+      "en": "Raises questions that stay with you."
+    }
+  },
+  {
+    "id": "time_travel",
+    "category": "theme",
+    "name": {
+      "en": "Time travel"
+    },
+    "description": {
+      "en": "Characters travel through time, or time loops."
+    }
+  },
+  {
+    "id": "victorian",
+    "category": "time_period",
+    "name": {
+      "en": "Victorian era"
+    },
+    "description": {
+      "en": "Roughly 1837 to 1901."
+    }
+  },
+  {
+    "id": "workplace",
+    "category": "theme",
+    "name": {
+      "en": "Workplace"
+    },
+    "description": {
+      "en": "Life and relationships at a job."
+    }
+  }
+]

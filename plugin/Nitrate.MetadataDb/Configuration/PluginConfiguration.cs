@@ -13,4 +13,13 @@ public class PluginConfiguration : BasePluginConfiguration
     /// Empty: signing in is not offered.
     /// </summary>
     public string GitHubClientId { get; set; } = string.Empty;
+
+    /// <summary>Gets or sets a value indicating whether tags (themes, moods, settings, eras, styles) are added to items.</summary>
+    public bool AddTags { get; set; } = true;
+
+    /// <summary>Gets or sets a value indicating whether content notes (flashing lights, graphic violence) are added as tags too.</summary>
+    public bool AddContentNotes { get; set; } = true;
+
+    /// <summary>Gets or sets a value indicating whether tags an AI suggested are added, not only those people chose.</summary>
+    public bool AddAiTags { get; set; } = true;
 }

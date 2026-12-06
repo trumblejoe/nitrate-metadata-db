@@ -71,6 +71,7 @@ public class EpisodeProvider : IRemoteMetadataProvider<Episode, EpisodeInfo>
             PremiereDate = Lookup.Date(first.Aired),
             ProductionYear = Lookup.Date(first.Aired)?.Year,
             RunTimeTicks = episodes.Sum(e => e.RuntimeMinutes ?? 0) is > 0 and var minutes ? Lookup.Ticks(minutes) : null,
+            Tags = Lookup.Tags(episodes.SelectMany(e => e.Tags), lang),
         };
         if (first.Season == 0 && first.Placement is { } placement)
         {

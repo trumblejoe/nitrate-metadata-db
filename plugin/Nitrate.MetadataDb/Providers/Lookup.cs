@@ -4,6 +4,7 @@ using MediaBrowser.Controller.Entities;
 using MediaBrowser.Controller.Providers;
 using MediaBrowser.Model.Entities;
 using MediaBrowser.Model.Providers;
+using Nitrate.MetadataDb.Configuration;
 using Nitrate.MetadataDb.Database;
 
 namespace Nitrate.MetadataDb.Providers;
@@ -11,6 +12,27 @@ namespace Nitrate.MetadataDb.Providers;
 /// <summary>Finding entries for Jellyfin's items, and turning what's found into Jellyfin's fields.</summary>
 internal static class Lookup
 {
+    /// <summary>
+    /// The tag names to give an item, in <paramref name="lang"/> where the tag has it, following the
+    /// plugin's settings (<paramref name="config"/>, or the current configuration).
+    /// </summary>
+    internal static string[] Tags(IEnumerable<TagRecord> tags, string? lang, PluginConfiguration? config = null)
+    {
+        config ??= Plugin.Instance?.Configuration ?? new PluginConfiguration();
+        if (!config.AddTags)
+        {
+            return [];
+        }
+
+        return tags
+            .Where(t => config.AddContentNotes || t.Category != "content_note")
+            .Where(t => config.AddAiTags || !t.AiGenerated)
+            .Select(t => t.Name.Text(lang, null))
+            .OfType<string>()
+            .Distinct(StringComparer.OrdinalIgnoreCase)
+            .ToArray();
+    }
+
     /// <summary>Jellyfin's provider id keys for the database's external id sources.</summary>
     internal static readonly IReadOnlyDictionary<string, string> JellyfinKeys = new Dictionary<string, string>(StringComparer.Ordinal)
     {

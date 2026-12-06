@@ -18,7 +18,7 @@ The build is **deterministic**: the same data and tools give byte-identical file
 
 Release downloads need the repository to be public.
 
-## Schema (version 2)
+## Schema (version 3)
 
 Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. Ids are the ones from the data files; an id's prefix (`tv-`, `ep-`, `mv-`, `pp-`) says what it names. Dates are ISO text (`2019-03-08`; people's dates can be `1956` or `1956-03`).
 
@@ -26,6 +26,8 @@ Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. I
 | --- | --- |
 | `meta` | `schema_version`, `license`, `credit`, `tdm_reservation` |
 | `genres` | Genre ids; their names are in `texts` (field `name`). |
+| `tags` | `id`, `category` (`theme`, `mood`, `setting`, `time_period`, `style`, `content_note`) |
+| `tag_texts` | `tag`, `field` (`name`, `description`), `lang`, `value` |
 | `series` | `id`, `original_language`, `status`, `first_aired`, `last_aired`, `year`, `runtime_minutes` |
 | `movies` | `id`, `original_language`, `year` (earliest release), `runtime_minutes` |
 | `people` | `id`, `birth_date`, `death_date`, `birth_place` |
@@ -33,6 +35,7 @@ Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. I
 | `texts` | Localized text of any entry: `entity_id`, `field` (`title`, `overview`, `tagline`, `name`, `biography`), `lang`, `value` |
 | `aliases` | `entity_id`, `position`, `lang`, `title` |
 | `entity_values` | Ordered lists: `entity_id`, `kind` (`country`, `genre`, `network`, `studio`), `position`, `value` |
+| `entity_tags` | `entity_id` (series, episode or movie), `position`, `tag`, `source` (null: added by a contributor), `ai_generated` (1 or 0); indexed by `tag` |
 | `content_ratings` | `entity_id`, `country`, `rating` |
 | `external_ids` | `entity_id`, `source`, `value` (indexed by `source, value`) |
 | `credits` | `entity_id` (series, episode or movie), `position` (billing order), `person_id`, `role`, `character` |

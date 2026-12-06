@@ -28,6 +28,8 @@ dotnet test plugin/Nitrate.MetadataDb.Tests
 2. else the default ordering of the type the series' **episode order** setting names (Aired, DVD, Absolute, Digital, TV, Alternate or Regional);
 3. else the aired ordering. Specials get Jellyfin's *airs before/after* fields. A file holding several episodes gets all their names.
 
+**Tags.** Series, episodes and movies get the database's tags as Jellyfin tags, in the library's language where a tag has it. On the plugin's page, admins can turn tags off, leave out content notes, or leave out tags an AI suggested.
+
 **Languages.** Text comes in the library's metadata language, else another variant of it, else the original language, else English.
 
 ## The admin API

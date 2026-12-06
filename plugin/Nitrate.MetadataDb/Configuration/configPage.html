@@ -30,6 +30,18 @@
                 <div class="fieldDescription">Signing in lets this server download the database while its repository is private, and will later let the Nitrate apps send corrections through this server. The sign-in stays on the server; the apps never receive it.</div>
 
                 <h3>Settings</h3>
+                <div class="checkboxContainer checkboxContainer-withDescription">
+                    <label><input is="emby-checkbox" type="checkbox" id="AddTags" /><span>Add tags</span></label>
+                    <div class="fieldDescription checkboxFieldDescription">Tag series, episodes and movies with what they're about, their mood, setting, era and style, such as "Heist" or "Small town".</div>
+                </div>
+                <div class="checkboxContainer checkboxContainer-withDescription">
+                    <label><input is="emby-checkbox" type="checkbox" id="AddContentNotes" /><span>Include content notes</span></label>
+                    <div class="fieldDescription checkboxFieldDescription">Also add tags like "Flashing lights" or "Graphic violence" that viewers may want to know about beforehand.</div>
+                </div>
+                <div class="checkboxContainer checkboxContainer-withDescription">
+                    <label><input is="emby-checkbox" type="checkbox" id="AddAiTags" /><span>Include AI-suggested tags</span></label>
+                    <div class="fieldDescription checkboxFieldDescription">Some tags were suggested by an AI from openly licensed sources rather than chosen by a person. Turn this off to use only tags people chose.</div>
+                </div>
                 <div class="inputContainer">
                     <input is="emby-input" type="text" id="Repository" label="Repository (owner/name)" />
                     <div class="fieldDescription">Where the database is released. Change it only for a copy of the repository.</div>
@@ -46,6 +58,7 @@
         (function () {
             var pluginId = '86cf5789-82f2-482f-b482-5a017e2e420b';
             var texts = ['Repository', 'GitHubClientId'];
+            var checks = ['AddTags', 'AddContentNotes', 'AddAiTags'];
             var page = document.querySelector('#NitrateMetadataDbConfigPage');
             var timer = null;
 
@@ -110,6 +123,7 @@
                 load();
                 ApiClient.getPluginConfiguration(pluginId).then(function (config) {
                     texts.forEach(function (k) { q(k).value = config[k] || ''; });
+                    checks.forEach(function (k) { q(k).checked = config[k] !== false; });
                 });
             });
             page.addEventListener('pagehide', function () {
@@ -119,6 +133,7 @@
                 Dashboard.showLoadingMsg();
                 ApiClient.getPluginConfiguration(pluginId).then(function (config) {
                     texts.forEach(function (k) { config[k] = q(k).value.trim(); });
+                    checks.forEach(function (k) { config[k] = q(k).checked; });
                     return ApiClient.updatePluginConfiguration(pluginId, config);
                 }).then(function (result) {
                     Dashboard.processPluginConfigurationUpdateResult(result);

@@ -21,6 +21,7 @@ data class Problem(val file: String, val message: String) {
 /** Everything under `data/` that parsed. */
 class Database(
     val genres: List<Genre>,
+    val tags: List<Tag>,
     val series: Map<String, Series>,
     val movies: Map<String, Movie>,
     val people: Map<String, Person>,
@@ -29,7 +30,14 @@ class Database(
 class Result(val database: Database, val problems: List<Problem>)
 
 private const val GENRES = "genres.json"
-private val ALLOWED_OTHER_FILES = setOf(GENRES, "README.md")
+private const val TAGS = "tags.json"
+private val ALLOWED_OTHER_FILES = setOf(GENRES, TAGS, "README.md")
+
+/**
+ * Sources an entry's tags may be based on: openly licensed ones only (docs/data-format.md, "Sources").
+ * Wikipedia names its language edition, e.g. `wikipedia:en`.
+ */
+private val SOURCE = Regex("^(wikidata|tvmaze|wikipedia:[a-z]{2,3}(-[a-z]+)?)$")
 
 private val LANGUAGE = Regex("^[a-z]{2,3}(-[A-Z][a-z]{3})?(-([A-Z]{2}|[0-9]{3}))?$")
 private val COUNTRY = Regex("^[A-Z]{2}$")
@@ -51,6 +59,8 @@ private val EXTERNAL_IDS: Map<Kind, Map<String, Regex>> = run {
 }
 
 /** The name a value has in the data files. */
+internal fun TagCategory.serialName(): String = TagCategory.serializer().descriptor.getElementName(ordinal)
+
 internal fun OrderingType.serialName(): String = OrderingType.serializer().descriptor.getElementName(ordinal)
 
 /** Checks the whole of `data/` under [root], the repository. */
@@ -61,6 +71,7 @@ private class Validator(private val root: Path) {
     private val data = root.resolve("data")
 
     private val genres = mutableListOf<Genre>()
+    private val tags = mutableListOf<Tag>()
     private val series = linkedMapOf<String, Series>()
     private val movies = linkedMapOf<String, Movie>()
     private val people = linkedMapOf<String, Person>()
@@ -77,10 +88,11 @@ private class Validator(private val root: Path) {
             problems += Problem("data", "missing: the data folder")
         } else {
             loadGenres()
+            loadTags()
             data.walk().filter { it.isRegularFile() }.sortedBy { it.toString() }.forEach(::load)
             checkReferences()
         }
-        return Result(Database(genres, series, movies, people), problems)
+        return Result(Database(genres, tags, series, movies, people), problems)
     }
 
     private fun fileName(path: Path) = path.relativeTo(root).invariantSeparatorsPathString
@@ -105,6 +117,28 @@ private class Validator(private val root: Path) {
         genres += list
     }
 
+    private fun loadTags() {
+        val path = data.resolve(TAGS)
+        val file = fileName(path)
+        if (!path.exists()) {
+            problems += Problem(file, "missing: the list of tags")
+            return
+        }
+        val list = decode(path, ListSerializer(Tag.serializer())) ?: return
+        val check = Checker(file)
+        val seen = hashSetOf<String>()
+        list.forEach { tag ->
+            val at = "tag ${tag.id}"
+            if (!GENRE_ID.matches(tag.id)) check.fail("$at: id must be lower case letters, digits and _")
+            if (!seen.add(tag.id)) check.fail("$at: listed twice")
+            check.localized("$at: name", tag.name, required = true)
+            if ("en" !in tag.name) check.fail("$at: name needs English (en)")
+            check.localized("$at: description", tag.description)
+            if ("en" !in tag.description) check.fail("$at: description needs English (en), saying when to use it")
+        }
+        tags += list
+    }
+
     private fun load(path: Path) {
         val relative = path.relativeTo(data).invariantSeparatorsPathString
         val folder = relative.substringBefore('/')
@@ -112,7 +146,7 @@ private class Validator(private val root: Path) {
         when {
             relative in ALLOWED_OTHER_FILES -> Unit
             kind == null || !relative.endsWith(".json") ->
-                problems += Problem(fileName(path), "unexpected file: data/ holds only series/, movies/, people/ (JSON files), $GENRES and README.md")
+                problems += Problem(fileName(path), "unexpected file: data/ holds only series/, movies/, people/ (JSON files), $GENRES, $TAGS and README.md")
             kind == Kind.SERIES -> decode(path, Series.serializer())?.let { checkEntry(path, relative, it.id, kind) { c -> c.series(it) }; series[it.id] = it }
             kind == Kind.MOVIE -> decode(path, Movie.serializer())?.let { checkEntry(path, relative, it.id, kind) { c -> c.movie(it) }; movies[it.id] = it }
             kind == Kind.PERSON -> decode(path, Person.serializer())?.let { checkEntry(path, relative, it.id, kind) { c -> c.person(it) }; people[it.id] = it }
@@ -177,6 +211,7 @@ private class Validator(private val root: Path) {
             countries("countries", s.countries)
             names("networks", s.networks)
             genres("genres", s.genres)
+            tags("tags", s.tags)
             s.runtimeMinutes?.let { runtime("runtime_minutes", it) }
             contentRatings(s.contentRatings)
             externalIds("external_ids", Kind.SERIES, s.externalIds)
@@ -191,6 +226,7 @@ private class Validator(private val root: Path) {
                 localized("$at: overview", e.overview)
                 e.aired?.let { date("$at: aired", it) }
                 e.runtimeMinutes?.let { runtime("$at: runtime_minutes", it) }
+                tags("$at: tags", e.tags)
                 externalIds("$at: external_ids", Kind.EPISODE, e.externalIds)
                 credits("$at: credits", e.credits, onEpisode = true)
             }
@@ -293,6 +329,7 @@ private class Validator(private val root: Path) {
             countries("countries", m.countries)
             names("studios", m.studios)
             genres("genres", m.genres)
+            tags("tags", m.tags)
             contentRatings(m.contentRatings)
             externalIds("external_ids", Kind.MOVIE, m.externalIds)
             credits("credits", m.credits, onEpisode = false)
@@ -343,6 +380,17 @@ private class Validator(private val root: Path) {
             val known = genres.mapTo(hashSetOf()) { it.id }
             ids.filter { it !in known }.forEach { fail("$at: unknown genre $it (add it to data/$GENRES first)") }
             duplicates(at, ids)
+        }
+
+        private fun tags(at: String, refs: List<TagRef>) {
+            val known = tags.mapTo(hashSetOf()) { it.id }
+            refs.forEach { r ->
+                val rat = "$at ${r.tag}"
+                if (r.tag !in known) fail("$rat: unknown tag (add it to data/$TAGS first)")
+                r.source?.let { if (!SOURCE.matches(it)) fail("$rat: source $it is not one we may use (wikidata, tvmaze, wikipedia:<language>)") }
+                if (r.aiGenerated && r.source == null) fail("$rat: an AI-suggested tag needs the source it was based on")
+            }
+            duplicates(at, refs.map { it.tag })
         }
 
         private fun duplicates(at: String, values: List<String>) {

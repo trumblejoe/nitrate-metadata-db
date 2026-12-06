@@ -20,6 +20,12 @@ internal const val SPECIAL = "ep-0000000s"
 
 internal val genres = listOf(Genre("drama", mapOf("en" to "Drama")), Genre("mystery", mapOf("en" to "Mystery")))
 
+internal val tags = listOf(
+    Tag("isolation", TagCategory.THEME, mapOf("en" to "Isolation"), mapOf("en" to "Characters cut off from the rest of the world.")),
+    Tag("island", TagCategory.SETTING, mapOf("en" to "Island", "fr" to "Île"), mapOf("en" to "Set mostly on an island.")),
+    Tag("storms", TagCategory.CONTENT_NOTE, mapOf("en" to "Storms"), mapOf("en" to "Intense storm scenes.")),
+)
+
 internal val EXAMPLE_SERIES = Series(
     id = SERIES,
     title = mapOf("en" to "The Lighthouse Keepers", "fr" to "Les Gardiens du phare"),
@@ -32,13 +38,14 @@ internal val EXAMPLE_SERIES = Series(
     countries = listOf("GB"),
     networks = listOf("Example One"),
     genres = listOf("drama", "mystery"),
+    tags = listOf(TagRef("island"), TagRef("isolation", source = "wikipedia:en", aiGenerated = true)),
     runtimeMinutes = 45,
     contentRatings = mapOf("GB" to "15"),
     externalIds = mapOf("tvdb" to "999001", "imdb" to "tt9990001"),
     credits = listOf(Credit(ALICE, Role.ACTOR, "Maud"), Credit(BRUNO, Role.CREATOR)),
     episodes = listOf(
         Episode(E1, title = mapOf("en" to "Arrival"), aired = "2019-03-01"),
-        Episode(E2, title = mapOf("en" to "Fog"), aired = "2019-03-08", credits = listOf(Credit(BRUNO, Role.GUEST_STAR, "The Pilot"))),
+        Episode(E2, title = mapOf("en" to "Fog"), aired = "2019-03-08", tags = listOf(TagRef("storms", source = "tvmaze")), credits = listOf(Credit(BRUNO, Role.GUEST_STAR, "The Pilot"))),
         Episode(E3, title = mapOf("en" to "Return"), aired = "2020-04-03"),
         Episode(E4, title = mapOf("en" to "Light"), aired = "2020-04-10"),
         Episode(SPECIAL, title = mapOf("en" to "Winter Night"), aired = "2019-12-24"),
@@ -81,6 +88,7 @@ fun repo(
 ): Path {
     val root = Files.createTempDirectory("nmdb")
     write(root, "genres.json", ListSerializer(Genre.serializer()), genres)
+    write(root, "tags.json", ListSerializer(Tag.serializer()), tags)
     series.forEach { write(root, pathFor(it.id), Series.serializer(), it) }
     movies.forEach { write(root, pathFor(it.id), Movie.serializer(), it) }
     people.forEach { write(root, pathFor(it.id), Person.serializer(), it) }

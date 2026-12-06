@@ -7,6 +7,7 @@ The data is plain JSON files under `data/`, one per series, movie and person. Th
 ```
 data/
   genres.json
+  tags.json
   series/3k/tv-3k9x2m7q.json
   movies/8f/mv-8f2h4j6k.json
   people/a1/pp-a1b2c3d4.json
@@ -31,6 +32,7 @@ Unknown fields are errors, so a typo never silently loses data.
 | Date | `2019-03-08`. People's `birth_date` and `death_date` may also be `1956-03` or `1956`. |
 | Country | ISO 3166-1 alpha-2, upper case: `US`, `GB`. |
 | Genre | An id from `data/genres.json`. Add a genre there (with an English name) before using it. |
+| Tags | A list of tags from `data/tags.json`; see [Tags](#tags). |
 | `content_ratings` | Country to rating: `{"US": "TV-MA", "GB": "15"}`. |
 | `external_ids` | Ids in other databases, used **only for matching** (see below). |
 
@@ -57,7 +59,7 @@ Roles are Jellyfin's: `actor`, `guest_star`, `director`, `writer`, `producer`, `
 
 A series file holds the series, all of its episodes, and one or more **orderings** that number them.
 
-- `episodes` describes each episode once: title, overview, `aired`, `runtime_minutes`, `external_ids`, `credits`. Episodes have no numbers of their own.
+- `episodes` describes each episode once: title, overview, `aired`, `runtime_minutes`, `tags`, `external_ids`, `credits`. Episodes have no numbers of their own.
 - `orderings` numbers the episodes. Each ordering is a list of seasons; each season lists episode ids, and **an episode's number is its position in the list** (the first is episode 1). Specials go in season 0.
 - Orderings are **keyed by a short name chosen for the series**: lower case words joined by hyphens, such as `aired`, `netflix`, `uk-discs` or `fan-condensed-v2`. The key is how a Jellyfin admin chooses one, so keep it stable once merged.
 - Each ordering has a **`type`**:
@@ -133,6 +135,16 @@ Example (a made-up series):
   "genres": [
     "drama",
     "mystery"
+  ],
+  "tags": [
+    {
+      "tag": "island"
+    },
+    {
+      "tag": "isolation",
+      "source": "wikipedia:en",
+      "ai_generated": true
+    }
   ],
   "runtime_minutes": 45,
   "content_ratings": {
@@ -299,7 +311,7 @@ Example (a made-up series):
 
 ## Movie
 
-Fields, in order: `id`, `title`, `original_language`, `aliases`, `overview`, `tagline`, `release_dates`, `runtime_minutes`, `countries`, `studios`, `genres`, `content_ratings`, `external_ids`, `credits`. A release date has a `country`, a `date` and a `type`: `premiere`, `theatrical`, `digital`, `physical` or `tv`.
+Fields, in order: `id`, `title`, `original_language`, `aliases`, `overview`, `tagline`, `release_dates`, `runtime_minutes`, `countries`, `studios`, `genres`, `tags`, `content_ratings`, `external_ids`, `credits`. A release date has a `country`, a `date` and a `type`: `premiere`, `theatrical`, `digital`, `physical` or `tv`.
 
 ```json
 {
@@ -321,6 +333,11 @@ Fields, in order: `id`, `title`, `original_language`, `aliases`, `overview`, `ta
   "runtime_minutes": 104,
   "genres": [
     "drama"
+  ],
+  "tags": [
+    {
+      "tag": "island"
+    }
   ],
   "external_ids": {
     "tmdb": "999002"
@@ -356,9 +373,36 @@ Fields, in order: `id`, `name` (as written in each language or script), `birth_d
 }
 ```
 
+## Tags
+
+Tags say what a series, episode or movie is about, beyond its genres. Each tag is defined once in `data/tags.json`, with an id, a `category`, a `name` per language (English required) and a `description` saying when to use it (English required):
+
+| Category | For | Examples |
+| --- | --- | --- |
+| `theme` | What it's about | Heist, Time travel, Found family |
+| `mood` | How it feels | Tense, Cozy, Dark |
+| `setting` | Where it takes place | Space, Small town, Hospital |
+| `time_period` | When it takes place | The 1980s, Victorian era, Near future |
+| `style` | How it's made | Anthology, Mockumentary, Based on a book |
+| `content_note` | What viewers may want to know beforehand | Flashing lights, Graphic violence |
+
+An entry lists the tags that fit, most important first:
+
+```json
+"tags": [
+  { "tag": "island" },
+  { "tag": "isolation", "source": "wikipedia:en", "ai_generated": true }
+]
+```
+
+- `source` says what the tag is based on: `wikidata`, `tvmaze` or `wikipedia:<language>`, the openly licensed sources we use. Leave it out when you add a tag from your own knowledge of the work.
+- `ai_generated: true` marks a tag an AI suggested, rather than one a person chose. It must name its `source`: AI suggestions are based on the data we pulled, never on what the AI remembers. A person can confirm one by removing `ai_generated`.
+- Add a new tag to `data/tags.json` before using it. Prefer an existing tag, and keep descriptions concrete, so people and the AI apply tags the same way.
+
 ## Not yet in the format
 
 - **Artwork**: waiting on the artwork decision (see `design.md`).
 - **Collections** (film series) and **multi-part episodes** told apart from two-part stories.
 - **Which episodes of one cut correspond to which of another** (for carrying watched state across), and **air dates per country**.
+- `source` and `ai_generated` on text (overviews written or translated with AI help), as on tags.
 - An editor-friendly JSON Schema, generated from the models.

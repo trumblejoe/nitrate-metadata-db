@@ -29,6 +29,7 @@ data class Series(
     val countries: List<String> = emptyList(),
     val networks: List<String> = emptyList(),
     val genres: List<String> = emptyList(),
+    val tags: List<TagRef> = emptyList(),
     val runtimeMinutes: Int? = null,
     /** Rating per country (ISO 3166-1 alpha-2), e.g. `US` → `TV-MA`. */
     val contentRatings: SortedMap<String> = emptyMap(),
@@ -53,6 +54,7 @@ data class Episode(
     val overview: Localized = emptyMap(),
     val aired: String? = null,
     val runtimeMinutes: Int? = null,
+    val tags: List<TagRef> = emptyList(),
     val externalIds: SortedMap<String> = emptyMap(),
     val credits: List<Credit> = emptyList(),
 )
@@ -142,6 +144,7 @@ data class Movie(
     val countries: List<String> = emptyList(),
     val studios: List<String> = emptyList(),
     val genres: List<String> = emptyList(),
+    val tags: List<TagRef> = emptyList(),
     val contentRatings: SortedMap<String> = emptyMap(),
     val externalIds: SortedMap<String> = emptyMap(),
     val credits: List<Credit> = emptyList(),
@@ -207,6 +210,45 @@ enum class Role {
 data class Genre(
     val id: String,
     val name: Localized,
+)
+
+/** A tag from `data/tags.json`: what a show or movie is about, its mood, setting or content notes. */
+@Serializable
+data class Tag(
+    val id: String,
+    val category: TagCategory,
+    val name: Localized,
+    /** When to use it, so contributors (and the AI suggesting tags) apply it the same way. */
+    val description: Localized = emptyMap(),
+)
+
+@Serializable
+enum class TagCategory {
+    /** What it's about: heist, time travel, found family. */
+    @SerialName("theme") THEME,
+    /** How it feels: tense, cozy, bleak. */
+    @SerialName("mood") MOOD,
+    /** Where it takes place: space, a small town, a hospital. */
+    @SerialName("setting") SETTING,
+    /** When it takes place: the 1980s, the future. */
+    @SerialName("time_period") TIME_PERIOD,
+    /** How it's made: anthology, mockumentary, black and white. */
+    @SerialName("style") STYLE,
+    /** Things viewers may want to know beforehand: flashing lights, graphic violence. */
+    @SerialName("content_note") CONTENT_NOTE,
+}
+
+/** A tag on an entry, and where it came from. */
+@Serializable
+data class TagRef(
+    val tag: String,
+    /**
+     * The source the tag is based on, e.g. `tvmaze`, `wikidata` or `wikipedia:en`.
+     * Left out when a contributor added it from their own knowledge of the work.
+     */
+    val source: String? = null,
+    /** Suggested by an AI from [source], rather than chosen by a person. */
+    val aiGenerated: Boolean = false,
 )
 
 /** An ordering's key: lower case words joined by hyphens, e.g. `netflix` or `fan-condensed-v2`. */
