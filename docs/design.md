@@ -85,4 +85,4 @@ What TV metadata commonly gets wrong, and where this project stands:
 
 1. **Artwork:** images are too big for git and GitHub Releases. Options: link to freely licensed images where they already live (Wikimedia Commons), or host them later. Uploaded artwork also needs its own license terms.
 2. **Copied text from Nitrate:** Jellyfin's existing metadata mostly came from TheTVDB and TMDB, so Nitrate must send only what the contributor wrote or checked themselves, never fields filled in by those providers.
-3. **Review on a private repo:** collaborators on a personal account's private repo can all push, and branch protection needs a paid plan, so anyone invited could push to `main` directly. Fine for a small trusted group; revisit before inviting widely.
+3. **Review on a private repo:** collaborators on a personal account's private repo can all push to `main`. Decided: no branch protection (the owner can't approve in time, and it's settings to maintain outside the repo). The Merge workflow merges clean pull requests and the Audit workflow puts back blocked pushes instead; write access goes only to people trusted with the workflows themselves.

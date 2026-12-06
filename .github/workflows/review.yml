@@ -2,11 +2,11 @@ name: Review
 
 # Reviews every pull request field by field (`nmdb review`): locked entries, governance, workflows
 # and tools, false credits to Wikidata or Wikipedia, code in text, mass deletions, changed matching
-# ids. Problems fail the check, and the findings are posted on the pull request. Make "Review" a
-# required check in branch protection so a blocked change can't be merged.
+# ids. Problems fail the check, and the findings are shown on the pull request.
 #
-# The review runs the tools from the base branch, never from the pull request, so a pull request
-# can't change the rules it's checked by. It only reads the pull request's files.
+# This is for the contributor's information. The decision is the Merge workflow's: it runs after
+# this one, from main, and checks the pull request again itself, because a pull request can change
+# this file. The tools here also come from the base branch and only read the pull request's files.
 
 on:
   pull_request:

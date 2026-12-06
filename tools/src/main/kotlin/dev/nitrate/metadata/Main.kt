@@ -36,6 +36,7 @@ private val USAGE = """Nitrate Metadata DB tools
   nmdb trust <GitHub login> [--note="…"] / nmdb untrust <GitHub login>
                              who besides the owner may change locked entries (governance/)
   nmdb review <base> [head] --actor=<GitHub login> [--event=…] [--summary=<file>] [--audit=<dir>]
+               [--blocked=<file>] [--verdict=<file>]
                              what a change (git revisions; no head: the working tree) did, field
                              by field, and anything wrong with it: locked entries, governance,
                              false credits, code in text, mass deletions, changed ids. Exits 2
@@ -198,6 +199,16 @@ private fun runReview(args: List<String>): Int {
     val markdown = report.markdown()
     println(markdown)
     option(args, "summary")?.let { Path(it).toFile().appendText(markdown + "\n") }
+    // Files with blocked changes, one per line, for the Audit workflow to put back.
+    option(args, "blocked")?.let { file -> Path(file).toFile().appendText(report.findings.filter { it.severity == Severity.BLOCK }.map { it.file }.distinct().joinToString("") { "$it\n" }) }
+    option(args, "verdict")?.let { file ->
+        val verdict = when {
+            report.blocked -> "blocked"
+            report.findings.any { it.severity == Severity.WARN } -> "warn"
+            else -> "clean"
+        }
+        Path(file).toFile().appendText("$verdict\n")
+    }
     option(args, "audit")?.let { dir ->
         val folder = Path(dir).also { it.toFile().mkdirs() }
         val line = compactJson(DataJson.encodeToString(ReviewReport.serializer(), report))

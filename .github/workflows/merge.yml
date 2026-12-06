@@ -1,0 +1,126 @@
+name: Merge
+
+# Merges contributors' pull requests that pass every check, so nobody has to approve them by hand.
+# After each Review run, this checks the pull request again itself (the Review run came from the
+# pull request, which could have changed that workflow, so nothing it produced is trusted), using
+# main's tools and only reading the pull request's files:
+#  - it changes only data/;
+#  - the data validates (format, references, plain text);
+#  - `nmdb review` finds nothing blocked and nothing to look at, for its author and for whoever
+#    last pushed to it.
+# Then it's squash-merged, logged in audit/, and the Release workflow publishes it. A pull request
+# with warnings waits, labelled "needs-review", for the owner or a trusted person to merge; one with
+# problems is labelled "blocked" and told why.
+
+on:
+  workflow_run:
+    workflows: [Review]
+    types: [completed]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: merge
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    if: github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Find the pull request
+        id: pr
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          TRIGGERED_BY: ${{ github.event.workflow_run.actor.login }}
+        run: |
+          [[ "$HEAD_SHA" =~ ^[0-9a-f]{40}$ ]] || { echo "::error::Unexpected commit id"; exit 1; }
+          number=$(gh api --paginate "repos/$GITHUB_REPOSITORY/pulls?state=open&per_page=100" --jq ".[] | select(.head.sha == \"$HEAD_SHA\") | .number" | head -n 1)
+          if [ -z "$number" ]; then echo "No open pull request at $HEAD_SHA (closed, or pushed to since)."; exit 0; fi
+          author=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$number" --jq .user.login)
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+          echo "author=$author" >> "$GITHUB_OUTPUT"
+          echo "triggered_by=$TRIGGERED_BY" >> "$GITHUB_OUTPUT"
+      - name: Check it again with main's tools
+        id: check
+        if: steps.pr.outputs.number != ''
+        env:
+          NUMBER: ${{ steps.pr.outputs.number }}
+          AUTHOR: ${{ steps.pr.outputs.author }}
+          TRIGGERED_BY: ${{ steps.pr.outputs.triggered_by }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          git fetch --no-tags origin "+refs/pull/${NUMBER}/head:refs/remotes/pr/head"
+          if [ "$(git rev-parse pr/head)" != "$HEAD_SHA" ]; then
+            echo "The pull request changed since; its next review decides."; echo "verdict=stale" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          base=$(git merge-base origin/main pr/head)
+          echo "base=$base" >> "$GITHUB_OUTPUT"
+          ./gradlew -q :tools:installDist
+          nmdb=tools/build/install/nmdb/bin/nmdb
+          report="$RUNNER_TEMP/report.md"; verdicts="$RUNNER_TEMP/verdicts.txt"; : > "$report"; : > "$verdicts"
+          for actor in $(printf '%s\n%s\n' "$AUTHOR" "$TRIGGERED_BY" | sort -u); do
+            "$nmdb" review "$base" pr/head --actor="$actor" --event=pull_request --summary="$report" --verdict="$verdicts" > /dev/null || echo blocked >> "$verdicts"
+          done
+          git worktree add -q "$RUNNER_TEMP/pr" pr/head
+          if ! "$nmdb" validate "$RUNNER_TEMP/pr" > "$RUNNER_TEMP/validate.txt" 2>&1; then
+            echo blocked >> "$verdicts"
+            { echo "## Validation"; echo; echo '```'; head -n 60 "$RUNNER_TEMP/validate.txt"; echo '```'; } >> "$report"
+          fi
+          others=$(git diff --name-only "$base" pr/head | grep -v '^data/' || true)
+          if grep -q blocked "$verdicts"; then verdict=blocked
+          elif grep -q warn "$verdicts" || [ -n "$others" ]; then verdict=warn
+          else verdict=clean; fi
+          if [ -n "$others" ] && [ "$verdict" != blocked ]; then
+            { echo; echo "Changes outside data/ are merged by the owner or a trusted person:"; echo "$others" | head -n 30 | sed 's/^/- `/; s/$/`/'; } >> "$report"
+          fi
+          echo "verdict=$verdict" >> "$GITHUB_OUTPUT"
+          cat "$report" >> "$GITHUB_STEP_SUMMARY"
+      - name: Merge
+        if: steps.check.outputs.verdict == 'clean'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ steps.pr.outputs.number }}
+          AUTHOR: ${{ steps.pr.outputs.author }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          before=$(git rev-parse origin/main)
+          gh api -X PUT "repos/$GITHUB_REPOSITORY/pulls/$NUMBER/merge" -f merge_method=squash -f sha="$HEAD_SHA" > /dev/null
+          gh pr edit "$NUMBER" --repo "$GITHUB_REPOSITORY" --remove-label needs-review --remove-label blocked 2>/dev/null || true
+          # Log it, as the Audit workflow does for pushes (a merge made here doesn't start other workflows).
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git pull -q origin main
+          tools/build/install/nmdb/bin/nmdb review "$before" HEAD --actor="$AUTHOR" --event=merge --audit=audit > /dev/null || true
+          git add audit
+          git commit -q -m "Audit log for pull request #$NUMBER" || exit 0
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i * 5)); done
+          echo "::error::Couldn't save the audit log"; exit 1
+      - name: Hold or refuse
+        if: steps.check.outputs.verdict == 'warn' || steps.check.outputs.verdict == 'blocked'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ steps.pr.outputs.number }}
+          VERDICT: ${{ steps.check.outputs.verdict }}
+        run: |
+          gh label create needs-review --repo "$GITHUB_REPOSITORY" --color FBCA04 --description "Waiting for the owner or a trusted person" 2>/dev/null || true
+          gh label create blocked --repo "$GITHUB_REPOSITORY" --color B60205 --description "Has problems that must be fixed" 2>/dev/null || true
+          if [ "$VERDICT" = blocked ]; then label=blocked; other=needs-review; intro="This pull request has problems that must be fixed before it can be merged:"
+          else label=needs-review; other=blocked; intro="This pull request needs a look from the owner or a trusted person before it's merged:"; fi
+          gh pr edit "$NUMBER" --repo "$GITHUB_REPOSITORY" --add-label "$label" --remove-label "$other" > /dev/null || true
+          { echo "$intro"; echo; head -c 60000 "$RUNNER_TEMP/report.md"; } > "$RUNNER_TEMP/comment.md"
+          gh pr comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/comment.md"

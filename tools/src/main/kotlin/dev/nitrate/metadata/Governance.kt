@@ -9,8 +9,8 @@ import kotlin.io.path.writeText
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.builtins.ListSerializer
 
-// Who may change what. Two files under governance/, which only the owner may change (CODEOWNERS,
-// and the review check):
+// Who may change what. Two files under governance/, which only the owner may change (the review
+// check blocks anyone else, and the Audit workflow puts such changes back):
 //  - trusted.json: the owner's GitHub login, and the people the owner trusts to change locked
 //    entries;
 //  - locks.json: series and movies considered complete and accurate. Only the owner and trusted

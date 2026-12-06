@@ -1,18 +1,16 @@
 name: Release
 
-# Builds the SQLite database from data/ on every push to main and publishes it as a GitHub
+# Builds the SQLite database from data/ after every change to main and publishes it as a GitHub
 # Release, but only when the database changed: the build is deterministic, so an unchanged
 # hash means unchanged data. The Jellyfin plugin reads the latest release's manifest from
 #   https://github.com/<owner>/<repo>/releases/latest/download/nitrate-metadata.json
 
+# It runs after the Audit workflow (which every push and every import goes through, and which puts
+# back blocked changes) and after the Merge workflow, so what's published has been checked.
 on:
-  push:
-    branches: [main]
-  # Commits the Import workflow makes don't start workflows themselves, so release after it.
   workflow_run:
-    workflows: [Import]
+    workflows: [Audit, Merge]
     types: [completed]
-    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -28,6 +26,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-java@v4
         with:
           distribution: temurin

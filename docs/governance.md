@@ -25,23 +25,21 @@ Anyone can propose changes; these keep the data trustworthy, and record who chan
 
 Who may do what is read from the change's *base*, so a change can't unlock an entry or trust its own author on the way in.
 
-- **Review workflow**: runs on every pull request, posts the findings on it, and fails when something is blocked. It runs the review tools from the base branch, never from the pull request, so a pull request can't change the rules it's checked by.
-- **Audit workflow**: runs on every change to `main` (including each Import commit), appends a line per change to `audit/<year>-<month>.jsonl` (time, revisions, who, their role, every entry and field changed, the findings), and opens an issue labelled `audit-alert` when something was blocked or needs a look. GitHub notifies the owner of new issues.
+- **Review workflow**: runs on every pull request and shows the findings to the contributor. It's for their information: a pull request can change this workflow, so the decision is the Merge workflow's.
+- **Merge workflow**: runs from `main` after each Review, checks the pull request again with `main`'s tools (only reading its files), and:
+  - **merges it** (squashed, and logged in `audit/`) when it changes only `data/`, validates, and the review finds nothing blocked and nothing to look at;
+  - **holds it**, labelled `needs-review` with the findings as a comment, when there's a warning or it changes anything outside `data/`. The owner or a trusted person merges it, or closes it, whenever they get to it;
+  - **refuses it**, labelled `blocked` with the reasons, when something is blocked. It's never merged as it is.
+- **Audit workflow**: runs on every change to `main` (every push and each Import commit), appends a line per change to `audit/<year>-<month>.jsonl` (time, revisions, who, their role, every entry and field changed, the findings), and **puts back blocked changes automatically**: each file with a blocked change is restored to what it was before, in a commit of its own. It opens an issue labelled `audit-alert` when something was blocked or needs a look; GitHub notifies the owner of new issues. (Files under `.github/workflows/` are the one thing a workflow can't put back; the alert says to.)
+- **Release workflow**: publishes only after the Audit or Merge workflow has run, so a blocked change is undone before it could be published.
 - **Validation** (Build workflow, every push and pull request): plain text only everywhere (no markup, scripts, entities, links or invisible characters), on top of the format checks.
 
-## Settings to turn on (repository Settings, once)
+## No settings needed
 
-These make the checks binding; without them they only report.
+All of this lives in the repository's files: no branch protection, rulesets or required reviews to set up or keep in step, and nobody has to approve anything in time. Clean contributions go in on their own, problems are refused or undone on their own, and only the in-between cases wait for a person.
 
-1. **Branches → Add branch ruleset** (or branch protection) for `main`:
-   - Require a pull request before merging, with **Require review from Code Owners** (`.github/CODEOWNERS` gives the owner `governance/`, workflows, tools and plugin).
-   - Require status checks to pass: **Review**, **validate**, **plugin**.
-   - Block force pushes and deletions.
-   - Bypass list: the owner, and **GitHub Actions** (so the Import and Audit workflows can commit).
-2. **Actions → General → Workflow permissions**: read and write (the Import and Audit workflows commit; the Review workflow comments).
-3. **Notifications**: watch the repository (or at least issues) to get audit alerts by email.
-
-Rulesets on a private repository need a paid GitHub plan; on a free plan the checks still run and alert, but can't stop a merge.
+- Watch the repository (at least issues) to get audit alerts by email.
+- People with write access to the repository can push to `main` directly. Their pushes are still reviewed, logged and put back when blocked, but someone with write access could also change the workflows themselves, so give write access only to people you'd trust with the repository; everyone else contributes through pull requests (or through the Jellyfin plugin, which opens pull requests for them).
 
 ## Text and code injection
 

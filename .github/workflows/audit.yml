@@ -6,6 +6,12 @@ name: Audit
 # history keeps the log itself tamper-evident, and the review blocks anyone else from editing it.
 # A change with problems or warnings opens an issue labelled "audit-alert", which GitHub notifies
 # the owner about.
+#
+# Blocked changes are also put back automatically: each file with a blocked change (a locked entry
+# changed by someone not trusted, governance changed by someone other than the owner, code in text,
+# a forged credit) is restored to what it was before, in a commit of its own, so nobody has to be
+# online to undo it. The only exception is files under .github/workflows/, which GitHub doesn't let
+# workflows change: those are left to the owner, and the alert says so.
 
 on:
   push:
@@ -57,23 +63,43 @@ jobs:
               echo "$c^ $c github-actions[bot] import" >> "$RUNNER_TEMP/ranges.txt"
             done
           fi
-          : > "$RUNNER_TEMP/review.md"
+          : > "$RUNNER_TEMP/review.md"; : > "$RUNNER_TEMP/restore.txt"
           alert=0
           while read -r base head actor event; do
-            out="$RUNNER_TEMP/one.md"; : > "$out"
-            tools/build/install/nmdb/bin/nmdb review "$base" "$head" --actor="$actor" --event="$event" --audit=audit --summary="$out" > /dev/null || alert=1
+            out="$RUNNER_TEMP/one.md"; : > "$out"; blocked="$RUNNER_TEMP/blocked-one.txt"; : > "$blocked"
+            tools/build/install/nmdb/bin/nmdb review "$base" "$head" --actor="$actor" --event="$event" --audit=audit --summary="$out" --blocked="$blocked" > /dev/null || alert=1
+            # Each blocked file with the commit to put it back to (the earliest, for several ranges).
+            while read -r file; do
+              [ -n "$file" ] && ! awk -v f="$file" '$2 == f { found = 1 } END { exit !found }' "$RUNNER_TEMP/restore.txt" && echo "$(git rev-parse "$base") $file" >> "$RUNNER_TEMP/restore.txt"
+            done < "$blocked"
             grep -q 'Needs a look\|Blocked' "$out" && alert=1
             cat "$out" >> "$RUNNER_TEMP/review.md"
           done < "$RUNNER_TEMP/ranges.txt"
           cat "$RUNNER_TEMP/review.md" >> "$GITHUB_STEP_SUMMARY"
           echo "ALERT=$alert" >> "$GITHUB_ENV"
+      - name: Put back blocked changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          : > "$RUNNER_TEMP/restored.md"
+          while read -r base file; do
+            case "$file" in
+              .github/workflows/*) echo "- \`$file\`: workflows can't be changed by a workflow; put it back yourself" >> "$RUNNER_TEMP/restored.md"; continue ;;
+              data/|audit/*) continue ;;
+            esac
+            if git cat-file -e "$base:$file" 2>/dev/null; then git checkout -q "$base" -- "$file"; else git rm -q --ignore-unmatch -- "$file"; fi
+            echo "- \`$file\`: put back as of ${base::7}" >> "$RUNNER_TEMP/restored.md"
+          done < "$RUNNER_TEMP/restore.txt"
+          # Only the restored files are staged here; the audit log is added in the next step.
+          git diff --cached --quiet || git commit -q -m "Put back blocked changes from ${GITHUB_SHA::7}"
+          if [ -s "$RUNNER_TEMP/restored.md" ]; then
+            { echo; echo "## Put back automatically"; echo; cat "$RUNNER_TEMP/restored.md"; } | tee -a "$GITHUB_STEP_SUMMARY" >> "$RUNNER_TEMP/review.md"
+          fi
       - name: Save the audit log
         run: |
           git add audit
-          git diff --cached --quiet && exit 0
-          git config user.name "github-actions[bot]"
-          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git commit -q -m "Audit log for ${GITHUB_SHA::7}"
+          git diff --cached --quiet && [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ] && exit 0
+          git diff --cached --quiet || git commit -q -m "Audit log for ${GITHUB_SHA::7}"
           for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i * 5)); done
           echo "::error::Couldn't save the audit log"; exit 1
       - name: Raise an alert
