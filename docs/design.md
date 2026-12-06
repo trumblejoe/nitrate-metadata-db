@@ -4,13 +4,21 @@
 
 Give Jellyfin servers a dependable, free metadata source for TV and movies, matching what users rely on TheTVDB for today, and do it with data under an open license.
 
+## Decisions
+
+- **Stack:** Kotlin for tooling (same as Nitrate's core). The Jellyfin plugin is C# (Jellyfin plugins must be .NET).
+- **Storage:** no database server. Plain files in git are the source of truth, and CI builds a SQLite file from them (see below).
+- **Plugin:** a separate plugin in this repo, not part of Nitrate Companion.
+- **Licenses:** GPL-3.0 for the plugin (it builds on Jellyfin's libraries), AGPL-3.0 for any service code. Data license still to pick: CC0 or CC BY-SA.
+- **Hosting:** none for now. The repo is public, GitHub Actions builds and publishes, and the plugin queries a local copy of the database.
+
 ## Pieces
 
-### 1. Metadata service
+### 1. Data, as files in git
 
-- Public **read API** (versioned, e.g. `/v1/...`), cacheable, rate-limited, usable without an account. API keys are optional and free, only used to raise limits.
-- **Write side** for contributors: accounts, edits with history, moderation and revert. Everything versioned.
-- Bulk **data dumps** published on a schedule so mirrors and offline use are possible.
+- One file per series (with its seasons and episodes) and one per movie and per person, in a stable layout such as `data/series/<id>.json`. Metadata rarely changes, so git's history is the edit history, and pull requests are the review and moderation step.
+- **CI** checks every pull request against a schema (ids, required fields, episode numbering, references to people), then on merge builds `nitrate-metadata.sqlite` and publishes it as a GitHub Release, with a manifest that the plugin checks for updates.
+- Later, if needed: smaller delta files between releases, a website editor that opens pull requests for people without git, and a hosted read API for anyone who wants one.
 
 ### 2. Jellyfin provider plugin
 
@@ -26,7 +34,9 @@ Implements Jellyfin's provider interfaces:
 | `IRemoteImageProvider` | Posters, backdrops, logos, banners, thumbs, episode stills |
 | `IExternalId` | The `NitrateDb` id, plus links on item pages |
 
-Plugin settings: preferred language(s), episode ordering, image language preferences, optional API key / custom server URL (for mirrors or self-hosting).
+The plugin downloads the SQLite release, keeps it up to date in the background, and answers every lookup locally: no API calls per item, no rate limits, and it works offline.
+
+Plugin settings: preferred language(s), episode ordering, image language preferences, update source (for mirrors).
 
 Lookup should also work from ids the library already has (TVDB, TMDB, IMDb ids in NFOs or folder names like `[tvdbid-12345]`), so moving an existing library over is painless.
 
@@ -49,8 +59,6 @@ Lookup should also work from ids the library already has (TVDB, TMDB, IMDb ids i
 
 ## Open questions
 
-1. **Service stack**: Kotlin + Ktor (same as Nitrate's core), or something else? Database: PostgreSQL is the default assumption.
-2. **Licenses**: code (e.g. AGPL-3.0 for the service, GPL-3.0 for the plugin, since it builds on Jellyfin's libraries), data (CC0 like Wikidata/MusicBrainz core, or CC BY-SA?), and artwork (uploads need their own license terms).
-3. **Plugin location**: a separate plugin in this repo, or part of Nitrate Companion?
-4. **Hosting and costs**: where the public API runs, and how its bandwidth (images especially) gets paid for.
-5. **Editing UI**: website, inside Nitrate's admin tools, or both?
+1. **Data license:** CC0 (like Wikidata and the core of MusicBrainz) or CC BY-SA?
+2. **Artwork:** images are too big for git and GitHub Releases. Options: link to freely licensed images where they already live (Wikimedia Commons), or host them later. Uploaded artwork also needs its own license terms.
+3. **Editing UI:** pull requests to start; later a website, inside Nitrate's admin tools, or both?
