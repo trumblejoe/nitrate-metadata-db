@@ -32,7 +32,7 @@ public class SeasonProvider : IRemoteMetadataProvider<Season, SeasonInfo>
             return Task.FromResult(result);
         }
 
-        var ordering = Lookup.OrderingFor(_db, seriesId, info.SeriesDisplayOrder);
+        var ordering = Lookup.OrderingFor(_db, seriesId, info.SeriesDisplayOrder, info.SeriesProviderIds);
         if (_db.Season(seriesId, ordering, number) is not { } season)
         {
             return Task.FromResult(result);

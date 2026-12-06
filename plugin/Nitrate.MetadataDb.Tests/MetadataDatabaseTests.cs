@@ -59,8 +59,22 @@ public class MetadataDatabaseTests
         Assert.Equal((0, 1), (special.Season, special.Number));
         Assert.Equal(new SpecialPlacementRecord(2, 1, null), special.Placement);
         Assert.Null(_db.Episode(Example.WinterNight, "dvd")!.Placement);
-        Assert.True(_db.HasOrdering(Example.Series, "dvd"));
-        Assert.False(_db.HasOrdering(Example.Series, "absolute"));
+        Assert.Equal(4, _db.EpisodeCount(Example.Series, "aired"));
+        Assert.Equal(3, _db.EpisodeCount(Example.Series, "fan-no-special"));
+    }
+
+    [Fact]
+    public void ReadsEachOrderingsTypeDefaultAndMaker()
+    {
+        var orderings = _db.Orderings(Example.Series).ToDictionary(o => o.Key);
+        Assert.Equal(["aired", "dvd", "dvd-uk", "fan-no-special"], orderings.Keys);
+        Assert.True(orderings["aired"].IsDefault);
+        Assert.Equal(("dvd", true, "US discs"), (orderings["dvd"].Type, orderings["dvd"].IsDefault, orderings["dvd"].Name.Text("en", null)));
+        Assert.Equal(("dvd", false), (orderings["dvd-uk"].Type, orderings["dvd-uk"].IsDefault));
+
+        var fan = orderings["fan-no-special"];
+        Assert.Equal(("fan", false, "1.0", "2021"), (fan.Type, fan.IsDefault, fan.Version, fan.Released));
+        Assert.Equal("Example Fan Edits", Assert.Single(fan.MadeBy).Name);
     }
 
     [Fact]
@@ -86,7 +100,7 @@ public class MetadataDatabaseTests
         var p = _db.Person(Example.Alice)!;
         Assert.Equal("1980-05", p.BirthDate);
         Assert.Equal("CC-BY-SA-4.0", _db.Meta()["license"]);
-        Assert.Equal(1, MetadataDatabase.SchemaVersionOf(Example.Fixture("nitrate-metadata.sqlite")));
+        Assert.Equal(MetadataDatabase.SupportedSchemaVersion, MetadataDatabase.SchemaVersionOf(Example.Fixture("nitrate-metadata.sqlite")));
     }
 
     [Fact]

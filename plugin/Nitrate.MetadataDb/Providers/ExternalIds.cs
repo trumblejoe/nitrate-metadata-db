@@ -23,6 +23,25 @@ public class SeriesExternalId : IExternalId
     public bool Supports(IHasProviderIds item) => item is Series;
 }
 
+/// <summary>
+/// A series' chosen ordering (<see cref="Names.OrderingKey"/>), typed in Jellyfin's metadata editor:
+/// a streaming service's version, a fan cut. Empty: the series' episode order setting decides.
+/// </summary>
+public class SeriesOrderingExternalId : IExternalId
+{
+    /// <inheritdoc />
+    public string ProviderName => Names.Provider + " episode order";
+
+    /// <inheritdoc />
+    public string Key => Names.OrderingKey;
+
+    /// <inheritdoc />
+    public ExternalIdMediaType? Type => ExternalIdMediaType.Series;
+
+    /// <inheritdoc />
+    public bool Supports(IHasProviderIds item) => item is Series;
+}
+
 /// <summary>The <c>NitrateDb</c> id on episodes.</summary>
 public class EpisodeExternalId : IExternalId
 {

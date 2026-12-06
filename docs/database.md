@@ -18,7 +18,7 @@ The build is **deterministic**: the same data and tools give byte-identical file
 
 Release downloads need the repository to be public.
 
-## Schema (version 1)
+## Schema (version 2)
 
 Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. Ids are the ones from the data files; an id's prefix (`tv-`, `ep-`, `mv-`, `pp-`) says what it names. Dates are ISO text (`2019-03-08`; people's dates can be `1956` or `1956-03`).
 
@@ -37,7 +37,8 @@ Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. I
 | `external_ids` | `entity_id`, `source`, `value` (indexed by `source, value`) |
 | `credits` | `entity_id` (series, episode or movie), `position` (billing order), `person_id`, `role`, `character` |
 | `release_dates` | `movie_id`, `position`, `country`, `date`, `type` |
-| `orderings` | `series_id`, `ordering`: the orderings each series has |
+| `orderings` | `series_id`, `ordering` (its key), `type`, `is_default` (the one Jellyfin's episode order of that type uses; never a fan cut), `version`, `replaces`, `released` |
+| `ordering_makers` | `series_id`, `ordering`, `position`, `name` or `person_id` |
 | `ordering_texts` | `series_id`, `ordering`, `field` (`name`, `description`), `lang`, `value` |
 | `seasons` | `series_id`, `ordering`, `number` |
 | `season_texts` | `series_id`, `ordering`, `number`, `field` (`name`, `overview`), `lang`, `value` |
@@ -56,7 +57,11 @@ SELECT DISTINCT s.entity_id, coalesce(se.year, m.year) AS year
 FROM search s LEFT JOIN series se ON se.id = s.entity_id LEFT JOIN movies m ON m.id = s.entity_id
 WHERE search MATCH 'lighthouse keepers' AND s.entity_id LIKE 'tv-%';
 
--- Episode by number in the library's chosen ordering:
+-- The ordering to use: the series' chosen key (its NitrateDbOrder), else the default of the
+-- type Jellyfin's episode order asks for, else aired:
+SELECT ordering FROM orderings WHERE series_id = ? AND type = 'digital' AND is_default = 1;
+
+-- Episode by number in that ordering:
 SELECT episode_id FROM episode_numbers
 WHERE series_id = ? AND ordering = 'aired' AND season = 2 AND number = 1;
 

@@ -13,7 +13,7 @@ namespace Nitrate.MetadataDb.Database;
 public sealed partial class MetadataDatabase
 {
     /// <summary>The schema versions this plugin reads.</summary>
-    public const int SupportedSchemaVersion = 1;
+    public const int SupportedSchemaVersion = 2;
 
     private readonly string _path;
 
@@ -154,9 +154,40 @@ public sealed partial class MetadataDatabase
         return new SeasonRecord(seriesId, ordering, number, name, overview, count);
     });
 
-    /// <summary>Gets a value indicating whether a series has an ordering.</summary>
-    public bool HasOrdering(string seriesId, string ordering) =>
-        Read(c => Scalar(c, "SELECT ordering FROM seasons WHERE series_id = $s AND ordering = $o LIMIT 1", ("$s", seriesId), ("$o", ordering))) is not null;
+    /// <summary>A series' orderings, by key.</summary>
+    public IReadOnlyList<OrderingRecord> Orderings(string seriesId) => Read(c =>
+    {
+        var rows = new List<(string Key, string Type, bool IsDefault, string? Version, string? Replaces, string? Released)>();
+        using (var command = Command(c, "SELECT ordering, type, is_default, version, replaces, released FROM orderings WHERE series_id = $s ORDER BY ordering", ("$s", seriesId)))
+        using (var r = command.ExecuteReader())
+        {
+            while (r.Read())
+            {
+                rows.Add((r.GetString(0), r.GetString(1), r.GetInt32(2) == 1, StringOrNull(r, 3), StringOrNull(r, 4), StringOrNull(r, 5)));
+            }
+        }
+
+        return rows.Select(row =>
+        {
+            var makers = new List<MakerRecord>();
+            using (var command = Command(c, "SELECT name, person_id FROM ordering_makers WHERE series_id = $s AND ordering = $o ORDER BY position", ("$s", seriesId), ("$o", row.Key)))
+            using (var r = command.ExecuteReader())
+            {
+                while (r.Read())
+                {
+                    var person = StringOrNull(r, 1);
+                    makers.Add(new MakerRecord(StringOrNull(r, 0), person, person is null ? Database.Localized.Empty : Localized(c, person, "name")));
+                }
+            }
+
+            return new OrderingRecord(row.Key, row.Type, row.IsDefault, OrderingText(c, seriesId, row.Key, "name"), OrderingText(c, seriesId, row.Key, "description"),
+                makers, row.Version, row.Replaces, row.Released);
+        }).ToList();
+    }) ?? [];
+
+    /// <summary>How many episodes an ordering of a series numbers.</summary>
+    public int EpisodeCount(string seriesId, string ordering) =>
+        IntOrNull(Read(c => Scalar(c, "SELECT count(*) FROM episode_numbers WHERE series_id = $s AND ordering = $o", ("$s", seriesId), ("$o", ordering)))) ?? 0;
 
     /// <summary>The episode at a season and number in an ordering, or null.</summary>
     public EpisodeRecord? EpisodeByNumber(string seriesId, string ordering, int season, int number)
@@ -353,6 +384,20 @@ public sealed partial class MetadataDatabase
     {
         using var command = Command(c, "SELECT lang, value FROM season_texts WHERE series_id = $s AND ordering = $o AND number = $n AND field = $f",
             ("$s", seriesId), ("$o", ordering), ("$n", number), ("$f", field));
+        using var r = command.ExecuteReader();
+        var byLanguage = new Dictionary<string, string>(StringComparer.Ordinal);
+        while (r.Read())
+        {
+            byLanguage[r.GetString(0)] = r.GetString(1);
+        }
+
+        return new Localized(byLanguage);
+    }
+
+    private static Localized OrderingText(SqliteConnection c, string seriesId, string ordering, string field)
+    {
+        using var command = Command(c, "SELECT lang, value FROM ordering_texts WHERE series_id = $s AND ordering = $o AND field = $f",
+            ("$s", seriesId), ("$o", ordering), ("$f", field));
         using var r = command.ExecuteReader();
         var byLanguage = new Dictionary<string, string>(StringComparer.Ordinal);
         while (r.Read())

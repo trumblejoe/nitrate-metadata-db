@@ -81,6 +81,40 @@ public class ProviderTests
     }
 
     [Fact]
+    public async Task ASeriesCanBeSetToAnyOfItsOrderingsIncludingFanCuts()
+    {
+        var provider = new EpisodeProvider(Example.Database());
+        Task<string?> Name(string? chosen, string? displayOrder, int season, int number)
+        {
+            var ids = new Dictionary<string, string>(SeriesIds);
+            if (chosen is not null)
+            {
+                ids[Names.OrderingKey] = chosen;
+            }
+
+            return provider.GetMetadata(new EpisodeInfo { SeriesProviderIds = ids, SeriesDisplayOrder = displayOrder, ParentIndexNumber = season, IndexNumber = number }, default)
+                .ContinueWith(t => t.Result.HasMetadata ? t.Result.Item.Name : null, TaskScheduler.Default);
+        }
+
+        // Jellyfin's "DVD" order uses the series' default DVD ordering (US discs: one season of four).
+        Assert.Equal("Winter Night", await Name(null, "dvd", 1, 3));
+        // Choosing the UK discs or the fan cut by key wins over the episode order setting.
+        Assert.Equal("Winter Night", await Name("dvd-uk", "dvd", 2, 2));
+        Assert.Equal("Return", await Name("fan-no-special", null, 1, 3));
+        Assert.Null(await Name("fan-no-special", null, 0, 1));
+        // A key the series doesn't have is ignored.
+        Assert.Equal("Return", await Name("no-such-cut", null, 2, 1));
+    }
+
+    [Fact]
+    public async Task ARefreshKeepsTheChosenOrdering()
+    {
+        var info = new SeriesInfo { ProviderIds = new() { [Names.ProviderIdKey] = Example.Series, [Names.OrderingKey] = "fan-no-special" } };
+        var result = await new SeriesProvider(Example.Database()).GetMetadata(info, default);
+        Assert.Equal("fan-no-special", result.Item.ProviderIds[Names.OrderingKey]);
+    }
+
+    [Fact]
     public async Task SpecialsArePlacedAmongTheRegularEpisodes()
     {
         var result = await new EpisodeProvider(Example.Database()).GetMetadata(new EpisodeInfo { SeriesProviderIds = SeriesIds, ParentIndexNumber = 0, IndexNumber = 1 }, default);

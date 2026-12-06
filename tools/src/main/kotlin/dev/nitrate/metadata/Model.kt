@@ -35,7 +35,7 @@ data class Series(
     val externalIds: SortedMap<String> = emptyMap(),
     val credits: List<Credit> = emptyList(),
     val episodes: List<Episode> = emptyList(),
-    /** Keyed by ordering name (see [ORDERINGS]); `aired` is required once there are episodes. */
+    /** Keyed by a short name chosen for the series ([ORDERING_KEY]); one of type `aired` is required once there are episodes. */
     val orderings: SortedMap<Ordering> = emptyMap(),
 )
 
@@ -60,17 +60,56 @@ data class Episode(
 /**
  * One way of numbering the episodes: they are numbered by their position in each season's list.
  * An ordering can also be a different cut of the show, with episodes of its own (a streaming
- * re-edit of the broadcast episodes, say), sharing the rest with other orderings.
+ * re-edit of the broadcast episodes, a fan edit), sharing the rest with other orderings.
+ * Orderings are keyed by a short name chosen for the series (`aired`, `netflix`, `fan-condensed`).
  */
 @Serializable
 data class Ordering(
-    /** What this ordering is, e.g. "Streaming version (re-cut)". */
+    val type: OrderingType,
+    /** What this ordering is, e.g. "Netflix version (re-cut)". */
     val name: Localized = emptyMap(),
     /** More about it: where it comes from, what differs. */
     val description: Localized = emptyMap(),
+    /** Who made it: a broadcaster, a streaming service, a fan editor. */
+    val madeBy: List<Maker> = emptyList(),
+    /** Its version, for a cut released more than once ("2.0"). */
+    val version: String? = null,
+    /** The key of the earlier ordering this one replaces (a fan cut's previous version). */
+    val replaces: String? = null,
+    /** When it was released: 2017-12-20, 2017-12 or 2017. */
+    val released: String? = null,
+    /**
+     * Whether this is the one Jellyfin uses for its type, when the series has several of a type
+     * (several streaming versions, say). Never for fan cuts, which are chosen per series.
+     */
+    val default: Boolean = false,
     val seasons: List<Season>,
     /** Where season 0's specials fall among the regular episodes, keyed by episode id. */
     val specials: SortedMap<SpecialPlacement> = emptyMap(),
+)
+
+/** What kind of ordering it is; all but `fan` are the names Jellyfin's episode-order setting uses. */
+@Serializable
+enum class OrderingType {
+    /** The order episodes were first released in. Every series with episodes has one. */
+    @SerialName("aired") AIRED,
+    @SerialName("dvd") DVD,
+    @SerialName("absolute") ABSOLUTE,
+    /** A streaming service's version. */
+    @SerialName("digital") DIGITAL,
+    /** A broadcaster's version. */
+    @SerialName("tv") TV,
+    @SerialName("alternate") ALTERNATE,
+    @SerialName("regional") REGIONAL,
+    /** A fan edit: made by fans, never the default for a type. */
+    @SerialName("fan") FAN,
+}
+
+/** Who made an ordering: a company or group by name, or a person in `data/people`. */
+@Serializable
+data class Maker(
+    val name: String? = null,
+    val person: String? = null,
 )
 
 @Serializable
@@ -170,12 +209,8 @@ data class Genre(
     val name: Localized,
 )
 
-/**
- * The orderings a series may have, as Jellyfin's episode-order setting names them: `aired` (first
- * release), `dvd` (discs), `absolute` (one long run), `digital` (a streaming service's version),
- * `tv` (a broadcaster's version), `alternate` and `regional`.
- */
-val ORDERINGS = setOf("aired", "dvd", "absolute", "digital", "tv", "alternate", "regional")
+/** An ordering's key: lower case words joined by hyphens, e.g. `netflix` or `fan-condensed-v2`. */
+val ORDERING_KEY = Regex("^[a-z0-9]+(-[a-z0-9]+)*$")
 
 class SortedMapSerializer<K : Comparable<K>, V>(
     keySerializer: KSerializer<K>,

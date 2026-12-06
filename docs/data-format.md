@@ -58,13 +58,41 @@ Roles are Jellyfin's: `actor`, `guest_star`, `director`, `writer`, `producer`, `
 A series file holds the series, all of its episodes, and one or more **orderings** that number them.
 
 - `episodes` describes each episode once: title, overview, `aired`, `runtime_minutes`, `external_ids`, `credits`. Episodes have no numbers of their own.
-- `orderings` numbers the episodes, keyed by name: `aired` (first release), `dvd` (discs), `absolute` (one long run), `digital` (a streaming service's version), `tv` (a broadcaster's version), `alternate` and `regional`, which are the names Jellyfin's episode-order setting uses. Each ordering is a list of seasons; each season lists episode ids, and **an episode's number is its position in the list** (the first is episode 1).
-- `aired` is required. Specials go in season 0.
-- **Every episode must be in at least one ordering**, and appears at most once per ordering. An ordering may leave episodes out and may treat them differently: in the example, the DVD release counts the special as a regular episode.
-- **Different cuts.** When a version of the show was edited differently, so its episodes start and end in different places (a broadcast run of long episodes later re-cut into shorter ones for streaming), its episodes are separate entries, and only its ordering lists them. Episodes both versions share (later seasons made once) are listed by both. See `data/series/kb/tv-kb1m46vc.json`, a made-up test series built like this.
-- An ordering can say what it is: `name` ("Streaming version (re-cut)") and `description`, both localized.
-- `absolute` has a single season, 1.
+- `orderings` numbers the episodes. Each ordering is a list of seasons; each season lists episode ids, and **an episode's number is its position in the list** (the first is episode 1). Specials go in season 0.
+- Orderings are **keyed by a short name chosen for the series**: lower case words joined by hyphens, such as `aired`, `netflix`, `uk-discs` or `fan-condensed-v2`. The key is how a Jellyfin admin chooses one, so keep it stable once merged.
+- Each ordering has a **`type`**:
+
+  | Type | What it is | In Jellyfin |
+  | --- | --- | --- |
+  | `aired` | The order episodes were first released in. **Required; exactly one.** | *Aired*, and the fallback for everything else |
+  | `dvd` | A disc release | *DVD* |
+  | `absolute` | One long run, a single season 1 (anime) | *Absolute* |
+  | `digital` | A streaming service's version | *Digital* |
+  | `tv` | A broadcaster's version | *TV* |
+  | `alternate`, `regional` | Other official orders | *Alternate*, *Regional* |
+  | `fan` | A fan edit | Only when chosen for the series (below) |
+
+- A series can have **several orderings of a type** (two streaming services' versions, US and UK discs). Then one of them must say `"default": true`: that is the one Jellyfin's episode-order setting uses. Fan cuts are never the default.
+- **Every episode must be in at least one ordering**, and appears at most once per ordering. An ordering may leave episodes out and may treat them differently: in the example, the US discs count the special as a regular episode.
+- **Different cuts.** When a version of the show was edited differently, so its episodes start and end in different places (a broadcast run of long episodes later re-cut into shorter ones for streaming, or a fan edit), its episodes are separate entries, and only its ordering lists them. Episodes several versions share (later seasons made once) are listed by each.
+- What an ordering is, and who made it:
+
+  | Field | |
+  | --- | --- |
+  | `name`, `description` | Localized: "Netflix version (re-cut)", and what differs. |
+  | `made_by` | Who made it: `{"name": "Netflix"}` for a company or group, `{"person": "pp-…"}` for someone in `data/people`. |
+  | `released` | When: `2017-12-20`, `2017-12` or `2017`. |
+  | `version` | For a cut released more than once: `"2.0"`. |
+  | `replaces` | The key of the earlier ordering this one supersedes (a fan cut's previous version), of the same type. |
+
+- `absolute` orderings have a single season, 1.
 - `specials` places season 0 episodes among the regular ones, as Jellyfin's fields do: `airs_before_season` (with an optional `airs_before_episode`) or `airs_after_season`. The seasons and episodes it names must exist in that ordering.
+
+See `data/series/kb/tv-kb1m46vc.json`, a made-up test series with a broadcast cut, two streaming versions (one a re-cut with its own episodes), and two versions of a fan cut.
+
+### Fan cuts
+
+Fan cuts are welcome as metadata: what the cut is, who made it, which episodes it has and in what order, so a library holding one gets the right titles and numbers. They need a `name` and a `made_by` (the editor, as a person or a name), and different editors' cuts, or new versions of one, are separate orderings (`replaces` links a new version to the one before). **The database never says where to get a fan cut**: no links, no file names, no hashes.
 
 ### Cuts, languages, dubs and subtitles
 
@@ -76,7 +104,7 @@ Three different things vary between versions of a show, and only the first two a
 | **The language of the text**: titles, overviews, season names | "Capítulo 1" / "Chapter 1" | Localized text on every entry; Jellyfin picks the library's metadata language. |
 | **Audio and subtitle tracks**: dubs, subtitles | Spanish audio with English subtitles, or the English dub | In the video files. Jellyfin reads them from the files, and players choose; the database has nothing to say about them. |
 
-So a Spanish Blu-ray with an English dub is the broadcast cut (same episodes, same ordering) with an extra audio track, and needs no ordering of its own unless its discs number the episodes differently (then it is `dvd`). The streaming version is the `digital` ordering, whether watched in Spanish with subtitles or dubbed in English; a library set to English shows its English titles, one set to Spanish its Spanish ones.
+So a Spanish Blu-ray with an English dub is the broadcast cut (same episodes, same ordering) with an extra audio track, and needs no ordering of its own unless its discs number the episodes differently (then it is `dvd`). The streaming version is a `digital` ordering (say `netflix`, made by Netflix), whether watched in Spanish with subtitles or dubbed in English; a library set to English shows its English titles, one set to Spanish its Spanish ones.
 
 Series fields, in order: `id`, `title` (must include the `original_language`), `original_language`, `aliases` (`[{"lang": "en", "title": "…"}]`), `overview`, `status` (`continuing`, `ended`, `upcoming`), `first_aired`, `last_aired`, `countries`, `networks`, `genres`, `runtime_minutes`, `content_ratings`, `external_ids`, `credits`, `episodes`, `orderings`.
 
@@ -164,6 +192,7 @@ Example (a made-up series):
   ],
   "orderings": {
     "aired": {
+      "type": "aired",
       "seasons": [
         {
           "number": 0,
@@ -196,6 +225,11 @@ Example (a made-up series):
       }
     },
     "dvd": {
+      "type": "dvd",
+      "name": {
+        "en": "US discs"
+      },
+      "default": true,
       "seasons": [
         {
           "number": 1,
@@ -203,6 +237,57 @@ Example (a made-up series):
             "ep-7d1q9w3e",
             "ep-m4n8b2v6",
             "ep-x2c4z6p8",
+            "ep-h3k5r7t9"
+          ]
+        }
+      ]
+    },
+    "dvd-uk": {
+      "type": "dvd",
+      "name": {
+        "en": "UK discs"
+      },
+      "description": {
+        "en": "Two discs: the special closes the second."
+      },
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-7d1q9w3e",
+            "ep-m4n8b2v6"
+          ]
+        },
+        {
+          "number": 2,
+          "episodes": [
+            "ep-h3k5r7t9",
+            "ep-x2c4z6p8"
+          ]
+        }
+      ]
+    },
+    "fan-no-special": {
+      "type": "fan",
+      "name": {
+        "en": "Without the special"
+      },
+      "description": {
+        "en": "The three regular episodes as one season."
+      },
+      "made_by": [
+        {
+          "name": "Example Fan Edits"
+        }
+      ],
+      "version": "1.0",
+      "released": "2021",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-7d1q9w3e",
+            "ep-m4n8b2v6",
             "ep-h3k5r7t9"
           ]
         }

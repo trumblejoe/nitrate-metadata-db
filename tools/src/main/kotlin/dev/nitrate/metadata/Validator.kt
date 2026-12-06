@@ -50,6 +50,9 @@ private val EXTERNAL_IDS: Map<Kind, Map<String, Regex>> = run {
     )
 }
 
+/** The name a value has in the data files. */
+internal fun OrderingType.serialName(): String = OrderingType.serializer().descriptor.getElementName(ordinal)
+
 /** Checks the whole of `data/` under [root], the repository. */
 fun validate(root: Path): Result = Validator(root).run()
 
@@ -191,23 +194,53 @@ private class Validator(private val root: Path) {
                 externalIds("$at: external_ids", Kind.EPISODE, e.externalIds)
                 credits("$at: credits", e.credits, onEpisode = true)
             }
-            if (s.episodes.isNotEmpty() && "aired" !in s.orderings) fail("orderings: needs aired, the order the episodes were first released in")
+            val aired = s.orderings.values.count { it.type == OrderingType.AIRED }
+            if (s.episodes.isNotEmpty() && aired == 0) fail("orderings: needs one of type aired, the order the episodes were first released in")
+            if (aired > 1) fail("orderings: only one may be of type aired")
+            OrderingType.entries.filter { it != OrderingType.FAN }.forEach { type ->
+                val ofType = s.orderings.filterValues { it.type == type }
+                val defaults = ofType.filterValues { it.default }.keys
+                when {
+                    defaults.size > 1 -> fail("orderings: ${defaults.joinToString()} are all default for ${type.serialName()}; only one may be")
+                    ofType.size > 1 && defaults.isEmpty() -> fail("orderings: ${ofType.keys.joinToString()} are all ${type.serialName()}; mark the one Jellyfin should use with \"default\": true")
+                }
+            }
             val placedSomewhere = hashSetOf<String>()
-            s.orderings.forEach { (name, ordering) -> placedSomewhere += ordering(name, ordering, episodeIds) }
+            s.orderings.forEach { (name, ordering) -> placedSomewhere += ordering(name, ordering, episodeIds, s.orderings) }
             episodeIds.filter { it !in placedSomewhere }.sorted().forEach {
                 fail("episode $it: not in any ordering (every episode needs a place in at least one)")
             }
         }
 
         /** Checks an ordering, and returns the episodes it places. */
-        private fun ordering(name: String, ordering: Ordering, episodeIds: Set<String>): Set<String> {
+        private fun ordering(name: String, ordering: Ordering, episodeIds: Set<String>, all: Map<String, Ordering>): Set<String> {
             val at = "orderings.$name"
-            if (name !in ORDERINGS) {
-                fail("$at: unknown ordering (one of ${ORDERINGS.joinToString()})")
-                return emptySet()
-            }
+            if (!ORDERING_KEY.matches(name) || name.length > 40) fail("$at: keys are lower case words joined by hyphens, like netflix or fan-condensed-v2")
             localized("$at: name", ordering.name)
             localized("$at: description", ordering.description)
+            ordering.madeBy.forEachIndexed { i, maker ->
+                val mat = "$at: made_by ${i + 1}"
+                when {
+                    (maker.name == null) == (maker.person == null) -> fail("$mat: give either a name or a person, not both")
+                    maker.name != null -> text(mat, maker.name)
+                    !isId(maker.person!!, Kind.PERSON) -> fail("$mat: not a person id")
+                    else -> personRefs += Triple(file, mat, maker.person)
+                }
+            }
+            if (ordering.type == OrderingType.FAN) {
+                if (ordering.madeBy.isEmpty()) fail("$at: a fan cut needs made_by, its editor")
+                if (ordering.default) fail("$at: a fan cut is never the default; it is chosen per series")
+                if (ordering.name.isEmpty()) fail("$at: a fan cut needs a name")
+            }
+            ordering.version?.let { text("$at: version", it) }
+            ordering.released?.let { partialDate("$at: released", it) }
+            ordering.replaces?.let { earlier ->
+                when {
+                    earlier == name -> fail("$at: replaces itself")
+                    earlier !in all -> fail("$at: replaces $earlier, which this series doesn't have")
+                    all.getValue(earlier).type != ordering.type -> fail("$at: replaces $earlier, which is a different type")
+                }
+            }
             val sizes = hashMapOf<Int, Int>()
             val placed = hashMapOf<String, Int>()
             ordering.seasons.forEach { season ->
@@ -222,7 +255,7 @@ private class Validator(private val root: Path) {
                     if (earlier != null) fail("$sat: episode $id is already in season $earlier")
                 }
             }
-            if (name == "absolute" && sizes.keys.any { it != 1 }) fail("$at: absolute numbering has a single season, 1 (specials stay out of it)")
+            if (ordering.type == OrderingType.ABSOLUTE && sizes.keys.any { it != 1 }) fail("$at: absolute numbering has a single season, 1 (specials stay out of it)")
 
             ordering.specials.forEach { (id, p) ->
                 val pat = "$at specials $id"
@@ -335,7 +368,7 @@ private class Validator(private val root: Path) {
             }
         }
 
-        private fun partialDate(at: String, value: String) {
+        fun partialDate(at: String, value: String) {
             if (YEAR_OR_MONTH.matches(value)) {
                 if (value.length == 7 && value.substring(5).toInt() !in 1..12) fail("$at: no month ${value.substring(5)}")
             } else {

@@ -140,6 +140,21 @@ public sealed record EpisodeRecord(
 /// <summary>Where a special falls among the regular episodes.</summary>
 public sealed record SpecialPlacementRecord(int? AirsBeforeSeason, int? AirsBeforeEpisode, int? AirsAfterSeason);
 
+/// <summary>One of a series' orderings: its key, type, whether it is its type's default, and what it is.</summary>
+public sealed record OrderingRecord(
+    string Key,
+    string Type,
+    bool IsDefault,
+    Localized Name,
+    Localized Description,
+    IReadOnlyList<MakerRecord> MadeBy,
+    string? Version,
+    string? Replaces,
+    string? Released);
+
+/// <summary>Who made an ordering: a name, or a person (with their names).</summary>
+public sealed record MakerRecord(string? Name, string? PersonId, Localized PersonName);
+
 /// <summary>A season in one ordering.</summary>
 public sealed record SeasonRecord(string SeriesId, string Ordering, int Number, Localized Name, Localized Overview, int EpisodeCount);
 

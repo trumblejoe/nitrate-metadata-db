@@ -79,6 +79,7 @@
   ],
   "orderings": {
     "aired": {
+      "type": "aired",
       "seasons": [
         {
           "number": 0,
@@ -111,6 +112,11 @@
       }
     },
     "dvd": {
+      "type": "dvd",
+      "name": {
+        "en": "US discs"
+      },
+      "default": true,
       "seasons": [
         {
           "number": 1,
@@ -118,6 +124,57 @@
             "ep-7d1q9w3e",
             "ep-m4n8b2v6",
             "ep-x2c4z6p8",
+            "ep-h3k5r7t9"
+          ]
+        }
+      ]
+    },
+    "dvd-uk": {
+      "type": "dvd",
+      "name": {
+        "en": "UK discs"
+      },
+      "description": {
+        "en": "Two discs: the special closes the second."
+      },
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-7d1q9w3e",
+            "ep-m4n8b2v6"
+          ]
+        },
+        {
+          "number": 2,
+          "episodes": [
+            "ep-h3k5r7t9",
+            "ep-x2c4z6p8"
+          ]
+        }
+      ]
+    },
+    "fan-no-special": {
+      "type": "fan",
+      "name": {
+        "en": "Without the special"
+      },
+      "description": {
+        "en": "The three regular episodes as one season."
+      },
+      "made_by": [
+        {
+          "name": "Example Fan Edits"
+        }
+      ],
+      "version": "1.0",
+      "released": "2021",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-7d1q9w3e",
+            "ep-m4n8b2v6",
             "ep-h3k5r7t9"
           ]
         }

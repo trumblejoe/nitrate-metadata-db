@@ -78,7 +78,7 @@ internal static class Lookup
             : null;
     }
 
-    /// <summary>The database's ordering for Jellyfin's display order (unknown ones read as aired).</summary>
+    /// <summary>The type of ordering Jellyfin's display order asks for (unknown ones read as aired).</summary>
     internal static string Ordering(string? displayOrder) => displayOrder?.Trim().ToLowerInvariant() switch
     {
         "dvd" => "dvd",
@@ -90,11 +90,24 @@ internal static class Lookup
         _ => "aired",
     };
 
-    /// <summary>The ordering to use for a series: the one asked for if the series has it, else aired.</summary>
-    internal static string OrderingFor(MetadataDatabase db, string seriesId, string? displayOrder)
+    /// <summary>
+    /// The ordering to use for a series: the one chosen for it in Jellyfin's metadata editor
+    /// (<see cref="Names.OrderingKey"/>), else the default of the type its episode order setting asks
+    /// for, else the aired ordering.
+    /// </summary>
+    internal static string OrderingFor(MetadataDatabase db, string seriesId, string? displayOrder, IReadOnlyDictionary<string, string>? seriesProviderIds)
     {
-        var ordering = Ordering(displayOrder);
-        return ordering == "aired" || db.HasOrdering(seriesId, ordering) ? ordering : "aired";
+        var orderings = db.Orderings(seriesId);
+        var chosen = seriesProviderIds?.FirstOrDefault(p => string.Equals(p.Key, Names.OrderingKey, StringComparison.OrdinalIgnoreCase)).Value?.Trim();
+        if (!string.IsNullOrEmpty(chosen) && orderings.Any(o => o.Key == chosen))
+        {
+            return chosen;
+        }
+
+        var type = Ordering(displayOrder);
+        return orderings.FirstOrDefault(o => o.Type == type && o.IsDefault)?.Key
+            ?? orderings.FirstOrDefault(o => o.Type == "aired")?.Key
+            ?? "aired";
     }
 
     /// <summary>Sets the item's provider ids: its own and every external id the database has for it.</summary>

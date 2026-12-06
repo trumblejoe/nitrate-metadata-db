@@ -20,7 +20,7 @@ import kotlinx.serialization.Serializable
 // The build is deterministic: the same data gives the same bytes (rows go in sorted, nothing
 // time- or machine-dependent is stored), so a release is only needed when the hash changes.
 
-const val SCHEMA_VERSION = 1
+const val SCHEMA_VERSION = 2
 const val DATABASE_FILE = "nitrate-metadata.sqlite"
 const val ARCHIVE_FILE = "$DATABASE_FILE.gz"
 const val MANIFEST_FILE = "nitrate-metadata.json"
@@ -155,9 +155,17 @@ private val SCHEMA = """
         PRIMARY KEY (movie_id, position)
     ) WITHOUT ROWID;
 
+    -- type is aired, dvd, absolute, digital, tv, alternate, regional or fan. is_default marks the
+    -- ordering Jellyfin's episode order of that type uses (never a fan cut).
     CREATE TABLE orderings (
-        series_id TEXT NOT NULL, ordering TEXT NOT NULL,
+        series_id TEXT NOT NULL, ordering TEXT NOT NULL, type TEXT NOT NULL, is_default INTEGER NOT NULL,
+        version TEXT, replaces TEXT, released TEXT,
         PRIMARY KEY (series_id, ordering)
+    ) WITHOUT ROWID;
+    -- Who made each ordering: a name, or a person.
+    CREATE TABLE ordering_makers (
+        series_id TEXT NOT NULL, ordering TEXT NOT NULL, position INTEGER NOT NULL, name TEXT, person_id TEXT,
+        PRIMARY KEY (series_id, ordering, position)
     ) WITHOUT ROWID;
     -- What each ordering is: field is name or description.
     CREATE TABLE ordering_texts (
@@ -241,7 +249,10 @@ private class SqliteWriter(private val connection: Connection) {
             common(e.id, emptyMap(), e.externalIds, e.credits)
         }
         s.orderings.toSortedMap().forEach { (name, ordering) ->
-            insert("orderings", s.id, name)
+            val ofType = s.orderings.values.count { it.type == ordering.type }
+            val isDefault = ordering.type != OrderingType.FAN && (ordering.default || ofType == 1)
+            insert("orderings", s.id, name, ordering.type.serialName(), if (isDefault) 1 else 0, ordering.version, ordering.replaces, ordering.released)
+            ordering.madeBy.forEachIndexed { i, m -> insert("ordering_makers", s.id, name, i, m.name, m.person) }
             ordering.name.toSortedMap().forEach { (lang, text) -> insert("ordering_texts", s.id, name, "name", lang, text) }
             ordering.description.toSortedMap().forEach { (lang, text) -> insert("ordering_texts", s.id, name, "description", lang, text) }
             ordering.seasons.sortedBy { it.number }.forEach { season ->

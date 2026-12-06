@@ -13,6 +13,19 @@ namespace Nitrate.MetadataDb.Api;
 /// <summary>Where the plugin stands, for the dashboard page and the Nitrate apps.</summary>
 public sealed record PluginStatus(DatabaseStatus Database, GitHubStatus GitHub);
 
+/// <summary>One of a series' orderings, for choosing one in Nitrate.</summary>
+public sealed record OrderingInfo(
+    string Key,
+    string Type,
+    bool IsDefault,
+    IReadOnlyDictionary<string, string> Name,
+    IReadOnlyDictionary<string, string> Description,
+    IReadOnlyList<string> MadeBy,
+    string? Version,
+    string? Replaces,
+    string? Released,
+    int Episodes);
+
 /// <summary>
 /// The database and the GitHub sign-in, for server admins only: from the plugin's dashboard page,
 /// and from Nitrate's admin tools. The GitHub token itself never leaves the server.
@@ -28,13 +41,15 @@ public class MetadataDbController : ControllerBase
     private readonly IUserManager _users;
     private readonly DatabaseUpdater _updater;
     private readonly GitHubAuth _gitHub;
+    private readonly MetadataDatabase _db;
 
     /// <summary>Initializes a new instance of the <see cref="MetadataDbController"/> class.</summary>
-    public MetadataDbController(IUserManager users, DatabaseUpdater updater, GitHubAuth gitHub)
+    public MetadataDbController(IUserManager users, DatabaseUpdater updater, GitHubAuth gitHub, MetadataDatabase db)
     {
         _users = users;
         _updater = updater;
         _gitHub = gitHub;
+        _db = db;
     }
 
     /// <summary>The database in use, the last update and the GitHub sign-in.</summary>
@@ -43,6 +58,26 @@ public class MetadataDbController : ControllerBase
     [ProducesResponseType(StatusCodes.Status403Forbidden)]
     public ActionResult<PluginStatus> Status() =>
         IsAdmin() ? new PluginStatus(_updater.Status(), _gitHub.Status()) : Forbid();
+
+    /// <summary>
+    /// A series' orderings (by its <c>NitrateDb</c> id): what each is, who made it, and whether it is
+    /// its type's default. Nitrate offers them for setting the series' <c>NitrateDbOrder</c>.
+    /// </summary>
+    [HttpGet("Series/{id}/Orderings")]
+    [ProducesResponseType(StatusCodes.Status200OK)]
+    [ProducesResponseType(StatusCodes.Status403Forbidden)]
+    public ActionResult<IReadOnlyList<OrderingInfo>> Orderings([FromRoute] string id)
+    {
+        if (!IsAdmin())
+        {
+            return Forbid();
+        }
+
+        return _db.Orderings(id).Select(o => new OrderingInfo(
+            o.Key, o.Type, o.IsDefault, o.Name.All, o.Description.All,
+            o.MadeBy.Select(m => m.Name ?? m.PersonName.Text(null, null) ?? m.PersonId ?? string.Empty).ToList(),
+            o.Version, o.Replaces, o.Released, _db.EpisodeCount(id, o.Key))).ToList();
+    }
 
     /// <summary>Checks for a newer database now, and installs it.</summary>
     [HttpPost("Database/Update")]

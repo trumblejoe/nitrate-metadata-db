@@ -99,7 +99,7 @@ public class EpisodeProvider : IRemoteMetadataProvider<Episode, EpisodeInfo>
             return [];
         }
 
-        var ordering = Lookup.OrderingFor(_db, seriesId, info.SeriesDisplayOrder);
+        var ordering = Lookup.OrderingFor(_db, seriesId, info.SeriesDisplayOrder, info.SeriesProviderIds);
         if (info.ParentIndexNumber is { } season && info.IndexNumber is { } number)
         {
             var last = info.IndexNumberEnd is { } end && end > number ? Math.Min(end, number + 20) : number;

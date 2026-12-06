@@ -607,10 +607,99 @@
       },
       "aired": "2020-04-03",
       "runtime_minutes": 60
+    },
+    {
+      "id": "ep-yk56zbq6",
+      "title": {
+        "en": "Condensed 1.0, part 1",
+        "es": "Condensada 1.0, parte 1"
+      },
+      "runtime_minutes": 90
+    },
+    {
+      "id": "ep-shx07ram",
+      "title": {
+        "en": "Condensed 1.0, part 2",
+        "es": "Condensada 1.0, parte 2"
+      },
+      "runtime_minutes": 90
+    },
+    {
+      "id": "ep-yb3w1wq0",
+      "title": {
+        "en": "Condensed 1.0, part 3",
+        "es": "Condensada 1.0, parte 3"
+      },
+      "runtime_minutes": 90
+    },
+    {
+      "id": "ep-1dswzz3w",
+      "title": {
+        "en": "Condensed 1.0, part 4",
+        "es": "Condensada 1.0, parte 4"
+      },
+      "runtime_minutes": 90
+    },
+    {
+      "id": "ep-31cvxxte",
+      "title": {
+        "en": "Condensed 1.0, part 5",
+        "es": "Condensada 1.0, parte 5"
+      },
+      "runtime_minutes": 90
+    },
+    {
+      "id": "ep-hwd9h7f7",
+      "title": {
+        "en": "Condensed 1.0, part 6",
+        "es": "Condensada 1.0, parte 6"
+      },
+      "runtime_minutes": 90
+    },
+    {
+      "id": "ep-74grfwej",
+      "title": {
+        "en": "Condensed 2.0, part 1",
+        "es": "Condensada 2.0, parte 1"
+      },
+      "runtime_minutes": 90
+    },
+    {
+      "id": "ep-fgh7mswm",
+      "title": {
+        "en": "Condensed 2.0, part 2",
+        "es": "Condensada 2.0, parte 2"
+      },
+      "runtime_minutes": 90
+    },
+    {
+      "id": "ep-ey5jh2zm",
+      "title": {
+        "en": "Condensed 2.0, part 3",
+        "es": "Condensada 2.0, parte 3"
+      },
+      "runtime_minutes": 90
+    },
+    {
+      "id": "ep-dv4nzn3h",
+      "title": {
+        "en": "Condensed 2.0, part 4",
+        "es": "Condensada 2.0, parte 4"
+      },
+      "runtime_minutes": 90
+    },
+    {
+      "id": "ep-20vkrb0w",
+      "title": {
+        "en": "Condensed 2.0, part 5",
+        "es": "Condensada 2.0, parte 5"
+      },
+      "runtime_minutes": 90
     }
   ],
   "orderings": {
     "aired": {
+      "type": "aired",
       "name": {
         "en": "Original broadcast",
         "es": "Emisión original"
@@ -619,6 +708,11 @@
         "en": "The first two seasons as broadcast on television (long episodes), followed by the parts made for streaming.",
         "es": "Las dos primeras temporadas tal como se emitieron en televisión (episodios largos), seguidas de las partes hechas para streaming."
       },
+      "made_by": [
+        {
+          "name": "Canal Ejemplo"
+        }
+      ],
       "seasons": [
         {
           "number": 0,
@@ -715,15 +809,23 @@
         }
       }
     },
-    "digital": {
+    "example-streaming": {
+      "type": "digital",
       "name": {
-        "en": "Streaming version (re-cut)",
-        "es": "Versión de streaming (remontada)"
+        "en": "Example Streaming version (re-cut)",
+        "es": "Versión de Example Streaming (remontada)"
       },
       "description": {
         "en": "The first two seasons re-edited into shorter episodes for international streaming, followed by the same later parts.",
         "es": "Las dos primeras temporadas remontadas en episodios más cortos para el streaming internacional, seguidas de las mismas partes posteriores."
       },
+      "made_by": [
+        {
+          "name": "Example Streaming"
+        }
+      ],
+      "released": "2017-12-20",
+      "default": true,
       "seasons": [
         {
           "number": 0,
@@ -834,6 +936,164 @@
           "airs_after_season": 4
         }
       }
+    },
+    "fan-condensed": {
+      "type": "fan",
+      "name": {
+        "en": "The Clock House: Condensed",
+        "es": "La casa del reloj: condensada"
+      },
+      "description": {
+        "en": "Parts 1 and 2 cut down to six long episodes, without the flashbacks.",
+        "es": "Las partes 1 y 2 reducidas a seis episodios largos, sin los flashbacks."
+      },
+      "made_by": [
+        {
+          "person": "pp-93zdb3jf"
+        }
+      ],
+      "version": "1.0",
+      "released": "2022-03",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-yk56zbq6",
+            "ep-shx07ram",
+            "ep-yb3w1wq0",
+            "ep-1dswzz3w",
+            "ep-31cvxxte",
+            "ep-hwd9h7f7"
+          ]
+        }
+      ]
+    },
+    "fan-condensed-v2": {
+      "type": "fan",
+      "name": {
+        "en": "The Clock House: Condensed",
+        "es": "La casa del reloj: condensada"
+      },
+      "description": {
+        "en": "Version 2.0: tightened to five episodes.",
+        "es": "Versión 2.0: ajustada a cinco episodios."
+      },
+      "made_by": [
+        {
+          "person": "pp-93zdb3jf"
+        }
+      ],
+      "version": "2.0",
+      "replaces": "fan-condensed",
+      "released": "2023-01",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-74grfwej",
+            "ep-fgh7mswm",
+            "ep-ey5jh2zm",
+            "ep-dv4nzn3h",
+            "ep-20vkrb0w"
+          ]
+        }
+      ]
+    },
+    "otro-streaming": {
+      "type": "digital",
+      "name": {
+        "en": "Otro Streaming version",
+        "es": "Versión de Otro Streaming"
+      },
+      "description": {
+        "en": "The broadcast episodes as a single season, followed by the later parts, renumbered.",
+        "es": "Los episodios de la emisión original en una sola temporada, seguidos de las partes posteriores renumeradas."
+      },
+      "made_by": [
+        {
+          "name": "Otro Streaming"
+        }
+      ],
+      "released": "2019",
+      "seasons": [
+        {
+          "number": 1,
+          "name": {
+            "en": "Part 1–2",
+            "es": "Parte 1–2"
+          },
+          "episodes": [
+            "ep-ayq8ze7d",
+            "ep-fg06t3w9",
+            "ep-6e84v2xn",
+            "ep-bg645ptf",
+            "ep-7p22670z",
+            "ep-xhyvcfk1",
+            "ep-gwasz1n8",
+            "ep-zfd7k4fn",
+            "ep-q2mwk3h4",
+            "ep-rvpn4fke",
+            "ep-hfmxr3g5",
+            "ep-as3t34yk",
+            "ep-y4f60hx5",
+            "ep-p6ba2gcr",
+            "ep-5ze7mvtt"
+          ]
+        },
+        {
+          "number": 2,
+          "name": {
+            "en": "Part 3",
+            "es": "Parte 3"
+          },
+          "episodes": [
+            "ep-3whwjebd",
+            "ep-c6147nz0",
+            "ep-wtdk8z2c",
+            "ep-0yfhmpnc",
+            "ep-84yjq078",
+            "ep-cb1xee4a",
+            "ep-wrrswjdg",
+            "ep-3r8gcaqa"
+          ]
+        },
+        {
+          "number": 3,
+          "name": {
+            "en": "Part 4",
+            "es": "Parte 4"
+          },
+          "episodes": [
+            "ep-jz22afsz",
+            "ep-6ddv40wp",
+            "ep-xfsje7n5",
+            "ep-jcyxgh04",
+            "ep-cyx8tgs0",
+            "ep-02yh9n83",
+            "ep-60a2mm45",
+            "ep-gp91xpr8"
+          ]
+        },
+        {
+          "number": 4,
+          "name": {
+            "en": "Part 5",
+            "es": "Parte 5"
+          },
+          "episodes": [
+            "ep-1t8jk3he",
+            "ep-jzb832st",
+            "ep-m5sqnz95",
+            "ep-3j76bsp0",
+            "ep-0n5ak0m5",
+            "ep-yftqca2f",
+            "ep-8hxyrtvg",
+            "ep-cppwr7cg",
+            "ep-rnq4va9x",
+            "ep-50j37yvp"
+          ]
+        }
+      ]
     }
   }
 }

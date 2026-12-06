@@ -22,7 +22,11 @@ dotnet test plugin/Nitrate.MetadataDb.Tests
 
 **Matching.** An item is matched by its `NitrateDb` id, else by any TheTVDB, TMDB, IMDb, TVmaze or AniDB id it already has, else by title. A title match is used automatically only when it is exact and the year is within one; otherwise *Identify* lists the candidates. People are matched by id or by a name only one person has.
 
-**Episodes** are found by season and number in the series' display order (Aired, DVD, Absolute, Digital, TV, Alternate or Regional; a series without the chosen order uses Aired), else by their own id, else by air date. Specials get Jellyfin's *airs before/after* fields. A file holding several episodes gets all their names.
+**Episodes** are found by season and number in the series' ordering, else by their own id, else by air date. The ordering is:
+
+1. the one chosen for the series in Jellyfin's metadata editor, in the **Nitrate Metadata DB episode order** field (an ordering's key, such as `netflix` or `fan-condensed-v2`; fan cuts are chosen only this way);
+2. else the default ordering of the type the series' **episode order** setting names (Aired, DVD, Absolute, Digital, TV, Alternate or Regional);
+3. else the aired ordering. Specials get Jellyfin's *airs before/after* fields. A file holding several episodes gets all their names.
 
 **Languages.** Text comes in the library's metadata language, else another variant of it, else the original language, else English.
 
@@ -33,6 +37,7 @@ All routes need a server admin.
 | Route | |
 | --- | --- |
 | `GET /NitrateMetadataDb/Status` | The database in use, the last update, and the GitHub sign-in. |
+| `GET /NitrateMetadataDb/Series/{id}/Orderings` | A series' orderings (by its `NitrateDb` id): key, type, default, name, description, who made it, version, release and episode count, for choosing one. |
 | `POST /NitrateMetadataDb/Database/Update` | Checks for a newer database now. |
 | `POST /NitrateMetadataDb/GitHub/SignIn` | Starts signing in; the answer has the code to enter and where. |
 | `POST /NitrateMetadataDb/GitHub/SignOut` | Signs out. |

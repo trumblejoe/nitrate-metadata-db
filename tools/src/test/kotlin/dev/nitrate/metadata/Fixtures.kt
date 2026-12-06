@@ -45,6 +45,7 @@ internal val EXAMPLE_SERIES = Series(
     ),
     orderings = mapOf(
         "aired" to Ordering(
+            type = OrderingType.AIRED,
             seasons = listOf(
                 Season(0, name = mapOf("en" to "Specials"), episodes = listOf(SPECIAL)),
                 Season(1, episodes = listOf(E1, E2)),
@@ -52,8 +53,8 @@ internal val EXAMPLE_SERIES = Series(
             ),
             specials = mapOf(SPECIAL to SpecialPlacement(airsBeforeSeason = 2, airsBeforeEpisode = 1)),
         ),
-        "dvd" to Ordering(seasons = listOf(Season(1, episodes = listOf(E1, E2, E3, E4)))),
-        "absolute" to Ordering(seasons = listOf(Season(1, episodes = listOf(E1, E2, E3, E4)))),
+        "dvd" to Ordering(type = OrderingType.DVD, seasons = listOf(Season(1, episodes = listOf(E1, E2, E3, E4)))),
+        "absolute" to Ordering(type = OrderingType.ABSOLUTE, seasons = listOf(Season(1, episodes = listOf(E1, E2, E3, E4)))),
     ),
 )
 

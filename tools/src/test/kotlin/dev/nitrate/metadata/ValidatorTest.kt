@@ -72,7 +72,7 @@ class ValidatorTest {
         val missing = aired.copy(seasons = aired.seasons.map { if (it.number == 2) it.copy(episodes = listOf(E3)) else it })
         val withoutE4 = EXAMPLE_SERIES.copy(orderings = mapOf("aired" to missing))
         assertProblem(repo(series = listOf(withoutE4)), "episode $E4: not in any ordering")
-        assertProblem(repo(series = listOf(EXAMPLE_SERIES.copy(orderings = EXAMPLE_SERIES.orderings - "aired"))), "needs aired")
+        assertProblem(repo(series = listOf(EXAMPLE_SERIES.copy(orderings = EXAMPLE_SERIES.orderings - "aired"))), "needs one of type aired")
     }
 
     @Test
@@ -82,6 +82,7 @@ class ValidatorTest {
         val recutB = Episode("ep-0000000b", title = mapOf("en" to "Arrival, part 2"))
         val recutC = Episode("ep-0000000c", title = mapOf("en" to "Fog"))
         val digital = Ordering(
+            type = OrderingType.DIGITAL,
             name = mapOf("en" to "Streaming version (re-cut)"),
             description = mapOf("en" to "Season 1 re-edited into shorter episodes."),
             seasons = listOf(Season(1, episodes = listOf(recutA.id, recutB.id, recutC.id)), Season(2, episodes = listOf(E3, E4))),
@@ -92,17 +93,50 @@ class ValidatorTest {
 
     @Test
     fun `an episode appears once per ordering, and only this series' episodes`() {
-        val twice = Ordering(seasons = listOf(Season(1, episodes = listOf(E1, E2)), Season(2, episodes = listOf(E2, E3, E4))))
+        val twice = Ordering(type = OrderingType.DVD, seasons = listOf(Season(1, episodes = listOf(E1, E2)), Season(2, episodes = listOf(E2, E3, E4))))
         assertProblem(repo(series = listOf(withOrdering("dvd", twice))), "episode $E2 is already in season 1")
-        val stranger = Ordering(seasons = listOf(Season(1, episodes = listOf(E1, "ep-99999999"))))
+        val stranger = Ordering(type = OrderingType.DVD, seasons = listOf(Season(1, episodes = listOf(E1, "ep-99999999"))))
         assertProblem(repo(series = listOf(withOrdering("dvd", stranger))), "no episode ep-99999999")
     }
 
     @Test
-    fun `orderings have known names and absolute has one season`() {
-        assertProblem(repo(series = listOf(withOrdering("production", Ordering(seasons = listOf(Season(1, episodes = listOf(E1))))))), "unknown ordering")
-        val split = Ordering(seasons = listOf(Season(1, episodes = listOf(E1, E2)), Season(2, episodes = listOf(E3, E4))))
+    fun `ordering keys are short hyphenated words and absolute has one season`() {
+        assertProblem(repo(series = listOf(withOrdering("Netflix Cut", Ordering(type = OrderingType.DIGITAL, seasons = listOf(Season(1, episodes = listOf(E1))))))), "keys are lower case words")
+        val split = Ordering(type = OrderingType.ABSOLUTE, seasons = listOf(Season(1, episodes = listOf(E1, E2)), Season(2, episodes = listOf(E3, E4))))
         assertProblem(repo(series = listOf(withOrdering("absolute", split))), "single season")
+    }
+
+    @Test
+    fun `several orderings of a type need one default, and only one aired`() {
+        fun digital(default: Boolean = false) = Ordering(type = OrderingType.DIGITAL, default = default, seasons = listOf(Season(1, episodes = listOf(E1, E2, E3, E4))))
+        val two = EXAMPLE_SERIES.copy(orderings = EXAMPLE_SERIES.orderings + ("netflix" to digital()) + ("other-streamer" to digital()))
+        assertProblem(repo(series = listOf(two)), "mark the one Jellyfin should use")
+        val bothDefault = EXAMPLE_SERIES.copy(orderings = EXAMPLE_SERIES.orderings + ("netflix" to digital(true)) + ("other-streamer" to digital(true)))
+        assertProblem(repo(series = listOf(bothDefault)), "only one may be")
+        val oneDefault = EXAMPLE_SERIES.copy(orderings = EXAMPLE_SERIES.orderings + ("netflix" to digital(true)) + ("other-streamer" to digital()))
+        assertEquals(emptyList(), problems(repo(series = listOf(oneDefault))))
+        val secondAired = withOrdering("original", EXAMPLE_SERIES.orderings.getValue("aired"))
+        assertProblem(repo(series = listOf(secondAired)), "only one may be of type aired")
+    }
+
+    @Test
+    fun `fan cuts have an editor and a name, are never default, and can replace earlier versions`() {
+        fun fan(vararg makers: Maker, name: Map<String, String> = mapOf("en" to "Condensed"), default: Boolean = false, replaces: String? = null, version: String? = null) =
+            Ordering(type = OrderingType.FAN, name = name, madeBy = makers.toList(), default = default, replaces = replaces, version = version, released = "2023-01",
+                seasons = listOf(Season(1, episodes = listOf(E1, E3))))
+        val v1 = fan(Maker(person = ALICE))
+        val v2 = fan(Maker(person = ALICE), replaces = "fan-condensed", version = "2.0")
+        val byGroup = fan(Maker(name = "The Example Fan Edit Group"))
+        val good = EXAMPLE_SERIES.copy(orderings = EXAMPLE_SERIES.orderings + ("fan-condensed" to v1) + ("fan-condensed-v2" to v2) + ("fan-group" to byGroup))
+        assertEquals(emptyList(), problems(repo(series = listOf(good))))
+
+        assertProblem(repo(series = listOf(withOrdering("fan-x", fan()))), "needs made_by")
+        assertProblem(repo(series = listOf(withOrdering("fan-x", fan(Maker(person = ALICE), name = emptyMap())))), "a fan cut needs a name")
+        assertProblem(repo(series = listOf(withOrdering("fan-x", fan(Maker(person = ALICE), default = true)))), "never the default")
+        assertProblem(repo(series = listOf(withOrdering("fan-x", fan(Maker(person = "pp-zzzzzzzz"))))), "no person pp-zzzzzzzz")
+        assertProblem(repo(series = listOf(withOrdering("fan-x", fan(Maker(name = "Someone", person = ALICE))))), "either a name or a person")
+        assertProblem(repo(series = listOf(withOrdering("fan-x", fan(Maker(person = ALICE), replaces = "fan-gone")))), "which this series doesn't have")
+        assertProblem(repo(series = listOf(withOrdering("fan-x", fan(Maker(person = ALICE), replaces = "dvd")))), "a different type")
     }
 
     @Test

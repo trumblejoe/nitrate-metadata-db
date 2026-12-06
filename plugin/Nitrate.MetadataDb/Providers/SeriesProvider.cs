@@ -67,6 +67,11 @@ public class SeriesProvider : IRemoteMetadataProvider<Series, SeriesInfo>
             },
         };
         Lookup.SetIds(item, s.Id, s.ExternalIds);
+        if (info.ProviderIds.TryGetValue(Names.OrderingKey, out var chosenOrdering) && !string.IsNullOrWhiteSpace(chosenOrdering))
+        {
+            // Keep the admin's choice of ordering through a full refresh.
+            item.ProviderIds[Names.OrderingKey] = chosenOrdering;
+        }
 
         result.Item = item;
         result.HasMetadata = true;
