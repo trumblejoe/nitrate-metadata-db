@@ -112,7 +112,8 @@ class WdEntity(
             if (json["missing"] != null) return null
             val id = json.getValue("id").jsonPrimitive.content
             val labels = (json["labels"] as? JsonObject).orEmpty().mapValues { it.value.jsonObject.getValue("value").jsonPrimitive.content }
-            val aliases = (json["aliases"] as? JsonObject).orEmpty().mapValues { (_, list) -> list.jsonArray.map { it.jsonObject.getValue("value").jsonPrimitive.content } }
+                .mapNotNull { (k, v) -> plainText(v)?.let { k to it } }.toMap()
+            val aliases = (json["aliases"] as? JsonObject).orEmpty().mapValues { (_, list) -> list.jsonArray.mapNotNull { plainText(it.jsonObject.getValue("value").jsonPrimitive.content) } }
             val claims = (json["claims"] as? JsonObject).orEmpty().mapValues { (_, list) ->
                 val all = list.jsonArray.map { it.jsonObject }
                 val ranked = all.filter { it["rank"]?.jsonPrimitive?.content == "preferred" }.ifEmpty { all.filter { it["rank"]?.jsonPrimitive?.content != "deprecated" } }
@@ -133,7 +134,7 @@ class WdEntity(
                 "string" -> WdValue.Str(v.jsonPrimitive.content)
                 "time" -> WdValue.Time(v.jsonObject.getValue("time").jsonPrimitive.content, v.jsonObject.getValue("precision").jsonPrimitive.int)
                 "quantity" -> WdValue.Quantity(v.jsonObject.getValue("amount").jsonPrimitive.content, v.jsonObject["unit"]?.jsonPrimitive?.content.orEmpty())
-                "monolingualtext" -> WdValue.Text(v.jsonObject.getValue("text").jsonPrimitive.content, v.jsonObject.getValue("language").jsonPrimitive.content)
+                "monolingualtext" -> plainText(v.jsonObject.getValue("text").jsonPrimitive.content)?.let { WdValue.Text(it, v.jsonObject.getValue("language").jsonPrimitive.content) }
                 else -> null
             }
         }
@@ -214,7 +215,8 @@ class Wikipedia(
                 val page = pages[title]
                 val disambiguation = page?.get("pageprops")?.jsonObject?.containsKey("disambiguation") == true
                 val text = page?.get("extract")?.string()?.lineSequence()?.map { it.trim() }?.firstOrNull { it.isNotEmpty() }
-                cache[edition to requested] = if (disambiguation) null else text
+                // Plain text only: dropped if it has markup or a link (see TextSafety.kt).
+                cache[edition to requested] = if (disambiguation) null else text?.let(::plainText)
             }
         }
     }

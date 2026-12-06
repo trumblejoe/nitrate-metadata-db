@@ -195,5 +195,5 @@ internal fun cleanText(value: String): String {
     t = t.replace(Regex("\\[https?://\\S+\\s+([^\\]]*)\\]"), "$1").replace(Regex("\\[https?://\\S+\\]"), "")
     t = t.replace(Regex("'{2,}"), "").replace(Regex("(?s)<[^>]+>"), "")
     t = t.replace("&nbsp;", " ").replace("&amp;", "&").replace("&ndash;", "–").replace("&mdash;", "—")
-    return t.replace(Regex("\\s+"), " ").trim().removeSurrounding("\"").trim()
+    return plainText(t.replace(Regex("\\s+"), " ").trim().removeSurrounding("\"").trim()) ?: ""
 }

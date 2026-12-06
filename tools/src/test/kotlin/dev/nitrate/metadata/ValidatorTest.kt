@@ -25,6 +25,30 @@ class ValidatorTest {
     }
 
     @Test
+    fun `text is plain, with no markup, scripts, entities, links or invisible characters`() {
+        fun withOverview(text: String) = repo(series = listOf(EXAMPLE_SERIES.copy(overview = mapOf("en" to text))))
+        assertProblem(withOverview("Nice <script>alert(1)</script>"), "markup")
+        assertProblem(withOverview("<img src=x onerror=alert(1)>"), "markup")
+        assertProblem(withOverview("Click javascript:alert(1)"), "script address")
+        assertProblem(withOverview("Tom &amp; Jerry"), "HTML entity")
+        assertProblem(withOverview("Watch it at https://example.org"), "link")
+        assertProblem(withOverview("Download magnet:?xt=urn:btih:abc"), "link")
+        assertProblem(withOverview("Get it at www.example.com today"), "link")
+        assertProblem(withOverview("abc\u202Edcba"), "invisible formatting character")
+        assertProblem(withOverview("zero\u200Bwidth"), "invisible formatting character")
+        assertProblem(withOverview("bell\u0007"), "control character")
+        assertEquals(emptyList(), problems(withOverview("Love <3, 2 > 1, Tom & Jerry, \"quotes\", ہیلو\u200Cدنیا, עברית")))
+    }
+
+    @Test
+    fun `imported text is made plain, or dropped`() {
+        assertEquals("zero width", plainText("zero\u200B width\uFEFF"))
+        assertEquals("a b", plainText("a\n\tb"))
+        assertEquals(null, plainText("see https://example.org"))
+        assertEquals(null, plainText("<b>bold</b>"))
+    }
+
+    @Test
     fun `files must be in canonical form`() {
         val root = repo()
         val path = root.resolve("data").resolve(pathFor(ALICE))

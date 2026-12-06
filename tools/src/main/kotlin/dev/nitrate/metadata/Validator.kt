@@ -188,6 +188,9 @@ private class Validator(private val root: Path) {
             problems += Problem(file, "can't read: ${e.message?.lineSequence()?.first()}")
             return null
         }
+        // Plain text only, everywhere: links only for the sources' own addresses.
+        val links = if (file.endsWith("/$SOURCES")) setOf("url", "terms_url") else emptySet()
+        unsafeStrings(DataJson.parseToJsonElement(text), links).take(20).forEach { (at, why) -> problems += Problem(file, "$at: $why") }
         if (canonical(serializer, value) != text) {
             problems += Problem(file, "not in canonical form (or has a repeated key): run ./gradlew :tools:run --args=format")
         }
