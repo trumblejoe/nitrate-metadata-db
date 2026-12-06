@@ -178,6 +178,16 @@ class Wikipedia(private val http: Http) {
         return cache[edition to title]
     }
 
+    private val wikitexts = hashMapOf<Pair<String, String>, String?>()
+
+    /** The wikitext of [title] in the [edition], following redirects; null if there's no such page. */
+    fun wikitext(edition: String, title: String): String? = wikitexts.getOrPut(edition to title) {
+        val url = "https://$edition.wikipedia.org/w/api.php?action=parse&format=json&formatversion=2&redirects=1&prop=wikitext&page=" +
+            URLEncoder.encode(title, Charsets.UTF_8)
+        val body = http.get(url) ?: return@getOrPut null
+        DataJson.parseToJsonElement(body).jsonObject["parse"]?.jsonObject?.get("wikitext")?.string()
+    }
+
     /** Fetches the summaries of [titles] in one [edition], 20 per request. */
     fun prefetch(edition: String, titles: Collection<String>) {
         titles.distinct().filter { (edition to it) !in cache }.chunked(20).forEach { batch ->

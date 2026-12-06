@@ -174,6 +174,16 @@ class ProvenanceTest {
     }
 
     @Test
+    fun `imported style tags are replaced, others kept`() {
+        val merger = ImportMerger(note = { })
+        val old = sourced.copy(tags = sourced.tags + TagRef("silent_film", source = "wikidata") + TagRef("film_noir"))
+        val fresh = sourced.copy(tags = listOf(TagRef("film_noir", source = "wikidata")))
+        val merged = series(merger.merge(json(old), json(fresh), isSeries = true, what = "test"))
+        assertEquals(sourced.tags + TagRef("film_noir") + TagRef("film_noir", source = "wikidata"), merged.tags,
+            "Wikidata no longer says silent film; the contributor's tag and the AI's stay")
+    }
+
+    @Test
     fun `original languages lose their region but keep their script`() {
         assertEquals("en", withoutRegion("en-US"))
         assertEquals("pt", withoutRegion("pt-BR"))

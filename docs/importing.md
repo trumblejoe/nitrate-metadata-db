@@ -5,7 +5,7 @@
 | Source | License | What it gives |
 | --- | --- | --- |
 | [Wikidata](https://www.wikidata.org) | CC0 | Titles in many languages, original language, dates, countries, networks and studios, genres, runtimes, ids in other databases, cast and crew, episode lists with seasons |
-| [Wikipedia](https://www.wikipedia.org) | CC BY-SA 4.0 | Summaries: the first paragraph of each article, as overviews (and English biographies for people) |
+| [Wikipedia](https://www.wikipedia.org) | CC BY-SA 4.0 | Summaries: the first paragraph of each article, as overviews (and English biographies for people). English episode lists ("List of … episodes"): episode summaries, titles and air dates, and the numbering of seasons Wikidata has incomplete |
 
 ```bash
 ./gradlew :tools:run --args="import series Q29647346"          # one or more Wikidata items
@@ -27,8 +27,11 @@ It writes the entries and everyone they credit into `data/`, lists notes for a p
   - Dates are used only when Wikidata knows the day (people's dates may be a month or a year).
   - A season is numbered only when every episode in it has a number, 1, 2, 3… with no gaps or repeats. A season with gaps is left out rather than numbered wrong.
   - Where Wikidata groups episodes more than one way (Money Heist has both "parts" and "seasons"), each grouping is checked on its own, and only complete ones are used.
+  - English Wikipedia's episode list is read too (from its templates, through Wikipedia's API) and held to the same rule. Where both have a season, Wikidata's numbering is kept, and they must agree on how many episodes it has and when they aired; any difference is noted for a person to check. Where only Wikipedia has a complete season, its numbering is used and credited to Wikipedia, matched to Wikidata's episodes by air date and title where it can be.
+  - The list's episode summaries become English overviews, preferred to the lead of an episode's own article. Titles and air dates fill in only where Wikidata has none.
+  - Specials and lists without a season number in the heading ("Bonus Bits", "Minisodes") aren't imported from episode lists yet.
   - Placeholder titles ("Episode 3", "1. epizód") are dropped, as are labels that only repeat the original title in another language.
-  - Genres are matched to `data/genres.json` by name; ones with no match are noted.
+  - Genres are matched to `data/genres.json` by name; ones with no match are noted. "Film noir" and "silent film" become style tags (`film_noir`, `silent_film`) credited to Wikidata.
 - Credits are capped at 20 cast members and 10 people per crew role on a series or movie, and 10 guest stars per episode.
 - **Only the aired order is imported.** Other cuts (DVD, streaming versions, fan cuts) are added by people.
 
@@ -37,6 +40,7 @@ It writes the entries and everyone they credit into `data/`, lists notes for a p
 The import prints notes such as:
 
 - a season left out because it's incomplete on Wikidata, or has no season number;
+- a season numbered from Wikipedia's episode list, or where Wikidata and Wikipedia disagree on episode counts or air dates;
 - episodes that couldn't be numbered;
 - a genre with no match;
 - a value kept because a contributor changed it.
@@ -50,5 +54,5 @@ The importer makes one request at a time, pauses between them, and waits as long
 ## Not imported (yet)
 
 - **TVmaze** (CC BY-SA 4.0), which would fill episode lists Wikidata lacks, such as reality and panel shows. Not added yet; see `docs/design.md`.
-- Episode summaries from Wikipedia's episode lists (only episodes with their own article get one now).
-- Artwork, content ratings and tags.
+- Episode lists in other Wikipedia editions, and specials.
+- Artwork, content ratings, and tags other than the two styles above.
