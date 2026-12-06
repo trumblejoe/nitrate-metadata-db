@@ -1,0 +1,118 @@
+using Nitrate.MetadataDb.Database;
+using Xunit;
+
+namespace Nitrate.MetadataDb.Tests;
+
+public class MetadataDatabaseTests
+{
+    private readonly MetadataDatabase _db = Example.Database();
+
+    [Fact]
+    public void FindsEntriesByExternalIdWithinTheirKind()
+    {
+        Assert.Equal(Example.Series, _db.FindByExternalId("tv", "tvdb", "999001"));
+        Assert.Null(_db.FindByExternalId("mv", "tvdb", "999001"));
+        Assert.Equal(Example.Bruno, _db.FindByExternalId("pp", "imdb", "nm9990001"));
+    }
+
+    [Fact]
+    public void SearchPutsExactTitlesAndCloseYearsFirst()
+    {
+        var hits = _db.Search("tv", "The Lighthouse Keepers", 2019);
+        var hit = Assert.Single(hits);
+        Assert.Equal(Example.Series, hit.Id);
+        Assert.True(hit.ExactTitle);
+        Assert.Equal(2019, hit.Year);
+
+        Assert.False(Assert.Single(_db.Search("tv", "lighthouse", null)).ExactTitle);
+        Assert.True(Assert.Single(_db.Search("tv", "Les Gardiens du phare", null)).ExactTitle);
+        Assert.Equal(Example.Movie, Assert.Single(_db.Search("mv", "lighthouse keepers film", null)).Id);
+        Assert.Empty(_db.Search("tv", "nothing like it", null));
+        Assert.Empty(_db.Search("tv", "  --  ", null));
+    }
+
+    [Fact]
+    public void ReadsASeriesWithItsTextGenresAndCredits()
+    {
+        var s = Assert.IsType<SeriesRecord>(_db.Series(Example.Series));
+        Assert.Equal("The Lighthouse Keepers", s.Text("title").Text("en", "en"));
+        Assert.Equal("Les Gardiens du phare", s.Text("title").Text("fr-CA", "en"));
+        Assert.Equal("ended", s.Status);
+        Assert.Equal(["Drama", "Mystery"], s.Genres.Select(g => g.Text("en", null)));
+        Assert.Equal(["Example One"], s.Networks);
+        Assert.Equal("15", s.ContentRatings["GB"]);
+        Assert.Collection(
+            s.Credits,
+            c => Assert.Equal((Example.Alice, "actor", "Maud", "Alice Example"), (c.PersonId, c.Role, c.Character, c.PersonName.Text("en", null))),
+            c => Assert.Equal((Example.Bruno, "creator", (string?)null), (c.PersonId, c.Role, c.Character)));
+    }
+
+    [Fact]
+    public void NumbersEpisodesInEachOrdering()
+    {
+        Assert.Equal(Example.Return, _db.EpisodeByNumber(Example.Series, "aired", 2, 1)?.Id);
+        Assert.Equal(Example.WinterNight, _db.EpisodeByNumber(Example.Series, "aired", 0, 1)?.Id);
+        Assert.Equal(Example.WinterNight, _db.EpisodeByNumber(Example.Series, "dvd", 1, 3)?.Id);
+        Assert.Null(_db.EpisodeByNumber(Example.Series, "aired", 1, 3));
+
+        var special = _db.Episode(Example.WinterNight, "aired")!;
+        Assert.Equal((0, 1), (special.Season, special.Number));
+        Assert.Equal(new SpecialPlacementRecord(2, 1, null), special.Placement);
+        Assert.Null(_db.Episode(Example.WinterNight, "dvd")!.Placement);
+        Assert.True(_db.HasOrdering(Example.Series, "dvd"));
+        Assert.False(_db.HasOrdering(Example.Series, "absolute"));
+    }
+
+    [Fact]
+    public void FindsEpisodesByAirDateAndSeasonsByNumber()
+    {
+        Assert.Equal(Example.Fog, _db.EpisodeByAirDate(Example.Series, new DateOnly(2019, 3, 8), "aired")?.Id);
+        Assert.Null(_db.EpisodeByAirDate(Example.Series, new DateOnly(2019, 3, 9), "aired"));
+
+        var specials = _db.Season(Example.Series, "aired", 0)!;
+        Assert.Equal("Specials", specials.Name.Text("en", null));
+        Assert.Equal(1, specials.EpisodeCount);
+        Assert.Null(_db.Season(Example.Series, "aired", 3));
+    }
+
+    [Fact]
+    public void ReadsMoviesPeopleAndMeta()
+    {
+        var m = _db.Movie(Example.Movie)!;
+        Assert.Equal(2021, m.Year);
+        Assert.Equal("One more night.", m.Text("tagline").Text("en", "en"));
+        Assert.Equal(new ReleaseRecord("GB", "2021-10-01", "theatrical"), Assert.Single(m.Releases));
+
+        var p = _db.Person(Example.Alice)!;
+        Assert.Equal("1980-05", p.BirthDate);
+        Assert.Equal("CC-BY-SA-4.0", _db.Meta()["license"]);
+        Assert.Equal(1, MetadataDatabase.SchemaVersionOf(Example.Fixture("nitrate-metadata.sqlite")));
+    }
+
+    [Fact]
+    public void NothingIsFoundWithoutADatabase()
+    {
+        var missing = new MetadataDatabase(Path.Combine(Path.GetTempPath(), "no-such-database.sqlite"));
+        Assert.False(missing.Exists);
+        Assert.Null(missing.Series(Example.Series));
+        Assert.Empty(missing.Search("tv", "lighthouse", null));
+    }
+
+    [Theory]
+    [InlineData("Les Gardiens de l'Île", "les gardiens de l ile")]
+    [InlineData("  WALL·E  ", "wall e")]
+    [InlineData("Amélie", "amelie")]
+    public void TitlesAreComparedWithoutCaseAccentsOrPunctuation(string title, string normalized) =>
+        Assert.Equal(normalized, MetadataDatabase.Normalize(title));
+
+    [Fact]
+    public void TextFallsBackFromVariantToLanguageToOriginalToEnglish()
+    {
+        var text = new Localized(new Dictionary<string, string> { ["en"] = "Fog", ["pt"] = "Nevoeiro", ["ja"] = "霧", ["zh-Hant"] = "霧中" });
+        Assert.Equal(("Nevoeiro", "pt"), text.Pick("pt-BR", "ja"));
+        Assert.Equal(("霧", "ja"), text.Pick("de", "ja"));
+        Assert.Equal(("Fog", "en"), text.Pick("de", "ko"));
+        Assert.Equal(("霧中", "zh-Hant"), text.Pick("zh", null));
+        Assert.Null(Localized.Empty.Pick("en", "en"));
+    }
+}

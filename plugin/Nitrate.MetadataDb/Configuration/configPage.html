@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Nitrate Metadata DB</title>
+</head>
+<body>
+<div id="NitrateMetadataDbConfigPage" data-role="page" class="page type-interior pluginConfigurationPage" data-require="emby-input,emby-button">
+    <div data-role="content">
+        <div class="content-primary">
+            <form id="NitrateMetadataDbConfigForm">
+                <h2>Nitrate Metadata DB</h2>
+                <p class="fieldDescription">Series, episode, movie and person metadata from the open Nitrate Metadata DB. To use it, choose "Nitrate Metadata DB" under Metadata downloaders in a library's settings.</p>
+
+                <h3>Database</h3>
+                <div id="DatabaseInstalled" class="fieldDescription"></div>
+                <div id="DatabaseLastCheck" class="fieldDescription"></div>
+                <button is="emby-button" type="button" id="DatabaseUpdate" class="raised emby-button"><span>Check for an update now</span></button>
+                <div class="fieldDescription">The plugin checks for a newer database when the server starts and every 12 hours (change this under Scheduled Tasks). Data: Nitrate Metadata DB contributors, CC BY-SA 4.0.</div>
+
+                <h3>GitHub</h3>
+                <div id="GitHubState" class="fieldDescription"></div>
+                <div id="GitHubCode" style="display:none;margin:.8em 0;padding:.8em 1em;border-radius:.3em;background:rgba(0,164,220,.15);">
+                    <div>Go to <a id="GitHubLink" href="https://github.com/login/device" target="_blank" rel="noopener noreferrer">github.com/login/device</a> and enter this code:</div>
+                    <div id="GitHubUserCode" style="font-size:2em;font-family:monospace;letter-spacing:.15em;margin:.3em 0;"></div>
+                    <div id="GitHubExpires" class="fieldDescription"></div>
+                </div>
+                <button is="emby-button" type="button" id="GitHubSignIn" class="raised emby-button" style="display:none;"><span>Sign in with GitHub</span></button>
+                <button is="emby-button" type="button" id="GitHubSignOut" class="raised emby-button" style="display:none;"><span>Sign out</span></button>
+                <div class="fieldDescription">Signing in lets this server download the database while its repository is private, and will later let the Nitrate apps send corrections through this server. The sign-in stays on the server; the apps never receive it.</div>
+
+                <h3>Settings</h3>
+                <div class="inputContainer">
+                    <input is="emby-input" type="text" id="Repository" label="Repository (owner/name)" />
+                    <div class="fieldDescription">Where the database is released. Change it only for a copy of the repository.</div>
+                </div>
+                <div class="inputContainer">
+                    <input is="emby-input" type="text" id="GitHubClientId" label="GitHub App client id" />
+                    <div class="fieldDescription">The client id of the GitHub App used for signing in, with device flow turned on. It is not a secret.</div>
+                </div>
+                <button is="emby-button" type="submit" class="raised button-submit block emby-button"><span>Save</span></button>
+            </form>
+        </div>
+    </div>
+    <script type="text/javascript">
+        (function () {
+            var pluginId = '86cf5789-82f2-482f-b482-5a017e2e420b';
+            var texts = ['Repository', 'GitHubClientId'];
+            var page = document.querySelector('#NitrateMetadataDbConfigPage');
+            var timer = null;
+
+            function q(id) { return page.querySelector('#' + id); }
+            function api(type, path) { return ApiClient.ajax({ type: type, url: ApiClient.getUrl('NitrateMetadataDb/' + path), dataType: 'json' }); }
+
+            function showDatabase(d) {
+                var m = d.Installed;
+                q('DatabaseInstalled').textContent = m
+                    ? 'In use: ' + m.counts.series + ' series (' + m.counts.episodes + ' episodes), ' + m.counts.movies + ' movies and '
+                        + m.counts.people + ' people' + (m.source_commit ? ', from commit ' + m.source_commit.substring(0, 7) : '') + '.'
+                    : 'No database has been downloaded yet.';
+                q('DatabaseLastCheck').textContent = d.Updating
+                    ? 'Checking for an update…'
+                    : d.LastCheckedAt ? 'Last checked ' + new Date(d.LastCheckedAt).toLocaleString() + ': ' + d.LastCheck.Message : 'Not checked since the server started.';
+            }
+
+            function showGitHub(g) {
+                var waiting = g.State === 'Waiting';
+                q('GitHubCode').style.display = waiting ? 'block' : 'none';
+                q('GitHubSignIn').style.display = g.State === 'SignedOut' ? 'inline-block' : 'none';
+                q('GitHubSignOut').style.display = g.State === 'SignedIn' || waiting ? 'inline-block' : 'none';
+                q('GitHubSignOut').querySelector('span').textContent = waiting ? 'Cancel' : 'Sign out';
+                var state = {
+                    NotConfigured: 'Signing in needs a GitHub App client id (below).',
+                    SignedOut: 'Not signed in.',
+                    Waiting: 'Waiting for the code to be entered at GitHub…',
+                    SignedIn: 'Signed in as ' + g.Login + '.'
+                }[g.State];
+                q('GitHubState').textContent = state + (g.Message ? ' ' + g.Message : '');
+                if (waiting) {
+                    q('GitHubUserCode').textContent = g.UserCode;
+                    q('GitHubLink').href = g.VerificationUri;
+                    q('GitHubLink').textContent = g.VerificationUri.replace(/^https?:\/\//, '');
+                    q('GitHubExpires').textContent = 'The code works until ' + new Date(g.ExpiresAt).toLocaleTimeString() + '.';
+                }
+                // While a code is showing, check every few seconds whether it was entered.
+                if (waiting && !timer) timer = setInterval(load, 5000);
+                if (!waiting && timer) { clearInterval(timer); timer = null; }
+            }
+
+            function load() {
+                return api('GET', 'Status').then(function (s) { showDatabase(s.Database); showGitHub(s.GitHub); }, function () {});
+            }
+
+            q('DatabaseUpdate').addEventListener('click', function () {
+                var button = this;
+                button.disabled = true;
+                q('DatabaseLastCheck').textContent = 'Checking for an update…';
+                api('POST', 'Database/Update').then(load, function () {
+                    q('DatabaseLastCheck').textContent = 'The check could not be started.';
+                }).then(function () { button.disabled = false; });
+            });
+            q('GitHubSignIn').addEventListener('click', function () {
+                api('POST', 'GitHub/SignIn').then(showGitHub, function () { Dashboard.alert({ message: 'Signing in could not be started.' }); });
+            });
+            q('GitHubSignOut').addEventListener('click', function () {
+                api('POST', 'GitHub/SignOut').then(showGitHub, function () {});
+            });
+
+            page.addEventListener('pageshow', function () {
+                load();
+                ApiClient.getPluginConfiguration(pluginId).then(function (config) {
+                    texts.forEach(function (k) { q(k).value = config[k] || ''; });
+                });
+            });
+            page.addEventListener('pagehide', function () {
+                if (timer) { clearInterval(timer); timer = null; }
+            });
+            q('NitrateMetadataDbConfigForm').addEventListener('submit', function (e) {
+                Dashboard.showLoadingMsg();
+                ApiClient.getPluginConfiguration(pluginId).then(function (config) {
+                    texts.forEach(function (k) { config[k] = q(k).value.trim(); });
+                    return ApiClient.updatePluginConfiguration(pluginId, config);
+                }).then(function (result) {
+                    Dashboard.processPluginConfigurationUpdateResult(result);
+                    load();
+                });
+                e.preventDefault();
+                return false;
+            });
+        })();
+    </script>
+</div>
+</body>
+</html>

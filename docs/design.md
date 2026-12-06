@@ -12,7 +12,7 @@ Give Jellyfin servers a dependable, free metadata source for TV and movies, matc
 - **Licenses:** data under CC BY-SA 4.0, so no one can take it and lock it up again; GPL-3.0 for the plugin (it builds on Jellyfin's libraries); AGPL-3.0 for tooling and any service code. See `LICENSE.md`.
 - **AI training:** text and data mining rights are reserved under EU law (Article 4(3) of Directive 2019/790), so the CC BY-SA terms are the only permission to mine or train on the data. The reservation must also be machine-readable: put it in the SQLite file's metadata table, the release manifest and the data dumps, and, if there is ever a website, in `robots.txt` (blocking AI crawlers) and `/.well-known/tdmrep.json`.
 - **Hosting:** none. GitHub Actions builds and publishes, and the plugin queries a local copy of the database. The repo stays private while it is built out; contributors are invited as collaborators. It has to become public, or every server needs a token, before the plugin can be offered to Jellyfin users at large.
-- **Editing:** in Nitrate, next to its existing *Manage* metadata screen. Contributors sign in with GitHub (device flow, which suits a TV: enter a code on the phone), and Nitrate opens a pull request with the changed data files, which CI then validates.
+- **Editing:** in Nitrate, next to its existing *Manage* metadata screen. Nitrate sends edits to the plugin on the server, and the plugin, signed in to GitHub (device flow), opens the pull request, which CI then validates. All GitHub access stays in the plugin: Nitrate never holds a GitHub token.
 
 ## Pieces
 

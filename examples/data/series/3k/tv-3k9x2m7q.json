@@ -1,0 +1,127 @@
+{
+  "id": "tv-3k9x2m7q",
+  "title": {
+    "en": "The Lighthouse Keepers",
+    "fr": "Les Gardiens du phare"
+  },
+  "original_language": "en",
+  "overview": {
+    "en": "Two keepers on a remote island."
+  },
+  "status": "ended",
+  "first_aired": "2019-03-01",
+  "last_aired": "2020-04-10",
+  "countries": [
+    "GB"
+  ],
+  "networks": [
+    "Example One"
+  ],
+  "genres": [
+    "drama",
+    "mystery"
+  ],
+  "runtime_minutes": 45,
+  "content_ratings": {
+    "GB": "15"
+  },
+  "external_ids": {
+    "imdb": "tt9990001",
+    "tvdb": "999001"
+  },
+  "credits": [
+    {
+      "person": "pp-a1b2c3d4",
+      "role": "actor",
+      "character": "Maud"
+    },
+    {
+      "person": "pp-e5f6g7h8",
+      "role": "creator"
+    }
+  ],
+  "episodes": [
+    {
+      "id": "ep-7d1q9w3e",
+      "title": {
+        "en": "Arrival"
+      },
+      "aired": "2019-03-01"
+    },
+    {
+      "id": "ep-m4n8b2v6",
+      "title": {
+        "en": "Fog"
+      },
+      "aired": "2019-03-08",
+      "credits": [
+        {
+          "person": "pp-e5f6g7h8",
+          "role": "guest_star",
+          "character": "The Pilot"
+        }
+      ]
+    },
+    {
+      "id": "ep-h3k5r7t9",
+      "title": {
+        "en": "Return"
+      },
+      "aired": "2020-04-03"
+    },
+    {
+      "id": "ep-x2c4z6p8",
+      "title": {
+        "en": "Winter Night"
+      },
+      "aired": "2019-12-24"
+    }
+  ],
+  "orderings": {
+    "aired": {
+      "seasons": [
+        {
+          "number": 0,
+          "name": {
+            "en": "Specials"
+          },
+          "episodes": [
+            "ep-x2c4z6p8"
+          ]
+        },
+        {
+          "number": 1,
+          "episodes": [
+            "ep-7d1q9w3e",
+            "ep-m4n8b2v6"
+          ]
+        },
+        {
+          "number": 2,
+          "episodes": [
+            "ep-h3k5r7t9"
+          ]
+        }
+      ],
+      "specials": {
+        "ep-x2c4z6p8": {
+          "airs_before_season": 2,
+          "airs_before_episode": 1
+        }
+      }
+    },
+    "dvd": {
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-7d1q9w3e",
+            "ep-m4n8b2v6",
+            "ep-x2c4z6p8",
+            "ep-h3k5r7t9"
+          ]
+        }
+      ]
+    }
+  }
+}

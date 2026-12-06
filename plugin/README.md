@@ -1,0 +1,65 @@
+# Jellyfin plugin
+
+Gives Jellyfin series, season, episode, movie and person metadata from the Nitrate Metadata DB. It reads a local copy of the database, kept up to date from the repository's releases, so lookups never wait on the network.
+
+- `Nitrate.MetadataDb/`: the plugin (C#, .NET 10, against Jellyfin 12.4's packages; GPL-3.0).
+- `Nitrate.MetadataDb.Tests/`: its tests, over a database built from `examples/` (`Fixtures/`).
+
+```bash
+dotnet test plugin/Nitrate.MetadataDb.Tests
+```
+
+## What it does
+
+| Part | Where |
+| --- | --- |
+| Metadata providers for series, seasons, episodes, movies and people | `Providers/` |
+| The `NitrateDb` id in Jellyfin's metadata editor, and a link to the entry's file | `Providers/ExternalIds.cs` |
+| Reading the database | `Database/MetadataDatabase.cs` |
+| Updating it from the latest release (checked against the manifest's hashes before it replaces the copy in use) | `Database/DatabaseUpdater.cs`, the scheduled task *Update the Nitrate Metadata DB* |
+| Signing in to GitHub (device flow), kept on the server in its own owner-only file | `GitHub/` |
+| The dashboard page and the admin API (`/NitrateMetadataDb/...`) for Nitrate | `Configuration/configPage.html`, `Api/` |
+
+**Matching.** An item is matched by its `NitrateDb` id, else by any TheTVDB, TMDB, IMDb, TVmaze or AniDB id it already has, else by title. A title match is used automatically only when it is exact and the year is within one; otherwise *Identify* lists the candidates. People are matched by id or by a name only one person has.
+
+**Episodes** are found by season and number in the series' display order (Aired, DVD, Absolute, Alternate or Regional; a series without the chosen order uses Aired), else by their own id, else by air date. Specials get Jellyfin's *airs before/after* fields. A file holding several episodes gets all their names.
+
+**Languages.** Text comes in the library's metadata language, else another variant of it, else the original language, else English.
+
+## The admin API
+
+All routes need a server admin.
+
+| Route | |
+| --- | --- |
+| `GET /NitrateMetadataDb/Status` | The database in use, the last update, and the GitHub sign-in. |
+| `POST /NitrateMetadataDb/Database/Update` | Checks for a newer database now. |
+| `POST /NitrateMetadataDb/GitHub/SignIn` | Starts signing in; the answer has the code to enter and where. |
+| `POST /NitrateMetadataDb/GitHub/SignOut` | Signs out. |
+
+The GitHub token never leaves the server: the apps ask the plugin, and the plugin talks to GitHub.
+
+## Setting up GitHub sign-in
+
+While the repository is private, the plugin needs a GitHub sign-in to download releases. It signs in through a GitHub App, which you create once:
+
+1. On GitHub: **Settings → Developer settings → GitHub Apps → New GitHub App**.
+2. Name it (e.g. *Nitrate Metadata DB*), set the homepage to the repository, and clear **Webhook → Active**.
+3. Tick **Enable Device Flow**.
+4. Under **Repository permissions**, set **Contents** to *Read-only*. (Sending contributions will later need *Read and write*, plus **Pull requests** *Read and write*.)
+5. Under **Where can this GitHub App be installed?**, choose **Only on this account**, and create the app.
+6. On the app's page, under **Optional features**, opt out of **User-to-server token expiration**, so servers stay signed in (refreshing an expiring token needs the app's secret, which servers don't have).
+7. Note the app's **Client ID**, then **Install App** on the `nitrate-metadata-db` repository only.
+
+Then, in Jellyfin: **Dashboard → Plugins → Nitrate Metadata DB**, enter the client id, save, choose **Sign in with GitHub**, and enter the code shown at github.com/login/device. Each server's admin signs in with their own GitHub account, which must be a collaborator on the repository while it is private.
+
+## Installing (while the repository is private)
+
+Jellyfin can't install from a private repository's catalog, so install by hand:
+
+1. Download the `nitrate-metadata-db-plugin` artifact from the latest successful **Build** run on GitHub (Actions tab).
+2. Unzip it into a folder named `Nitrate Metadata DB` in the server's `plugins` folder (for example `/var/lib/jellyfin/plugins/Nitrate Metadata DB/`), and restart Jellyfin.
+3. Set up GitHub sign-in (above), then **Check for an update now** on the plugin's page.
+4. In each library's settings, tick **Nitrate Metadata DB** under the metadata downloaders and move it to the top to prefer it.
+
+Once the repository is public, the plugin will also be offered through a plugin catalog, and signing in will only be needed for contributing.

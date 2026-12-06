@@ -1,0 +1,147 @@
+namespace Nitrate.MetadataDb.Database;
+
+/// <summary>Text in several languages: language tag to text.</summary>
+public sealed class Localized
+{
+    private readonly IReadOnlyDictionary<string, string> _byLanguage;
+
+    /// <summary>Initializes a new instance of the <see cref="Localized"/> class.</summary>
+    public Localized(IReadOnlyDictionary<string, string> byLanguage)
+    {
+        _byLanguage = byLanguage;
+    }
+
+    /// <summary>Gets nothing in any language.</summary>
+    public static Localized Empty { get; } = new(new Dictionary<string, string>());
+
+    /// <summary>Gets the text in every language it has.</summary>
+    public IReadOnlyDictionary<string, string> All => _byLanguage;
+
+    /// <summary>
+    /// The text in the best language for the reader, and that language: the exact language asked for
+    /// (<c>pt-BR</c>), else its base language (<c>pt</c>), else another variant of it, else the
+    /// original language, else English, else any.
+    /// </summary>
+    public (string Text, string Language)? Pick(string? preferred, string? original)
+    {
+        if (_byLanguage.Count == 0)
+        {
+            return null;
+        }
+
+        if (!string.IsNullOrEmpty(preferred))
+        {
+            var baseLanguage = BaseOf(preferred);
+            var match = _byLanguage.ContainsKey(preferred) ? preferred
+                : _byLanguage.ContainsKey(baseLanguage) ? baseLanguage
+                : _byLanguage.Keys.Where(k => BaseOf(k) == baseLanguage).Order(StringComparer.Ordinal).FirstOrDefault();
+            if (match is not null)
+            {
+                return (_byLanguage[match], match);
+            }
+        }
+
+        foreach (var fallback in new[] { original, "en" })
+        {
+            if (fallback is not null && _byLanguage.TryGetValue(fallback, out var text))
+            {
+                return (text, fallback);
+            }
+        }
+
+        var first = _byLanguage.Keys.Order(StringComparer.Ordinal).First();
+        return (_byLanguage[first], first);
+    }
+
+    /// <summary>Just the text of <see cref="Pick"/>.</summary>
+    public string? Text(string? preferred, string? original) => Pick(preferred, original)?.Text;
+
+    private static string BaseOf(string tag)
+    {
+        var dash = tag.IndexOf('-', StringComparison.Ordinal);
+        return (dash < 0 ? tag : tag[..dash]).ToLowerInvariant();
+    }
+}
+
+/// <summary>A credit, with the person's names and ids.</summary>
+public sealed record CreditRecord(string PersonId, string Role, string? Character, Localized PersonName, IReadOnlyDictionary<string, string> PersonExternalIds);
+
+/// <summary>What series, movies and people share.</summary>
+public abstract record Entry(
+    string Id,
+    IReadOnlyDictionary<string, Localized> Texts,
+    IReadOnlyDictionary<string, string> ExternalIds)
+{
+    /// <summary>A localized field, empty if the entry has none.</summary>
+    public Localized Text(string field) => Texts.TryGetValue(field, out var text) ? text : Localized.Empty;
+}
+
+/// <summary>A series, without its episodes.</summary>
+public sealed record SeriesRecord(
+    string Id,
+    string OriginalLanguage,
+    string? Status,
+    string? FirstAired,
+    string? LastAired,
+    int? Year,
+    int? RuntimeMinutes,
+    IReadOnlyDictionary<string, Localized> Texts,
+    IReadOnlyDictionary<string, string> ExternalIds,
+    IReadOnlyList<Localized> Genres,
+    IReadOnlyList<string> Networks,
+    IReadOnlyList<string> Countries,
+    IReadOnlyDictionary<string, string> ContentRatings,
+    IReadOnlyList<CreditRecord> Credits)
+    : Entry(Id, Texts, ExternalIds);
+
+/// <summary>A movie.</summary>
+public sealed record MovieRecord(
+    string Id,
+    string OriginalLanguage,
+    int? Year,
+    int? RuntimeMinutes,
+    IReadOnlyDictionary<string, Localized> Texts,
+    IReadOnlyDictionary<string, string> ExternalIds,
+    IReadOnlyList<Localized> Genres,
+    IReadOnlyList<string> Studios,
+    IReadOnlyList<string> Countries,
+    IReadOnlyDictionary<string, string> ContentRatings,
+    IReadOnlyList<ReleaseRecord> Releases,
+    IReadOnlyList<CreditRecord> Credits)
+    : Entry(Id, Texts, ExternalIds);
+
+/// <summary>A release of a movie.</summary>
+public sealed record ReleaseRecord(string Country, string Date, string Type);
+
+/// <summary>A person.</summary>
+public sealed record PersonRecord(
+    string Id,
+    string? BirthDate,
+    string? DeathDate,
+    string? BirthPlace,
+    IReadOnlyDictionary<string, Localized> Texts,
+    IReadOnlyDictionary<string, string> ExternalIds)
+    : Entry(Id, Texts, ExternalIds);
+
+/// <summary>An episode, numbered in one ordering.</summary>
+public sealed record EpisodeRecord(
+    string Id,
+    string SeriesId,
+    string? Aired,
+    int? RuntimeMinutes,
+    IReadOnlyDictionary<string, Localized> Texts,
+    IReadOnlyDictionary<string, string> ExternalIds,
+    IReadOnlyList<CreditRecord> Credits,
+    int? Season,
+    int? Number,
+    SpecialPlacementRecord? Placement)
+    : Entry(Id, Texts, ExternalIds);
+
+/// <summary>Where a special falls among the regular episodes.</summary>
+public sealed record SpecialPlacementRecord(int? AirsBeforeSeason, int? AirsBeforeEpisode, int? AirsAfterSeason);
+
+/// <summary>A season in one ordering.</summary>
+public sealed record SeasonRecord(string SeriesId, string Ordering, int Number, Localized Name, Localized Overview, int EpisodeCount);
+
+/// <summary>A search result: an entry, its titles in every language, and its year.</summary>
+public sealed record SearchHit(string Id, Localized Titles, int? Year, bool ExactTitle);

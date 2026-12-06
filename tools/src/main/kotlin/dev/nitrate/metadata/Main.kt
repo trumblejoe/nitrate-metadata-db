@@ -62,7 +62,7 @@ private fun runBuild(root: Path, out: Path): Int {
         println("Not building: ${result.problems.size} problem(s). Run validate for details.")
         return 1
     }
-    val commit = System.getenv("GITHUB_SHA")
+    val commit = System.getenv("GITHUB_SHA")?.takeIf { it.isNotBlank() }
     val manifest = build(result.database, out, commit)
     println("Built $out/$DATABASE_FILE (${manifest.databaseSize} bytes, sha256 ${manifest.databaseSha256})")
     println("      $out/$ARCHIVE_FILE (${manifest.size} bytes) and $out/$MANIFEST_FILE")

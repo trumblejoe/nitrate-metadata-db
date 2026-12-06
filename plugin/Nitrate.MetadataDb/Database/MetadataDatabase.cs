@@ -1,0 +1,398 @@
+using System.Globalization;
+using System.Text;
+using System.Text.RegularExpressions;
+using Microsoft.Data.Sqlite;
+
+namespace Nitrate.MetadataDb.Database;
+
+/// <summary>
+/// Reads the local copy of the database (schema: the repository's <c>docs/database.md</c>). Each
+/// read opens the file afresh, read-only and unpooled, so the updater can swap in a new copy at
+/// any time.
+/// </summary>
+public sealed partial class MetadataDatabase
+{
+    /// <summary>The schema versions this plugin reads.</summary>
+    public const int SupportedSchemaVersion = 1;
+
+    private readonly string _path;
+
+    /// <summary>Initializes a new instance of the <see cref="MetadataDatabase"/> class.</summary>
+    public MetadataDatabase(string path)
+    {
+        _path = path;
+    }
+
+    /// <summary>Gets a value indicating whether a database has been downloaded.</summary>
+    public bool Exists => File.Exists(_path);
+
+    /// <summary>The entry an external id (<c>tvdb</c>, <c>tmdb</c>, <c>imdb</c>, …) belongs to, among entries of one kind (<c>tv</c>, <c>mv</c>, <c>pp</c>, <c>ep</c>).</summary>
+    public string? FindByExternalId(string kind, string source, string value) =>
+        Read(c => Scalar(c, "SELECT entity_id FROM external_ids WHERE source = $source AND value = $value AND entity_id LIKE $kind ORDER BY entity_id LIMIT 1",
+            ("$source", source), ("$value", value), ("$kind", kind + "-%")));
+
+    /// <summary>Gets a value indicating whether an entry with this id exists.</summary>
+    public bool Contains(string id)
+    {
+        var table = TableFor(id);
+        return table is not null && Read(c => Scalar(c, $"SELECT id FROM {table} WHERE id = $id", ("$id", id))) is not null;
+    }
+
+    /// <summary>
+    /// Entries of one kind (<c>tv</c>, <c>mv</c>, <c>pp</c>) whose titles or names contain every word of
+    /// <paramref name="name"/>, best first: an exact title before a partial one, then the closest year.
+    /// </summary>
+    public IReadOnlyList<SearchHit> Search(string kind, string name, int? year, int limit = 10)
+    {
+        var words = Word().Matches(name).Select(m => "\"" + m.Value + "\"").ToList();
+        if (words.Count == 0)
+        {
+            return [];
+        }
+
+        var wanted = Normalize(name);
+        return Read(c =>
+        {
+            var ids = new List<string>();
+            using (var command = Command(c, "SELECT entity_id, min(rank) AS r FROM search WHERE search MATCH $q AND entity_id LIKE $kind GROUP BY entity_id ORDER BY r LIMIT 50",
+                ("$q", string.Join(' ', words)), ("$kind", kind + "-%")))
+            using (var reader = command.ExecuteReader())
+            {
+                while (reader.Read())
+                {
+                    ids.Add(reader.GetString(0));
+                }
+            }
+
+            var hits = ids.Select((id, position) =>
+            {
+                var titles = Localized(c, id, kind == "pp" ? "name" : "title");
+                var aliases = Strings(c, "SELECT title FROM aliases WHERE entity_id = $id", id);
+                var exact = titles.All.Values.Concat(aliases).Any(t => Normalize(t) == wanted);
+                int? hitYear = kind switch
+                {
+                    "tv" => IntOrNull(Scalar(c, "SELECT year FROM series WHERE id = $id", ("$id", id))),
+                    "mv" => IntOrNull(Scalar(c, "SELECT year FROM movies WHERE id = $id", ("$id", id))),
+                    _ => null,
+                };
+                return (Hit: new SearchHit(id, titles, hitYear, exact), Position: position);
+            });
+
+            return hits
+                .OrderByDescending(h => h.Hit.ExactTitle)
+                .ThenBy(h => year is null || h.Hit.Year is null ? 0 : Math.Abs(h.Hit.Year.Value - year.Value))
+                .ThenBy(h => h.Position)
+                .Take(limit)
+                .Select(h => h.Hit)
+                .ToList();
+        }) ?? [];
+    }
+
+    /// <summary>A series, or null.</summary>
+    public SeriesRecord? Series(string id) => Read(c =>
+    {
+        using var command = Command(c, "SELECT original_language, status, first_aired, last_aired, year, runtime_minutes FROM series WHERE id = $id", ("$id", id));
+        using var r = command.ExecuteReader();
+        if (!r.Read())
+        {
+            return null;
+        }
+
+        return new SeriesRecord(
+            id, r.GetString(0), StringOrNull(r, 1), StringOrNull(r, 2), StringOrNull(r, 3), IntOrNull(r, 4), IntOrNull(r, 5),
+            Texts(c, id), ExternalIds(c, id), Genres(c, id), Values(c, id, "network"), Values(c, id, "country"),
+            Pairs(c, "SELECT country, rating FROM content_ratings WHERE entity_id = $id", id), Credits(c, id));
+    });
+
+    /// <summary>A movie, or null.</summary>
+    public MovieRecord? Movie(string id) => Read(c =>
+    {
+        using var command = Command(c, "SELECT original_language, year, runtime_minutes FROM movies WHERE id = $id", ("$id", id));
+        using var r = command.ExecuteReader();
+        if (!r.Read())
+        {
+            return null;
+        }
+
+        var releases = new List<ReleaseRecord>();
+        using (var rc = Command(c, "SELECT country, date, type FROM release_dates WHERE movie_id = $id ORDER BY position", ("$id", id)))
+        using (var rr = rc.ExecuteReader())
+        {
+            while (rr.Read())
+            {
+                releases.Add(new ReleaseRecord(rr.GetString(0), rr.GetString(1), rr.GetString(2)));
+            }
+        }
+
+        return new MovieRecord(
+            id, r.GetString(0), IntOrNull(r, 1), IntOrNull(r, 2), Texts(c, id), ExternalIds(c, id), Genres(c, id),
+            Values(c, id, "studio"), Values(c, id, "country"),
+            Pairs(c, "SELECT country, rating FROM content_ratings WHERE entity_id = $id", id), releases, Credits(c, id));
+    });
+
+    /// <summary>A person, or null.</summary>
+    public PersonRecord? Person(string id) => Read(c =>
+    {
+        using var command = Command(c, "SELECT birth_date, death_date, birth_place FROM people WHERE id = $id", ("$id", id));
+        using var r = command.ExecuteReader();
+        return r.Read()
+            ? new PersonRecord(id, StringOrNull(r, 0), StringOrNull(r, 1), StringOrNull(r, 2), Texts(c, id), ExternalIds(c, id))
+            : null;
+    });
+
+    /// <summary>A season of a series in an ordering, or null.</summary>
+    public SeasonRecord? Season(string seriesId, string ordering, int number) => Read(c =>
+    {
+        if (Scalar(c, "SELECT number FROM seasons WHERE series_id = $s AND ordering = $o AND number = $n", ("$s", seriesId), ("$o", ordering), ("$n", number)) is null)
+        {
+            return null;
+        }
+
+        var name = SeasonText(c, seriesId, ordering, number, "name");
+        var overview = SeasonText(c, seriesId, ordering, number, "overview");
+        var count = IntOrNull(Scalar(c, "SELECT count(*) FROM episode_numbers WHERE series_id = $s AND ordering = $o AND season = $n", ("$s", seriesId), ("$o", ordering), ("$n", number))) ?? 0;
+        return new SeasonRecord(seriesId, ordering, number, name, overview, count);
+    });
+
+    /// <summary>Gets a value indicating whether a series has an ordering.</summary>
+    public bool HasOrdering(string seriesId, string ordering) =>
+        Read(c => Scalar(c, "SELECT ordering FROM seasons WHERE series_id = $s AND ordering = $o LIMIT 1", ("$s", seriesId), ("$o", ordering))) is not null;
+
+    /// <summary>The episode at a season and number in an ordering, or null.</summary>
+    public EpisodeRecord? EpisodeByNumber(string seriesId, string ordering, int season, int number)
+    {
+        var id = Read(c => Scalar(c, "SELECT episode_id FROM episode_numbers WHERE series_id = $s AND ordering = $o AND season = $season AND number = $n",
+            ("$s", seriesId), ("$o", ordering), ("$season", season), ("$n", number)));
+        return id is null ? null : Episode(id, ordering);
+    }
+
+    /// <summary>The episode of a series first aired on a date (for daily shows), or null if none or several.</summary>
+    public EpisodeRecord? EpisodeByAirDate(string seriesId, DateOnly aired, string ordering)
+    {
+        var ids = Read(c => Strings(c, "SELECT id FROM episodes WHERE series_id = $id AND aired = '" + aired.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture) + "'", seriesId)) ?? [];
+        return ids.Count == 1 ? Episode(ids[0], ordering) : null;
+    }
+
+    /// <summary>An episode, numbered in <paramref name="ordering"/> (no number if it isn't in it), or null.</summary>
+    public EpisodeRecord? Episode(string id, string ordering) => Read(c =>
+    {
+        string seriesId;
+        string? aired;
+        int? runtime;
+        using (var command = Command(c, "SELECT series_id, aired, runtime_minutes FROM episodes WHERE id = $id", ("$id", id)))
+        using (var r = command.ExecuteReader())
+        {
+            if (!r.Read())
+            {
+                return null;
+            }
+
+            seriesId = r.GetString(0);
+            aired = StringOrNull(r, 1);
+            runtime = IntOrNull(r, 2);
+        }
+
+        int? season = null, number = null;
+        using (var command = Command(c, "SELECT season, number FROM episode_numbers WHERE episode_id = $id AND ordering = $o", ("$id", id), ("$o", ordering)))
+        using (var r = command.ExecuteReader())
+        {
+            if (r.Read())
+            {
+                season = r.GetInt32(0);
+                number = r.GetInt32(1);
+            }
+        }
+
+        SpecialPlacementRecord? placement = null;
+        using (var command = Command(c, "SELECT airs_before_season, airs_before_episode, airs_after_season FROM special_placements WHERE episode_id = $id AND ordering = $o", ("$id", id), ("$o", ordering)))
+        using (var r = command.ExecuteReader())
+        {
+            if (r.Read())
+            {
+                placement = new SpecialPlacementRecord(IntOrNull(r, 0), IntOrNull(r, 1), IntOrNull(r, 2));
+            }
+        }
+
+        return new EpisodeRecord(id, seriesId, aired, runtime, Texts(c, id), ExternalIds(c, id), Credits(c, id), season, number, placement);
+    });
+
+    /// <summary>The database's <c>meta</c> values (license, credit, schema version, reservation).</summary>
+    public IReadOnlyDictionary<string, string> Meta() =>
+        Read(c => Pairs(c, "SELECT key, value FROM meta WHERE $id = $id", string.Empty)) ?? new Dictionary<string, string>();
+
+    /// <summary>Opens a database file read-only and returns its schema version, or null if it isn't one.</summary>
+    public static int? SchemaVersionOf(string path)
+    {
+        try
+        {
+            using var c = Open(path);
+            return IntOrNull(Scalar(c, "SELECT value FROM meta WHERE key = 'schema_version'"));
+        }
+        catch (SqliteException)
+        {
+            return null;
+        }
+    }
+
+    /// <summary>Lower case, without accents or punctuation, single spaces: how titles are compared.</summary>
+    internal static string Normalize(string text)
+    {
+        var builder = new StringBuilder(text.Length);
+        foreach (var ch in text.Normalize(NormalizationForm.FormD))
+        {
+            var category = CharUnicodeInfo.GetUnicodeCategory(ch);
+            if (category == UnicodeCategory.NonSpacingMark)
+            {
+                continue;
+            }
+
+            builder.Append(char.IsLetterOrDigit(ch) ? char.ToLowerInvariant(ch) : ' ');
+        }
+
+        return string.Join(' ', builder.ToString().Split(' ', StringSplitOptions.RemoveEmptyEntries));
+    }
+
+    private static string? TableFor(string id) => id.Length > 3 ? id[..3] switch
+    {
+        "tv-" => "series",
+        "mv-" => "movies",
+        "pp-" => "people",
+        "ep-" => "episodes",
+        _ => null,
+    } : null;
+
+    private static SqliteConnection Open(string path)
+    {
+        var connection = new SqliteConnection(new SqliteConnectionStringBuilder { DataSource = path, Mode = SqliteOpenMode.ReadOnly, Pooling = false }.ToString());
+        connection.Open();
+        return connection;
+    }
+
+    private T? Read<T>(Func<SqliteConnection, T?> read)
+    {
+        if (!Exists)
+        {
+            return default;
+        }
+
+        using var connection = Open(_path);
+        return read(connection);
+    }
+
+    private static SqliteCommand Command(SqliteConnection c, string sql, params (string Name, object Value)[] args)
+    {
+        var command = c.CreateCommand();
+        command.CommandText = sql;
+        foreach (var (name, value) in args)
+        {
+            command.Parameters.AddWithValue(name, value);
+        }
+
+        return command;
+    }
+
+    private static string? Scalar(SqliteConnection c, string sql, params (string Name, object Value)[] args)
+    {
+        using var command = Command(c, sql, args);
+        return command.ExecuteScalar() switch
+        {
+            null or DBNull => null,
+            var value => Convert.ToString(value, CultureInfo.InvariantCulture),
+        };
+    }
+
+    private static List<string> Strings(SqliteConnection c, string sql, string id)
+    {
+        using var command = Command(c, sql, ("$id", id));
+        using var r = command.ExecuteReader();
+        var list = new List<string>();
+        while (r.Read())
+        {
+            list.Add(r.GetString(0));
+        }
+
+        return list;
+    }
+
+    private static Dictionary<string, string> Pairs(SqliteConnection c, string sql, string id)
+    {
+        using var command = Command(c, sql, ("$id", id));
+        using var r = command.ExecuteReader();
+        var pairs = new Dictionary<string, string>(StringComparer.Ordinal);
+        while (r.Read())
+        {
+            pairs[r.GetString(0)] = r.GetString(1);
+        }
+
+        return pairs;
+    }
+
+    private static Dictionary<string, Localized> Texts(SqliteConnection c, string id)
+    {
+        using var command = Command(c, "SELECT field, lang, value FROM texts WHERE entity_id = $id", ("$id", id));
+        using var r = command.ExecuteReader();
+        var fields = new Dictionary<string, Dictionary<string, string>>(StringComparer.Ordinal);
+        while (r.Read())
+        {
+            var field = r.GetString(0);
+            if (!fields.TryGetValue(field, out var byLanguage))
+            {
+                fields[field] = byLanguage = new Dictionary<string, string>(StringComparer.Ordinal);
+            }
+
+            byLanguage[r.GetString(1)] = r.GetString(2);
+        }
+
+        return fields.ToDictionary(f => f.Key, f => new Localized(f.Value), StringComparer.Ordinal);
+    }
+
+    private static Localized Localized(SqliteConnection c, string id, string field) =>
+        new(Pairs(c, "SELECT lang, value FROM texts WHERE entity_id = $id AND field = '" + field + "'", id));
+
+    private static Localized SeasonText(SqliteConnection c, string seriesId, string ordering, int number, string field)
+    {
+        using var command = Command(c, "SELECT lang, value FROM season_texts WHERE series_id = $s AND ordering = $o AND number = $n AND field = $f",
+            ("$s", seriesId), ("$o", ordering), ("$n", number), ("$f", field));
+        using var r = command.ExecuteReader();
+        var byLanguage = new Dictionary<string, string>(StringComparer.Ordinal);
+        while (r.Read())
+        {
+            byLanguage[r.GetString(0)] = r.GetString(1);
+        }
+
+        return new Localized(byLanguage);
+    }
+
+    private static Dictionary<string, string> ExternalIds(SqliteConnection c, string id) =>
+        Pairs(c, "SELECT source, value FROM external_ids WHERE entity_id = $id", id);
+
+    private static List<string> Values(SqliteConnection c, string id, string kind) =>
+        Strings(c, "SELECT value FROM entity_values WHERE entity_id = $id AND kind = '" + kind + "' ORDER BY position", id);
+
+    private static List<Localized> Genres(SqliteConnection c, string id) =>
+        Values(c, id, "genre").Select(g => Localized(c, g, "name")).Where(l => l.All.Count > 0).ToList();
+
+    private static List<CreditRecord> Credits(SqliteConnection c, string id)
+    {
+        var rows = new List<(string Person, string Role, string? Character)>();
+        using (var command = Command(c, "SELECT person_id, role, character FROM credits WHERE entity_id = $id ORDER BY position", ("$id", id)))
+        using (var r = command.ExecuteReader())
+        {
+            while (r.Read())
+            {
+                rows.Add((r.GetString(0), r.GetString(1), StringOrNull(r, 2)));
+            }
+        }
+
+        return rows.Select(row => new CreditRecord(row.Person, row.Role, row.Character, Localized(c, row.Person, "name"), ExternalIds(c, row.Person))).ToList();
+    }
+
+    private static string? StringOrNull(SqliteDataReader r, int i) => r.IsDBNull(i) ? null : r.GetString(i);
+
+    private static int? IntOrNull(SqliteDataReader r, int i) => r.IsDBNull(i) ? null : r.GetInt32(i);
+
+    private static int? IntOrNull(string? value) => int.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var n) ? n : null;
+
+    [GeneratedRegex(@"[\p{L}\p{N}]+")]
+    private static partial Regex Word();
+}

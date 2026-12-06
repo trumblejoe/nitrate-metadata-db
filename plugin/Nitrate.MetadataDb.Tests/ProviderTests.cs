@@ -1,0 +1,166 @@
+using Jellyfin.Data.Enums;
+using MediaBrowser.Controller.Providers;
+using MediaBrowser.Model.Entities;
+using Nitrate.MetadataDb.Providers;
+using Xunit;
+
+namespace Nitrate.MetadataDb.Tests;
+
+public class ProviderTests
+{
+    private static readonly Dictionary<string, string> SeriesIds = new() { [Names.ProviderIdKey] = Example.Series };
+
+    [Fact]
+    public async Task SeriesAreMatchedByTitleAndYear()
+    {
+        var result = await new SeriesProvider(Example.Database()).GetMetadata(new SeriesInfo { Name = "The Lighthouse Keepers", Year = 2019, MetadataLanguage = "en", MetadataCountryCode = "GB" }, default);
+
+        Assert.True(result.HasMetadata);
+        Assert.False(result.QueriedById);
+        var s = result.Item;
+        Assert.Equal("The Lighthouse Keepers", s.Name);
+        Assert.Equal("Two keepers on a remote island.", s.Overview);
+        Assert.Equal(SeriesStatus.Ended, s.Status);
+        Assert.Equal(new DateTime(2019, 3, 1, 0, 0, 0, DateTimeKind.Utc), s.PremiereDate);
+        Assert.Equal(new DateTime(2020, 4, 10, 0, 0, 0, DateTimeKind.Utc), s.EndDate);
+        Assert.Equal(["Drama", "Mystery"], s.Genres);
+        Assert.Equal(["Example One"], s.Studios);
+        Assert.Equal(["United Kingdom"], s.ProductionLocations);
+        Assert.Equal("15", s.OfficialRating);
+        Assert.Equal(TimeSpan.FromMinutes(45).Ticks, s.RunTimeTicks);
+        Assert.Equal(Example.Series, s.ProviderIds[Names.ProviderIdKey]);
+        Assert.Equal("999001", s.ProviderIds["Tvdb"]);
+        Assert.Equal("tt9990001", s.ProviderIds["Imdb"]);
+        Assert.Collection(
+            result.People,
+            p => Assert.Equal(("Alice Example", PersonKind.Actor, "Maud", 0), (p.Name, p.Type, p.Role, p.SortOrder!.Value)),
+            p => Assert.Equal(("Bruno Sample", PersonKind.Creator, string.Empty), (p.Name, p.Type, p.Role)));
+    }
+
+    [Fact]
+    public async Task SeriesAreMatchedByAnotherDatabasesId()
+    {
+        var info = new SeriesInfo { Name = "Something else entirely", ProviderIds = new() { ["Tvdb"] = "999001" }, MetadataLanguage = "fr" };
+        var result = await new SeriesProvider(Example.Database()).GetMetadata(info, default);
+
+        Assert.True(result.QueriedById);
+        Assert.Equal("Les Gardiens du phare", result.Item.Name);
+        Assert.Equal("The Lighthouse Keepers", result.Item.OriginalTitle);
+        Assert.Equal("fr", result.ResultLanguage);
+    }
+
+    [Fact]
+    public async Task UncertainTitleMatchesAreNotUsed()
+    {
+        var provider = new SeriesProvider(Example.Database());
+        Assert.False((await provider.GetMetadata(new SeriesInfo { Name = "Lighthouse" }, default)).HasMetadata);
+        Assert.False((await provider.GetMetadata(new SeriesInfo { Name = "The Lighthouse Keepers", Year = 2005 }, default)).HasMetadata);
+
+        // Searching (Identify) still lists partial matches for the admin to choose from.
+        var found = Assert.Single(await provider.GetSearchResults(new SeriesInfo { Name = "Lighthouse" }, default));
+        Assert.Equal(Example.Series, found.ProviderIds[Names.ProviderIdKey]);
+        Assert.Equal(2019, found.ProductionYear);
+    }
+
+    [Fact]
+    public async Task EpisodesFollowTheSeriesDisplayOrder()
+    {
+        var provider = new EpisodeProvider(Example.Database());
+
+        var aired = await provider.GetMetadata(new EpisodeInfo { SeriesProviderIds = SeriesIds, ParentIndexNumber = 2, IndexNumber = 1, MetadataLanguage = "en" }, default);
+        Assert.Equal("Return", aired.Item.Name);
+        Assert.Equal(Example.Return, aired.Item.ProviderIds[Names.ProviderIdKey]);
+
+        var dvd = await provider.GetMetadata(new EpisodeInfo { SeriesProviderIds = SeriesIds, SeriesDisplayOrder = "dvd", ParentIndexNumber = 1, IndexNumber = 3 }, default);
+        Assert.Equal("Winter Night", dvd.Item.Name);
+        Assert.Null(dvd.Item.AirsBeforeSeasonNumber);
+
+        // A series without the order asked for falls back to aired.
+        var absolute = await provider.GetMetadata(new EpisodeInfo { SeriesProviderIds = SeriesIds, SeriesDisplayOrder = "absolute", ParentIndexNumber = 2, IndexNumber = 1 }, default);
+        Assert.Equal("Return", absolute.Item.Name);
+    }
+
+    [Fact]
+    public async Task SpecialsArePlacedAmongTheRegularEpisodes()
+    {
+        var result = await new EpisodeProvider(Example.Database()).GetMetadata(new EpisodeInfo { SeriesProviderIds = SeriesIds, ParentIndexNumber = 0, IndexNumber = 1 }, default);
+        Assert.Equal("Winter Night", result.Item.Name);
+        Assert.Equal(2, result.Item.AirsBeforeSeasonNumber);
+        Assert.Equal(1, result.Item.AirsBeforeEpisodeNumber);
+        Assert.Null(result.Item.AirsAfterSeasonNumber);
+    }
+
+    [Fact]
+    public async Task FilesWithSeveralEpisodesGetAllTheirNamesAndGuests()
+    {
+        var result = await new EpisodeProvider(Example.Database()).GetMetadata(new EpisodeInfo { SeriesProviderIds = SeriesIds, ParentIndexNumber = 1, IndexNumber = 1, IndexNumberEnd = 2 }, default);
+        Assert.Equal("Arrival / Fog", result.Item.Name);
+        Assert.Equal(new DateTime(2019, 3, 1, 0, 0, 0, DateTimeKind.Utc), result.Item.PremiereDate);
+        var guest = Assert.Single(result.People);
+        Assert.Equal(("Bruno Sample", PersonKind.GuestStar, "The Pilot"), (guest.Name, guest.Type, guest.Role));
+    }
+
+    [Fact]
+    public async Task EpisodesAreFoundByAirDateWithoutNumbers()
+    {
+        var result = await new EpisodeProvider(Example.Database()).GetMetadata(new EpisodeInfo { SeriesProviderIds = SeriesIds, PremiereDate = new DateTime(2019, 3, 8) }, default);
+        Assert.Equal("Fog", result.Item.Name);
+    }
+
+    [Fact]
+    public async Task EpisodesNeedTheirSeriesToBeKnown()
+    {
+        var result = await new EpisodeProvider(Example.Database()).GetMetadata(new EpisodeInfo { ParentIndexNumber = 1, IndexNumber = 1 }, default);
+        Assert.False(result.HasMetadata);
+    }
+
+    [Fact]
+    public async Task SeasonsGetTheirNamesInTheChosenOrder()
+    {
+        var provider = new SeasonProvider(Example.Database());
+        var specials = await provider.GetMetadata(new SeasonInfo { SeriesProviderIds = SeriesIds, IndexNumber = 0, MetadataLanguage = "en" }, default);
+        Assert.True(specials.HasMetadata);
+        Assert.Equal("Specials", specials.Item.Name);
+
+        var unnamed = await provider.GetMetadata(new SeasonInfo { SeriesProviderIds = SeriesIds, IndexNumber = 1 }, default);
+        Assert.True(unnamed.HasMetadata);
+        Assert.Null(unnamed.Item.Name);
+
+        Assert.False((await provider.GetMetadata(new SeasonInfo { SeriesProviderIds = SeriesIds, SeriesDisplayOrder = "dvd", IndexNumber = 2 }, default)).HasMetadata);
+    }
+
+    [Fact]
+    public async Task MoviesGetTheirReleaseForTheLibrarysCountry()
+    {
+        var result = await new MovieProvider(Example.Database()).GetMetadata(new MovieInfo { Name = "The Lighthouse Keepers: The Film", Year = 2021, MetadataCountryCode = "GB" }, default);
+        var m = result.Item;
+        Assert.Equal("One more night.", m.Tagline);
+        Assert.Equal(new DateTime(2021, 10, 1, 0, 0, 0, DateTimeKind.Utc), m.PremiereDate);
+        Assert.Equal(2021, m.ProductionYear);
+        Assert.Equal("999002", m.ProviderIds["Tmdb"]);
+        Assert.Equal([PersonKind.Actor, PersonKind.Director], result.People.Select(p => p.Type));
+    }
+
+    [Fact]
+    public async Task PeopleAreMatchedByIdOrAUniqueName()
+    {
+        var provider = new PersonProvider(Example.Database());
+        var byImdb = await provider.GetMetadata(new PersonLookupInfo { Name = "B. Sample", ProviderIds = new() { ["Imdb"] = "nm9990001" } }, default);
+        Assert.Equal("Bruno Sample", byImdb.Item.Name);
+        Assert.Equal(new DateTime(1971, 2, 11, 0, 0, 0, DateTimeKind.Utc), byImdb.Item.PremiereDate);
+
+        var byName = await provider.GetMetadata(new PersonLookupInfo { Name = "Alice Example" }, default);
+        Assert.Equal(Example.Alice, byName.Item.ProviderIds[Names.ProviderIdKey]);
+        Assert.Null(byName.Item.PremiereDate);
+
+        Assert.False((await provider.GetMetadata(new PersonLookupInfo { Name = "Alice" }, default)).HasMetadata);
+    }
+
+    [Fact]
+    public void EntriesLinkToTheirFileInTheRepository()
+    {
+        Assert.Equal("https://github.com/owner/repo/blob/main/data/series/3k/tv-3k9x2m7q.json", EntryUrlProvider.UrlFor(Example.Series, "owner/repo"));
+        Assert.Null(EntryUrlProvider.UrlFor(Example.Arrival, "owner/repo"));
+        Assert.Null(EntryUrlProvider.UrlFor("nonsense", "owner/repo"));
+    }
+}

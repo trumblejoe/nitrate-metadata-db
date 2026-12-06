@@ -1,7 +1,10 @@
 name: Build
 
-# Checks every push and pull request: the tools' tests, then the whole of data/
-# (format, ids, references, episode orderings). Problems show up as annotations on the files.
+# Checks every push and pull request:
+#  - "validate": the tools' tests, the whole of data/ (format, ids, references, episode
+#    orderings; problems show up as annotations on the files), and that the plugin's test
+#    database is what the tools build from examples/ today;
+#  - "plugin": the Jellyfin plugin's tests, and the plugin itself as a downloadable artifact.
 
 on:
   push:
@@ -26,3 +29,43 @@ jobs:
         run: ./gradlew :tools:test
       - name: Validate data
         run: ./gradlew :tools:run --args="validate"
+      - name: Check the plugin's test database is current
+        run: |
+          GITHUB_SHA= ./gradlew :tools:run --args="build examples plugin/Nitrate.MetadataDb.Tests/Fixtures"
+          git diff --exit-code -- plugin/Nitrate.MetadataDb.Tests/Fixtures || {
+            echo "::error::Rebuild the plugin's test database: GITHUB_SHA= ./gradlew :tools:run --args=\"build examples plugin/Nitrate.MetadataDb.Tests/Fixtures\""
+            exit 1
+          }
+
+  plugin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+      - name: Test the plugin
+        run: dotnet test plugin/Nitrate.MetadataDb.Tests --configuration Release --blame-hang-timeout 5m
+      - name: Build the plugin
+        run: |
+          version="0.1.0.${GITHUB_RUN_NUMBER}"
+          dotnet publish plugin/Nitrate.MetadataDb --configuration Release -p:Version="$version" --output out
+          mkdir package
+          cp out/Nitrate.MetadataDb.dll package/
+          jq -n --arg version "$version" --arg time "$(date -u +%Y-%m-%dT%H:%M:%SZ)" '{
+            guid: "86cf5789-82f2-482f-b482-5a017e2e420b",
+            name: "Nitrate Metadata DB",
+            description: "Series, episode, movie and person metadata from the open Nitrate Metadata DB.",
+            overview: "Metadata from the Nitrate Metadata DB",
+            owner: "trumblejoe",
+            category: "Metadata",
+            version: $version,
+            targetAbi: "12.4.0.0",
+            timestamp: $time,
+            changelog: ""
+          }' > package/meta.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nitrate-metadata-db-plugin
+          path: package/

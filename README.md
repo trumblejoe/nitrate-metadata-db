@@ -17,11 +17,12 @@ Because the data goes in through the server, every Jellyfin client benefits, Nit
 
 ## Status
 
-Early. The data format, its validator and the SQLite release pipeline are in place; the Jellyfin plugin and the first data are next.
+Early. The data format, its validator, the SQLite release pipeline and the Jellyfin plugin are in place; the first data and the editor in Nitrate are next.
 
 - [`docs/design.md`](docs/design.md): the design, decisions and open questions
 - [`docs/data-format.md`](docs/data-format.md): how entries are written
 - [`docs/database.md`](docs/database.md): the SQLite database and how the plugin gets updates
+- [`plugin/README.md`](plugin/README.md): the Jellyfin plugin, its setup and installation
 
 ## License
 
