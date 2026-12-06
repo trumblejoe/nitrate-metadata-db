@@ -17,7 +17,11 @@ Because the data goes in through the server, every Jellyfin client benefits, Nit
 
 ## Status
 
-Planning. See [`docs/design.md`](docs/design.md) for the draft design and open questions.
+Early. The data format, its validator and the SQLite release pipeline are in place; the Jellyfin plugin and the first data are next.
+
+- [`docs/design.md`](docs/design.md): the design, decisions and open questions
+- [`docs/data-format.md`](docs/data-format.md): how entries are written
+- [`docs/database.md`](docs/database.md): the SQLite database and how the plugin gets updates
 
 ## License
 

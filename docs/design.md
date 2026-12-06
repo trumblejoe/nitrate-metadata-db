@@ -18,7 +18,7 @@ Give Jellyfin servers a dependable, free metadata source for TV and movies, matc
 ### 1. Data, as files in git
 
 - One file per series (with its seasons and episodes) and one per movie and per person, at `data/<folder>/<2 characters of the id>/<id>.json` (format: `data-format.md`). Metadata rarely changes, so git's history is the edit history, and pull requests are the review and moderation step.
-- **CI** checks every pull request (`nmdb validate`: canonical form, ids, references to people and genres, duplicate external ids, episode orderings and specials placement). Still to do: on merge, build `nitrate-metadata.sqlite` and publish it as a GitHub Release, with a manifest that the plugin checks for updates.
+- **CI** checks every pull request (`nmdb validate`: canonical form, ids, references to people and genres, duplicate external ids, episode orderings and specials placement). On each push to `main`, the release workflow builds `nitrate-metadata.sqlite` and publishes it as a GitHub Release with a manifest the plugin checks for updates, but only when the data changed (`database.md`).
 - Later, if needed: smaller delta files between releases, a website editor that opens pull requests for people without git, and a hosted read API for anyone who wants one.
 
 ### 2. Jellyfin provider plugin

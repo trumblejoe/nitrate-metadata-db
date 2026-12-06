@@ -1,0 +1,293 @@
+package dev.nitrate.metadata
+
+import java.nio.file.Files
+import java.nio.file.Path
+import java.security.MessageDigest
+import java.sql.Connection
+import java.sql.DriverManager
+import java.sql.PreparedStatement
+import java.util.zip.GZIPOutputStream
+import kotlin.io.path.createDirectories
+import kotlin.io.path.deleteIfExists
+import kotlin.io.path.fileSize
+import kotlin.io.path.inputStream
+import kotlin.io.path.outputStream
+import kotlinx.serialization.Serializable
+
+// Builds the SQLite database the Jellyfin plugin downloads. The schema is described in
+// docs/database.md; bump SCHEMA_VERSION on any change the plugin has to know about.
+//
+// The build is deterministic: the same data gives the same bytes (rows go in sorted, nothing
+// time- or machine-dependent is stored), so a release is only needed when the hash changes.
+
+const val SCHEMA_VERSION = 1
+const val DATABASE_FILE = "nitrate-metadata.sqlite"
+const val ARCHIVE_FILE = "$DATABASE_FILE.gz"
+const val MANIFEST_FILE = "nitrate-metadata.json"
+
+const val LICENSE_ID = "CC-BY-SA-4.0"
+const val CREDIT = "Nitrate Metadata DB contributors, CC BY-SA 4.0, https://github.com/trumblejoe/nitrate-metadata-db"
+const val TDM_RESERVATION =
+    "Text and data mining rights, including training of AI models, are reserved under Article 4(3) of " +
+        "Directive (EU) 2019/790. This data may be mined or used for training only under the terms of CC BY-SA 4.0."
+
+/** Sits next to the database in each release; the plugin reads it to decide whether to download. */
+@Serializable
+data class Manifest(
+    val schemaVersion: Int,
+    val file: String,
+    val size: Long,
+    val sha256: String,
+    val databaseSize: Long,
+    val databaseSha256: String,
+    val sourceCommit: String?,
+    val counts: Counts,
+    // No defaults: the canonical JSON leaves defaults out, and these must always be written.
+    val license: String,
+    val credit: String,
+    val tdmReservation: String,
+)
+
+@Serializable
+data class Counts(val series: Int, val episodes: Int, val movies: Int, val people: Int)
+
+/** Writes [DATABASE_FILE], [ARCHIVE_FILE] and [MANIFEST_FILE] into [out]. */
+fun build(db: Database, out: Path, sourceCommit: String?): Manifest {
+    out.createDirectories()
+    val database = out.resolve(DATABASE_FILE)
+    database.deleteIfExists()
+    DriverManager.getConnection("jdbc:sqlite:${database.toAbsolutePath()}").use { connection ->
+        connection.autoCommit = false
+        SqliteWriter(connection).write(db)
+        connection.commit()
+        connection.autoCommit = true
+        connection.createStatement().use { it.execute("VACUUM") }
+    }
+
+    val archive = out.resolve(ARCHIVE_FILE)
+    // No file name or time in the gzip header, so the archive is as reproducible as the database.
+    archive.outputStream().use { file -> GZIPOutputStream(file).use { gz -> database.inputStream().use { it.copyTo(gz) } } }
+
+    val manifest = Manifest(
+        schemaVersion = SCHEMA_VERSION,
+        file = ARCHIVE_FILE,
+        size = archive.fileSize(),
+        sha256 = sha256(archive),
+        databaseSize = database.fileSize(),
+        databaseSha256 = sha256(database),
+        sourceCommit = sourceCommit,
+        counts = Counts(db.series.size, db.series.values.sumOf { it.episodes.size }, db.movies.size, db.people.size),
+        license = LICENSE_ID,
+        credit = CREDIT,
+        tdmReservation = TDM_RESERVATION,
+    )
+    Files.writeString(out.resolve(MANIFEST_FILE), canonical(Manifest.serializer(), manifest))
+    return manifest
+}
+
+fun sha256(path: Path): String {
+    val digest = MessageDigest.getInstance("SHA-256")
+    path.inputStream().use { input ->
+        val buffer = ByteArray(1 shl 16)
+        while (true) {
+            val n = input.read(buffer)
+            if (n < 0) break
+            digest.update(buffer, 0, n)
+        }
+    }
+    return digest.digest().joinToString("") { "%02x".format(it) }
+}
+
+private val SCHEMA = """
+    CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL) WITHOUT ROWID;
+
+    CREATE TABLE genres (id TEXT PRIMARY KEY) WITHOUT ROWID;
+    CREATE TABLE series (
+        id TEXT PRIMARY KEY, original_language TEXT NOT NULL, status TEXT,
+        first_aired TEXT, last_aired TEXT, year INTEGER, runtime_minutes INTEGER
+    ) WITHOUT ROWID;
+    CREATE TABLE movies (
+        id TEXT PRIMARY KEY, original_language TEXT NOT NULL, year INTEGER, runtime_minutes INTEGER
+    ) WITHOUT ROWID;
+    CREATE TABLE people (
+        id TEXT PRIMARY KEY, birth_date TEXT, death_date TEXT, birth_place TEXT
+    ) WITHOUT ROWID;
+    CREATE TABLE episodes (
+        id TEXT PRIMARY KEY, series_id TEXT NOT NULL, aired TEXT, runtime_minutes INTEGER
+    ) WITHOUT ROWID;
+    CREATE INDEX episodes_by_air_date ON episodes (series_id, aired);
+
+    -- Localized text for any entry: field is title, overview, tagline, name or biography.
+    CREATE TABLE texts (
+        entity_id TEXT NOT NULL, field TEXT NOT NULL, lang TEXT NOT NULL, value TEXT NOT NULL,
+        PRIMARY KEY (entity_id, field, lang)
+    ) WITHOUT ROWID;
+    CREATE TABLE aliases (
+        entity_id TEXT NOT NULL, position INTEGER NOT NULL, lang TEXT NOT NULL, title TEXT NOT NULL,
+        PRIMARY KEY (entity_id, position)
+    ) WITHOUT ROWID;
+
+    -- Ordered lists of plain values: kind is country, genre, network or studio.
+    CREATE TABLE entity_values (
+        entity_id TEXT NOT NULL, kind TEXT NOT NULL, position INTEGER NOT NULL, value TEXT NOT NULL,
+        PRIMARY KEY (entity_id, kind, position)
+    ) WITHOUT ROWID;
+    CREATE TABLE content_ratings (
+        entity_id TEXT NOT NULL, country TEXT NOT NULL, rating TEXT NOT NULL,
+        PRIMARY KEY (entity_id, country)
+    ) WITHOUT ROWID;
+    CREATE TABLE external_ids (
+        entity_id TEXT NOT NULL, source TEXT NOT NULL, value TEXT NOT NULL,
+        PRIMARY KEY (entity_id, source)
+    ) WITHOUT ROWID;
+    CREATE INDEX external_ids_by_value ON external_ids (source, value);
+
+    CREATE TABLE credits (
+        entity_id TEXT NOT NULL, position INTEGER NOT NULL, person_id TEXT NOT NULL,
+        role TEXT NOT NULL, character TEXT,
+        PRIMARY KEY (entity_id, position)
+    ) WITHOUT ROWID;
+    CREATE INDEX credits_by_person ON credits (person_id);
+
+    CREATE TABLE release_dates (
+        movie_id TEXT NOT NULL, position INTEGER NOT NULL, country TEXT NOT NULL,
+        date TEXT NOT NULL, type TEXT NOT NULL,
+        PRIMARY KEY (movie_id, position)
+    ) WITHOUT ROWID;
+
+    CREATE TABLE seasons (
+        series_id TEXT NOT NULL, ordering TEXT NOT NULL, number INTEGER NOT NULL,
+        PRIMARY KEY (series_id, ordering, number)
+    ) WITHOUT ROWID;
+    -- Season names and overviews: field is name or overview.
+    CREATE TABLE season_texts (
+        series_id TEXT NOT NULL, ordering TEXT NOT NULL, number INTEGER NOT NULL,
+        field TEXT NOT NULL, lang TEXT NOT NULL, value TEXT NOT NULL,
+        PRIMARY KEY (series_id, ordering, number, field, lang)
+    ) WITHOUT ROWID;
+    CREATE TABLE episode_numbers (
+        series_id TEXT NOT NULL, ordering TEXT NOT NULL, season INTEGER NOT NULL,
+        number INTEGER NOT NULL, episode_id TEXT NOT NULL,
+        PRIMARY KEY (series_id, ordering, season, number)
+    ) WITHOUT ROWID;
+    CREATE INDEX episode_numbers_by_episode ON episode_numbers (episode_id, ordering);
+    CREATE TABLE special_placements (
+        series_id TEXT NOT NULL, ordering TEXT NOT NULL, episode_id TEXT NOT NULL,
+        airs_before_season INTEGER, airs_before_episode INTEGER, airs_after_season INTEGER,
+        PRIMARY KEY (series_id, ordering, episode_id)
+    ) WITHOUT ROWID;
+
+    -- Title search over series, movies and people: titles, aliases and names in every language.
+    CREATE VIRTUAL TABLE search USING fts5 (
+        entity_id UNINDEXED, lang UNINDEXED, text,
+        tokenize = 'unicode61 remove_diacritics 2'
+    );
+""".trimIndent()
+
+private class SqliteWriter(private val connection: Connection) {
+    private val statements = hashMapOf<String, PreparedStatement>()
+
+    private fun insert(table: String, vararg values: Any?) {
+        val statement = statements.getOrPut(table) {
+            connection.prepareStatement("INSERT INTO $table VALUES (${values.joinToString(",") { "?" }})")
+        }
+        values.forEachIndexed { i, v -> statement.setObject(i + 1, v) }
+        statement.executeUpdate()
+    }
+
+    fun write(db: Database) {
+        connection.createStatement().use { statement ->
+            SCHEMA.split(";").map { it.trim() }.filter { it.isNotEmpty() }.forEach { statement.execute(it) }
+        }
+        insert("meta", "credit", CREDIT)
+        insert("meta", "license", LICENSE_ID)
+        insert("meta", "schema_version", SCHEMA_VERSION.toString())
+        insert("meta", "tdm_reservation", TDM_RESERVATION)
+
+        db.genres.sortedBy { it.id }.forEach { genre ->
+            insert("genres", genre.id)
+            texts(genre.id, "name", genre.name)
+        }
+        db.series.values.sortedBy { it.id }.forEach(::series)
+        db.movies.values.sortedBy { it.id }.forEach(::movie)
+        db.people.values.sortedBy { it.id }.forEach(::person)
+        statements.values.forEach { it.close() }
+    }
+
+    private fun series(s: Series) {
+        insert("series", s.id, s.originalLanguage, s.status?.name?.lowercase(), s.firstAired, s.lastAired, s.firstAired?.take(4)?.toInt(), s.runtimeMinutes)
+        texts(s.id, "title", s.title)
+        texts(s.id, "overview", s.overview)
+        searchable(s.id, s.title, s.aliases)
+        aliases(s.id, s.aliases)
+        values(s.id, "country", s.countries)
+        values(s.id, "genre", s.genres)
+        values(s.id, "network", s.networks)
+        common(s.id, s.contentRatings, s.externalIds, s.credits)
+
+        s.episodes.sortedBy { it.id }.forEach { e ->
+            insert("episodes", e.id, s.id, e.aired, e.runtimeMinutes)
+            texts(e.id, "title", e.title)
+            texts(e.id, "overview", e.overview)
+            common(e.id, emptyMap(), e.externalIds, e.credits)
+        }
+        s.orderings.toSortedMap().forEach { (name, ordering) ->
+            ordering.seasons.sortedBy { it.number }.forEach { season ->
+                insert("seasons", s.id, name, season.number)
+                season.name.toSortedMap().forEach { (lang, text) -> insert("season_texts", s.id, name, season.number, "name", lang, text) }
+                season.overview.toSortedMap().forEach { (lang, text) -> insert("season_texts", s.id, name, season.number, "overview", lang, text) }
+                season.episodes.forEachIndexed { i, id -> insert("episode_numbers", s.id, name, season.number, i + 1, id) }
+            }
+            ordering.specials.toSortedMap().forEach { (id, p) ->
+                insert("special_placements", s.id, name, id, p.airsBeforeSeason, p.airsBeforeEpisode, p.airsAfterSeason)
+            }
+        }
+    }
+
+    private fun movie(m: Movie) {
+        // The year is the earliest release anywhere, which is what file names usually carry.
+        val year = m.releaseDates.minOfOrNull { it.date }?.take(4)?.toInt()
+        insert("movies", m.id, m.originalLanguage, year, m.runtimeMinutes)
+        texts(m.id, "title", m.title)
+        texts(m.id, "overview", m.overview)
+        texts(m.id, "tagline", m.tagline)
+        searchable(m.id, m.title, m.aliases)
+        aliases(m.id, m.aliases)
+        values(m.id, "country", m.countries)
+        values(m.id, "genre", m.genres)
+        values(m.id, "studio", m.studios)
+        m.releaseDates.forEachIndexed { i, r -> insert("release_dates", m.id, i, r.country, r.date, r.type.name.lowercase()) }
+        common(m.id, m.contentRatings, m.externalIds, m.credits)
+    }
+
+    private fun person(p: Person) {
+        insert("people", p.id, p.birthDate, p.deathDate, p.birthPlace)
+        texts(p.id, "name", p.name)
+        texts(p.id, "biography", p.biography)
+        searchable(p.id, p.name, emptyList())
+        common(p.id, emptyMap(), p.externalIds, emptyList())
+    }
+
+    private fun common(id: String, ratings: Map<String, String>, externalIds: Map<String, String>, credits: List<Credit>) {
+        ratings.toSortedMap().forEach { (country, rating) -> insert("content_ratings", id, country, rating) }
+        externalIds.toSortedMap().forEach { (source, value) -> insert("external_ids", id, source, value) }
+        credits.forEachIndexed { i, c -> insert("credits", id, i, c.person, c.role.name.lowercase(), c.character) }
+    }
+
+    private fun texts(id: String, field: String, text: Map<String, String>) {
+        text.toSortedMap().forEach { (lang, value) -> insert("texts", id, field, lang, value) }
+    }
+
+    private fun aliases(id: String, aliases: List<Alias>) {
+        aliases.forEachIndexed { i, a -> insert("aliases", id, i, a.lang, a.title) }
+    }
+
+    private fun values(id: String, kind: String, values: List<String>) {
+        values.forEachIndexed { i, v -> insert("entity_values", id, kind, i, v) }
+    }
+
+    private fun searchable(id: String, titles: Map<String, String>, aliases: List<Alias>) {
+        titles.toSortedMap().forEach { (lang, text) -> insert("search", id, lang, text) }
+        aliases.forEach { insert("search", id, it.lang, it.title) }
+    }
+}

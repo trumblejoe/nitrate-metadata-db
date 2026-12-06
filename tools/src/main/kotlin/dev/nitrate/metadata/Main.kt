@@ -15,6 +15,8 @@ private const val USAGE = """Nitrate Metadata DB tools
 
   nmdb validate [repo]       check everything under data/
   nmdb format [repo]         rewrite every data file in its canonical form
+  nmdb build [repo] [out]    validate, then build the SQLite database, its .gz and manifest
+                             into out (default build/release)
   nmdb new-id tv|mv|pp|ep    print a new id, and where its file goes
 
 From the repository: ./gradlew :tools:run --args="validate"
@@ -25,6 +27,7 @@ fun main(args: Array<String>) {
     when (args.firstOrNull()) {
         "validate" -> exitProcess(runValidate(root))
         "format" -> exitProcess(runFormat(root))
+        "build" -> exitProcess(runBuild(root, args.getOrNull(2)?.let { Path(it) } ?: root.resolve("build/release")))
         "new-id" -> exitProcess(runNewId(args.getOrNull(1)))
         else -> {
             print(USAGE)
@@ -50,6 +53,21 @@ private fun runValidate(root: Path): Int {
         println("${result.problems.size} problem(s) in $counts")
         1
     }
+}
+
+private fun runBuild(root: Path, out: Path): Int {
+    val result = validate(root)
+    if (result.problems.isNotEmpty()) {
+        result.problems.forEach(::println)
+        println("Not building: ${result.problems.size} problem(s). Run validate for details.")
+        return 1
+    }
+    val commit = System.getenv("GITHUB_SHA")
+    val manifest = build(result.database, out, commit)
+    println("Built $out/$DATABASE_FILE (${manifest.databaseSize} bytes, sha256 ${manifest.databaseSha256})")
+    println("      $out/$ARCHIVE_FILE (${manifest.size} bytes) and $out/$MANIFEST_FILE")
+    with(manifest.counts) { println("$series series ($episodes episodes), $movies movies, $people people") }
+    return 0
 }
 
 private fun escapeAnnotation(message: String) =

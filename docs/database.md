@@ -1,0 +1,67 @@
+# The SQLite database
+
+`./gradlew :tools:run --args="build"` turns `data/` into `build/release/`:
+
+| File | What |
+| --- | --- |
+| `nitrate-metadata.sqlite` | The database. |
+| `nitrate-metadata.sqlite.gz` | The same, compressed: this is what releases publish. |
+| `nitrate-metadata.json` | The manifest: schema version, sizes and SHA-256 of both files, counts, the commit it was built from, license, credit and the text and data mining reservation. |
+
+The build is **deterministic**: the same data and tools give byte-identical files. The release workflow (`.github/workflows/release.yml`) relies on that: on each push to `main` it builds, compares the database hash with the latest release's manifest, and publishes a new release only when the data changed. Releases are tagged `data-YYYY.MM.DD-<commit>`.
+
+## How the plugin gets updates
+
+1. Fetch `https://github.com/trumblejoe/nitrate-metadata-db/releases/latest/download/nitrate-metadata.json`.
+2. If `database_sha256` differs from the local copy's and the plugin supports `schema_version`, download `file` from the same release, check its `sha256`, unpack it, check `database_sha256`, and swap it in.
+3. If the plugin doesn't support the new `schema_version`, keep the database it has and tell the admin to update the plugin.
+
+Release downloads need the repository to be public.
+
+## Schema (version 1)
+
+Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. Ids are the ones from the data files; an id's prefix (`tv-`, `ep-`, `mv-`, `pp-`) says what it names. Dates are ISO text (`2019-03-08`; people's dates can be `1956` or `1956-03`).
+
+| Table | Rows |
+| --- | --- |
+| `meta` | `schema_version`, `license`, `credit`, `tdm_reservation` |
+| `genres` | Genre ids; their names are in `texts` (field `name`). |
+| `series` | `id`, `original_language`, `status`, `first_aired`, `last_aired`, `year`, `runtime_minutes` |
+| `movies` | `id`, `original_language`, `year` (earliest release), `runtime_minutes` |
+| `people` | `id`, `birth_date`, `death_date`, `birth_place` |
+| `episodes` | `id`, `series_id`, `aired`, `runtime_minutes` |
+| `texts` | Localized text of any entry: `entity_id`, `field` (`title`, `overview`, `tagline`, `name`, `biography`), `lang`, `value` |
+| `aliases` | `entity_id`, `position`, `lang`, `title` |
+| `entity_values` | Ordered lists: `entity_id`, `kind` (`country`, `genre`, `network`, `studio`), `position`, `value` |
+| `content_ratings` | `entity_id`, `country`, `rating` |
+| `external_ids` | `entity_id`, `source`, `value` (indexed by `source, value`) |
+| `credits` | `entity_id` (series, episode or movie), `position` (billing order), `person_id`, `role`, `character` |
+| `release_dates` | `movie_id`, `position`, `country`, `date`, `type` |
+| `seasons` | `series_id`, `ordering`, `number` |
+| `season_texts` | `series_id`, `ordering`, `number`, `field` (`name`, `overview`), `lang`, `value` |
+| `episode_numbers` | `series_id`, `ordering`, `season`, `number`, `episode_id` |
+| `special_placements` | `series_id`, `ordering`, `episode_id`, `airs_before_season`, `airs_before_episode`, `airs_after_season` |
+| `search` | FTS5 over titles, aliases and people's names in every language: `entity_id`, `lang`, `text`. Accents are ignored. |
+
+## Lookups the plugin needs
+
+```sql
+-- Match by an id the library already has (NFO, folder name like [tvdbid-81189]):
+SELECT entity_id FROM external_ids WHERE source = 'tvdb' AND value = '81189' AND entity_id LIKE 'tv-%';
+
+-- Search by title, then rank by year:
+SELECT DISTINCT s.entity_id, coalesce(se.year, m.year) AS year
+FROM search s LEFT JOIN series se ON se.id = s.entity_id LEFT JOIN movies m ON m.id = s.entity_id
+WHERE search MATCH 'lighthouse keepers' AND s.entity_id LIKE 'tv-%';
+
+-- Episode by number in the library's chosen ordering:
+SELECT episode_id FROM episode_numbers
+WHERE series_id = ? AND ordering = 'aired' AND season = 2 AND number = 1;
+
+-- Episode by air date (daily shows):
+SELECT id FROM episodes WHERE series_id = ? AND aired = '2019-03-08';
+
+-- Text in the preferred language, falling back to the original language:
+SELECT value FROM texts WHERE entity_id = ? AND field = 'overview' AND lang IN (?, ?)
+ORDER BY lang = ? DESC LIMIT 1;
+```
