@@ -3,7 +3,8 @@
 Open metadata database for TV and movies, feeding Jellyfin servers through a Jellyfin metadata provider plugin. Sister project of Nitrate (github.com/trumblejoe/nitrate), the Jellyfin client.
 
 - Design and open questions: `docs/design.md`. Keep it up to date when decisions are made.
-- Never copy data from TheTVDB, TMDB, IMDb or other sources whose terms forbid it; store their ids only for matching.
+- Never copy data from TheTVDB, TMDB, IMDb or other sources whose terms forbid it; store their ids only for matching, and take those ids from Wikidata or TVmaze, never from their APIs.
+- Never call TheTVDB, TMDB or IMDb from any code or workflow, not even to check, compare or validate our data. TMDB's terms forbid derivatives and commercial use, TVDB's forbid redistribution and derivatives, and anything learned from them could taint the open data.
 - The plugin talks to Jellyfin's provider interfaces; keep everything Jellyfin-specific there, so the service stays usable by other media servers.
 - Licenses (`LICENSE.md`): `data/` and everything built from it is CC BY-SA 4.0 with a text-and-data-mining reservation, `plugin/` is GPL-3.0, everything else AGPL-3.0. Every build of the data (SQLite, dumps, manifests) carries the license, the credit line and the reservation in machine-readable form. Only import data whose license allows it into CC BY-SA (CC0 and public domain do; CC BY-NC or "free for personal use" do not).
 - Data format: `docs/data-format.md`, defined by the models in `tools/src/main/kotlin/dev/nitrate/metadata/Model.kt` and enforced by `Validator.kt`. Change all three together, and add a test to `ValidatorTest` for every rule.

@@ -12,4 +12,4 @@ The format is described in [`docs/data-format.md`](../docs/data-format.md). Befo
 ./gradlew :tools:run --args="validate"   # check everything
 ```
 
-Only add what you know from a source that allows it: your own knowledge, the work itself, or openly licensed sources such as Wikidata. Never copy from TheTVDB, TMDB, IMDb or similar sites; their ids may be added for matching only. Fan cuts are welcome as metadata, but never say where to get one.
+Only add what you know from a source that allows it: your own knowledge, the work itself, or openly licensed sources such as Wikidata. Never copy from TheTVDB, TMDB, IMDb or similar sites; their ids may be added for matching only, and don't look entries up there to check your work either. Fan cuts are welcome as metadata, but never say where to get one.

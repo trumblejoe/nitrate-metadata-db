@@ -57,7 +57,8 @@ Lookup should also work from ids the library already has (TVDB, TMDB, IMDb ids i
 - **Wikidata** (CC0, so it can go into a CC BY-SA database) to seed series, movies, people and cross-ids.
 - **Community contributions** for everything else, episode data and artwork above all.
 - **User libraries**: an opt-in way for Jellyfin admins to submit corrections they made locally.
-- Data from TheTVDB, TMDB or IMDb is **not** copied: their terms forbid it, and the database would carry their restrictions. Their ids are stored only to match items.
+- Data from TheTVDB, TMDB or IMDb is **not** copied: their terms forbid it, and the database would carry their restrictions. Their ids are stored only to match items, and are taken from Wikidata or TVmaze, not from their APIs.
+- Their sites and APIs are **not** used at all, not even to check or compare our data. Checking against them would risk making our data a derivative of theirs. Our sources check each other instead, and people resolve where they disagree.
 
 ## Known problems in other databases
 

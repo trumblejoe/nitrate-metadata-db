@@ -1,6 +1,6 @@
 # Nitrate Metadata DB
 
-An open, community-maintained metadata database for TV shows and movies, built to feed **Jellyfin servers** the metadata they need: titles, overviews, seasons and episodes (with every episode ordering), cast and crew, artwork and external ids.
+An open, community-maintained metadata database for TV shows and movies, built to feed **Jellyfin servers** the metadata they need: titles, overviews, seasons and episodes (with every episode ordering), cast and crew, and external ids. Artwork isn't included yet; Jellyfin's other image plugins can supply it in the meantime.
 
 > Why: TheTVDB keeps raising prices and could become unusable for self-hosters. Jellyfin's TV libraries depend on it more than anything else. This project is meant to replace it with data that no one can put behind a paywall.
 
@@ -11,7 +11,7 @@ An open, community-maintained metadata database for TV shows and movies, built t
 ```
 
 1. **The data**: plain files in this repo, reviewed through pull requests. GitHub Actions validates them and publishes a SQLite database with each release.
-2. **A Jellyfin metadata provider plugin**: shows up next to TheTVDB and TheMovieDb in a library's *Metadata downloaders* and *Image fetchers*. It downloads the database, keeps it up to date, and answers lookups locally. It identifies items, fetches series/season/episode/movie/person metadata and artwork, and adds a `NitrateDb` external id.
+2. **A Jellyfin metadata provider plugin**: shows up next to TheTVDB and TheMovieDb in a library's *Metadata downloaders*. It downloads the database, keeps it up to date, and answers lookups locally. It identifies items, fetches series/season/episode/movie/person metadata, and adds a `NitrateDb` external id.
 
 Because the data goes in through the server, every Jellyfin client benefits, Nitrate included.
 
