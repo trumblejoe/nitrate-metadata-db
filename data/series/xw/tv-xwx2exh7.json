@@ -52,6 +52,7 @@
     "vi": "Feud (tạm dịch: Không đội trời chung) là loạt phim truyền hình dài tập ngắn được phát triển bởi Ryan Murphy, được đặt hàng bởi kênh truyền hình cáp FX với đơn hàng trực tiếp 8 tập. Phim dự kiến phát sóng ngày 5 tháng 3 năm 2017.",
     "zh": "《宿敵》（英語：Feud）是一部由萊恩·墨菲、賈菲·科恩與邁克爾·扎姆共同開創，於2017年3月5日在FX開播的美國詩選劇。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2017-03-05",
   "last_aired": "2017-04-23",
@@ -61,9 +62,13 @@
   "networks": [
     "FX"
   ],
+  "studios": [
+    "Touchstone Television"
+  ],
   "genres": [
     "drama"
   ],
+  "homepage": "http://www.fxnetworks.com/shows/feud",
   "external_ids": {
     "imdb": "tt1984119",
     "tmdb": "69851",
@@ -698,6 +703,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -773,6 +781,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -834,6 +845,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

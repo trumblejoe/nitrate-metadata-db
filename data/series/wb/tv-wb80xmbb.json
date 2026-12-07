@@ -70,6 +70,7 @@
     "uk": "«Противага» (також «Вплив», «Грабуй награбоване»; англ. Leverage) — американський телесеріал, каналу TNT, в жанрах кримінальної драми та комедії з Тімоті Гаттоном в головній ролі. Прем'єра відбулася 7 грудня 2008 року. Серіал створений продюсерською компанією Діна Девліна: \"Electric Entertainment\". Серіал розповідає про команду з п'яти осіб: злодійки, шахрайки, хакера, фахівця з повернення та колишнього слідчого страхової компанії, який їх очолює. Вони використовують свої навички, щоб допомагати людям, постраждалим від сильних світу цього.",
     "zh": "《偷天任務》（英語：Leverage），美國電視影集，2008年12月在美國 TNT 頻道首播，最終季第五季於2012年12月播映結束。此劇後來被韓國TV朝鮮電視台改編成為《Leverage：詐騙操作團》。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2008-12-07",
   "last_aired": "2012-12-25",
@@ -79,10 +80,14 @@
   "networks": [
     "TNT"
   ],
+  "studios": [
+    "Electric Entertainment"
+  ],
   "genres": [
     "drama"
   ],
   "runtime_minutes": 42,
+  "homepage": "http://www.tnt.tv/series/leverage/",
   "external_ids": {
     "imdb": "tt1103987",
     "tmdb": "7482",
@@ -4017,6 +4022,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -4092,6 +4100,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -4162,6 +4173,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

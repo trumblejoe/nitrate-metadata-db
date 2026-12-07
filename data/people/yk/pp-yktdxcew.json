@@ -1,0 +1,36 @@
+{
+  "id": "pp-yktdxcew",
+  "name": {
+    "nl": "Andy Burse"
+  },
+  "gender": "male",
+  "external_ids": {
+    "imdb": "nm9241204",
+    "tmdb": "2100855",
+    "wikidata": "Q131842036"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q131842036",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.nl": {
+      "source": "wikidata"
+    }
+  }
+}

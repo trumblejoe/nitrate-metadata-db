@@ -11,7 +11,15 @@
     "uk": "Дерек Лу",
     "zh": "德瑞克·盧"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Derek James Luh"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1992-06-24",
+  "birth_place": "Valencia",
   "biography": {
     "en": "Derek Luh (born June 24, 1992) is an American actor, rapper, and songwriter from Valencia, Santa Clarita, California. In 2013, he made his debut as a hip-hop artist with the mixtape L.A. Confidential. In the 2010s, he was a fashion model and influencer featured in ad campaigns for brands such as Armani Exchange, Diesel, and Lacoste. In 2023, he became known for portraying the male form of Jordan Li in the superhero drama Gen V."
   },
@@ -39,6 +47,9 @@
     "birth_date": {
       "source": "wikidata"
     },
+    "birth_place": {
+      "source": "wikidata"
+    },
     "external_ids.imdb": {
       "source": "wikidata"
     },
@@ -46,6 +57,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -73,6 +87,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
