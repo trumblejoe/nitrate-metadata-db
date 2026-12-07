@@ -15,6 +15,13 @@
     "ru": "Стив Викстен",
     "sv": "Steve Viksten"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Stephen Lee Viksten"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1960-07-19",
   "death_date": "2014-06-23",
   "birth_place": "Ventura",
@@ -60,6 +67,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -97,6 +107,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

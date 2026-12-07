@@ -219,6 +219,7 @@
     "vi": "Tiến lên, các bé cún! (tiếng Anh: Go, Dog. Go!) là loạt phim hoạt hình trên truyền hình dành cho lứa tuổi mầm non của Mỹ-Canada được phát triển bởi nhà văn và nhà sản xuất truyền hình người Mỹ Adam Peltzman cho Netflix vào ngày 26 tháng 1 năm 2021. Dựa trên sách thiếu nhi cùng tên của P. D. Eastman. Phim được sản xuất bởi hãng phim hoạt hình Mỹ - DreamWorks Animation Television với phần hoạt hình do hãng WildBrain Studios của Canada đảm nhiệm. Loạt phim kể lại những cuộc phiêu lưu và nỗ lực của nhân vật chính và bạn chó của mình tại thành phố hư cấu Pawston.",
     "zh": "《狗狗衝衝衝》（英語：Go, Dog. Go!）是一部美國加拿大學前電腦動畫網路電視影集，改編自1961年P·D·伊士曼所編寫同名的兒童圖書。第一次在2021年1月26日播出。这部动画片由亚当·佩尔兹曼为Netflix创造。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2021-01-26",
   "last_aired": "2023-11-27",
@@ -229,12 +230,17 @@
   "networks": [
     "Netflix"
   ],
+  "studios": [
+    "DreamWorks Animation Television",
+    "WildBrain Studios"
+  ],
   "genres": [
     "children",
     "comedy",
     "adventure"
   ],
   "runtime_minutes": 24,
+  "homepage": "https://www.dreamworks.com/shows/go,-dog.-go!",
   "external_ids": {
     "imdb": "tt10687202",
     "tmdb": "117162",
@@ -2751,6 +2757,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2847,6 +2856,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2935,6 +2947,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

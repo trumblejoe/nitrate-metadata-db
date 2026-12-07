@@ -21,10 +21,21 @@
     "tr": "Joan Ganz Cooney",
     "zh": "瓊·岡茨·寇尼"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Joan Ganz"
+    },
+    {
+      "lang": "zh",
+      "name": "琼·甘兹·库尼"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1929-11-30",
   "birth_place": "Phoenix",
   "biography": {
-    "en": "Joan Ganz Cooney (née Ganz; born November 30, 1929) is an American television writer and producer. She is one of the founders of Sesame Workshop (formerly Children's Television Workshop or CTW), the organization famous for the creation of the children's television show Sesame Street, which was co-created by her. Cooney grew up in Phoenix and earned a Bachelor of Arts in education from the University of Arizona in 1951. After working for the State Department in Washington, D.C., and as a journalist in Phoenix, she worked as a publicist for television and production companies in New York City. In 1961, she became interested in working for educational television, and became a documentary producer for New York's first educational TV station WNET (Channel 13). Many of the programs she produced won local Emmys."
+    "en": "Joan Ganz Cooney (née Ganz; born November 30, 1929) is an American television writer and producer. She is one of the founders of Sesame Workshop (formerly Children's Television Workshop or CTW), the organization famous for the creation of the children's television shows Sesame Street and The Electric Company, both of which were co-created by her. Cooney grew up in Phoenix and earned a Bachelor of Arts in education from the University of Arizona in 1951. After working for the State Department in Washington, D.C., and as a journalist in Phoenix, she worked as a publicist for television and production companies in New York City. In 1961, she became interested in working for educational television, and became a documentary producer for New York's first educational TV station WNET (Channel 13). Many of the programs she produced won local Emmys."
   },
   "external_ids": {
     "imdb": "nm0177760",
@@ -60,6 +71,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -117,6 +131,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

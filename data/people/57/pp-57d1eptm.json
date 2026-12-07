@@ -3,6 +3,13 @@
   "name": {
     "en": "Kristy Cecil"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Kristy Wunsch"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm0943349",
     "wikidata": "Q117085193"
@@ -21,7 +28,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

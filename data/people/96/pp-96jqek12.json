@@ -4,6 +4,13 @@
     "en": "Adam Paloian",
     "ru": "Адам Палоян"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Палоян, Адам"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1991-09-09",
   "birth_place": "Huntington",
   "external_ids": {
@@ -34,10 +41,16 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

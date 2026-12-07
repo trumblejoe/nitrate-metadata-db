@@ -5,6 +5,13 @@
     "de": "Chris Cluess",
     "en": "Chris Cluess"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Christopher Cluess"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0167312",
     "tmdb": "1248735",
@@ -27,6 +34,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.cs": {
       "source": "wikidata"
     },
@@ -34,6 +44,9 @@
       "source": "wikidata"
     },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -14,6 +14,17 @@
     "sv": "Robert Cohen",
     "zh": "羅伯特·寇恩"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Rob Cohen"
+    },
+    {
+      "lang": "zh",
+      "name": "羅伯特·科恩"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1962-07-26",
   "birth_place": "Calgary",
   "biography": {
@@ -55,6 +66,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -89,6 +103,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

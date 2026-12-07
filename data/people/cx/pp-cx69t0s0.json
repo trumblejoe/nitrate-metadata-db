@@ -24,6 +24,21 @@
     "zh-Hans": "帕姆·布雷迪",
     "zh-Hant": "帕姆·布蘭迪"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Брэди Пэм"
+    },
+    {
+      "lang": "zh",
+      "name": "潘·布蘭迪"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "帕姆·佈雷迪"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1973-05",
   "birth_place": "Quincy",
   "biography": {
@@ -63,6 +78,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -129,6 +147,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

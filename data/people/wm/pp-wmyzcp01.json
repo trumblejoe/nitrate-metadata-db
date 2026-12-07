@@ -13,6 +13,25 @@
     "zh-Hans": "詹姆斯·伯罗斯",
     "zh-Hant": "詹姆斯·伯羅斯"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Джеймс Эдвард Берроуз"
+    },
+    {
+      "lang": "zh",
+      "name": "詹姆斯·巴罗斯"
+    },
+    {
+      "lang": "zh",
+      "name": "占士·伯羅斯"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "詹姆斯·巴羅斯"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1940-12-30",
   "death_date": "2026-06-19",
   "birth_place": "Los Angeles",
@@ -58,6 +77,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -89,6 +111,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

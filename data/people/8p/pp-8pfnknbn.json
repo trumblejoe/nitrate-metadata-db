@@ -15,6 +15,25 @@
     "sv": "Brian Graden",
     "zh": "布萊恩·格拉登"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Грэден Б."
+    },
+    {
+      "lang": "ru",
+      "name": "Грэден, Брайан"
+    },
+    {
+      "lang": "ru",
+      "name": "Грэден"
+    },
+    {
+      "lang": "ru",
+      "name": "Грэден Брайан"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1963-03-23",
   "birth_place": "United States",
   "biography": {
@@ -56,6 +75,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -93,6 +115,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

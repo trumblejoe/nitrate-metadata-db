@@ -15,6 +15,21 @@
     "nl": "Chuck Sheetz",
     "ru": "Чак Шитз"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Charles Edward Sheetz"
+    },
+    {
+      "lang": "ru",
+      "name": "Чарльз Эдвард Шитз"
+    },
+    {
+      "lang": "ru",
+      "name": "Шитз, Чак"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1960-12-31",
   "birth_place": "Philadelphia",
   "biography": {
@@ -56,6 +71,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -93,6 +111,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -3,6 +3,17 @@
   "name": {
     "en": "Amy Toomin Straus"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Amy Toomin"
+    },
+    {
+      "lang": "en",
+      "name": "Amy Straus"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm0867542",
     "tmdb": "1226585",
@@ -25,7 +36,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

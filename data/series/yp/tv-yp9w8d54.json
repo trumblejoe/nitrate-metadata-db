@@ -122,6 +122,7 @@
     "vi": "Sesame Street (tiếng Anh dịch là: \"Phố Vừng\") là một chương trình truyền hình Mỹ dành cho thiếu nhi mở đường cho những chương trình pha trộn cả giáo dục xen lẫn giải trí (edutainment).",
     "zh": "《芝麻街》（英語：Sesame Street）是由美國芝麻街工作室（在2000年6月前被稱為兒童電視工作室）製作的一檔兒童教育電視節目，創始人為瓊·甘茲·庫尼（Joan Ganz Cooney）及勞埃德·莫里塞特（Lloyd Morrisett）。節目形式包括真人表演，喜劇素描，動畫，木偶和寓教於樂，吉姆·亨森創作的木偶表演是《芝麻街》的著名環節。節目中還有一些帶有文化內涵的幽默短片。该系列影片於1969年11月10日首播，播出後受到了觀眾的好評，收視率也因而一路上漲，當然其中也夾雜著一些爭議；自首次播出以來，它便一直在公共广播电视公司（PBS）上播出，並於2016年1月16日首次轉播至付费频道HBO。"
   },
+  "type": "scripted",
   "first_aired": "1969-11-10",
   "countries": [
     "US"
@@ -129,11 +130,16 @@
   "networks": [
     "HBO"
   ],
+  "studios": [
+    "Sesame Workshop",
+    "Children's Television Workshop"
+  ],
   "genres": [
     "comedy",
     "children"
   ],
   "runtime_minutes": 25,
+  "homepage": "https://www.sesamestreet.org/",
   "external_ids": {
     "imdb": "tt0063951",
     "tmdb": "502",
@@ -411,6 +417,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -493,6 +502,9 @@
       "source": "wikipedia:zh"
     },
     "runtime_minutes": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -583,6 +595,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

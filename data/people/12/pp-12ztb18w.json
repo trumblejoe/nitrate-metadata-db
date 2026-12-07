@@ -20,6 +20,17 @@
     "zh-Hans": "爱丽丝·艾姆特",
     "zh-Hant": "愛麗絲·艾姆特"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Alice Edwards"
+    },
+    {
+      "lang": "zh",
+      "name": "愛麗絲·阿姆特"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1966-05-11",
   "birth_place": "Birmingham",
   "biography": {
@@ -59,6 +70,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -113,6 +127,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

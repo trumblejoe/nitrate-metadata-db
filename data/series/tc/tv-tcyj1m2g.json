@@ -140,6 +140,7 @@
     "vi": "The Big Bang Theory là một sitcom Mỹ được sáng lập bởi Chuck Lorre và Bill Prady, cả hai đều có nhiệm vụ là người sản xuất điều hành của chương trình cùng với Steven Molaro. Cả ba cũng đều có nhiệm vụ là những người viết kịch bản chính. Chương trình lên sóng lần đầu tiên trên CBS vào ngày 24 tháng 9 năm 2007. Vào tháng 3 năm 2017, sê-ri này được thông báo sẽ có thêm hai mùa nữa, nâng tổng số mùa lên mười hai, và sẽ tiếp tục tại mùa truyền hình 2018-19. Mùa thứ 11 lên sóng lần đầu ngày 25 tháng 9 năm 2017. Tập cuối của bộ phim lên sóng lần đầu ngày 16 tháng 5 năm 2019 sau 12 mùa phát sóng.",
     "zh": "《生活大爆炸》（英語：The Big Bang Theory，缩写作TBBT），是由查克·洛尔和比尔·普拉迪创作的美国情景喜剧，在2007年9月24日由哥伦比亚广播公司（CBS）推出，于2019年5月16日第12季播放后剧终结束。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2007-09-24",
   "last_aired": "2019-05-16",
@@ -148,6 +149,10 @@
   ],
   "networks": [
     "CBS"
+  ],
+  "studios": [
+    "Warner Bros. Television Studios",
+    "Chuck Lorre Productions"
   ],
   "genres": [
     "comedy"
@@ -23825,12 +23830,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-34mpgz0s",
+      "title": {
+        "en": "Unraveling the Mystery: A Big Bang Farewell"
+      },
+      "overview": {
+        "en": "Johnny Galecki and Kaley Cuoco host a retrospective of the series looking back on the most memorable moments."
+      },
+      "aired": "2019-05-16",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Big Bang Theory episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-34mpgz0s"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -24170,7 +24213,12 @@
             "ep-r8ygp9zs"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-34mpgz0s": {
+          "airs_after_season": 12
+        }
+      }
     }
   },
   "sources": [
@@ -24202,6 +24250,11 @@
     {
       "source": "wikipedia:el",
       "id": "The Big Bang Theory",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of The Big Bang Theory episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -24353,7 +24406,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -24440,6 +24493,9 @@
       "source": "wikipedia:zh"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -24530,6 +24586,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

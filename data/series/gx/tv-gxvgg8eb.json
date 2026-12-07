@@ -164,6 +164,7 @@
     "vi": "The Simpsons (Gia đình Simpson) là một chương trình truyền hình hài kịch tình huống hoạt họa nổi tiếng của Hoa Kỳ, một trong những chương trình được chiếu lâu nhất, bắt đầu từ ngày 17 tháng 12 năm 1989 trên hệ thống truyền hình Fox Network cho đến giờ. Đến nay chương trình đã có 728 tập.",
     "zh": "《辛普森一家》（英語：The Simpsons，香港、新加坡译《阿森一族》，台湾译《辛普森家庭》）是马特·格勒宁为美国福斯广播公司创作的一部成人动画情景喜剧。该剧透过展现霍默、玛琦、巴特、莉萨和玛吉一家五口的日常生活，讽刺性地描绘了美国中产阶级的生活方式。空间设定于虚构小镇春田镇的《辛普森一家》，幽默地嘲讽了美国文化、社会、电视节目和人生百态。"
   },
+  "type": "scripted",
   "first_aired": "1989-12-17",
   "countries": [
     "US"
@@ -171,11 +172,17 @@
   "networks": [
     "Fox Broadcasting Company"
   ],
+  "studios": [
+    "Gracie Films",
+    "20th Television",
+    "20th Television Animation"
+  ],
   "genres": [
     "animation",
     "comedy"
   ],
   "runtime_minutes": 22,
+  "homepage": "https://www.fox.com/the-simpsons/",
   "external_ids": {
     "imdb": "tt0096697",
     "tmdb": "456",
@@ -105098,6 +105105,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -105191,6 +105201,9 @@
     "runtime_minutes": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -105279,6 +105292,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -29,6 +29,21 @@
     "zh-Hans": "佛莱德·威拉特",
     "zh-Hant": "佛萊德·威拉特"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Frederick Charles Willard"
+    },
+    {
+      "lang": "ru",
+      "name": "Уиллард, Фред"
+    },
+    {
+      "lang": "en",
+      "name": "Frederic Charles Willard"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1933-09-18",
   "death_date": "2020-05-15",
   "birth_place": "Cleveland",
@@ -72,6 +87,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -153,6 +171,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

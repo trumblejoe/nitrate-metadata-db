@@ -183,6 +183,7 @@
     "vi": "Teletubbies, tại Việt Nam còn được gọi là Các em bé rối Teletubbies, là một loạt chương trình truyền hình dành cho trẻ em, chủ yếu cho trẻ em mầm non trước tuổi đi học, sản xuất từ năm 1997 đến 2001 của Ragdoll Productions (thực hiện bởi Anne Wood và Andrew Davenport) theo đơn đặt hàng của Đài BBC, được giải thưởng BAFTA năm 1998 và nhiều giải thưởng khác.",
     "zh": "《天線寶寶》（英語：Teletubbies），是英國廣播公司（BBC）和Ragdoll公司製作的幼兒節目，初版發行於1997年到2001年，主要觀眾對象是1到5歲的兒童。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1997-03-31",
   "last_aired": "2022-11-11",
@@ -193,10 +194,15 @@
     "BBC Two",
     "Netflix"
   ],
+  "studios": [
+    "Ragdoll Productions",
+    "WildBrain"
+  ],
   "genres": [
     "children"
   ],
   "runtime_minutes": 25,
+  "homepage": "https://www.teletubbies.com/",
   "external_ids": {
     "imdb": "tt0142055",
     "tmdb": "1682",
@@ -7613,6 +7619,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -7712,6 +7721,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -7797,6 +7809,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

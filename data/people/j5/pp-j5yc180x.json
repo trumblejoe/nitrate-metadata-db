@@ -3,6 +3,17 @@
   "name": {
     "en": "Alicia Sky Varinaitis"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Alicia Sky Kunerth"
+    },
+    {
+      "lang": "en",
+      "name": "Alicia Sky Varinaitis-Kunerth"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1971-06-20",
   "death_date": "2018-08-30",
   "birth_place": "Van Nuys",
@@ -37,7 +48,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

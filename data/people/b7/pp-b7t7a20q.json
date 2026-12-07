@@ -17,6 +17,17 @@
     "ru": "Марк Уилмор",
     "sv": "Marc Wilmore"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Marc Edward Wilmore"
+    },
+    {
+      "lang": "ru",
+      "name": "Уилмор, Марк"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1963-05-04",
   "death_date": "2021-01-30",
   "birth_place": "Fontana",
@@ -62,6 +73,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.cs": {
       "source": "wikidata"
     },
@@ -105,6 +119,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

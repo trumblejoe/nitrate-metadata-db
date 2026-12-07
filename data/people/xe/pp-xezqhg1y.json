@@ -3,6 +3,13 @@
   "name": {
     "en": "Ned Goldreyer"
   },
+  "other_names": [
+    {
+      "lang": "en-US",
+      "name": "Ned Charles Goldreyer"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1972-07-26",
   "birth_place": "Manhattan",
   "biography": {
@@ -44,7 +51,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -11,6 +11,13 @@
     "ru": "Адам Чейз",
     "zh": "亞當·雀斯"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "亞當·蔡斯"
+    }
+  ],
+  "gender": "male",
   "biography": {
     "en": "Adam Chase is an American producer and writer. He is best known for his work on the TV series Friends, for which he was nominated for three Primetime Emmy Awards, two Golden Globe Awards, in addition to winning two People's Choice Awards. Chase began working on the show in the first season and left after the completion of season six (140 episodes). He has written and produced for all four major U.S. TV networks. Chase was a Co-Executive Producer on the television series Mom from Warner Bros. Television."
   },
@@ -44,6 +51,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -69,6 +79,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

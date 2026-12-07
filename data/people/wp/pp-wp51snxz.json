@@ -6,6 +6,13 @@
     "nl": "David Goetsch",
     "ru": "Дэвид Гоетч"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Dave Goetsch"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0324477",
     "tmdb": "1224135",
@@ -28,6 +35,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -38,6 +48,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
