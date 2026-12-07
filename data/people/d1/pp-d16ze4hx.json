@@ -11,6 +11,7 @@
     "ru": "Виктор МакКей",
     "sv": "Victor McCay"
   },
+  "gender": "male",
   "birth_date": "1971-04-22",
   "birth_place": "Alabama",
   "external_ids": {
@@ -22,7 +23,7 @@
     {
       "source": "wikidata",
       "id": "Q23012381",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -39,6 +40,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
