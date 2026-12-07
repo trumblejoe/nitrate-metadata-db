@@ -73,6 +73,7 @@
     "vi": "Secret Invasion (tạm dịch tiếng Việt: Cuộc xâm lăng bí ẩn) là một bộ phim truyền hình ngắn tập của Mỹ do Kyle Bradstreet tạo ra cho dịch vụ phát trực tuyến Disney+, dựa trên cốt truyện cùng tên của Marvel Comics. Đó là loạt phim truyền hình thứ chín trong Vũ trụ Điện ảnh Marvel (MCU) do Marvel Studios sản xuất, chia sẻ tính liên tục với loạt phim điện ảnh của nhượng quyền thương mại. Phim theo sau Nick Fury và Talos khi họ phát hiện ra một âm mưu của một nhóm sinh vật biến hình Skrull để xâm chiếm Trái đất. Bradstreet đóng vai trò là biên kịch chính với Ali Selim làm đạo diễn.",
     "zh": "《秘密入侵》（英語：Secret Invasion）是一部美國超级英雄类型的迷你網路影集，改編自漫威漫畫的同名故事線，由凱爾·布萊斯特里特擔任首席編劇、阿里·薩利姆執導。由漫威影業製作，屬於漫威電影宇宙的系列作品之一，與漫威電影宇宙系列電影處於同一架空世界和共同世界，其同時為一部跨界作品。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2023-06-21",
   "last_aired": "2023-07-26",
@@ -82,6 +83,9 @@
   "networks": [
     "Disney+"
   ],
+  "studios": [
+    "Marvel Studios"
+  ],
   "genres": [
     "science_fiction",
     "drama",
@@ -89,6 +93,7 @@
     "adventure"
   ],
   "runtime_minutes": 45,
+  "homepage": "https://www.marvel.com/tv-shows/secret-invasion/1",
   "external_ids": {
     "imdb": "tt13157618",
     "tmdb": "114472",
@@ -564,7 +569,7 @@
     {
       "source": "wikidata",
       "id": "Q108441863",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -723,6 +728,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -813,6 +821,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -889,6 +900,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

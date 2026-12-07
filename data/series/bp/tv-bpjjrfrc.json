@@ -139,6 +139,7 @@
     "uk": "«Воно» (англ. It) — американо-канадський серіал жахів з двох епізодів, екранізація однойменного роману Стівена Кінга. Вийшов на телеекрани 18 листопада 1990 року. Українською серіал дубльовано телеканалом ICTV.",
     "zh": "《靈異魔咒》（英語：It）是一部1990年美國與加拿大的超自然恐怖迷你劇集，由湯米·李·華勒斯執導，勞倫斯·D·寇恩編劇，改編自史蒂芬·金的同名小說《牠》。一共分成兩集，得過艾美獎最佳配樂獎。和史蒂芬·金的另一部作品《劫夢驚魂》有異曲同工之妙。"
   },
+  "type": "miniseries",
   "status": "ended",
   "first_aired": "1990-11-18",
   "last_aired": "1990-11-20",
@@ -148,6 +149,9 @@
   ],
   "networks": [
     "American Broadcasting Company"
+  ],
+  "studios": [
+    "Lorimar Television"
   ],
   "genres": [
     "horror",
@@ -277,7 +281,7 @@
     {
       "source": "wikidata",
       "id": "Q1131225",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:cs",
@@ -478,6 +482,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -539,6 +546,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

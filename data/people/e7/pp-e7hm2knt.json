@@ -12,6 +12,7 @@
     "ru": "Стив Макадж",
     "sv": "Steve Makaj"
   },
+  "gender": "male",
   "birth_place": "Burlington",
   "external_ids": {
     "imdb": "nm0538363",
@@ -22,7 +23,7 @@
     {
       "source": "wikidata",
       "id": "Q3973364",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -36,6 +37,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

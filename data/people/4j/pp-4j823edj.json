@@ -9,6 +9,7 @@
     "pt": "Adam Faraizl",
     "ru": "Адам Фарайзл"
   },
+  "gender": "male",
   "birth_date": "1977-11-03",
   "external_ids": {
     "imdb": "nm0267054",
@@ -19,7 +20,7 @@
     {
       "source": "wikidata",
       "id": "Q16659530",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -33,6 +34,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

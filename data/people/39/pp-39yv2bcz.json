@@ -22,6 +22,17 @@
     "sv": "Joe Russo",
     "uk": "Джо Руссо"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Joseph Russo"
+    },
+    {
+      "lang": "uk",
+      "name": "Джозеф Руссо"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1971-07-08",
   "birth_place": "Cleveland",
   "biography": {
@@ -36,7 +47,7 @@
     {
       "source": "wikidata",
       "id": "Q20675767",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +72,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -121,6 +135,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
