@@ -31,6 +31,37 @@
     "zh-Hans": "约翰·赵",
     "zh-Hant": "約翰·趙"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John Yohan Cho"
+    },
+    {
+      "lang": "sv",
+      "name": "Cho"
+    },
+    {
+      "lang": "ru",
+      "name": "Чо, Джон"
+    },
+    {
+      "lang": "ko",
+      "name": "조요한/존 요한 조/존 조"
+    },
+    {
+      "lang": "zh",
+      "name": "赵约翰"
+    },
+    {
+      "lang": "zh",
+      "name": "約翰·周"
+    },
+    {
+      "lang": "ko",
+      "name": "조요한"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1972-06-16",
   "birth_place": "Seoul",
   "biography": {
@@ -45,7 +76,7 @@
     {
       "source": "wikidata",
       "id": "Q312705",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -70,6 +101,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -157,6 +191,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

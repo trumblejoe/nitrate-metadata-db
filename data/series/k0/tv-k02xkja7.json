@@ -48,6 +48,7 @@
     "uk": "«Виховані вовками» (англ. Raised by Wolves) — американський науково-фантастичний драматичний телевізійний серіал, створений Аароном Ґузіковським. Прем'єра відбулася на HBO Max 3 вересня 2020 року. Покази тривали 2 сезони, після чого серіал закрили без логічного фіналу.",
     "zh": "《異星災變》（英語：Raised by Wolves），劇名直譯為“由狼扶養”，以羅馬建國的一對雙生子神話為名。是一部美國劇情科幻類型的電視劇，由亞倫·葛茲考斯基開創，劇集於2020年9月3日在HBO Max首播。2020年9月，HBO Max續訂第二季。2022年6月，阿布巴卡爾·薩利姆確定本劇在第二季後已被取消。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2020-09-03",
   "last_aired": "2022-03-17",
@@ -57,11 +58,15 @@
   "networks": [
     "HBO Max"
   ],
+  "studios": [
+    "Scott Free Productions"
+  ],
   "genres": [
     "science_fiction",
     "drama",
     "thriller"
   ],
+  "homepage": "https://www.hbomax.com/raised-by-wolves",
   "external_ids": {
     "imdb": "tt9170108",
     "tmdb": "85723",
@@ -698,7 +703,7 @@
     {
       "source": "wikidata",
       "id": "Q60747802",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -829,6 +834,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -904,6 +912,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -971,6 +982,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

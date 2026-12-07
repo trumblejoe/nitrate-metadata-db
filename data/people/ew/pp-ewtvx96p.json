@@ -11,6 +11,29 @@
     "zh-Hans": "大卫·伯克",
     "zh-Hant": "大衛·伯克"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "David P. Burke"
+    },
+    {
+      "lang": "en",
+      "name": "David Patrick George Burke"
+    },
+    {
+      "lang": "ru",
+      "name": "Бёрк, Дэвид"
+    },
+    {
+      "lang": "ja",
+      "name": "デビット・バーク"
+    },
+    {
+      "lang": "zh",
+      "name": "大卫·布克"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1934-05-25",
   "death_date": "2026-05-10",
   "birth_place": "Liverpool",
@@ -26,7 +49,7 @@
     {
       "source": "wikidata",
       "id": "Q902584",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -56,6 +79,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -81,6 +107,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -6,6 +6,7 @@
     "ru": "Дженна Аптон",
     "uk": "Дженна Аптон"
   },
+  "gender": "female",
   "external_ids": {
     "imdb": "nm7450564",
     "tmdb": "1975125",
@@ -15,7 +16,7 @@
     {
       "source": "wikidata",
       "id": "Q99027042",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -26,6 +27,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

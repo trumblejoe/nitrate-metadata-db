@@ -7,6 +7,7 @@
     "ru": "Винта МакГрат",
     "uk": "Вінта Макґрат"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm5627954",
     "tmdb": "1292552",
@@ -16,7 +17,7 @@
     {
       "source": "wikidata",
       "id": "Q99023290",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -27,6 +28,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

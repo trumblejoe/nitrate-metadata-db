@@ -12,6 +12,13 @@
     "ru": "Парас Патэл",
     "tr": "Paras Patel"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Парас Патал"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1986-07-08",
   "birth_place": "Florida",
   "external_ids": {
@@ -23,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q123682937",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -40,6 +47,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -70,6 +80,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

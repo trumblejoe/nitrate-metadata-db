@@ -32,6 +32,21 @@
     "zh-Hans": "雷德利·斯科特",
     "zh-Hant": "雷德利·斯科特"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Скотт, Ридли"
+    },
+    {
+      "lang": "ru",
+      "name": "Скотт Ридли"
+    },
+    {
+      "lang": "ar",
+      "name": "السير ريدلي سكوت"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1937-11-30",
   "birth_place": "South Shields",
   "biography": {
@@ -46,7 +61,7 @@
     {
       "source": "wikidata",
       "id": "Q56005",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -71,6 +86,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -161,6 +179,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
