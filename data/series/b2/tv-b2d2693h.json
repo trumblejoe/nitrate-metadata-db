@@ -9368,30 +9368,6 @@
       }
     },
     {
-      "id": "ep-p057dybt",
-      "title": {
-        "en": "Year of Hell"
-      },
-      "overview": {
-        "en": "Part 1: Voyager creates a new astrometrics lab, which maps a new course that brings them into contact with a Krenim temporal ship that can erase things from history.Part 2: A badly damaged Voyager hides in a nebula as a skeleton crew attempts repairs; meanwhile the Krenim commander proposes a compromise to Chakotay and Tom Paris."
-      },
-      "sources": [
-        {
-          "source": "wikipedia:en",
-          "id": "List of Star Trek: Voyager episodes",
-          "retrieved": "2026-12-06"
-        }
-      ],
-      "provenance": {
-        "overview.en": {
-          "source": "wikipedia:en"
-        },
-        "title.en": {
-          "source": "wikipedia:en"
-        }
-      }
-    },
-    {
       "id": "ep-sqrj1bf4",
       "title": {
         "en": "Year of Hell"
@@ -9399,14 +9375,18 @@
       "overview": {
         "en": "Part 1: Voyager creates a new astrometrics lab, which maps a new course that brings them into contact with a Krenim temporal ship that can erase things from history.Part 2: A badly damaged Voyager hides in a nebula as a skeleton crew attempts repairs; meanwhile the Krenim commander proposes a compromise to Chakotay and Tom Paris."
       },
+      "aired": "1997-11-12",
       "sources": [
         {
           "source": "wikipedia:en",
           "id": "List of Star Trek: Voyager episodes",
-          "retrieved": "2026-12-06"
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "overview.en": {
           "source": "wikipedia:en"
         },
@@ -20425,6 +20405,127 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-6s95m7ac",
+      "title": {
+        "de": "Ein Jahr Hölle",
+        "en": "Year of Hell",
+        "fi": "Helvetillinen vuosi",
+        "it": "Un anno d'inferno"
+      },
+      "overview": {
+        "en": "Part 1: Voyager creates a new astrometrics lab, which maps a new course that brings them into contact with a Krenim temporal ship that can erase things from history.Part 2: A badly damaged Voyager hides in a nebula as a skeleton crew attempts repairs; meanwhile the Krenim commander proposes a compromise to Chakotay and Tom Paris."
+      },
+      "aired": "1997-11-05",
+      "external_ids": {
+        "wikidata": "Q8050895"
+      },
+      "credits": [
+        {
+          "person": "pp-yg0cfq74",
+          "role": "guest_star",
+          "character": "Kathryn Janeway"
+        },
+        {
+          "person": "pp-qan9wd4b",
+          "role": "guest_star",
+          "character": "Chakotay"
+        },
+        {
+          "person": "pp-tq4mqwd8",
+          "role": "guest_star",
+          "character": "B'Elanna Torres"
+        },
+        {
+          "person": "pp-rc476ywz",
+          "role": "guest_star",
+          "character": "Tom Paris"
+        },
+        {
+          "person": "pp-jkr0yr9v",
+          "role": "guest_star",
+          "character": "Tuvok"
+        },
+        {
+          "person": "pp-yd8p6eat",
+          "role": "guest_star",
+          "character": "Harry Kim"
+        },
+        {
+          "person": "pp-w0da7ztm",
+          "role": "guest_star",
+          "character": "Neelix"
+        },
+        {
+          "person": "pp-wdcf8njh",
+          "role": "guest_star",
+          "character": "Doctor"
+        },
+        {
+          "person": "pp-jnrtx39w",
+          "role": "guest_star",
+          "character": "Seven of Nine"
+        },
+        {
+          "person": "pp-f4wkjr11",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-5rg4v8jn",
+          "role": "director"
+        },
+        {
+          "person": "pp-h1ew9czz",
+          "role": "director"
+        },
+        {
+          "person": "pp-enbatjah",
+          "role": "writer"
+        },
+        {
+          "person": "pp-0j88n27t",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q8050895",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Star Trek: Voyager episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.fi": {
+          "source": "wikidata"
+        },
+        "title.it": {
+          "source": "wikidata"
+        }
+      }
     }
   ],
   "orderings": {
@@ -20524,7 +20625,7 @@
             "ep-zscn1j3z",
             "ep-4zzpks4s",
             "ep-s9md0s41",
-            "ep-p057dybt",
+            "ep-6s95m7ac",
             "ep-sqrj1bf4",
             "ep-g3m92p7v",
             "ep-3h9pf5z5",
@@ -20670,12 +20771,12 @@
     {
       "source": "wikipedia:en",
       "id": "List of Star Trek: Voyager episodes",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
       "id": "Star Trek: Voyager",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",

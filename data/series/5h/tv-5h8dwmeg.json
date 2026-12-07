@@ -11894,12 +11894,149 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-gzzfppfn",
+      "title": {
+        "en": "100 Episode Celebration"
+      },
+      "overview": {
+        "en": "The Blacklist cast holds its first celebration as they achieve a long-shot goal."
+      },
+      "aired": "2018-01-18",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Blacklist episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-33whds29",
+      "title": {
+        "en": "150 Episode Celebration"
+      },
+      "overview": {
+        "en": "As a milestone episode approaches, cast and crew of The Blacklist gather once again for a celebration."
+      },
+      "aired": "2020-05-07",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Blacklist episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-s6x8068b",
+      "title": {
+        "en": "Behind The Blacklist"
+      },
+      "overview": {
+        "en": "The present cast members take the viewers behind the scenes of the show, discussing the whole show for the past nine years with production designer Nicolas Lundy, makeupers Anthony Pepe and Angie Johnson, John Eisendrath, the scriptwriters (Daniel Cerone, Noah Schester, Taylor Martin and Alah Samba), costume designer, stunt coordinator Cort Hessler, and prop master Pier Baccaro, who have been working on the show from the early seasons. The cast members answer fan questions about the show and share a preview of an upcoming season."
+      },
+      "aired": "2021-11-04",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Blacklist episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-nstr5xz9",
+      "title": {
+        "en": "200 Episode Celebration"
+      },
+      "overview": {
+        "en": "With the 200th episode filmed, another celebration is held. Besides showing the original cast, it introduced Anya Banerjee, ahead of season 10 premiere. Former cast member Amir Arison was also present, where he also hinted on a potential appearance in an upcoming season."
+      },
+      "aired": "2022-10-07",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Blacklist episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-gzzfppfn",
+            "ep-33whds29",
+            "ep-s6x8068b",
+            "ep-nstr5xz9"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -12168,7 +12305,24 @@
             "ep-hb8vj71m"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-33whds29": {
+          "airs_before_season": 7,
+          "airs_before_episode": 18
+        },
+        "ep-gzzfppfn": {
+          "airs_before_season": 5,
+          "airs_before_episode": 12
+        },
+        "ep-nstr5xz9": {
+          "airs_after_season": 9
+        },
+        "ep-s6x8068b": {
+          "airs_before_season": 9,
+          "airs_before_episode": 4
+        }
+      }
     }
   },
   "sources": [
@@ -12204,8 +12358,13 @@
     },
     {
       "source": "wikipedia:en",
+      "id": "List of The Blacklist episodes",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
       "id": "The Blacklist",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -12344,7 +12503,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
