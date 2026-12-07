@@ -58,6 +58,7 @@
     "uk": "«Чорні вітри́ла» (англ. Black Sails) — американський драматичний серіал створений для телеканалу Starz продюсерами та сценаристами Робертом Лівайном та Джонатаном Стейнбергом. Серіал є своєрідним приквелом роману Роберта Луїса Стівенсона «Острів скарбів», сюжет розгортається за двадцять років до подій оригінального роману довкола пригод капітана Флінта та його команди. Дія відбувається на початку XVIII століття в архіпелазі Карибського моря. Головні ролі в серіалі виконали Тобі Стівенс, Люк Арнольд, Зак Макґован, Ганна Нью та Джессіка Паркер Кеннеді.",
     "zh": "《黑帆》（英語：Black Sails）是一部美國歷史冒險电视剧，以海盗為题材，並且是羅伯特·路易斯·史蒂文森所寫的小說《金銀島》的前傳。本劇由Jonathan E. Steinberg和Robert Levine創作，在Starz电视台播出。。Steinberg擔任執行製作人，還有米高·比爾、布拉德利·富勒和安德魯·佛姆共同监制。本劇在2014年1月25日首播，總共播放了4季，至2017年4月2日完結。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2014-01-25",
   "last_aired": "2017-04-02",
@@ -67,10 +68,14 @@
   "networks": [
     "Starz"
   ],
+  "studios": [
+    "Platinum Dunes"
+  ],
   "genres": [
     "drama",
     "adventure"
   ],
+  "homepage": "https://www.starz.com/series/blacksails/episodes",
   "external_ids": {
     "imdb": "tt2375692",
     "tmdb": "47665",
@@ -2269,7 +2274,7 @@
     {
       "source": "wikidata",
       "id": "Q13475479",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -2408,6 +2413,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2486,6 +2494,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2550,6 +2561,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

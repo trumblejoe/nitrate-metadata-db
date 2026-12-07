@@ -5,6 +5,7 @@
     "en": "Jane Edwina Seymour",
     "it": "Jane Edwina Seymour"
   },
+  "gender": "female",
   "birth_place": "Sydney",
   "external_ids": {
     "imdb": "nm3825856",
@@ -15,7 +16,7 @@
     {
       "source": "wikidata",
       "id": "Q122730551",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -29,6 +30,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {

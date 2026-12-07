@@ -4,6 +4,16 @@
     "cs": "Dinero",
     "en": "Dinero"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Dinero the Dog"
+    },
+    {
+      "lang": "cs",
+      "name": "pes Dinero"
+    }
+  ],
   "external_ids": {
     "imdb": "nm11273579",
     "wikidata": "Q83557770"
@@ -12,7 +22,7 @@
     {
       "source": "wikidata",
       "id": "Q83557770",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -26,6 +36,9 @@
       "source": "wikidata"
     },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -7,6 +7,7 @@
     "nl": "Winston Chong",
     "ru": "Уинстон Чонг"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm1520851",
     "wikidata": "Q32908722"
@@ -15,7 +16,7 @@
     {
       "source": "wikidata",
       "id": "Q32908722",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -23,6 +24,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

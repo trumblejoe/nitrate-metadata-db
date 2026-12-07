@@ -117,6 +117,7 @@
     "uk": "«Воно: Ласкаво просимо до Деррі» (англ. It: Welcome to Derry) — американський надприродний телесеріал жахів, заснований на романі Стівена Кінга 1986 року «Воно». Серіал слугує приквелом до фільмів «Воно» (2017) та «Воно 2» (2019), був розроблений Андресом Мускетті, Барбарою Мускетті та Джейсоном Фуксом, які брали участь у зйомках фільмів «Воно». У серіалі знімаються Тейлор Пейдж, Джован Адепо, Кріс Чок, Джеймс Ремар, Стівен Райдер, Клара Стек, Аманда Крістін та Міккал Карім-Фідлер, а Білл Скашгорд (який також є виконавчим продюсером) повторив свою роль Пеннівайза з фільмів.",
     "zh": "《牠：歡迎來到德利鎮》（英語：It: Welcome to Derry）是一部2025年播映的美國超自然恐怖電視劇，改編自史蒂芬·金1986年的小說《牠》，並作為2017年電影《牠》與2019年續集《牠：第二章》的前傳。本劇由安迪·馬希提、芭芭拉·馬希提與傑森·福克斯共同開發，三人皆曾參與《牠》系列電影的製作。主要演員包括賈方·艾德波、克里斯·喬克、泰勒·佩姬、詹姆士·雷瑪與史蒂芬·瑞德，此外，比爾·史柯斯嘉將回歸飾演電影中的牠／跳舞小丑潘尼懷斯一角。"
   },
+  "type": "scripted",
   "first_aired": "2025-10-26",
   "countries": [
     "US"
@@ -125,9 +126,15 @@
     "HBO Max",
     "HBO"
   ],
+  "studios": [
+    "Vertigo Entertainment",
+    "Warner Bros. Television Studios",
+    "Rideback"
+  ],
   "genres": [
     "horror"
   ],
+  "homepage": "https://www.hbo.com/content/it-welcome-to-derry",
   "external_ids": {
     "imdb": "tt19244304",
     "tmdb": "200875",
@@ -750,12 +757,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-vcbgppka",
+      "title": {
+        "en": "A Story of Derry"
+      },
+      "overview": {
+        "en": "In a Native American tribe, Necani goes hunting to the western forest, where Tha Galloo lives and despite Sesqui's concern, with Kino and Maneese. Tha Galloo appears disguised as English settlers, but Mitig, a Native American, drives it away with a dagger and tells them how the cosmic turtle Maturin defeated the entity. When Maneese leaves the camp, he discovers that Mitig killed his tribe and that this is what has been feeding them. He informs Necani and Kino, and the trio overpowers Mitig and escape with the dagger. Mitig reveals them that he also sacrificed them to Tha Galloo, which then kills him. Sesqui leads a search party into the forest but is mortally wounded by the entity. At a subsuquent council, Kino uses Mitig's substance to astrally communicate with Maturin, who reveals the location of the entity's crash site when he banished it to Earth. The tribe gathers thirteen fragments of the stone from its prison, cages Tha Galloo around the western forest and vows to guard the cage forever."
+      },
+      "aired": "2026-10-31",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of It – Welcome to Derry episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-vcbgppka"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -769,14 +814,19 @@
             "ep-b3natzby"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-vcbgppka": {
+          "airs_after_season": 1
+        }
+      }
     }
   },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q112845107",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -801,7 +851,12 @@
     {
       "source": "wikipedia:en",
       "id": "It – Welcome to Derry",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of It – Welcome to Derry episodes",
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -905,11 +960,14 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -970,6 +1028,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "studios": {
+      "source": "wikidata"
     },
     "title.ar": {
       "source": "wikidata"
@@ -1038,6 +1099,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -119,6 +119,7 @@
     "tr": "DuckTales, Matt Youngberg ve Francisco Angones tarafından geliştirilen ve Disney Television Animation tarafından üretilen bir Amerikan animasyon televizyon dizisidir. Seri, Varyemez Amca ve ailesinin dünya çapında ve aynı zamanda kurgusal Duckburg şehrinde çeşitli maceralara atılırken hayatlarına odaklanan aynı adlı orijinal 1987 serisinin yeniden başlatılmasıdır. Yeniden başlatmanın kendisi, Donald Duck'ın daha fazla katılımı da dahil olmak üzere daha yeni unsurlara ve daha derin karakter hikâyelerine odaklanıyor.",
     "uk": "«Качині історії» (англ. DuckTales) — перезапуск оригінального мультсеріалу «Качині історії» 1987 року. Прем'єра відбулася 12 серпня 2017 року, через 30 років з дати виходу першого епізоду оригіналу. В березні 2017 року, ще до початку трансляції, мультсеріал було подовжено другим та третім сезонами."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2017-08-12",
   "last_aired": "2021-03-15",
@@ -129,11 +130,15 @@
     "Disney XD",
     "Disney Channel"
   ],
+  "studios": [
+    "Disney Television Animation"
+  ],
   "genres": [
     "adventure",
     "comedy"
   ],
   "runtime_minutes": 22,
+  "homepage": "https://disneynow.go.com/shows/ducktales-disney-channel",
   "external_ids": {
     "imdb": "tt5531466",
     "tmdb": "72350",
@@ -159,7 +164,7 @@
     {
       "source": "wikidata",
       "id": "Q28739895",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -298,6 +303,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -374,6 +382,9 @@
       "source": "wikidata"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -455,6 +466,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
