@@ -102,6 +102,7 @@
     "sv": "Mitt så kallade liv (originaltitel: My So-Called Life) är en amerikansk ungdoms-TV-serie som ursprungligen sändes på ABC från den 25 augusti 1994 till och med den 26 januari 1995. Serien skapades av Winnie Holzman.",
     "uk": "«Моє так зване життя» (англ. My So-Called Life) — американський мелодраматичний телесеріал. Дата виходу: 25 серпня 1994 (США). За період з 25 серпня 1994 по 26 січня 1995 року було зреалізовано 1 сезон, що складався з 19 серій тривалістю 47 хвилини."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1994-08-25",
   "last_aired": "1995-01-26",
@@ -115,6 +116,7 @@
     "drama"
   ],
   "runtime_minutes": 45,
+  "homepage": "https://abc.com/shows/my-so-called-life",
   "external_ids": {
     "imdb": "tt0108872",
     "tmdb": "1101",
@@ -873,6 +875,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1006,6 +1011,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

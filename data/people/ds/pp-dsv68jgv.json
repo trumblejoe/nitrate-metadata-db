@@ -16,6 +16,21 @@
     "ru": "Баррингтон Фелунг",
     "uk": "Баррінґтон Фелунґ"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Barrington Somers Pheloung"
+    },
+    {
+      "lang": "de",
+      "name": "Pheloung"
+    },
+    {
+      "lang": "ja",
+      "name": "バーリントン・フェラング"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1954-05-10",
   "death_date": "2019-07-31",
   "birth_place": "Manly",
@@ -61,6 +76,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.cs": {
       "source": "wikidata"
     },
@@ -101,6 +119,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

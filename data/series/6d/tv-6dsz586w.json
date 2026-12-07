@@ -62,6 +62,7 @@
     "uk": "Гаргульї (англ. Gargoyles) — американський мультсеріал студії Walt Disney, який був створений в 1994—1997 (1997 року був створений мультсеріал «Гаргульї: Хроніки Голіафа» вже без участі творця цього мультсеріалу — Грега Вайзмена).",
     "zh": "《夜行神龍》（英語：Gargoyles）是美國迪士尼公司推出的動畫影集，從1994年到1997年播出，共78集，每集30分鐘（含廣告的時間）。後來在小神龍俱樂部和台灣迪士尼頻道也有播出。開播十年來在世界範圍內有相當多的支持者，很多人都視之為影響一生的優秀動畫。在十周年開播之時出品了夜行神龍十年紀念DVD，包含了第一季的所有內容和觀眾八周年聚會時的錄影。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1994-10-24",
   "last_aired": "1997-02-15",
@@ -71,11 +72,15 @@
   "networks": [
     "American Broadcasting Company"
   ],
+  "studios": [
+    "The Walt Disney Company"
+  ],
   "genres": [
     "science_fiction",
     "fantasy"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://movies.disney.com/gargoyles",
   "external_ids": {
     "imdb": "tt0108783",
     "tmdb": "1719",
@@ -4003,6 +4008,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -4081,6 +4089,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -4136,6 +4147,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

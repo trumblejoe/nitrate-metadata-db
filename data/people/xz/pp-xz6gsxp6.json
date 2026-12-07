@@ -11,6 +11,13 @@
     "ru": "Дэнни Гриффин",
     "sv": "Danny Griffin"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Daniel Patrick Griffin"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1997-07-02",
   "birth_place": "Royal Borough of Kensington and Chelsea",
   "biography": {
@@ -52,6 +59,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -77,6 +87,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
