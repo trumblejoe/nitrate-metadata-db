@@ -5,6 +5,13 @@
     "es": "Michelle Bryan",
     "fr": "Michelle Bryan"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Michelle Lynn Italiano"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1971-03-13",
   "birth_place": "Camarillo",
   "external_ids": {
@@ -31,6 +38,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -38,6 +48,9 @@
       "source": "wikidata"
     },
     "name.fr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

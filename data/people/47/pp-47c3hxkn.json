@@ -10,6 +10,17 @@
     "nl": "Tuck Tucker",
     "ru": "Так Такер"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "William Tucker"
+    },
+    {
+      "lang": "ru",
+      "name": "Такер, Так"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1961-08-20",
   "death_date": "2020-12-22",
   "birth_place": "Lynchburg",
@@ -55,6 +66,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -77,6 +91,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

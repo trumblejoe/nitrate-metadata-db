@@ -9,6 +9,13 @@
     "ru": "Кэт Моррис",
     "sv": "Kat Morris"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Моррис, Кэт"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "wikidata": "Q38001134"
   },
@@ -21,6 +28,9 @@
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {
@@ -42,6 +52,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

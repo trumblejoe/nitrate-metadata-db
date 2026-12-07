@@ -9,6 +9,13 @@
     "nl": "J.D. Lobue",
     "ru": "Дж. Д. Лобю"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John David Lobue"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1942-08-23",
   "birth_place": "Hammond",
   "biography": {
@@ -50,6 +57,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -69,6 +79,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

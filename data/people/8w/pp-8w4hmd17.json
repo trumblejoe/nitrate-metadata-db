@@ -15,6 +15,25 @@
     "ru": "Джон Макинтайр",
     "sv": "John McIntyre"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John Mc Intyre"
+    },
+    {
+      "lang": "en",
+      "name": "John D. McIntyre"
+    },
+    {
+      "lang": "de",
+      "name": "Jonathan McIntyre"
+    },
+    {
+      "lang": "en-US",
+      "name": "John Derwood McIntyre"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1966-09",
   "birth_place": "Jersey City",
   "biography": {
@@ -56,6 +75,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -93,6 +115,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

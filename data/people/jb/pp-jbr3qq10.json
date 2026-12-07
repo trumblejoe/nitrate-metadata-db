@@ -25,6 +25,13 @@
     "vi": "James Widdoes",
     "zh": "詹姆士·威道斯"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jamie Widdoes"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1953-11-15",
   "birth_place": "Pittsburgh",
   "biography": {
@@ -64,6 +71,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -133,6 +143,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

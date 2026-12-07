@@ -9,6 +9,13 @@
     "ru": "Мэтт Бёрнетт",
     "sv": "Matt Burnett"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Бёрнетт, Мэтт"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "wikidata": "Q38001164"
   },
@@ -21,6 +28,9 @@
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {
@@ -42,6 +52,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

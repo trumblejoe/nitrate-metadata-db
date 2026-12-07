@@ -118,6 +118,7 @@
     "vi": "Đồn Brooklyn số 99 (tựa gốc tiếng Anh: Brooklyn Nine-Nine) là một loạt phim truyền hình hài kịch tình huống về cảnh sát Mỹ được công chiếu trên Fox và sau đó là NBC. Chương trình được phát sóng từ ngày 17 tháng 9 năm 2013 đến ngày 16 tháng 9 năm 2021, với tổng cộng 8 mùa và 153 tập. Được tạo bởi Dan Goor và Michael Schur, bộ phim xoay quanh Jake Peralta (Andy Samberg), một thám tử NYPD ở phân khu 99 của Brooklyn, người hay mâu thuẫn với sĩ quan chỉ huy mới của mình, Đại úy Raymond Holt (Andre Braugher). Dàn diễn viên phụ có Stephanie Beatriz trong vai Rosa Diaz, Terry Crews trong vai Terry Jeffords, Melissa Fumero trong vai Amy Santiago, Joe Lo Truglio trong vai Charles Boyle, Chelsea Peretti trong vai Gina Linetti, Dirk Blocker trong vai Michael Hitchcock và Joel McKinnon Miller trong vai Norm Scully.",
     "zh": "《荒唐分局》（英語：Brooklyn Nine-Nine）是一部由丹·戈爾與邁克爾·舒爾共同製作的美國情景喜剧。劇集背景設定在紐約市警察局旗下，位于布鲁克林區的99分局（虛構），講述發生在分局的各位警探和新上任的總警司之間的趣事。本劇由環球電視公司製作，播映權售予FOX。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2013-09-17",
   "last_aired": "2021-09-16",
@@ -127,10 +128,16 @@
   "networks": [
     "NBC"
   ],
+  "studios": [
+    "Fremulon",
+    "3 Arts Entertainment",
+    "Universal Television"
+  ],
   "genres": [
     "comedy",
     "crime"
   ],
+  "homepage": "https://www.nbc.com/brooklyn-nine-nine",
   "external_ids": {
     "imdb": "tt2467372",
     "tmdb": "48891",
@@ -11674,12 +11681,98 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-g08d4n6h",
+      "title": {
+        "en": "Preparing for the Stakeout"
+      },
+      "aired": "2015-08-15",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Brooklyn Nine-Nine episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-4mtx9y9d",
+      "title": {
+        "en": "How to Stay Awake During a Stakeout"
+      },
+      "aired": "2015-09-06",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Brooklyn Nine-Nine episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-2z7px2vd",
+      "title": {
+        "en": "Processing the Perp"
+      },
+      "aired": "2015-09-14",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Brooklyn Nine-Nine episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-g08d4n6h",
+            "ep-4mtx9y9d",
+            "ep-2z7px2vd"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -11873,7 +11966,18 @@
             "ep-2st0hn0p"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-2z7px2vd": {
+          "airs_after_season": 2
+        },
+        "ep-4mtx9y9d": {
+          "airs_after_season": 2
+        },
+        "ep-g08d4n6h": {
+          "airs_after_season": 2
+        }
+      }
     }
   },
   "sources": [
@@ -12039,6 +12143,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -12126,6 +12233,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -12205,6 +12315,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

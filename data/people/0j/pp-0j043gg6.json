@@ -15,6 +15,21 @@
     "uk": "Кен Брюс",
     "zh": "肯·布鲁斯"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Kenneth Robertson Bruce"
+    },
+    {
+      "lang": "ko",
+      "name": "케네스 로버트슨 브루스"
+    },
+    {
+      "lang": "zh",
+      "name": "肯·布魯斯"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1951-02-02",
   "birth_place": "Glasgow",
   "biography": {
@@ -56,6 +71,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -93,6 +111,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

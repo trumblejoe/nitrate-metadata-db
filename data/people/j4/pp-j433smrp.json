@@ -12,6 +12,13 @@
     "ru": "Бен Левин",
     "sv": "Ben Levin"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Benjamin Ruvin Levin"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1952",
   "birth_place": "Winnipeg",
   "biography": {
@@ -45,6 +52,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.cs": {
       "source": "wikidata"
     },
@@ -73,6 +83,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

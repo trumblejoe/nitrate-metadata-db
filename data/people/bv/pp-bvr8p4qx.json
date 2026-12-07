@@ -5,6 +5,13 @@
     "es": "Kim O. Nguyen",
     "ru": "Ким О. Нгуен"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Kim Nguyen"
+    }
+  ],
+  "gender": "female",
   "birth_place": "Vietnam",
   "external_ids": {
     "imdb": "nm11200127",
@@ -31,6 +38,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -38,6 +48,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
