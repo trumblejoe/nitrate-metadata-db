@@ -16,6 +16,13 @@
     "ru": "Ник Прайс",
     "sv": "Nick Price"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Nicolas Thomas Price"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1993-04-05",
   "birth_place": "Dallas",
   "external_ids": {
@@ -27,7 +34,7 @@
     {
       "source": "wikidata",
       "id": "Q1503206",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -44,6 +51,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -86,6 +96,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

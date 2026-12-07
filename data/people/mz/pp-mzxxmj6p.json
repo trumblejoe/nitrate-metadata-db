@@ -22,6 +22,13 @@
     "sv": "Larry Joshua",
     "tr": "Larry Joshua"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Джошуа, Ларри"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1952-02-12",
   "birth_place": "New York City",
   "external_ids": {
@@ -33,7 +40,7 @@
     {
       "source": "wikidata",
       "id": "Q2799212",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -50,6 +57,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -110,6 +120,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

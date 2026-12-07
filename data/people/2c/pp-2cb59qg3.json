@@ -5,6 +5,7 @@
     "es": "John Peters",
     "ja": "ジョン・ピーターズ"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0676512",
     "tmdb": "38336",
@@ -14,7 +15,7 @@
     {
       "source": "wikidata",
       "id": "Q118126234",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -25,6 +26,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

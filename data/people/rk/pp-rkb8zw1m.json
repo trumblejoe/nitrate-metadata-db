@@ -23,6 +23,17 @@
     "zh-Hans": "恰克·辛廷格",
     "zh-Hant": "恰克·辛廷格"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Charles William Hittinger"
+    },
+    {
+      "lang": "de",
+      "name": "Charles Hittinger"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1983-02-12",
   "birth_place": "Pittsburgh",
   "biography": {
@@ -37,7 +48,7 @@
     {
       "source": "wikidata",
       "id": "Q900426",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -62,6 +73,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -125,6 +139,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

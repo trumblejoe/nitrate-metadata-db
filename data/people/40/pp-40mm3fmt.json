@@ -15,6 +15,13 @@
     "sv": "Jeremiah Birkett",
     "uk": "Джеремія Біркет"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jeremiah Wayne Birkett"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0083586",
     "tmdb": "116526",
@@ -24,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q24036596",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -35,6 +42,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -74,6 +84,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

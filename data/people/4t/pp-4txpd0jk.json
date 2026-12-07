@@ -16,6 +16,7 @@
     "ru": "Эйлин Грубба",
     "sv": "Eileen Grubba"
   },
+  "gender": "female",
   "birth_place": "Anchorage",
   "external_ids": {
     "imdb": "nm0344190",
@@ -26,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q5349376",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -40,6 +41,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

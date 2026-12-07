@@ -14,6 +14,13 @@
     "sv": "John Livingston",
     "uk": "Джон Лівінґстон"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "John David Livingston"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1970-11-08",
   "birth_place": "Ames",
   "biography": {
@@ -28,7 +35,7 @@
     {
       "source": "wikidata",
       "id": "Q18618690",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -53,6 +60,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -89,6 +99,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

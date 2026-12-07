@@ -24,6 +24,17 @@
     "zh-Hans": "乔治·斯塔尔茨",
     "zh-Hant": "喬治·斯塔爾茨"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "George Sheehy Stults"
+    },
+    {
+      "lang": "sv",
+      "name": "Stults"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1975-08-16",
   "birth_place": "Detroit",
   "biography": {
@@ -38,7 +49,7 @@
     {
       "source": "wikidata",
       "id": "Q589942",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +74,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +143,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

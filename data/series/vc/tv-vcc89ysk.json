@@ -129,6 +129,7 @@
     "vi": "Serial Experiments Lain (Nhật: シリアルエクスペリメンツレイン, Hepburn: Shiriaru Ekusuperimentsu Rein, tạm dịch là \"Thí nghiệm nối tiếp của Lain\") là một bộ phim truyền hình anime Nhật Bản năm 1998 được sản xuất bởi Yasuyuki Ueda và Triangle Staff vẽ hoạt họa. Phim được đạo diễn bởi Ryūtarō Nakamura và do Chiaki J. Konaka biên kịch, với thiết kế nhân vật của Yoshitoshi ABe. 13 tập của bộ phim ban đầu được phát trên TV Tokyo từ ngày 6 tháng 7 đến ngày 28 tháng 9 năm 1998 và khám phá các chủ đề như thực tại, căn tính và giao tiếp cho tới triết học, lịch sử máy tính, văn học cyberpunk và thuyết âm mưu.",
     "zh": "《玲音》（英語：Serial Experiments Lain，標題通常以全小寫形式呈現）是由Triangle Staff製作的跨媒體企劃，涵蓋漫畫、電視動畫及電子遊戲，三者同步開發，並以相互關聯的方式展開。企劃約於1996年啟動，相關作品於1998年陸續推出。作品以網路時代的集體無意識為核心概念，融合心理恐怖元素，探討人類意識、身分認同與數位通訊技術之間的關係。故事以居住於日本郊區的少女岩倉玲音為主角，描述她與名為「Wired」的全球通訊網路逐漸產生聯繫，並隨著現實世界與虛擬空間之間的界線日益模糊，開始面對有關自我認知與存在本質的問題。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1998-07-06",
   "last_aired": "1998-09-28",
@@ -138,11 +139,15 @@
   "networks": [
     "TV Tokyo"
   ],
+  "studios": [
+    "Triangle Staff"
+  ],
   "genres": [
     "anime",
     "science_fiction"
   ],
   "runtime_minutes": 24,
+  "homepage": "http://www.geneon-ent.co.jp/rondorobe/anime/lain/",
   "external_ids": {
     "anidb": "99",
     "imdb": "tt0500092",
@@ -980,7 +985,7 @@
     {
       "source": "wikidata",
       "id": "Q858387",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -1127,6 +1132,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1208,6 +1216,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1281,6 +1292,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

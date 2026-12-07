@@ -23,6 +23,13 @@
     "zh": "杰克·理查德森",
     "zh-Hant": "傑克・李察森"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jacob Matthew Richardson"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1985-02-20",
   "birth_place": "Van Nuys",
   "biography": {
@@ -37,7 +44,7 @@
     {
       "source": "wikidata",
       "id": "Q598158",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -62,6 +69,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -125,6 +135,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

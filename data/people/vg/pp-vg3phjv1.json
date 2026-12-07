@@ -18,6 +18,7 @@
     "sv": "Elizabeth Morehead",
     "zh": "伊莉莎白·摩爾黑德"
   },
+  "gender": "female",
   "birth_place": "Missouri",
   "external_ids": {
     "imdb": "nm0603470",
@@ -28,7 +29,7 @@
     {
       "source": "wikidata",
       "id": "Q5363239",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -42,6 +43,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {

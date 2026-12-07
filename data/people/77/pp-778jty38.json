@@ -24,6 +24,17 @@
     "uk": "Сел Ланді",
     "vi": "Sal Landi"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Salvatore M. Garriola"
+    },
+    {
+      "lang": "de",
+      "name": "Frank Bronson"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1951-04-11",
   "birth_place": "New York City",
   "external_ids": {
@@ -35,7 +46,7 @@
     {
       "source": "wikidata",
       "id": "Q3469430",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -52,6 +63,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -118,6 +132,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

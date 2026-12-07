@@ -18,6 +18,13 @@
     "sv": "Najarra Townsend",
     "uk": "Наджарра Таунсенд"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Таунсенд, Неджарра"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1989-12-05",
   "birth_place": "Santa Barbara",
   "external_ids": {
@@ -29,7 +36,7 @@
     {
       "source": "wikidata",
       "id": "Q1963890",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -46,6 +53,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -94,6 +104,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

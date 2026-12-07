@@ -26,6 +26,21 @@
     "zh": "詹姆斯·麦克唐纳",
     "zh-Hant": "詹姆士・麥克唐納"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "James G. MacDonald"
+    },
+    {
+      "lang": "en",
+      "name": "James G. Macdonald"
+    },
+    {
+      "lang": "en",
+      "name": "James Macdonald"
+    }
+  ],
+  "gender": "male",
   "birth_place": "Columbus",
   "external_ids": {
     "imdb": "nm0531762",
@@ -36,7 +51,7 @@
     {
       "source": "wikidata",
       "id": "Q24681278",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -50,6 +65,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -122,6 +140,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

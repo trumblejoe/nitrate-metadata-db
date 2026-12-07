@@ -19,6 +19,13 @@
     "zh": "托德·卡宏",
     "zh-Hant": "泰德·卡宏"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "托德·卡洪"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1973-09-15",
   "birth_place": "San Jose",
   "external_ids": {
@@ -30,7 +37,7 @@
     {
       "source": "wikidata",
       "id": "Q3992160",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -47,6 +54,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -98,6 +108,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

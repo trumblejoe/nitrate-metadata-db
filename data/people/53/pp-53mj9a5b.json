@@ -14,6 +14,7 @@
     "ru": "Джеймс Иммекус",
     "sv": "James Immekus"
   },
+  "gender": "male",
   "birth_place": "Crystal Lake",
   "external_ids": {
     "imdb": "nm1851040",
@@ -24,7 +25,7 @@
     {
       "source": "wikidata",
       "id": "Q16299311",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -38,6 +39,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

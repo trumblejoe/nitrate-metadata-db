@@ -23,6 +23,13 @@
     "tr": "Linda Purl",
     "uk": "Лінда Перл"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Перл, Линда"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1955-09-02",
   "birth_place": "Greenwich",
   "biography": {
@@ -37,7 +44,7 @@
     {
       "source": "wikidata",
       "id": "Q275619",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -62,6 +69,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -125,6 +135,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

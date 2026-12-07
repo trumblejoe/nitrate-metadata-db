@@ -26,6 +26,25 @@
     "zh-Hans": "埃里克·兰格",
     "zh-Hant": "埃里克·蘭格"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Эрик Лэнж"
+    },
+    {
+      "lang": "ru",
+      "name": "Эрик Лэнг"
+    },
+    {
+      "lang": "ja",
+      "name": "エリック・ランジ"
+    },
+    {
+      "lang": "zh",
+      "name": "艾瑞克·蘭格"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1973-02-19",
   "birth_place": "Hamilton",
   "biography": {
@@ -40,7 +59,7 @@
     {
       "source": "wikidata",
       "id": "Q1351441",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -65,6 +84,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -137,6 +159,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

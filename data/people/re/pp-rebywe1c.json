@@ -29,6 +29,21 @@
     "zh-Hans": "苏珊·布莱克利",
     "zh-Hant": "蘇珊·布萊克利"
   },
+  "other_names": [
+    {
+      "lang": "cs",
+      "name": "Susie Blakely"
+    },
+    {
+      "lang": "ru",
+      "name": "Блэйкли, Сьюзан"
+    },
+    {
+      "lang": "ru",
+      "name": "Сьюзен Блэйкли"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1948-09-07",
   "birth_place": "Frankfurt",
   "biography": {
@@ -43,7 +58,7 @@
     {
       "source": "wikidata",
       "id": "Q260545",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -68,6 +83,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -149,6 +167,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

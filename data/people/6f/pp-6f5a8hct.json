@@ -10,6 +10,7 @@
     "ru": "Жанетт Брокс",
     "sv": "Jeanette Brox"
   },
+  "gender": "female",
   "birth_date": "1981-05-23",
   "birth_place": "Orange County",
   "external_ids": {
@@ -21,7 +22,7 @@
     {
       "source": "wikidata",
       "id": "Q23042211",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -38,6 +39,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

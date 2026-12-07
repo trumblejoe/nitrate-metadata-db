@@ -18,6 +18,13 @@
     "sv": "Benjamín Benítez",
     "vi": "Benjamín Benítez"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Benjamin Benitez"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1974-11-14",
   "birth_place": "The Bronx",
   "external_ids": {
@@ -29,7 +36,7 @@
     {
       "source": "wikidata",
       "id": "Q1654251",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -46,6 +53,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -94,6 +104,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

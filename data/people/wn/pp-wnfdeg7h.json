@@ -16,6 +16,13 @@
     "sv": "Baek Sang-hoon",
     "zh": "白尚勳"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Baek Sang-hun"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1979",
   "external_ids": {
     "imdb": "nm11105323",
@@ -26,7 +33,7 @@
     {
       "source": "wikidata",
       "id": "Q20687747",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -40,6 +47,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -82,6 +92,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

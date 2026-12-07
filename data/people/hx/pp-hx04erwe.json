@@ -12,6 +12,17 @@
     "nl": "Michael Bofshever",
     "ru": "Майкл Бофшевер"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Michael Frederick Bofshever"
+    },
+    {
+      "lang": "ru",
+      "name": "Бофшевер, Майкл"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1950-10-12",
   "birth_place": "Brooklyn",
   "external_ids": {
@@ -23,7 +34,7 @@
     {
       "source": "wikidata",
       "id": "Q24076563",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -40,6 +51,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -70,6 +84,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

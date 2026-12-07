@@ -94,12 +94,18 @@
     "uk": "«Єдина» (також «Одна з багатьох», в оригіналі лат. Pluribus, досл. «Багатьом») — науково-фантастичний драматичний телесеріал, створений Вінсом Гілліганом для Apple TV+. У головній ролі — Рей Сігорн, яка раніше працювала з Гілліганом над серіалом «Краще подзвоніть Солу» для телеканалу AMC. Назва серіалу є відсилання до девізу E Pluribus Unum (досл. «З багатьох — єдине»), зображеного на гербі Сполучених Штатів.",
     "zh": "《同乐者》（英語：Pluribus，新加坡作《Pluribus》，香港作《众生为一》，台湾作《万中选一》，风格化标题为PLUR1BUS）是一部由文斯·吉利根为Apple TV创作的美国后末日科幻心理惊悚电视剧。该剧由曾与吉利根在AMC剧集《风骚律师》中合作的蕾亚·塞洪担任主演。"
   },
+  "type": "scripted",
   "first_aired": "2025-11-07",
   "countries": [
     "US"
   ],
   "networks": [
     "Apple TV"
+  ],
+  "studios": [
+    "High Bridge Productions",
+    "Sony Pictures Television",
+    "Bristol Circle Entertainment"
   ],
   "genres": [
     "science_fiction",
@@ -747,7 +753,7 @@
     {
       "source": "wikidata",
       "id": "Q122155720",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -958,6 +964,9 @@
     "overview.zh": {
       "source": "wikipedia:zh"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -998,6 +1007,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

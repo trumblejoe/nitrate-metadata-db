@@ -11,6 +11,21 @@
     "nl": "Stu 'Large' Riley",
     "ru": "Стю «Ладж» Райли"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Stu Large"
+    },
+    {
+      "lang": "en",
+      "name": "Stu Large Riley"
+    },
+    {
+      "lang": "en",
+      "name": "Stuart 'Large' Riley"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1963-08-19",
   "birth_place": "Poughkeepsie",
   "external_ids": {
@@ -22,7 +37,7 @@
     {
       "source": "wikidata",
       "id": "Q22916122",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -39,6 +54,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -66,6 +84,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

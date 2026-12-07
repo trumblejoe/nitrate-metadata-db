@@ -26,6 +26,25 @@
     "zh-Hans": "杰·托马斯",
     "zh-Hant": "傑·托馬斯"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jon Thomas Terrell"
+    },
+    {
+      "lang": "de",
+      "name": "Jon Terell Thomas"
+    },
+    {
+      "lang": "ru",
+      "name": "Томас, Джей"
+    },
+    {
+      "lang": "zh",
+      "name": "傑伊·托馬斯"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1948-07-12",
   "death_date": "2017-08-24",
   "birth_place": "Kermit",
@@ -41,7 +60,7 @@
     {
       "source": "wikidata",
       "id": "Q1684369",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -69,6 +88,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -141,6 +163,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
