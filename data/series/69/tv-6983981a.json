@@ -13985,12 +13985,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-d8z62933",
+      "title": {
+        "en": "Forever Yours"
+      },
+      "overview": {
+        "en": "Retrospective of the series featuring interviews with past and present cast members and guest stars, a conversation with the executive producers, Julie Plec and Kevin Williamson, behind-the-scenes footage from the final season and special moments from the past eight years."
+      },
+      "aired": "2017-03-10",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Vampire Diaries episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-d8z62933"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -14202,7 +14240,12 @@
             "ep-rc0tysjz"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-d8z62933": {
+          "airs_after_season": 8
+        }
+      }
     }
   },
   "sources": [
@@ -14238,8 +14281,13 @@
     },
     {
       "source": "wikipedia:en",
+      "id": "List of The Vampire Diaries episodes",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
       "id": "The Vampire Diaries",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -14385,7 +14433,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
