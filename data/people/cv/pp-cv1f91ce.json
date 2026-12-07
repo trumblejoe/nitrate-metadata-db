@@ -28,10 +28,37 @@
     "vi": "Stephen Dillane",
     "zh": "斯蒂芬·迪蘭"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Stephen J. Dillane"
+    },
+    {
+      "lang": "en",
+      "name": "Stephen John Dillane"
+    },
+    {
+      "lang": "cs",
+      "name": "Stephen Dillon"
+    },
+    {
+      "lang": "el",
+      "name": "Στίβεν Τζον Ντιλέιν"
+    },
+    {
+      "lang": "ru",
+      "name": "Диллэйн, Стивен"
+    },
+    {
+      "lang": "ko",
+      "name": "스티븐 존 딜레인"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1957-03-27",
   "birth_place": "Kensington",
   "biography": {
-    "en": "Stephen John Dillane (; born 27 March 1957) is a British actor. He is best known for his roles as Leonard Woolf in the 2002 film The Hours, Stannis Baratheon in the HBO fantasy series Game of Thrones (2012–2015) and Thomas Jefferson in the HBO miniseries John Adams (2008), a part which earned him a Primetime Emmy nomination. An experienced stage actor who has been called an \"actor's actor\", Dillane won a Tony Award for his lead performance in Tom Stoppard's play The Real Thing (2000) and gave critically acclaimed performances in Angels in America (1993), Hamlet (1990), and a one-man Macbeth (2005). His television work has additionally garnered him BAFTA and International Emmy Awards for best actor."
+    "en": "Stephen John Dillane (; born 27 March 1957) is an English actor. He is best known for his roles as Leonard Woolf in the 2002 film The Hours, Stannis Baratheon in the HBO fantasy series Game of Thrones (2012–2015) and Thomas Jefferson in the HBO miniseries John Adams (2008), a part which earned him a Primetime Emmy nomination. An experienced stage actor who has been called an \"actor's actor\", Dillane won a Tony Award for his lead performance in Tom Stoppard's play The Real Thing (2000) and gave critically acclaimed performances in Angels in America (1993), Hamlet (1990), and a one-man Macbeth (2005). His television work has additionally garnered him BAFTA and International Emmy Awards for best actor."
   },
   "external_ids": {
     "imdb": "nm0226820",
@@ -42,12 +69,12 @@
     {
       "source": "wikidata",
       "id": "Q707538",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
       "id": "Stephen Dillane",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -67,6 +94,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -145,6 +175,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -1,0 +1,59 @@
+{
+  "id": "pp-9gz8fgcr",
+  "name": {
+    "ru": "Миша Батлер",
+    "uk": "Міся Батлер"
+  },
+  "gender": "male",
+  "birth_date": "2001",
+  "birth_place": "London",
+  "biography": {
+    "en": "Misia Butler is a British actor best known for his portrayal of Caeneus in the Netflix television series KAOS."
+  },
+  "external_ids": {
+    "imdb": "nm7948721",
+    "tmdb": "1965817",
+    "wikidata": "Q130212689"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q130212689",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Misia Butler",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.ru": {
+      "source": "wikidata"
+    },
+    "name.uk": {
+      "source": "wikidata"
+    }
+  }
+}
