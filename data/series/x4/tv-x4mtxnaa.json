@@ -104,6 +104,7 @@
     "vi": "Sofia Đệ Nhất (tựa đề tiếng Anh: Sofia the First) là một loạt phim truyền hình hoạt hình CGI của Mỹ được công chiếu vào ngày 18 tháng 11 năm 2012, do Disney Television Animation sản xuất cho Disney Channel và Disney Jr.. Jamie Mitchell là giám đốc và điều hành sản xuất và Craig Gerber là người sáng tạo, biên tập câu chuyện và nhà sản xuất. Chương trình kể về cuộc phiêu lưu của Sofia, do Ariel Winter thủ vai. Sofia trở thành công chúa, không lâu sau lễ cưới của mẹ cô, Miranda với Vua Roland II của Enchancia. Chương trình có các bài hát của John Kavanaugh và Erica Rothschild và phần nhạc của Kevin Kliesch. Trên thực tế, bộ phim này còn được phát lại các tập trên Disney Jr. vào năm 2016 trên VTV2. Tháng 8 năm 2018, trên mạng xã hội xuất hiện thông tin là bộ phim này có thể bị ngừng phát sóng. Vì nhiều lý do khách quan, tập cuối cùng đã được lên sóng vào ngày 8 tháng 9 năm 2018, chính thức dừng lại sau 6 năm phát sóng. Dự kiến loạt phim ngắn Sofia the First: Magical Friends sẽ ra mắt vào ngày 5 tháng 5 năm 2026 và loạt phim mới Sofia the First: Royal Magic ra mắt vào ngày 25 tháng 5 năm 2026.",
     "zh": "《小公主蘇菲亞》（英語：Sofia the First）是一部美國的電腦動畫電視影集，由迪士尼電視動畫和Toiion Animation Studios製作，內容是一個小女孩蘇菲亞（Sofia）進入皇家成為公主的過程。主角蘇菲亞（英文配音：艾莉尔·温特；台灣配音：薛晴；香港配音：麥紫筠）因為媽媽米蘭達和國王羅倫二世結婚而成為公主。其中的主題曲是由John Kavanaugh及Erica Rothschild作詞，由Kevin Kliesch作曲。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2012-11-18",
   "last_aired": "2018-09-08",
@@ -114,10 +115,14 @@
     "Disney Jr.",
     "Disney Channel"
   ],
+  "studios": [
+    "Walt Disney Pictures"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 30,
+  "homepage": "http://disneyjunior.disney.com/sofia-the-first",
   "external_ids": {
     "imdb": "tt2136138",
     "tmdb": "46928",
@@ -3760,6 +3765,9 @@
       "title": {
         "en": "Day of the Sorcerers"
       },
+      "overview": {
+        "en": "A secret meeting with his fellow sorcerers forces Cedric to choose between his long-held desire to seize the Enchancian throne and his friendship with Sofia. Song: \"My Evil Dreams\""
+      },
       "aired": "2017-04-28",
       "external_ids": {
         "imdb": "tt6636322",
@@ -3769,6 +3777,11 @@
         {
           "source": "wikidata",
           "id": "Q114535328",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -3781,6 +3794,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -3792,6 +3808,9 @@
       "title": {
         "en": "The Secret Library: Tale of the Eternal Torch"
       },
+      "overview": {
+        "en": "Sofia receives a summons from the Secret Library telling her about the tale of the Eternal Torch, an enchanted flame that is the center of a faraway land for dragons. However, sea creatures want the flame for themselves by turning it into that for water. James stows away in Sofia's coach, so he can join her on the mission and practice for his Junior Knight retest. But James keeps acting before he thinks and ends up making the mission tougher than it already is. Song: \"This Island Belongs to Us\""
+      },
       "aired": "2017-05-05",
       "external_ids": {
         "imdb": "tt6858790",
@@ -3801,6 +3820,11 @@
         {
           "source": "wikidata",
           "id": "Q114500896",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -3813,6 +3837,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -3824,6 +3851,9 @@
       "title": {
         "en": "The Crown of Blossoms"
       },
+      "overview": {
+        "en": "The Festival of Plenty is coming up, and Sofia not only plants a new garden for Clover but gets the honor of being this year's Princess of Plenty. Therefore, she gets to wear the Crown of Blossoms. However, when three magic seeds fall from the crown, Clover uses them to make his garden grow vegetables faster, and he refuses to share his veggies with his friends. To top it off, two gnomes come to retrieve the Crown of Blossoms. Song: \"The Right Wrong Thing to Do\""
+      },
       "aired": "2017-05-12",
       "external_ids": {
         "imdb": "tt6913246",
@@ -3833,6 +3863,11 @@
         {
           "source": "wikidata",
           "id": "Q114501431",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -3845,6 +3880,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -3856,6 +3894,9 @@
       "title": {
         "en": "Pin the Blame on the Genie"
       },
+      "overview": {
+        "en": "After Kazeem is accused of causing trouble in Tangu, Sofia goes to great lengths to clear his name. Song: \"Give the Kid One More Chance\""
+      },
       "aired": "2017-05-19",
       "external_ids": {
         "imdb": "tt6909622",
@@ -3865,6 +3906,11 @@
         {
           "source": "wikidata",
           "id": "Q114543197",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -3877,6 +3923,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -3920,6 +3969,9 @@
       "title": {
         "en": "The Mystic Isles: The Princess and the Protector"
       },
+      "overview": {
+        "en": "Sofia meets her protector trainer, a feisty crystal fairy named Chrysta, and travels to the Isle of Forever Frost to begin her first assignment. Song: \"Tough Enough\""
+      },
       "aired": "2017-06-30",
       "external_ids": {
         "imdb": "tt7025276",
@@ -3929,6 +3981,11 @@
         {
           "source": "wikidata",
           "id": "Q114493310",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -3941,6 +3998,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -3952,6 +4012,9 @@
       "title": {
         "en": "The Royal Dragon"
       },
+      "overview": {
+        "en": "The annual Roast-N-Toast has arrived, in which dragons from all the kingdoms gather in Brazendell. Crackle has no friend to go with, so Sofia uses her Amulet to transform into a dragon herself. They meet Crackle's boastful childhood rival Sizzle, and Crackle tries to outdo her to make friends. Meanwhile, Sir Oliver tries to ruin the event in revenge for his banishment. Song: \"All Fired Up\""
+      },
       "aired": "2017-07-21",
       "external_ids": {
         "imdb": "tt7085156",
@@ -3961,6 +4024,11 @@
         {
           "source": "wikidata",
           "id": "Q114551338",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -3973,6 +4041,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -3984,6 +4055,9 @@
       "title": {
         "en": "The Mystic Isles: The Mare of the Mist"
       },
+      "overview": {
+        "en": "Skye and Chrysta arrive to Enchancia to bring Sofia to the Mystic Isles to start the next step in being a protector: finding the Mare of the Mist, an enchanted horse whose mane can be used to create a bow for those deemed worthy. Minimus, however feels left out when Sofia decides to pick Skye over him, so he tags along and begins a rivalry with Skye. Song: \"Pick Me\""
+      },
       "aired": "2017-08-04",
       "external_ids": {
         "imdb": "tt5586730",
@@ -3993,6 +4067,11 @@
         {
           "source": "wikidata",
           "id": "Q114519553",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -4005,6 +4084,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -4016,6 +4098,9 @@
       "title": {
         "en": "Through the Looking Back Glass"
       },
+      "overview": {
+        "en": "Cedric's sister, Cordelia, moves to the Enchancia Castle, which causes a rift between them. Sofia and Calista decide to use the Looking Back Glass to find out what really happened in the first place. Song: \"Magic Touch\" sung by Cedric and Cordelia"
+      },
       "aired": "2017-08-18",
       "external_ids": {
         "imdb": "tt7167286",
@@ -4025,6 +4110,11 @@
         {
           "source": "wikidata",
           "id": "Q114528628",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -4037,6 +4127,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -4048,6 +4141,9 @@
       "title": {
         "en": "Princess Jade"
       },
+      "overview": {
+        "en": "It's School Swap Day for Royal Prep and Sofia's old school in Dunwiddie. Jade is visiting Royal Prep, and Amber is at the Dunwiddie School. While Sofia and Jade enjoy themselves, they find a picture of Frederika Assemblia, who looks exactly like Jade. They assume that Jade is a princess, which means she can go to Royal Prep full time. Jade is excited about this until she learns that it means leaving behind her other Dunwiddie friends, and she doesn't know how to tell Sofia that she no longer wants to go to Royal Prep. Meanwhile, when Amber realizes that the classes in Dunwiddie are different from the ones at Royal Prep, she tries to avoid trying them in order to avoid making a fool of herself. Songs: \"Dunwiddie Ditty / Huzzah! Huzzah!\" (\"Huzzah! Huzzah\" from \"The Flying Crown\")"
+      },
       "aired": "2017-09-01",
       "external_ids": {
         "imdb": "tt5626556",
@@ -4057,6 +4153,11 @@
         {
           "source": "wikidata",
           "id": "Q114540581",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -4069,6 +4170,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -4080,6 +4184,9 @@
       "title": {
         "en": "Ivy's True Colors"
       },
+      "overview": {
+        "en": "Sofia's amulet once again summons her to help a princess in need, but that princess turns out to be one of Sofia's old enemies: Princess Ivy. Princess Ivy's butterflies are missing and Sofia was sent to help her to find her butterflies. At last Princess Ivy had made friends with Ms. Nettle, and the animals had made a present for Princess Ivy. Song: \"This Feeling I'm Feeling In Me\" sung by Ivy and Sofia"
+      },
       "aired": "2017-09-29",
       "external_ids": {
         "imdb": "tt7274042",
@@ -4089,6 +4196,11 @@
         {
           "source": "wikidata",
           "id": "Q114492956",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -4101,6 +4213,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -4112,6 +4227,9 @@
       "title": {
         "en": "Too Cute to Spook"
       },
+      "overview": {
+        "en": "Sofia and Calista are going to spend some time with Sofia's witch friends on Holloween, but the witches think Calista will be a drag on them as she is too young. During trick or treat, Calista tries to not mess up the events and prove she can make sure everyone gets a treat in Lucinda's mom's maze. Song: \"Super Spooky Night\""
+      },
       "aired": "2017-10-13",
       "external_ids": {
         "imdb": "tt5835138",
@@ -4121,6 +4239,11 @@
         {
           "source": "wikidata",
           "id": "Q114491172",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -4133,6 +4256,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -4144,6 +4270,9 @@
       "title": {
         "en": "Pirated Away"
       },
+      "overview": {
+        "en": "A band of bumbling pirates capture Miranda, Amber, and Sofia. Song: \"Never Lost Again\""
+      },
       "aired": "2017-10-20",
       "external_ids": {
         "imdb": "tt7448248",
@@ -4153,6 +4282,11 @@
         {
           "source": "wikidata",
           "id": "Q114529176",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -4165,6 +4299,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -4176,6 +4313,9 @@
       "title": {
         "en": "The Mystic Isles: The Falcon's Eye"
       },
+      "overview": {
+        "en": "Sofia and Chrysta go on a stakeout in Wei-Ling to protect the Falcon's Eye, one of the items known as the Wicked Nine, from Prisma. Song: \"Listen Up\""
+      },
       "aired": "2017-10-27",
       "external_ids": {
         "imdb": "tt7448268",
@@ -4185,6 +4325,11 @@
         {
           "source": "wikidata",
           "id": "Q114501451",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -4197,6 +4342,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -4208,6 +4356,9 @@
       "title": {
         "en": "The Mystic Isles: The Great Pretender"
       },
+      "overview": {
+        "en": "For Sofia's last semester, she needs to find an animal helper to finish her project: making dragon fire. She invites Clover to be her helper, but other animals also wanted to be, so Sofia held a trail. Clover had been chosen as the helper with the help from a trove. Prisma also came to Sofia's school to find one of the Wicked Nine, the spinning wheel. Song: \"Learn This Rhyme\""
+      },
       "aired": "2017-11-03",
       "external_ids": {
         "imdb": "tt5626568",
@@ -4217,6 +4368,11 @@
         {
           "source": "wikidata",
           "id": "Q114489458",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -4229,6 +4385,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -4240,6 +4399,9 @@
       "title": {
         "en": "The Mystic Isles: A Very Mystic Wassalia"
       },
+      "overview": {
+        "en": "Chrysta voulenteers with Sofia during Wassalia to help those in need. Sofia later finds out that Chrysta was celebrating on her own, as she didn't have a family. Sofia finds all the people that Chrysta helped to come celebrate with her. Song: \"That's What Wassalia's For\""
+      },
       "aired": "2017-12-01",
       "external_ids": {
         "imdb": "tt7671700",
@@ -4249,6 +4411,11 @@
         {
           "source": "wikidata",
           "id": "Q114506803",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -4261,6 +4428,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -4272,6 +4442,9 @@
       "title": {
         "en": "The Birthday Wish"
       },
+      "overview": {
+        "en": "Clover wakes Sofia early in the morning to celebrate her birthday. Sofia holds a birthday party but it becomes a disaster. Sofia make a wish to have another birthday party, and to make it great. Tizzy the Fairy grants her wish to live it over and over until she is happy. However, Tizzy makes a mistake with the spell, causing Sofia to keep repeating her birthday. The only way to break the spell is for Sofia to solve every problem at her birthday party. Song: \"Going to be Great\""
+      },
       "aired": "2018-01-05",
       "external_ids": {
         "imdb": "tt7827328",
@@ -4281,6 +4454,11 @@
         {
           "source": "wikidata",
           "id": "Q114473027",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -4293,6 +4471,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -4304,6 +4485,9 @@
       "title": {
         "en": "In Cedric We Trust"
       },
+      "overview": {
+        "en": "Cerdic had lost King Roland's trust since Cedric revealed his ambition of taking over the kingdom. He tries to gain it back. Prisma came to the kingdom to steal one of the Wicked Nine, a powerful crown called Grimhilde's Crown. When the crown is stolen by Wormwood, Sofia must find a way to retrieve it to save Cedric's reputation when suspicions fall on him. Song: \"I Am on Your Side\""
+      },
       "aired": "2018-01-26",
       "external_ids": {
         "imdb": "tt7836526",
@@ -4313,6 +4497,11 @@
         {
           "source": "wikidata",
           "id": "Q114505860",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -4325,6 +4514,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -4336,6 +4528,9 @@
       "title": {
         "en": "The Mystic Isles: A Hero for the Hoodwinks"
       },
+      "overview": {
+        "en": "After seeing Sofia being rewarded as a Protector, Clover takes her place on a mission in the Mystic Isles. Song: \"The Bravest, Boldest, Bunny of All Time\""
+      },
       "aired": "2018-02-16",
       "external_ids": {
         "imdb": "tt6037164",
@@ -4345,6 +4540,11 @@
         {
           "source": "wikidata",
           "id": "Q114488846",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -4357,6 +4557,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -4368,6 +4571,9 @@
       "title": {
         "en": "The Mystic Isles: Undercover Fairies"
       },
+      "overview": {
+        "en": "To help protect a special, flower Sofia and Chrysta go undercover to take the \"Fairy Test\". When Sofia finds out that Chrysta failed the test, Sofia helps Chrysta prepare to pass the test. Song: \"The Fairy Way\""
+      },
       "aired": "2018-03-02",
       "external_ids": {
         "imdb": "tt8093738",
@@ -4377,6 +4583,11 @@
         {
           "source": "wikidata",
           "id": "Q114512517",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -4389,6 +4600,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -4400,6 +4614,9 @@
       "title": {
         "en": "A Royal Wedding"
       },
+      "overview": {
+        "en": "Aunt Tilly and Sir Bartleby are getting married. As heir to the throne, James has to greet the guests coming to the wedding, which he finds totally boring. However, Grand Mum points out that Amber is the real heir to the throne because she's seven minutes older. James becomes jealous and disappointed, so he does whatever it takes to make sure he becomes heir to the throne. Song: \"Meant to Be\""
+      },
       "aired": "2018-05-14",
       "external_ids": {
         "imdb": "tt7836542",
@@ -4409,6 +4626,11 @@
         {
           "source": "wikidata",
           "id": "Q114530637",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -4421,6 +4643,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -4432,6 +4657,9 @@
       "title": {
         "en": "The Royal School Fair"
       },
+      "overview": {
+        "en": "Royal Prep holds a fair for the students to choose what schools to go to next. Sofia has so much fun that she cannot decide what school to attend, which leads Amber and the others to put pressure on her. Song: \"What You're Going to Do\""
+      },
       "aired": "2018-05-15",
       "external_ids": {
         "imdb": "tt7131462",
@@ -4441,6 +4669,11 @@
         {
           "source": "wikidata",
           "id": "Q114521170",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -4453,6 +4686,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -4464,6 +4700,9 @@
       "title": {
         "en": "The Lost Pyramid"
       },
+      "overview": {
+        "en": "When Princess Zooey announces that the Princess Adventure Club will have a \"Scroll of Discoveries\" posted up in the school, Hildegard realizes that she hasn't discovered anything memorable. When the Princess Adventure Club ventures off to the desert of Khaldoune, Hildegard tries to take all the credit of finding the lost pyramind for herself. Song: \"Come to Your Senses With Me\""
+      },
       "aired": "2018-05-16",
       "external_ids": {
         "imdb": "tt6113678",
@@ -4473,6 +4712,11 @@
         {
           "source": "wikidata",
           "id": "Q114518904",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -4485,6 +4729,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -4496,6 +4743,9 @@
       "title": {
         "en": "Return to Merroway Cove"
       },
+      "overview": {
+        "en": "When the Royal family is invited to Merroway Cove for a celebration, Oona (the princess of Merroway Cove) is tired of being treated like a little kid, and she wants to prove that she's ready to make waves. But she accidentally uses her special comb to make a big undersea twister. Song: \"When I Start to Make Some Waves\""
+      },
       "aired": "2018-05-17",
       "external_ids": {
         "imdb": "tt7967742",
@@ -4505,6 +4755,11 @@
         {
           "source": "wikidata",
           "id": "Q114478410",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -4517,6 +4772,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -4528,6 +4786,9 @@
       "title": {
         "en": "The Elf Situation"
       },
+      "overview": {
+        "en": "When the King takes the Royal staff on an appreciation picnic, Sofia, Amber, and James are left in charge. When the King is late, the trio must help with \"The Elf Situation\". Song: \"You've Gotta Have Fun\""
+      },
       "aired": "2018-05-18",
       "external_ids": {
         "imdb": "tt8433032",
@@ -4537,6 +4798,11 @@
         {
           "source": "wikidata",
           "id": "Q114486161",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -4549,6 +4815,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -4586,12 +4855,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-e50qmprs",
+      "title": {
+        "en": "Sofia the First: Once Upon a Princess"
+      },
+      "overview": {
+        "en": "The pilot movie introduces Sofia, the daughter of a shoe shop owner named Miranda. Both of them have been living merrily together in the kingdom of Enchancia for as long as Sofia can remember. On a fateful day, she and her mother are called to the castle to assist King Roland II for a shoe-fitting, who soon marries her mother, crowning her Enchancia's new Queen and Sofia as its new princess. With the help of Flora, Fauna, and Merryweather from Walt Disney's Sleeping Beauty, now headmistresses at a school for royalty known as Royal Preparatory Academy, Sofia tries to adjust to royal life. She is also given a beautiful purple amulet as a welcoming gift, while making a solemn oath to never take it off, soon realizing that it is in fact the power of the Amulet of Avalor that grants her magical powers, such as the ability to talk to and understand animals. However, this amulet is craved by the kingdom's royal sorcerer Cedric, who wants to use its power to take over Enchancia. Combined with the pressures of royal life and fitting into a new school, Sofia has to deal with her jealous stepsister Amber, who feels that her father loves Sofia over her. King Roland soon announces a welcoming ball for Sofia, where she has to dance in front of everyone. Sofia has no clue about Cedric's evil schemes and deems him a good friend, borrowing a spell from him to make her an adequate dancer after messing up in dance class, thanks to Amber's naughty prank. The truth is that the \"dancing spell\" is actually one enforced to make everyone in the ballroom fall asleep, and that is when Cedric will trade the remedy for the amulet with Sofia. Before the ball, Amber accidentally rips her dress and stays in her room due to her humiliation and her brother James reprimanding her for the tricks she did to Sofia. During the ball, all the guests at the ball and the royal family current (excluding Sofia and Amber) fall asleep, including Cedric. The Amulet of Avalor summons Cinderella to give Sofia the courage to step forward and resolve matters with Amber. The two girls infiltrate Cedric's tower and find the counter-spell. After that, Sofia sews up Amber's dress for her and Amber repays the favor by teaching her how to dance. Waking up everyone, Sofia dances proudly at her ball, as her new father anoints her the title of Princess Sofia the First. Songs: \"I'm Not Ready to be a Princess\", \"Royal Prep\", \"A Little Bit of Food\", \"True Sisters\", and \"Rise and Shine (end titles)\" Disney Princess guest: Cinderella from Walt Disney's animated film Cinderella (1950) Guest star: Jennifer Hale as Cinderella"
+      },
+      "aired": "2012-11-18",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sofia the First episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-e50qmprs"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -4721,7 +5028,13 @@
             "ep-xm81p0hd"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-e50qmprs": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        }
+      }
     }
   },
   "sources": [
@@ -4743,6 +5056,11 @@
     {
       "source": "wikipedia:de",
       "id": "Sofia die Erste – Auf einmal Prinzessin",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Sofia the First episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -4877,6 +5195,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -4884,7 +5205,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -4964,6 +5285,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -5040,6 +5364,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

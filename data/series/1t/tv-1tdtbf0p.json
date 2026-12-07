@@ -50,6 +50,7 @@
     "vi": "Mi camino es amarte là một bộ phim truyền hình Mexico do Nicandro Díaz González sản xuất cho Televisa, với sự tham gia của Susana González, Gabriel Soto, Mark Tacher và Ximena Herrera. Bộ phim dựa trên loạt phim truyền hình Chile El camionero năm 2016 do Luis López Aliaga sáng tác. Bộ phim được phát sóng trên Las Estrellas từ ngày 7 tháng 11 năm 2016 đến ngày 12 tháng 3 năm 2023.",
     "zh": "《我的方式就是愛你》（西班牙語：Mi camino es amarte）是由尼坎德羅·迪亞斯·岡薩雷斯為特莱维萨製作的墨西哥電視連續劇。 該劇改編自文森特·薩巴蒂尼 (Vicente Sabatini) 創作的2016年智利電視連續劇《卡車司機》。 該片由蘇珊娜·岡薩雷斯、加布里埃爾·索托、馬克·塔切爾和西梅娜·埃雷拉主演。 本劇於2022年11月7日至2023年3月12日在明星频道播出。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2022-11-07",
   "last_aired": "2023-03-12",
@@ -59,6 +60,7 @@
   "networks": [
     "Las Estrellas"
   ],
+  "homepage": "https://www.lasestrellas.tv/telenovelas/mi-camino-es-amarte",
   "external_ids": {
     "imdb": "tt20833282",
     "tmdb": "213852",
@@ -2589,6 +2591,9 @@
     },
     {
       "id": "ep-gjtm7vj4",
+      "title": {
+        "en": "Yo nunca pude ser feliz"
+      },
       "overview": {
         "en": "Memo manages to untie himself and escape from the cabin, but Úrsula is trapped and burns inside. Eugenio discovers that Karen is an accomplice to all of Fausto's crimes and tells her that he despises her. Daniela arrives at Karen's location to get Isabella back. Karen throws Daniela down the building but she is the one who ends up falling. Fausto is captured by the police. Daniela marries Memo and they promise to take care of their relationship and be happy forever."
       },
@@ -2605,12 +2610,18 @@
           "source": "wikipedia:en"
         },
         "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
           "source": "wikipedia:en"
         }
       }
     },
     {
       "id": "ep-zch7enw1",
+      "title": {
+        "en": "El amor nunca termina"
+      },
       "overview": {
         "en": "Memo manages to untie himself and escape from the cabin, but Úrsula is trapped and burns inside. Eugenio discovers that Karen is an accomplice to all of Fausto's crimes and tells her that he despises her. Daniela arrives at Karen's location to get Isabella back. Karen throws Daniela down the building but she is the one who ends up falling. Fausto is captured by the police. Daniela marries Memo and they promise to take care of their relationship and be happy forever."
       },
@@ -2627,6 +2638,9 @@
           "source": "wikipedia:en"
         },
         "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
           "source": "wikipedia:en"
         }
       }
@@ -2875,6 +2889,9 @@
     "first_aired": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -3023,6 +3040,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

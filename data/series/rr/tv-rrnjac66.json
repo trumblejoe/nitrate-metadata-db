@@ -161,6 +161,7 @@
     "uk": "«Джетсони» (англ. The Jetsons) — американський науково-фантастичний мультиплікаційний ситком студії «Ганна-Барбера». У мультфільмі відображені багато популярних ідей з фантастики середини XX століття.",
     "zh": "《杰森一家》（英語：The Jetsons）是一部由汉纳-巴伯拉制片公司制作的动画片。其最初于1962年9月23日到1963年3月3日间，在ABC台每个周日的晚上播放。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1962-09-23",
   "last_aired": "1987-11-12",
@@ -170,6 +171,9 @@
   "networks": [
     "American Broadcasting Company",
     "broadcast syndication"
+  ],
+  "studios": [
+    "Hanna-Barbera"
   ],
   "genres": [
     "science_fiction",
@@ -3767,6 +3771,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -3837,6 +3844,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

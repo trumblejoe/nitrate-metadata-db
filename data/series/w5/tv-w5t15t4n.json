@@ -114,6 +114,7 @@
     "vi": "Good Luck Charlie là một bộ phim hài kịch tình huống của Hoa Kỳ phát sóng trên kênh Disney Channel xuyên suốt bốn năm từ 2010 đến 2014. Hai nhà sáng lập Phil Baker và Drew Vaupen mong muốn tạo ra một chương trình thu hút mọi đối tượng người xem chứ không chỉ dành riêng cho trẻ em. Phim thuật lại hàng loạt tình huống hài hước mà gia đình Duncan sống ở thành phố Denver cùng năm người con phải trải qua, đặc biệt là đứa em út mới 9 tháng tuổi Charlotte \"Charlie\" (Mia Talerico). Trong mỗi tập, cô chị Teddy Duncan (Bridgit Mendler) thường tạo ra cuốn nhật ký video bao gồm lời khuyên dành cho Charlie về gia đình và đường đời của một thiếu niên sẽ như thế nào. Teddy cố gắng cho em mình thấy những gì cô đã trải qua khi trưởng thành để bé rút kinh nghiệm sau này. Cuối đoạn băng thường được Teddy (hoặc một thành viên khác trong nhà, kể cả Charlie) kết thúc bằng câu: \"Good Luck Charlie\".",
     "zh": "《我愛夏莉》（英語：Good Luck Charlie）是迪士尼频道原创电视剧集，首播于2010年4月4日。整个剧集围绕鄧肯一家展开，核心劇情為其第四个孩子——查莉（Charlie）出生后所发生的故事。在每一集中家中第二个孩子泰蒂（Teddy）将会录制一段影片，给夏莉怎样度过青年时代的建议。而在每集最后，泰蒂（或家庭里其他成员）将会说一句“祝你好运，查莉。”（Good luck, Charlie.）作为结束。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2010-04-04",
   "last_aired": "2014-02-16",
@@ -122,6 +123,9 @@
   ],
   "networks": [
     "Disney Channel"
+  ],
+  "studios": [
+    "It's a Laugh Productions"
   ],
   "genres": [
     "comedy"
@@ -4766,12 +4770,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-ycjxn0ba",
+      "title": {
+        "en": "Good Luck Charlie, It's Christmas!"
+      },
+      "overview": {
+        "en": "Guest stars: Debra Monk as Petunia, Michael Kagan as Hank, Raven Goodwin as Ivy, E. E. Bell as Lenny, Ernie Grunwald as Walter, David Wells as Stan, Pamela Dunlap as Sue, Joey Nader as Daryl, Floyd Westover as Santa, Logan Ward as Cowboy Friend, Abbie Cobb as Jordan, Karen Peterson as Restaurant Patron, Amy Savannah as Customer, Ryan Johnson as Shopper/Audience Member, Sean Bott as Nerdy Player"
+      },
+      "aired": "2011-12-02",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Good Luck Charlie episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-ycjxn0ba"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -4889,7 +4931,12 @@
             "ep-wba2prdx"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-ycjxn0ba": {
+          "airs_after_season": 2
+        }
+      }
     }
   },
   "sources": [
@@ -4921,6 +4968,11 @@
     {
       "source": "wikipedia:en",
       "id": "Good Luck Charlie",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Good Luck Charlie episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -5057,7 +5109,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -5140,6 +5192,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -5219,6 +5274,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

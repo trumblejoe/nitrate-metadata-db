@@ -73,6 +73,7 @@
     "vi": "Curb Your Enthusiasm là một bộ phim hài do HBO sản xuất từ năm 2000, nói về cuộc sống của Larry David, một nhà biên kịch nổi tiếng nhưng có tính cách kì dị khiến ông hay gặp phải những chuyện dở khóc dở cười.",
     "zh": "《人生如戲》（英語：Curb Your Enthusiasm）是一部美国電視情景喜剧，由拉里·大衛飾演虛構版本的自己。該系列的初始1小時特別節目於1999年10月17日播出，其後電視劇的第一季于2000年首播。最終季第12季於2024年播出。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2000-10-15",
   "last_aired": "2024-04-07",
@@ -82,9 +83,13 @@
   "networks": [
     "HBO"
   ],
+  "studios": [
+    "HBO"
+  ],
   "genres": [
     "comedy"
   ],
+  "homepage": "http://www.hbo.com/curb-your-enthusiasm/",
   "external_ids": {
     "imdb": "tt0264235",
     "tmdb": "4546",
@@ -8017,12 +8022,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-w6easah4",
+      "title": {
+        "en": "Larry David: Curb Your Enthusiasm"
+      },
+      "overview": {
+        "en": "In the HBO special upon which the series was based, Larry approaches HBO about having his own hour-long HBO special. After a long hiatus, Larry begins performing stand-up comedy again in order to prepare for the special. However, hours away from the show's scheduled filming, Larry becomes nervous and lies to the HBO executives about the illness of his nonexistent stepfather in order to get the special canceled. Jeff's mistress, Becky, goes with Larry to pick up a tie for Jeff. After Larry and Becky are seen crossing through the park, Cheryl accuses him of cheating. He tells Cheryl that Becky is the girlfriend of a college friend."
+      },
+      "aired": "1999-10-17",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Curb Your Enthusiasm episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-w6easah4"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -8203,7 +8246,13 @@
             "ep-3csxr4k2"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-w6easah4": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        }
+      }
     }
   },
   "sources": [
@@ -8230,6 +8279,11 @@
     {
       "source": "wikipedia:en",
       "id": "Curb Your Enthusiasm",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Curb Your Enthusiasm episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -8359,6 +8413,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -8366,7 +8423,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -8441,6 +8498,9 @@
       "source": "wikipedia:zh"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -8522,6 +8582,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

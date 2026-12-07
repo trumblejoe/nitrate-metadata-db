@@ -136,6 +136,7 @@
     "uk": "«Золоті дівчата» — американський ситком, телевізійний серіал, створений Сюзан Гарріс. З 14 вересня 1985 року по 9 травня 1992 року виходив у ефірі NBC, загалом 180 півгодинних епізодів, що охоплювали сім сезонів. Виробництво Witt/Thomas/Harris Productions спільно з Touchstone Television. Оригінальними виконавчими продюсерами виступали Пол Джунджер Вітт, Тоні Томас та Гарріс. У головних ролях акторки Беатрис Артур, Бетті Вайт, Рю Маккланахан та Естель Гетті. «Золоті дівчата» отримали кілька кінематографічних нагород, в тому числі премію «Еммі» за найкращий комедійний серіал. Також серіал отримав три нагороди «Золотий глобус». Кожна з чотирьох виконавиць головних ролей отримала нагороду Еммі. Серіал також посів перше місце серед рейтингів Найльсена Топ-10 за шість із семи сезонів. У телевізійному посібнику 2013 року «Золоті дівчата» посіли 54 місце у списку 60 найкращих серіалів усіх часів. У 2014 році Гільдія письменників Америки у своєму списку «101 найкращий телесеріал усіх часів» розмістила ситком під номером 69.",
     "zh": "《黃金女郎》（英語：The Golden Girls）是美國1985年由Susan Harris製作的電視影集，全國廣播公司於1985年9月14日 (1985-09-14)至1992年5月9日 (1992-05-09)播映，每集約半小時，共七季全180集。由比特里斯·亞瑟、貝蒂·懷特、露·麥克連納罕及埃絲特爾·格蒂擔當主演。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1985-09-14",
   "last_aired": "1992-05-09",
@@ -144,6 +145,10 @@
   ],
   "networks": [
     "NBC"
+  ],
+  "studios": [
+    "Witt/Thomas Productions",
+    "ABC Signature"
   ],
   "genres": [
     "comedy"
@@ -8703,12 +8708,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-enhsky5q",
+      "title": {
+        "en": "The Golden Girls: Their Greatest Moments"
+      },
+      "overview": {
+        "en": "Bea Arthur, Rue McClanahan and Betty White host a Golden Girls retrospective featuring a montage of clips from their favorite episodes and musical moments from the show, never-before-seen bloopers and outtakes, as well as interviews with executive producers Paul Junger Witt and Tony Thomas, and creator/writer Susan Harris. Estelle Getty was unable to participate due to failing health. This special aired not on NBC, but on the Lifetime cable channel, which was running reruns of the series at the time."
+      },
+      "aired": "2003-06-02",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Golden Girls episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-enhsky5q"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -8924,7 +8967,12 @@
             "ep-9zm091dj"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-enhsky5q": {
+          "airs_after_season": 7
+        }
+      }
     }
   },
   "sources": [
@@ -8951,6 +8999,11 @@
     {
       "source": "wikipedia:el",
       "id": "Τα χρυσά κορίτσια (αμερικανική σειρά)",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of The Golden Girls episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -9077,7 +9130,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -9151,6 +9204,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -9221,6 +9277,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

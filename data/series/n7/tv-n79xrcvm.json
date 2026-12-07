@@ -93,6 +93,7 @@
     "uk": "Spider-Man: The Animated Series — мультсеріал про Людину-павука, створений 1994 року силами Fox Network. Мультсеріал мав великий бюджет і використовував оповідну систему, в якій кожна серія була лише одним розділом великої історії. Серіал вперше був показаний на американському каналі Fox Kids 19 листопада 1994. Закінчений був показ 31 січня 1998. Слоган серіалу — «З великою силою приходить велика відповідальність». В Україні транслювався у 2004 році на телеканалі ICTV, а у 2009 році — на НТН.",
     "zh": "《蜘蛛人》（英語：Spider-Man）是一部美國超級英雄動畫劇集，故事改編自漫威漫畫旗下同名角色。動畫於1994年11月19日至1998年1月31日在Fox Kids播出，共65集。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1994-11-19",
   "last_aired": "1998-01-31",
@@ -102,6 +103,9 @@
   "networks": [
     "Fox Broadcasting Company",
     "Fox Kids"
+  ],
+  "studios": [
+    "Marvel Entertainment"
   ],
   "genres": [
     "fantasy",
@@ -3642,6 +3646,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -3709,6 +3716,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

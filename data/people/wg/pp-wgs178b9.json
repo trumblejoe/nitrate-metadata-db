@@ -17,6 +17,21 @@
     "sv": "Jaroslav Křička",
     "uk": "Ярослав Кржичка"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jaroslav Kricka"
+    },
+    {
+      "lang": "ru",
+      "name": "Кржичка"
+    },
+    {
+      "lang": "ru",
+      "name": "Кржичка, Ярослав"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1882-08-27",
   "death_date": "1969-01-23",
   "birth_place": "Kelč",
@@ -62,6 +77,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.cs": {
       "source": "wikidata"
     },
@@ -105,6 +123,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

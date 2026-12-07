@@ -66,6 +66,7 @@
     "uk": "«Мене звати Ерл» (також «Мене звуть Ерл», англ. My Name Is Earl) — популярний американський комедійний телевізійний серіал (ситком), в якому головний герой Ерл Дж Хікі розповідає про спроби виправити помилки, здійснені ним раніше в житті. Серіал був спродюсований телекомпаній 20th Century Fox. Показ серіалу почався 20 вересня 2005 року в мережі кабельного телебачення TBS на каналі NBC. Був закритий після 4 сезону. Тривалі переговори з каналом TBS не призвели до повернення серіалу в ефір, і з червня 2009 року серіал «мертвий». В Україні серіал показували на каналі «ICTV».",
     "zh": "《愚人善事》（英語：My Name Is Earl）是一部美国电视喜剧，制片人为格雷格·格拉西亚（Greg Garcia）。该剧于2005年9月20日至2009年5月14日于全国广播公司（NBC）播出，制作公司为二十世纪福克斯电视部（20th Century Fox Television）。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2005-09-20",
   "last_aired": "2009-05-14",
@@ -75,10 +76,14 @@
   "networks": [
     "NBC"
   ],
+  "studios": [
+    "NBC"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 21,
+  "homepage": "http://www.nbc.com/My_Name_Is_Earl/",
   "external_ids": {
     "imdb": "tt0460091",
     "tmdb": "2317",
@@ -5427,6 +5432,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -5511,6 +5519,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -5584,6 +5595,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
