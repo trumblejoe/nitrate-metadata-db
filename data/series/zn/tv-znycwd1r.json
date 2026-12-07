@@ -49,6 +49,7 @@
     "th": "โรซา ซาลบาเฌ (สเปน: Rosa salvaje) เป็นเทเลโนเบล่าของเม็กซิโก ที่สร้างโดย อิเนส โรเดน่า โดยออกอากาศทางช่องลัสเอสเตรยัส เมื่อวันที่ 6 กรกฎาคม พ.ศ. 2530 ถึงวันที่ 8 เมษายน พ.ศ. 2531 ซีรีส์นำแสดงโดยเวโรนิกา คาสโตร และกิเยร์โม คาเปติโย",
     "uk": "«Дика роза» (ісп. Rosa salvaje) — мексиканська теленовела виробництва компанії Televisa. У головних ролях Вероніка Кастро і Гільєрмо Капетільйо. Прем'єрний показ відбувся на каналі Las Estrellas 6 липня 1987 — 8 квітня 1988 років."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1987-07-06",
   "last_aired": "1988-04-08",
@@ -57,6 +58,9 @@
   ],
   "networks": [
     "Las Estrellas"
+  ],
+  "studios": [
+    "Grupo Televisa"
   ],
   "runtime_minutes": 45,
   "external_ids": {
@@ -502,6 +506,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -554,6 +561,9 @@
       "source": "wikidata"
     },
     "title.uk": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

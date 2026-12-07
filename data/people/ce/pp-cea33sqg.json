@@ -3,6 +3,13 @@
   "name": {
     "en": "Michael Mullen"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Mike Mullen"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0612033",
     "wikidata": "Q125434281"
@@ -21,7 +28,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

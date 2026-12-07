@@ -79,6 +79,7 @@
     "tr": "All Hail King Julien, bir Amerikan bilgisayar-animasyon komedi web televizyon dizisi. Bu çizgi dizinin yıldız karakterleri arasında DreamWorks Animasyon yapımı Madagaskar'deki lemur Kral Julien ve arkadaşları vardır.",
     "uk": "Король Джулієн (англ. All Hail King Julien) — американський CGI-мультсеріал компанії «DreamWorks Animation SKG». Це приквел мультфільмів «Мадагаскар». Запуск в США відбувся 19 грудня 2014 року. В Україні 4 сезона транслювалися на каналі QTV з 21 грудня 2015 року по 31 серпня 2017 року."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2014-12-19",
   "last_aired": "2017-12-01",
@@ -88,10 +89,14 @@
   "networks": [
     "Netflix"
   ],
+  "studios": [
+    "DreamWorks Animation"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 22,
+  "homepage": "https://www.dreamworks.com/shows/all-hail-king-julien",
   "external_ids": {
     "imdb": "tt3807022",
     "tmdb": "61751",
@@ -3556,6 +3561,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -3625,6 +3633,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -3692,6 +3703,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

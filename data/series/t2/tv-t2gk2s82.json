@@ -116,6 +116,7 @@
     "th": "แบ็คแอ็ทเดอะบาร์นยาร์ด (อังกฤษ: Back at the Barnyard) เป็นการ์ตูนทางช่องนิคคาโลเดียน ฉายตอนแรกเมื่อวันที่ 29 กันยายน พ.ศ. 2550 (ค.ศ. 2007) ถึงวันที่ 12 พฤศจิกายน พ.ศ. 2554 (ค.ศ. 2011) สร้างจากภาพยนตร์ปี พ.ศ. 2549 เรื่อง เหล่าตัวจุ้น วุ่นปาร์ตี้",
     "tr": "Back at the Barnyard, Nickelodeon kanalında yayınlanan bir çizgi dizi. İlk sezonu 29 Eylül 2007'de Nickelodeon kanalında yayımlanmıştır. Nicktoons Studios ve O Entertainment şirketi ile birlikte üretilmiştir. Türkiye'de Nickelodeon ve CNBC-e kanallarında yayınlanmaktadır."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2007-09-29",
   "last_aired": "2011-11-12",
@@ -125,11 +126,16 @@
   "networks": [
     "Nickelodeon"
   ],
+  "studios": [
+    "O Entertainment",
+    "Nickelodeon Animation Studio"
+  ],
   "genres": [
     "comedy",
     "children"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://nick.com/shows/back-at-the-barnyard",
   "external_ids": {
     "imdb": "tt0857277",
     "tmdb": "9921",
@@ -1811,6 +1817,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1884,6 +1893,9 @@
       "source": "wikidata"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -1962,6 +1974,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

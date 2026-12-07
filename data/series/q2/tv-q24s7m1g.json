@@ -63,6 +63,7 @@
     "sv": "Derry Girls är en brittisk komediserie som hade premiär 2018. TV-serien utspelar sig i mitten av 1990-talet i nordirländska Derry under the Troubles.",
     "zh": "《德里女孩》（英語：Derry Girls）是由Lisa McGee創作和撰寫並於2018年1月4日在第四台 (英國)首播的英國青少年情景喜劇。是該頻道自《泰德神父》以來最成功的喜劇，該系列的靈感來自於Lisa McGee在1990年代在北愛爾蘭問題最後幾年間在德里長大的經歷。它由西爾莎-莫妮卡·傑克森、Louisa Harland、妮可拉·歌可蘭、潔美-李·奧唐納和迪倫·盧埃林主演，他們是生活在1990年代中期德里的五個青少年，當時他們就讀於Our Lady Immaculate學院，這是一所虛構的女子天主教中學，基於McGee本人就讀的Thornhill College。《德里女孩》由英國製作公司Hat Trick Productions製作，大部分場景在北愛爾蘭倫敦德里郡拍攝，部分則在貝爾法斯特拍攝。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2018-01-04",
   "last_aired": "2022-05-18",
@@ -72,9 +73,13 @@
   "networks": [
     "Channel 4"
   ],
+  "studios": [
+    "Hat Trick Productions"
+  ],
   "genres": [
     "comedy"
   ],
+  "homepage": "https://www.channel4.com/programmes/derry-girls",
   "external_ids": {
     "imdb": "tt7120662",
     "tmdb": "76148",
@@ -812,6 +817,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -881,6 +889,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -945,6 +956,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
