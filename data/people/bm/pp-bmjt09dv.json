@@ -11,6 +11,13 @@
     "it": "Dave Tennant",
     "nl": "Dave Tennant"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "David Tennant"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1945-06-13",
   "birth_place": "Walsall",
   "biography": {
@@ -44,6 +51,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -69,6 +79,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -5,6 +5,7 @@
     "es": "Fred Lenoir",
     "nl": "Fred Lenoir"
   },
+  "gender": "male",
   "external_ids": {
     "wikidata": "Q72750059"
   },
@@ -17,6 +18,9 @@
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

@@ -157,6 +157,7 @@
     "uk": "«Американський тато!» (англ. American Dad!) — американський комедійний мультсеріал виробництва студії «Андердог» (Underdog Productions) та «Фаззі Дор» (Fuzzy Door Productions) на замовлення «20th Century Fox». Він був придуманий і розроблений, в основному, Сетом МакФарлейном, творцем серіалу «Гріффіни». В Україні мультсеріал транслювався на каналах «RU Music», «ICTV», «QTV», «М1» і «НЛО TV».",
     "zh": "《特工老爹》（英語：American Dad!），是美国福克斯广播公司播出的成人喜剧卡通片。由《恶搞之家》的创作者塞思·麦克法兰，以及两位《恶搞之家》的前作者Mike Barker与Matt Weitzman共同创作。"
   },
+  "type": "scripted",
   "first_aired": "2005-02-06",
   "countries": [
     "US"
@@ -165,11 +166,15 @@
     "Fox Broadcasting Company",
     "TBS"
   ],
+  "studios": [
+    "Fuzzy Door Productions"
+  ],
   "genres": [
     "animation",
     "comedy"
   ],
   "runtime_minutes": 21,
+  "homepage": "http://www.tbs.com/shows/american-dad.html",
   "external_ids": {
     "imdb": "tt0397306",
     "tmdb": "1433",
@@ -16648,6 +16653,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -16732,6 +16740,9 @@
     "runtime_minutes": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -16808,6 +16819,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

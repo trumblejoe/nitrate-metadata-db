@@ -117,6 +117,7 @@
     "vi": "El Chavo del 8 là một series phim truyền hình được tạo ra bởi người Mexico và diễn viên Roberto Gomez Bolaños, người đã rất thành công ở Mỹ Latin, Tây Ban Nha, Ý, Nga, và thậm chí đã đến Nhật Bản và Trung Quốc. Hàn Quốc Nó được phát hành vào ngày 20 tháng 6 năm 1971.",
     "zh": "《查沃德尔奥乔》（西班牙語：El Chavo del Ocho）是一部由罗伯托·戈麦斯·博拉尼奥斯開創，於1973年2月26日在第九频道開播的墨西哥电视连续剧。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1973-02-26",
   "last_aired": "1980-01-07",
@@ -129,9 +130,13 @@
     "UniMás",
     "Univision"
   ],
+  "studios": [
+    "Grupo Televisa"
+  ],
   "genres": [
     "comedy"
   ],
+  "homepage": "http://www.chavodel8.com/",
   "external_ids": {
     "imdb": "tt0229889",
     "tmdb": "47",
@@ -352,6 +357,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -433,6 +441,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -512,6 +523,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

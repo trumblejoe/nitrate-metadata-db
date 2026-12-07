@@ -148,6 +148,7 @@
     "uk": "Лабораторія Декстера (англ. Dexter's Laboratory) — популярний мультсеріал США про хлопчика-генія, який створив свою лабораторію. Прем'єра першої серії відбулась 28 квітня 1996 року. До цього режисер Дженнді Тартаковський зняв короткометражний мультфільм про пригоди маленького героя «Декстер і Старша сестра». Фільм номінувався на премію Еммі у 1995 році. Це фантастична комедія з елементами фантастики. У Декстера є сестра Ді Ді, яка відрізняється від брата неувагою і тягою на гарні кнопки. Батьки у них звичайні. Геннадій Тартаковський, Роб Рензетті, Крейг МакКракен, Ренді Мейерс, Джон МакІнтейр і Кріс Савіно зняли чотири сезони цього серіалу. У 2003 році серіал перестали знімати.",
     "zh": "《德克斯特的实验室》（英語：Dexter's Laboratory；香港译作“怪物实验室”），是一部在卡通頻道播映的美國動畫，作者為俄裔美國漫畫家詹帝·塔達柯夫斯基。1996年—1998年由漢納巴伯拉動畫製作，2001年—2003年改由Cartoon Network Studios製作。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1996-04-28",
   "last_aired": "2003-11-20",
@@ -157,12 +158,18 @@
   "networks": [
     "Cartoon Network"
   ],
+  "studios": [
+    "Hanna-Barbera",
+    "Cartoon Network Studios",
+    "Image Production House"
+  ],
   "genres": [
     "children",
     "science_fiction",
     "comedy"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://www.cartoonnetwork.com/tv_shows/dexter/",
   "external_ids": {
     "imdb": "tt0115157",
     "tmdb": "4229",
@@ -382,6 +389,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -469,6 +479,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -542,6 +555,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
