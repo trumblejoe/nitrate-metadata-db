@@ -8,6 +8,13 @@
     "pt": "Andrés Baida",
     "ru": "Андреас Байда"
   },
+  "other_names": [
+    {
+      "lang": "es",
+      "name": "Andrés Baida Ochoa"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1995-02-28",
   "birth_place": "El Paso",
   "external_ids": {
@@ -38,6 +45,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -54,6 +64,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

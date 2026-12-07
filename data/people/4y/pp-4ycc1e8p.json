@@ -11,6 +11,13 @@
     "pt": "Samuel Nascimento",
     "pt-BR": "Samuel Nascimento"
   },
+  "other_names": [
+    {
+      "lang": "es",
+      "name": "Samuel Carlos Do Nascimento"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1990-10-19",
   "birth_place": "Guarulhos",
   "biography": {
@@ -48,6 +55,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -73,6 +83,9 @@
       "source": "wikidata"
     },
     "name.pt-BR": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

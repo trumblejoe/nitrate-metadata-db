@@ -12,6 +12,13 @@
     "ru": "Билл Вольф",
     "sv": "Bill Wolff"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Billy Johnny Wolff"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1966-03-04",
   "birth_place": "United States",
   "biography": {
@@ -49,6 +56,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -77,6 +87,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

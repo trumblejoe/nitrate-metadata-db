@@ -62,6 +62,7 @@
     "uk": "«Скубі-Ду: Корпорація „Загадка“» (англ. Scooby-Doo! Mystery Incorporated) — популярний американський мультсеріал про пригоди Скубі-Ду і його друзів. Випущений студією Warner Bros. на основі персонажів, створених Hanna-Barbera. У серіалі розповідається про ранні роки команди, а також переосмислюються деякі попередні сюжети.",
     "zh": "《史酷比神秘檔案》（英語：Scooby-Doo! Mystery Incorporated）是由華納兄弟動畫公司為卡通頻道製作的美國動畫恐怖喜劇電視劇。它是漢納-巴伯拉動畫公司創作的史酷比系列作品的第十一部，也是該系列中第一部不在傳統週六早間檔播出的作品。該劇於2010年4月5日進行了試播，並於同年7月12日正式首播。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2010-04-05",
   "last_aired": "2013-04-05",
@@ -71,6 +72,10 @@
   "networks": [
     "Cartoon Network"
   ],
+  "studios": [
+    "Warner Bros. Animation",
+    "Hanna-Barbera"
+  ],
   "genres": [
     "children",
     "comedy",
@@ -79,6 +84,7 @@
     "adventure"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://www.teletoon.com/en/tv/scoobyDooMysteryInc",
   "external_ids": {
     "imdb": "tt1660055",
     "tmdb": "18123",
@@ -2291,6 +2297,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2363,6 +2372,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2424,6 +2436,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -53,6 +53,7 @@
     "uk": "Віолетта (ісп. Violetta) — молодіжний телесеріал, спільний проект Disney Channel Латинської Америки, Європи, Близького Сходу, Африки і компанії Pol-ka Producciones.",
     "zh": "《音樂情人夢》（西班牙語：Violetta）是一部於拉丁美洲迪士尼頻道首播的阿根廷電視劇集，由拉丁美洲、歐洲、中東、及非洲的迪士尼頻道發行，Pol-ka Producciones製作。拉丁美洲及義大利於2012年5月14日正式首播。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2012-05-14",
   "last_aired": "2015-02-06",
@@ -62,7 +63,11 @@
   "networks": [
     "Disney Channel"
   ],
+  "studios": [
+    "Pol-ka Producciones"
+  ],
   "runtime_minutes": 45,
+  "homepage": "http://www.disney.co.uk/disney-channel/shows/violetta",
   "external_ids": {
     "imdb": "tt2171665",
     "tmdb": "61720",
@@ -7292,6 +7297,9 @@
     "first_aired": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -7379,6 +7387,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -7452,6 +7463,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

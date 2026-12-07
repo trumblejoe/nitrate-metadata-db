@@ -5,6 +5,13 @@
     "es": "Karla Esquivel",
     "pt": "Karla Esquivel"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Karla María Esquivel Carrillo"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1997-06-13",
   "birth_place": "San Luis Potosí",
   "external_ids": {
@@ -31,6 +38,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -38,6 +48,9 @@
       "source": "wikidata"
     },
     "name.pt": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

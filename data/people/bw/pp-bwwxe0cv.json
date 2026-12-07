@@ -11,6 +11,13 @@
     "nl": "Larry Parr",
     "sv": "Larry Parr"
   },
+  "other_names": [
+    {
+      "lang": "ko",
+      "name": "래리 파르"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "wikidata": "Q98929906"
   },
@@ -23,6 +30,9 @@
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -50,6 +60,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

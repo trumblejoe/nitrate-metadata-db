@@ -17,6 +17,13 @@
     "sv": "Gordon Bressack",
     "tr": "Gordon Bressack"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Gordon Joseph Bressack"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1951-05-28",
   "death_date": "2019-08-30",
   "birth_place": "New York City",
@@ -62,6 +69,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -105,6 +115,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

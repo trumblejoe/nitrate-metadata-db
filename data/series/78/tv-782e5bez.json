@@ -111,6 +111,7 @@
     "vi": "Days of Our Lives (thường được viết tắt là DOOL hoặc Days) là một loạt phim truyền hình ban ngày của Mỹ được phát sóng trên mạng truyền hình NBC. Nó là một trong những chương trình truyền hình theo kịch bản kéo dài nhất thế giới, khi phát sóng gần như tất cả các ngày trong tuần kể từ ngày mùng 8 tháng 11 năm 1965, và được chiếu rộng rãi ra nhiều quốc gia trên thế giới. Bộ phim được phát lại trên SoapNet buổi tối cuối tuần vào lúc 8 và 10 giờ (ET/PT) cho đến khi ngừng hoạt động vào năm 2013. Kể từ ngày 24 tháng 8 năm 2015, Pop hiện đang phát sóng loạt phim như là một phần trong khung giờ vàng của họ. Loạt phim được sản xuất bởi hai vợ chồng Ted và Betty Corday. Irna Phillips là người viết kịch bản câu chuyện cho Days of Our Lives và nhiều tình tiết ban đầu của phim được William J. Bell viết. Vào tháng 1 năm 2014, bộ phim tiếp tục được sản xuất để phát sóng đến tháng 6 năm 2016.",
     "zh": "《我們的日子》（英語：Days of Our Lives，簡稱Days或DOOL）為美國的NBC電視台製播的一部日間肥皂劇，也是世界上少數仍在在播的長壽電視劇，從1965年11月8日開始每星期播5集，在不少國家也播放過。到目前為止重播時段依然維持當初肥皂劇播出的時段：上午七點，而首播時間則是在晚間8點或12點(東區/西區)。這部戲是由知名夫妻團隊Ted CordayBetty Corday創作。Irna Phillips是本劇的編劇，而William J. Bell則是早期的編劇。本劇已經重新續約至2014年。"
   },
+  "type": "scripted",
   "first_aired": "1965-11-08",
   "countries": [
     "US"
@@ -118,10 +119,18 @@
   "networks": [
     "NBC"
   ],
+  "studios": [
+    "Corday Productions",
+    "Screen Gems",
+    "Columbia Pictures Television",
+    "Columbia TriStar Television",
+    "Sony Pictures Television"
+  ],
   "genres": [
     "soap"
   ],
   "runtime_minutes": 30,
+  "homepage": "https://www.nbc.com/days-of-our-lives",
   "external_ids": {
     "imdb": "tt0058796",
     "tmdb": "881",
@@ -407,6 +416,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -491,6 +503,9 @@
     "runtime_minutes": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -570,6 +585,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -11,6 +11,13 @@
     "nl": "Mark Banker",
     "ru": "Марк Бенкер"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Mark John Banker"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1956-01-15",
   "birth_place": "Plymouth",
   "biography": {
@@ -44,6 +51,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -69,6 +79,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

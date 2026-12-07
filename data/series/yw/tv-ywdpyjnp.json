@@ -133,6 +133,7 @@
     "uk": "«90210: Нове покоління» (англ. 90210) — американський молодіжний телесеріал, що є спін-оффом оригінального серіалу «Беверлі-Гіллз, 90210» 1990 року. Серіал — третє продовження персонажів «Беверлі-Гіллз, 90210», створеного продюсером та сценаристом Дарреном Старом. Трансляція проходила на каналі The CW з 2 вересня 2008 року. Прем'єра другого сезону відбулася 8 вересня 2009. З 13 вересня 2010 по 16 травня 2011 в США транслювався третій сезон серіалу. Трансляція четвертого сезону розпочалася 13 вересня 2011. 3 травня 2012 стало відомо, що серіал продовжено до п'ятого сезону. В п'ятому сезоні 22 епізоди. 28 лютого 2013 було зроблено офіційну заяву про закриття серіалу через низькі рейтинги. Останній епізод вийшов на телеекрани 13 травня 2013 року.",
     "zh": "《新飛越比佛利》（英語：90210）是一部美国电视剧。全剧围绕着一群居住於加州比佛利山青少年的生活，讲述了他们在精英学校就读期间的种种爱恨情仇。90210是比佛利山的郵區編號。1990年代亦有一齣名為《飛越比佛利》（Beverly Hills, 90210）的著名青春劇集。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2008-09-02",
   "last_aired": "2013-05-13",
@@ -6378,12 +6379,44 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-69fhsnqx",
+      "title": {
+        "en": "90210 4Ever: Retrospective"
+      },
+      "aired": "2013-05-13",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of 90210 episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-69fhsnqx"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -6523,7 +6556,12 @@
             "ep-ebgyz8yf"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-69fhsnqx": {
+          "airs_after_season": 5
+        }
+      }
     }
   },
   "sources": [
@@ -6560,6 +6598,11 @@
     {
       "source": "wikipedia:en",
       "id": "90210 (TV series)",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of 90210 episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -6691,7 +6734,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -6850,6 +6893,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

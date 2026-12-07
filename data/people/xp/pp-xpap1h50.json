@@ -8,6 +8,13 @@
     "pt": "Juanita Arias",
     "ru": "Хуанита Ариас"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Juana Arias Pérez"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1989-05-06",
   "birth_place": "Bogotá",
   "external_ids": {
@@ -38,6 +45,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -54,6 +64,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
