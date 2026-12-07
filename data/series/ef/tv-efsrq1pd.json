@@ -3574,12 +3574,149 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-052m12hk",
+      "title": {
+        "en": "Merlin in Need 2008"
+      },
+      "overview": {
+        "en": "The kingdom raises money for the great creature Pudsey by throwing rotten vegetables at Merlin. A two-minute sketch for the BBC's \"Children in Need\" appeal."
+      },
+      "aired": "2008-11-14",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Merlin episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-kx3ee2kh",
+      "title": {
+        "en": "Merlin in Need 2009"
+      },
+      "overview": {
+        "en": "An apparent sorcerer is on the loose, turning everything modern in Camelot. A two-minute sketch for \"Children in Need\"."
+      },
+      "aired": "2009-11-20",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Merlin episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-p9mderpd",
+      "title": {
+        "en": "The Real Merlin and Arthur"
+      },
+      "overview": {
+        "en": "Stars of the hit drama series Merlin, Colin Morgan and Bradley James, set off across Wales to explore the country's centuries-old connections to the legend of King Arthur and his wizard Merlin. Along the way they encounter enthusiasts and experts in Arthurian lore, and visit some of the most breathtaking landscapes in Wales."
+      },
+      "aired": "2009-11-28",
+      "kind": "behind_the_scenes",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Merlin episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-a1xkmda7",
+      "title": {
+        "en": "Merlin in Need 2010"
+      },
+      "overview": {
+        "en": "The cast of Merlin gives a quick summary asking to donate money to Children in Need with some bloopers."
+      },
+      "aired": "2010-11-19",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Merlin episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-052m12hk",
+            "ep-kx3ee2kh",
+            "ep-p9mderpd",
+            "ep-a1xkmda7"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -3670,7 +3807,25 @@
             "ep-1jq7d6yf"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-052m12hk": {
+          "airs_before_season": 1,
+          "airs_before_episode": 9
+        },
+        "ep-a1xkmda7": {
+          "airs_before_season": 3,
+          "airs_before_episode": 11
+        },
+        "ep-kx3ee2kh": {
+          "airs_before_season": 2,
+          "airs_before_episode": 9
+        },
+        "ep-p9mderpd": {
+          "airs_before_season": 2,
+          "airs_before_episode": 11
+        }
+      }
     }
   },
   "sources": [
@@ -3706,8 +3861,13 @@
     },
     {
       "source": "wikipedia:en",
+      "id": "List of Merlin episodes",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
       "id": "Merlin (2008 TV series)",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -3851,7 +4011,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"

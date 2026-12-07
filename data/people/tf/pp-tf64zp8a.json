@@ -31,6 +31,7 @@
   ],
   "gender": "female",
   "birth_date": "1980",
+  "birth_place": "Hayti",
   "biography": {
     "en": "Akela Cooper (born September 21, 1981) is an American screenwriter and television producer. She is best known for co-creating the M3GAN franchise with James Wan. She also wrote the horror films Hell Fest (2018), Malignant (2021) and The Nun II (2023). Cooper was named in Variety's 10 Screenwriters to Watch for 2021 list."
   },
@@ -56,6 +57,9 @@
       "source": "wikipedia:en"
     },
     "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
       "source": "wikidata"
     },
     "external_ids.imdb": {

@@ -8416,12 +8416,185 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-4k8a5djs",
+      "title": {
+        "en": "A Liars Guide to Rosewood"
+      },
+      "aired": "2013-06-04",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Pretty Little Liars episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-yktgypa9",
+      "title": {
+        "en": "We Love You to DeAth"
+      },
+      "aired": "2014-10-21",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Pretty Little Liars episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-vce8sm3g",
+      "title": {
+        "en": "5 Years Forward"
+      },
+      "aired": "2015-11-24",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Pretty Little Liars episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-1nsrp5vm",
+      "title": {
+        "en": "Pretty Little Liars: 5 Years Forward"
+      },
+      "aired": "2015-11-24",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Pretty Little Liars episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-3fqg31t0",
+      "title": {
+        "en": "A-List Wrap Party"
+      },
+      "aired": "2017-06-27",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Pretty Little Liars episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-eyb0twzb",
+      "title": {
+        "en": "Pretty Little Liars: A-List Wrap Party"
+      },
+      "overview": {
+        "en": "Showrunner I. Marlene King and the Liars sit down for an hour long unbarred and uncensored tell-all after series finale to discuss all of the series’ tightly held secrets, behind-the-scenes insights, and top moments."
+      },
+      "aired": "2017-06-27",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Pretty Little Liars episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-4k8a5djs",
+            "ep-yktgypa9",
+            "ep-vce8sm3g",
+            "ep-1nsrp5vm",
+            "ep-3fqg31t0",
+            "ep-eyb0twzb"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -8617,7 +8790,30 @@
             "ep-26hphdyq"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-1nsrp5vm": {
+          "airs_before_season": 6,
+          "airs_before_episode": 11
+        },
+        "ep-3fqg31t0": {
+          "airs_after_season": 7
+        },
+        "ep-4k8a5djs": {
+          "airs_after_season": 3
+        },
+        "ep-eyb0twzb": {
+          "airs_after_season": 7
+        },
+        "ep-vce8sm3g": {
+          "airs_before_season": 6,
+          "airs_before_episode": 11
+        },
+        "ep-yktgypa9": {
+          "airs_before_season": 5,
+          "airs_before_episode": 13
+        }
+      }
     }
   },
   "sources": [
@@ -8653,8 +8849,13 @@
     },
     {
       "source": "wikipedia:en",
+      "id": "List of Pretty Little Liars episodes",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
       "id": "Pretty Little Liars",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -8798,7 +8999,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"

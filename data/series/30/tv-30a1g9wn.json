@@ -20805,12 +20805,94 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-6yme2wp9",
+      "title": {
+        "en": "Stargate: The Ark of Truth"
+      },
+      "aired": "2008-03-24",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Stargate SG-1 episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-t4bxgb0b",
+      "title": {
+        "en": "Stargate: Continuum"
+      },
+      "aired": "2008-08-18",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Stargate SG-1 episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-g0b04d30",
+      "title": {
+        "en": "Stargate SG-1: Children of the Gods Final Cut"
+      },
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Stargate SG-1 episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-6yme2wp9",
+            "ep-t4bxgb0b",
+            "ep-g0b04d30"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -21075,7 +21157,15 @@
             "ep-xjkc6w8a"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-6yme2wp9": {
+          "airs_after_season": 10
+        },
+        "ep-t4bxgb0b": {
+          "airs_after_season": 10
+        }
+      }
     }
   },
   "sources": [
@@ -21106,8 +21196,13 @@
     },
     {
       "source": "wikipedia:en",
+      "id": "List of Stargate SG-1 episodes",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
       "id": "Stargate SG-1",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -21238,7 +21333,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
