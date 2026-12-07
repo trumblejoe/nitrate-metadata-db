@@ -82,6 +82,7 @@
     "sv": "Hos Musse (engelska: House of Mouse) är en animerad TV-serie i 52 avsnitt, producerad av Walt Disney Television, och ursprungligen visad 2001-2003. I serien, som är en vidareutveckling av Musses verkstad, och till viss del består av material från denna serie, driver Musse Pigg och hans vänner nattklubben \"Hos Musse\". Hit kommer olika karaktärer från Disneys filmer och TV-serier. Showen visar också en rad olika kortfilmer.",
     "uk": "Мишачий будинок (англ. House of Mouse) — анімаційний телесеріал Disney Television Animation, що вперше транслювався у 2001-2003 роках."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2001-01-13",
   "last_aired": "2003-12-24",
@@ -90,6 +91,9 @@
   ],
   "networks": [
     "American Broadcasting Company"
+  ],
+  "studios": [
+    "Disney Television Animation"
   ],
   "genres": [
     "children",
@@ -2346,12 +2350,83 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-pe7qqgz9",
+      "title": {
+        "en": "Mickey's Magical Christmas: Snowed in at the House of Mouse"
+      },
+      "overview": {
+        "en": "The club is snowed in, while the staff tries to get Donald into the Christmas spirit. Cartoons: Donald on Ice (1999), Pluto's Christmas Tree (1952), Mickey's Christmas Crisis (2000) (clip), The Nutcracker (1999), Mickey's Christmas Carol (1983)"
+      },
+      "aired": "2001-11-06",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of House of Mouse episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-tn6pdzz2",
+      "title": {
+        "en": "Mickey's House of Villains"
+      },
+      "overview": {
+        "en": "The villains take over the House of Mouse on Halloween. Cartoons: Trick or Treat (1952), Mickey's Mechanical House (1999), How to Haunt a House (1999), Lonesome Ghosts (1937), Dance of the Goofys (1999), Donald Duck and the Gorilla (1944), Donald's Halloween Scare (2000), Hansel and Gretel (1999)"
+      },
+      "aired": "2002-09-03",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of House of Mouse episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-pe7qqgz9",
+            "ep-tn6pdzz2"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -2419,7 +2494,17 @@
             "ep-49kyy7k3"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-pe7qqgz9": {
+          "airs_before_season": 2,
+          "airs_before_episode": 6
+        },
+        "ep-tn6pdzz2": {
+          "airs_before_season": 3,
+          "airs_before_episode": 19
+        }
+      }
     }
   },
   "sources": [
@@ -2446,6 +2531,11 @@
     {
       "source": "wikipedia:en",
       "id": "House of Mouse",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of House of Mouse episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -2562,7 +2652,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -2628,6 +2718,9 @@
       "source": "wikidata"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -2700,6 +2793,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

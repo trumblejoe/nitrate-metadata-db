@@ -53,6 +53,7 @@
     "vi": "Nguyên tử Betty (nguyên bản là Atomic Betty) là phim bộ hoạt hình. Phim được công chiếu tại Canada trên các kênh Teletoon và các kênh truyền hình khác của một số quốc gia.",
     "zh": "《原子贝蒂》（Atomic Betty），是加拿大的電視動畫。是由加拿大的動畫製作公司Atomic Cartoons所製作，並在加拿大的Teletoon播放。第1季是從2004年到2005日，全部共13集。第2季是從2005年10月7日到2006年6月23日，全部共3集。而第3季從2007年9月28日~2008年1月29日也是全13話播放完畢。中国大陆由CCTV-1播放，台灣由中華電視公司播放，香港版無線電視明珠台以廣東話播出。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2004-08-29",
   "last_aired": "2008-01-29",
@@ -64,6 +65,13 @@
     "Cartoon Network",
     "M6"
   ],
+  "studios": [
+    "Breakthrough Entertainment",
+    "Télé Images Productions",
+    "Atomic Cartoons",
+    "M6",
+    "Cartoon Network"
+  ],
   "genres": [
     "children",
     "science_fiction",
@@ -71,6 +79,7 @@
     "comedy"
   ],
   "runtime_minutes": 25,
+  "homepage": "https://web.archive.org/web/20100708072246/http://www.atomicbetty.com/",
   "external_ids": {
     "imdb": "tt0424603",
     "tmdb": "2030",
@@ -218,6 +227,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -296,6 +308,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -357,6 +372,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -15,6 +15,17 @@
     "ru": "Трэвис Т. Флори",
     "sv": "Travis T. Flory"
   },
+  "other_names": [
+    {
+      "lang": "it",
+      "name": "Travis Flory"
+    },
+    {
+      "lang": "it",
+      "name": "Tavis Flory"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1992-05-24",
   "birth_place": "San Bernardino",
   "biography": {
@@ -56,6 +67,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -93,6 +107,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

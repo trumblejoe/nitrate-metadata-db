@@ -115,6 +115,7 @@
     "uk": "Kid vs Kat («Кід ві-ес Кет» або «Кід версус Кет» — укр. «Дитина проти Кота») — канадський популярний мультсеріал, створений компанією «Studio B Productions», «Decode Entertainment» для «Jetix Europe» і «YTV». Мультсеріал присвячений напруженим взаєминам 10-річного хлопчика і кота, який насправді є космічним агентом. Цей мультсеріал був схожий сюжетом на ще один канадський мультсеріал «Моя зла рибка», тільки сюжет змінювався на хлопчика 13 років, у якого з'явилася рибка, яка була розумнішою вчених і хотіла захопити світ.",
     "zh": "《男孩和冤家猫》（Kid vs Kat），是加拿大的電視動畫。是由加拿大的動畫製作公司Studio B Productions, Decode Entertainment所製作，並在加拿大的YTV播放。第1季是從2008年10月25日到2009年11月30日，全部共26集。而第2季從2010年9月11日~2011年7月4日也是全26話播放完畢。台灣由尼克國際兒童頻道播放。香港版無線電視J2以廣東話播出。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2008-10-25",
   "last_aired": "2011-06-04",
@@ -124,6 +125,12 @@
   "networks": [
     "YTV"
   ],
+  "studios": [
+    "Jetix Europe",
+    "Studio B Productions",
+    "YTV",
+    "Disney XD"
+  ],
   "genres": [
     "children",
     "science_fiction",
@@ -131,6 +138,7 @@
     "fantasy"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://www.ytv.com/programming/shows/kidvskat/",
   "external_ids": {
     "imdb": "tt1307224",
     "tmdb": "17463",
@@ -1543,6 +1551,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1621,6 +1632,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1691,6 +1705,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

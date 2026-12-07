@@ -115,6 +115,7 @@
     "sv": "Kungen av Queens, även Kung av Queens (original: The King of Queens), är en amerikansk situationskomedi om arbetarklassparet Doug Heffernan och Carrie Heffernan (Kevin James och Leah Remini) som delar sitt hem i Rego Park, Queens, New York med Carries far (Jerry Stiller). Serien sändes ursprungligen på den amerikanska tv-kanalen CBS under åren 1998–2007. Serien spelades in i Sony Pictures Studios i Culver City, Kalifornien.",
     "tr": "The King of Queens (Queens'in Kralı) Amerikan NBC televizyon kanalı dizilerinden biridir. Aynı zamanda Türkiye'de CNBC-e tarafından bir süre yayınlanmıştır. Dizi, 9 sene boyunca yayında kalmıştır ve Amerika'da 2007 ve 2008 yıllarında en komik dizi seçilmiştir. İlk bölüm 21 Eylül 1998, son bölüm ise 14 Mayıs 2007'de gösterilmiştir."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1998-09-21",
   "last_aired": "2007-05-14",
@@ -124,10 +125,16 @@
   "networks": [
     "CBS"
   ],
+  "studios": [
+    "CBS Studios",
+    "CBS Productions",
+    "Sony Pictures Television"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://www.thekingofqueens.com",
   "external_ids": {
     "imdb": "tt0165581",
     "tmdb": "4238",
@@ -14132,6 +14139,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -14207,6 +14217,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -14280,6 +14293,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -13,6 +13,13 @@
     "pt-BR": "Rob Boutilier",
     "ru": "Роб Бутилье"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Robert Boutilier"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1971-08-26",
   "birth_place": "Halifax County",
   "biography": {
@@ -54,6 +61,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -85,6 +95,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
