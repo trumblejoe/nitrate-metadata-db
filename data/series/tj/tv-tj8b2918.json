@@ -108,18 +108,23 @@
     "ja": "ラブ、デス&ロボット（原題: Love, Death & Robots）は、動画配信サービスNetflixが配信しているアメリカ合衆国の成人向けテレビアニメシリーズ作品。映画監督のティム・ミラーとデヴィッド・フィンチャーが製作総指揮として携わっており、ミラーの設立したアニメ制作会社であるブラー・スタジオがプロデュースしている。また、ミラーは本作においてシリーズの企画および一部エピソードの監督も務めている。",
     "ko": "러브, 데스 + 로봇(영어: LOVE DEATH + ROBOTS)은 미국의 성인 SF 웹 애니메이션으로, 넷플릭스에서 방영된다. 2019년 3월 15일 시즌 1으로 18화가 공개되었다.",
     "nl": "Love, Death & Robots (ook wel geschreven als Love Death + Robots) is een Amerikaanse, digitaal geanimeerde anthologieserie. De reeks werd ontwikkeld voor een volwassen doelpubliek en ging op 15 maart 2019 in première op streamingdienst Netflix.",
-    "pt": "Love, Death & Robots (estilizado como LOVE DEATH + ROBOTS, e representado em forma de emoji como ❤️❌🤖), é uma série deanimação para adultos antológica criado por Tim Miller e transmitida pela Netflix. Produzido pela Blur Studio, consiste em episódios independentes que contêm diferentes narrativas e animações e são produzidos por diferentes estúdios de animação de vários países, explorando diversos gêneros; particularmente comédia, horror, ficção científica e fantasia. Cada episódio está conectado aos temas dos assuntos titulares. No entanto, nem todos os episódios incluem todos os três tópicos. Miller atua como showrunner e produtor ao lado de Joshua Donen, David Fincher e Jennifer Miller; a maioria dos episódios são escritos por Philip Gelatt, principalmente adaptando obras escritas.",
+    "pt": "Love, Death & Robots (estilizado como LOVE DEATH + R⬮BOTS, e representado em forma de emoji como ❤️❌🤖), é uma série animação para adultos antologia streaming de televisão criada por Tim Miller e transmitida no Netflix. Produzido pelo Blur Studio, consiste em episódios independentes que contêm diferentes narrativas e animações e são produzidos por diferentes estúdios de animação de vários países, explorando diversos gêneros; particularmente comédia, horror, ficção científica e fantasia. Cada episódio está conectado aos temas dos assuntos titulares. No entanto, nem todos os episódios incluem todos os três tópicos. Miller atua como showrunner e produtor ao lado de Joshua Donen, David Fincher e Jennifer Miller; a maioria dos episódios são escritos por Philip Gelatt, principalmente adaptando obras escritas.",
     "ru": "«Любо́вь. Смерть. Ро́боты», «Любовь, смерть и роботы» (англ. Love, Death & Robots, стилизовано как LOVE DEATH + ROBOTS и представлено в форме эмодзи как ❤️❌🤖) — американский анимационный сериал-антология, созданный по заказу потокового сервиса Netflix и рассчитанный на взрослую аудиторию.",
     "sv": "Love, Death & Robots är en amerikansk animerad thrillerserie vars första säsong hade premiär den 15 mars 2019. Första säsongen bestod av 18 avsnitt. Serien har blivit förnyad med en fjärde säsong. Serien är skapad av Tim Miller, som också medverkat i skrivandet av seriens manus.",
     "tr": "Love, Death & Robots; (LOVE DEATH + ROBOTS olarak stilize edilmiştir) Netflix'te yayınlanan animasyon, bilimkurgu ve seçki bir dizidir. 15 Mart 2019 tarihinde ilk sezon 18 bölüm olarak yayınlanmıştır. Dizinin yapımcılığını Joshua Donen, David Fincher, Jennifer Miller ve Tim Miller üstlenmektedir. Her bölüm farklı bir yerde ve farklı bir konu üzerinde durmaktadır. Dizi 1981 yılında yayınlanan bilimkurgu robot filmi olan Heavy Metal'dan esinlenilmiştir.",
     "uk": "«Любов, смерть і роботи» (англ. Love, Death & Robots, у титрах «LOVE DEATH + ROBOTS») — американський анімаційний телесеріал-антологія для дорослих. Цей серіал-антологія є переосмисленням і перезапуском анімаційного науково-фантастичного фільму-антології «Важкий метал» 1981 року. Серіал спродюсували Девід Фінчер і Тім Міллер. Кожен епізод в антології було створено різними анімаційними студіями.",
     "zh": "《愛x死x機器人》（英語：Love, Death & Robots）是一部美國獨立單元成人動畫劇集，由喬舒亞·泰布爾、大衛·芬奇、珍妮佛·米勒和提姆·米勒製作。每集由不同國家的團隊所製作。"
   },
+  "type": "scripted",
   "first_aired": "2019-03-15",
   "countries": [
     "US"
   ],
   "networks": [
+    "Netflix"
+  ],
+  "studios": [
+    "Blur Studio",
     "Netflix"
   ],
   "genres": [
@@ -2606,7 +2611,7 @@
     {
       "source": "wikidata",
       "id": "Q61740435",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -2671,7 +2676,7 @@
     {
       "source": "wikipedia:pt",
       "id": "Love, Death & Robots",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ru",
@@ -2796,6 +2801,9 @@
     "runtime_minutes": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2872,6 +2880,9 @@
       "source": "wikidata"
     },
     "title.zh-Hans": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

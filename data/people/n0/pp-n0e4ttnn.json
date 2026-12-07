@@ -10,6 +10,13 @@
     "zh": "维克多·马尔多纳多",
     "zh-Hant": "維克多・馬爾多納多"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Мальдонадо, Виктор"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1978",
   "birth_place": "Barcelona",
   "external_ids": {
@@ -21,7 +28,7 @@
     {
       "source": "wikidata",
       "id": "Q68631923",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -38,6 +45,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {
@@ -62,6 +72,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

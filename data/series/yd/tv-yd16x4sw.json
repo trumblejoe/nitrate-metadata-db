@@ -59,6 +59,7 @@
     "uk": "«Зоряні війни: Рух опору» (англ. «Star Wars Resistance») — науково-фантастичний американський анімаційний телесеріал виробництва кінокомпанії «Lucasfilm». Є спадкоємцем серіалу «Зоряні війни: Повстанці». Прем'єра відбулася у США на телеканалі «Disney Channel» 7 жовтня 2018 року.",
     "zh": "《星球大戰：抵抗勢力》（英語：Star Wars Resistance）是一部受日本動畫啟發的美國動畫電視劇，由Lucasfilm Animation公司製作。本劇於2018年10月7日在迪士尼頻道和迪士尼XD共同首播，其後在迪士尼频道播放。第二季也是最後一季於2019年10月6日播放。本劇於2020年1月26日在兩季後結束。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2018-10-07",
   "last_aired": "2020-01-26",
@@ -68,12 +69,17 @@
   "networks": [
     "Disney XD"
   ],
+  "studios": [
+    "The Walt Disney Company",
+    "Lucasfilm Animation"
+  ],
   "genres": [
     "science_fiction",
     "animation",
     "anime"
   ],
   "runtime_minutes": 24,
+  "homepage": "https://disneynow.go.com/shows/star-wars-resistance",
   "external_ids": {
     "imdb": "tt8336340",
     "tmdb": "79093",
@@ -636,14 +642,18 @@
       "overview": {
         "en": "When Captain Doza protests Yeager's imprisonment, Pyre decides he had exhausted his usefulness and has him and the Aces arrested. 4D, Doza's droid helper, tries to help Doza but is destroyed by Pyre. Meanwhile, Kaz, Neeku, Kel and Elia capture the platform control center so Kaz and CB-23 can infiltrate the detention cells. They soon discover a hyperdrive above their heads and realize the Colossus is a starship and start preparing for liftoff. At the same time, Agent Tierny manipulates Tam's resentment towards Kaz to motivate her into joining the First Order and reveals that Yeager knew who Kaz really is all this time. This is further supported when Tam lashes out at a captured Yeager for hiding Kaz's true identity this entire time. Kaz runs into Torra, who agrees to lead him to the cells. At one point, they are caught by a First Order astromech droid, who almost gives away their location before it is stopped by CB-23. They soon eavesdrop on a group of stormtroopers viewing a transmission from General Hux, proclaiming the end of the New Republic. Kaz can only watch in horror as Starkiller Base destroys his home of Hosnian Prime and his parents along with it.While Kaz and Torra rescue Yeager and Doza, the First Order decides to leave the planet immediately. Neeku flushes the stormtroopers out through the submerged portions of the Colossus. Yeager and Kaz cut off Tierny, Pyre and Tam at the First Order shuttle, but are cornered by the remaining stormtroopers. They attempt to reason with Tam, but she chooses to side with the First Order, as she is upset with them for lying to her. As Neeku gets the Colossus airborne, Doza frees the Aces and send them out to defend the ship from the First Order's TIE fighters. Aunt Z and Hype Fazon return to help, along with the pirates, and they take out the TIE fighters. Yeager is nearly shot down by Major Vonreg, but Kaz shoots Vonreg down first—as a Star Destroyer shows up. Everyone retreats to the hangar, and the Colossus jumps into hyperspace to meet the Resistance on D'Qar. Neeku reveals that he failed to enter the coordinates to D'Qar before jumping, so the crew has no way of knowing where they will end up."
       },
+      "aired": "2019-03-10",
       "sources": [
         {
           "source": "wikipedia:en",
           "id": "List of Star Wars Resistance episodes",
-          "retrieved": "2026-12-06"
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "overview.en": {
           "source": "wikipedia:en"
         },
@@ -660,14 +670,18 @@
       "overview": {
         "en": "When Captain Doza protests Yeager's imprisonment, Pyre decides he had exhausted his usefulness and has him and the Aces arrested. 4D, Doza's droid helper, tries to help Doza but is destroyed by Pyre. Meanwhile, Kaz, Neeku, Kel and Elia capture the platform control center so Kaz and CB-23 can infiltrate the detention cells. They soon discover a hyperdrive above their heads and realize the Colossus is a starship and start preparing for liftoff. At the same time, Agent Tierny manipulates Tam's resentment towards Kaz to motivate her into joining the First Order and reveals that Yeager knew who Kaz really is all this time. This is further supported when Tam lashes out at a captured Yeager for hiding Kaz's true identity this entire time. Kaz runs into Torra, who agrees to lead him to the cells. At one point, they are caught by a First Order astromech droid, who almost gives away their location before it is stopped by CB-23. They soon eavesdrop on a group of stormtroopers viewing a transmission from General Hux, proclaiming the end of the New Republic. Kaz can only watch in horror as Starkiller Base destroys his home of Hosnian Prime and his parents along with it.While Kaz and Torra rescue Yeager and Doza, the First Order decides to leave the planet immediately. Neeku flushes the stormtroopers out through the submerged portions of the Colossus. Yeager and Kaz cut off Tierny, Pyre and Tam at the First Order shuttle, but are cornered by the remaining stormtroopers. They attempt to reason with Tam, but she chooses to side with the First Order, as she is upset with them for lying to her. As Neeku gets the Colossus airborne, Doza frees the Aces and send them out to defend the ship from the First Order's TIE fighters. Aunt Z and Hype Fazon return to help, along with the pirates, and they take out the TIE fighters. Yeager is nearly shot down by Major Vonreg, but Kaz shoots Vonreg down first—as a Star Destroyer shows up. Everyone retreats to the hangar, and the Colossus jumps into hyperspace to meet the Resistance on D'Qar. Neeku reveals that he failed to enter the coordinates to D'Qar before jumping, so the crew has no way of knowing where they will end up."
       },
+      "aired": "2019-03-17",
       "sources": [
         {
           "source": "wikipedia:en",
           "id": "List of Star Wars Resistance episodes",
-          "retrieved": "2026-12-06"
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "overview.en": {
           "source": "wikipedia:en"
         },
@@ -1207,12 +1221,341 @@
           "source": "wikipedia:en"
         }
       }
+    },
+    {
+      "id": "ep-8cnvrmb7",
+      "title": {
+        "en": "The Search for Kaz"
+      },
+      "aired": "2018-12-10",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Star Wars Resistance episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-7gbd0afc",
+      "title": {
+        "en": "Dart and Cover"
+      },
+      "aired": "2018-12-10",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Star Wars Resistance episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-qyna789z",
+      "title": {
+        "en": "Neeku's Reward"
+      },
+      "aired": "2018-12-10",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Star Wars Resistance episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-cwtt6vnq",
+      "title": {
+        "en": "When Thieves Drop By"
+      },
+      "aired": "2018-12-17",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Star Wars Resistance episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-gxpht2zv",
+      "title": {
+        "en": "Treasure Chest"
+      },
+      "aired": "2018-12-17",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Star Wars Resistance episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-v9f14a88",
+      "title": {
+        "en": "G-LN"
+      },
+      "aired": "2018-12-17",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Star Wars Resistance episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-8njxfbq0",
+      "title": {
+        "en": "Bucket's Quest"
+      },
+      "aired": "2018-12-23",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Star Wars Resistance episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-wmnk2y81",
+      "title": {
+        "en": "Unmotivated"
+      },
+      "aired": "2018-12-24",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Star Wars Resistance episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-atyhpg2p",
+      "title": {
+        "en": "The Need for Speed"
+      },
+      "aired": "2018-12-24",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Star Wars Resistance episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-wsdyw75w",
+      "title": {
+        "en": "Sixty Seconds to Destruction"
+      },
+      "aired": "2018-12-31",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Star Wars Resistance episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-q9vdr0d9",
+      "title": {
+        "en": "Buggles' Day Out"
+      },
+      "aired": "2018-12-31",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Star Wars Resistance episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-t3k3n426",
+      "title": {
+        "en": "The Rematch"
+      },
+      "aired": "2018-12-31",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Star Wars Resistance episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-8cnvrmb7",
+            "ep-7gbd0afc",
+            "ep-qyna789z",
+            "ep-cwtt6vnq",
+            "ep-gxpht2zv",
+            "ep-v9f14a88",
+            "ep-8njxfbq0",
+            "ep-wmnk2y81",
+            "ep-atyhpg2p",
+            "ep-wsdyw75w",
+            "ep-q9vdr0d9",
+            "ep-t3k3n426"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -1263,14 +1606,64 @@
             "ep-rvca9njn"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-7gbd0afc": {
+          "airs_before_season": 1,
+          "airs_before_episode": 12
+        },
+        "ep-8cnvrmb7": {
+          "airs_before_season": 1,
+          "airs_before_episode": 12
+        },
+        "ep-8njxfbq0": {
+          "airs_before_season": 1,
+          "airs_before_episode": 12
+        },
+        "ep-atyhpg2p": {
+          "airs_before_season": 1,
+          "airs_before_episode": 12
+        },
+        "ep-cwtt6vnq": {
+          "airs_before_season": 1,
+          "airs_before_episode": 12
+        },
+        "ep-gxpht2zv": {
+          "airs_before_season": 1,
+          "airs_before_episode": 12
+        },
+        "ep-q9vdr0d9": {
+          "airs_before_season": 1,
+          "airs_before_episode": 12
+        },
+        "ep-qyna789z": {
+          "airs_before_season": 1,
+          "airs_before_episode": 12
+        },
+        "ep-t3k3n426": {
+          "airs_before_season": 1,
+          "airs_before_episode": 12
+        },
+        "ep-v9f14a88": {
+          "airs_before_season": 1,
+          "airs_before_episode": 12
+        },
+        "ep-wmnk2y81": {
+          "airs_before_season": 1,
+          "airs_before_episode": 12
+        },
+        "ep-wsdyw75w": {
+          "airs_before_season": 1,
+          "airs_before_episode": 12
+        }
+      }
     }
   },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q52346040",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -1300,12 +1693,12 @@
     {
       "source": "wikipedia:en",
       "id": "List of Star Wars Resistance episodes",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
       "id": "Star Wars Resistance",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -1414,6 +1807,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1495,6 +1891,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1562,6 +1961,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

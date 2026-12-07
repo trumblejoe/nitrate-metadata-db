@@ -10,6 +10,13 @@
     "ru": "Ли Родригес",
     "zh": "李·羅德奎茲"
   },
+  "other_names": [
+    {
+      "lang": "id",
+      "name": "LaRhonza Lee Rodriguez"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1999-11-28",
   "birth_place": "Fresno",
   "biography": {
@@ -24,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q97014913",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -51,6 +58,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -73,6 +83,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

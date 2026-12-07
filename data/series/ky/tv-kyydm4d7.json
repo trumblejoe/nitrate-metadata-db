@@ -145,6 +145,7 @@
     "vi": "Tengen Toppa Gurren Lagann (天元突破グレンラガン) thường được gọi tắt thành Gurren Lagann là anime chủ đề mecha thực hiện bởi Gainax và đồng sản xuất bởi Aniplex và Konami. Nó kéo dài 27 tập trên TV Tokyo của Nhật Bản từ ngày 1 tháng 4 đến 30 tháng 9 năm 2007. Anime được đạo diễn bởi Imaishi Hiroyuki, kịch bản viết bởi nhà biên kịch kỳ cựu Nakashima Kazuki đã được phát triển từ sự tham gia của các nhà làm anime nổi tiếng trong Abenobashi theo chủ đề Mecha của cùng một phòng thu. Anime giành nhiều giải thưởng tại Liên hoan anime quốc tế Tokyo, Animation Kobe và Liên hoan Nghệ thuật Truyền thông Nhật Bản.",
     "zh": "《天元突破 紅蓮螺巖》（日語：天元突破グレンラガン）是由GAINAX、Aniplex、科樂美數位娛樂（KDE-J）所製作的機器人動畫，於2007年4月1日開始逢星期日8:30-9:00放映，獲選為2007年第11屆日本新媒體動漫藝術節動畫部門優秀獎。台灣於2009年4月28日起每週一至五21:00-21:30在Animax Asia播出，次日（2009年4月29日）起在香港開播。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2007-04-01",
   "last_aired": "2007-09-30",
@@ -154,6 +155,9 @@
   "networks": [
     "TX Network"
   ],
+  "studios": [
+    "Gainax"
+  ],
   "genres": [
     "anime",
     "comedy",
@@ -161,6 +165,7 @@
     "science_fiction"
   ],
   "runtime_minutes": 25,
+  "homepage": "http://www.gurren-lagann.net",
   "external_ids": {
     "anidb": "4575",
     "imdb": "tt0948103",
@@ -187,7 +192,7 @@
     {
       "source": "wikidata",
       "id": "Q4277",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:de",
@@ -309,6 +314,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -375,6 +383,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.de": {
       "source": "wikidata"
     },
@@ -436,6 +447,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

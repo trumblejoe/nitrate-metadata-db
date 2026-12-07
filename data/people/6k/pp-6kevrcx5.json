@@ -11,6 +11,7 @@
     "sv": "Tony Morales",
     "uk": "Тоні Моралес"
   },
+  "gender": "male",
   "birth_place": "California",
   "external_ids": {
     "imdb": "nm0602782",
@@ -21,7 +22,7 @@
     {
       "source": "wikidata",
       "id": "Q99675227",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -35,6 +36,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

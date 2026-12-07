@@ -68,6 +68,7 @@
     "uk": "«Чужий: Земля» (англ. Alien: Earth) – науково-фантастичний телесеріал жахів, оснований на франшизі «Чужий». Сценаристом та шоуранером став Ной Гоулі. Це приквел, дія якого розгортається за два роки до подій фільму «Чужий» 1979 року. У головних ролях: Сідні Чендлер, Алекс Лотер, Семюел Бленкін, Тімоті Оліфант, Ессі Девіс і Адарш Гурав. Серіал спільно вироблено FX Productions, Scott Free Productions і 26 Keys Productions, вихід відбувся на FX на Hulu 12 серпня 2025 року.",
     "zh": "《異形：地球》（英語：Alien: Earth）是一部2025年發行的科幻恐怖電視影集，該劇集之節目統籌為諾亞·霍利，是《異形》電影系列的首部電視劇。該劇為1979年電影《異形》的前傳，故事時間線設定在該電影事件發生前兩年。主演陣容包含西德尼·錢德勒、亞歷克斯‧勞瑟、薩繆爾·布倫金、艾絲·戴維斯和阿達什·古拉夫。"
   },
+  "type": "scripted",
   "first_aired": "2025-08-12",
   "countries": [
     "US"
@@ -76,9 +77,14 @@
     "FX on Hulu",
     "FX"
   ],
+  "studios": [
+    "FX Productions",
+    "Scott Free Productions"
+  ],
   "genres": [
     "science_fiction"
   ],
+  "homepage": "https://www.fxnetworks.com/shows/alien-earth",
   "external_ids": {
     "imdb": "tt13623632",
     "tmdb": "157239",
@@ -475,7 +481,7 @@
     {
       "source": "wikidata",
       "id": "Q116200246",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -619,6 +625,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -694,6 +703,9 @@
     "overview.zh": {
       "source": "wikipedia:zh"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -761,6 +773,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

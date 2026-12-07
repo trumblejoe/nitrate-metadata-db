@@ -6,6 +6,7 @@
     "es": "Alberto Mielgo",
     "nl": "Alberto Mieglo"
   },
+  "gender": "male",
   "external_ids": {
     "wikidata": "Q71090858"
   },
@@ -13,11 +14,14 @@
     {
       "source": "wikidata",
       "id": "Q71090858",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
