@@ -68,6 +68,7 @@
     "uk": "«Айтівці» (також «Комп'ютерники», англ. The IT Crowd — «Люди з інформаційних технологій») — британський телесеріал-комедія ситуацій, знятий за сценарієм Грехема Лайнхена і спродюсований Ешем Аталлой для телеканалу Channel 4. Випущено 4 сезони по 6 серій в кожному та спеціальний випуск.",
     "zh": "《IT狂人》（英語：The IT Crowd，发音为/ˈɪt/或/ˌaɪˈtiː/）是英国第四台的一部情景喜剧，编剧为格雷厄姆·莱恩汉，制片人为阿什·阿塔拉（Ash Atalla）。该剧于2006年2月3日首播，共播出4季25集，于2013年9月27日以一部特别篇完结。《IT狂人》获得了多个奖项和提名，包括英国学术电视奖和艾美奖。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2006-02-03",
   "last_aired": "2013-09-27",
@@ -77,9 +78,13 @@
   "networks": [
     "Channel 4"
   ],
+  "studios": [
+    "Fremantle"
+  ],
   "genres": [
     "comedy"
   ],
+  "homepage": "http://www.channel4.com/programmes/the-it-crowd",
   "external_ids": {
     "imdb": "tt0487831",
     "tmdb": "2490",
@@ -1691,12 +1696,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-4cqc2dv2",
+      "title": {
+        "en": "The Internet Is Coming"
+      },
+      "overview": {
+        "en": "Jen falls for a flirtatious coffee barista and recommends her colleagues to try the place, but when Roy goes, he gets a bad cup of coffee from a \"small man\" barista. After getting negative feedback from Jen concerning his Web show on board games, Moss is encouraged by Douglas to wear women's trousers to boost his confidence. Jen and Roy visit the coffee shop, but Roy's presence distracts Jen's barista and she is served bad coffee. Meanwhile, Roy places a complaint on a Post-It note at the counter the small barista is working and leaves with Jen. When she tosses the coffee aside, she splashes it on a homeless woman, while the short-statured barista confronts Roy and is then hit by a van with breasts, a promotion backed by Douglas. A video of Jen and Roy's behaviour soon goes viral and reveals their identity. Jen and Roy turn to Moss, who makes his pepper spray into a useful product, but it backfires during a demonstration. Elsewhere, Douglas participates in The Secret Millionaire and tries to relate with some youths, but goes on the run from the police after serving them alcohol. Before going into hiding in the IT department, he asks Jen, Roy, and Moss to take over the company until the statute of limitations run out. The end credits sequence shows how Reynholm Industries is revolutionised with the former IT trio in charge."
+      },
+      "aired": "2013-09-27",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The IT Crowd episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-4cqc2dv2"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -1741,7 +1784,12 @@
             "ep-51c85xws"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-4cqc2dv2": {
+          "airs_after_season": 4
+        }
+      }
     }
   },
   "sources": [
@@ -1763,6 +1811,11 @@
     {
       "source": "wikipedia:de",
       "id": "The IT Crowd",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of The IT Crowd episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -1877,6 +1930,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1884,7 +1940,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -1947,6 +2003,9 @@
       "source": "wikipedia:zh"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -2013,6 +2072,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

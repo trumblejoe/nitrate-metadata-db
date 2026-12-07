@@ -12,6 +12,13 @@
     "nl": "Sam Jones",
     "ru": "Сэм Джонс"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "James Samuel Jones"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1966-04-07",
   "biography": {
     "en": "Sam Jones is an American photographer and film director known for his portraits of prominent public figures, including U.S. President Barack Obama, Sandra Bullock, George Clooney, Bob Dylan, Kristen Stewart, Robert Downey Jr., Amy Adams, and Jack Nicholson. His photography has appeared on the covers of publications such as Vanity Fair, Rolling Stone, Esquire, GQ, Time, Entertainment Weekly, and Men's Journal."
@@ -49,6 +56,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -77,6 +87,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

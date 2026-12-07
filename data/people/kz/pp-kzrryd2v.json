@@ -15,6 +15,17 @@
     "ru": "Лидди Кларк",
     "sv": "Liddy Clark"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Elizabeth Ann Clark"
+    },
+    {
+      "lang": "en",
+      "name": "Elizabeth Anne Clark"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1953-11-06",
   "birth_place": "Adelaide",
   "biography": {
@@ -56,6 +67,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -93,6 +107,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

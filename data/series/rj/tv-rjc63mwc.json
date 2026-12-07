@@ -70,6 +70,7 @@
     "th": "ลา อุซูร์ปาโดรา (สเปน: La usurpadora) เป็นเทเลโนเบล่าของเม็กซิโก ที่สร้างโดย อิเนส โรเดน่า โดยออกอากาศทางช่องลัสเอสเตรยัส เมื่อวันที่ 9 กุมภาพันธ์ ถึงวันที่ 24 กรกฎาคม พ.ศ. 2541 ซีรีส์นำแสดงโดยกาเบรียลา สพานิก และเฟอร์นันโด โคลุงกา",
     "uk": "«Узурпаторка» (ісп. La usurpadora) — мексиканська теленовела виробництва компанії Televisa. У головних ролях Габріела Спанік і Фернандо Колунга. Прем'єрний показ відбувся на каналі Las Estrellas 9 лютого — 24 липня 1998 року."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1998-02-09",
   "last_aired": "1998-07-24",
@@ -78,6 +79,9 @@
   ],
   "networks": [
     "Las Estrellas"
+  ],
+  "studios": [
+    "Grupo Televisa"
   ],
   "runtime_minutes": 45,
   "external_ids": {
@@ -319,6 +323,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -386,6 +393,9 @@
       "source": "wikidata"
     },
     "title.uk": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

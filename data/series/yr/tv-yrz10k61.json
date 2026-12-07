@@ -82,6 +82,7 @@
     "uk": "«Шиттс-Крік» (англ. Schitt's Creek, \"Затока Шитта\", стилізовано як Schitt$ Creek) — канадський телевізійний серіал-ситком, створений Юджином і Деніелом Леві. Прем'єра телешоу відбулася 13 січня 2015 року на телеканалі CBC Television.",
     "zh": "《富家窮路》（英語：Schitt's Creek）是一部加拿大電視情景喜劇，於2015年1月13日在CBC上映。是由丹·列维和他的父親尤金·列维創作的加拿大電視情景喜劇，於2015年至2020年在CBC播出。它由6個季80集組成。由Not a Real Company Productions和CBC製作，該系列講述了以前富有的羅斯家族的考驗和磨難。在他們的業務經理挪用了家族企業Rose Video之後，這個家庭失去了財富，並搬到了他們曾經開玩笑購買的小鎮施特溪（Schitt's Creek）。現在住在汽車旅館的強尼（尤金·列维飾）和莫伊拉（凯瑟琳·奥哈拉飾）——以及他們的成年子女大衛（丹·列维飾）和艾莉克絲（安妮·墨菲飾）——必須適應沒有財富的生活。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2015-01-13",
   "last_aired": "2020-04-07",
@@ -94,6 +95,7 @@
   "genres": [
     "comedy"
   ],
+  "homepage": "https://gem.cbc.ca/schitts-creek",
   "external_ids": {
     "imdb": "tt3526078",
     "tmdb": "61662",
@@ -4515,12 +4517,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-sqpbf47x",
+      "title": {
+        "en": "Best Wishes, Warmest Regards: A Schitt's Creek Farewell"
+      },
+      "overview": {
+        "en": "A retrospective behind-the-scenes documentary about the making of the series."
+      },
+      "aired": "2020-04-07",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Schitt's Creek episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-sqpbf47x"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -4631,7 +4671,12 @@
             "ep-rkanvzd3"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-sqpbf47x": {
+          "airs_after_season": 6
+        }
+      }
     }
   },
   "sources": [
@@ -4658,6 +4703,11 @@
     {
       "source": "wikipedia:de",
       "id": "Schitt’s Creek",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Schitt's Creek episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -4777,6 +4827,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -4784,7 +4837,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -4919,6 +4972,9 @@
       "source": "wikidata"
     },
     "title.zh-Hans": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

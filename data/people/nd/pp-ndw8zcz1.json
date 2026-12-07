@@ -3,6 +3,13 @@
   "name": {
     "en": "Angus Miller"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Angus Miller (actor)"
+    }
+  ],
+  "gender": "male",
   "birth_place": "Dundee",
   "biography": {
     "en": "Angus Miller is a Scottish television, stage, film, and voice actor from Dundee. He is best known for his role as Donnie Russell in the BBC crime drama Shetland."
@@ -40,7 +47,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

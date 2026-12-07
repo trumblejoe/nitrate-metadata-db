@@ -8,6 +8,13 @@
     "nl": "Jamie Lee",
     "ru": "Джэми Ли"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jamie Amanda Lee"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1983-03-15",
   "birth_place": "Dallas",
   "biography": {
@@ -49,6 +56,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -65,6 +75,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

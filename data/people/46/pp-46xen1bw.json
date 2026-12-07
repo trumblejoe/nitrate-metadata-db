@@ -17,6 +17,13 @@
     "ru": "Арон Абрамс",
     "sv": "Aron Abrams"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Абрамс, Арон"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1960-02-03",
   "death_date": "2010-12-25",
   "birth_place": "Emerson",
@@ -62,6 +69,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -105,6 +115,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

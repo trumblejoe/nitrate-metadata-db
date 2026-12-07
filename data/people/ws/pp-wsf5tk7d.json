@@ -6,6 +6,13 @@
     "nl": "Wendy Molyneux",
     "ru": "Венди Молино"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Wendy Molyneux Drake"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm2203779",
     "tmdb": "1251983",
@@ -28,6 +35,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -38,6 +48,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

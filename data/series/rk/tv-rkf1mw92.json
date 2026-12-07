@@ -63,6 +63,7 @@
     "uk": "Табір Лазло (англ. Camp Lazlo) — американський анімаційний телесеріал, створений Джо Мюрреем, який виходив на Cartoon Network в 2005—2008 роках протягом п'яти сезонів і загальною кількістю в 61 серії.",
     "zh": "《瘋狂夏令營》（英語：Camp Lazlo）是美國時代華納公司旗下的Cartoon Network Studios製作的動畫影集，於2005年首播。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2005-07-08",
   "last_aired": "2008-03-27",
@@ -72,12 +73,18 @@
   "networks": [
     "Cartoon Network"
   ],
+  "studios": [
+    "Cartoon Network Studios",
+    "Toei Animation",
+    "Fuji Television"
+  ],
   "genres": [
     "children",
     "comedy",
     "adventure"
   ],
   "runtime_minutes": 22,
+  "homepage": "https://www.cartoonnetworkme.com/show/camp-lazlo",
   "external_ids": {
     "imdb": "tt0419315",
     "tmdb": "557",
@@ -260,6 +267,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -344,6 +354,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -417,6 +430,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
