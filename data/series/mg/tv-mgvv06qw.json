@@ -53,6 +53,7 @@
     "uk": "«Декстер: Нова кров» (англ. Dexter: New Blood) — американський мінісеріал, анонсований у жовтні 2020 року. Є продовженням серіалу «Декстер». Мінісеріал складається з 10 епізодів. Майкл Голл через вісім років після виходу восьмого сезону знову виконав роль Декстера Моргана. Прем'єра в США відбулася 7 листопада 2021 року на каналі Showtime.",
     "zh": "《夢魘殺魔：殺魔新生》（英語：Dexter: New Blood，中國大陸譯：《嗜血法醫：新血》）是由克萊德·菲利普斯（Clyde Phillips）為Showtime電視台開發的美國犯罪懸疑迷你劇。作為電視劇《夢魘殺魔》（Dexter，2006-2013）的續集，該劇由麥克·C·霍爾（Michael C. Hall）和詹妮佛·卡本特（Jennifer Carpenter）分別回歸飾演德克斯特（Dexter）和黛布拉·摩根（Debra Morgan），並加入了傑克·阿爾特·瓊斯（Julia Alcott）、阿蘭諾米勒（Alano Miller）和克蘭西布朗（Clancy Brown）等新演員。故事設定在原劇結局「還記得怪物嗎？」（Remember the Monsters?，2013年播出）的十年後。本劇於2021年11月7日至2022年1月9日在Showtime電視台播出。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2021-11-07",
   "last_aired": "2025-01-06",
@@ -63,12 +64,16 @@
     "Showtime",
     "SkyShowtime"
   ],
+  "studios": [
+    "Showtime"
+  ],
   "genres": [
     "crime",
     "drama",
     "mystery"
   ],
   "runtime_minutes": 51,
+  "homepage": "https://www.sho.com/dexter-new-blood/",
   "external_ids": {
     "imdb": "tt14164730",
     "tmdb": "131927",
@@ -662,6 +667,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -734,6 +742,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -792,6 +803,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

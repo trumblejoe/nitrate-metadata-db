@@ -65,6 +65,7 @@
     "vi": "Kill Me Heal Me (tiếng Hàn: 킬미,힐미; Romaja: Kilmi, Hilmi), là một bộ phim truyền hình đầu năm 2015, với sự tham gia của Hwang Jung-eum, Ji Sung, Park Seo-joon, Oh Min-seok và Kim Yoo-ri. Phim được chiếu tại MBC, vào mỗi thứ 4, thứ 5 mỗi tuần. Tập đầu tiên chiếu vào ngày 7 tháng 1 năm 2015.",
     "zh": "《Kill Me Heal Me》（韓語：킬미 힐미），為韓國MBC於2015年1月7日起播出的水木連續劇，由《伊甸園之東》、《醜聞》導演金镇滿執導與《擁抱太陽的月亮》陳秀完作家執筆，並加入神秘推理情節，描寫擁有七重人格的主角車道賢（池晟飾）與精神科醫生吳悧珍（黃正音飾）的愛情故事，為首次有韓劇使用的題材。本劇是池晟與黃正音時隔一年多繼《秘密》後再度合作。此劇由於題材創新，故事高潮迭起，池晟在劇中所飾演的七種人格，每種人格的分別皆能清楚演繹，展現演員的精湛演技而廣受好評。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2015-01-07",
   "last_aired": "2015-03-12",
@@ -74,12 +75,16 @@
   "networks": [
     "MBC TV"
   ],
+  "studios": [
+    "Pan Entertainment"
+  ],
   "genres": [
     "drama",
     "comedy",
     "romance"
   ],
   "runtime_minutes": 60,
+  "homepage": "http://www.imbc.com/broad/tv/drama/kmhm/",
   "external_ids": {
     "imdb": "tt4339192",
     "tmdb": "62266",
@@ -229,6 +234,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -298,6 +306,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -356,6 +367,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
