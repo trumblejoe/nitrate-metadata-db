@@ -69,6 +69,7 @@
     "uk": "«Втікачі» (англ. Runaways) — американський супергеройський підлітковий телесеріал за мотивами коміксу Marvel «Втікачі».",
     "zh": "《漫威離家童盟》（英語：Marvel's Runaways）或簡稱《離家童盟》（英語：Runaways）是2017年美國Hulu推出的網絡劇，由喬許·施瓦茨和史蒂芬妮·薩瓦吉創作。此網絡劇改編自漫威漫畫同名英雄團隊，故事設於漫威電影宇宙（MCU）中，與漫威電影宇宙系列電影和其他漫威電影宇宙電視劇共享同一世界觀。此作品由ABC標誌工作室、漫威電視和虛假帝國製作公司出品，施瓦茨和薩瓦吉則為節目統籌。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2017-11-21",
   "last_aired": "2019-12-13",
@@ -78,6 +79,11 @@
   "networks": [
     "Hulu"
   ],
+  "studios": [
+    "ABC Signature",
+    "Hulu",
+    "Marvel Television"
+  ],
   "genres": [
     "action",
     "fantasy",
@@ -85,6 +91,7 @@
     "drama"
   ],
   "runtime_minutes": 49,
+  "homepage": "https://www.hulu.com/marvels-runaways",
   "external_ids": {
     "imdb": "tt1236246",
     "tmdb": "67466",
@@ -121,9 +128,10 @@
         "en": "Reunion"
       },
       "overview": {
-        "en": "\"Reunion\" is the pilot and first episode of the American television series Runaways, based on Marvel Comics superhero team of the same name. It is set in the Marvel Cinematic Universe (MCU), sharing continuity with the films and other television series of the franchise. The pilot was written by series creators Josh Schwartz and Stephanie Savage, with Brett Morgen directing.",
+        "en": "A girl named Destiny is \"rescued\" by the Church of Gibborim from two muggers, who were actually trying to save her. Friends Alex Wilder, Nico Minoru, Karolina Dean, Gert Yorkes, Chase Stein, and Molly Hernandez have grown apart since the death of Nico's sister, Amy, two years earlier. Alex uses a meeting for their parents' group the Pride to reach out to the others, but they turn him down. They later change their minds: Karolina removes her Church of Gibborim bracelet at a party, sees her hands glowing, and loses consciousness. Chase rescues her from being raped; because of this, Chase stands Gert up for a study session, and she picks up her adopted sister Molly, who has discovered that she has super strength and that their parents have a creature in the basement; and Nico arrives after failing to contact Amy's spirit in a ritual. The gathering is awkward, but they soon discover a secret passage in the house that leads to their parents sacrificing Destiny in a ritual. Molly's camera flash is seen by the parents.",
         "pt": "\"Reunion\" (em português, \"Reunião\") é o piloto e o primeiro episódio da série de televisão norte-americana Runaways, baseada na equipe de super-heróis homônima da Marvel Comics. É situada no Universo Cinematográfico Marvel, compartilhando continuidade com os filmes e as outras séries de televisão da franquia. O piloto foi escrito pelos criadores da série Josh Schwartz e Stephanie Savage, com direção de Brett Morgen."
       },
+      "aired": "2017-11-21",
       "external_ids": {
         "imdb": "tt6495768",
         "wikidata": "Q44040575"
@@ -142,7 +150,7 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Reunion (Runaways)",
+          "id": "List of Runaways episodes",
           "retrieved": "2026-12-07"
         },
         {
@@ -152,6 +160,9 @@
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "credits": {
           "source": "wikidata"
         },
@@ -1011,6 +1022,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1092,6 +1106,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -1153,6 +1170,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

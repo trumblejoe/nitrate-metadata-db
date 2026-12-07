@@ -5,6 +5,13 @@
     "nl": "Tim Bricknell",
     "sv": "Tim Bricknell"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Timothy Bricknell"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0108618",
     "tmdb": "21654",
@@ -27,6 +34,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -34,6 +44,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

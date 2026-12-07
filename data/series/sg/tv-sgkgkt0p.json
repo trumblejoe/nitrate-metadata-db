@@ -76,6 +76,7 @@
     "vi": "DARLING in the FRANXX (Nhật: ダーリン・イン・ザ・フランキス, Hepburn: Dārin in za Furankisu), được viết tắt là DarliFra (ダリフラ, DariFura), là một sê-ri anime truyền hình khoa học viễn tưởng Nhật Bản năm 2018 được A-1 Pictures sản xuất và Trigger vẽ hoạt hoạ công chiếu vào ngày 13 tháng 1 năm 2018. Bộ phim đã được công bố tại triển lãm Anime Expo 2017 vào tháng 7 năm 2017. Một bộ manga được Yabuki Kentaro chuyển thể và một manga truyện tranh 4 khung tranh bắt đầu tuần tự hóa vào ngày 14 tháng 1 năm 2018.",
     "zh": "《DARLING in the FRANXX》（日語：ダーリン・イン・ザ・フランキス）是由TRIGGER和A-1 Pictures共同製作的日本原創機器人動畫作品，於2017年7月在Anime Expo公布作品消息，於2018年1月13日起東京都會電視台首播。官方简称为Darli-fra（ダリフラ）。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2018-01-13",
   "last_aired": "2018-07-07",
@@ -85,10 +86,15 @@
   "networks": [
     "Tokyo MX"
   ],
+  "studios": [
+    "Trigger",
+    "CloverWorks"
+  ],
   "genres": [
     "anime",
     "science_fiction"
   ],
+  "homepage": "https://darli-fra.jp/",
   "external_ids": {
     "anidb": "13259",
     "imdb": "tt7865090",
@@ -1049,6 +1055,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1118,6 +1127,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1173,6 +1185,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -29,6 +29,13 @@
     "zh-Hans": "卡尔·马克维斯",
     "zh-Hant": "卡爾·馬克維斯"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "卡尔·马克维奇"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1963-08-29",
   "birth_place": "Vienna",
   "biography": {
@@ -43,7 +50,7 @@
     {
       "source": "wikidata",
       "id": "Q684168",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -68,6 +75,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -149,6 +159,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -57,6 +57,7 @@
     "tr": "Taboo, 2017 yapımı İngiliz dram dizisi. 7 Ocak 2017'de gösterime girmiştir. Tom Hardy, Edward Hardy, Steven Knight tarafından yaratılmıştır. Tom Hardy aynı zamanda dizide başroldür. Yönetmenliği ise Kristoffer Nyholm ile Anders Engström paylaşır.",
     "uk": "«Табу» (англ. Taboo) — британський драматичний восьмисерійний телесеріал, за сценарієм Стівена Найта, розповідає про авантюриста Джеймса Ділейні, який повертається до Лондона з Африки, аби помститися за вбивство свого батька."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2017-01-07",
   "last_aired": "2017-02-25",
@@ -67,12 +68,17 @@
     "BBC One",
     "FX"
   ],
+  "studios": [
+    "Scott Free Productions",
+    "Hardy Son & Baker"
+  ],
   "genres": [
     "drama",
     "history",
     "thriller"
   ],
   "runtime_minutes": 57,
+  "homepage": "http://www.bbc.co.uk/programmes/b088s45m",
   "external_ids": {
     "imdb": "tt3647998",
     "tmdb": "65708",
@@ -518,6 +524,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -590,6 +599,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -648,6 +660,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
