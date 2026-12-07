@@ -158,6 +158,26 @@ class ProvenanceTest {
     }
 
     @Test
+    fun `a special the sources no longer list is removed, unless a contributor added to it`() {
+        val importedSpecial = EXAMPLE_SERIES.episodes.single { it.id == SPECIAL }.copy(
+            sources = listOf(EntrySource("wikipedia:en", "List of The Lighthouse Keepers episodes", "2026-12-06")),
+            provenance = mapOf("title.en" to Provenance("wikipedia:en"), "aired" to Provenance("wikipedia:en")),
+        )
+        val old = sourced.copy(episodes = sourced.episodes.map { if (it.id == SPECIAL) importedSpecial else it }, provenance = sourced.provenance + ("orderings.aired" to Provenance("wikipedia:en")))
+        val aired = old.orderings.getValue("aired")
+        val fresh = old.copy(
+            episodes = old.episodes.filter { it.id != SPECIAL },
+            orderings = mapOf("aired" to aired.copy(seasons = aired.seasons.filter { it.number != 0 }, specials = emptyMap())),
+            sources = listOf(wikidataRecord, wikipediaRecord),
+        )
+        // The example's other orderings place the special too; only the aired one is imported here.
+        fun merged(old: Series) = series(ImportMerger(note = { }).merge(json(old.copy(orderings = old.orderings.filterKeys { it == "aired" })), json(fresh), isSeries = true, what = "test"))
+        assertFalse(merged(old).episodes.any { it.id == SPECIAL }, "only imports gave it values: it goes")
+        val touched = old.copy(episodes = old.episodes.map { if (it.id == SPECIAL) it.copy(overview = mapOf("en" to "A storm cuts the island off.")) else it })
+        assertTrue(merged(touched).episodes.any { it.id == SPECIAL }, "a contributor wrote its overview: it stays")
+    }
+
+    @Test
     fun `values from sources an import didn't read are kept`() {
         val merger = ImportMerger({ }) { it == "wikidata" } // Wikipedia left out of this import
         val fresh = sourced.copy(overview = emptyMap(), sources = listOf(wikidataRecord), provenance = sourced.provenance - "overview.en")

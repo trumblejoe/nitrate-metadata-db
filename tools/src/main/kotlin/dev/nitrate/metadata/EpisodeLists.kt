@@ -7,6 +7,9 @@ package dev.nitrate.metadata
 // parameters (EpisodeNumber, EpisodeNumber2, Title, AltTitle, NativeTitle, OriginalAirDate,
 // ShortSummary). Reading the templates, rather than the rendered tables, is far more dependable.
 // A season is used only if its episodes are complete and in order; anything else is reported.
+// Specials (season 0) are the tables under a "Specials", "Webisodes" or "Television films" heading,
+// tables under a heading without a season number in a list that has numbered seasons (a pilot
+// miniseries, a film: "Razor (2007)"), and unnumbered rows inside a numbered season.
 
 /** One episode row of an episode list. */
 data class WpEpisode(
@@ -40,7 +43,8 @@ fun parseEpisodeList(wikitext: String): List<WpSeason> {
         val episode = WpEpisode(
             overall = params["EpisodeNumber"]?.let(::cleanText)?.let(::leadingInt),
             inSeason = params["EpisodeNumber2"]?.let(::cleanText)?.let(::leadingInt),
-            title = params["Title"]?.let(::cleanText)?.ifBlank { null },
+            // RTitle: a title shown as written, without quotation marks (films, webisode series).
+            title = (params["Title"] ?: params["RTitle"])?.let(::cleanText)?.ifBlank { null },
             altTitle = params["AltTitle"]?.let(::cleanText)?.ifBlank { null },
             nativeTitle = params["NativeTitle"]?.let(::cleanText)?.ifBlank { null },
             nativeLanguage = params["NativeTitleLangCode"]?.let(::cleanText)?.ifBlank { null },
@@ -73,17 +77,33 @@ fun transcludedPages(wikitext: String): List<Pair<String, String>> {
  * The episodes of each numbered season, checked: a season's rows must be numbered 1, 2, 3… within
  * it (EpisodeNumber2, or their order where a table restarts its numbering per volume), and the
  * series-wide numbers must run on without gaps. Seasons that fail are left out, with the reason.
+ * Specials go into [specials], in page order, when it is given.
  */
-fun checkedSeasons(seasons: List<WpSeason>, problems: MutableList<String>): Map<Int, List<WpEpisode>> {
+fun checkedSeasons(seasons: List<WpSeason>, problems: MutableList<String>, specials: MutableList<WpEpisode>? = null): Map<Int, List<WpEpisode>> {
     val result = sortedMapOf<Int, List<WpEpisode>>()
     val numbered = seasons.filter { it.episodes.isNotEmpty() }
     // A list of one season, under a heading without a number ("Episodes"), is season 1.
     val single = numbered.size == 1 && numbered[0].number == null
-    numbered.forEach { season ->
-        val number = season.number ?: if (single) 1 else null
+    val hasSeasons = numbered.any { (it.number ?: 0) > 0 }
+    val found = mutableListOf<WpEpisode>()
+    numbered.forEach { whole ->
+        val number = whole.number ?: if (single) 1 else null
+        // Rows without any number inside a numbered season are specials shown among its episodes.
+        val loose = whole.episodes.filter { it.inSeason == null && it.overall == null }
+        val season = if (number != null && number > 0 && loose.isNotEmpty() && loose.size < whole.episodes.size && whole.episodes.any { it.inSeason != null }) {
+            found += loose
+            whole.copy(episodes = whole.episodes - loose.toSet())
+        } else {
+            whole
+        }
         when {
+            number == 0 -> found += season.episodes
+            // A table under a heading that names no season, in a list that has seasons, and whose
+            // rows aren't numbered within a season: a pilot miniseries, a film, a special.
+            // A whole season under a heading without a number (only series-wide numbers, many rows) isn't.
+            number == null && hasSeasons && season.episodes.all { it.inSeason == null } &&
+                (season.episodes.size <= 4 || season.episodes.all { it.overall == null }) -> found += season.episodes
             number == null -> problems += "\"${season.heading}\": no season number in the heading, ${season.episodes.size} episode(s) not used"
-            number == 0 -> problems += "\"${season.heading}\": specials aren't imported from episode lists yet"
             number in result -> problems += "\"${season.heading}\": season $number appears twice, not used"
             else -> {
                 val inSeason = season.episodes.map { it.inSeason }
@@ -100,6 +120,8 @@ fun checkedSeasons(seasons: List<WpSeason>, problems: MutableList<String>): Map<
             }
         }
     }
+    // A film in two parts is one special (its row numbers each part); a special listed twice, once.
+    specials?.addAll(found.distinctBy { Triple(it.title, it.aired, it.summary) })
     return result
 }
 
@@ -107,12 +129,17 @@ private val HEADING = Regex("(?m)^(={2,4})\\s*(.+?)\\s*\\1\\s*$")
 private val TRANSCLUSION = Regex("\\{\\{\\s*(:|#section-h:|#section:|#lst:|#lsth:)\\s*([^|}]+)")
 private val SEASON_WORD = Regex("(?i)\\b(season|series|part|book|chapter|volume|temporada|staffel|saison|cour)\\s+(\\d+)\\b")
 
-/** The season number a heading names ("Season 2 (2019)", "Part 5", "Series 3"); 0 for "Specials". */
+/** The season number a heading names ("Season 2 (2019)", "Part 5", "Series 3"); 0 for specials, webisodes and films. */
 internal fun seasonNumber(heading: String): Int? {
     SEASON_WORD.find(heading)?.let { return it.groupValues[2].toInt() }
-    if (Regex("(?i)^specials?\\b").containsMatchIn(heading.trim())) return 0
+    if (SPECIALS_HEADING.containsMatchIn(heading.trim())) return 0
     return null
 }
+
+private val SPECIALS_HEADING = Regex(
+    "(?i)^(specials?|special episodes|holiday specials?|christmas specials?|webisodes?|web series|web episodes|minisodes?|mini-?episodes|shorts|" +
+        "(television|tv|made-for-tv) (films?|movies?|specials?)|films?|movies?|feature films?)\\b",
+)
 
 private fun leadingInt(text: String): Int? = Regex("^\\d+").find(text.trim())?.value?.toIntOrNull()
 

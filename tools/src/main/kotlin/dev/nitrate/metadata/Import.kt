@@ -157,6 +157,34 @@ class Importer(
                 id
             }
         }
+        // Specials (season 0) from Wikipedia's list, in the order they aired, each placed among the
+        // regular episodes by its air date. Ids are kept for specials already here: by Wikidata
+        // item, else by title, else by place.
+        val specialPlacements = sortedMapOf<String, SpecialPlacement>()
+        if (list != null && list.specials.isNotEmpty() && 0 !in seasonIds && seasonIds.isNotEmpty()) {
+            val oldSpecials = old?.orderings?.get("aired")?.seasons?.firstOrNull { it.number == 0 }?.episodes.orEmpty()
+            val oldById = old?.episodes.orEmpty().associateBy { it.id }
+            val oldByTitle = oldSpecials.mapNotNull { id -> oldById[id]?.title?.get("en")?.let { normalize(it) to id } }.toMap()
+            val taken = seasonIds.values.flatten().toMutableSet()
+            val placed = placedItems.toMutableSet()
+            val specials = inAiredOrder(list.specials) { it.first.aired }.mapIndexed { place, (row, page) ->
+                val epItem = matchRow(row, episodes, placed)
+                val id = (epItem?.let { oldEpisodeByItem[it] }
+                    ?: row.title?.let { oldByTitle[normalize(it)] }
+                    ?: oldSpecials.getOrNull(place)?.takeIf { it in withoutItem })
+                    ?.takeIf { it !in taken } ?: newId(Kind.EPISODE)
+                taken += id
+                val fromWikidata = epItem?.let { episode(episodes.getValue(it), id, language) }
+                freshEpisodes += withWikipedia(fromWikidata ?: Episode(id), row, page, language)
+                id
+            }
+            val airedOn = freshEpisodes.associate { it.id to it.aired }
+            val regular = seasonIds.mapValues { (_, ids) -> ids.map { airedOn[it] } }
+            specials.forEach { id -> placeSpecial(airedOn[id], regular)?.let { specialPlacements[id] = it } }
+            seasonIds[0] = specials
+            list.usedForNumbering = true
+            list.usedSpecials = true
+        }
         val orderings = if (seasonIds.isEmpty()) emptyMap() else {
             if (list != null && list.usedForNumbering) {
                 list.pages.forEach { p.record("wikipedia:en", it) }
@@ -164,7 +192,7 @@ class Importer(
             } else {
                 p.wd("orderings.aired")
             }
-            mapOf("aired" to Ordering(type = OrderingType.AIRED, seasons = seasonIds.map { (n, ids) -> Season(n, episodes = ids) }))
+            mapOf("aired" to Ordering(type = OrderingType.AIRED, seasons = seasonIds.map { (n, ids) -> Season(n, episodes = ids) }, specials = specialPlacements))
         }
 
         val firstAired = (e.times("P580") + e.times("P577")).mapNotNull { it.day() }.minOrNull()?.also { p.wd("first_aired") }
@@ -422,14 +450,24 @@ class Importer(
      * An episode list read from English Wikipedia: its article (or, for series with an article per
      * season, each season's article in [seasonPages]), and its checked seasons.
      */
-    private class EpisodeList(val page: String, val seasons: Map<Int, List<WpEpisode>>, val seasonPages: Map<Int, String> = emptyMap()) {
-        /** Set when a season's numbering came from the list rather than Wikidata. */
+    private class EpisodeList(
+        val page: String,
+        val seasons: Map<Int, List<WpEpisode>>,
+        val seasonPages: Map<Int, String> = emptyMap(),
+        /** Specials (season 0), each with the article it came from, in page order. */
+        val specials: List<Pair<WpEpisode, String>> = emptyList(),
+    ) {
+        /** Set when a season's numbering, or the specials, came from the list rather than Wikidata. */
         var usedForNumbering = false
+
+        /** Set when the specials were used. */
+        var usedSpecials = false
 
         fun pageFor(season: Int) = seasonPages[season] ?: page
 
-        /** Every article the seasons came from. */
-        val pages get() = seasonPages.values.toSet().ifEmpty { setOf(page) }
+        /** Every article the seasons (and the specials, when used) came from. */
+        val pages get() = seasonPages.values.toSet().ifEmpty { setOf(page) } +
+            (if (usedSpecials) specials.map { it.second }.toSet() else emptySet())
     }
 
     /** One place in a season: the Wikidata episode there, Wikipedia's row for it, or both. */
@@ -459,9 +497,10 @@ class Importer(
             }
             if (seasons.none { it.episodes.isNotEmpty() }) continue
             val problems = mutableListOf<String>()
-            val checked = checkedSeasons(seasons, problems)
+            val specials = mutableListOf<WpEpisode>()
+            val checked = checkedSeasons(seasons, problems, specials)
             problems.forEach { note("$item ($name): Wikipedia's \"$page\": $it") }
-            if (checked.isNotEmpty()) return EpisodeList(page, checked)
+            if (checked.isNotEmpty()) return EpisodeList(page, checked, specials = specials.map { it to page })
         }
         return seasonArticles(name, item)
     }
@@ -476,14 +515,17 @@ class Importer(
         if (seasonItems.isEmpty()) return null
         val found = mutableListOf<WpSeason>()
         val pages = sortedMapOf<Int, String>()
+        val specials = mutableListOf<Pair<Int, Pair<WpEpisode, String>>>()
         wikidata.entities(seasonItems).values.forEach { season ->
             val number = season.statements("P179").firstOrNull { (it.value as? WdValue.Item)?.id == item }
                 ?.qualifier("P1545")?.let { (it as? WdValue.Str)?.value?.toIntOrNull() } ?: return@forEach
             val page = season.sitelinks["enwiki"] ?: return@forEach
             val text = wikipedia.wikitext("en", page) ?: return@forEach
             // A season article's tables: its episodes, and sometimes specials or a reunion apart.
-            val rows = parseEpisodeList(text).filter { seasonNumber(it.heading) != 0 }.flatMap { it.episodes }
+            val tables = parseEpisodeList(text)
+            val rows = tables.filter { seasonNumber(it.heading) != 0 }.flatMap { it.episodes }
             if (rows.isEmpty() || number in pages) return@forEach
+            tables.filter { seasonNumber(it.heading) == 0 }.flatMap { it.episodes }.forEach { specials += number to (it to page) }
             found += WpSeason(page, number, rows)
             pages[number] = page
         }
@@ -493,7 +535,8 @@ class Importer(
         problems.forEach { note("$item ($name): Wikipedia's season articles: $it") }
         if (checked.isEmpty()) return null
         note("$item ($name): ${checked.size} season(s) read from their own Wikipedia articles")
-        return EpisodeList(pages.getValue(checked.keys.first()), checked, pages.filterKeys { it in checked })
+        val seasonSpecials = specials.filter { it.first in checked }.sortedBy { it.first }.map { it.second }.distinctBy { (row, _) -> Triple(row.title, row.aired, row.summary) }
+        return EpisodeList(pages.getValue(checked.keys.first()), checked, pages.filterKeys { it in checked }, seasonSpecials)
     }
 
     /**
@@ -524,21 +567,26 @@ class Importer(
                 wd != null -> wd.map { Slot(it, null) }
                 else -> {
                     numberedFromList()
-                    val candidates = episodes.values.filter { it.id !in placed }
-                    wp!!.map { row ->
-                        val match = candidates.filter { it.id !in placed }.singleOrNull { c ->
-                            val date = c.times("P577").mapNotNull { it.day() }.minOrNull()
-                            val titles = c.labels.values.map { normalize(it) } + c.values("P1476").filterIsInstance<WdValue.Text>().map { normalize(it.text) }
-                            (row.aired != null && date == row.aired) &&
-                                (listOfNotNull(row.title, row.altTitle, row.nativeTitle).any { normalize(it) in titles } || titles.isEmpty())
-                        }
-                        match?.let { placed += it.id }
-                        Slot(match?.id, row)
-                    }.also { note("$item ($name): season $number numbered from Wikipedia's episode list (incomplete on Wikidata)") }
+                    wp!!.map { row -> Slot(matchRow(row, episodes, placed), row) }.also { note("$item ($name): season $number numbered from Wikipedia's episode list (incomplete on Wikidata)") }
                 }
             }
         }
         return result
+    }
+
+    /**
+     * The Wikidata episode a Wikipedia row is, among those not [placed] yet: the only one aired the
+     * same day with the same title (or no title). Marks it placed.
+     */
+    private fun matchRow(row: WpEpisode, episodes: Map<String, WdEntity>, placed: MutableSet<String>): String? {
+        val match = episodes.values.filter { it.id !in placed }.singleOrNull { c ->
+            val date = c.times("P577").mapNotNull { it.day() }.minOrNull()
+            val titles = c.labels.values.map { normalize(it) } + c.values("P1476").filterIsInstance<WdValue.Text>().map { normalize(it.text) }
+            (row.aired != null && date == row.aired) &&
+                (listOfNotNull(row.title, row.altTitle, row.nativeTitle).any { normalize(it) in titles } || titles.isEmpty())
+        }
+        match?.let { placed += it.id }
+        return match?.id
     }
 
     private fun normalize(text: String) = text.lowercase().replace(Regex("[^\\p{L}\\p{N}]+"), "")
@@ -826,7 +874,17 @@ internal class ImportMerger(
         val dropped = episodes.filter { it.id() !in oldIds && it.id() !in placedIds }
         if (dropped.isNotEmpty()) {
             note("$what: the aired order was edited by a contributor, so ${dropped.size} new episode(s) from Wikidata were left out")
-            result["episodes"] = kotlinx.serialization.json.JsonArray(episodes.filter { it !in dropped })
+        }
+        // Episodes that only imports gave values to and that no ordering places any more (a special
+        // Wikipedia no longer lists) go; anything a contributor added to stays.
+        val gone = episodes.filter { e ->
+            e.id() in oldIds && e.id() !in placedIds && e.id() !in freshById &&
+                e["provenance"].orEmptyObject().let { p -> p.isNotEmpty() && p.values.all { isImportSource(it.jsonObject["source"]?.string()) } } &&
+                provenanceKeys(e).all { it in e["provenance"].orEmptyObject() }
+        }
+        if (gone.isNotEmpty()) note("$what: ${gone.size} episode(s) no longer in the sources were removed")
+        if (dropped.isNotEmpty() || gone.isNotEmpty()) {
+            result["episodes"] = kotlinx.serialization.json.JsonArray(episodes.filter { it !in dropped && it !in gone })
         }
         return JsonObject(result)
     }

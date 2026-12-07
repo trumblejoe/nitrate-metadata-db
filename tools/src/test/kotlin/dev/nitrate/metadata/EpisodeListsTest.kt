@@ -93,9 +93,63 @@ class EpisodeListsTest {
             ${row(7, null, "X")}
         """.trimIndent()
         val problems = mutableListOf<String>()
-        val checked = checkedSeasons(parseEpisodeList(text), problems)
+        val specials = mutableListOf<WpEpisode>()
+        val checked = checkedSeasons(parseEpisodeList(text), problems, specials)
         assertEquals(setOf(2), checked.keys)
-        assertEquals(4, problems.size, "$problems")
+        assertEquals(2, problems.size, "$problems")
+        assertEquals(listOf("S", "X"), specials.map { it.title }, "the specials table, and a small table under a heading naming no season")
+    }
+
+    @Test
+    fun `specials come from their own headings, films and miniseries, and loose rows`() {
+        // Laid out as Battlestar Galactica's list is: a pilot miniseries and films under headings of
+        // their own, webisodes in their own section, titles given as RTitle.
+        val text = """
+            == Episodes ==
+            === Miniseries (2003) ===
+            {{Episode list |Title=Part 1 |OriginalAirDate={{Start date|2003|12|08}}}}
+            {{Episode list |Title=Part 2 |OriginalAirDate={{Start date|2003|12|09}}}}
+            === Season 1 (2004–05) ===
+            ${row(1, 1, "A")}
+            ${row(2, 2, "B")}
+            {{Episode list |Title=Recap |OriginalAirDate={{Start date|2017|5|3}}}}
+            === ''Razor'' (2007) ===
+            {{Episode list |NumParts=2 |EpisodeNumber_1=3 |EpisodeNumber_2=4 |RTitle=''[[Razor (film)|Razor]]'' |OriginalAirDate={{Start date|2007|11|24}}}}
+            == Webisodes (2006–09) ==
+            {{Episode list |RTitle=''The Resistance'' |OriginalAirDate={{Start date|2006|09|05}} – {{End date|2006|10|05}}}}
+        """.trimIndent()
+        val problems = mutableListOf<String>()
+        val specials = mutableListOf<WpEpisode>()
+        val checked = checkedSeasons(parseEpisodeList(text), problems, specials)
+        assertEquals(listOf("A", "B"), checked.getValue(1).map { it.title })
+        assertEquals(listOf("Part 1", "Part 2", "Recap", "Razor", "The Resistance"), specials.map { it.title }, "Razor's two parts are one special")
+        assertEquals("2006-09-05", specials.last().aired)
+        assertEquals(emptyList(), problems)
+    }
+
+    @Test
+    fun `a whole season under a heading without a number isn't taken for specials`() {
+        val text = "== Season 1 ==\n" + row(1, 1, "A") + "\n== The Return ==\n" + (2..7).joinToString("\n") { row(it, null, "R$it") }
+        val problems = mutableListOf<String>()
+        val specials = mutableListOf<WpEpisode>()
+        checkedSeasons(parseEpisodeList(text), problems, specials)
+        assertEquals(emptyList(), specials)
+        assertEquals(1, problems.size)
+    }
+
+    @Test
+    fun `specials are placed among the regular episodes by air date`() {
+        val seasons = mapOf(
+            1 to listOf("2004-10-18", "2004-10-25", "2004-11-01"),
+            2 to listOf("2005-07-15", null, "2005-07-29"),
+        )
+        assertEquals(SpecialPlacement(airsBeforeSeason = 1, airsBeforeEpisode = 1), placeSpecial("2003-12-08", seasons), "a pilot before the first season")
+        assertEquals(SpecialPlacement(airsBeforeSeason = 1, airsBeforeEpisode = 3), placeSpecial("2004-10-28", seasons), "mid-season")
+        assertEquals(SpecialPlacement(airsAfterSeason = 1), placeSpecial("2005-01-01", seasons), "between seasons")
+        assertEquals(SpecialPlacement(airsBeforeSeason = 2, airsBeforeEpisode = 3), placeSpecial("2005-07-20", seasons), "an undated episode keeps its place")
+        assertEquals(SpecialPlacement(airsAfterSeason = 2), placeSpecial("2009-10-27", seasons), "after the last season")
+        assertNull(placeSpecial(null, seasons))
+        assertEquals(listOf("b", "a", "c"), inAiredOrder(listOf("a" to "2005", "c" to null, "b" to "2004")) { it.second }.map { it.first })
     }
 
     @Test
@@ -111,6 +165,9 @@ class EpisodeListsTest {
         assertNull(startDate("March 2019"))
         assertEquals(3, seasonNumber("Series 3 (2021–22)"))
         assertEquals(0, seasonNumber("Specials"))
+        assertEquals(0, seasonNumber("Webisodes (2006–09)"))
+        assertEquals(0, seasonNumber("Television films"))
+        assertNull(seasonNumber("Razor (2007)"))
         assertNull(seasonNumber("Episodes"))
     }
 }

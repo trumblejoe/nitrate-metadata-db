@@ -29,7 +29,7 @@ It writes the entries and everyone they credit into `data/`, lists notes for a p
   - Where Wikidata groups episodes more than one way (Money Heist has both "parts" and "seasons"), each grouping is checked on its own, and only complete ones are used.
   - English Wikipedia's episode list is read too (from its templates, through Wikipedia's API) and held to the same rule. Where both have a season, Wikidata's numbering is kept, and they must agree on how many episodes it has and when they aired; any difference is noted for a person to check. Where only Wikipedia has a complete season, its numbering is used and credited to Wikipedia, matched to Wikidata's episodes by air date and title where it can be.
   - The list's episode summaries become English overviews, preferred to the lead of an episode's own article. Titles and air dates fill in only where Wikidata has none.
-  - Specials and lists without a season number in the heading ("Bonus Bits", "Minisodes") aren't imported from episode lists yet.
+  - Specials become season 0 of the aired ordering. They are the tables under a "Specials", "Webisodes", "Minisodes", "Shorts" or "Television films" heading; small tables under a heading naming no season in a list that has seasons (a pilot miniseries, a film: "Razor (2007)"); and unnumbered rows inside a season's table. A film in two parts is one special. They are numbered in the order they aired, and each is placed among the regular episodes by its air date: before the first episode that aired after it (`airs_before_season`, `airs_before_episode`), or after a season when it came between that season's finale and the next premiere, or after the last season (`airs_after_season`). They are matched to Wikidata's episodes where the date and title agree, and keep their ids on later imports (by Wikidata item, title, then place). A special Wikipedia no longer lists is removed on the next import, unless a contributor added to it. Bonus material that Wikipedia doesn't list (disc featurettes, behind-the-scenes pieces) is for contributors to add to season 0 by hand. A whole season under a heading without a number ("The Accountants (2006)", ten numbered webisodes) is still left out, with a note.
   - Placeholder titles ("Episode 3", "1. epizód") are dropped, as are labels that only repeat the original title in another language.
   - Genres are matched to `data/genres.json` by name; ones with no match are noted. "Film noir" and "silent film" become style tags (`film_noir`, `silent_film`) credited to Wikidata.
 - Credits are capped at 20 cast members and 10 people per crew role on a series or movie, and 10 guest stars per episode.
@@ -97,6 +97,6 @@ The importer makes one request at a time, pauses between them, and waits as long
 ## Not imported (yet)
 
 - **TVmaze** (CC BY-SA 4.0), which would fill episode lists Wikidata lacks, such as reality and panel shows. Not added yet; see `docs/design.md`.
-- Episode lists in other Wikipedia editions, and specials.
+- Episode lists in other Wikipedia editions.
 - Wikidata from its download (see above).
 - Artwork, content ratings, and tags other than the two styles above.
