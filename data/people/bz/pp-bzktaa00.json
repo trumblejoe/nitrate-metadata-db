@@ -28,6 +28,29 @@
     "zh-Hans": "贝茜·菲利普斯",
     "zh-Hant": "貝茜·菲利普斯"
   },
+  "other_names": [
+    {
+      "lang": "es",
+      "name": "Elizabeth Philipps"
+    },
+    {
+      "lang": "nl",
+      "name": "Busy philips"
+    },
+    {
+      "lang": "sv",
+      "name": "Phillips"
+    },
+    {
+      "lang": "ru",
+      "name": "Филиппс, Бизи"
+    },
+    {
+      "lang": "en",
+      "name": "Elizabeth Jean Philipps"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1979-06-25",
   "birth_place": "Oak Park",
   "biography": {
@@ -42,7 +65,7 @@
     {
       "source": "wikidata",
       "id": "Q235740",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -67,6 +90,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -145,6 +171,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

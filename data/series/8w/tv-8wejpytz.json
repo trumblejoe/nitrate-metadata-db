@@ -60,6 +60,7 @@
     "uk": "«Шукачка» (англ. The Closer) — американський телевізійний серіал з Кірою Седжвік у головній ролі. Вона грає детектива Бренду Джонсон, яка пройшла навчання в ЦРУ та прибула до Лос-Анджелеса для керування спеціальним відділом з розслідування вбивств.",
     "zh": "《真相追擊》（英語：The Closer）是一部美國警匪電視劇，由詹姆斯·达夫（James Duff）及谢泼得/罗宾公司（Shephard/Robin Company）為華納兄弟電視製作所創，於2005年6月在TNT台首播。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2005-06-13",
   "last_aired": "2012-08-13",
@@ -69,10 +70,14 @@
   "networks": [
     "TNT"
   ],
+  "studios": [
+    "Warner Bros. Entertainment"
+  ],
   "genres": [
     "crime"
   ],
   "runtime_minutes": 43,
+  "homepage": "http://www.tnt.tv/title/0,,612019,00.html",
   "external_ids": {
     "imdb": "tt0458253",
     "tmdb": "1450",
@@ -6504,7 +6509,7 @@
     {
       "source": "wikidata",
       "id": "Q948696",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:cs",
@@ -6638,6 +6643,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -6716,6 +6724,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -6777,6 +6788,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

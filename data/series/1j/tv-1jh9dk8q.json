@@ -94,6 +94,7 @@
     "sv": "Nollor och nördar (engelska: Freaks and Geeks) är en amerikansk ungdoms-TV-serie som hade premiär den 25 september 1999 och lades ned 8 juli 2000. Serien hann produceras i 18 avsnitt innan den lades ned, men endast 15 sändes i USA i kanalen NBC. De resterande tre sista avsnitten sändes aldrig på grund av att serien hade för dåliga tittarsiffror. I Sverige sändes alla 18 avsnitt på Kanal 5.",
     "uk": "«Диваки та навіжені» (також «Хулігани і ботаніки», «Фріки та гіки»; англ. Freaks and Geeks) — мелодраматичний телесеріал. Дата виходу: 25 вересня 1999 (США). За період з 25 вересня 1999 по 8 липня 2000 року було зреалізовано 1 сезон із загальною кількістю 18 серій тривалістю 44 хвилини."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1999-09-25",
   "last_aired": "2000-07-08",
@@ -102,6 +103,9 @@
   ],
   "networks": [
     "NBC"
+  ],
+  "studios": [
+    "Apatow Productions"
   ],
   "genres": [
     "drama",
@@ -818,7 +822,7 @@
     {
       "source": "wikidata",
       "id": "Q500769",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:da",
@@ -1011,6 +1015,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -1075,6 +1082,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -60,6 +60,7 @@
     "vi": "Vương triều xác sống (Hangul: 킹덤; Romaja: Kingdeom, tên tiếng Anh: Kingdom) là một bộ phim truyền hình kinh dị, thời kỳ chính trị Hàn Quốc năm 2019 được biên tập bởi Kim Eun-hee và Kim Seong-hun đạo diễn. Đây là bộ truyện gốc Hàn Quốc đầu tiên trên nền tảng dịch vụ xem phim trực tuyến của Netflix, khởi chiếu vào ngày 25 tháng 1 năm 2019. Bộ phim được chuyển thể từ loạt webcomic The Kingdom of the Gods của tác giả Kim Eun-hee và họa sĩ Yang Kyung-il.",
     "zh": "《屍戰朝鮮》（韓語：킹덤，羅馬化：kingdeom；英語：Kingdom）是一部由《隧道》導演金成勳與《信号》編劇金銀姬聯手制作的韓國劇集。Netflix首部韓國自製劇，在2019年1月25日首播。本劇改編自作家金銀姬與梁慶一的網路漫畫《神的國度》，為喪屍題材的架空古裝劇。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2019-01-25",
   "last_aired": "2020-03-13",
@@ -68,6 +69,9 @@
   ],
   "networks": [
     "Netflix"
+  ],
+  "studios": [
+    "AStory"
   ],
   "genres": [
     "fantasy",
@@ -568,7 +572,7 @@
     {
       "source": "wikidata",
       "id": "Q30947892",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -761,6 +765,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -819,6 +826,9 @@
       "source": "wikidata"
     },
     "title.zh-Hans": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

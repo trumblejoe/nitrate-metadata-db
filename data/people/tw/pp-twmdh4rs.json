@@ -12,6 +12,13 @@
     "pt-BR": "Dinarte de Freitas",
     "sv": "Dinarte de Freitas"
   },
+  "other_names": [
+    {
+      "lang": "pt",
+      "name": "Dinarte Sousa Freitas"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1980-01-07",
   "birth_place": "Funchal",
   "external_ids": {
@@ -23,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q100587923",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -40,6 +47,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -70,6 +80,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
