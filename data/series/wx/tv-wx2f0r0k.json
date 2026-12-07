@@ -69,6 +69,7 @@
     "uk": "«101 далматинець» (англ. 101 Dalmatians: The Series) — мультсеріал студії Walt Disney Animation, знятий за мотивами однойменного мультфільму 1961 року. Загалом у серіалі 105 серій, які виходили від 1997 до 1999 року.",
     "zh": "《101忠狗》（英語：101 Dalmatians: The Series）是一部美國動畫電視連續劇，於1997年9月1日至1998年3月4日在Disney Afternoon和美國廣播公司播出。它由迪士尼電視動畫公司和Jumbo Pictures製作，改編自1961年的迪士尼同名動畫電影《101忠狗》及其1996年的真人版翻拍。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1997-09-01",
   "last_aired": "1998-03-04",
@@ -78,6 +79,10 @@
   "networks": [
     "broadcast syndication",
     "American Broadcasting Company"
+  ],
+  "studios": [
+    "Disney Television Animation",
+    "Jumbo Pictures"
   ],
   "genres": [
     "children",
@@ -319,6 +324,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -383,6 +391,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

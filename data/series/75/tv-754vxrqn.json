@@ -84,6 +84,7 @@
     "tr": "The Angry Beavers, Nickelodeon kanalı adına Mitch Schauer tarafından oluşturulan Amerikan animasyon televizyon dizisidir. Seri ilk gösterimini 19 Nisan 1997 tarihinde ABD'de yapmıştır. Nickelodeon Kanada'da ilk kez 2 Kasım 2009'da gösterime girmiştir.",
     "uk": "«Злюки бобри» (англ. «The Angry Beavers») — американський мультсеріал компанії «Nickelodeon» про двох братів-бобрів: Норберта і Деґґета."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1997-04-19",
   "last_aired": "2001-06-11",
@@ -93,11 +94,16 @@
   "networks": [
     "Nickelodeon"
   ],
+  "studios": [
+    "Nickelodeon Animation Studio",
+    "Rough Draft Studios"
+  ],
   "genres": [
     "animation",
     "comedy"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://www.thesplat.com/social-wall/angry-beavers",
   "external_ids": {
     "imdb": "tt0131664",
     "tmdb": "3579",
@@ -2973,12 +2979,185 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-jdb8mdys",
+      "title": {
+        "en": "Snowbound"
+      },
+      "overview": {
+        "en": "When the TV breaks down, Norb and Dag try to do something fun."
+      },
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Angry Beavers episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-jkdxza6j",
+      "title": {
+        "en": "A Tail of Two Rangers\"\"Bye Bye Beavers"
+      },
+      "overview": {
+        "en": "Another ranger takes over and turns the forest into some kind of army camp for the animals, so Dag and Norb try to track down Ranger Phil (this time voiced by Robert Stack), to talk him into returning.The beavers are informed that the show is ending, so they break the fourth wall, call each other by their real names, and air reruns on Nickelodeon without the voice actors getting paid, only to fool the fans."
+      },
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Angry Beavers episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-vyvwgwd7",
+      "title": {
+        "en": "Simply Sisters"
+      },
+      "overview": {
+        "en": "A planned spin-off pilot episode starring Norb and Dag's sisters."
+      },
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Angry Beavers episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-fv81h3qh",
+      "title": {
+        "en": "The Angry Beavers Rock Opera (a.k.a “Magnum Opus”)"
+      },
+      "overview": {
+        "en": "A planned musical episode."
+      },
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Angry Beavers episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-9b0ywfv5",
+      "title": {
+        "en": "The Very Loud Screams of the Night Beast"
+      },
+      "overview": {
+        "en": "Norbert and Daggett visit Transylvania, where Dag is bitten by Dracula and it's up to vampire hunter Gabriel Van Helsing to save them."
+      },
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Angry Beavers episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-tg5axrtg",
+      "title": {
+        "en": "Tree Troubles"
+      },
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Angry Beavers episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-jdb8mdys",
+            "ep-jkdxza6j",
+            "ep-vyvwgwd7",
+            "ep-fv81h3qh",
+            "ep-9b0ywfv5",
+            "ep-tg5axrtg"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -3088,6 +3267,11 @@
     {
       "source": "wikipedia:el",
       "id": "Οι Τρελοκάστορες",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of The Angry Beavers episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -3202,6 +3386,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -3209,7 +3396,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -3280,6 +3467,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -3341,6 +3531,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -87,6 +87,7 @@
     "pt": "Thomas & Friends: All Engines Go é uma série de animação que estreou no bloco Cartoonito do Cartoon Network nos Estados Unidos em 13 de setembro de 2021 e fará sua estreia na Treehouse, no Canadá, em 18 de setembro de 2021.",
     "tr": "Thomas ve Arkadaşları: Tren Takımı Maceraları (özgün adı Thomas & Friends: All Engines Go), Cartoon Network'te yayınlanan bir çizgi film. Türkiye'deki yayın hakları Boomerang tarafından satın alınmıştır."
   },
+  "type": "scripted",
   "first_aired": "2021-09-13",
   "countries": [
     "US",
@@ -96,6 +97,10 @@
     "Netflix",
     "Cartoon Network",
     "Cartoonito"
+  ],
+  "studios": [
+    "Mattel",
+    "Nelvana"
   ],
   "genres": [
     "children"
@@ -4263,12 +4268,164 @@
           "source": "wikipedia:en"
         }
       }
+    },
+    {
+      "id": "ep-61q9yrnr",
+      "title": {
+        "en": "Race for the Sodor Cup"
+      },
+      "overview": {
+        "en": "Kana discovers that speed is not the only element a racer needs to win when a failed practice run forces Thomas to replace Kenji as her partner in the current Sodor Cup. As the 2nd run the course of the competition, she learns that when it comes to racing, it also helps to be patient, calm, and strategic. Guest stars: Humberly González as Farona, Thomas Santoro as Frederico, Addison Holley as Riff, and Evany Rosen as Jiff Note: The original UK release featured Bruce Dow as Sir Topham Hatt and the same voices for the special's new characters as the US release. Later releases in the UK replaced their lines with new ones, with Tom Dussek as Sir Topham Hatt, Matt Coles as Frederico, and Jessica Carroll as Riff, Jiff and Farona."
+      },
+      "aired": "2021-12-27",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Thomas & Friends: All Engines Go episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-jbhez35w",
+      "title": {
+        "en": "The Mystery of Lookout Mountain"
+      },
+      "overview": {
+        "en": "When a mysterious rumbling in the mines scares off Thomas and Percy, the Biggest Adventure Club works together to solve the mystery."
+      },
+      "aired": "2023-04-03",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Thomas & Friends: All Engines Go episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-nsvb0zr5",
+      "title": {
+        "en": "The Great Bubbly Build"
+      },
+      "aired": "2023-10-12",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Thomas & Friends: All Engines Go episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-ayvxnkq4",
+      "title": {
+        "en": "The Christmas Letter Express"
+      },
+      "aired": "2024-11-21",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Thomas & Friends: All Engines Go episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-ryjta96e",
+      "title": {
+        "en": "Sodor Sings Together"
+      },
+      "aired": "2025-10-16",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Thomas & Friends: All Engines Go episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-61q9yrnr",
+            "ep-jbhez35w",
+            "ep-nsvb0zr5",
+            "ep-ayvxnkq4",
+            "ep-ryjta96e"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -4445,7 +4602,27 @@
             "ep-rzt3dq1g"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-61q9yrnr": {
+          "airs_before_season": 1,
+          "airs_before_episode": 27
+        },
+        "ep-ayvxnkq4": {
+          "airs_after_season": 3
+        },
+        "ep-jbhez35w": {
+          "airs_before_season": 2,
+          "airs_before_episode": 27
+        },
+        "ep-nsvb0zr5": {
+          "airs_before_season": 2,
+          "airs_before_episode": 46
+        },
+        "ep-ryjta96e": {
+          "airs_after_season": 4
+        }
+      }
     }
   },
   "sources": [
@@ -4596,6 +4773,9 @@
     "overview.tr": {
       "source": "wikipedia:tr"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -4666,6 +4846,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

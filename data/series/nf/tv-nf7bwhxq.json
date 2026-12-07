@@ -53,6 +53,7 @@
     "tr": "Değiş Tokuş, Amerikan yapımı aksiyon/fantezi/komedi animasyon televizyon serisidir. Disney Channel'da ilk gösterimini 28 Temmuz 2006'da yapmış olup 30 Mart 2009 tarihine kadar üretimi devam etmiştir.",
     "zh": "《替身計畫》（英語：The Replacements）是由迪士尼製作的動畫影集，於2006年7月28日首播。該影集的一項特色就是配音員有許多明星客串，例如《歌舞青春》的柴克·艾弗隆、《柯瑞當家》的Jason Dolley、《哈利波特》的邦妮·賴特、《孟漢娜》的麥莉·希拉以及《加油！桑妮》的Doug Brochu等人。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2006-07-28",
   "last_aired": "2009-03-30",
@@ -64,11 +65,15 @@
     "Toon Disney",
     "ABC Kids"
   ],
+  "studios": [
+    "Disney Television Animation"
+  ],
   "genres": [
     "children",
     "comedy"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://psc.disney.go.com/disneychannel/thereplacements/",
   "external_ids": {
     "imdb": "tt0816401",
     "tmdb": "4627",
@@ -2643,6 +2648,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2721,6 +2729,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2785,6 +2796,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
