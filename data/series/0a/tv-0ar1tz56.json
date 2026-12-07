@@ -55,6 +55,7 @@
     "tr": "The Affair, Sarah Treem ve Hagai Levi tarafından oluşturulmuş bir Amerikan televizyon dizisidir. Dizinin prömiyeri 12 Ekim 2014'te Showtime'da yapıldı. Beş sezon boyunca yayınlanan dizi 3 Kasım 2019'da final bölümü ile sona erdi.",
     "zh": "《婚外情事》（英語：The Affair）是一部由莎拉·特里姆與哈蓋·列維開創，於2014年10月12日在Showtime首播的美国电视剧。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2014-10-12",
   "last_aired": "2019-11-03",
@@ -64,10 +65,15 @@
   "networks": [
     "Showtime"
   ],
+  "studios": [
+    "Showtime",
+    "CBS Studios"
+  ],
   "genres": [
     "drama",
     "mystery"
   ],
+  "homepage": "http://www.sho.com/sho/the-affair/home",
   "external_ids": {
     "imdb": "tt2699110",
     "tmdb": "61463",
@@ -2809,6 +2815,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2881,6 +2890,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2942,6 +2954,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

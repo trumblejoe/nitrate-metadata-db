@@ -62,6 +62,7 @@
     "uk": "Послідовники (англ. The Following) — американський драматичний телесеріал, який створив Кевін Вільямсон. Режисеруванням спільно займалися компанії Outerbanks Entertainment і Warner Bros. Television.",
     "zh": "《杀手信徒》（英語：The Following）是一部美国电视剧，于美国时间2013年1月21日起在FOX播出，目前第一季已完结，共15集。第二季于美国时间2014年1月19日开播。香港明珠台於2013年4月16日星期二晚上隆重首播該劇第一季。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2013-01-21",
   "last_aired": "2015-05-18",
@@ -70,6 +71,9 @@
   ],
   "networks": [
     "Fox Broadcasting Company"
+  ],
+  "studios": [
+    "Warner Bros. Entertainment"
   ],
   "genres": [
     "drama",
@@ -2599,12 +2603,44 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-z2tqsswv",
+      "title": {
+        "en": "The Following: Revisited"
+      },
+      "aired": "2014-01-04",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Following episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-z2tqsswv"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -2665,7 +2701,12 @@
             "ep-atvx72ez"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-z2tqsswv": {
+          "airs_after_season": 1
+        }
+      }
     }
   },
   "sources": [
@@ -2682,6 +2723,11 @@
     {
       "source": "wikipedia:de",
       "id": "The Following",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of The Following episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -2808,7 +2854,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -2873,6 +2919,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -2931,6 +2980,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

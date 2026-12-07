@@ -58,6 +58,7 @@
     "tr": "Fauda (İbranice: פאודה; Arapça: فوضى fawḍā), 2015 İsrail yapımı aksiyon televizyon dizisidir. '''Fauda''' kelimesi \"kaos\" veya \"kargaşa\" anlamına gelir. 2015 yılında yayımlanmaya başlayan İsrail yapımı bir televizyon dizisidir. İsrail Savunma Kuvvetleri'ndeki (IDF) deneyimlerinden esinlenen Lior Raz ve Avi Issacharoff tarafından geliştirilen dizi, Mista'arvim adlı birimde görev yapan Doron adlı bir komutan ile ekibinin faaliyetlerini konu alır. İlk sezonda ekip, \"Panter\" kod adıyla tanınan üst düzey bir Hamas mensubunun peşine düşer. Dizi, uluslararası platformda Netflix üzerinden yayımlanmaktadır.",
     "uk": "Фауда (івр. פאודה від араб. فوضى — «безлад», «хаос») — ізраїльський телесеріал про групу бійців «містарвім» Шабаку, контртерористичного спецпідрозділу Армії оборони Ізраїлю, які працюють під прикриттям. Автори ідеї та сценаристи — Ліор Раз й Аві Ісахаров. Ліор Раз також зіграв роль Дорона, бійця ізраїльського контртерористичного загону, що протистоїть ХАМАСу."
   },
+  "type": "scripted",
   "first_aired": "2015-02-15",
   "countries": [
     "IL"
@@ -65,11 +66,15 @@
   "networks": [
     "Netflix"
   ],
+  "studios": [
+    "Yes"
+  ],
   "genres": [
     "thriller",
     "action",
     "drama"
   ],
+  "homepage": "https://www.yesstudios.tv/fauda",
   "external_ids": {
     "imdb": "tt4565380",
     "tmdb": "69557",
@@ -1702,6 +1707,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -1765,6 +1773,9 @@
     "overview.uk": {
       "source": "wikipedia:uk"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1826,6 +1837,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -29,6 +29,37 @@
     "vi": "John Oliver",
     "zh": "约翰·奥利弗"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John William Oliver"
+    },
+    {
+      "lang": "pl",
+      "name": "John Cornelius Oliver"
+    },
+    {
+      "lang": "ru",
+      "name": "Оливер, Джон"
+    },
+    {
+      "lang": "he",
+      "name": "ג'ון ויליאם אוליבר"
+    },
+    {
+      "lang": "th",
+      "name": "จอห์น วิลเลียม โอลิเวอร์"
+    },
+    {
+      "lang": "ja",
+      "name": "ジョン・オリヴァー"
+    },
+    {
+      "lang": "zh",
+      "name": "約翰·奧利弗"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1977-04-23",
   "birth_place": "Erdington",
   "biography": {
@@ -68,6 +99,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -149,6 +183,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

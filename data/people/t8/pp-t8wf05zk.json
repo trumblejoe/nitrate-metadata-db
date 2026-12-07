@@ -17,6 +17,25 @@
     "zh-Hans": "多田薰",
     "zh-Hant": "多田薰"
   },
+  "other_names": [
+    {
+      "lang": "fr",
+      "name": "Tada Kaoru"
+    },
+    {
+      "lang": "ru",
+      "name": "Тада, Каору"
+    },
+    {
+      "lang": "ko",
+      "name": "타다 카오루"
+    },
+    {
+      "lang": "ko",
+      "name": "다다 카오루"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1960-09-25",
   "death_date": "1999-03-11",
   "birth_place": "Neyagawa",
@@ -62,6 +81,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -105,6 +127,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

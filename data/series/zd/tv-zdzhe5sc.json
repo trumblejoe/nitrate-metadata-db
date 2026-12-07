@@ -59,6 +59,7 @@
     "uk": "Зупинись і гори (англ. Halt and Catch Fire) — американський телевізійний серіал у жанрі історична драма створений Крістофером Кентуеллом і Крістофером С. Роджерсом, прем'єра відбулася 1 червня 2014 на AMC. Події перших двох сезонів відбуваються в техаській Кремнієвій прерії початку 1983, і розповідають зсередини про революцію персональних комп'ютерів; у третьому сезоні події розгортаються в Кремнієвій долині. Назва серіалу походить від інструкції машинного коду HCF (Halt and Catch Fire, виконання якої зупиняє роботу центрального процесора комп'ютера (слово «гори» використовується як жарт)",
     "zh": "《奔腾年代》（英語：Halt and Catch Fire）是一部由克里斯多福·坎特韋爾和克里斯托弗·C·罗杰斯（Christopher C. Rogers）创造的美国时代剧，于2014年6月1日在AMC首播，2017年10月14日播放完畢。首播集的预览于2014年5月公开。电视剧背景设置在1980年代早期，从虚构的知情者角度描绘了一幅家用电脑革命的图景。电视剧的标题引用了机器语言中可以令电脑停止工作的指令Halt and Catch Fire。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2014-06-01",
   "last_aired": "2017-10-14",
@@ -68,11 +69,15 @@
   "networks": [
     "AMC"
   ],
+  "studios": [
+    "AMC Global Media"
+  ],
   "genres": [
     "drama",
     "history"
   ],
   "runtime_minutes": 42,
+  "homepage": "http://www.amctv.com/shows/halt-and-catch-fire",
   "external_ids": {
     "imdb": "tt2543312",
     "tmdb": "59659",
@@ -2742,6 +2747,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2820,6 +2828,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2890,6 +2901,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

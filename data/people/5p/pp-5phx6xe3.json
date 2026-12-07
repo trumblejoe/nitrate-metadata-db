@@ -11,6 +11,13 @@
     "nl": "Kang Nam-gil",
     "zh": "姜南吉"
   },
+  "other_names": [
+    {
+      "lang": "ja",
+      "name": "姜男吉"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1958-08-27",
   "birth_place": "Seoul",
   "biography": {
@@ -52,6 +59,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -77,6 +87,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

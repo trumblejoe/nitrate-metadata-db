@@ -68,6 +68,7 @@
     "tr": "12 Monkeys, 2015'te yayınlanmaya başlamış TV dizisi. Syfy kanalında ekranlara gelen dizi, Terry Gilliam'ın 1995 yapımı aynı adlı kült filminin televizyon uyarlamasıdır. Başrolünde Aaron Stanford, Amanda Schull, Barbara Sukowa, Kirk Acevedo ve Emily Hampshire gibi isimler yer almıştır.",
     "uk": "«12 мавп» (англ. 12 Monkeys) — американський телесеріал, який виходить на каналі Syfy з 16 січня 2015 року. Це науково-фантастична детективна драма, знята за однойменним фільмом Террі Гілліама 1995 року, який в свою чергу знятий за короткометражкою Кріса Маркера «Злітна смуга» (фр. La Jetée) 1962 року."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2015-01-16",
   "last_aired": "2018-07-06",
@@ -77,11 +78,16 @@
   "networks": [
     "Syfy"
   ],
+  "studios": [
+    "Atlas Entertainment",
+    "Universal Content Productions"
+  ],
   "genres": [
     "science_fiction",
     "drama"
   ],
   "runtime_minutes": 44,
+  "homepage": "http://www.syfy.com/12monkeys",
   "external_ids": {
     "imdb": "tt3148266",
     "tmdb": "60948",
@@ -2405,6 +2411,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2477,6 +2486,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2544,6 +2556,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
