@@ -77,6 +77,7 @@
     "sv": "Gänget och jag (Happy Days) är en amerikansk TV-serie från 1970-talet, som utspelar sig i 1950-talsmiljö i Milwaukee, Wisconsin. I USA sändes det första avsnittet av Gänget och jag 14 januari 1974 och det sista 8 maj 1984. I Sverige hade serien premiär på TV2 31 oktober 1977. Serien kom att bli en av de stora situationskomedierna i USA. Handlingen kretsar kring familjen Cunningham, med sonen Richard Cunningham, och dinern där framförallt hans vänner träffas. Kultfiguren i serien är rebellen Arthur Fonzarelli (även \"Fonzie\" eller \"The Fonz\") (Henry Winkler) med sina egensinniga uttryck. Allteftersom serien pågick byttes rollfigurer ut, och periodvis var bland annat Ron Howards rollfigur med väldigt lite.",
     "zh": "《欢乐时光》（英語：Happy Days）是一部美国情景喜剧，1974年1月15日至1984年9月24日在ABC电视台播出，共11季，共255集，每集半小时。该剧由蓋瑞·馬歇爾创作，讲述了20世纪50年代中期到60年代中期美國中西部生活的理想化场景，由朗·侯活饰演年轻的里奇·坎宁安、亨利·温克勒饰演他的朋友方兹、and 汤姆·博斯利和马里昂·罗斯饰演里奇的父母霍华德和马里昂·坎宁安。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1974-01-15",
   "last_aired": "1984-09-24",
@@ -85,6 +86,9 @@
   ],
   "networks": [
     "American Broadcasting Company"
+  ],
+  "studios": [
+    "Century Comedies"
   ],
   "genres": [
     "comedy"
@@ -12800,12 +12804,83 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-ss6cx9cj",
+      "title": {
+        "en": "The Happy Days Reunion Special"
+      },
+      "overview": {
+        "en": "A 90-minute special hosted by Henry Winkler with various clips shown from past episodes and cast members reminisce about their time on the show."
+      },
+      "aired": "1992-03-03",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Happy Days episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-sz97gat2",
+      "title": {
+        "en": "Happy Days: 30th Anniversary Reunion"
+      },
+      "overview": {
+        "en": "A two-hour special to commemorate the show's 30th anniversary featuring various clips and a cast reunion at Arnold's Drive-In."
+      },
+      "aired": "2005-02-03",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Happy Days episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-ss6cx9cj",
+            "ep-sz97gat2"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -13116,7 +13191,15 @@
             "ep-8r02ab60"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-ss6cx9cj": {
+          "airs_after_season": 11
+        },
+        "ep-sz97gat2": {
+          "airs_after_season": 11
+        }
+      }
     }
   },
   "sources": [
@@ -13143,6 +13226,11 @@
     {
       "source": "wikipedia:en",
       "id": "Happy Days",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Happy Days episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -13264,7 +13352,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -13335,6 +13423,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -13399,6 +13490,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

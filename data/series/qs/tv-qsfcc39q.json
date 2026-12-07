@@ -99,6 +99,7 @@
     "uk": "Бетмен майбутнього (англ. Batman Beyond) — мультсеріал про пригоди другого Бетмена — Террі МакГінніса.",
     "zh": "《未来蝙蝠侠》（英語：Batman Beyond）是一部美國賽博龐克超級英雄電視動畫，改編自DC漫畫的超級英雄蝙蝠俠，是《蝙蝠侠：动画系列》和《蝙蝠俠新冒險》的續集。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1999-01-10",
   "last_aired": "2001-12-18",
@@ -108,11 +109,15 @@
   "networks": [
     "The WB"
   ],
+  "studios": [
+    "Warner Bros. Animation"
+  ],
   "genres": [
     "science_fiction",
     "children"
   ],
   "runtime_minutes": 20,
+  "homepage": "http://www.batmanbeyond.com/HTML/index.html",
   "external_ids": {
     "imdb": "tt0147746",
     "tmdb": "513",
@@ -2370,12 +2375,83 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-x7xtw5sx",
+      "title": {
+        "en": "Batman Beyond: Return of the Joker"
+      },
+      "overview": {
+        "en": "After having seemingly died nearly four decades ago, the Joker mysteriously reappears in Gotham City. Now fully aware of all of the original Batman's secrets, he begins targeting people close to both Bruce and his successor Terry. Terry starts to investigate and discovers the details of what happened on the night that Bruce battled the Joker for the last time. When Joker plans to use a military defense satellite to destroy Gotham City, a climactic showdown begins between the original Batman's successor and his deadliest nemesis."
+      },
+      "aired": "2000-12-12",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Batman Beyond episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-ve5mrygb",
+      "title": {
+        "en": "Darwyn Cooke's Batman Beyond"
+      },
+      "overview": {
+        "en": "Bruce Wayne and Terry McGinnis confront a very familiar foe."
+      },
+      "aired": "2014-04-23",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Batman Beyond episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-x7xtw5sx",
+            "ep-ve5mrygb"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -2443,7 +2519,16 @@
             "ep-qwj1hhzc"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-ve5mrygb": {
+          "airs_after_season": 3
+        },
+        "ep-x7xtw5sx": {
+          "airs_before_season": 3,
+          "airs_before_episode": 10
+        }
+      }
     }
   },
   "sources": [
@@ -2470,6 +2555,11 @@
     {
       "source": "wikipedia:en",
       "id": "Batman Beyond",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Batman Beyond episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -2589,6 +2679,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2596,7 +2689,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -2670,6 +2763,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2737,6 +2833,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

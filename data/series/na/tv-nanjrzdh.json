@@ -113,6 +113,7 @@
     "sv": "Quack Pack är en tecknad TV-serie från Walt Disney Television. Serien gick bara under en säsong, totalt 39 avsnitt, och visades ursprungligen i USA under perioden 3 september – 29 november 1996. Till skillnad från den klassiska TV-serien Ducktales från 1980-talet är Quack Pack framför allt en komediserie.",
     "uk": "«Кряк-Пак» (англ. Quack Pack) — мультсеріал, випущений в 1996 році і є продовженням мультсеріалу «Качині історії» (1987—1990). За сюжетом, дія відбувається після повернення Дональда з флоту. Він забирає своїх племінників до себе і починає самостійно займатися їх вихованням."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1996-09-03",
   "last_aired": "1996-11-28",
@@ -122,12 +123,16 @@
   "networks": [
     "broadcast syndication"
   ],
+  "studios": [
+    "Disney Entertainment Television"
+  ],
   "genres": [
     "children",
     "comedy",
     "adventure"
   ],
   "runtime_minutes": 25,
+  "homepage": "http://movies.disney.com/quack-pack",
   "external_ids": {
     "imdb": "tt0136658",
     "tmdb": "1863",
@@ -1429,6 +1434,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1507,6 +1515,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1571,6 +1582,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
