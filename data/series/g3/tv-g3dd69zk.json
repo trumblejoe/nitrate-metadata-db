@@ -152,6 +152,7 @@
     "uk": "«Мультиманія» (англ. Animaniacs) — американський комедійний мультиплікаційний серіал про сімейку Уорнер, створений компанією Warner Bros. Прем'єра відбулася 13 вересня 1993 року. Крім Якко, Вакко та Дот Ворнер, у цьому серіалі є інші герої (наприклад Пінкі та Брейн).",
     "zh": "《狂歡三寶》（英語：Animaniacs）是一部由華納兄弟發行，以喜劇為主的美國動畫，由湯姆·呂埃格爾（Tom Ruegger）創作，並由史提芬·史匹堡擔當執行監製，乃製作團隊針對《迷你樂一通》商業上大獲成功而製作。本作於1993年至1995年於霍士兒童頻道首播，再於1995年至1998年移師Kids' WB華納動畫天地，總共製作99集電視動畫及一部直接作影碟發行的電影。香港於1996年4月8日在無綫電視翡翠台以粵語配音首播。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1993-01-08",
   "last_aired": "1998-11-14",
@@ -161,12 +162,17 @@
   "networks": [
     "Kids' WB"
   ],
+  "studios": [
+    "Warner Bros. Animation",
+    "Amblin Entertainment"
+  ],
   "genres": [
     "comedy",
     "musical",
     "children"
   ],
   "runtime_minutes": 22,
+  "homepage": "https://web.archive.org/web/20000620005555/http://www.animaniacs.com/",
   "external_ids": {
     "imdb": "tt0105941",
     "tmdb": "82",
@@ -4061,12 +4067,83 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-2twt78ed",
+      "title": {
+        "en": "Animaniacs Attack Marathon"
+      },
+      "overview": {
+        "en": "These shorts include:"
+      },
+      "aired": "1998-07-04",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Animaniacs episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-4f0v7w5k",
+      "title": {
+        "en": "Wakko's Wish"
+      },
+      "overview": {
+        "en": "Taking place in winter, all the people (and a Mime) lived happily ever after; however, the Warner siblings are portrayed here as orphans and live in a poor town run by a overtaxing king. Wakko makes a wish to heal a sick Dot upon a star which crashlands over the mountains, and so the Warner siblings try to reach the star before everyone else in town does. Includes all the characters from the show and many memorable gags. The direct-to-video film was done with digital ink and paint."
+      },
+      "aired": "1999-12-21",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Animaniacs episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-2twt78ed",
+            "ep-4f0v7w5k"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -4191,7 +4268,16 @@
             "ep-j3db2s2a"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-2twt78ed": {
+          "airs_before_season": 5,
+          "airs_before_episode": 9
+        },
+        "ep-4f0v7w5k": {
+          "airs_after_season": 5
+        }
+      }
     }
   },
   "sources": [
@@ -4228,6 +4314,11 @@
     {
       "source": "wikipedia:en",
       "id": "Animaniacs",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Animaniacs episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -4362,6 +4453,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -4369,7 +4463,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -4458,6 +4552,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -4537,6 +4634,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -85,12 +85,17 @@
     "tr": "Johnny Bravo, Van Partible tarafından yaratılan Amerikan animasyon televizyon serisidir. İlk yayın Cartoon Network'te 7 Temmuz 1997 ve 4 sezon 67 bölüm sürmüştür. Seri aslında 12 bölüm ve bir yarım saatlik pilot bölüm değerinde sürecekti, 1999'da yenilendi ve resmi bitişi 27 Ağustos 2004 tarihindedir, ama Kasım 2009'da tekrar yayın kararıyla Cartoon Network'e geri geldi. 2011 yılında Johnny Bravo Bollywood'a Gidiyor adlı filmi çıkmıştır.",
     "zh": "《英勇强尼》（英語：Johnny Bravo）為Cartoon Network Studios系列動畫。"
   },
+  "type": "scripted",
   "first_aired": "1997-07-07",
   "countries": [
     "US"
   ],
   "networks": [
     "Cartoon Network"
+  ],
+  "studios": [
+    "Hanna-Barbera",
+    "Image Production House"
   ],
   "genres": [
     "animation",
@@ -99,6 +104,7 @@
     "children"
   ],
   "runtime_minutes": 30,
+  "homepage": "http://www.cartoonnetwork.com/doc/jbravo/index.html",
   "external_ids": {
     "imdb": "tt0118360",
     "tmdb": "2405",
@@ -290,6 +296,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -371,6 +380,9 @@
     "runtime_minutes": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -447,6 +459,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -17,6 +17,17 @@
     "sv": "Sawyer Sweeten",
     "tr": "Sawyer Sweeten"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Sawyer Storm Sweeten"
+    },
+    {
+      "lang": "ru",
+      "name": "Суитен, Сойер"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1995-05-12",
   "death_date": "2015-04-23",
   "birth_place": "Brownwood",
@@ -62,6 +73,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.cs": {
       "source": "wikidata"
     },
@@ -105,6 +119,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

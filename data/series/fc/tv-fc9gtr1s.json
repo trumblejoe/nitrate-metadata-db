@@ -107,6 +107,7 @@
     "vi": "Shake It Up! là một bộ phim truyền hình thiếu nhi của kênh Disney Channel. Các diễn viên chính bao gồm Bella Thorne, Zendaya Coleman, Davis Cleverland và Roshon Fegan. Bộ phim thực hiện theo dạng \"chương trình truyền hình có nội dung nói về một chương trình truyền hình\" (show-within-a-show). Phim khởi chiếu 7/11/2010. Năm 2011, Disney Channel tiết lộ một phim điện ảnh dựa trên bộ phim này đang được sản xuất.",
     "zh": "《舞動青春》（英語：Shake It Up）是迪士尼原創電視影集，由貝拉·索恩和辛蒂亞主演。在美國於2010年11月7日首播第一季，2011年9月18日首播第二季。第二季台灣於2012年5月27日開始每週日首播，另外於2012年7月20日到8月22日每週二到週六的0:30播出，目前第二季已播出28集。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2010-11-07",
   "last_aired": "2013-11-10",
@@ -116,10 +117,15 @@
   "networks": [
     "Disney Channel"
   ],
+  "studios": [
+    "It's a Laugh Productions",
+    "Disney Channel"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 23,
+  "homepage": "http://disneychannel.disney.com/shake-it-up",
   "external_ids": {
     "imdb": "tt1661326",
     "tmdb": "33213",
@@ -4995,6 +5001,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -5085,6 +5094,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -5167,6 +5179,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -104,6 +104,7 @@
     "vi": "30 Rock là một loạt phim truyền hình hài kịch tình huống châm biếm của Mỹ do Tina Fey sáng lập, phát sóng trên NBC từ ngày 11 tháng 10 năm 2006 đến ngày 31 tháng 1 năm 2013. Phim kể về cuộc đời của Liz Lemon (Tina Fey), một biên kịch cho một chương trình phác thảo hài kịch hư cấu \"The Girlie Show\". Loạt phim chủ yếu dựa trên những trải nghiệm của Fey khi bản thân cô còn là biên kịch chính cho chương trình Saturday Night Live từ 1997 đến 2006. Tên của loạt phim đề cập đến tòa nhà 30 Rockefeller Plaza ở Thành phố New York, trụ sở của NBC Studios và là nơi Saturday Night Live được viết kịch bản, sản xuất và thực hiện. Loạt phim do Broadway Video, Little Stranger phối hợp với NBCUniversal sản xuất.",
     "zh": "《超級製作人》（英語：30 Rock）是由蒂娜·費所創的美國情景喜劇，其试播集于2006年10月10日通过CTV電視網在加拿大首播，再于次日通过全国广播公司在美国播出。劇情講述一個虛構的綜藝節目《與崔西·喬丹的女子秀》（TGS with Tracy Jordan）製作團隊、成員及幕後的種種趣事，而劇中大部分故事是來自蒂娜·費在擔任NBC綜藝節目《週六夜現場》總編劇時的工作經驗。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2006-10-11",
   "last_aired": "2013-01-31",
@@ -113,10 +114,16 @@
   "networks": [
     "NBC"
   ],
+  "studios": [
+    "Broadway Video",
+    "Little Stranger",
+    "Universal Television"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 21,
+  "homepage": "https://www.nbc.com/30-rock",
   "external_ids": {
     "imdb": "tt0496424",
     "tmdb": "4608",
@@ -11213,12 +11220,106 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-8dxamy0j",
+      "title": {
+        "en": "30 Rock: A One-Time Special",
+        "hi": "३० रॉक: अ वन-टाइम स्पेशल"
+      },
+      "overview": {
+        "en": "Some time after the finale of TGS, Jack calls Liz to get the gang back together for a TGS reboot. The gang virtually reunites to pitch it to Kenneth, but he refuses, citing their refused virtual invitations from him. Throughout the episode, promotions are made for several NBCUniversal properties, including Peacock, Universal Destinations & Experiences, Telemundo, NBC News, Tokyo 2020, as well as upcoming new shows for the 2020–21 television season.",
+        "pt": "\"A One-Time Special\" é um episódio especial da série de televisão de comédia de situação norte-americana 30 Rock, transmitido originalmente nos Estados Unidos na noite de 16 de Julho de 2020 através da rede de televisão National Broadcasting Company (NBC), marcando assim a primeira emissão de um episódio inédito do seriado desde 31 de Janeiro de 2013, data na qual foi transmitido o episódio final da série na NBC. O argumento de \"A One-Time Special\" foi escrito por Tina Fey e Robert Carlock. Fey é a criadora de 30 Rock e assumiu as funções de produtora executiva e showrunner juntamente com Carlock. A realização do episódio ficou sob a responsabilidade de Oz Rodriguez e Ryan Sage, com este único realizando apenas os segmentos."
+      },
+      "aired": "2020-07-16",
+      "kind": "special",
+      "external_ids": {
+        "imdb": "tt12532268",
+        "wikidata": "Q97495405"
+      },
+      "credits": [
+        {
+          "person": "pp-n3fbh2wb",
+          "role": "guest_star",
+          "character": "Liz Lemon"
+        },
+        {
+          "person": "pp-5n0k3jw0",
+          "role": "guest_star",
+          "character": "Jack Donaghy"
+        },
+        {
+          "person": "pp-wrtdepwm",
+          "role": "guest_star",
+          "character": "Tracy Jordan"
+        },
+        {
+          "person": "pp-n3fbh2wb",
+          "role": "writer"
+        },
+        {
+          "person": "pp-gz15wfm0",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q97495405",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of 30 Rock episodes",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:pt",
+          "id": "30 Rock: A One-Time Special",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.pt": {
+          "source": "wikipedia:pt"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.hi": {
+          "source": "wikidata"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-8dxamy0j"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -11392,7 +11493,12 @@
             "ep-qbg9wj05"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-8dxamy0j": {
+          "airs_after_season": 7
+        }
+      }
     }
   },
   "sources": [
@@ -11424,6 +11530,11 @@
     {
       "source": "wikipedia:en",
       "id": "30 Rock",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of 30 Rock episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -11558,6 +11669,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -11565,7 +11679,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -11651,6 +11765,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -11733,6 +11850,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
