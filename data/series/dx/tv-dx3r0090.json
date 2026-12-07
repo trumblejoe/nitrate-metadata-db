@@ -61,6 +61,7 @@
     "uk": "«Фелісіті» (англ. Felicity) — американський драматичний телесеріал, створений Джей Джей Абрамсом і Меттом Рівзом та компаніями Touchstone Television і Imagine Entertainment для каналу The WB. Прем'єра телесеріалу відбулася у 1998—2002 роках на каналі The CW та The WB. Виконавчими продюсерами були Браян Грейзер і Рон Говард (компанія Imagine Entertainment).",
     "zh": "《大学生费莉希蒂》（英語：Felicity）是由美国华纳兄弟电视网（The WB network）在1998－2002年间播出的青春系列电视剧，曾获得金球奖。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1998-09-29",
   "last_aired": "2002-05-22",
@@ -70,6 +71,9 @@
   "networks": [
     "The CW",
     "The WB"
+  ],
+  "studios": [
+    "ABC Signature"
   ],
   "genres": [
     "drama"
@@ -3869,7 +3873,7 @@
     {
       "source": "wikidata",
       "id": "Q1141890",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:da",
@@ -4073,6 +4077,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.da": {
       "source": "wikidata"
     },
@@ -4140,6 +4147,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -70,6 +70,7 @@
     "uk": "«Дедвуд» (англ. Deadwood) — американський драматичний телесеріал з елементами вестерна, в основі сюжету якого — легенди і реальна історія заснування однойменного міста в Південній Дакоті за часів «золотої лихоманки» в горах Блек-Гіллс. Пілотний епізод був показаний 21 березня 2004 року по кабельному телеканалу HBO в США. Всього було знято 36 епізодів, останній з яких вийшов 27 серпня 2006 року.",
     "zh": "《化外國度》（英語：Deadwood，直譯「死木」）是一部美国西部犯罪电视剧，由大卫·米尔奇创作、监制并担任主要编剧。2004年3月21日至2006年8月27日由收费有线电视网络HBO播出，共播放了3季，36集。本剧设定在1870年代南達科他州的死木镇。本劇反映了死木从营发展为镇，结合了从社区的形成到西方资本主义等不同的主题。《化外国度》的主演是蒂莫西·奧利芬特和伊恩·麥克夏恩，他們分別飾演真實歷史中的死木鎮居民塞斯·伯洛克和艾爾·斯沃斯。剧集获8项艾美奖、1项金球奖。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2004-03-21",
   "last_aired": "2006-08-27",
@@ -84,6 +85,7 @@
     "drama"
   ],
   "runtime_minutes": 50,
+  "homepage": "http://www.hbo.com/deadwood/",
   "external_ids": {
     "imdb": "tt0348914",
     "tmdb": "1406",
@@ -2350,12 +2352,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-4z5b66ga",
+      "title": {
+        "en": "Deadwood: The Movie"
+      },
+      "overview": {
+        "en": "Ten years later, Bullock is now a U.S. Marshal. Hearst, now a senator, and Alma return to town to celebrate South Dakota's statehood, while Jane returns and makes amends with Joanie, now running the Bella Union after Cy's death. Hearst recognizes Trixie as the woman who shot him when she mocks him, while Utter is found dead on his land after he refuses to sell to Hearst for construction purposes. E.B. overhears Hearst ordering the hitmen who killed Utter to kill Fields, the only witness to the murder, which he relays to Bullock at an auction where Alma outbids Hearst for Utter's land. Bullock kills one of the men to save Fields and tries to force the other to confess in front of Hearst, but his men kill him. After Trixie gives birth to Sol's son, he proposes to her and they marry in the Gem. Alma shares a dance with Bullock and accepts that they cannot be together after seeing him happy with his family. Hearst tries to have Trixie arrested for shooting him, but Bullock arrests him in turn and almost lets an angry mob kill him until he notices his family in the crowd. Manning, Bullock's deputy and an agent for Hearst, is shot by Jane after she notices him sneaking up on Bullock. As snow falls and Bullock returns to his family, Trixie visits Al, who is dying of liver failure. She holds his hand and starts to recite the Lord's Prayer, and when she says \"Our Father, which art in Heaven,\" Al interrupts with \"let Him fucking stay there.\""
+      },
+      "aired": "2019-05-31",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Deadwood episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-4z5b66ga"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -2407,14 +2447,19 @@
             "ep-9sc3y2b0"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-4z5b66ga": {
+          "airs_after_season": 3
+        }
+      }
     }
   },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q1050603",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:cs",
@@ -2434,7 +2479,12 @@
     {
       "source": "wikipedia:en",
       "id": "Deadwood (TV series)",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Deadwood episodes",
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -2548,6 +2598,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2555,7 +2608,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -2693,6 +2746,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

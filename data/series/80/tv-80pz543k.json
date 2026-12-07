@@ -57,6 +57,7 @@
     "uk": "«Останнє королівство» (англ. The Last Kingdom) — британський історичний серіал, який є телевізійною адаптацією популярної серії книг Бернарда Корнвелла під загальною назвою «Саксонські хроніки». Прем'єра серіалу відбулася 10 жовтня 2015 року на телеканалі BBC America в США, а у Великій Британії — 22 жовтня того ж року на телеканалі BBC Two.",
     "zh": "《孤国春秋》（英語：The Last Kingdom，台湾译《最后的王国》）是一部改編自英国作家伯納德·康威尔所著历史系列小说《撒克遜故事》的電視劇。該系列於 2015 年 10 月 10 日在 BBC Two 首播，於 2022 年 3 月 9 日完結。共播出五季 46 集。在聯合製作第二季後，Netflix製作該系列第三至五季。長篇完結篇《七王必死》（Seven Kings Must Die）在2023 年 4 月 14 日播出。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2015-10-10",
   "last_aired": "2022-03-09",
@@ -66,10 +67,14 @@
   "networks": [
     "BBC Two"
   ],
+  "studios": [
+    "Carnival Films"
+  ],
   "genres": [
     "drama",
     "history"
   ],
+  "homepage": "https://www.bbc.co.uk/programmes/p0344rr3",
   "external_ids": {
     "imdb": "tt4179452",
     "tmdb": "63333",
@@ -1315,7 +1320,7 @@
     {
       "source": "wikidata",
       "id": "Q18085820",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -1444,6 +1449,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1511,6 +1519,9 @@
       "source": "wikipedia:zh"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -1583,6 +1594,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

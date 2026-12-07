@@ -21,6 +21,13 @@
     "tr": "Jamie Pachino",
     "vi": "Jamie Pachino"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jamie S. Pachino"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm2204730",
     "tmdb": "1043890",
@@ -30,7 +37,7 @@
     {
       "source": "wikidata",
       "id": "Q101171689",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -41,6 +48,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -98,6 +108,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
