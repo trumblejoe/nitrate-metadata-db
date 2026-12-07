@@ -5,6 +5,21 @@
     "es": "Michelle Bochner Spitz",
     "fr": "Michelle Bochner Spitz"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Michelle Spitz"
+    },
+    {
+      "lang": "en",
+      "name": "Michelle Bochner"
+    },
+    {
+      "lang": "en",
+      "name": "Michelle Ingrid Bochner"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1967-08-06",
   "death_date": "2025-01-10",
   "birth_place": "Clawson",
@@ -39,6 +54,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -46,6 +64,9 @@
       "source": "wikidata"
     },
     "name.fr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

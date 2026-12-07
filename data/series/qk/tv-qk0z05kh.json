@@ -125,6 +125,7 @@
     "uk": "Сучасне Роккове життя (англ. Rocko's Modern Life) — американський мультсеріал, номінований на «Еммі», створений Джо Мюрреєм і виходив з 1993 по 1996 роки, у кількості чотирьох сезонів і загальною кількістю в 52 епізоди. Шоу засноване на сюрреалістичних, пародійних пригодах 20-річного антропоморфного кенгуру-валабі на ім'я Рокко та його життя в місті О-Таун (англ. O-Town). Рокко родом з Австралії, шоу показує його вивчення Америки, а також життя його друзів: ненажерливого бичка Геффера, черепахи-невротика Філберта, сусідів-жаб Головатих та пса на ім'я Хоробрий, які не дозволяють кенгуру впасти у відчай, а часом і додають йому пару-трійку зайвих проблем, тому життя Рокко досить різноманітне, сповнене контрастів, часом небезпечне, але завжди по-своєму кумедне. У шоу присутній дорослий гумор, у тому числі двозначність, натяки та соціальна сатира.",
     "zh": "《洛可的摩登生活》（英語：Rocko's Modern Life）是一部由美国漫画家乔·莫里为尼克国际儿童频道（英語：Nickelodeon）制作的美国动漫情景喜剧。故事围绕澳洲来的小袋鼠 洛可以及他的朋友们，包括贪吃的阉牛赫弗、神经质的海龟菲尔波特，还有洛可忠诚的爱犬勇气，讲述了它们精彩的生活。故事在虚构的城镇——0号小镇中发生。在播出的过程中，本片一直饱受争议，因为其包含了成人笑话，包括隐含猥亵意味的双关语、隐喻，以及讽刺意味的社会评论等。类似的情况也出现在动画片《莱恩和史丁比》中。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1993-09-18",
   "last_aired": "1996-11-24",
@@ -139,6 +140,7 @@
     "comedy"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://www.nicksplat.com/social-wall/rockos-modern-life",
   "external_ids": {
     "imdb": "tt0106115",
     "tmdb": "657",
@@ -2608,12 +2610,83 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-cetvgjyj",
+      "title": {
+        "en": "Trash-O-Madness"
+      },
+      "overview": {
+        "en": "Rocko scrambles to gather up his trash and take it out because the garbage men haven’t come to pick up the trash for six months, but Earl, an escaped laboratory dog makes Rocko’s time taking out the trash tough.Murray produced the pilot episode at Joe Murray Studio in Saratoga, California, United States. Note: On February 7, 2012, the pilot found its way onto Shout! Factory's season two DVD as a special feature."
+      },
+      "aired": "1992-10-29",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Rocko's Modern Life episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-gxmcvh88",
+      "title": {
+        "en": "Static Cling"
+      },
+      "overview": {
+        "en": "Rocko and his friends return to O-Town after 20 years in space (\"Future Shlock\"), finding that much has changed in the 21st century. While Heffer and Filburt are enjoying 21st century life, Rocko feels nostalgic for the 1990s, and believes the best way to relive his past is to urge Rachel Bighead, who in her past life as Ralph Bighead was the original creator of his favorite TV show, to create a revival."
+      },
+      "aired": "2019-08-09",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Rocko's Modern Life episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-cetvgjyj",
+            "ep-gxmcvh88"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -2686,7 +2759,16 @@
             "ep-ak14vw15"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-cetvgjyj": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        },
+        "ep-gxmcvh88": {
+          "airs_after_season": 4
+        }
+      }
     }
   },
   "sources": [
@@ -2713,6 +2795,11 @@
     {
       "source": "wikipedia:de",
       "id": "Rockos modernes Leben",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Rocko's Modern Life episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -2847,6 +2934,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2854,7 +2944,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -3013,6 +3103,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

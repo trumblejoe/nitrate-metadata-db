@@ -3,6 +3,13 @@
   "name": {
     "en": "Shane Zalvin"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Shane Zelvin"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1969-07-25",
   "birth_place": "Mesa",
   "external_ids": {
@@ -33,7 +40,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

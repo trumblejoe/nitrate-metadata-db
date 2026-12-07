@@ -96,6 +96,7 @@
     "uk": "Король гори (англ. King of the Hill) — американський анімаційний ситком створений Майклом Джаджем та Ґреґом Деніелзом. Транслювався з 12 січня 1997 до 6 травня 2010 на каналі Fox. Мультсеріал реалістично показує справжнє життя людей та одночасно звертає увагу на гумористичні аспекти повсякдення, які звичайні люди можуть проґавити.",
     "zh": "《山丘之王》（英語：King of the Hill）是一部美国动画情景喜剧，由麦克·賈吉和格雷格·丹尼尔斯创作。最初于1997年1月12日在福斯廣播公司播出，直至2009年9月13日。另有四集于2010年5月3日至6日于廣播聯賣播出。其被《时代杂志》评选为2007年“有史以来100部最伟大的电视节目”。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1997-01-12",
   "last_aired": "2010-05-06",
@@ -106,12 +107,16 @@
     "Fox Broadcasting Company",
     "Adult Swim"
   ],
+  "studios": [
+    "20th Television"
+  ],
   "genres": [
     "comedy",
     "drama",
     "animation"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://www.fox.com/kingofthehill/",
   "external_ids": {
     "imdb": "tt0118375",
     "tmdb": "2122",
@@ -16465,12 +16470,40 @@
           "source": "wikipedia:en"
         }
       }
+    },
+    {
+      "id": "ep-g000xbbc",
+      "title": {
+        "en": "My Grill Wants to Party All the Time"
+      },
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of King of the Hill episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-g000xbbc"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -16981,6 +17014,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -17065,6 +17101,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -17108,6 +17147,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -3,6 +3,13 @@
   "name": {
     "en": "John Kazlauskas"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John Joseph Kazlauskas"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1979-05-30",
   "birth_place": "Plymouth",
   "external_ids": {
@@ -29,7 +36,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

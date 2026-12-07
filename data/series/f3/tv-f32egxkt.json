@@ -83,7 +83,7 @@
     "ar": "إل شافو انيمادو (الإسبانية: El Chavo Animado) هو مسلسل رسوم متحركة مكسيكي من إنتاج روبرتو غوميز بولانوس عرض على محطة القناة الخامسة من 21 أكتوبر 2006. استند في قصته على مسلسل كوميدي لعام 1971، إل شافو ديل أوتشو.",
     "da": "El Chavo Animado er en mexicansk animationsserie, som blev sendt på Canal 5 fra 2006. Det er en filmaterisering af komedieserien El Chavo del Ocho fra 1971.",
     "de": "El Chavo animado (auch bekannt als El Chavo) ist eine von Televisa und Ánima Estudios produzierte Zeichentrickfernsehserie. Die Serie wurde sieben Staffeln lang ausgestrahlt, beginnend am 21. Oktober 2006 und endend am 6. Juni 2014. Die Episoden der Zeichentrickserie sind animierte Versionen der Comedy-Serie El Chavo del Ocho der 1970er- und 1980er-Jahre nach den Drehbüchern von Roberto Gómez Bolaños produziert wurde. Die Serie inspirierte die Herstellung kommerzieller Produkte mit den Bildern der Charaktere, darunter Süßigkeiten, Brettspiele und Videospiele. Sie wurde ursprünglich von 2007 bis 2015 auf Canal 5 in Mexiko ausgestrahlt und später auf Las Estrellas und Cartoon Network Lateinamerika wiederholt.",
-    "en": "El Chavo Animado (El Chavo: The Animated Series in English) is a Mexican animated series based on the live action television series El Chavo del Ocho, created by Roberto Gómez Bolaños, produced by Televisa and Ánima Estudios. It aired on Canal 5, and repeats were also shown on Las Estrellas and Cartoon Network Latin America. 135 episodes aired between October 21, 2006 and June 6, 2014.",
+    "en": "El Chavo Animado (English: El Chavo: The Animated Series) is a Mexican animated series produced by Televisa and Ánima Estudios, based on the live action television series El Chavo del Ocho created by Roberto Gómez Bolaños. El Chavo Animado first aired on Canal 5, with additional airing on Las Estrellas and Cartoon Network Latin America. A total of 135 episodes were produced and aired between 2006 and 2014.",
     "es": "El Chavo animado (también conocido como El Chavo, la serie animada o El Chavo del 8 animado) es una serie animada de televisión mexicana producida por Televisa y Ánima Estudios. La serie estuvo al aire durante 7 temporadas, dando inicio el 21 de octubre de 2006 y finalizando el 6 de junio de 2014. Basado en la serie de comedia de imagen real El Chavo del 8, la cual fue producida originalmente en los años 70 y 80, los episodios de El Chavo animado son versiones animadas de los episodios de la serie original con los libretos de Roberto Gómez Bolaños. Esta serie ha inspirado la creación de productos comerciales con las imágenes de los personajes, que incluyen golosinas, juegos de mesa, videojuegos, entre otros. Fue transmitido originalmente por Canal 5, Las Estrellas, Cartoon Network y Boomerang en México de 2006 a 2014 y en Latinoamérica de 2007 a 2015.",
     "fr": "El Chavo Del 8 Serie Animada",
     "he": "El Chavo Animado היא סדרת טלוויזיה מונפשת מקסיקנית שנוצרה על ידי רוברטו גומז בולנוס, שמבוססת על קומדיית מצבים El Chavo del Ocho שיצא לאור ב־1972. היא הופקה על ידי Ánima Estudios ושודרה לראשונה ב-21 באוקטובר 2006 בערוץ Canal 5, Las Estrellas וCartoon Network.",
@@ -103,6 +103,7 @@
     "vi": "El Chavo Animado là loạt phim hoạt hình hài hước của México được phát triển bởi nhà văn và nhà sản xuất truyền hình người México Roberto Gómez Fernández cho Canal 5 và Las Estrellas vào ngày 21 tháng 10 năm 2006 đến 6 tháng 6 năm 2014. Loạt phim kể lại những cuộc phiêu lưu và nỗ lực của nhân vật chính và bạn nghèo của mình tại thành phố hư cấu.",
     "zh": "《邻家小鬼》（西班牙語：El Chavo Animado）是由罗伯托·戈麦斯·博拉尼奥斯创作的墨西哥动画系列，于2006年至2014年在频道5播放。动画改编自1973年的电视连续剧《查沃德尔奥乔》。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2006-10-21",
   "last_aired": "2014-06-06",
@@ -121,9 +122,13 @@
     "SIC K",
     "Univision"
   ],
+  "studios": [
+    "Ánima Estudios"
+  ],
   "genres": [
     "comedy"
   ],
+  "homepage": "http://www.chavodel8.com/serie-animada.php",
   "external_ids": {
     "imdb": "tt0883625",
     "tmdb": "7821",
@@ -276,6 +281,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -354,6 +362,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -430,6 +441,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

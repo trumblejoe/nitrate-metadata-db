@@ -3,6 +3,13 @@
   "name": {
     "en": "Kaitlyn Ritter"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Kay Ritter"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm6675310",
     "tmdb": "2616350",
@@ -25,7 +32,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

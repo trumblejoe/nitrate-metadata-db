@@ -119,6 +119,7 @@
     "uk": "Шоу Клівленда (англ. The Cleveland Show) — американський комедійний мультсеріал, створений в 2009 році Сетом МакФарлейном, Майком Генрі і Річардом Еппелом. Серіал є спінофом «Гріфінів» (інша назва «Сім'янин»), який також був створений МакФарлейном. Прем'єра серіалу відбулася 27 вересня 2009.",
     "zh": "《克利夫兰秀》（英語：The Cleveland Show），美国动画喜剧节目，於2009年9月27日开播，由福克斯公司播映。它是《恶搞之家》（Family Guy）的衍生剧和“黑人版本”，剧集创作者亦包括塞思·麦克法兰。剧集以生活在弗吉尼亚州虚构城镇Stoolbend的Cleveland一家为主线，讲述了由男主角Cleveland Brown和他的高中暗恋Donna Tubbs以及Donna与前夫所生的孩子组建的家庭，与众多性格迥异的邻居等其他人物之间的故事。2013年5月19日停播，该剧共播出4季，88集，每集22分钟。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2009-09-27",
   "last_aired": "2013-05-19",
@@ -128,10 +129,16 @@
   "networks": [
     "Fox Broadcasting Company"
   ],
+  "studios": [
+    "Fox Broadcasting Company",
+    "Fuzzy Door Productions",
+    "20th Television"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://www.fox.com/cleveland/",
   "external_ids": {
     "imdb": "tt1195935",
     "tmdb": "15632",
@@ -5643,6 +5650,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -5730,6 +5740,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -5803,6 +5816,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

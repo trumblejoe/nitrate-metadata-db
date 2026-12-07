@@ -70,6 +70,7 @@
     "vi": "Coronation Street (còn được gọi là Corrie) là một truyền hình dài tập Anh được thực hiện bởi Granada Television và đã trình chiếu trên ITV kể từ ngày 9 tháng 12 năm 1960. Chương trình này tập trung trên đường Coronation Street ở Weatherfield, một thị trấn hư cấu dựa trên Salford nội thành, quay chủ yếu bối cảnh các khu nhà liền kề, quán cà phê,salon, nhà hàng, nhà máy dệt và quán Rovers Return. Trong câu chuyện lịch sử hư cấu của bộ phim, Phố Coronation được xây dựng vào năm 1902 và được đặt tên như vậy nhằm tôn vinh lễ đăng quang của vua Edward VII.",
     "zh": "《加冕街》（英語：Coronation Street）是一部英國肥皂剧，英国電視史上播放時間最長的電視剧集和收視最高的的劇集。"
   },
+  "type": "scripted",
   "first_aired": "1960-12-09",
   "countries": [
     "GB"
@@ -77,9 +78,13 @@
   "networks": [
     "ITV"
   ],
+  "studios": [
+    "ITV Granada"
+  ],
   "genres": [
     "soap"
   ],
+  "homepage": "http://www.itv.com/coronationstreet",
   "external_ids": {
     "imdb": "tt0053494",
     "tmdb": "291",
@@ -326,6 +331,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -403,6 +411,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "studios": {
+      "source": "wikidata"
     },
     "title.ar": {
       "source": "wikidata"
@@ -483,6 +494,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
