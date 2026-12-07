@@ -9,6 +9,13 @@
     "ru": "Катриона МакКензи",
     "zh": "卡特琳娜·麥肯齊"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "卡特里奧娜·麥肯錫"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1971",
   "birth_place": "Australia",
   "biography": {
@@ -23,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q107141774",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -50,6 +57,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -69,6 +79,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

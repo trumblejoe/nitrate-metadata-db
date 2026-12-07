@@ -3,6 +3,7 @@
   "name": {
     "en": "Alexandra Berlin"
   },
+  "gender": "female",
   "birth_place": "New York City",
   "external_ids": {
     "imdb": "nm0075563",
@@ -12,7 +13,7 @@
     {
       "source": "wikidata",
       "id": "Q25920151",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -23,6 +24,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

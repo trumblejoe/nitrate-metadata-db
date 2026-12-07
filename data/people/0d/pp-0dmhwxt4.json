@@ -11,6 +11,13 @@
     "sv": "Daniel O'Hara",
     "uk": "Деніель О'Гара"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Дэниэл О'Хара"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm1637821",
     "tmdb": "1090671",
@@ -20,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q20604905",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -31,6 +38,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -58,6 +68,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

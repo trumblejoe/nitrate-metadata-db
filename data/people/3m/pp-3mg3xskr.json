@@ -17,6 +17,13 @@
     "ru": "Ричард Комптон",
     "sv": "Richard Compton"
   },
+  "other_names": [
+    {
+      "lang": "it",
+      "name": "Dick Compton"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1938-03-02",
   "death_date": "2007-08-11",
   "birth_place": "Philadelphia",
@@ -32,7 +39,7 @@
     {
       "source": "wikidata",
       "id": "Q7324849",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -60,6 +67,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -105,6 +115,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

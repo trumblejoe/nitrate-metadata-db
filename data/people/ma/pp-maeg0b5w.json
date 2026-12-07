@@ -8,6 +8,7 @@
     "ko": "빅터 클렘퍼",
     "nl": "Victor Klemper"
   },
+  "gender": "male",
   "external_ids": {
     "wikidata": "Q4011261"
   },
@@ -15,11 +16,14 @@
     {
       "source": "wikidata",
       "id": "Q4011261",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

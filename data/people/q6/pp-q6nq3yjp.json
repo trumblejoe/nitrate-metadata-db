@@ -28,6 +28,25 @@
     "zh-Hans": "约翰·帕特维",
     "zh-Hant": "約翰·帕特維"
   },
+  "other_names": [
+    {
+      "lang": "fr",
+      "name": "John Pertwee"
+    },
+    {
+      "lang": "ru",
+      "name": "Пертви, Джон"
+    },
+    {
+      "lang": "ko",
+      "name": "존 데번 롤런드 퍼트위"
+    },
+    {
+      "lang": "en",
+      "name": "John Devon Roland Pertwee"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1919-07-07",
   "death_date": "1996-05-20",
   "birth_place": "Chelsea",
@@ -43,7 +62,7 @@
     {
       "source": "wikidata",
       "id": "Q467601",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -71,6 +90,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -149,6 +171,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

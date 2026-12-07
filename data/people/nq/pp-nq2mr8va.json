@@ -23,6 +23,13 @@
     "tr": "Donald Pickering",
     "vi": "Donald Pickering"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Donald Ellis Pickering"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1933-11-15",
   "death_date": "2009-12-19",
   "birth_place": "Newcastle upon Tyne",
@@ -38,7 +45,7 @@
     {
       "source": "wikidata",
       "id": "Q5294998",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -66,6 +73,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -129,6 +139,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

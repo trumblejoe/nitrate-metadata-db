@@ -23,6 +23,17 @@
     "zh-Hans": "布莱恩·寇克",
     "zh-Hant": "布萊恩·柯克"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Кирк, Брайан"
+    },
+    {
+      "lang": "zh",
+      "name": "布萊恩·寇克"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1968-01-31",
   "birth_place": "Armagh",
   "biography": {
@@ -37,7 +48,7 @@
     {
       "source": "wikidata",
       "id": "Q2298684",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -62,6 +73,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -125,6 +139,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

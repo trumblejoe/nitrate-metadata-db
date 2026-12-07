@@ -7,6 +7,7 @@
     "it": "Jennifer Hill",
     "nl": "Jennifer Hill"
   },
+  "gender": "female",
   "external_ids": {
     "wikidata": "Q106727808"
   },
@@ -14,11 +15,14 @@
     {
       "source": "wikidata",
       "id": "Q106727808",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

@@ -11,6 +11,13 @@
     "nl": "Stephen Sandoval",
     "ru": "Стивен Сандовал"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Stephen Patrick Sandoval"
+    }
+  ],
+  "gender": "male",
   "birth_place": "Fresno",
   "external_ids": {
     "imdb": "nm1776046",
@@ -21,7 +28,7 @@
     {
       "source": "wikidata",
       "id": "Q47514985",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -35,6 +42,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -62,6 +72,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

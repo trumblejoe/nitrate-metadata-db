@@ -20,6 +20,13 @@
     "ru": "Алан Уитли",
     "sv": "Alan Wheatley"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Уитли, Алан"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1907-04-19",
   "death_date": "1991-08-30",
   "birth_place": "Tolworth",
@@ -35,7 +42,7 @@
     {
       "source": "wikidata",
       "id": "Q4708036",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +70,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -117,6 +127,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -11,6 +11,13 @@
     "nb": "Peter Moffatt",
     "nl": "Peter Moffatt"
   },
+  "other_names": [
+    {
+      "lang": "hu",
+      "name": "Peter Moffet"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1923-04-15",
   "death_date": "2007-10-21",
   "birth_place": "Newington",
@@ -26,7 +33,7 @@
     {
       "source": "wikidata",
       "id": "Q7175913",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -56,6 +63,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -81,6 +91,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

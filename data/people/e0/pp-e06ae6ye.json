@@ -21,6 +21,21 @@
     "zh-Hans": "伊莎貝拉·布雷克 - 托馬斯",
     "zh-Hant": "伊莎貝拉·佈雷克 - 托馬斯"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Блейк-Томас, Изабелла"
+    },
+    {
+      "lang": "ja",
+      "name": "イザベラ・ブレイク＝トーマス"
+    },
+    {
+      "lang": "zh",
+      "name": "伊莎貝拉·布萊克·托馬斯"
+    }
+  ],
+  "gender": "female",
   "birth_date": "2002-09-21",
   "birth_place": "Wandsworth",
   "biography": {
@@ -35,7 +50,7 @@
     {
       "source": "wikidata",
       "id": "Q16204326",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -60,6 +75,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -117,6 +135,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

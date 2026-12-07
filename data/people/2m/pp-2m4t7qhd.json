@@ -8,6 +8,13 @@
     "ru": "Дэвид Амес",
     "zh": "大衛·阿姆斯"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "David Albert Ames"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1983-08-10",
   "birth_place": "United Kingdom",
   "biography": {
@@ -21,7 +28,7 @@
     {
       "source": "wikidata",
       "id": "Q17486490",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -45,6 +52,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -61,6 +71,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

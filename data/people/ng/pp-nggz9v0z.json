@@ -19,6 +19,17 @@
     "tr": "Joe Napolitano",
     "uk": "Джо Наполітано"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Joseph Ralph Napolitano"
+    },
+    {
+      "lang": "de",
+      "name": "J. R. Napolitano"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1948-11-22",
   "death_date": "2016-07-23",
   "birth_place": "Brooklyn",
@@ -34,7 +45,7 @@
     {
       "source": "wikidata",
       "id": "Q1652302",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -62,6 +73,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -113,6 +127,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

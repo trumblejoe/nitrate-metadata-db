@@ -300,12 +300,16 @@
     "vi": "Doctor Who là một series phim truyền hình khoa học viễn tưởng của Vương quốc Anh do đài BBC sản xuất, bắt đầu phát sóng từ năm 1963. Bộ phim có nội dung chính kể về những cuộc phiêu lưu của một Time Lord tự xưng mình là The Doctor, một chủng loài ngoài hành tinh đến từ Gallifrey. Doctor du hành xuyên không-thời gian trên một còn tàu vũ trụ tên là TARDIS. Con tàu xuất hiện dưới hình dạng của một Bốt điện thoại màu xanh phổ biến ở nước Anh vào những năm 1960, những năm đầu mà bộ phim được sản xuất. Du hành cùng với ông là những người bạn đồng hành, đồng thời The Doctor cũng phải đối mặt với vô số kẻ thù để cứu những nền văn minh khắp vũ trụ.",
     "zh": "《異世奇人》（英語：Doctor Who）是一部自1963年起由英國廣播公司（BBC）製作播映的英國科幻電視劇。該劇由西德尼·纽曼、C·E·韋伯和唐納·威爾森共同創作，故事講述一位名為「博士」的外星人，他是稱為「时间领主」的類人生物種族成員，乘坐名為TARDIS的時光機器穿梭於宇宙與時間之間的冒險歷程。TARDIS外觀為英國傳統警亭，但內部空間廣闊無比。在旅途中，博士致力於拯救生命、解放受壓迫的群體，並對抗各類敵對勢力。博士通常與不同的同伴一同展開冒險。"
   },
+  "type": "scripted",
   "first_aired": "1963-11-23",
   "countries": [
     "GB"
   ],
   "networks": [
     "BBC One"
+  ],
+  "studios": [
+    "BBC"
   ],
   "genres": [
     "science_fiction",
@@ -314,6 +318,7 @@
     "adventure",
     "drama"
   ],
+  "homepage": "https://www.doctorwho.tv/",
   "external_ids": {
     "tmdb": "121",
     "tvdb": "76107",
@@ -59331,7 +59336,7 @@
     {
       "source": "wikidata",
       "id": "Q34316",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -59494,6 +59499,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -59584,6 +59592,9 @@
     "overview.zh": {
       "source": "wikipedia:zh"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -59672,6 +59683,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

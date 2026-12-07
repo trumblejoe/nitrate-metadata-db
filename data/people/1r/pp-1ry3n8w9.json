@@ -15,6 +15,13 @@
     "sv": "Susan Lee Hoffman",
     "tr": "Susan Lee Hoffman"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Susan Hoffman"
+    }
+  ],
+  "gender": "female",
   "birth_place": "New York City",
   "external_ids": {
     "imdb": "nm0389099",
@@ -25,7 +32,7 @@
     {
       "source": "wikidata",
       "id": "Q7648108",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -39,6 +46,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -78,6 +88,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

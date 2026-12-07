@@ -3,6 +3,7 @@
   "name": {
     "en": "Peter Stenson"
   },
+  "gender": "male",
   "external_ids": {
     "wikidata": "Q134537555"
   },
@@ -10,11 +11,14 @@
     {
       "source": "wikidata",
       "id": "Q134537555",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

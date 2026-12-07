@@ -20,6 +20,7 @@
     "sv": "Jamie Payne",
     "uk": "Джеймі Пейн"
   },
+  "gender": "male",
   "birth_date": "1968-06",
   "external_ids": {
     "imdb": "nm0668350",
@@ -30,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q16734315",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -44,6 +45,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

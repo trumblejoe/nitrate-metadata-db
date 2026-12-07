@@ -110,6 +110,7 @@
     "uk": "«Футура́ма» (англ. Futurama) — культовий американський анімаційний серіал, створений на студії «20th Century Fox» Меттом Ґрейнінґом і Девідом Коеном, авторами мультсеріалу «Сімпсони». Дія серіалу відбувається в Новому Нью-Йорку з 3000 року.",
     "zh": "《飛出個未來》（英語：Futurama）是一部屢获艾美奖的美国喜剧动画片，由马特·格勒宁创作並與大衛·柯亨（David X. Cohen）一起导演制作，在福克斯电视網上播出。剧集是跟随主人公菲利浦·弗萊（Philip J. Fry，一个在前纽约批萨店的外送员）在未来世界的冒险生活而展开的故事。他在1999年前到来时被冷凍，然后在未来的2999年新年前夕被解冻。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1999-03-28",
   "last_aired": "2025-07-29",
@@ -121,6 +122,11 @@
     "Comedy Central",
     "Hulu"
   ],
+  "studios": [
+    "20th Television",
+    "20th Television Animation",
+    "The ULULU Company"
+  ],
   "genres": [
     "action",
     "comedy",
@@ -128,6 +134,7 @@
     "animation"
   ],
   "runtime_minutes": 22,
+  "homepage": "https://www.comedycentral.com/shows/futurama/index.jhtml",
   "external_ids": {
     "imdb": "tt0149460",
     "tmdb": "615",
@@ -15731,7 +15738,7 @@
     {
       "source": "wikidata",
       "id": "Q73622",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -15895,6 +15902,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -15988,6 +15998,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -16064,6 +16077,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

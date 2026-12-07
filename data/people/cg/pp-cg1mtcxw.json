@@ -25,6 +25,21 @@
     "zh-Hans": "保罗·A·爱德华兹",
     "zh-Hant": "保爾·愛德華"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Эдвардс, Пол"
+    },
+    {
+      "lang": "zh",
+      "name": "保羅·愛德華"
+    },
+    {
+      "lang": "zh-Hans",
+      "name": "保尔·爱德华"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0250267",
     "tmdb": "1402095",
@@ -34,7 +49,7 @@
     {
       "source": "wikidata",
       "id": "Q3325522",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -45,6 +60,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -114,6 +132,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

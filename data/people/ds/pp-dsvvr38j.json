@@ -10,6 +10,13 @@
     "pt": "Gábor Baraker",
     "pt-BR": "Gábor Baraker"
   },
+  "other_names": [
+    {
+      "lang": "tr",
+      "name": "Gabor Baraker"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1926-06-10",
   "death_date": "1983-04-30",
   "biography": {
@@ -24,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q105085547",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -51,6 +58,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -73,6 +83,9 @@
       "source": "wikidata"
     },
     "name.pt-BR": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

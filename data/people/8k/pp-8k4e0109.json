@@ -6,6 +6,7 @@
     "es": "Edmund Fong",
     "ru": "Эдмунд Фонг"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm1304857",
     "tmdb": "1447304",
@@ -15,7 +16,7 @@
     {
       "source": "wikidata",
       "id": "Q118126303",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -26,6 +27,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

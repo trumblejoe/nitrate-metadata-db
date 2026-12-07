@@ -3,6 +3,7 @@
   "name": {
     "en": "Garry Davey"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0202713",
     "tmdb": "1006133",
@@ -12,7 +13,7 @@
     {
       "source": "wikidata",
       "id": "Q124816323",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -23,6 +24,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

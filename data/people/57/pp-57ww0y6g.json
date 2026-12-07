@@ -25,6 +25,17 @@
     "tr": "Harry Peacock",
     "vi": "Harry Peacock"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Harry Lemuel Xavier Peacock"
+    },
+    {
+      "lang": "ru",
+      "name": "Пикок, Гарри"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1978-08-01",
   "birth_place": "London",
   "biography": {
@@ -39,7 +50,7 @@
     {
       "source": "wikidata",
       "id": "Q4362625",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +75,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -133,6 +147,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

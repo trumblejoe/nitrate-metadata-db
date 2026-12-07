@@ -16,6 +16,13 @@
     "sv": "Robert Clothier",
     "tr": "Robert Clothier"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Robert Allan Clothier"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1921-10-21",
   "death_date": "1999-02-10",
   "birth_place": "Prince Rupert",
@@ -31,7 +38,7 @@
     {
       "source": "wikidata",
       "id": "Q7342990",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -59,6 +66,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -101,6 +111,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

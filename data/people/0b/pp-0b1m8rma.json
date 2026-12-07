@@ -15,6 +15,7 @@
     "ru": "Лэнс Крэймер",
     "sv": "Lance Kramer"
   },
+  "gender": "male",
   "birth_date": "1966-02-08",
   "birth_place": "Bismarck",
   "external_ids": {
@@ -26,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q3216931",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -43,6 +44,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {

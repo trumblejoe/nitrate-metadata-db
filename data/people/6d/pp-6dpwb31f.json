@@ -24,6 +24,17 @@
     "zh": "亚当·詹姆斯",
     "zh-Hant": "亞當・詹姆士"
   },
+  "other_names": [
+    {
+      "lang": "ja",
+      "name": "アダム・ジェイムス"
+    },
+    {
+      "lang": "zh",
+      "name": "亞當·詹姆士"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1972-09-09",
   "birth_place": "London",
   "biography": {
@@ -38,7 +49,7 @@
     {
       "source": "wikidata",
       "id": "Q4679293",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +74,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +143,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

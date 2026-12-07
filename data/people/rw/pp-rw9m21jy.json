@@ -17,6 +17,17 @@
     "ru": "Джон Скотт Мартин",
     "sv": "John Scott Martin"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John Martin"
+    },
+    {
+      "lang": "ko",
+      "name": "존 마틴"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1926-04-01",
   "death_date": "2009-01-06",
   "birth_place": "Toxteth",
@@ -32,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q15493968",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -60,6 +71,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -105,6 +119,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

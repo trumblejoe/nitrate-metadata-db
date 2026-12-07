@@ -19,6 +19,7 @@
     "sv": "Ashley Way",
     "vi": "Ashley Way"
   },
+  "gender": "male",
   "birth_date": "1971-12-16",
   "birth_place": "Cardiff",
   "external_ids": {
@@ -30,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q4805629",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -47,6 +48,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

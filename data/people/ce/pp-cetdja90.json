@@ -24,6 +24,25 @@
     "zh-Hans": "保罗·阿塔纳西奥",
     "zh-Hant": "保羅·阿塔納西奧"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Paul Albert Attanasio"
+    },
+    {
+      "lang": "de",
+      "name": "Paul A. Attanasio"
+    },
+    {
+      "lang": "ru",
+      "name": "Аттанасио Пол"
+    },
+    {
+      "lang": "zh",
+      "name": "保羅·阿塔那斯奧"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1959-11-14",
   "birth_place": "The Bronx",
   "biography": {
@@ -38,7 +57,7 @@
     {
       "source": "wikidata",
       "id": "Q553234",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +82,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -129,6 +151,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

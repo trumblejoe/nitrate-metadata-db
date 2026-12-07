@@ -11,6 +11,13 @@
     "pl": "Juno Dawson",
     "ru": "Джуно Доусон"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "James Dawson"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1981-07-10",
   "birth_place": "Bingley",
   "biography": {
@@ -25,7 +32,7 @@
     {
       "source": "wikidata",
       "id": "Q34251707",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -50,6 +57,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -77,6 +87,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

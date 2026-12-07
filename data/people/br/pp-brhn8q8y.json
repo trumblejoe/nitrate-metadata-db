@@ -7,6 +7,13 @@
     "nl": "Kieran O'Connor",
     "ru": "Киран О’Коннор"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Киран О'Коннор"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm3312688",
     "tmdb": "1441558",
@@ -16,7 +23,7 @@
     {
       "source": "wikidata",
       "id": "Q66124567",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -27,6 +34,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {
@@ -42,6 +52,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

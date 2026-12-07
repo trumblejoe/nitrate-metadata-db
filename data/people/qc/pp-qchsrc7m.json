@@ -25,6 +25,13 @@
     "tr": "Philip Latham",
     "vi": "Philip Latham"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Charles Philip Latham"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1929-01-17",
   "death_date": "2020-06-20",
   "birth_place": "Leigh-on-Sea",
@@ -40,7 +47,7 @@
     {
       "source": "wikidata",
       "id": "Q7183950",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -68,6 +75,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -137,6 +147,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

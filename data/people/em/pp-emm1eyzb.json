@@ -22,6 +22,25 @@
     "sv": "Anita Dobson",
     "uk": "Аніта Добсон"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Anita, Lady May"
+    },
+    {
+      "lang": "sv",
+      "name": "Dobson"
+    },
+    {
+      "lang": "ru",
+      "name": "Добсон, Анита"
+    },
+    {
+      "lang": "ru",
+      "name": "Анита, леди Мэй"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1949-04-29",
   "birth_place": "Stepney",
   "biography": {
@@ -36,7 +55,7 @@
     {
       "source": "wikidata",
       "id": "Q1132612",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +80,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -121,6 +143,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

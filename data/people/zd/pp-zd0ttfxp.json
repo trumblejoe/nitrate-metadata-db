@@ -18,6 +18,17 @@
     "ru": "Мэтт Джонс",
     "vi": "Matt Jones"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Matthew Jones"
+    },
+    {
+      "lang": "ko",
+      "name": "매슈 존스"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1980-09-01",
   "birth_place": "Llanelli",
   "biography": {
@@ -30,7 +41,7 @@
     {
       "source": "wikidata",
       "id": "Q3299493",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -49,6 +60,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -97,6 +111,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

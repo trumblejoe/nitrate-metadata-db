@@ -19,6 +19,13 @@
     "ru": "Фил Хэйес",
     "sv": "Phillip Maurice Hayes"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Phil Hayes"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1964-07-05",
   "birth_place": "West Ham",
   "external_ids": {
@@ -30,7 +37,7 @@
     {
       "source": "wikidata",
       "id": "Q2728107",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -47,6 +54,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -98,6 +108,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

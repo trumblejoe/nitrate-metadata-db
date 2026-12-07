@@ -21,6 +21,17 @@
     "sv": "Kyle Dixon",
     "tr": "Kyle Dixon"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Prrrple"
+    },
+    {
+      "lang": "en",
+      "name": "xix"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm7671149",
     "tmdb": "1685626",
@@ -30,7 +41,7 @@
     {
       "source": "wikidata",
       "id": "Q43761641",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -41,6 +52,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -98,6 +112,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

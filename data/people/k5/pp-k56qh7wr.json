@@ -24,6 +24,21 @@
     "zh-Hans": "朗·库克",
     "zh-Hant": "羅恩·庫克"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Кук, Рон"
+    },
+    {
+      "lang": "ja",
+      "name": "ロン・コック"
+    },
+    {
+      "lang": "zh",
+      "name": "朗·庫克"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1948-12-01",
   "birth_place": "South Shields",
   "biography": {
@@ -38,7 +53,7 @@
     {
       "source": "wikidata",
       "id": "Q7363645",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +78,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +147,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

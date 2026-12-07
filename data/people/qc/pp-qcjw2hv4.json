@@ -17,6 +17,13 @@
     "ru": "Дон Стюарт",
     "sv": "Don Stewart"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Donald Bruce Stewart"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1935-11-14",
   "death_date": "2006-01-09",
   "birth_place": "Staten Island",
@@ -32,7 +39,7 @@
     {
       "source": "wikidata",
       "id": "Q1239525",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -60,6 +67,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -105,6 +115,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

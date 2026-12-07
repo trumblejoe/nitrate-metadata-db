@@ -17,6 +17,13 @@
     "sv": "Paris Jefferson",
     "tr": "Paris Jefferson"
   },
+  "other_names": [
+    {
+      "lang": "pt",
+      "name": "Paris jefferson"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1970-03-06",
   "birth_place": "London",
   "external_ids": {
@@ -28,7 +35,7 @@
     {
       "source": "wikidata",
       "id": "Q10344807",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -45,6 +52,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -90,6 +100,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

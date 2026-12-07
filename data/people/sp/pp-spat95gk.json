@@ -18,6 +18,13 @@
     "zh": "马尼克斯·范·登·布鲁克",
     "zh-Hant": "馬尼克斯·凡·登·布羅克"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Marnix Van Den Broeke"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1976-02-24",
   "external_ids": {
     "imdb": "nm2257390",
@@ -28,7 +35,7 @@
     {
       "source": "wikidata",
       "id": "Q6772256",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -42,6 +49,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -90,6 +100,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

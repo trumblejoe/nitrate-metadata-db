@@ -20,6 +20,13 @@
     "sv": "Christopher Barry",
     "zh": "克里斯托弗·巴里"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Christopher Chisholm Barry"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1925-09-20",
   "death_date": "2014-02-07",
   "birth_place": "Greenwich Peninsula",
@@ -35,7 +42,7 @@
     {
       "source": "wikidata",
       "id": "Q5111916",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +70,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -117,6 +127,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

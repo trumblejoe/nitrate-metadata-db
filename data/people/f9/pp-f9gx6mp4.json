@@ -16,6 +16,13 @@
     "ru": "Тони Уормби",
     "sv": "Tony Wharmby"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Philip Anthony Wharmby"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1940-11-01",
   "birth_place": "United Kingdom",
   "external_ids": {
@@ -27,7 +34,7 @@
     {
       "source": "wikidata",
       "id": "Q7823663",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -44,6 +51,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -86,6 +96,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -24,6 +24,13 @@
     "vi": "Philip Bond",
     "zh": "菲利普·邦德"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Philip George William Bond"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1934-11-01",
   "death_date": "2017-01-17",
   "birth_place": "Burton upon Trent",
@@ -39,7 +46,7 @@
     {
       "source": "wikidata",
       "id": "Q7183243",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -67,6 +74,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -133,6 +143,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -21,6 +21,13 @@
     "tr": "Derek Newark",
     "vi": "Derek Newark"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Derek John Newark"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1933-06-08",
   "death_date": "1998-08-11",
   "birth_place": "Great Yarmouth",
@@ -36,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q5262226",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +71,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -121,6 +131,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

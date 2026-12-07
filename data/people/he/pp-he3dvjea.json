@@ -10,6 +10,13 @@
     "uk": "Дональд Гібб",
     "zh": "唐納德·吉布"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "唐納·吉伯"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1954-08-04",
   "death_date": "2026-05-12",
   "birth_place": "New York City",
@@ -25,7 +32,7 @@
     {
       "source": "wikidata",
       "id": "Q443040",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -55,6 +62,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -77,6 +87,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

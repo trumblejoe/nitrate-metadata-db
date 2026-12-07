@@ -8,6 +8,13 @@
     "nl": "Garry A. Brown",
     "ru": "Гарри А. Браун"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Garry Brown"
+    }
+  ],
+  "gender": "male",
   "biography": {
     "en": "Garry A. Brown is an American television producer and television director."
   },
@@ -20,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q27973824",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -41,6 +48,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -57,6 +67,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

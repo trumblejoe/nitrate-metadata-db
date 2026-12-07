@@ -9,6 +9,13 @@
     "nl": "Jim Charleston",
     "ru": "Джим Чарльстон"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "James Charleston"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0153191",
     "tmdb": "1214042",
@@ -18,7 +25,7 @@
     {
       "source": "wikidata",
       "id": "Q47532389",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -29,6 +36,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -50,6 +60,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

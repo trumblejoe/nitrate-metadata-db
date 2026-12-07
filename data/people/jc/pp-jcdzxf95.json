@@ -27,6 +27,13 @@
     "zh-Hans": "汤姆·莱利",
     "zh-Hant": "湯姆·萊利"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "汤姆·雷利"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1981-04-05",
   "birth_place": "Maidstone",
   "biography": {
@@ -41,7 +48,7 @@
     {
       "source": "wikidata",
       "id": "Q6148197",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -66,6 +73,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -141,6 +151,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

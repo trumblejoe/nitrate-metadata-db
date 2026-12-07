@@ -5,6 +5,7 @@
     "he": "דן ליו",
     "ru": "Дэн Лью"
   },
+  "gender": "male",
   "birth_date": "1982-07-13",
   "birth_place": "San Francisco",
   "external_ids": {
@@ -16,7 +17,7 @@
     {
       "source": "wikidata",
       "id": "Q113646016",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -33,6 +34,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

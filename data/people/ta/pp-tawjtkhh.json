@@ -29,6 +29,17 @@
     "zh-Hans": "里奇·摩尔",
     "zh-Hant": "里奇·摩爾"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Мур, Рич"
+    },
+    {
+      "lang": "ru",
+      "name": "Мур Рич"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1963-05-10",
   "birth_place": "Oxnard",
   "biography": {
@@ -43,7 +54,7 @@
     {
       "source": "wikidata",
       "id": "Q2499079",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -68,6 +79,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -149,6 +163,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

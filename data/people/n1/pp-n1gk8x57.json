@@ -10,6 +10,13 @@
     "nl": "Mark Ervin",
     "ru": "Марк Эрвин"
   },
+  "other_names": [
+    {
+      "lang": "es",
+      "name": "Mark D. Ervin"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0259965",
     "tmdb": "1219046",
@@ -19,7 +26,7 @@
     {
       "source": "wikidata",
       "id": "Q3294063",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -30,6 +37,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -54,6 +64,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

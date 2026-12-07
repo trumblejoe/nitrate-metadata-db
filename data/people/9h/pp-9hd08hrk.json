@@ -22,6 +22,13 @@
     "vi": "Malorie Blackman",
     "zh": "瑪洛麗·布萊克曼"
   },
+  "other_names": [
+    {
+      "lang": "cs",
+      "name": "Oneta Malorie Blackman"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1962-02-08",
   "birth_place": "London Borough of Merton",
   "biography": {
@@ -36,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q447519",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +68,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -121,6 +131,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

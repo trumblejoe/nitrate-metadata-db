@@ -25,6 +25,25 @@
     "zh-Hans": "约瑟夫·劳杜卡",
     "zh-Hant": "約瑟夫·勞杜卡"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "LoDuca"
+    },
+    {
+      "lang": "cs",
+      "name": "Joe Lo Duca"
+    },
+    {
+      "lang": "cs",
+      "name": "Joe LoDuca"
+    },
+    {
+      "lang": "ja",
+      "name": "ジョセフ・ロドゥカ"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1958",
   "birth_place": "Detroit",
   "biography": {
@@ -39,7 +58,7 @@
     {
       "source": "wikidata",
       "id": "Q1386387",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +83,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -133,6 +155,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

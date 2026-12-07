@@ -17,6 +17,13 @@
     "zh": "大卫·桑特",
     "zh-Hant": "大衛・桑特"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "大衛·桑特"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1603",
   "birth_place": "Catalonia",
   "biography": {
@@ -31,7 +38,7 @@
     {
       "source": "wikidata",
       "id": "Q5239480",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -56,6 +63,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -101,6 +111,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

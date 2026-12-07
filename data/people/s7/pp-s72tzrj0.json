@@ -17,6 +17,13 @@
     "ru": "Гретчен Эголф",
     "sv": "Gretchen Egolf"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Эголф, Гретчен"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1973-09-09",
   "birth_place": "Lancaster",
   "biography": {
@@ -31,7 +38,7 @@
     {
       "source": "wikidata",
       "id": "Q168450",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -56,6 +63,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -101,6 +111,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

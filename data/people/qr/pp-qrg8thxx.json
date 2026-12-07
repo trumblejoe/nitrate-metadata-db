@@ -23,6 +23,25 @@
     "zh-Hans": "黛西·冯·席勒·梅耶",
     "zh-Hant": "黛西·范·謝勒·梅爾"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Daisy Mayer"
+    },
+    {
+      "lang": "de",
+      "name": "Daisy v. S. Mayer"
+    },
+    {
+      "lang": "ja",
+      "name": "デイシー・メイヤー"
+    },
+    {
+      "lang": "zh",
+      "name": "黛西·馮·雪樂·梅耶"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1966-09-14",
   "birth_place": "New York City",
   "biography": {
@@ -37,7 +56,7 @@
     {
       "source": "wikidata",
       "id": "Q1157704",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -62,6 +81,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -125,6 +147,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

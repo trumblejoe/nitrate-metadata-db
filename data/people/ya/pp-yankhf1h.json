@@ -10,6 +10,13 @@
     "nl": "James Purdum",
     "ru": "Джеймс Пурдум"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "James Edward Purdum"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1971-04-16",
   "birth_place": "California",
   "external_ids": {
@@ -21,7 +28,7 @@
     {
       "source": "wikidata",
       "id": "Q6141499",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -38,6 +45,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -62,6 +72,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

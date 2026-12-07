@@ -5,6 +5,7 @@
     "es": "Amy Tyger",
     "fr": "Amy Tyger"
   },
+  "gender": "female",
   "birth_place": "Lowton",
   "external_ids": {
     "imdb": "nm5017322",
@@ -15,7 +16,7 @@
     {
       "source": "wikidata",
       "id": "Q120489371",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -29,6 +30,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

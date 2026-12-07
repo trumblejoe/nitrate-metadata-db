@@ -10,6 +10,7 @@
     "nl": "Todd Kramer",
     "ru": "Тодд Крэймер"
   },
+  "gender": "male",
   "birth_date": "1972-04-07",
   "birth_place": "Silver Spring",
   "external_ids": {
@@ -21,7 +22,7 @@
     {
       "source": "wikidata",
       "id": "Q7812482",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -38,6 +39,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {

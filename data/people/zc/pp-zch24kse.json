@@ -5,6 +5,7 @@
     "en": "Jim Barnes",
     "nl": "Jim Barnes"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm4163948",
     "tmdb": "1293967",
@@ -14,7 +15,7 @@
     {
       "source": "wikidata",
       "id": "Q106497010",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -25,6 +26,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

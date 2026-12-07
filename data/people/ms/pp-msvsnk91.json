@@ -10,6 +10,13 @@
     "ru": "Билл Андерсон",
     "uk": "Білл Андерсон"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Андерсон, Билл"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0006624",
     "tmdb": "148705",
@@ -19,7 +26,7 @@
     {
       "source": "wikidata",
       "id": "Q47798597",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -30,6 +37,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -54,6 +64,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

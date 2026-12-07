@@ -176,6 +176,7 @@
     "vi": "Xena: Warrior Princess là một bộ phim truyền hình thuộc thể loại siêu nhiên, kỳ ảo kết hợp phiêu lưu mạo hiểm do Mỹ và New Zealand hợp tác sản xuất, bộ phim được phát sóng trên Syndication từ 4 tháng 9 năm 1995 cho tới 18 tháng 6 năm 2001.",
     "zh": "《齊娜武士公主》（英語：Xena: Warrior Princess）是一部在新西兰拍摄的風靡美國的奇幻電視劇，于1995年9月4日首轮廣播聯賣開播，至2001年6月18日全劇播畢。评论家称赞该剧拥有强大的女性主角，它吸引了许多狂热追随者，也获得了学术界的关注，并影响了其他电视剧的发展方向。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1995-09-04",
   "last_aired": "2001-06-18",
@@ -185,11 +186,15 @@
   "networks": [
     "broadcast syndication"
   ],
+  "studios": [
+    "Renaissance Pictures"
+  ],
   "genres": [
     "action",
     "fantasy",
     "adventure"
   ],
+  "homepage": "https://www.nbc.com/xena-warrior-princess",
   "external_ids": {
     "imdb": "tt0112230",
     "tmdb": "4616",
@@ -7242,7 +7247,7 @@
     {
       "source": "wikidata",
       "id": "Q38497",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -7406,6 +7411,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -7499,6 +7507,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -7578,6 +7589,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

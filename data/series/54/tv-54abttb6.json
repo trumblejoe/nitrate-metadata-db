@@ -200,6 +200,7 @@
     "vi": "Vượt ngục (tựa gốc tiếng Anh: Prison Break) là loạt phim truyền hình dài tập do Paul Scheuring sản xuất và được kênh truyền hình Fox công chiếu vào năm 2005. Nội dung xoay quanh Michael Scofield – một kiến trúc sư lên kế hoạch vượt ngục để cứu anh trai.",
     "zh": "《越狱》（英語：Prison Break）是一部2005年由美國福斯電視網开播的惊悚懸疑類情節影集。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2005-08-29",
   "last_aired": "2017-05-30",
@@ -208,6 +209,10 @@
   ],
   "networks": [
     "Fox Broadcasting Company"
+  ],
+  "studios": [
+    "20th Century Studios",
+    "Original Film"
   ],
   "genres": [
     "drama",
@@ -8718,7 +8723,7 @@
     {
       "source": "wikidata",
       "id": "Q80044",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -8986,6 +8991,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -9074,6 +9082,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

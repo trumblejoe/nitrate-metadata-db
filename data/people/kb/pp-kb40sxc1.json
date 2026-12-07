@@ -9,6 +9,13 @@
     "nl": "Zoe Thorne",
     "ru": "Зои Торн"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Zoë Thorne"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1984",
   "birth_place": "England",
   "external_ids": {
@@ -20,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q106727693",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -37,6 +44,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -58,6 +68,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

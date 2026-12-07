@@ -10,6 +10,13 @@
     "ja": "ペナント・ロバーツ",
     "nl": "Pennant Roberts"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John Pennant Roberts"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1940-12-15",
   "death_date": "2010-06-22",
   "birth_place": "Weston-super-Mare",
@@ -25,7 +32,7 @@
     {
       "source": "wikidata",
       "id": "Q7163381",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -55,6 +62,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -77,6 +87,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -20,6 +20,13 @@
     "ru": "Кейтлин Блэквуд",
     "sv": "Caitlin Blackwood"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Блэквуд, Кейтлин"
+    }
+  ],
+  "gender": "female",
   "birth_date": "2000-06-23",
   "birth_place": "Antrim",
   "biography": {
@@ -33,7 +40,7 @@
     {
       "source": "wikidata",
       "id": "Q4088423",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -55,6 +62,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -109,6 +119,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

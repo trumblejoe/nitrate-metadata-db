@@ -21,6 +21,17 @@
     "zh": "玛雅·弗维罗",
     "zh-Hant": "瑪哈·佛維羅"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Vrvilo, Maja"
+    },
+    {
+      "lang": "he",
+      "name": "מאיה ורווילו"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm0904169",
     "tmdb": "1484303",
@@ -30,7 +41,7 @@
     {
       "source": "wikidata",
       "id": "Q29341423",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -41,6 +52,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -98,6 +112,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

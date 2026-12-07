@@ -31,6 +31,29 @@
     "zh-Hans": "汤姆·艾利斯",
     "zh-Hant": "湯姆·艾利斯"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Thomas Ellis"
+    },
+    {
+      "lang": "en",
+      "name": "Thomas John \"Tom\" Ellis"
+    },
+    {
+      "lang": "en",
+      "name": "Thomas Paul Ellis"
+    },
+    {
+      "lang": "ru",
+      "name": "Эллис, Том"
+    },
+    {
+      "lang": "he",
+      "name": "תומאס ג'ון אליס"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1978-11-17",
   "birth_place": "Cardiff",
   "biography": {
@@ -45,7 +68,7 @@
     {
       "source": "wikidata",
       "id": "Q1343564",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -70,6 +93,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -157,6 +183,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

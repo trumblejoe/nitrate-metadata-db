@@ -9,6 +9,17 @@
     "nl": "Robert Jewell",
     "ru": "Роберт Джуэлл"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Robert G. Jewell"
+    },
+    {
+      "lang": "en",
+      "name": "Robert George Jewell"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1920-01-20",
   "death_date": "1998-05-10",
   "birth_place": "Australia",
@@ -24,7 +35,7 @@
     {
       "source": "wikidata",
       "id": "Q16014087",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -54,6 +65,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -73,6 +87,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

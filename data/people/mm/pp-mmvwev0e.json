@@ -18,6 +18,17 @@
     "zh-Hans": "柯尔姆·麦卡锡",
     "zh-Hant": "柯爾姆·麥卡錫"
   },
+  "other_names": [
+    {
+      "lang": "ja",
+      "name": "コルム・マッカーシー"
+    },
+    {
+      "lang": "zh",
+      "name": "康姆·麥卡錫"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1973-02-16",
   "birth_place": "Edinburgh",
   "biography": {
@@ -32,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q15622802",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -57,6 +68,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -105,6 +119,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

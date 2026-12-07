@@ -9,6 +9,13 @@
     "ru": "Джонни Грин",
     "sv": "Jonny Green"
   },
+  "other_names": [
+    {
+      "lang": "en-GB",
+      "name": "Jonathan Anthony Green"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1996-05-09",
   "birth_place": "Stockport",
   "external_ids": {
@@ -20,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q106653790",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -37,6 +44,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -58,6 +68,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

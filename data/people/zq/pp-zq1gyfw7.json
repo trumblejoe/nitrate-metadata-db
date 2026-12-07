@@ -23,6 +23,13 @@
     "zh": "布鲁曼·库玛",
     "zh-Hant": "布魯曼·庫瑪"
   },
+  "other_names": [
+    {
+      "lang": "ja",
+      "name": "ブルー・マンクマ"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1948-07-05",
   "birth_place": "Seattle",
   "external_ids": {
@@ -34,7 +41,7 @@
     {
       "source": "wikidata",
       "id": "Q163234",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -51,6 +58,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -114,6 +124,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

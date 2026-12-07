@@ -15,6 +15,13 @@
     "ru": "Р Джей Стюарт",
     "sv": "R.J. Stewart"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Richard Joel Stewart"
+    }
+  ],
+  "gender": "male",
   "birth_place": "Brooklyn",
   "external_ids": {
     "imdb": "nm0829739",
@@ -25,7 +32,7 @@
     {
       "source": "wikidata",
       "id": "Q3414965",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -39,6 +46,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -78,6 +88,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

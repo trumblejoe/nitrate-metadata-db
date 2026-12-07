@@ -30,6 +30,25 @@
     "zh-Hans": "约翰·塞森斯",
     "zh-Hant": "約翰·塞森斯"
   },
+  "other_names": [
+    {
+      "lang": "da",
+      "name": "John Marshall"
+    },
+    {
+      "lang": "ru",
+      "name": "Сешнс, Джон"
+    },
+    {
+      "lang": "ko",
+      "name": "존 기브 마셜"
+    },
+    {
+      "lang": "en",
+      "name": "John Gibb Marshall"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1953-01-11",
   "death_date": "2020-11-02",
   "birth_place": "Largs",
@@ -45,7 +64,7 @@
     {
       "source": "wikidata",
       "id": "Q1335105",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -73,6 +92,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -157,6 +179,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

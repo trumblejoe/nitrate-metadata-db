@@ -22,6 +22,13 @@
     "uk": "Лінда Барон",
     "zh": "琳達·巴隆"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Lilian Baron"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1939-03-24",
   "death_date": "2022-03-05",
   "birth_place": "Urmston",
@@ -37,7 +44,7 @@
     {
       "source": "wikidata",
       "id": "Q11879940",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -65,6 +72,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -125,6 +135,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

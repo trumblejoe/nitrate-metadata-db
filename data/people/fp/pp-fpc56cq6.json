@@ -28,6 +28,17 @@
     "zh-Hans": "皮特·奥布莱恩",
     "zh-Hant": "皮特·奧布萊恩"
   },
+  "other_names": [
+    {
+      "lang": "cs",
+      "name": "Peter Grady O’Brien"
+    },
+    {
+      "lang": "ru",
+      "name": "Питер О'Брайэн"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1960-03-25",
   "birth_place": "Murray Bridge",
   "biography": {
@@ -42,7 +53,7 @@
     {
       "source": "wikidata",
       "id": "Q522724",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -67,6 +78,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -145,6 +159,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

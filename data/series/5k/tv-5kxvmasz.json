@@ -143,6 +143,7 @@
     "vi": "Hồ sơ tuyệt mật (tên gốc tiếng Anh: The X-files) là một bộ phim truyền hình dài tập khoa học viễn tưởng nổi tiếng của Hoa Kỳ. Bộ phim của Chris Carter này được trình chiếu bởi FOX (Hoa Kỳ) từ ngày 10 tháng 9 năm 1992 và kết thúc ngày 19 tháng 5 năm 2002. Bộ phim mang tính chất của thời kỳ thập niên 1990, khi người dân không mấy tin tưởng vào chính phủ trong khi rất tin vào việc tồn tại sự sống ngoài Trái Đất. Phim đã từng được trình chiếu trên kênh truyền hình VTV3 và VTV6 của Việt Nam.",
     "zh": "《X檔案》（英語：The X-Files）是1990年代聞名於世界各地的美國電視科幻影集，製作人是克里斯·卡特。1993年9月10日於FOX首播第一季，2002年5月19日播畢9季後結束；1998年拍攝了一部同名電影，至2008年，電視版結束6年後，再次拍攝了另一部同名電影。本劇在商業上十分成功，在評論界的口碑也很好，於是立刻吸引了龐大的死忠影迷群體。但第5季末電影版推出後，從第6季開始人氣顯著下滑。加上後期主演人員變動等原因，FOX最終決定在第9季結束此劇。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1993-09-10",
   "last_aired": "2018-03-21",
@@ -152,12 +153,17 @@
   "networks": [
     "Fox Broadcasting Company"
   ],
+  "studios": [
+    "Ten Thirteen Productions",
+    "20th Century Fox Television"
+  ],
   "genres": [
     "science_fiction",
     "thriller",
     "horror"
   ],
   "runtime_minutes": 43,
+  "homepage": "http://www.fox.com/the-x-files",
   "external_ids": {
     "imdb": "tt0106179",
     "tmdb": "4087",
@@ -29446,7 +29452,7 @@
     {
       "source": "wikidata",
       "id": "Q2744",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -29610,6 +29616,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -29706,6 +29715,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -29794,6 +29806,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -26,6 +26,25 @@
     "zh-Hans": "西德尼·纽曼",
     "zh-Hant": "西德尼·紐曼"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Sydney Cecil Newman"
+    },
+    {
+      "lang": "sv",
+      "name": "Newman"
+    },
+    {
+      "lang": "uk",
+      "name": "Сідні Н'юмен"
+    },
+    {
+      "lang": "ko",
+      "name": "시드니 세실 뉴먼"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1917-04-01",
   "death_date": "1997-10-30",
   "birth_place": "Toronto",
@@ -41,7 +60,7 @@
     {
       "source": "wikidata",
       "id": "Q1280214",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -69,6 +88,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -141,6 +163,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

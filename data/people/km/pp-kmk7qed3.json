@@ -24,6 +24,21 @@
     "tr": "Nancy Fish",
     "uk": "Ненсі Фіш"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Nancy Gayle Fisch"
+    },
+    {
+      "lang": "ru",
+      "name": "Нэнси Гэйл Фиш"
+    },
+    {
+      "lang": "ko",
+      "name": "낸시 게일 피시"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1938-03-16",
   "birth_place": "Spokane",
   "external_ids": {
@@ -35,7 +50,7 @@
     {
       "source": "wikidata",
       "id": "Q3335570",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -52,6 +67,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -118,6 +136,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

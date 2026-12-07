@@ -11,6 +11,17 @@
     "tr": "Lynne E. Litt",
     "zh": "林恩·E·利特"
   },
+  "other_names": [
+    {
+      "lang": "tr",
+      "name": "Lynne e. litt"
+    },
+    {
+      "lang": "zh",
+      "name": "琳恩·E·里特"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm0514445",
     "tmdb": "1218102",
@@ -20,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q6709346",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -31,6 +42,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -58,6 +72,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

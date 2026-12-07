@@ -24,6 +24,25 @@
     "zh-Hans": "唐纳德·威尔森",
     "zh-Hant": "唐納德·威爾森"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Donald Boyd Wilson"
+    },
+    {
+      "lang": "en",
+      "name": "Donald B. Wilson"
+    },
+    {
+      "lang": "uk",
+      "name": "Доналд Вілсон"
+    },
+    {
+      "lang": "ko",
+      "name": "도널드 보이드 윌슨"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1910-09-11",
   "death_date": "2002-03-06",
   "birth_place": "Dunblane",
@@ -39,7 +58,7 @@
     {
       "source": "wikidata",
       "id": "Q736114",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -67,6 +86,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -133,6 +155,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

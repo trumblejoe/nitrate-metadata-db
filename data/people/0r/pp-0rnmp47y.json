@@ -14,6 +14,21 @@
     "zh-Hans": "爱丽丝·特劳顿",
     "zh-Hant": "愛麗絲·特勞頓"
   },
+  "other_names": [
+    {
+      "lang": "ja",
+      "name": "アリス・トラウトン"
+    },
+    {
+      "lang": "zh",
+      "name": "艾丽斯·特劳顿"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "艾麗斯·特勞頓"
+    }
+  ],
+  "gender": "female",
   "birth_place": "Aylesbury",
   "biography": {
     "en": "Alice Troughton is a British film and television director known for her work on Merlin, Doctor Who and its spin-offs Torchwood and The Sarah Jane Adventures. In 2023, she made her feature film debut with The Lesson."
@@ -27,7 +42,7 @@
     {
       "source": "wikidata",
       "id": "Q4726130",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -49,6 +64,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -85,6 +103,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
