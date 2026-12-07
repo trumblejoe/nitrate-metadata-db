@@ -14,6 +14,17 @@
     "sv": "Mace Coronel",
     "tr": "Mace Coronel"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Mace Eddie Coronel"
+    },
+    {
+      "lang": "ru",
+      "name": "Коронел, Мейс"
+    }
+  ],
+  "gender": "male",
   "birth_date": "2004-02-19",
   "birth_place": "New York City",
   "biography": {
@@ -55,6 +66,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -89,6 +103,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

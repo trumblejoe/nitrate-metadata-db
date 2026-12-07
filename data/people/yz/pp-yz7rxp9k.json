@@ -4,6 +4,13 @@
     "en": "Konstantin Tarasov",
     "ru": "Тарасов, Константин Борисович"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Константин Борисович Тарасов"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1957-02-11",
   "birth_place": "Magadan",
   "external_ids": {
@@ -26,10 +33,16 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

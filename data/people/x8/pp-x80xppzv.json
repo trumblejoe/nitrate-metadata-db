@@ -17,6 +17,13 @@
     "sv": "Rod Amateau",
     "tr": "Rod Amateau"
   },
+  "other_names": [
+    {
+      "lang": "ja",
+      "name": "ロッド・アマトー"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1923-12-20",
   "death_date": "2003-06-29",
   "birth_place": "New York City",
@@ -62,6 +69,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -105,6 +115,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -8,6 +8,33 @@
     "nl": "Yury Isakov",
     "ru": "Исаков, Юрий Александрович"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Yury Aleksandrovich Isakov"
+    },
+    {
+      "lang": "de",
+      "name": "Juri Issakow"
+    },
+    {
+      "lang": "nl",
+      "name": "Исаков Юрий Александрович"
+    },
+    {
+      "lang": "nl",
+      "name": "Юрий Александрович Исаков"
+    },
+    {
+      "lang": "ru",
+      "name": "Юрий Исаков"
+    },
+    {
+      "lang": "ru",
+      "name": "Исаков, Юрий"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1958-07-28",
   "death_date": "2019-10-13",
   "birth_place": "Bratsk",
@@ -38,6 +65,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -54,6 +84,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

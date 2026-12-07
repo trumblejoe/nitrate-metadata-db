@@ -4,6 +4,21 @@
     "en": "Oleg Bondarev",
     "ru": "Олег Игоревич Бондарев"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Олег Бондарев"
+    },
+    {
+      "lang": "ru",
+      "name": "Бондарев Олег Игоревич"
+    },
+    {
+      "lang": "ru",
+      "name": "Бондарев, Олег Игоревич"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1988-10-18",
   "birth_place": "Novocherkassk",
   "external_ids": {
@@ -26,10 +41,16 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

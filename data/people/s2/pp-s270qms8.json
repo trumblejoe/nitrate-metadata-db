@@ -16,6 +16,17 @@
     "ru": "Бёрди Суини",
     "sv": "Birdy Sweeney"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Edmund Francis Sweeney"
+    },
+    {
+      "lang": "en",
+      "name": "Edmund Sweeney"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1931-06-14",
   "death_date": "1999-05-11",
   "birth_place": "Dungannon",
@@ -61,6 +72,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -101,6 +115,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

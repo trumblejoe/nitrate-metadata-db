@@ -13,6 +13,13 @@
     "ru": "Джералд Гарднер",
     "sv": "Gerald Gardner"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Gerald Clifford Gardner"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1929-07-22",
   "death_date": "2020-10-11",
   "biography": {
@@ -54,6 +61,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -85,6 +95,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

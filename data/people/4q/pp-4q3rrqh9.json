@@ -12,6 +12,13 @@
     "sv": "Ben Lanzarone",
     "vi": "Ben Lanzarone"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Benjamin Anthony Lanzarone"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1938-10-28",
   "death_date": "2024-02-16",
   "birth_place": "Brooklyn",
@@ -53,6 +60,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -81,6 +91,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

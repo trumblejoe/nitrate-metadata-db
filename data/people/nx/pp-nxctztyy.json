@@ -7,6 +7,21 @@
     "nb": "Lev Zemlinskij",
     "ru": "Землинский, Лев Ильич"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Lev Ilyich Zemlinsky"
+    },
+    {
+      "lang": "de",
+      "name": "Lew Semlinski"
+    },
+    {
+      "lang": "ru",
+      "name": "Лев Землинский"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1958-03-08",
   "birth_place": "Moscow Oblast",
   "external_ids": {
@@ -33,6 +48,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -46,6 +64,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

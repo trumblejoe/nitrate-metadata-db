@@ -3,6 +3,13 @@
   "name": {
     "en": "Pat Klous"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Patricia Klous"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1948-10-19",
   "birth_place": "Hutchinson",
   "biography": {
@@ -44,7 +51,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

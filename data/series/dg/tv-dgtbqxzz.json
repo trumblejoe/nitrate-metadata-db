@@ -71,6 +71,7 @@
     "uk": "Нікі, Рікі, Дікі і Дон (англ. Nicky, Ricky, Dicky & Dawn) — американський комедійний телевізійний серіал, розроблений Майклом Фельдманом і створений Меттом Флекенштейном що транслювався на Nickelodeon з 13 вересня 2014 року по 4 серпня 2018 року. У знімалися Брайан Степанек, Еллісон Мунн, Ейдан Галлахер, Кейсі Сімпсон, Мейс Коронель, Ліззі Грін, Габріель Еліс і Кіла-Дрю Сіммонс.",
     "vi": "Nicky, Ricky, Dicky & Dawn là chương trình của Mỹ sản xuất bởi Nickelodeon.Tại Việt Nam, bộ phim được phát sóng dưới tên Nicky, Ricky, Dicky và Dawn."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2014-09-13",
   "last_aired": "2018-08-04",
@@ -82,9 +83,15 @@
     "TeenNick",
     "Nick at Nite"
   ],
+  "studios": [
+    "Nickelodeon Productions",
+    "Nickelodeon",
+    "CBS Studios"
+  ],
   "genres": [
     "comedy"
   ],
+  "homepage": "http://www.nick.com/nicky-ricky-dicky-and-dawn/",
   "external_ids": {
     "imdb": "tt3596176",
     "tmdb": "61854",
@@ -3938,6 +3945,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -4004,6 +4014,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -4059,6 +4072,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

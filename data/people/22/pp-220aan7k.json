@@ -20,6 +20,17 @@
     "sv": "Fred Grandy",
     "tr": "Fred Grandy"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Fredrick Lawrence Grandy"
+    },
+    {
+      "lang": "cs",
+      "name": "Frederick Lawrence Grandy"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1948-06-29",
   "birth_place": "Sioux City",
   "biography": {
@@ -59,6 +70,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -113,6 +127,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -77,6 +77,7 @@
     "uk": "«Бе́тмен» (англ. The Batman) — мультсеріал про пригоди молодого бізнесмена Брюса Вейна, та його альтер-его супергероя-детектива Бетмена.",
     "zh": "《新蝙蝠俠》（英語：The Batman）主要描写在蝙蝠侠年轻时代的冒险，下巴的画风改成尖的，第三季起改回平下巴，以美国电视剧一年一季的方式播放，共五季。與其他蝙蝠俠動畫故事無直接關係，為獨立世界觀（地球編號不明），因此本作並未列入DC動畫宇宙。本劇也引申出一套電影——《新蝙蝠俠大戰德古拉》（The Batman vs. Dracula）。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2004-09-11",
   "last_aired": "2008-03-08",
@@ -85,6 +86,9 @@
   ],
   "networks": [
     "The WB"
+  ],
+  "studios": [
+    "Warner Bros. Entertainment"
   ],
   "genres": [
     "children",
@@ -2906,12 +2910,44 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-t0v1pvrv",
+      "overview": {
+        "en": "Gotham is terrorized not only by Joker and Penguin, but by the original creature of the night, Dracula. Batman must stop the ruthless vampire before he turns everyone in the city into his mindless minions."
+      },
+      "aired": "2005-10-18",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Batman episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-t0v1pvrv"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -3002,7 +3038,13 @@
             "ep-5x7ae6ef"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-t0v1pvrv": {
+          "airs_before_season": 3,
+          "airs_before_episode": 5
+        }
+      }
     }
   },
   "sources": [
@@ -3014,6 +3056,11 @@
     {
       "source": "wikipedia:de",
       "id": "The Batman (Zeichentrickserie)",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of The Batman episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -3145,7 +3192,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -3213,6 +3260,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.de": {
       "source": "wikidata"
     },
@@ -3268,6 +3318,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -85,6 +85,7 @@
     "tr": "Powerpuff Girls, Craig McCracken'ın Powerpuff Girls (1998) uyarlaması yapılmış olan bir ingiliz aksiyon-komedi animasyon televizyon serisidir. Cartoon Network, Haziran 2014 tarihinde seriyi duyurmuştur, 2015'te de yeni serinin ana karakterleri için olan yeni seslendirme sanatçılarını duyurmuştur. Seri, Amerika'da 4 Nisan 2016'da, Türkiye'de ise 25 Nisan 2016'da yayınlanmaya başlamıştır.",
     "zh": "《飛天小女警》（英語：The Powerpuff Girls），為美国时代华纳公司旗下的Cartoon Network依照舊版重啟推出的动画影集。2016年4月4日在美國首播，2016年4月9日在臺灣首播一天共6集。中国大陆由上海炫动卡通卫视在电视独家播出，腾讯视频，爱奇艺，优酷在网络播映。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2016-04-04",
   "last_aired": "2019-06-16",
@@ -94,6 +95,10 @@
   "networks": [
     "Cartoon Network"
   ],
+  "studios": [
+    "Cartoon Network Studios",
+    "Image Production House"
+  ],
   "genres": [
     "children",
     "fantasy",
@@ -102,6 +107,7 @@
     "action"
   ],
   "runtime_minutes": 11,
+  "homepage": "https://www.cartoonnetwork.co.uk/show/the-powerpuff-girls",
   "external_ids": {
     "imdb": "tt4718304",
     "tmdb": "66149",
@@ -4824,12 +4830,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-s201bcnh",
+      "title": {
+        "en": "TTG v PPG"
+      },
+      "overview": {
+        "en": "After using a repellent to temporarily hinder Blossom, Bubbles, and Buttercup, Mojo Jojo uses a teleportation device to teleport himself to Jump City in the Teen Titans Go! universe. There, he recruits Beast Boy and Cyborg to help him build his monkey army. The girls try to follow him, only to run into Raven, Starfire, and Robin. The Titans then proceed to rope the girls into a contest to see who's the better team, with stopping Mojo as the goal. Note: This episode is a crossover with the Teen Titans Go! animated series. Note: This episode was produced by Warner Bros. Animation, making it the first episode produced by a studio other than Cartoon Network Studios since the 1998 Powerpuff Girls series episode \"Superfriends\"."
+      },
+      "aired": "2016-06-30",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Powerpuff Girls (2016 TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-s201bcnh"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -4964,7 +5008,13 @@
             "ep-98zz3qvq"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-s201bcnh": {
+          "airs_before_season": 1,
+          "airs_before_episode": 22
+        }
+      }
     }
   },
   "sources": [
@@ -4976,6 +5026,11 @@
     {
       "source": "wikipedia:ar",
       "id": "فتيات القوة (مسلسل تلفزيوني 2016)",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of The Powerpuff Girls (2016 TV series) episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -5090,6 +5145,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -5097,7 +5155,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -5157,6 +5215,9 @@
       "source": "wikidata"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -5220,6 +5281,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

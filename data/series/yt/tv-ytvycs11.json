@@ -61,6 +61,7 @@
     "sv": "Fader Ted (även Jösses!) är en irländsk/brittisk sitcom som sändes i tre säsonger.",
     "zh": "泰德神父(Father Ted)是一部以天主教神父為主角的情境喜劇，由英國第四頻道發行。播出後在信仰天主教為主的愛爾蘭受到歡迎，曾數次獲得BAFTA獎項。共25集。."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1995-04-21",
   "last_aired": "1998-05-01",
@@ -71,10 +72,14 @@
   "networks": [
     "Channel 4"
   ],
+  "studios": [
+    "Hat Trick Productions"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 24,
+  "homepage": "https://www.channel4.com/programmes/father-ted",
   "external_ids": {
     "imdb": "tt0111958",
     "tmdb": "1813",
@@ -1709,12 +1714,82 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-3rphq4k8",
+      "title": {
+        "en": "A Christmassy Ted"
+      },
+      "overview": {
+        "en": "Ted's quick thinking whilst lost in a department store's lingerie department earns him the coveted Golden Cleric award. So why doesn't he feel happy? Mrs Doyle's attempts to hang up the Christmas decorations become undone around her. She's also none too pleased at her Christmas present. Meanwhile, an \"old friend\" of Ted decides the time is ripe for a visit. When first shown, this hour-long episode attracted Channel 4's largest ever non-film audience viewing figures. ---- Special guest star: Gerard McSorley as Father Todd Unctious. Guest stars : Dervla Kirwan as Assumpta, Stephen Tompkinson as Father Clifford, Tony Guilfoyle as Father Larry Duff, Anne Gildea as Woman with Baby, Caoilinn McCormack as Baby, Barry Murphy as Salesman, Seán Barrett as Father Fitzgerald, Donncha Crowley as Father Billy, Colum Gallivan as Father Reilly, Neil McCaul as Father Terry, Kevin McKidd as Father Deegan, Joe Taylor as Father Cleary, Andrew McCullough as Bishop Tom McCaskell, Billy Boyle and John O'Mahony as Chatback Priests, Ed Byrne and Tom Farrelly as Teenagers, Tony Rohr as Drunk Priest in Bar, John Delaney as Sat On Priest, Brendan F. Dempsey as Father Dick Mayo, Aine O'Connor as Sister Helen Locklear, Clive Geraghty as Fisherman, Brenda Burke, Miche Doherty, Stephen Kennedy, Conor Mullen, Pat O'Mahony and Paul Tylak as Award Ceremony Priests, John Quinn as Police Sergeant."
+      },
+      "aired": "1996-12-24",
+      "kind": "special",
+      "external_ids": {
+        "imdb": "tt0578500",
+        "wikidata": "Q4655927"
+      },
+      "credits": [
+        {
+          "person": "pp-7b008faf",
+          "role": "director"
+        },
+        {
+          "person": "pp-z3ecj4aq",
+          "role": "writer"
+        },
+        {
+          "person": "pp-9bac319s",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q4655927",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Father Ted episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikidata"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-3rphq4k8"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -1754,7 +1829,12 @@
             "ep-ffccv9k3"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-3rphq4k8": {
+          "airs_after_season": 2
+        }
+      }
     }
   },
   "sources": [
@@ -1880,6 +1960,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1946,6 +2029,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -1998,6 +2084,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
