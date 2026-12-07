@@ -29,6 +29,25 @@
     "zh-Hans": "康·奥尼尔",
     "zh-Hant": "康·奧尼爾"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Robert O’Neill"
+    },
+    {
+      "lang": "cs",
+      "name": "Robert O'Neill"
+    },
+    {
+      "lang": "ru",
+      "name": "Кон О'Нилл"
+    },
+    {
+      "lang": "zh",
+      "name": "康·歐尼爾"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1966-08-15",
   "birth_place": "Weston-super-Mare",
   "biography": {
@@ -43,7 +62,7 @@
     {
       "source": "wikidata",
       "id": "Q5157993",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -68,6 +87,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -149,6 +171,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -7,6 +7,13 @@
     "ko": "조 웨스트",
     "ru": "Джо Уэст"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Joseph West"
+    }
+  ],
+  "gender": "male",
   "birth_place": "Central City",
   "biography": {
     "en": "Joseph West is a fictional character portrayed by Jesse L. Martin in The CW's Arrowverse franchise. Created by Geoff Johns, Greg Berlanti and Andrew Kreisberg, the character was introduced in the pilot episode of The Flash. He is the legal guardian (later father-in-law) of protagonist Barry Allen / Flash and the father of Iris West, Wally West, and Jenna West. Joe works at the Central City Police Department initially as a detective, heading its metahuman task force, and later as the captain, aiding Barry in keeping Central City safe from superpowered and dangerous criminals. Martin has received positive reviews for his performance as Joe."
@@ -18,7 +25,7 @@
     {
       "source": "wikidata",
       "id": "Q56227308",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -36,6 +43,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -49,6 +59,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

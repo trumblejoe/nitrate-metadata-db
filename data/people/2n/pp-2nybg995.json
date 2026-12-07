@@ -17,6 +17,7 @@
     "ru": "Виктория Парк",
     "sv": "Victoria Park"
   },
+  "gender": "female",
   "birth_date": "1988-04-14",
   "external_ids": {
     "imdb": "nm4008057",
@@ -27,7 +28,7 @@
     {
       "source": "wikidata",
       "id": "Q91474585",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -41,6 +42,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

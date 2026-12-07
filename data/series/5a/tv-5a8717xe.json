@@ -155,6 +155,7 @@
     "vi": "Đầy tớ của Nhân dân (tiếng Ukraina: Слуга народу, tiếng Nga: Слуга народа) là một loạt phim truyền hình hài châm biếm chính trị Ukraina được sản xuất bởi Volodymyr Oleksandrovych Zelensky. Trong loạt phim, Zelensky đóng vai Vasyl Petrovych Holoborodko, một giáo viên bộ môn lịch sử ở độ tuổi 30 tại trường trung học, đã bất ngờ được bầu làm Tổng thống Ukraina sau khi một video lan truyền được quay bởi một trong những học sinh của ông, cho thấy ông đang nói những lời tục tĩu để chống lại sự tham nhũng của chính phủ tại đất nước của ông.",
     "zh": "《人民公僕》（烏克蘭語：Слуга народу，羅馬化：Sluha Narodu, 俄語：Слуга народа，羅馬化：Sluga Naroda，又名《瓦夏的故事》）是烏克蘭一部政治题材讽刺、喜劇电视剧，於2015年10月16日首播。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2015-11-16",
   "last_aired": "2019-03-28",
@@ -169,10 +170,14 @@
     "Belarus 1",
     "Arte"
   ],
+  "studios": [
+    "Kvartal 95"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 26,
+  "homepage": "https://1plus1.video/sluga-naroda",
   "external_ids": {
     "imdb": "tt6235122",
     "tmdb": "64480",
@@ -1456,7 +1461,7 @@
     {
       "source": "wikidata",
       "id": "Q21546165",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -1605,6 +1610,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1692,6 +1700,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1777,6 +1788,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

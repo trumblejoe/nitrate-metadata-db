@@ -158,6 +158,7 @@
     "vi": "Happy Tree Friends (thường được viết tắt là HTF)là một bộ phim hoạt hình bạo lực của Hoa Kỳ kể về câu chuyện của một nhóm bạn thân là những con vật đáng yêu bao gồm nhiều màu sắc khác nhau, luôn luôn bị thương bởi những chướng ngại vật xung quanh, và luôn luôn bị mất mạng hoặc mất đi một trong những bộ phận của cơ thể như: mắt, miệng, chân, tay...",
     "zh": "《開心樹朋友》（英語：Happy Tree Friends，简称HTF，又称《快乐树朋友》或《欢乐树的朋友们》），是由美國Mondo Media製作的成人卡通。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1999-12-24",
   "last_aired": "2026-09-04",
@@ -167,11 +168,15 @@
   "networks": [
     "G4"
   ],
+  "studios": [
+    "Mondo Media"
+  ],
   "genres": [
     "animation",
     "comedy",
     "action"
   ],
+  "homepage": "https://mondomedia.com/channel/HappyTreeFriends",
   "external_ids": {
     "imdb": "tt0770762",
     "tmdb": "1126",
@@ -4414,7 +4419,7 @@
     {
       "source": "wikidata",
       "id": "Q207627",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -4583,6 +4588,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -4676,6 +4684,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -4761,6 +4772,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

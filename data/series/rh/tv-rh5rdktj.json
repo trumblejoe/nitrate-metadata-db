@@ -71,6 +71,7 @@
     "vi": "Điên thì có sao (tiếng Hàn: 사이코지만 괜찮아; Romaja: Saikojiman gwaenchana; Tiếng Anh: It's Okay to Not Be Okay) là một bộ phim truyền hình Hàn Quốc ra mắt năm 2020 do Studio Dragon sáng tạo, Jo Yong viết kịch bản và Park Shin-woo làm đạo diễn dưới sự chỉ đạo sản xuất của Story TV và Gold Medalist. Phim có sự góp mặt của Kim Soo-hyun và Seo Ye-ji. Bộ phim được phát sóng trên kênh truyền hình cáp tvN vào khung giờ 21:00 (KST) tối thứ 7, chủ nhật hàng tuần và ứng dụng Netflix trên toàn thế giới lúc 23:00 (KST) cùng ngày bắt đầu từ ngày 20 tháng 6 năm 2020.",
     "zh": "《雖然是精神病但沒關係》（韓語：사이코지만 괜찮아，英語：It's Okay to not be Okay），是韓國tvN於2020年6月20日起播出的週末連續劇，由《嫉妒的化身》、《男朋友》、《圈套》的朴信宇導演與《Jugglers》的趙龍編劇合作打造。本劇講述因為沉重的人生重負而拒絕愛情的神經病院男看護文康泰（金秀賢飾），和擁有反社會人格不懂愛的童話女作家高文英（徐睿知飾），兩人相遇後互相撫平傷痛治癒彼此的傷痕，如童話般浪漫、超越生死的愛情故事。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2020-06-20",
   "last_aired": "2020-08-09",
@@ -80,10 +81,15 @@
   "networks": [
     "tvN"
   ],
+  "studios": [
+    "Studio Dragon",
+    "GOLDMEDALIST"
+  ],
   "genres": [
     "romance",
     "drama"
   ],
+  "homepage": "https://tvn.cjenm.com/ko/tvnpsycho/",
   "external_ids": {
     "imdb": "tt12451520",
     "tmdb": "96462",
@@ -519,7 +525,7 @@
     {
       "source": "wikidata",
       "id": "Q79997183",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -678,6 +684,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -768,6 +777,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -847,6 +859,9 @@
       "source": "wikidata"
     },
     "title.zh-Hans": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -21,6 +21,7 @@
     "tr": "Gabe Snyder",
     "vi": "Gabe Snyder"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm4150923",
     "tmdb": "1383273",
@@ -30,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q91802798",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -41,6 +42,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {

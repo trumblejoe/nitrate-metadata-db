@@ -16,6 +16,7 @@
     "ru": "Крис Пеппе",
     "sv": "Chris Peppe"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0672562",
     "tmdb": "63521",
@@ -25,7 +26,7 @@
     {
       "source": "wikidata",
       "id": "Q91647606",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -36,6 +37,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {

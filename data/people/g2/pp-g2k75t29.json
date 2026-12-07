@@ -9,6 +9,21 @@
     "sv": "Andrej Kirjusjtjenko",
     "uk": "Андрій Кірющенко"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Andrii Kiriushchenko"
+    },
+    {
+      "lang": "ru",
+      "name": "Кирющенко, Андрей"
+    },
+    {
+      "lang": "uk",
+      "name": "Кірющенко, Андрій"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "wikidata": "Q111337176"
   },
@@ -16,11 +31,14 @@
     {
       "source": "wikidata",
       "id": "Q111337176",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {
@@ -42,6 +60,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

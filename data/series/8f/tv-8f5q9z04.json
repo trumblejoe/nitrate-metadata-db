@@ -72,6 +72,7 @@
     "uk": "Вікінги (англ. Vikings) — ірландсько-канадський телесеріал режисера Майкла Герста, створений спеціально для телеканалу History. Сценарій написаний за мотивами саг про набіги вікінгів на англосаксонську Британію та Західне Франкське королівство.",
     "zh": "《维京传奇》（英語：Vikings）是加拿大历史频道製播的历史剧，由作家迈克尔·赫斯特创作，拍摄于爱尔兰，2013年3月3日在美国与加拿大首播。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2013-03-03",
   "last_aired": "2020-12-30",
@@ -81,6 +82,10 @@
   ],
   "networks": [
     "History"
+  ],
+  "studios": [
+    "Shaw Media",
+    "MGM Television"
   ],
   "genres": [
     "drama",
@@ -5679,7 +5684,7 @@
     {
       "source": "wikidata",
       "id": "Q2579463",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -5931,6 +5936,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -6013,6 +6021,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

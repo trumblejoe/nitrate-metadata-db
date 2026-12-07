@@ -23,6 +23,7 @@
     "zh-Hans": "杰伊·辛普森",
     "zh-Hant": "傑伊·辛普森"
   },
+  "gender": "male",
   "birth_date": "1967",
   "birth_place": "London",
   "external_ids": {
@@ -34,7 +35,7 @@
     {
       "source": "wikidata",
       "id": "Q6167194",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -51,6 +52,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {

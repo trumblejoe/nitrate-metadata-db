@@ -14,6 +14,7 @@
     "ru": "Дэвид Коб",
     "sv": "David Kob"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm3788041",
     "tmdb": "1377483",
@@ -23,7 +24,7 @@
     {
       "source": "wikidata",
       "id": "Q92753463",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -34,6 +35,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

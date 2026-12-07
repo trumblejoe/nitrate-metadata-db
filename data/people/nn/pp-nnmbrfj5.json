@@ -17,6 +17,7 @@
     "sv": "Rebecca Johnson",
     "uk": "Ребекка Джонсон"
   },
+  "gender": "female",
   "external_ids": {
     "imdb": "nm0426037",
     "tmdb": "1360146",
@@ -26,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q66906834",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -37,6 +38,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {

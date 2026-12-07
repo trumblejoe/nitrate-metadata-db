@@ -21,6 +21,13 @@
     "tr": "Jess Carson",
     "vi": "Jess Carson"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jess V. Carson"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm4547685",
     "tmdb": "2635332",
@@ -30,7 +37,7 @@
     {
       "source": "wikidata",
       "id": "Q93491085",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -41,6 +48,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -98,6 +108,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

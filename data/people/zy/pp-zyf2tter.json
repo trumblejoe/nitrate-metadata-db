@@ -26,6 +26,17 @@
     "zh-Hans": "迈克尔·赫斯特",
     "zh-Hant": "邁克爾·赫斯特 (作家)"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "米高·赫斯"
+    },
+    {
+      "lang": "zh",
+      "name": "邁克爾·赫斯特"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1952-09-21",
   "birth_place": "Bradford",
   "biography": {
@@ -40,7 +51,7 @@
     {
       "source": "wikidata",
       "id": "Q2580228",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -65,6 +76,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -137,6 +151,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

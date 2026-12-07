@@ -9,6 +9,7 @@
     "ru": "Билл Кеннеди",
     "sv": "Bill Kennedy"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm5620591",
     "tmdb": "1405064",
@@ -18,7 +19,7 @@
     {
       "source": "wikidata",
       "id": "Q58840223",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -29,6 +30,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {

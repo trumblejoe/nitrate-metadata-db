@@ -6,6 +6,7 @@
     "nl": "Ariana Jackson",
     "ru": "Ариана Джексон"
   },
+  "gender": "female",
   "external_ids": {
     "imdb": "nm2325207",
     "tmdb": "1632184",
@@ -15,7 +16,7 @@
     {
       "source": "wikidata",
       "id": "Q106486233",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -26,6 +27,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

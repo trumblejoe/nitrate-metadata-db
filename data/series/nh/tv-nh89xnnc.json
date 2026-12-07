@@ -103,6 +103,7 @@
     "uk": "Монк (англ. Monk) — американський комедійно-драматичний детективний серіал із Тоні Шалубом у головній ролі. Також відомий під назвою «Дефективний детектив». Автором проєкту є кіносценарист Енді Брекман.",
     "zh": "《神探阿蒙》（英語：Monk，香港译《神探阿蒙》，台湾译《神经妙探》）是由安迪·布雷克曼創作的美國刑偵調查喜劇劇情電視劇，於2002年7月12日至2009年12月4日在USA電視台播出。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2002-07-12",
   "last_aired": "2009-12-04",
@@ -112,12 +113,19 @@
   "networks": [
     "USA Network"
   ],
+  "studios": [
+    "Universal Television",
+    "Universal Content Productions",
+    "ABC Signature",
+    "Mandeville Films"
+  ],
   "genres": [
     "crime",
     "comedy",
     "drama"
   ],
   "runtime_minutes": 42,
+  "homepage": "http://www.usanetwork.com/series/monk",
   "external_ids": {
     "imdb": "tt0312172",
     "tmdb": "1695",
@@ -6717,7 +6725,7 @@
     {
       "source": "wikidata",
       "id": "Q189068",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -6876,6 +6884,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -6969,6 +6980,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -7048,6 +7062,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
