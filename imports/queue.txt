@@ -1,5 +1,5 @@
 # What the Import workflow imports next: changing this file on main starts it.
 # The first line that isn't a comment is used: an import list, and how many of its lines to import
 # (0 for all). A run skips entries already imported, so a list can be imported in steps.
-# Filling in the schema 6 and 7 fields (series type, websites, studios, trailers, film series, other names, gender).
-imports/scripted-focus.txt 1-300 update
+# Filling in the newer fields, and specials with their kinds and webisode installments (schema 10).
+imports/scripted-focus.txt 301-608 update
