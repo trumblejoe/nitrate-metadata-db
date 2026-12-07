@@ -9,6 +9,13 @@
     "nl": "Leo Zahn",
     "sv": "Leo Zahn"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Leopold Zahn"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0951991",
     "wikidata": "Q26877107"
@@ -17,7 +24,7 @@
     {
       "source": "wikidata",
       "id": "Q26877107",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -25,6 +32,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -46,6 +56,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

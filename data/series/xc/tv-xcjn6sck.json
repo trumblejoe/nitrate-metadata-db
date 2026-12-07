@@ -104,6 +104,7 @@
     "uk": "«Єрихон» (англ. Jericho) — американський постапокаліптичний драматичний телесеріал з елементами бойовика і детектива 2006-2008 рр. Продюсери — CBS Paramount Network Television і Junction Entertainmen, виконавчі продюсери — Джон Тертлтауб, Стівен Чбоськи, Керол Барбе. Перший сезон транслювався з 20 вересня 2006 р. по 9 травня 2007-го. Через низькі рейтинги був знятий з показу, проте пізніше на прохання фанатів додатково зняли сім серій другого сезону, що вийшли в ефір з 12 лютого по 25 березня 2008 р.",
     "zh": "《核爆危机》（英語：Jericho，又译为《孤城》、《浩劫餘生》、《小镇危机》或《惊兆》），是美国哥倫比亞廣播公司於2006年推出的一部電視影集。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2006-09-20",
   "last_aired": "2008-03-25",
@@ -2036,12 +2037,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-g74cvwh0",
+      "title": {
+        "en": "Return to Jericho"
+      },
+      "overview": {
+        "en": "A recap episode detailing the events of the first eleven episodes."
+      },
+      "aired": "2007-02-14",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Jericho episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-g74cvwh0"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -2081,14 +2120,20 @@
             "ep-tmc65nh1"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-g74cvwh0": {
+          "airs_before_season": 1,
+          "airs_before_episode": 12
+        }
+      }
     }
   },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q221237",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -2113,7 +2158,12 @@
     {
       "source": "wikipedia:en",
       "id": "Jericho (2006 TV series)",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Jericho episodes",
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -2234,7 +2284,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -2378,6 +2428,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

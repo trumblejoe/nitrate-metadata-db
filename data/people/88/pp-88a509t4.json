@@ -18,6 +18,7 @@
     "ru": "Томас Хубер",
     "sv": "Thomas Huber"
   },
+  "gender": "male",
   "birth_date": "1963-07-11",
   "birth_place": "Munich",
   "external_ids": {
@@ -29,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q97686",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -46,6 +47,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {

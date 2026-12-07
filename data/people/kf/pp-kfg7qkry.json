@@ -4,6 +4,13 @@
     "en": "Amari Bacchus",
     "nl": "Amari Bacchus"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Amari Jayden Bacchus"
+    }
+  ],
+  "gender": "male",
   "birth_date": "2006",
   "birth_place": "London Borough of Enfield",
   "external_ids": {
@@ -15,7 +22,7 @@
     {
       "source": "wikidata",
       "id": "Q133308066",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -34,10 +41,16 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -28,6 +28,21 @@
     "zh": "大卫·内西姆·劳伦斯",
     "zh-Hant": "大衛·勞倫斯"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "David Lawrence"
+    },
+    {
+      "lang": "ru",
+      "name": "Дэвид Нессим Лоуренс"
+    },
+    {
+      "lang": "ko",
+      "name": "데이비드 로런스"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1960",
   "external_ids": {
     "imdb": "nm0492714",
@@ -38,7 +53,7 @@
     {
       "source": "wikidata",
       "id": "Q4267452",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -52,6 +67,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -130,6 +148,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

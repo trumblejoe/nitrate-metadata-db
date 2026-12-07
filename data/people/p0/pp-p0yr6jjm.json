@@ -21,6 +21,13 @@
     "zh": "阿部進之介",
     "zh-Hans": "阿部进之介"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Абэ, Синносукэ"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1982-02-19",
   "birth_place": "Osaka Prefecture",
   "external_ids": {
@@ -32,7 +39,7 @@
     {
       "source": "wikidata",
       "id": "Q11657954",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -49,6 +56,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -106,6 +116,9 @@
       "source": "wikidata"
     },
     "name.zh-Hans": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

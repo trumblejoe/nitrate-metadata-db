@@ -22,6 +22,21 @@
     "tr": "Jane Badler",
     "zh": "珍·包德勒"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Badler"
+    },
+    {
+      "lang": "he",
+      "name": "ג'יין באדלר"
+    },
+    {
+      "lang": "zh",
+      "name": "珍·貝德勒"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1953-12-31",
   "birth_place": "Brooklyn",
   "biography": {
@@ -36,7 +51,7 @@
     {
       "source": "wikidata",
       "id": "Q267476",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +76,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -121,6 +139,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

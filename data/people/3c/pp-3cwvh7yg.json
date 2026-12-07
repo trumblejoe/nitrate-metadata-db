@@ -19,6 +19,7 @@
     "ru": "Сэм Иган",
     "sv": "Sam Egan"
   },
+  "gender": "male",
   "birth_place": "United States",
   "external_ids": {
     "imdb": "nm0250735",
@@ -29,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q3470482",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -43,6 +44,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {

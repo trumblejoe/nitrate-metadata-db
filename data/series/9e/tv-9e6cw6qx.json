@@ -69,12 +69,17 @@
     "vi": "Biến cố tuổi thành niên (tiếng Anh: Adolescence) là một bộ phim truyền hình tâm lý tội phạm Anh Quốc do Jack Thorne và Stephen Graham sáng tạo, và Philip Barantini đạo diễn. Phim xoay quanh Jamie Miller, một học sinh 13 tuổi, bị bắt sau vụ sát hại một nữ sinh trong trường. Mỗi tập phim được quay bằng phong cách quay một cú máy không cắt cảnh (one-shot flim).",
     "zh": "《混沌少年時》（英語：Adolescence，直译：「青少年」）是2025年一部英国犯罪迷你剧集，由傑克·索恩和史提芬·格拉漢姆创作，菲利普·巴蘭提尼执导。该剧由格拉漢姆、艾琳·多赫蒂、欧文·库珀、费伊·马赛、克里斯汀·特雷马科、马克·斯坦利、乔·哈特利和艾米丽·皮斯主演。故事大綱講述一名青春期少年因謀殺女同學而遭逮捕。該劇的每一集都採用一鏡到底的拍攝手法。"
   },
+  "type": "miniseries",
   "first_aired": "2025-03-13",
   "countries": [
     "GB"
   ],
   "networks": [
     "Netflix"
+  ],
+  "studios": [
+    "Warp Films",
+    "Plan B Entertainment"
   ],
   "genres": [
     "crime",
@@ -275,7 +280,7 @@
     {
       "source": "wikidata",
       "id": "Q127774333",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -505,6 +510,9 @@
     "runtime_minutes": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -584,6 +592,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

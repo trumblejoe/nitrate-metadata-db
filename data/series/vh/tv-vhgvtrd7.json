@@ -85,6 +85,7 @@
     "uk": "«Юристи Бостона» (іноді «Бостонське правосуддя», англ. Boston Legal) — американський телесеріал у жанрі юридичної драмедії, створений Девідом Е. Келлі і спродюсований за сприяння 20th Century Fox Television для телемережі ABC.",
     "zh": "《波士顿法律》（英語：Boston Legal）是一部美国律政喜剧，由大卫·E·凯利担任编剧及制片人，并由20世纪福克斯电视公司拍摄制作及在ABC电视网首播。该剧首播日期为2004年10月3日至2008年12月8日。本剧由詹姆斯·斯派德、坎迪斯·伯根和威廉·夏特纳担任主演。《波士顿法律》是大卫·E·凯利另一部长寿律政剧《律师本色》的衍生剧集，讲述了《律师本色》中的角色艾伦·舒尔在科瑞恩·普爾·斯米特律師事務所的故事。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2004-10-03",
   "last_aired": "2008-12-08",
@@ -94,11 +95,15 @@
   "networks": [
     "American Broadcasting Company"
   ],
+  "studios": [
+    "20th Television"
+  ],
   "genres": [
     "comedy",
     "drama"
   ],
   "runtime_minutes": 42,
+  "homepage": "http://abc.go.com/primetime/bostonlegal/index?pn=index",
   "external_ids": {
     "imdb": "tt0402711",
     "tmdb": "4598",
@@ -6424,7 +6429,7 @@
     {
       "source": "wikidata",
       "id": "Q308984",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -6563,6 +6568,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -6644,6 +6652,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -6717,6 +6728,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

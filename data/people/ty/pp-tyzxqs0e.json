@@ -26,6 +26,29 @@
     "zh-Hans": "贝姬·牛顿",
     "zh-Hant": "貝姬·牛頓"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Rebecca Sara Newton Diamantopoulos"
+    },
+    {
+      "lang": "sv",
+      "name": "Newton"
+    },
+    {
+      "lang": "ru",
+      "name": "Ньютон, Беки"
+    },
+    {
+      "lang": "ko",
+      "name": "베키 뉴튼"
+    },
+    {
+      "lang": "en",
+      "name": "Rebecca Sara Newton"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1978-07-04",
   "birth_place": "New Haven",
   "biography": {
@@ -40,7 +63,7 @@
     {
       "source": "wikidata",
       "id": "Q234152",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -65,6 +88,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -137,6 +163,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

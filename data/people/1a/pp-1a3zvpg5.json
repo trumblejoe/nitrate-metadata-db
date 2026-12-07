@@ -11,6 +11,7 @@
     "nl": "Kay Skerra",
     "sv": "Kay Skerra"
   },
+  "gender": "male",
   "birth_date": "1971-05-17",
   "birth_place": "Stralsund",
   "external_ids": {
@@ -22,7 +23,7 @@
     {
       "source": "wikidata",
       "id": "Q1737401",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -39,6 +40,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

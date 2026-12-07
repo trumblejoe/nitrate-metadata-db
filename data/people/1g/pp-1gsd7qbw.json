@@ -9,6 +9,13 @@
     "ja": "ジョナサン・バン・トゥレケン",
     "nl": "Jonathan van Tulleken"
   },
+  "other_names": [
+    {
+      "lang": "ja",
+      "name": "ジョナサン・ヴァン・トゥレケン"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1981-02",
   "birth_place": "London",
   "external_ids": {
@@ -20,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q100100587",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -37,6 +44,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -58,6 +68,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

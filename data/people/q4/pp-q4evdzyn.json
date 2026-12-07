@@ -12,6 +12,13 @@
     "ru": "Марк Конрад",
     "sv": "Marc Conrad"
   },
+  "other_names": [
+    {
+      "lang": "ja",
+      "name": "マルク・コンラート"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1960-10-07",
   "birth_place": "Luxembourg",
   "external_ids": {
@@ -23,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q17352735",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -40,6 +47,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -70,6 +80,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

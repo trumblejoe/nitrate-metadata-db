@@ -30,6 +30,25 @@
     "zh-Hans": "阿努帕姆·凯尔",
     "zh-Hant": "亞努潘·卡爾"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Кхер, Анупам"
+    },
+    {
+      "lang": "zh",
+      "name": "阿努帕姆·汗"
+    },
+    {
+      "lang": "zh",
+      "name": "阿努潘·凯尔"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "阿努帕姆·凱爾"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1955-03-07",
   "birth_place": "Shimla",
   "biography": {
@@ -44,7 +63,7 @@
     {
       "source": "wikidata",
       "id": "Q560163",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -69,6 +88,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -153,6 +175,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
