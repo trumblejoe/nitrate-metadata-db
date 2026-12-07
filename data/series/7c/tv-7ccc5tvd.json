@@ -75,6 +75,7 @@
     "uk": "«Аколіт» (англ. The Acolyte) — американський мінісеріал, створений Леслі Гедланд для стримінгового сервісу Disney+. Він є частиною медіафраншизи «Зоряні війни» та розповідає про події, що відбулися наприкінці епохи Розквіту Республіки до основних фільмів серії.",
     "zh": "《侍者》（英語：The Acolyte）是一部2024年美國科幻網路迷你影集，由萊絲麗·海德蘭開創，盧卡斯影業製作，2024年6月4日於Disney+開播，共8集。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2024-06-04",
   "last_aired": "2024-07-16",
@@ -84,6 +85,9 @@
   "networks": [
     "Disney+"
   ],
+  "studios": [
+    "Lucasfilm"
+  ],
   "genres": [
     "science_fiction",
     "fantasy",
@@ -92,6 +96,7 @@
     "drama",
     "thriller"
   ],
+  "homepage": "https://ondisneyplus.disney.com/show/the-acolyte",
   "external_ids": {
     "imdb": "tt12262202",
     "tmdb": "114479",
@@ -415,7 +420,7 @@
     {
       "source": "wikidata",
       "id": "Q104161310",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -569,6 +574,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -656,6 +664,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -726,6 +737,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

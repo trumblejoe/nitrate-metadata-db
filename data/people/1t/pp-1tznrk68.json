@@ -31,6 +31,41 @@
     "zh-Hans": "约翰·辛格顿",
     "zh-Hant": "約翰·辛格頓"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "Singleton"
+    },
+    {
+      "lang": "cs",
+      "name": "John Daniel Singleton"
+    },
+    {
+      "lang": "ru",
+      "name": "Синглтон, Джон"
+    },
+    {
+      "lang": "ko",
+      "name": "존 싱글톤"
+    },
+    {
+      "lang": "zh",
+      "name": "約翰·辛格爾頓"
+    },
+    {
+      "lang": "zh",
+      "name": "約翰·辛戈頓"
+    },
+    {
+      "lang": "zh",
+      "name": "约翰·辛格尔顿"
+    },
+    {
+      "lang": "zh",
+      "name": "尊·星高頓"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1968-01-06",
   "death_date": "2019-04-28",
   "birth_place": "Los Angeles",
@@ -46,7 +81,7 @@
     {
       "source": "wikidata",
       "id": "Q363005",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -74,6 +109,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -161,6 +199,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

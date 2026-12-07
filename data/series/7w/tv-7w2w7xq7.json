@@ -74,6 +74,7 @@
     "uk": "«Ерго Проксі» (яп. エルゴプラクシー, англ. Ergo Proxy) — аніме-серіал у жанрі кіберпанку, створений студією Manglobe за підтримки компанії Geneon Entertainment.",
     "zh": "《死亡代理人》（日語：エルゴプラクシー，英語：Ergo Proxy）是于2006年2月开始播放的一部科幻題材日本電視動畫作品，故事设定在不久的将来。担任该动画的制作方是新动画公司“manglobe”，而ERGO PROXY则是该公司的第二部原创作品。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2006-02-25",
   "last_aired": "2006-08-12",
@@ -84,12 +85,16 @@
     "WOWOW",
     "Fuse"
   ],
+  "studios": [
+    "Manglobe"
+  ],
   "genres": [
     "anime",
     "science_fiction",
     "mystery"
   ],
   "runtime_minutes": 26,
+  "homepage": "http://www.ergoproxy.com/",
   "external_ids": {
     "anidb": "3302",
     "imdb": "tt0791205",
@@ -881,7 +886,7 @@
     {
       "source": "wikidata",
       "id": "Q832098",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -1013,6 +1018,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1085,6 +1093,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1146,6 +1157,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

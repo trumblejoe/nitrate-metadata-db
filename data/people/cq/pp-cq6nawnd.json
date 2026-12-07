@@ -24,6 +24,21 @@
     "zh-Hans": "麦克·宾德尔",
     "zh-Hant": "麥克·賓德爾"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "Binder"
+    },
+    {
+      "lang": "cs",
+      "name": "Michael Binder"
+    },
+    {
+      "lang": "zh",
+      "name": "邁克·拜德"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1958-06-02",
   "birth_place": "Detroit",
   "biography": {
@@ -38,7 +53,7 @@
     {
       "source": "wikidata",
       "id": "Q1635281",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +78,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +147,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
