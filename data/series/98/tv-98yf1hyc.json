@@ -50,6 +50,7 @@
     "uk": "«Баррі» (англ. Barry) — американський телесеріал у жанрі чорної комедії, створений Алеком Бергом і Біллом Гейдером. Прем'єра першого сезону відбулася на телеканалі HBO 25 березня 2018 року.",
     "zh": "《殺手進城》（英語：Barry）是一部美國黑色犯罪悲喜劇劇情喜劇，由比爾·哈德和亞歷·柏格創作和執行製作，於2018年3月25日在HBO首播。比爾·哈德同時擔綱男主角，出演一名誤打誤撞愛上表演的抑鬱職業殺手。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2018-03-25",
   "last_aired": "2023-05-28",
@@ -59,11 +60,15 @@
   "networks": [
     "HBO"
   ],
+  "studios": [
+    "HBO Entertainment"
+  ],
   "genres": [
     "comedy",
     "drama",
     "crime"
   ],
+  "homepage": "https://www.hbo.com/barry",
   "external_ids": {
     "imdb": "tt5348176",
     "tmdb": "73107",
@@ -2322,6 +2327,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2394,6 +2402,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2452,6 +2463,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

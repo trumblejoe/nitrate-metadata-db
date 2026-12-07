@@ -12,6 +12,13 @@
     "pl": "Gemma Forsyth",
     "ru": "Джемма Форсайт"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Форсайт, Джемма"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1989-02-06",
   "birth_place": "Gold Coast",
   "external_ids": {
@@ -42,6 +49,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -70,6 +80,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -7,6 +7,13 @@
     "ru": "Алекс Кэпп Хорнер",
     "zh": "艾莉絲·凱普·霍納"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Кэпп Хорнер, Алекс"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1969-12-05",
   "birth_place": "New York City",
   "biography": {
@@ -48,6 +55,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -61,6 +71,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

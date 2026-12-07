@@ -4,6 +4,7 @@
     "en": "Bill Wolkoff",
     "ru": "Билл Волкофф"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm1134267",
     "tmdb": "60225",
@@ -13,7 +14,7 @@
     {
       "source": "wikidata",
       "id": "Q120816974",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -24,6 +25,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {
