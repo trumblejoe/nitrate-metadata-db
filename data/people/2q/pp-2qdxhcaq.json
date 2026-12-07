@@ -4,6 +4,7 @@
     "en": "Mike Smith",
     "uk": "Майк Сміт"
   },
+  "gender": "male",
   "birth_place": "Houston",
   "external_ids": {
     "imdb": "nm0809371",
@@ -14,7 +15,7 @@
     {
       "source": "wikidata",
       "id": "Q118218685",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -28,6 +29,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

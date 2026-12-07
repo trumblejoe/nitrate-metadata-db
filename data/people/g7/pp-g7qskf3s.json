@@ -13,6 +13,7 @@
     "ru": "Джек Лилли",
     "sv": "Jack Lilley"
   },
+  "gender": "male",
   "birth_date": "1933-08-15",
   "death_date": "2025-03-19",
   "external_ids": {
@@ -23,7 +24,7 @@
     {
       "source": "wikidata",
       "id": "Q114350715",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -37,6 +38,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

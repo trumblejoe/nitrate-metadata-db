@@ -64,6 +64,7 @@
     "uk": "Грімм (англ. Grimm) — американський телесеріал у жанрі темного фентезі, частково заснований на казках братів Грімм. Створили серіал Стівен Карпентер, Девід Грінволт, Джим Коуф. Прем'єра відбулася на каналі NBC 28 жовтня 2011 року — 31 березня 2017 року, шість сезонів зі 123 епізодів. 29 серпня 2016 року, NBC оголосили, що 6-й сезон буде останнім. У жовтні 2018 року оголошено про знімання спін-оффу із жіночим персонажем у головній ролі.",
     "zh": "《格林》（英語：Grimm）是一部美国黑色童话电视剧，本剧故事内容多取自格林童话，但与大部分人兒時读的格林童话有很大不同，故事被改寫為黑暗血腥的風格。本剧由David Greenwalt和Jim Kouf（《吸血鬼猎人巴菲》、《夜行天使》）以及Stephen Carpenter开发，于2011年10月28日在NBC電視台播出第一季（共22集）。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2011-10-28",
   "last_aired": "2017-03-31",
@@ -73,6 +74,9 @@
   "networks": [
     "NBC"
   ],
+  "studios": [
+    "Universal Television"
+  ],
   "genres": [
     "horror",
     "fantasy",
@@ -80,6 +84,7 @@
     "drama"
   ],
   "runtime_minutes": 42,
+  "homepage": "http://www.nbc.com/grimm",
   "external_ids": {
     "imdb": "tt1830617",
     "tmdb": "39351",
@@ -8471,13 +8476,17 @@
         {
           "person": "pp-mgby26qb",
           "role": "director"
+        },
+        {
+          "person": "pp-hnx65a5p",
+          "role": "writer"
         }
       ],
       "sources": [
         {
           "source": "wikidata",
           "id": "Q30601458",
-          "retrieved": "2026-12-06"
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:en",
@@ -8815,12 +8824,260 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-xr9qec53",
+      "title": {
+        "en": "A Sore Subject"
+      },
+      "aired": "2013-01-16",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Grimm episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-p666939x",
+      "title": {
+        "en": "A Helping Hand"
+      },
+      "aired": "2013-01-23",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Grimm episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-r95jxfap",
+      "title": {
+        "en": "Friendly Neighborhood Eisbiber"
+      },
+      "aired": "2013-01-30",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Grimm episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-vwerqz64",
+      "title": {
+        "en": "Late Night Crisis"
+      },
+      "aired": "2013-02-06",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Grimm episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-tfsz6tyr",
+      "title": {
+        "en": "Deep Freeze"
+      },
+      "aired": "2013-10-04",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Grimm episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-7bqmhwc3",
+      "title": {
+        "en": "On Hands and Knees"
+      },
+      "aired": "2013-10-11",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Grimm episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-0vhwhygh",
+      "title": {
+        "en": "Tight Squeeze"
+      },
+      "aired": "2013-10-18",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Grimm episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-wm9mb22z",
+      "title": {
+        "en": "Dance with the Dammerzustand"
+      },
+      "aired": "2013-10-25",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Grimm episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-w0bpcqxn",
+      "title": {
+        "en": "Elegant Endeavors"
+      },
+      "aired": "2014-02-14",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Grimm episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-xr9qec53",
+            "ep-p666939x",
+            "ep-r95jxfap",
+            "ep-vwerqz64",
+            "ep-tfsz6tyr",
+            "ep-7bqmhwc3",
+            "ep-0vhwhygh",
+            "ep-wm9mb22z",
+            "ep-w0bpcqxn"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -8974,14 +9231,49 @@
             "ep-nr83xwj4"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-0vhwhygh": {
+          "airs_after_season": 2
+        },
+        "ep-7bqmhwc3": {
+          "airs_after_season": 2
+        },
+        "ep-p666939x": {
+          "airs_before_season": 2,
+          "airs_before_episode": 13
+        },
+        "ep-r95jxfap": {
+          "airs_before_season": 2,
+          "airs_before_episode": 13
+        },
+        "ep-tfsz6tyr": {
+          "airs_after_season": 2
+        },
+        "ep-vwerqz64": {
+          "airs_before_season": 2,
+          "airs_before_episode": 13
+        },
+        "ep-w0bpcqxn": {
+          "airs_before_season": 3,
+          "airs_before_episode": 13
+        },
+        "ep-wm9mb22z": {
+          "airs_before_season": 3,
+          "airs_before_episode": 2
+        },
+        "ep-xr9qec53": {
+          "airs_before_season": 2,
+          "airs_before_episode": 13
+        }
+      }
     }
   },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q2748",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:cs",
@@ -9001,7 +9293,12 @@
     {
       "source": "wikipedia:en",
       "id": "Grimm (TV series)",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Grimm episodes",
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -9130,6 +9427,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -9137,7 +9437,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -9217,6 +9517,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -9293,6 +9596,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

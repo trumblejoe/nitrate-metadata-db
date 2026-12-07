@@ -24,6 +24,21 @@
     "zh-Hans": "阿莉·格兰特",
     "zh-Hant": "艾麗·葛蘭特"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Грант, Элли"
+    },
+    {
+      "lang": "zh",
+      "name": "艾丽·格兰特"
+    },
+    {
+      "lang": "zh",
+      "name": "雅黎·葛蘭特"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1994-02-14",
   "birth_place": "Tupelo",
   "biography": {
@@ -38,7 +53,7 @@
     {
       "source": "wikidata",
       "id": "Q438499",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +78,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +147,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

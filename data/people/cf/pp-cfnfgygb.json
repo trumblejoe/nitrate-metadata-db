@@ -6,6 +6,13 @@
     "nl": "Tom Sawyer",
     "ru": "Том Сойер"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Tom Scheuer"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0768226",
     "wikidata": "Q114101432"
@@ -14,7 +21,7 @@
     {
       "source": "wikidata",
       "id": "Q114101432",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -22,6 +29,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {
@@ -34,6 +44,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
