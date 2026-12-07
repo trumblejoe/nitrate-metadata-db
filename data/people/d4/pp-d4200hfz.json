@@ -15,6 +15,13 @@
     "ru": "Кен Видерхорн",
     "sv": "Ken Wiederhorn"
   },
+  "other_names": [
+    {
+      "lang": "fr",
+      "name": "Ken Weiderhorn"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1945-01-01",
   "birth_place": "Queens",
   "biography": {
@@ -56,6 +63,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -93,6 +103,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

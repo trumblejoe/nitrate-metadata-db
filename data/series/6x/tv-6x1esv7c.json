@@ -50,6 +50,7 @@
     "uk": "«Новий Папа» (англ. «The New Pope») — драматичний телесеріал режисера Паоло Соррентіно на замовлення телеканалів Sky Atlantic, HBO та Canal+. Це дев'ятисерійне продовження серіалу «Молодий Папа», яке спершу анонсували як його другий сезон. В головних ролях знялись Джуд Лоу та Джон Малкович.",
     "zh": "《新教宗》（英語：The New Pope）是一部2020年播出的剧集，為2016年剧集《年轻教宗》的第二季，由保羅·索倫提諾創作及執導，Sky Atlantic、HBO及Canal+出品，共同參與製作的還有歐洲製片公司弗里曼特爾媒體、Wildside、Haut et Court TV及Mediapro。本劇共有9集，由裘德·洛繼續演出他在上一季的角色「教宗庇護十三世」，以及約翰·馬克維奇演出新教宗「教宗若望保祿三世」，2020年1月10日在義大利Sky Atlantic首播。"
   },
+  "type": "miniseries",
   "status": "ended",
   "first_aired": "2020-01-10",
   "last_aired": "2020-02-07",
@@ -63,9 +64,13 @@
     "Sky Atlantic",
     "HBO"
   ],
+  "studios": [
+    "Wildside"
+  ],
   "genres": [
     "drama"
   ],
+  "homepage": "https://www.hbo.com/the-new-pope",
   "external_ids": {
     "imdb": "tt7157248",
     "tmdb": "88408",
@@ -609,6 +614,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -672,6 +680,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -727,6 +738,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -37,6 +37,7 @@
     "tr": "Scorpion (Türkçe: Akrep), Amerikan drama televizyon dizisi, bilgisayar uzmanı ve deha olan Walter O'Brien'ın hikâyesini ele alır. Seride O'Brien ve diğer deha arkadaşları küresel sorunların çözülmesine yardımcı olmaya çalışır.",
     "uk": "«Скорпіон» (англ. Scorpion) — американський драматичний телесеріал, частково заснований на житті й діяльності генія і комп'ютерного експерта Волтера О'Браяна. У серіалі Волтер набирає команду з таких геніїв, як він, які допомагають йому в розв'язанні глобальних проблем. Прем'єра відбулася на CBS 22 вересня 2014 року."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2014-09-22",
   "last_aired": "2018-04-16",
@@ -46,10 +47,14 @@
   "networks": [
     "CBS"
   ],
+  "studios": [
+    "CBS Studios"
+  ],
   "genres": [
     "drama"
   ],
   "runtime_minutes": 42,
+  "homepage": "https://www.cbs.com/shows/scorpion/",
   "external_ids": {
     "imdb": "tt3514324",
     "tmdb": "60797",
@@ -5333,6 +5338,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -5385,6 +5393,9 @@
       "source": "wikidata"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.cs": {
@@ -5445,6 +5456,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

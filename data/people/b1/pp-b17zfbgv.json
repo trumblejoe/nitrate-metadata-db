@@ -30,6 +30,37 @@
     "zh-Hans": "巴瑞·尼尔森",
     "zh-Hant": "巴瑞·尼爾森"
   },
+  "other_names": [
+    {
+      "lang": "fr",
+      "name": "Robert Haakon Nielson"
+    },
+    {
+      "lang": "de",
+      "name": "Robert Haakon Nielsen"
+    },
+    {
+      "lang": "sv",
+      "name": "Nelson"
+    },
+    {
+      "lang": "sv",
+      "name": "Cpl. Barry Nelson"
+    },
+    {
+      "lang": "ru",
+      "name": "Нельсон Барри"
+    },
+    {
+      "lang": "ru",
+      "name": "Нельсон, Барри"
+    },
+    {
+      "lang": "ru",
+      "name": "Нильсен, Барри"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1917-04-16",
   "death_date": "2007-04-07",
   "birth_place": "San Francisco",
@@ -73,6 +104,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -157,6 +191,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
