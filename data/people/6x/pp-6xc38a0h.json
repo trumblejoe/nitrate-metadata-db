@@ -25,6 +25,21 @@
     "vi": "John Gray",
     "zh": "約翰·葛雷"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John Thomas Gray"
+    },
+    {
+      "lang": "ru",
+      "name": "Грей Джон"
+    },
+    {
+      "lang": "ru",
+      "name": "Грей, Джон"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1958",
   "birth_place": "Bay Ridge",
   "biography": {
@@ -39,7 +54,7 @@
     {
       "source": "wikidata",
       "id": "Q974566",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +79,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -133,6 +151,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -79,6 +79,7 @@
     "uk": "Люцифер (англ. Lucifer) — американський телесеріал, заснований на серії коміксів Ніла Ґеймана та Майка Кері «Пісочний чоловік» видавництва «Vertigo». Прем'єра серіалу відбулась 25 січня 2016 року. 7 квітня 2016 року було оголошено про продовження серіалу на другий сезон., а 13 лютого 2017 року — на третій. Прем'єра третього сезону відбулася 2 жовтня 2017 року.",
     "zh": "《路西法》（英語：Lucifer）是一部於Fox播出的美國電視劇。該劇定於2016年1月25日首播。改編自尼爾·蓋曼的漫畫系列《睡魔》的分拆外傳《路西法》，由麥可·凱利所著、DC漫畫旗下的Vertigo出版。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2016-01-25",
   "last_aired": "2021-09-10",
@@ -89,6 +90,11 @@
   "networks": [
     "Netflix"
   ],
+  "studios": [
+    "Jerry Bruckheimer Films",
+    "Vertigo",
+    "Warner Bros. Television Studios"
+  ],
   "genres": [
     "crime",
     "fantasy",
@@ -97,6 +103,7 @@
     "horror"
   ],
   "runtime_minutes": 43,
+  "homepage": "http://www.fox.com/lucifer/",
   "external_ids": {
     "imdb": "tt4052886",
     "tmdb": "63174",
@@ -6591,7 +6598,7 @@
     {
       "source": "wikidata",
       "id": "Q19520525",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -6745,6 +6752,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -6835,6 +6845,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -6917,6 +6930,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

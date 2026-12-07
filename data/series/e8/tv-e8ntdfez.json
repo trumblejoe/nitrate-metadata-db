@@ -126,6 +126,7 @@
     "vi": "Lời thì thầm của những bóng ma (tên gốc tiếng Anh: Ghost Whisperer) là một bộ phim truyền hình Mỹ, được nhà đài CBS sản xuất chiếu từ ngày 23/09/2005 - 21/05/2010.",
     "zh": "《靈感應》（英語：Ghost Whisperer，直譯為「鬼語者」）是一部美國幻想驚慄電視劇，於2005年9月23日在美國哥倫比亞廣播公司首播。本劇由約翰·葛雷原創，主演包括珍妮佛·樂芙·休伊、大衛·康瑞德、卡姆琳·曼海姆和傑·摩爾。愛莎·泰勒亦曾是主要演員。香港亞洲電視國際台於2007年6月7日開始播放本劇之第一季，於2008年9月4日開始播放第二季，於2009年7月19日開始播放第三季，於2013年12月20日開始播放第四季。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2005-09-23",
   "last_aired": "2010-05-21",
@@ -134,6 +135,11 @@
   ],
   "networks": [
     "CBS"
+  ],
+  "studios": [
+    "CBS Studios",
+    "Paramount Television",
+    "ABC Signature"
   ],
   "genres": [
     "fantasy",
@@ -6875,7 +6881,7 @@
     {
       "source": "wikidata",
       "id": "Q318649",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -7135,6 +7141,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -7220,6 +7229,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

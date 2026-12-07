@@ -9,6 +9,7 @@
     "nl": "Joe Henderson",
     "ru": "Джо Хендерсон"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm2549899",
     "tmdb": "1248201",
@@ -18,7 +19,7 @@
     {
       "source": "wikidata",
       "id": "Q106856134",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -29,6 +30,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

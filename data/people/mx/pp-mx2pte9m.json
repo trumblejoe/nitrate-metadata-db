@@ -21,6 +21,13 @@
     "zh-Hans": "兰德尔·艾因霍恩",
     "zh-Hant": "蘭德爾·艾因霍恩"
   },
+  "other_names": [
+    {
+      "lang": "fr",
+      "name": "Einhorn, Randall"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1963-12-07",
   "birth_place": "Cincinnati",
   "biography": {
@@ -35,7 +42,7 @@
     {
       "source": "wikidata",
       "id": "Q7291535",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -60,6 +67,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -117,6 +127,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -91,6 +91,7 @@
     "vi": "Mặt trận Thái Bình Dương (tiếng Anh: The Pacific) là một bộ phim truyền hình ngắn tập về đề tài chiến tranh của Mỹ năm 2010 do HBO, Playtone và DreamWorks sản xuất, và được công chiếu tại Hoa Kỳ vào ngày 14 tháng 3 năm 2010. Bộ phim được đạo diễn bởi Steven Spielberg và Tom Hanks, có nội dung tập trung chủ yếu vào các trận đánh của lực lượng Thủy quân lục chiến Hoa Kỳ tại Mặt trận Thái Bình Dương trong Chiến tranh thế giới thứ hai. Hai ông cũng là đồng đạo diễn cho bộ phim truyền hình ngắn tập Band of Brothers vào năm 2001. Trong khi Band of Brothers tập trung vào những người lính dù thuộc Đại đội E, Trung đoàn Bộ binh Nhảy dù số 506, Sư đoàn Không vận số 101 tại Mặt trận phía Tây, thì Mặt trận Thái Bình Dương tái hiện lại cuộc chiến ở Thái Bình Dương qua góc nhìn của ba quân nhân Thủy quân lục chiến (Robert Leckie, Eugene Sledge và John Basilone) ở các trung đoàn khác nhau thuộc Sư đoàn Thủy quân lục chiến số 1 Hoa Kỳ.",
     "zh": "《太平洋戰爭》（英語：The Pacific）是一部主要描寫太平洋战争時期美國海軍陸戰隊一系列軍事行動的10集迷你影集。《太平洋戰爭》由HBO、普雷通公司、夢工廠和七號電視網製作，是三部姊妹迷你劇中的第二部，前一部是《諾曼第大空降》（2001 年），下一部是《空戰群英》（2024 年）。"
   },
+  "type": "miniseries",
   "status": "ended",
   "first_aired": "2010-03-14",
   "last_aired": "2010-05-16",
@@ -102,12 +103,16 @@
   "networks": [
     "HBO"
   ],
+  "studios": [
+    "DreamWorks"
+  ],
   "genres": [
     "drama",
     "war",
     "history"
   ],
   "runtime_minutes": 60,
+  "homepage": "http://www.hbo.com/the-pacific/",
   "external_ids": {
     "imdb": "tt0374463",
     "tmdb": "16997",
@@ -986,7 +991,7 @@
     {
       "source": "wikidata",
       "id": "Q598499",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -1140,6 +1145,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1230,6 +1238,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1312,6 +1323,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

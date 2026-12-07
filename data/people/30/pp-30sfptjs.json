@@ -3,6 +3,13 @@
   "name": {
     "en": "Kevin Changaris"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Kevin William Changaris"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1992-07-01",
   "birth_place": "San Diego",
   "external_ids": {
@@ -13,7 +20,7 @@
     {
       "source": "wikidata",
       "id": "Q140779146",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -29,7 +36,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

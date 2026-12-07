@@ -4,6 +4,7 @@
     "cs": "Ben Decter",
     "en": "Ben Decter"
   },
+  "gender": "male",
   "external_ids": {
     "wikidata": "Q137612624"
   },
@@ -11,11 +12,14 @@
     {
       "source": "wikidata",
       "id": "Q137612624",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {

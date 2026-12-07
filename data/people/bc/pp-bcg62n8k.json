@@ -18,6 +18,13 @@
     "ru": "Рэндольф Мэнтут",
     "sv": "Randolph Mantooth"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Randy Mantooth"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1945-09-19",
   "death_date": "2026-07-09",
   "birth_place": "Sacramento",
@@ -33,7 +40,7 @@
     {
       "source": "wikidata",
       "id": "Q978784",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +68,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -109,6 +119,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -29,6 +29,29 @@
     "zh-Hans": "迈克尔·皮特",
     "zh-Hant": "麥可·彼特"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "Pitt"
+    },
+    {
+      "lang": "ru",
+      "name": "Питт М."
+    },
+    {
+      "lang": "ru",
+      "name": "Питт Майкл"
+    },
+    {
+      "lang": "ru",
+      "name": "Питт, Майкл"
+    },
+    {
+      "lang": "en",
+      "name": "Michael Carmen Pitt"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1981-04-10",
   "birth_place": "West Orange",
   "biography": {
@@ -43,7 +66,7 @@
     {
       "source": "wikidata",
       "id": "Q352540",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -68,6 +91,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -149,6 +175,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
