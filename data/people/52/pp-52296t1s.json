@@ -11,6 +11,17 @@
     "pt": "Scott Wood",
     "pt-BR": "Scott Wood"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Scott Douglas Wood II"
+    },
+    {
+      "lang": "it",
+      "name": "Scott Douglas Wood"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1990-06-21",
   "birth_place": "Marion",
   "biography": {
@@ -44,6 +55,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -69,6 +83,9 @@
       "source": "wikidata"
     },
     "name.pt-BR": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

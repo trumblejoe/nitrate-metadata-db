@@ -7,6 +7,21 @@
     "nl": "Glen Hill",
     "ru": "Глен Хилл"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Glen W. Hill"
+    },
+    {
+      "lang": "de",
+      "name": "Glenn W. Hill"
+    },
+    {
+      "lang": "de",
+      "name": "Glenn Hill"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0384285",
     "tmdb": "188816",
@@ -29,6 +44,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -42,6 +60,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

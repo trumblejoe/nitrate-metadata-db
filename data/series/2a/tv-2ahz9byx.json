@@ -116,6 +116,7 @@
     "vi": "Rick and Morty là một phim hoạt hình người lớn khoa học viễn tưởng sitcom của Mỹ do Justin Roiland và Dan Harmon sáng tác cho khung chương trình đêm khuya của Cartoon Network Adult Swim. Loạt phim kể về sự bất hạnh của nhà khoa học điên Rick Sanchez và cháu trai tốt bụng nhưng hay cáu kỉnh Morty Smith, người đã chia sẻ thời gian giữa cuộc sống gia đình và cuộc phiêu lưu.",
     "zh": "《瑞克和莫蒂》（英語：Rick and Morty）是一部於Adult Swim播出的美國電視科幻情景喜劇動畫，主要圍繞於憤世嫉俗的瘋狂科學家瑞克·桑切斯和他容易受挫折的外孙莫蒂·史密斯在自己的生活和其他異空間穿梭的奇妙冒險。該劇由賈斯汀·羅蘭德和丹·哈蒙所創作，而羅蘭德也與克里斯·帕內爾、史賓瑟·葛拉莫、莎拉·查爾克等人擔任角色配音。該劇於2013年12月2日首播。"
   },
+  "type": "scripted",
   "first_aired": "2013-12-02",
   "countries": [
     "US"
@@ -123,11 +124,15 @@
   "networks": [
     "Adult Swim"
   ],
+  "studios": [
+    "Williams Street"
+  ],
   "genres": [
     "comedy",
     "science_fiction"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://www.adultswim.com/videos/rick-and-morty/",
   "external_ids": {
     "imdb": "tt2861424",
     "tmdb": "60625",
@@ -7776,12 +7781,104 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-jpc50xsz",
+      "title": {
+        "en": "Bushworld Adventures"
+      },
+      "overview": {
+        "en": "Rick and Morty travel to Bendigo in search of the Green Cube. Along the way, they encounter an overly helpful convenience store clerk, Jerry posing as a Bush Wizard, goblins who live in a wombat hole, and \"Uncle Barry\", a giant with dementia who forms an instant bond with Rick. An eleven-minute episode titled \"Bushworld Adventures\" aired unannounced on Adult Swim on April 1, 2018, one year after the surprise premiere of the third season of Rick and Morty, as part of Adult Swim's annual April Fools' prank. Written, directed and produced by Australian animator and YouTube personality Michael Cusack, the episode features a different animation and art style than usual, and is heavily themed around Australian humor."
+      },
+      "aired": "2018-04-01",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Rick and Morty episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-0r6r99m9",
+      "title": {
+        "en": "Rick + Morty in the Eternal Nightmare Machine"
+      },
+      "aired": "2021-04-30",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Rick and Morty episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-k6zet6xd",
+      "title": {
+        "en": "Summer's Sleepover"
+      },
+      "aired": "2022-10-31",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Rick and Morty episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-jpc50xsz",
+            "ep-0r6r99m9",
+            "ep-k6zet6xd"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -7918,7 +8015,19 @@
             "ep-1hfcwmns"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-0r6r99m9": {
+          "airs_after_season": 4
+        },
+        "ep-jpc50xsz": {
+          "airs_after_season": 3
+        },
+        "ep-k6zet6xd": {
+          "airs_before_season": 6,
+          "airs_before_episode": 7
+        }
+      }
     }
   },
   "sources": [
@@ -7950,6 +8059,11 @@
     {
       "source": "wikipedia:el",
       "id": "Rick and Morty",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Rick and Morty episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -8089,11 +8203,14 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -8179,6 +8296,9 @@
     "runtime_minutes": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -8258,6 +8378,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

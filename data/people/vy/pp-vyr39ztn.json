@@ -7,6 +7,13 @@
     "nl": "Michael Shea",
     "ru": "Майкл Дж. Ши"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Michael J. Shea"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0790321",
     "tmdb": "176415",
@@ -29,6 +36,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -42,6 +52,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -10,6 +10,13 @@
     "tr": "Chuck Tatham",
     "zh": "查克·塔瑟姆"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Charles Tatham"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1963",
   "birth_place": "Guelph",
   "biography": {
@@ -51,6 +58,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -73,6 +83,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

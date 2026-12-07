@@ -13,6 +13,13 @@
     "ru": "Дэмиен Фэйи",
     "sv": "Damien Fahey"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Damien Richard Fahey"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1980-06-01",
   "birth_place": "Chicopee",
   "biography": {
@@ -54,6 +61,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -85,6 +95,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

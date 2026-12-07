@@ -11,6 +11,13 @@
     "nl": "Matt Roller",
     "ru": "Мэтт Роллер"
   },
+  "other_names": [
+    {
+      "lang": "en-US",
+      "name": "Matthew Dale Roller"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1996-06-26",
   "birth_place": "Ann Arbor",
   "external_ids": {
@@ -41,6 +48,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -66,6 +76,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

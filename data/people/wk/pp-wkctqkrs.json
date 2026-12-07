@@ -5,6 +5,13 @@
     "en": "Anthony Lioi",
     "ru": "Энтони Лиои"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "A. Lioi"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1972-10-26",
   "birth_place": "Franklin Square",
   "external_ids": {
@@ -35,6 +42,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -42,6 +52,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -5,6 +5,17 @@
     "es": "Greg Colton",
     "ru": "Грег Колтон"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Gregory A Colton"
+    },
+    {
+      "lang": "es",
+      "name": "G. C"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1976-10-22",
   "birth_place": "Chicago",
   "external_ids": {
@@ -31,6 +42,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -38,6 +52,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

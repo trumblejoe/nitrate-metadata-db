@@ -14,6 +14,17 @@
     "sv": "Gary Dontzig",
     "zh": "蓋瑞·當茲格"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "J. Gary Dontzig"
+    },
+    {
+      "lang": "de",
+      "name": "Dr. Dontzig"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1946-03-18",
   "death_date": "2026-02-23",
   "birth_place": "New York City",
@@ -59,6 +70,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -93,6 +107,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

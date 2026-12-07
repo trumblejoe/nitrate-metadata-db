@@ -10,6 +10,13 @@
     "sv": "Juan Jose Meza-Leon",
     "uk": "Хуан Хосе Меса-Леон"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Хуан Меса-Леон"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1978-05-05",
   "birth_place": "Ensenada",
   "external_ids": {
@@ -40,6 +47,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -62,6 +72,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

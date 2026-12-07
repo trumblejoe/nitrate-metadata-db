@@ -8,6 +8,17 @@
     "ja": "ボブ・ジャック",
     "ru": "Боб Жак"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Robert Jaques"
+    },
+    {
+      "lang": "en",
+      "name": "Robert Paul Jaques"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1956-11-02",
   "birth_place": "Port Credit",
   "biography": {
@@ -49,6 +60,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -65,6 +79,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

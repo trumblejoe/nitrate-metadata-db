@@ -97,6 +97,7 @@
     "vi": "The Office là một loạt phim truyền hình hài kịch tình huống theo dạng phim tài liệu châm biến của Mỹ mô tả cuộc sống hàng ngày của các nhân viên văn phòng tại chi nhánh của Công ty Giấy Dunder Mifflin tại Scranton, Pennsylvania. Loạt phim được phát sóng trên NBC từ ngày 24 tháng 3 năm 2005 đến ngày 16 tháng 5 năm 2013 và kéo dài tổng cộng 9 mùa. Dựa trên loạt phim cùng tên của BBC năm 2001-2003 do Ricky Gervais và Stephen Merchant tạo ra, loạt phim đã được Greg Daniels, một cựu biên kịch của Saturday Night Live, King of the Hill và The Simpsons, chuyển thể cho truyền hình Mỹ. Loạt phim được đồng sản xuất bởi Deedle-Dee Productions và Reveille Productions của Daniels (sau này là Shine America), với sự hợp tác của Universal Television. Các giám đốc sản xuất ban đầu là Daniels, Gervais, Merchant, Howard Klein và Ben Silverman, với nhiều người khác được thăng chức trong các mùa sau đó.",
     "zh": "《我們的辦公室》（英語：The Office）是一部改編英國電視劇的同名情境喜劇及偽紀錄片《辦公室風雲》。此劇於2005年3月24日開始在國家廣播公司（NBC）首播，直到2013年5月16日第九季完結。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2005-03-24",
   "last_aired": "2013-05-16",
@@ -106,10 +107,17 @@
   "networks": [
     "NBC"
   ],
+  "studios": [
+    "Universal Television",
+    "Deedle-Dee Productions",
+    "3 Arts Entertainment",
+    "Endemol Shine North America"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 22,
+  "homepage": "https://www.nbc.com/the-office",
   "external_ids": {
     "imdb": "tt0386676",
     "tmdb": "2316",
@@ -12615,12 +12623,770 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-6nz3w9c8",
+      "title": {
+        "en": "Money Trouble"
+      },
+      "aired": "2008-07-10",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-cr7naqm5",
+      "title": {
+        "en": "Malone's Cones"
+      },
+      "aired": "2008-07-17",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-1pfmzdx1",
+      "title": {
+        "en": "Exposed Wires"
+      },
+      "aired": "2008-07-24",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-059gkch5",
+      "title": {
+        "en": "Taste the Ice Cream"
+      },
+      "aired": "2008-07-31",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-apf4580p",
+      "title": {
+        "en": "The Call"
+      },
+      "overview": {
+        "en": "Oscar angrily yells at an unknown person over the phone at work. Curious, Andy offers $100 to anyone who can find out who Oscar spoke to and what the conversation was about."
+      },
+      "aired": "2008-11-20",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-n7dg4try",
+      "title": {
+        "en": "The Investigation"
+      },
+      "overview": {
+        "en": "Oscar refuses to discuss the call with his co-workers."
+      },
+      "aired": "2008-11-26",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-09y3p9qy",
+      "title": {
+        "en": "The Search"
+      },
+      "overview": {
+        "en": "When Oscar briefly steps away from his desk, Andy and Kevin search his computer before he returns and catches them."
+      },
+      "aired": "2008-12-04",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-k2sa48yd",
+      "title": {
+        "en": "The Explanation"
+      },
+      "overview": {
+        "en": "Oscar attempts to file a complaint with HR against Andy and Kevin for violating his privacy, and Andy and Kevin decide to file a counter-complaint against Oscar for his outburst. Fed up, Oscar admits that he was yelling at the cable company following multiple delays in installing a new cable box in his home. The other workers are disappointed and judge Oscar for overreacting. Oscar receives another call from the company that someone is at his home for the installation, forcing him to leave work in the middle of the day to deal with it."
+      },
+      "aired": "2008-12-11",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-vgebnmwk",
+      "title": {
+        "en": "Oscar"
+      },
+      "aired": "2009-05-07",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-08dx3rpt",
+      "title": {
+        "en": "Andy"
+      },
+      "aired": "2009-05-14",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-xp7gsha2",
+      "title": {
+        "en": "Kelly"
+      },
+      "aired": "2009-05-21",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-xg10d1eq",
+      "title": {
+        "en": "Pay Day"
+      },
+      "aired": "2009-05-28",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-81mrzz4d",
+      "title": {
+        "en": "Creative Differences"
+      },
+      "aired": "2009-10-29",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-zq4c6srv",
+      "title": {
+        "en": "The Replacement"
+      },
+      "aired": "2009-10-29",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-s2s6ab8a",
+      "title": {
+        "en": "The Music Video"
+      },
+      "aired": "2009-10-29",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-esvae7bw",
+      "title": {
+        "en": "The Pupil"
+      },
+      "aired": "2010-03-04",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-t0syhryx",
+      "title": {
+        "en": "Reimbursements"
+      },
+      "aired": "2010-03-04",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-k1nrkhsr",
+      "title": {
+        "en": "Lunchtime"
+      },
+      "aired": "2010-03-04",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-z9z6a4xa",
+      "title": {
+        "en": "BFFs?"
+      },
+      "aired": "2010-03-04",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-2yrvbkp4",
+      "title": {
+        "en": "Moving On"
+      },
+      "aired": "2010-10-28",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-afdndt3n",
+      "title": {
+        "en": "Lights. Camera. Action!"
+      },
+      "aired": "2010-10-28",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-yb46z70a",
+      "title": {
+        "en": "The Final Product"
+      },
+      "aired": "2010-10-28",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-62nzphbb",
+      "title": {
+        "en": "Gabe's Podcast"
+      },
+      "aired": "2011-01-20",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-d3zty6xq",
+      "title": {
+        "en": "The First Entry"
+      },
+      "aired": "2011-01-20",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-vt3qz1wv",
+      "title": {
+        "en": "The Debut"
+      },
+      "aired": "2011-01-20",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-a6ds71h9",
+      "title": {
+        "en": "The Story of Subtle Sexuality"
+      },
+      "aired": "2011-05-04",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-d8v04524",
+      "title": {
+        "en": "The Girl Next Door"
+      },
+      "aired": "2011-05-04",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (American TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-6nz3w9c8",
+            "ep-cr7naqm5",
+            "ep-1pfmzdx1",
+            "ep-059gkch5",
+            "ep-apf4580p",
+            "ep-n7dg4try",
+            "ep-09y3p9qy",
+            "ep-k2sa48yd",
+            "ep-vgebnmwk",
+            "ep-08dx3rpt",
+            "ep-xp7gsha2",
+            "ep-xg10d1eq",
+            "ep-81mrzz4d",
+            "ep-zq4c6srv",
+            "ep-s2s6ab8a",
+            "ep-esvae7bw",
+            "ep-t0syhryx",
+            "ep-k1nrkhsr",
+            "ep-z9z6a4xa",
+            "ep-2yrvbkp4",
+            "ep-afdndt3n",
+            "ep-yb46z70a",
+            "ep-62nzphbb",
+            "ep-d3zty6xq",
+            "ep-vt3qz1wv",
+            "ep-a6ds71h9",
+            "ep-d8v04524"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -12867,7 +13633,110 @@
             "ep-jwq414h0"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-059gkch5": {
+          "airs_after_season": 4
+        },
+        "ep-08dx3rpt": {
+          "airs_after_season": 5
+        },
+        "ep-09y3p9qy": {
+          "airs_before_season": 5,
+          "airs_before_episode": 11
+        },
+        "ep-1pfmzdx1": {
+          "airs_after_season": 4
+        },
+        "ep-2yrvbkp4": {
+          "airs_before_season": 7,
+          "airs_before_episode": 7
+        },
+        "ep-62nzphbb": {
+          "airs_before_season": 7,
+          "airs_before_episode": 14
+        },
+        "ep-6nz3w9c8": {
+          "airs_after_season": 4
+        },
+        "ep-81mrzz4d": {
+          "airs_before_season": 6,
+          "airs_before_episode": 9
+        },
+        "ep-a6ds71h9": {
+          "airs_before_season": 7,
+          "airs_before_episode": 23
+        },
+        "ep-afdndt3n": {
+          "airs_before_season": 7,
+          "airs_before_episode": 7
+        },
+        "ep-apf4580p": {
+          "airs_before_season": 5,
+          "airs_before_episode": 10
+        },
+        "ep-cr7naqm5": {
+          "airs_after_season": 4
+        },
+        "ep-d3zty6xq": {
+          "airs_before_season": 7,
+          "airs_before_episode": 14
+        },
+        "ep-d8v04524": {
+          "airs_before_season": 7,
+          "airs_before_episode": 23
+        },
+        "ep-esvae7bw": {
+          "airs_before_season": 6,
+          "airs_before_episode": 19
+        },
+        "ep-k1nrkhsr": {
+          "airs_before_season": 6,
+          "airs_before_episode": 19
+        },
+        "ep-k2sa48yd": {
+          "airs_before_season": 5,
+          "airs_before_episode": 12
+        },
+        "ep-n7dg4try": {
+          "airs_before_season": 5,
+          "airs_before_episode": 10
+        },
+        "ep-s2s6ab8a": {
+          "airs_before_season": 6,
+          "airs_before_episode": 9
+        },
+        "ep-t0syhryx": {
+          "airs_before_season": 6,
+          "airs_before_episode": 19
+        },
+        "ep-vgebnmwk": {
+          "airs_before_season": 5,
+          "airs_before_episode": 28
+        },
+        "ep-vt3qz1wv": {
+          "airs_before_season": 7,
+          "airs_before_episode": 14
+        },
+        "ep-xg10d1eq": {
+          "airs_after_season": 5
+        },
+        "ep-xp7gsha2": {
+          "airs_after_season": 5
+        },
+        "ep-yb46z70a": {
+          "airs_before_season": 7,
+          "airs_before_episode": 7
+        },
+        "ep-z9z6a4xa": {
+          "airs_before_season": 6,
+          "airs_before_episode": 19
+        },
+        "ep-zq4c6srv": {
+          "airs_before_season": 6,
+          "airs_before_episode": 9
+        }
+      }
     }
   },
   "sources": [
@@ -13043,6 +13912,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -13139,6 +14011,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -13221,6 +14096,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -13,6 +13,17 @@
     "sv": "Alex Rubens",
     "zh": "艾力克斯·魯本斯"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "亞歷克·斯魯本斯"
+    },
+    {
+      "lang": "zh",
+      "name": "亞厤克斯·魯本斯"
+    }
+  ],
+  "gender": "male",
   "biography": {
     "en": "Alex Rubens (born March 25, 1978) is an American writer. He is best known for his work on Key & Peele, Community, and Rick and Morty."
   },
@@ -46,6 +57,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -77,6 +91,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
