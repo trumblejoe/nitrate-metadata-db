@@ -16,6 +16,17 @@
     "ru": "Дэйв Брейн",
     "sv": "Dave Brain"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "David M. Brain"
+    },
+    {
+      "lang": "en",
+      "name": "David Brain"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1941-11-12",
   "birth_place": "Alameda",
   "external_ids": {
@@ -44,6 +55,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -86,6 +100,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

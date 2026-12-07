@@ -10,6 +10,13 @@
     "nl": "Robin Stevens",
     "tr": "Robin Stevens"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Robin Gordon Stevens"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1960-01-30",
   "birth_place": "London",
   "biography": {
@@ -47,6 +54,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -69,6 +79,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

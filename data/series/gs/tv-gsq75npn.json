@@ -51,6 +51,7 @@
     "uk": "Гарфілд та його друзі — мультсеріал про пригоди Гарфілда та його друзів. Виходив із 17 вересня 1988 до 10 грудня 1994.",
     "zh": "《加菲猫和他的朋友们》是一个在1988播出的美国卡通电视连续剧。根据吉姆·戴維斯漫画改编，约翰·沃克，史蒂夫·克拉克等人导演，围绕着加菲猫，欧弟，奥森等主角的生活趣事的电视剧。动画有两个部分，一个是加菲猫的部分，另一个则是奥森的农场部分。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1988-09-17",
   "last_aired": "1994-12-10",
@@ -59,6 +60,12 @@
   ],
   "networks": [
     "CBS"
+  ],
+  "studios": [
+    "Film Roman",
+    "United Media",
+    "Paws, Inc.",
+    "Lee Mendelson Film Productions"
   ],
   "genres": [
     "children",
@@ -2440,12 +2447,50 @@
           "source": "wikipedia:en"
         }
       }
+    },
+    {
+      "id": "ep-ezkvphbs",
+      "title": {
+        "en": "Cartoon All-Stars to the Rescue"
+      },
+      "overview": {
+        "en": "Michael is a teenage boy who secretly uses marijuana, straining his relationship with his parents and younger sister Corey. Many cartoon characters come to life from objects in Corey's room and find Michael's stash, teaming up to give him an intervention and discourage him from using drugs. Garfield is among the characters, with Lorenzo Music reprising his role from Garfield and Friends."
+      },
+      "aired": "1990-04-21",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Garfield and Friends episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-ezkvphbs"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -2581,7 +2626,12 @@
             "ep-vtymte86"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-ezkvphbs": {
+          "airs_after_season": 2
+        }
+      }
     }
   },
   "sources": [
@@ -2805,6 +2855,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2863,6 +2916,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

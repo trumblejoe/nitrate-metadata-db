@@ -16,6 +16,29 @@
     "ru": "Том Рэй",
     "sv": "Tom Ray"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Thomas Archer Ray"
+    },
+    {
+      "lang": "ru",
+      "name": "Рэй, Том"
+    },
+    {
+      "lang": "ru",
+      "name": "Томас «Том» Арчер Рэй"
+    },
+    {
+      "lang": "ru",
+      "name": "Томас Арчер Рэй"
+    },
+    {
+      "lang": "ru",
+      "name": "Том Арчер Рэй"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1919-08-02",
   "death_date": "2010-04-06",
   "birth_place": "Williams",
@@ -61,6 +84,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -101,6 +127,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -12,6 +12,13 @@
     "nl": "Susan Belbin",
     "sv": "Susan Belbin"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Susan Jane Belbin"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1948-10-20",
   "biography": {
     "en": "Susan Jane Belbin (born 20 October 1948) is a Scottish retired television director and producer whose work includes Bread, Are You Being Served?, Hi-de-Hi!, One Foot in the Grave, 'Allo 'Allo!, It Ain't Half Hot Mum, Only Fools and Horses, Life Without George, and Jonathan Creek."
@@ -49,6 +56,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -77,6 +87,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

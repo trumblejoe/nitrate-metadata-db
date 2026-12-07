@@ -47,6 +47,7 @@
     "tr": "Spin City ABD'de yayınlanmış (6 sezon tahmini) bir sitcom dizisidir. Politik komedi türündeki dizide Michael J. Fox 4 sezon başrol oynadı, kendisinin hastalığından dolayı rolü Charlie Sheen aldı.",
     "zh": "《政界小人物》（英語：Spin City），是美国广播公司電視台播放的情景喜劇，以美國纽约市為背景。1996年在美國首播，共六季。曾經在1997年於無線電視明珠台播放。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1996-09-17",
   "last_aired": "2002-04-30",
@@ -56,10 +57,14 @@
   "networks": [
     "American Broadcasting Company"
   ],
+  "studios": [
+    "DreamWorks"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://www.fxnetworks.com/shows/spincity/",
   "external_ids": {
     "imdb": "tt0115369",
     "tmdb": "2359",
@@ -6744,6 +6749,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -6822,6 +6830,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -6886,6 +6897,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

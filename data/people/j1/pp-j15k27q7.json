@@ -8,6 +8,13 @@
     "nl": "Jed Spingarn",
     "tr": "Jed Spingarn"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jed Andrew Spingarn"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1974-09-24",
   "birth_place": "New York City",
   "external_ids": {
@@ -38,6 +45,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -54,6 +64,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

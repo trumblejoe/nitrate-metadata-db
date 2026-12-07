@@ -82,6 +82,7 @@
     "tr": "Dinozor Treni (Özgün adı: Dinosaur Train), Craig Bartlett ve Todd Shaffer tarafından yaratılan ve ikisinin yönetmenliğini yaptığı, 2009'da yayına başlamış olan ve ABD-Kanada-Singapur ortak yapımı televizyon animasyon serisidir. Animasyon dizi, daha sonradan Türkiye'ye satılmış ve TRT Çocuk'ta yayınlanmıştır. Dizinin baş karakteri Tyrannosaurus rex olan Buddy adlı karakter, Pteranodon türü ailesinden olmasına rağmen, onlardan farklı olarak bir T-Rex'dir. Ayrıca Buddy ve onun arkadaşlarını maceradan maceraya sürükleyen bir Dinozor Treni de vardır.",
     "uk": "«Потяг динозавра» (англ. «Dinosaur Train») — канадсько-американсько-сінгапурський анімаційний телесеріал, створений The Jim Henson Company."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2009-09-07",
   "last_aired": "2020-06-15",
@@ -94,6 +95,9 @@
     "PBS Kids",
     "PBS"
   ],
+  "studios": [
+    "The Jim Henson Company"
+  ],
   "genres": [
     "children",
     "fantasy",
@@ -101,6 +105,7 @@
     "musical"
   ],
   "runtime_minutes": 28,
+  "homepage": "http://pbskids.org/dinosaurtrain",
   "external_ids": {
     "imdb": "tt1460205",
     "tmdb": "30778",
@@ -3322,12 +3327,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-5e715kgv",
+      "title": {
+        "en": "Dinosaur Train: Adventure Island"
+      },
+      "overview": {
+        "en": "The Pteranodon family takes the Dinosaur Train to Adventure Island, a new theme park on a volcanic island."
+      },
+      "aired": "2021-04-12",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Dinosaur Train episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-5e715kgv"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -3453,7 +3496,12 @@
             "ep-r95jngq9"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-5e715kgv": {
+          "airs_after_season": 5
+        }
+      }
     }
   },
   "sources": [
@@ -3480,6 +3528,11 @@
     {
       "source": "wikipedia:en",
       "id": "Dinosaur Train",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Dinosaur Train episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -3594,6 +3647,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -3601,7 +3657,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -3670,6 +3726,9 @@
       "source": "wikidata"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -3751,6 +3810,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

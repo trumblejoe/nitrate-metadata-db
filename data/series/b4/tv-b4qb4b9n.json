@@ -73,6 +73,7 @@
     "uk": "Небезпечний Генрі (англ. Henry Danger) — американський комедійний телесеріал, розроблений Деном Шнайдером. Прем'єра серіалу у США відбулася 28 липня 2014 року на телеканалі Nickelodeon. В Україні прем'єра відбулася 01 червня 2023 року на Nickelodeon Ukraine. Українською мовою серіал озвучено у 2023 році.",
     "vi": "Henry Danger là chương trình về của Mỹ chiếu trên Nickelodeon. Chương trình được tạo bởi Dan Schneider và Dana Olsen. Với sự tham gia của các diễn viên Jace Norman vai Henry, Cooper Barnes vai Captain Man, Riele Downs vai Charlotte, Sean Ryan Fox vai Jasper, và Ella Anderson vai Piper. Tại Việt Nam, bộ phim được phát sóng dưới tên Siêu anh hùng Henry."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2014-07-26",
   "last_aired": "2020-03-21",
@@ -82,11 +83,16 @@
   "networks": [
     "Nickelodeon"
   ],
+  "studios": [
+    "Schneider's Bakery",
+    "Nickelodeon Productions"
+  ],
   "genres": [
     "comedy",
     "science_fiction",
     "action"
   ],
+  "homepage": "http://www.nick.com/henry-danger/",
   "external_ids": {
     "imdb": "tt3596174",
     "tmdb": "61852",
@@ -5617,6 +5623,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -5689,6 +5698,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -5756,6 +5768,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

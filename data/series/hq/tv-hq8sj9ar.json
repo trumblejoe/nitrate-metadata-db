@@ -97,6 +97,7 @@
     "uk": "Грізна сімейка (англ. The Thundermans) — американський комедійний телесеріал, розроблений Джедом Спінгарном. Прем'єра серіалу у США відбулася 28 березня 2020 року на телеканалі Nickelodeon. В Україні прем'єра відбулася 01 червня 2023 року на Nickelodeon Ukraine. Українською мовою серіал озвучено у 2023 році.",
     "vi": "The Thundermans là chương trình của Mỹ được chiếu trên Nickelodeon vào ngày 14 tháng 10 năm 2013. Chương trình được tạo bởi Jed Spingarn. Nickelodeon tuyên bố sản xuất 20 tập cho chương trình. Với các diễn viên Kira Kosarin, Jack Griffo, Addison Riecke, Diego Velazquez, Chris Tallman, and Rosa Blasi. Lượt xem thử đạt 2.4 triệu lượt xem. Bộ phim được phát sóng tại Việt Nam dưới tên Siêu nhân sấm sét."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2013-10-14",
   "last_aired": "2018-05-25",
@@ -106,10 +107,14 @@
   "networks": [
     "Nickelodeon"
   ],
+  "studios": [
+    "Nickelodeon"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 23,
+  "homepage": "http://www.nick.com/shows/thundermans/",
   "external_ids": {
     "imdb": "tt2712516",
     "tmdb": "58981",
@@ -4697,6 +4702,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -4781,6 +4789,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -4851,6 +4862,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -93,6 +93,7 @@
     "vi": "Hai người bạn chuối mặc Pyjamas (tên tiếng Anh:Bananas in pyjamas) là một bộ phim hoạt hình của hãng abc sản xuất tại Úc vào năm 1992 kể về cuộc đời của hai người bạn chuối sống ở đại lộ Cuddle cùng với ba bạn Gấu và anh Chuột đội mũ. Đây là một bộ phim dành cho trẻ em.",
     "zh": "《睡衣香蕉人》（Bananas in Pyjamas），是一部澳大利亞的兒童電視節目，於1992年7月20日在澳大利亞廣播公司（ABC）首播。該節目將播放權出售到不同的國家並將其配音成不同的語言。在美國，標題中「睡衣」的英文被修改為美式的拼法「Pajamas」。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1992-07-20",
   "last_aired": "2001-12-14",
@@ -103,10 +104,16 @@
     "Australian Broadcasting Corporation",
     "NBC"
   ],
+  "studios": [
+    "Australian Broadcasting Corporation",
+    "Egmont Imagination",
+    "Magnolia Pictures"
+  ],
   "genres": [
     "children"
   ],
   "runtime_minutes": 5,
+  "homepage": "https://web.archive.org/web/19990224190427/http://www.abc.net.au:80/children/bananas/default.htm",
   "external_ids": {
     "imdb": "tt0286342",
     "tmdb": "3103",
@@ -3906,6 +3913,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -3984,6 +3994,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -4048,6 +4061,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
