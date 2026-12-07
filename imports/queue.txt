@@ -1,5 +1,5 @@
 # What the Import workflow imports next: changing this file on main starts it.
 # The first line that isn't a comment is used: an import list, and how many of its lines to import
 # (0 for all). A run skips entries already imported, so a list can be imported in steps.
-# Again, for two batches with people missing or listed twice on Wikidata.
-imports/scripted-other.txt 0
+# Filling in the schema 6 fields (websites, studios, trailers, film series, other names, gender).
+imports/scripted-focus.txt 1-300 update
