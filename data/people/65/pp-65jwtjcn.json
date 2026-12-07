@@ -23,6 +23,13 @@
     "sv": "William Windom",
     "tr": "William Windom"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Уиндом, Уильям"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1923-09-28",
   "death_date": "2012-08-16",
   "birth_place": "Manhattan",
@@ -38,7 +45,7 @@
     {
       "source": "wikidata",
       "id": "Q561666",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -66,6 +73,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +139,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

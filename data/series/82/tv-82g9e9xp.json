@@ -6563,12 +6563,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-y7zb1dsn",
+      "title": {
+        "en": "DuckTales the Movie: Treasure of the Lost Lamp"
+      },
+      "overview": {
+        "en": "Scrooge McDuck and his nephews Huey, Dewey and Louie travel to Egypt in search of a magic lamp, which is coincidentally the evil sorcerer Merlock and his sidekick Dijon's object of desire."
+      },
+      "aired": "1990-08-03",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of DuckTales (1987 TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-y7zb1dsn"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -6689,7 +6727,12 @@
             "ep-5480p3d2"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-y7zb1dsn": {
+          "airs_after_season": 3
+        }
+      }
     }
   },
   "sources": [
@@ -6726,7 +6769,12 @@
     {
       "source": "wikipedia:en",
       "id": "DuckTales (1987 TV series)",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of DuckTales (1987 TV series) episodes",
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -6865,7 +6913,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"

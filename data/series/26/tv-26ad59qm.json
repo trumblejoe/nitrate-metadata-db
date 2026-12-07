@@ -12446,12 +12446,83 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-bvgvdcvx",
+      "title": {
+        "en": "Panic at Malibu Pier"
+      },
+      "overview": {
+        "en": "Mitch Buchannon (David Hasselhoff), just promoted to lieutenant, is having regrets about what he is giving up. He has an argument with his former wife Gayle (Wendie Malick), who has filed suit to have full custody of their son Hobie (Brandon Call). Eddie Kramer (Billy Warlock) and Shauni McClain (Erika Eleniak) are two of the rookie class of '89 to qualify. An Australian immigrant, Trevor Cole (Peter Phelps), is a lifeguard at a beach club which uses part of the beach overseen by Baywatch but he alienates Mitch with his arrogant, competitive attitude, which extends to putting lives at risk during a rescue. Shauni resents being assigned to a lifeguard boat, but when ordered to perform CPR on Cindy (Danielle Delaunay), a young girl who has been rescued, she freezes and lifeguard Jill Riley (Shawn Weatherly) tries to console her. A young woman, Laurie Harris (Mädchen Amick), attempts suicide by jumping off a pier and is rescued by Craig Pomeroy (Parker Stevenson) who takes her back to his tower to keep an eye on her. She develops an extreme infatuation with him and when Craig is about to close his tower, Laurie disrobes and tries to seduce him. Craig rebuffs her but they are seen by fellow lifeguard Owen (John Sherrod) arriving to give Craig a lift. Later at Mitch's party, Laurie manages to convince Craig's wife Gina (Gina Hecht) that she and Craig had sex together. Next day, Craig and Gina find a distraught Laurie with bruises on her neck which she says were inflicted by her father, so they let her spend the night in their house. Next morning, Craig visits Laurie's mother (Veronica Cartwright) who tells him that Laurie's father has been dead for ten years and Laurie was recently released from a mental hospital because she was harming herself. Fearing that Gina might be in danger from Laurie, Craig finds them under the pier with Laurie attacking Gina with a knife. Craig wrestles the knife away from her and subdues her. Mitch is ordered to tell his long-time lifeguard friend Al Gibson (Richard Jaeckel) that he is being taken off the beach because he is past his prime. Later, Al takes Hobie on a fishing trip and an accidental propane explosion in the ship's kitchen destroys the boat. Al tries to calm the other survivors as they cling to debris in the water. Among the rescuers is Shauni, who must overcome her fears, and Mitch who, along with Al, try to rescue three people including Hobie trapped underneath the capsized boat on the ocean floor. After Mitch dives to the boat to investigate, he returns to a rescue boat for scuba gear, while Al free-dives and reaches those trapped. Mitch and Al rescue the survivors, but, in the process, Al's legs become tangled in a fishing net, preventing him from surfacing. Mitch dives and releases him, but, despite Mitch performing CPR on him, Al dies. Baywatch arranges a funeral at sea for Al, at which Mitch eulogizes his fallen friend. Notes: Richard Jaeckel who plays Al Gibson in this episode, also played Lieutenant, later Captain, Ben Edwards from 1991 to 1994. Gina Hecht]plays Gina Pomeroy in the pilot but Holly Gagnier takes over the role in subsequent episodes. Nancy Valen who plays Hallie in the pilot, later became a regular cast member in 1996 as Captain Samantha Thomas. Brian Austin Green, who would later go on to star on Beverly Hills, 90210 has a small role as Brian, a boy on the beach in this episode. John Sherrod has a small role as life guard Owen in this episode. Kellie Martin plays Chelsea Carroll, a girl in whom Hobie is interested. Montage Music: \"Look Out Any Window\" and \"The Show Goes On\" performed by Bruce Hornsby & The Range, \"Slave to Love\" performed by Bryan Ferry, \"Dirty Dancing\" performed by Diana DeWitt."
+      },
+      "aired": "1989-04-23",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Baywatch episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-btn77y0q",
+      "title": {
+        "en": "Baywatch: Hawaiian Wedding"
+      },
+      "overview": {
+        "en": "Mitch Buchannon, who supposedly died in \"The Killing Machine\", is recovering from amnesia in Los Angeles. He returns to Hawaii to marry Allison, a woman who looks like the late Stephanie Holden, but who's actually part of a revenge plot by Mitch's old nemesis Mason Sato (from \"War of Nerves\")."
+      },
+      "aired": "2003-02-28",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Baywatch episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-bvgvdcvx",
+            "ep-btn77y0q"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -12748,7 +12819,16 @@
             "ep-49p96gxp"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-btn77y0q": {
+          "airs_after_season": 11
+        },
+        "ep-bvgvdcvx": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        }
+      }
     }
   },
   "sources": [
@@ -12785,7 +12865,12 @@
     {
       "source": "wikipedia:en",
       "id": "Baywatch",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Baywatch episodes",
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -12929,7 +13014,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
