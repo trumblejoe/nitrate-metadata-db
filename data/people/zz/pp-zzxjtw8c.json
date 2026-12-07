@@ -12,6 +12,25 @@
     "ru": "Форрест Смит",
     "sv": "Forrest Smith"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Forrest Wilder"
+    },
+    {
+      "lang": "en",
+      "name": "Forrest Smith Wilder"
+    },
+    {
+      "lang": "ru",
+      "name": "Форрест Уайлдер"
+    },
+    {
+      "lang": "ru",
+      "name": "Форрест Смит Уайлдер"
+    }
+  ],
+  "gender": "male",
   "birth_place": "United States",
   "external_ids": {
     "imdb": "nm10413027",
@@ -22,7 +41,7 @@
     {
       "source": "wikidata",
       "id": "Q120758855",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -36,6 +55,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -66,6 +88,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

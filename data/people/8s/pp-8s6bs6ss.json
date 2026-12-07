@@ -23,6 +23,17 @@
     "zh": "利亚姆·休斯",
     "zh-Hant": "連恩・休斯"
   },
+  "other_names": [
+    {
+      "lang": "fr",
+      "name": "Hughes, Liam"
+    },
+    {
+      "lang": "ru",
+      "name": "Хьюз, Лиэм"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm8166202",
     "tmdb": "1920102",
@@ -32,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q69087443",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -43,6 +54,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -106,6 +120,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -85,6 +85,7 @@
     "uk": "«Моторошні пригоди Сабрі́ни» (англ. Chilling Adventures of Sabrina) — американський телесеріал у жанрі фантастики жахів, оснований на однойменному коміксі видавництва «Archie Horror», створений Роберто Аґірре-Сакаса для платформи Netflix. Продюсуванням телесеріалу займається компанія Warner Bros. Television разом з Агірре-Сакаса, Грегом Берланті, Сарою Шехтер, Джоном Голдвотером і Лі Толандом Крігером як виконавчими продюсерами.",
     "zh": "《莎賓娜的顫慄冒險》（英語：Chilling Adventures of Sabrina）是Netflix原創美国超自然恐怖網絡影集，改編自Archie的同名漫畫系列，由華納兄弟電視公司、貝蘭提工作室和阿奇漫畫聯合製作，執行製作人包括羅伯托·安古列-薩卡薩、葛瑞格·貝蘭提、莎拉·謝克特、李·托蘭德·克萊格和強·戈德沃特（Jon Goldwater）。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2018-10-26",
   "last_aired": "2020-12-31",
@@ -93,6 +94,11 @@
   ],
   "networks": [
     "Netflix"
+  ],
+  "studios": [
+    "Berlanti Productions",
+    "Archie Comics",
+    "Warner Bros. Television Studios"
   ],
   "genres": [
     "drama",
@@ -2196,7 +2202,7 @@
     {
       "source": "wikidata",
       "id": "Q50809037",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -2421,6 +2427,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2494,6 +2503,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -7,6 +7,7 @@
     "nl": "Madison Smith",
     "ru": "Мэдисон Смит"
   },
+  "gender": "male",
   "birth_date": "1990",
   "external_ids": {
     "imdb": "nm5073287",
@@ -17,7 +18,7 @@
     {
       "source": "wikidata",
       "id": "Q50094058",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -31,6 +32,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

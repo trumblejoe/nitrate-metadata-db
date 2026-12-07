@@ -9,6 +9,13 @@
     "nl": "Robert L. McCullough",
     "ru": "Роберт МакКаллоф"
   },
+  "other_names": [
+    {
+      "lang": "fr",
+      "name": "Bob McCullough"
+    }
+  ],
+  "gender": "male",
   "birth_place": "Torrance",
   "external_ids": {
     "imdb": "nm0567228",
@@ -19,7 +26,7 @@
     {
       "source": "wikidata",
       "id": "Q56086656",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -33,6 +40,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -54,6 +64,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

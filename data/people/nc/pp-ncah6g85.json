@@ -20,6 +20,13 @@
     "ru": "Майкл Беллисарио",
     "sv": "Michael Bellisario"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Michael Angelo Bellisario"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1980-04-07",
   "birth_place": "Los Angeles",
   "external_ids": {
@@ -31,7 +38,7 @@
     {
       "source": "wikidata",
       "id": "Q932051",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -48,6 +55,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -102,6 +112,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

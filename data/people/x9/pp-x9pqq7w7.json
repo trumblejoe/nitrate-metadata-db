@@ -5,6 +5,7 @@
     "ru": "Кэри Джонс",
     "sv": "Carey Jones"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0427681",
     "tmdb": "1015924",
@@ -14,7 +15,7 @@
     {
       "source": "wikidata",
       "id": "Q110832251",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -25,6 +26,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

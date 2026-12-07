@@ -68,6 +68,7 @@
     "uk": "«Єллоусто́ун» (англ. Yellowstone) — американський драматичний телесеріал, створений Тейлором Шеріданом та Джоном Лінсоном. Головні ролі виконали Кевін Костнер, Келлі Райллі, Люк Граймс, Денні Г'юстон, Коул Гаузер, Дейв Еннейбл, Веслі Бентлі та Ґіл Бірмінґем. Прем'єра телесеріалу відбулася 20 червня 2018 року на каналі «Paramount Network». 24 липня 2018 року «Paramount Network» оголосив про продовження телесеріалу на другий сезон, у ньому заплановано 10 епізодів, які знімуть у штатах Юта та Монтана.",
     "zh": "《黄石》（英語：Yellowstone）是一部由泰勒·謝里丹和約翰·林森開創的美國西部劇情電視劇集，於2018年6月20日在派拉蒙电视网首播。本劇由凯文·科斯特纳、盧克·格里姆斯、韋斯·本特利、凱莉·雷利、科爾·豪瑟和吉爾·伯明翰共同主演。劇情故事主要講述一個大型牧牛場、一個印第安保留地與土地開發商之間的共同邊界所引發的衝突。第五季於2022年11月13日首播。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2018-06-20",
   "last_aired": "2024-12-15",
@@ -77,9 +78,13 @@
   "networks": [
     "Paramount Network"
   ],
+  "studios": [
+    "MTV Entertainment Studios"
+  ],
   "genres": [
     "drama"
   ],
+  "homepage": "http://www.paramountnetwork.com/shows/yellowstone",
   "external_ids": {
     "imdb": "tt4236770",
     "tmdb": "73586",
@@ -3399,7 +3404,7 @@
     {
       "source": "wikidata",
       "id": "Q47452423",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -3533,6 +3538,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -3608,6 +3616,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -3669,6 +3680,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

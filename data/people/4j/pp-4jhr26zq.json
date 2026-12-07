@@ -28,6 +28,13 @@
     "zh": "道格拉斯·布斯",
     "zh-Hans": "道格拉斯·布斯"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Douglas John Booth"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1992-07-09",
   "birth_place": "London",
   "biography": {
@@ -42,7 +49,7 @@
     {
       "source": "wikidata",
       "id": "Q554412",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -67,6 +74,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -145,6 +155,9 @@
       "source": "wikidata"
     },
     "name.zh-Hans": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -73,6 +73,7 @@
     "uk": "«Книга Боби Фетта» (англ. The Book of Boba Fett) — американський фантастичний телесеріал, створений для потокового сервісу Disney+. Це частина франшизи «Зоряні війни» та спіноф серіалу «Мандалорець», в якому розповідається про пригоди Боби Фетта. Дія серіалу розгортається паралельно з іншим спінофом «Мандалорця» — «Асокою».",
     "zh": "《波巴·費特之書》（英語：The Book of Boba Fett）是一部美國科幻網路電視劇，取材自喬治·盧卡斯的《星際大戰》，與《星際大戰》系列電影和電視劇處於同一架空世界和共同世界，並與《亞蘇卡》同為《曼達洛人》的衍生影集。強·法夫洛、戴夫·費羅尼、勞勃·羅里葛茲和凱薩琳·甘迺迪擔當執行製作人。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2021-12-29",
   "last_aired": "2022-02-09",
@@ -82,11 +83,15 @@
   "networks": [
     "Disney+"
   ],
+  "studios": [
+    "Lucasfilm"
+  ],
   "genres": [
     "science_fiction",
     "adventure",
     "drama"
   ],
+  "homepage": "https://disneyplusoriginals.disney.com/show/the-book-of-boba-fett",
   "external_ids": {
     "imdb": "tt13668894",
     "tmdb": "115036",
@@ -909,7 +914,7 @@
     {
       "source": "wikidata",
       "id": "Q104396610",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -1058,6 +1063,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1142,6 +1150,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1209,6 +1220,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

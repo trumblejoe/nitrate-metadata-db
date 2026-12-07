@@ -173,6 +173,7 @@
     "uk": "«Пригоди ведмедиків Ґаммі» (англ. Disney’s Adventures of the Gummi Bears) – американський анімаційний серіал, перший мультсеріал студії Walt Disney Television Animation, знятий у 1985-1991 роках.",
     "zh": "《妙妙熊歷險記》（英語：Disney's Adventures of the Gummi Bears）是美國1985年製作的卡通影集，於1985年9月14日 (1985-09-14)至1991年2月22日 (1991-02-22)播映，全94集。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1985-09-14",
   "last_aired": "1991-02-22",
@@ -182,12 +183,16 @@
   "networks": [
     "NBC"
   ],
+  "studios": [
+    "Disney Television Animation"
+  ],
   "genres": [
     "fantasy",
     "comedy",
     "adventure"
   ],
   "runtime_minutes": 22,
+  "homepage": "https://shows.disney.com/adventures-of-the-gummi-bears",
   "external_ids": {
     "imdb": "tt0088528",
     "tmdb": "1931",
@@ -205,7 +210,7 @@
     {
       "source": "wikidata",
       "id": "Q734576",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -339,6 +344,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -414,6 +422,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -478,6 +489,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
