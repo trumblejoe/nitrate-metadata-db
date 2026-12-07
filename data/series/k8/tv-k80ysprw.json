@@ -54,12 +54,19 @@
     "uk": "«Російська лялька», або «Матрьошка» (англ. Russian Doll) — американський серіал-драмедія 2019 року від Netflix.",
     "zh": "《俄羅斯娃娃：派對迴旋》（英語：Russian Doll）是一部美國魔幻現實黑色喜劇劇集，由娜塔莎·雷昂、艾米·波勒和萊絲麗·海德蘭三人組創作監製。"
   },
+  "type": "scripted",
   "first_aired": "2019-02-01",
   "countries": [
     "US"
   ],
   "networks": [
     "Netflix"
+  ],
+  "studios": [
+    "Universal Television",
+    "Paper Kite Productions",
+    "Jax Media",
+    "3 Arts Entertainment"
   ],
   "genres": [
     "comedy"
@@ -1019,6 +1026,9 @@
     "overview.zh": {
       "source": "wikipedia:zh"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.de": {
       "source": "wikidata"
     },
@@ -1071,6 +1081,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

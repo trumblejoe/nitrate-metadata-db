@@ -10,6 +10,13 @@
     "pt-BR": "Derek Dressler",
     "ru": "Дерек Дресслер"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Дресслер, Дерек"
+    }
+  ],
+  "gender": "male",
   "birth_place": "Traverse City",
   "external_ids": {
     "imdb": "nm6040275",
@@ -36,6 +43,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -58,6 +68,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

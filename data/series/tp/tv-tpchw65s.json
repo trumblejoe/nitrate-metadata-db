@@ -46,6 +46,7 @@
     "sv": "Smulbröderna (Breadwinners) är en animerad actionäventyrs-TV-serie som hade premiär i USA den 17 februari 2014 på Nickelodeon. Serien handlar om de två antropomorfa ankorna SwaySway och Buhdeuce som levererar bröd till invånarna på planeten Pondgea.",
     "uk": "Хлібокачки (англ. Breadwinners) — американський мультсеріал виробництва Nickelodeon Animation Studio, що виходив з 17 лютого 2014 до 22 серпня 2016."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2014-02-17",
   "last_aired": "2016-09-12",
@@ -56,10 +57,15 @@
     "Nickelodeon",
     "Nicktoons"
   ],
+  "studios": [
+    "Nickelodeon",
+    "Nickelodeon Animation Studio"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://www.nick.com/breadwinners-show/",
   "external_ids": {
     "imdb": "tt3481544",
     "tmdb": "27318",
@@ -213,6 +219,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -277,6 +286,9 @@
       "source": "wikidata"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -349,6 +361,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

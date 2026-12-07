@@ -59,12 +59,16 @@
     "vi": "Grizzy & the Lemmings (tiếng Pháp: Grizzy et les Lemmings) là một bộ phim truyền hình hoạt hình máy tính của Pháp do Studio Hari sản xuất với sự tham gia của France Télévisions, Cartoon Network và Boomerang. Đó là một bộ phim hài kịch câm tập trung vào một con gấu xám Bắc Mỹ, tên là Grizzy, phải đối phó với nhóm những con vượn cáo cùng tên, những kẻ mà nó phát cáu. Bộ phim không có đối thoại thực sự, vì các nhân vật sẽ nói những thứ vô nghĩa. Các thiết kế ba chiều là của Bertrand Gatignol cho các nhân vật và Édouard Cellura cho các bộ phim.",
     "zh": "《大砲與小惡魔》（法語：Grizzy et les Lemmings，英語：Grizzy and the Lemmings）是一部法國由法國電視台、卡通頻道、迴旋鏢頻道參與製作的喜劇卡通動畫片。"
   },
+  "type": "scripted",
   "first_aired": "2016-10-10",
   "countries": [
     "FR"
   ],
   "networks": [
     "Boomerang"
+  ],
+  "studios": [
+    "Hari Studios"
   ],
   "genres": [
     "comedy"
@@ -306,6 +310,9 @@
     "runtime_minutes": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -367,6 +374,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -77,6 +77,7 @@
     "vi": "Bernard hay còn gọi Backkom (Hangul: 빼꼼) ở Hàn Quốc là một bộ phim hoạt hình máy tính CGI hợp tác giữa Tây Ban Nha-Hàn-Pháp 3-Phút. Được sản xuất bởi công ty RG Animation Studios cùng với EBS, BRB Internacional và M6.",
     "zh": "《倒霉熊》（韓語：빼꼼，英語：Bernard或作Backkom）或譯作《貝肯熊》、《呆呆熊》，是韩国教育放送公社联手RG动画工作室制作的三维动画短篇喜剧，目前已经播出了8季和一个剧场版。"
   },
+  "type": "scripted",
   "countries": [
     "ES",
     "KR",
@@ -87,10 +88,14 @@
     "M6",
     "BBC"
   ],
+  "studios": [
+    "BRB Internacional"
+  ],
   "genres": [
     "comedy",
     "children"
   ],
+  "homepage": "http://www.bernardbear.com/",
   "external_ids": {
     "imdb": "tt0891369",
     "tmdb": "7011",
@@ -1294,12 +1299,46 @@
           "source": "wikipedia:en"
         }
       }
+    },
+    {
+      "id": "ep-p79h5b6q",
+      "title": {
+        "en": "Mug Travel"
+      },
+      "overview": {
+        "en": "Bebe, a little girl who is alone on Christmas Eve, is given a magical pendant from Santa Claus and embarks on a fantastical adventure. Travelling in a mug with the power of teleportation, she explores various exotic locations from the desert to the North Pole, accompanied by a Bernard and Lloyd."
+      },
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Bernard episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-p79h5b6q"
+          ]
+        },
         {
           "number": 2,
           "episodes": [
@@ -1513,6 +1552,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -1578,6 +1620,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "studios": {
+      "source": "wikidata"
     },
     "title.ar": {
       "source": "wikidata"
@@ -1646,6 +1691,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

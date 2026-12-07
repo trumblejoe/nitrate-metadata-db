@@ -63,6 +63,7 @@
     "uk": "Собака крапка ком (англ. Dog With a Blog) — американський комедійний серіал, прем'єра якого сталася 12 жовтня 2012 року на каналі Disney. В Україні транслювався на каналі ПлюсПлюс. Слоган серіалу «Кожній собаці є, що сказати» («Every dog has his say»).",
     "zh": "《狗狗部落客》（英語：Dog with a Blog）是一部美國喜劇型電視連續劇，於2012年10月12日到2015年9月25日在迪士尼頻道播出。該系列主演有吉娜維芙·漢內柳斯、布萊克·邁克、法蘭西絲·卡帕爾、雷甘·伯恩斯與貝絲·萊特福特,還有負責配音的史蒂芬·富勒。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2012-10-12",
   "last_aired": "2015-09-25",
@@ -72,11 +73,15 @@
   "networks": [
     "Disney Channel"
   ],
+  "studios": [
+    "It's a Laugh Productions"
+  ],
   "genres": [
     "comedy",
     "children"
   ],
   "runtime_minutes": 21,
+  "homepage": "http://disneychannel.disney.com/dog-with-a-blog",
   "external_ids": {
     "imdb": "tt2222135",
     "tmdb": "43775",
@@ -3635,6 +3640,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -3719,6 +3727,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -3795,6 +3806,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

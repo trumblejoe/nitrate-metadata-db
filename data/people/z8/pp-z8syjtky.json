@@ -10,6 +10,13 @@
     "sv": "Steve Borst",
     "tr": "Steve Borst"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Борст, Стив"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1977-09-07",
   "birth_place": "New York City",
   "biography": {
@@ -51,6 +58,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -73,6 +83,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
