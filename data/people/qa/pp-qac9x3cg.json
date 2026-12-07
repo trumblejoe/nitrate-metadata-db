@@ -21,6 +21,13 @@
     "sv": "Tony Holland",
     "uk": "Тоні Голланд"
   },
+  "other_names": [
+    {
+      "lang": "ko",
+      "name": "앤서니 존 홀랜드"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1940-01-18",
   "death_date": "2007-11-28",
   "birth_place": "Shoeburyness",
@@ -36,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q573428",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +71,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -121,6 +131,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

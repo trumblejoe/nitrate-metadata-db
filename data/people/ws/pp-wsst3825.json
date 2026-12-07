@@ -23,6 +23,13 @@
     "sv": "William Christopher",
     "tr": "William Christopher"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "William Wallace Christopher"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1932-10-20",
   "death_date": "2016-12-31",
   "birth_place": "Evanston",
@@ -38,7 +45,7 @@
     {
       "source": "wikidata",
       "id": "Q429391",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -66,6 +73,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +139,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

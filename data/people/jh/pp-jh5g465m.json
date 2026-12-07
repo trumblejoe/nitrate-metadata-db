@@ -25,6 +25,17 @@
     "uk": "Діц Фріц",
     "vi": "Fritz Diez"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Диц Фриц"
+    },
+    {
+      "lang": "ru",
+      "name": "Диц, Фриц"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1901-02-27",
   "death_date": "1979-10-19",
   "birth_place": "Meiningen",
@@ -40,7 +51,7 @@
     {
       "source": "wikidata",
       "id": "Q78031",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -68,6 +79,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -137,6 +151,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

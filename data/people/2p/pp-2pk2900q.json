@@ -9,6 +9,17 @@
     "ja": "ヘンリー・アシュトン",
     "sv": "Henry Ashton"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Henry Donald G Ashton"
+    },
+    {
+      "lang": "ja",
+      "name": "ヘンリー・ドナルド・G・アシュトン"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1991-02-10",
   "birth_place": "Oxford",
   "biography": {
@@ -23,7 +34,7 @@
     {
       "source": "wikidata",
       "id": "Q127324654",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -50,6 +61,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -69,6 +83,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

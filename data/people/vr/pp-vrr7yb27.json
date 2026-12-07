@@ -9,6 +9,13 @@
     "ru": "Доминик Маклафлин",
     "uk": "Домінік Маклафлін"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Маклафлин, Доминик"
+    }
+  ],
+  "gender": "male",
   "birth_date": "2012",
   "birth_place": "Scotland",
   "external_ids": {
@@ -20,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q134593275",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -37,6 +44,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -58,6 +68,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

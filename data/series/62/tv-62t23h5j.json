@@ -92,6 +92,7 @@
     "vi": "Mười bảy khoảnh khắc mùa xuân (tiếng Nga: Семнадцать мгновений весны) là một bộ phim truyền hình dài tập của Liên Xô, trình chiếu lần đầu năm 1973.",
     "zh": "《春天的十七个瞬间》（俄語：Семнадцать мгновений весны）是一部苏联电视连续剧（电视电影），由高尔基电影制片厂摄制，塔·丽奥兹诺娃执导，根据小说家尤·谢苗诺夫的同名系列小说拍摄而成。这部电视电影共12集，每集70分钟，共840分钟长。男主角施济利茨由维亚切斯拉夫·吉洪诺夫扮演。其他主要扮演者有列昂尼德·布罗涅沃伊、奥列格·塔巴科夫、Yuri Vizbor、Evgeni Evstigneev、Rostislav Plyatt、瓦西里·兰诺沃依與Mikhail Zharkovsky。"
   },
+  "type": "miniseries",
   "status": "ended",
   "first_aired": "1973-07-08",
   "last_aired": "1973-08-24",
@@ -102,6 +103,9 @@
     "Soviet Central Television",
     "Programme One"
   ],
+  "studios": [
+    "Gorky Film Studio"
+  ],
   "genres": [
     "mystery",
     "war",
@@ -109,6 +113,7 @@
     "crime"
   ],
   "runtime_minutes": 840,
+  "homepage": "https://mgnoveniya.ru",
   "external_ids": {
     "imdb": "tt0069628",
     "tmdb": "42779",
@@ -228,7 +233,7 @@
     {
       "source": "wikidata",
       "id": "Q472018",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:cs",
@@ -357,6 +362,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -429,6 +437,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -493,6 +504,9 @@
       "source": "wikidata"
     },
     "title.zh-Hans": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

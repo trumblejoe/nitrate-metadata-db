@@ -11,6 +11,17 @@
     "nl": "Burt Metcalfe",
     "ru": "Берт Меткалф"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Burton Denis Metcalfe"
+    },
+    {
+      "lang": "de",
+      "name": "Burt Metcalf"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1935-03-19",
   "death_date": "2022-07-27",
   "birth_place": "Saskatoon",
@@ -26,7 +37,7 @@
     {
       "source": "wikidata",
       "id": "Q2928625",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -56,6 +67,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -81,6 +95,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

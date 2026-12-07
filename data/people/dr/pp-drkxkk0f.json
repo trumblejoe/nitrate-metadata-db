@@ -19,6 +19,13 @@
     "ru": "Барбара Маршалл",
     "sv": "Barbara Marshall"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Barbara Novak Marshall"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1944-03-05",
   "death_date": "2009-02-22",
   "birth_place": "Berwyn",
@@ -32,7 +39,7 @@
     {
       "source": "wikidata",
       "id": "Q4859131",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -54,6 +61,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -105,6 +115,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

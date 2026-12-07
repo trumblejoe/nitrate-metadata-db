@@ -17,6 +17,17 @@
     "ru": "Эмбер Борайски",
     "sv": "Amber Borycki"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Borycki"
+    },
+    {
+      "lang": "ru",
+      "name": "Борайски, Эмбер"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1983-06-06",
   "birth_place": "Toronto",
   "external_ids": {
@@ -28,7 +39,7 @@
     {
       "source": "wikidata",
       "id": "Q456835",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -45,6 +56,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -90,6 +104,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

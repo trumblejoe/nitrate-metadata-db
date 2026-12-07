@@ -5,6 +5,13 @@
     "es": "Burt Prelutsky",
     "nl": "Burt Prelutsky"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Burton Prelutsky"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1940-01-05",
   "death_date": "2021-12-17",
   "birth_place": "Chicago",
@@ -20,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q30642717",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -50,6 +57,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -57,6 +67,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -25,6 +25,25 @@
     "zh-Hans": "彼特·克拉米斯",
     "zh-Hant": "彼德・克拉米斯"
   },
+  "other_names": [
+    {
+      "lang": "ja",
+      "name": "ペーター・ケラミス"
+    },
+    {
+      "lang": "ja",
+      "name": "ピーター・ケラミス"
+    },
+    {
+      "lang": "zh",
+      "name": "彼德·克拉米斯"
+    },
+    {
+      "lang": "zh",
+      "name": "彼得·科拉米斯"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1967-12-11",
   "birth_place": "Sydney",
   "biography": {
@@ -39,7 +58,7 @@
     {
       "source": "wikidata",
       "id": "Q3900877",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +83,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -133,6 +155,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -78,6 +78,7 @@
     "uk": "«Лицар сімох королівств» (англ. A Knight of the Seven Kingdoms) — американський телесеріал у жанрі фентезі, створений Джорджем Мартіном. Це приквел до «Гри престолів», який має стати третім телесеріалом у франшизі Мартіна «Пісня льоду й полум'я», в основі якої лежить однойменна серія романів. У ньому знялися Пітер Клеффі в ролі сера Дункана Довганя, лицаря-бурлаки, і Декстер Сол Анселл у ролі Бовтуна.",
     "zh": "《七王国的骑士》（英語：A Knight of the Seven Kingdoms）是由艾拉·帕克和乔治·R·R·马丁創作的美國奇幻电视剧，改編自马丁所著的《鄧克與伊戈的故事》系列中篇小說，是《權力的遊戲》（2011-2019）的前傳，也是《冰與火之歌》系列的第三部電視劇。劇中由爱尔兰演员彼得·克拉菲飾演「高個」鄧肯爵士，即劇名中的僱傭騎士；英国儿童演员德克斯特·索爾·安塞爾飾演他的侍從伊耿·“伊戈”·坦格利安王子。"
   },
+  "type": "scripted",
   "first_aired": "2026-01-18",
   "countries": [
     "US"
@@ -85,12 +86,17 @@
   "networks": [
     "HBO"
   ],
+  "studios": [
+    "HBO Entertainment",
+    "Warner Bros. Discovery"
+  ],
   "genres": [
     "fantasy",
     "drama",
     "adventure"
   ],
   "runtime_minutes": 37,
+  "homepage": "https://www.hbomax.com/shows/3507a932-eace-46ea-bfe1-638ae819fa12",
   "external_ids": {
     "imdb": "tt27497448",
     "tmdb": "224372",
@@ -970,7 +976,7 @@
     {
       "source": "wikidata",
       "id": "Q120277524",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -1109,6 +1115,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -1182,6 +1191,9 @@
       "source": "wikipedia:zh"
     },
     "runtime_minutes": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -1260,6 +1272,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

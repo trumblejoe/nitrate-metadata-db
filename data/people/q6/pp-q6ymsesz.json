@@ -27,6 +27,13 @@
     "zh-Hans": "杰里·扎克斯",
     "zh-Hant": "傑里·扎克斯"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "傑瑞·查克斯"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1946-09-07",
   "birth_place": "Stuttgart",
   "biography": {
@@ -41,7 +48,7 @@
     {
       "source": "wikidata",
       "id": "Q3177517",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -66,6 +73,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -141,6 +151,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -25,6 +25,13 @@
     "vi": "June Brown",
     "zh": "茱恩·布朗"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "June Muriel Brown"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1927-02-16",
   "death_date": "2022-04-03",
   "birth_place": "Needham Market",
@@ -40,7 +47,7 @@
     {
       "source": "wikidata",
       "id": "Q6312230",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -68,6 +75,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -137,6 +147,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
