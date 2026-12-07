@@ -22,6 +22,13 @@
     "tr": "Jason E. Kelley",
     "vi": "Jason E. Kelley"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jason Kelley"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm2651918",
     "tmdb": "1450796",
@@ -31,7 +38,7 @@
     {
       "source": "wikidata",
       "id": "Q106667638",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -42,6 +49,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -102,6 +112,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

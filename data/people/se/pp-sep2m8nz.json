@@ -6,6 +6,7 @@
     "es": "William Webb",
     "nl": "William Webb"
   },
+  "gender": "male",
   "external_ids": {
     "wikidata": "Q59452533"
   },
@@ -13,11 +14,14 @@
     {
       "source": "wikidata",
       "id": "Q59452533",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

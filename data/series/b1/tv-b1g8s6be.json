@@ -69,6 +69,7 @@
     "uk": "«Твін Пікс» (англ. Twin Peaks) — американський драматичний телевізійний серіал, створений режисером Девідом Лінчем та сценаристом Марком Фростом.",
     "zh": "《双峰》（英語：Twin Peaks，香港译《迷离劫》）是一齣於1990年在ABC首播的美國電視劇，由大衛·林區與馬克·弗罗斯特聯手打造。它讲述了FBI探员戴尔·库珀调查返校日皇后劳拉·帕尔默的谋杀案的故事。它的首集于1990年4月8日在美国广播公司播出。第二集于4月12日播出。紧接着又更新了6集，该剧的第二季在1991年的6月10日播出。该剧的名字来源于案件的发生地，华盛顿州的一个虚构小镇。外景主要拍摄于华盛顿州的斯诺夸尔米和北湾，且一些另加的外景拍摄于南加州。多数内景拍摄于加利福尼亚州圣费尔南多谷的一个摄影棚内。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1990-04-08",
   "last_aired": "1991-06-10",
@@ -77,6 +78,10 @@
   ],
   "networks": [
     "American Broadcasting Company"
+  ],
+  "studios": [
+    "Propaganda Films",
+    "Spelling Television"
   ],
   "genres": [
     "drama",
@@ -4059,7 +4064,7 @@
     {
       "source": "wikidata",
       "id": "Q2085",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -4300,6 +4305,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -4379,6 +4387,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

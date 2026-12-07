@@ -26,6 +26,25 @@
     "zh-Hans": "苏菲·马克西拉",
     "zh-Hant": "蘇菲·馬克西拉"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Макшера, Софи"
+    },
+    {
+      "lang": "ja",
+      "name": "ソフィー・マックシェラ"
+    },
+    {
+      "lang": "zh",
+      "name": "蘇菲·麥克謝拉"
+    },
+    {
+      "lang": "zh",
+      "name": "苏菲·麦克谢拉"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1985-01-01",
   "birth_place": "Holme Wood",
   "biography": {
@@ -40,7 +59,7 @@
     {
       "source": "wikidata",
       "id": "Q3491002",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -65,6 +84,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -137,6 +159,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -11,6 +11,7 @@
     "ru": "Дженнифер Корбетт",
     "sv": "Jennifer Corbett"
   },
+  "gender": "female",
   "birth_date": "1981-02-06",
   "external_ids": {
     "imdb": "nm3963796",
@@ -21,7 +22,7 @@
     {
       "source": "wikidata",
       "id": "Q97366701",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -35,6 +36,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

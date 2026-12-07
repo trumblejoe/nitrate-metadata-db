@@ -23,6 +23,17 @@
     "tr": "Adrian Glynn McMorran",
     "vi": "Adrian Glynn McMorran"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Adrian Glynn"
+    },
+    {
+      "lang": "en",
+      "name": "Adrian McMorran"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm1412321",
     "tmdb": "1679290",
@@ -32,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q96674997",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -43,6 +54,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -106,6 +120,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

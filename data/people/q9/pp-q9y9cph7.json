@@ -21,6 +21,17 @@
     "sv": "Charlotte Ross",
     "tr": "Charlotte Ross"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "Ross"
+    },
+    {
+      "lang": "ru",
+      "name": "Росс, Шарлотта"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1968-01-21",
   "birth_place": "Winnetka",
   "biography": {
@@ -35,7 +46,7 @@
     {
       "source": "wikidata",
       "id": "Q271495",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -60,6 +71,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -117,6 +131,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

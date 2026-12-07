@@ -28,6 +28,13 @@
     "zh-Hans": "哈里·格勒纳",
     "zh-Hant": "哈里·格勒納"
   },
+  "other_names": [
+    {
+      "lang": "ja",
+      "name": "ハリー・グロエナー"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1951-09-10",
   "birth_place": "Augsburg",
   "biography": {
@@ -42,7 +49,7 @@
     {
       "source": "wikidata",
       "id": "Q566885",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -67,6 +74,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -145,6 +155,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

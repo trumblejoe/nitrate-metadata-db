@@ -30,6 +30,17 @@
     "zh-Hans": "玛丽·穆塞尔",
     "zh-Hant": "瑪麗·穆塞爾"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Маусер, Мэри"
+    },
+    {
+      "lang": "ru",
+      "name": "Мэри Мэтилин Маусер"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1996-05-09",
   "birth_place": "Pine Bluff",
   "biography": {
@@ -44,7 +55,7 @@
     {
       "source": "wikidata",
       "id": "Q439437",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -69,6 +80,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -153,6 +167,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -7,6 +7,17 @@
     "nl": "Ruth Fletcher",
     "ru": "Рут Флетчер"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Ruth Fletcher Gage"
+    },
+    {
+      "lang": "en",
+      "name": "Ruth Gage"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1967-03-16",
   "birth_place": "Valdese",
   "external_ids": {
@@ -18,7 +29,7 @@
     {
       "source": "wikidata",
       "id": "Q59211945",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -37,6 +48,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -50,6 +64,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -31,6 +31,25 @@
     "zh-Hans": "迪恩·诺里斯",
     "zh-Hant": "狄恩·諾里斯"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Dean J. Norris"
+    },
+    {
+      "lang": "cs",
+      "name": "Dean Joseph Norris"
+    },
+    {
+      "lang": "ru",
+      "name": "Норрис, Дин"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "狄恩·喬瑟夫·諾里斯"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1963-04-08",
   "birth_place": "South Bend",
   "biography": {
@@ -45,7 +64,7 @@
     {
       "source": "wikidata",
       "id": "Q432385",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -70,6 +89,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -157,6 +179,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

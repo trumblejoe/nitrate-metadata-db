@@ -9,6 +9,13 @@
     "ru": "Билл Насс",
     "tr": "Bill Nuss"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "William M. \"Bill\" Nuss"
+    }
+  ],
+  "gender": "male",
   "birth_place": "New York City",
   "biography": {
     "en": "Bill Nuss is a TV writer and producer, who also writes for feature films and Broadway. He is President of Confidential Pictures, a Los Angeles-based production company that supplies primetime series to network, cable and streamers. With the late Dusty Kay (Entourage), he has written the book for The Honeymooners, a Broadway-bound musical based on the classic CBS television series."
@@ -22,7 +29,7 @@
     {
       "source": "wikidata",
       "id": "Q16733523",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -46,6 +53,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -65,6 +75,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

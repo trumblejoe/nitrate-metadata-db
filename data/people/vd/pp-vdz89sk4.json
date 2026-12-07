@@ -27,6 +27,21 @@
     "zh-Hans": "保罗·本-维克多",
     "zh-Hant": "保羅·本-維克多"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "霍克薛利"
+    },
+    {
+      "lang": "zh",
+      "name": "霍克·西德利"
+    },
+    {
+      "lang": "zh",
+      "name": "保羅·班-維克多"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1965-07-24",
   "birth_place": "Brooklyn",
   "biography": {
@@ -41,7 +56,7 @@
     {
       "source": "wikidata",
       "id": "Q746337",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -66,6 +81,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -141,6 +159,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

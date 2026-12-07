@@ -15,6 +15,13 @@
     "ru": "Брэндон Номура",
     "sv": "Brandon Nomura"
   },
+  "other_names": [
+    {
+      "lang": "el",
+      "name": "Μπράντον Σόκι Νομούρα"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm3364520",
     "tmdb": "1792918",
@@ -24,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q96776746",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -35,6 +42,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -74,6 +84,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

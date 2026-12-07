@@ -12,6 +12,13 @@
     "ru": "Джэнис Кук",
     "zh": "諾曼·巴克利"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "珍妮絲·庫克"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1956-03-16",
   "death_date": "2024-12-07",
   "biography": {
@@ -26,7 +33,7 @@
     {
       "source": "wikidata",
       "id": "Q15433366",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -51,6 +58,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -81,6 +91,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

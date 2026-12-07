@@ -14,6 +14,17 @@
     "ru": "Артин Браун",
     "sv": "Artine Brown"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Artine Browne"
+    },
+    {
+      "lang": "en",
+      "name": "Artine Tony Brown"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm1152538",
     "tmdb": "169792",
@@ -23,7 +34,7 @@
     {
       "source": "wikidata",
       "id": "Q95233095",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -34,6 +45,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -70,6 +84,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -26,6 +26,13 @@
     "zh-Hans": "内爾·斯科維爾",
     "zh-Hant": "內爾·斯科維爾"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Helen Vivian Scovell"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1960-11-08",
   "birth_place": "Newton",
   "biography": {
@@ -40,7 +47,7 @@
     {
       "source": "wikidata",
       "id": "Q3337908",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -65,6 +72,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -137,6 +147,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

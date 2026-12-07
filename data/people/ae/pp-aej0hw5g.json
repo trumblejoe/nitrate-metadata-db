@@ -28,6 +28,21 @@
     "zh-Hans": "馬克·弗罗斯特",
     "zh-Hant": "馬克·弗羅斯特"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Eric Bowman"
+    },
+    {
+      "lang": "zh",
+      "name": "馬克·佛洛斯特"
+    },
+    {
+      "lang": "zh",
+      "name": "马克·弗罗斯特"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1953-11-25",
   "birth_place": "Brooklyn",
   "biography": {
@@ -42,7 +57,7 @@
     {
       "source": "wikidata",
       "id": "Q778585",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -67,6 +82,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -145,6 +163,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

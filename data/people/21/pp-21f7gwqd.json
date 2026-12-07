@@ -6,6 +6,7 @@
     "nl": "Alex Berger",
     "ru": "Алекс Бергер"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm1584238",
     "tmdb": "1486893",
@@ -15,7 +16,7 @@
     {
       "source": "wikidata",
       "id": "Q105224704",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -26,6 +27,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

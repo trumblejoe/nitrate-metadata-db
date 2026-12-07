@@ -23,6 +23,21 @@
     "zh-Hans": "杰里·斯塔尔",
     "zh-Hant": "傑里·斯塔爾"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Herbert W. Day"
+    },
+    {
+      "lang": "ko",
+      "name": "허버트 W. 데이"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "傑裏·斯塔爾"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1953-09-28",
   "birth_place": "Pittsburgh",
   "biography": {
@@ -37,7 +52,7 @@
     {
       "source": "wikidata",
       "id": "Q6184482",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -62,6 +77,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -125,6 +143,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

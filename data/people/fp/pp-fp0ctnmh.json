@@ -21,6 +21,17 @@
     "tr": "Jeffrey C. Robinson",
     "vi": "Jeffrey C. Robinson"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jeffrey Robinson"
+    },
+    {
+      "lang": "en",
+      "name": "Jeff Robinson"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm1319969",
     "tmdb": "1283772",
@@ -30,7 +41,7 @@
     {
       "source": "wikidata",
       "id": "Q93500028",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -41,6 +52,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -98,6 +112,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

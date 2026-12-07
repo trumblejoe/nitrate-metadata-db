@@ -26,6 +26,17 @@
     "zh": "迪倫·沃斯",
     "zh-Hant": "迪倫·沃斯"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Brad Benton"
+    },
+    {
+      "lang": "ru",
+      "name": "Брэд Бентон"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1973-12-25",
   "birth_place": "Atlanta",
   "external_ids": {
@@ -37,7 +48,7 @@
     {
       "source": "wikidata",
       "id": "Q4347523",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -54,6 +65,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -126,6 +140,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

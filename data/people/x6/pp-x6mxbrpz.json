@@ -21,6 +21,17 @@
     "tr": "Eliza Faria",
     "vi": "Eliza Faria"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Eliza Josephine Faira"
+    },
+    {
+      "lang": "de",
+      "name": "Eliza Josephine Faria"
+    }
+  ],
+  "gender": "female",
   "birth_date": "2004-03-24",
   "birth_place": "New Westminster",
   "external_ids": {
@@ -32,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q91243272",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -49,6 +60,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -106,6 +120,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

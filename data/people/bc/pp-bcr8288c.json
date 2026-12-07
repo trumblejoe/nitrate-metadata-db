@@ -20,6 +20,13 @@
     "tr": "Dean Batali",
     "vi": "Dean Batali"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Dean Robert Batali"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0060678",
     "tmdb": "1212428",
@@ -29,7 +36,7 @@
     {
       "source": "wikidata",
       "id": "Q98399404",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -40,6 +47,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -94,6 +104,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

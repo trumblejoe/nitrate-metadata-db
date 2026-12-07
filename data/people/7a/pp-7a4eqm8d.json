@@ -22,6 +22,25 @@
     "zh-Hans": "德鲁·鮑威爾",
     "zh-Hant": "德魯·鮑威爾"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Andrew Powell"
+    },
+    {
+      "lang": "ru",
+      "name": "Пауэлл, Дрю"
+    },
+    {
+      "lang": "ru",
+      "name": "Эндрю Пауэлл"
+    },
+    {
+      "lang": "zh",
+      "name": "德鲁·鲍威尔"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1976-01-19",
   "birth_place": "Noblesville",
   "biography": {
@@ -36,7 +55,7 @@
     {
       "source": "wikidata",
       "id": "Q3039407",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +80,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -121,6 +143,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

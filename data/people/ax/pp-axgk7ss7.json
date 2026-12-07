@@ -4,6 +4,7 @@
     "en": "Hugo Armstrong",
     "nl": "Hugo Armstrong"
   },
+  "gender": "male",
   "external_ids": {
     "wikidata": "Q105099167"
   },
@@ -11,11 +12,14 @@
     {
       "source": "wikidata",
       "id": "Q105099167",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

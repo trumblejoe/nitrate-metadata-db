@@ -21,6 +21,17 @@
     "tr": "William Russ",
     "zh": "威廉·魯斯"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "Russ"
+    },
+    {
+      "lang": "zh",
+      "name": "威廉·拉斯"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1950-10-20",
   "birth_place": "Portsmouth",
   "biography": {
@@ -35,7 +46,7 @@
     {
       "source": "wikidata",
       "id": "Q924039",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -60,6 +71,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -117,6 +131,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

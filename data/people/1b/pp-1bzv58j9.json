@@ -7,6 +7,13 @@
     "nl": "Michael Weiss",
     "ru": "Майк Уайсс"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Mike Weiss"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm2647093",
     "tmdb": "1331656",
@@ -16,7 +23,7 @@
     {
       "source": "wikidata",
       "id": "Q105224613",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -27,6 +34,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -42,6 +52,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

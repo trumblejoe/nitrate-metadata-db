@@ -22,6 +22,13 @@
     "tr": "John Bregar",
     "vi": "John Bregar"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John Francis Bregar"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1985-03-01",
   "birth_place": "Anaheim",
   "biography": {
@@ -36,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q6223044",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +68,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -121,6 +131,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

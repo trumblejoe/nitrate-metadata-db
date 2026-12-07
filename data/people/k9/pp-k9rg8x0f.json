@@ -15,6 +15,13 @@
     "ru": "Тим Лунибос",
     "sv": "Tim Lounibos"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Tim Loughlin"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1979-12-31",
   "birth_place": "Petaluma",
   "external_ids": {
@@ -26,7 +33,7 @@
     {
       "source": "wikidata",
       "id": "Q3528663",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -43,6 +50,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -82,6 +92,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

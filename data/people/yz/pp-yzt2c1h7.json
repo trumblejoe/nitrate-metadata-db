@@ -28,6 +28,25 @@
     "zh-Hans": "劳拉·圣·贾科莫",
     "zh-Hant": "蘿拉·珊·賈克莫"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "San Giacomo"
+    },
+    {
+      "lang": "ru",
+      "name": "Лаура Сан Джакомо"
+    },
+    {
+      "lang": "zh",
+      "name": "羅拉·珊·賈克莫"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "勞拉·聖·賈科莫"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1962-11-14",
   "birth_place": "West Orange",
   "biography": {
@@ -42,7 +61,7 @@
     {
       "source": "wikidata",
       "id": "Q234220",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -67,6 +86,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -145,6 +167,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

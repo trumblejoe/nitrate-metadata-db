@@ -24,6 +24,21 @@
     "zh-Hans": "夏洛特·布兰斯特罗姆",
     "zh-Hant": "夏洛特·布蘭斯特羅姆"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Charlotte Brandstorm"
+    },
+    {
+      "lang": "fr",
+      "name": "Charlotte Brandstrom"
+    },
+    {
+      "lang": "fr",
+      "name": "Charlotte Branstrom"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1959-05-30",
   "birth_place": "Paris",
   "biography": {
@@ -38,7 +53,7 @@
     {
       "source": "wikidata",
       "id": "Q2960951",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +78,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -129,6 +147,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -21,6 +21,17 @@
     "sv": "John Stephens",
     "zh": "約翰·史蒂芬斯"
   },
+  "other_names": [
+    {
+      "lang": "ja",
+      "name": "ジョン・ステファンス"
+    },
+    {
+      "lang": "zh",
+      "name": "约翰·史蒂芬斯"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1972",
   "biography": {
     "en": "John Stephens is an American television producer, screenwriter and director best known for his work on The O.C., Gilmore Girls and Gotham."
@@ -34,7 +45,7 @@
     {
       "source": "wikidata",
       "id": "Q3809630",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -56,6 +67,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -113,6 +127,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

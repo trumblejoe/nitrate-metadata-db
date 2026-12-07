@@ -23,6 +23,21 @@
     "zh-Hans": "尼尔·贝尔",
     "zh-Hant": "尼爾·貝爾"
   },
+  "other_names": [
+    {
+      "lang": "ja",
+      "name": "ニール・バイアー"
+    },
+    {
+      "lang": "zh",
+      "name": "贝尔梗概"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "貝爾梗概"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1955",
   "birth_place": "Denver",
   "biography": {
@@ -37,7 +52,7 @@
     {
       "source": "wikidata",
       "id": "Q6984051",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -62,6 +77,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -125,6 +143,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

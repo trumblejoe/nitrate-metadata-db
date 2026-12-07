@@ -120,6 +120,7 @@
     "vi": "Suits là một bộ phim truyền hình của Mỹ được tạo ra và viết kịch bản bởi Aaron Korsh. Bộ phim được phát sóng vào ngày 23 tháng 6 năm 2011 trên USA Network và được sản xuất bởi Universal Cable. Bối cảnh của Suits được đặt tại một công ty luật hư cấu ở thành phố New York. Tâm điểm của phim xoay quanh nhân vật Mike Ross (Patrick J. Adams) đầy tài năng. Sau khi bỏ học đại học, anh được nhận vào làm việc với tư cách là luật sư tập sự của Harvey Specter (Gabriel Macht), mặc dù chưa bao giờ thực sự học trường luật. Nội dung phim tập trung vào Mike và quản lý của mình là Harvey để tham gia vào bào chữa cho nhiều vụ kiện tụng khác nhau và vẫn giữ kín bí mật của Mike.",
     "zh": "《金装律师》（英語：Suits，又译《诉讼双雄》、《无证律师》、《律政双雄》、《制服搭档》、《西装革履》），是由環球內容製作公司所拍攝的美國法律電視影集，由盖布瑞·马赫特與帕特里克·J·亚当斯主演。故事背景設定於紐約一家虛構的法律事務所。影集第一季第一集90分鐘加長版於2011年6月23日在USA Network首播。從播出以來，此劇與劇中演員皆獲得多個電視劇獎項的提名。此劇共有九季，並於2019年9月25日播放最後一集。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2011-06-23",
   "last_aired": "2019-09-25",
@@ -129,11 +130,16 @@
   "networks": [
     "USA Network"
   ],
+  "studios": [
+    "Universal Content Productions",
+    "Universal Television"
+  ],
   "genres": [
     "drama",
     "comedy"
   ],
   "runtime_minutes": 42,
+  "homepage": "https://www.usanetwork.com/suits/",
   "external_ids": {
     "imdb": "tt1632701",
     "tmdb": "37680",
@@ -8947,7 +8953,7 @@
     {
       "source": "wikidata",
       "id": "Q370185",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -9106,6 +9112,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -9199,6 +9208,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -9281,6 +9293,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

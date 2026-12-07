@@ -21,6 +21,7 @@
     "tr": "Jenny Lynn",
     "vi": "Jenny Lynn"
   },
+  "gender": "female",
   "external_ids": {
     "imdb": "nm0528709",
     "tmdb": "1351255",
@@ -30,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q93122059",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -41,6 +42,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {

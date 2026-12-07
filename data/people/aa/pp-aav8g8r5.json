@@ -19,6 +19,13 @@
     "tr": "Ben Raab",
     "zh": "班傑明·拉布"
   },
+  "other_names": [
+    {
+      "lang": "he",
+      "name": "בן ראהב"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1970-10-13",
   "birth_place": "New York City",
   "biography": {
@@ -33,7 +40,7 @@
     {
       "source": "wikidata",
       "id": "Q4886324",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -58,6 +65,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -109,6 +119,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

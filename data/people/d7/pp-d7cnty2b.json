@@ -22,6 +22,13 @@
     "tr": "JJ Makaro",
     "vi": "JJ Makaro"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "J.J. Makaro"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0538387",
     "tmdb": "1007395",
@@ -31,7 +38,7 @@
     {
       "source": "wikidata",
       "id": "Q91232071",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -42,6 +49,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -102,6 +112,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

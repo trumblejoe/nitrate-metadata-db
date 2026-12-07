@@ -10,6 +10,13 @@
     "ru": "Бен Эрнандес Брэй",
     "tr": "Ben Hernandez Bray"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Ben Bray"
+    }
+  ],
+  "gender": "male",
   "birth_place": "Los Angeles",
   "external_ids": {
     "imdb": "nm0004554",
@@ -20,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q21517559",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -34,6 +41,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -58,6 +68,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

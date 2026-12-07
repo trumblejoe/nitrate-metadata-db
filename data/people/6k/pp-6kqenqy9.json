@@ -7,6 +7,13 @@
     "it": "W. Thomas Snyder",
     "nl": "W. Thomas Snyder"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Tom Snyder"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0811574",
     "tmdb": "1347977",
@@ -16,7 +23,7 @@
     {
       "source": "wikidata",
       "id": "Q29471606",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -27,6 +34,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -42,6 +52,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
