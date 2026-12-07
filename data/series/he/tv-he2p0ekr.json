@@ -72,6 +72,7 @@
     "uk": "Terra Nova (укр. Терра Нова) — американський науково-фантастичний драматичний телесеріал. Прем'єра відбулася 26 вересня з двогодинної прем'єри та закінчилася 19 грудня 2011 року двогодинним фіналом. Сюжет розгортається навколо сім'ї Шеннонів, яка подорожує на 85 млн років в минуле на паралельну Землю. Серіал заснований на ідеї британського письменника Келлі Марселя. 5 березня 2012 року оголошено, що Fox не буде продовжувати телесеріал на другий сезон. В Україні прем'єра відбулася 3 грудня 2014 року на телеканалі 2+2.",
     "zh": "《史前新纪元》（英語：Terra Nova）是一部美国科幻电视剧，由英國作家凱利·馬歇爾所创造的，史提芬·史匹堡擔任執行製作人，本劇于2011年9月26日至12月19日在福斯播出第一季。2012年3月5日，福斯宣佈結束本劇。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2011-09-26",
   "last_aired": "2011-12-19",
@@ -81,10 +82,16 @@
   "networks": [
     "Fox Broadcasting Company"
   ],
+  "studios": [
+    "Amblin Television",
+    "Chernin Entertainment",
+    "20th Century Fox Television"
+  ],
   "genres": [
     "science_fiction"
   ],
   "runtime_minutes": 45,
+  "homepage": "http://www.fox.com/terranova",
   "external_ids": {
     "imdb": "tt1641349",
     "tmdb": "32754",
@@ -533,7 +540,7 @@
     {
       "source": "wikidata",
       "id": "Q218591",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -677,6 +684,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -758,6 +768,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -828,6 +841,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

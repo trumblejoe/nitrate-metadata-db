@@ -60,6 +60,7 @@
     "tr": "Aşk-ı Memnu, 4 Eylül 2008 ile 24 Haziran 2010 tarihleri arasında Kanal D'de yayımlanan, yapımını Ay Yapım'ın üstlendiği romantik ve drama türündeki Türk televizyon dizisidir. Başrollerini Beren Saat, Kıvanç Tatlıtuğ, Selçuk Yöntem, Nebahat Çehre ve Zerrin Tekindor paylaşmaktadır. Dizi, final bölümüyle Türk dizi tarihinin en yüksek izlenme oranına sahip dizi olarak tarihe geçmiştir. Toplam izleyicide 23,4 ve AB grubunda 27,1 izlenme oranlarına ulaşmıştır. Kerem Çatay tarafından yaratılan dizi İstanbul'da aynı evde yaşayan iki insanın yasak aşkını ve etraflarındaki hayatı konu alır. Dizi, Halid Ziya Uşaklıgil'in 1899 yılında yayımlanan aynı adlı romanından uyarlanmıştır. Aşk-ı Memnu, 2008 yılının en popüler ve en çok izlenen drama dizilerinden biri olmuştur. Final bölümünde dizi, izleyicilerin yaklaşık %73,7'sini ekran başına çekmiştir. 2 sezondan oluşan dizi, 24 Haziran 2010 tarihinde yayımlanan 79. bölümü ile final yaparak sona erdi.",
     "uk": "Заборонене кохання (серіал) (тур. Aşk-ı Memnu) — турецька романтична драма, яка знімалася з 2008 по 2010 рік, принесла популярність турецької кіноактрисі Берен Саат. Права на показ телесеріалу були продані більш ніж 20-ти телекомпаніям світу."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2008-09-04",
   "last_aired": "2010-06-24",
@@ -69,10 +70,14 @@
   "networks": [
     "Kanal D"
   ],
+  "studios": [
+    "Ay Yapım"
+  ],
   "genres": [
     "drama"
   ],
   "runtime_minutes": 90,
+  "homepage": "https://www.kanald.com.tr/ask-i-memnu",
   "external_ids": {
     "imdb": "tt1286677",
     "tmdb": "17635",
@@ -98,7 +103,7 @@
     {
       "source": "wikidata",
       "id": "Q794784",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -207,6 +212,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -267,6 +275,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -319,6 +330,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

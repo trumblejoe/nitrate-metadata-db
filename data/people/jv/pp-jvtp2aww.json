@@ -3,6 +3,7 @@
   "name": {
     "en": "Laura Neal"
   },
+  "gender": "female",
   "birth_date": "1989",
   "external_ids": {
     "imdb": "nm4139941",
@@ -13,7 +14,7 @@
     {
       "source": "wikidata",
       "id": "Q138620097",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -27,6 +28,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

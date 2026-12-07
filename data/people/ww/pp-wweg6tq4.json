@@ -17,6 +17,13 @@
     "uk": "Вінченцо Лабелла",
     "zh": "文森佐·拉德拉"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Labella"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1925-06-11",
   "death_date": "2018-07-28",
   "birth_place": "Rome",
@@ -29,7 +36,7 @@
     {
       "source": "wikidata",
       "id": "Q2526913",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -49,6 +56,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -94,6 +104,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

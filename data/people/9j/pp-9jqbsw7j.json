@@ -5,6 +5,13 @@
     "he": "אהרון וודובוז",
     "ru": "Аарон Водовоз"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Водовоз, Аарон"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1988",
   "birth_place": "Amsterdam",
   "external_ids": {
@@ -16,7 +23,7 @@
     {
       "source": "wikidata",
       "id": "Q123700949",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -35,6 +42,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -42,6 +52,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
