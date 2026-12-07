@@ -61,6 +61,7 @@
     "sv": "Aaron Stone är en amerikansk TV-serie som visades på Disney XD och lanserades på kanalen i februari 2009. Aaron Stone var Disney XD:s första egenproducerade tv-serie. Aaron Stone är en äventyrsserie skapad av Bruce Kalish och handlar om tonåringen Charlie Landers (spelad av Kelly Blatz) som får i uppdrag att gestalta avataren \"Aaron Stone\", från det fiktiva TV-spelet Hero Rising. Bland skådespelarna finns Kelly Blatz, David Lambert, JP Manoux och Tania Gunadi.",
     "uk": "«Аарон Стоун» (англ. Aaron Stone) — канадсько-американський науково-фантастичний бойовик-пригодницький телесеріал, створений Брюсом Калішем. Починаючи з 13 лютого 2009 року демонструвався на каналі Disney XD. Це була перша оригінальна серія, яка вийшла в ефір. Створений спільно з канадською компанією Shaftesbury Films, знімався в канадському Торонто, провінція Онтаріо."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2009-02-13",
   "last_aired": "2010-07-30",
@@ -71,12 +72,16 @@
   "networks": [
     "Disney XD"
   ],
+  "studios": [
+    "Shaftesbury Films"
+  ],
   "genres": [
     "science_fiction",
     "adventure",
     "action",
     "children"
   ],
+  "homepage": "http://disney.go.com/disneyxd/#/disneyxd/shows/aaronstone/",
   "external_ids": {
     "imdb": "tt1114708",
     "tmdb": "7486",
@@ -1655,6 +1660,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1721,6 +1729,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -1782,6 +1793,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

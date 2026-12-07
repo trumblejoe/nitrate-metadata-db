@@ -96,6 +96,7 @@
     "tr": "Maske (The Mask), aynı isimli filme dayalı olan Amerikan animasyon televizyon serisidir. 12 Ağustos 1995 tarihinde CBS kanalında gösterime girmiş olup, 30 Ağustos 1997'ye kadar toplam 3 sezon üretilmiştir. Ayrıca çizgi roman serisi de oluşturulmuştur.",
     "zh": "《摩登大聖》（英語：The Mask: The Animated Series）是同名漫画及电影作品《變相怪傑》的TV动画版。1995年8月12日开始至1997年8月30日由美国的哥伦比亚广播电视台首播。全55集。也是当年在卡通频道 (台灣)（Cartoon Network）所热播的动画片之一。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1995-08-12",
   "last_aired": "1997-08-30",
@@ -105,6 +106,9 @@
   "networks": [
     "CBS"
   ],
+  "studios": [
+    "Dark Horse Entertainment"
+  ],
   "genres": [
     "comedy",
     "fantasy",
@@ -113,6 +117,7 @@
     "children"
   ],
   "runtime_minutes": 25,
+  "homepage": "http://www.amazin.com/amazin/maskstructure/maskshowpage/masktemplate6.html",
   "external_ids": {
     "imdb": "tt0112064",
     "tmdb": "9957",
@@ -1400,6 +1405,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1475,6 +1483,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1539,6 +1550,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

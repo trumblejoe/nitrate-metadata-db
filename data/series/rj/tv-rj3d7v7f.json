@@ -179,6 +179,7 @@
     "pt": "The Backyardigans (bra: Backyardigans; prt: O Jardim dos Amigos) é uma série de animação infantil musical, criada por Janice Burgess. A série foi escrita e gravada no Nickelodeon Animation Studio. Ela gira em torno de cinco vizinhos animais que imaginam aventuras fantásticas no quintal. Cada episódio é ambientado em um gênero musical diferente e apresenta quatro músicas compostas por Evan Lurie, com letras de McPaul Smith. As aventuras dos Backyardigans abrangem muitos gêneros e cenários diferentes. Os roteiristas do programa se inspiraram em filmes de ação e aventura, e muitos episódios são paródias de filmes.",
     "sv": "Backyardigans (engelska: The Backyardigans) är en kanadensisk/amerikansk TV-serie från 2004, skapad av Nelvana Limited, Guru Studio och Nickelodeon Productions. Serien handlar om fem djur som i varje avsnitt fantiserar att deras bakgård blir till en äventyrsplats."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2004-10-11",
   "last_aired": "2013-07-12",
@@ -190,6 +191,10 @@
     "Treehouse TV",
     "Nick Jr.",
     "Nickelodeon"
+  ],
+  "studios": [
+    "Nelvana",
+    "Nickelodeon Animation Studio"
   ],
   "genres": [
     "comedy",
@@ -4005,12 +4010,75 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-qfkqcxc7",
+      "title": {
+        "en": "Me and My Friends Flag Tag"
+      },
+      "overview": {
+        "en": "A live-action pilot with full-body puppets, filmed at Nickelodeon Studios Florida in 1998. In this pilot, Uniqua, Pablo, Tyrone, and Tasha plan on playing \"flag tag\" with homemade flagpoles made by Uniqua, but Pablo accidentally ruins it by not waiting for the glue on the flags to dry before they play. Pablo learns to wait by doing other things in the meantime. Note: This pilot was produced in September 1998. It was not publicly available until it was posted online on June 27, 2025."
+      },
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Backyardigans episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-s7zn2880",
+      "title": {
+        "en": "Nick Digital pilot"
+      },
+      "overview": {
+        "en": "A computer-animated pilot created at Nick Digital. In this pilot, Uniqua hides in the woods and repeatedly makes a “mysterious sound” to draw Pablo and Tyrone in, who then use sticks to get her out of a pit of quicksand. Note: This pilot was produced in 2002. It was given the working title \"Hiking Through the Woods\" in an unfinished script leaked on December 25, 2025."
+      },
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Backyardigans episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-qfkqcxc7",
+            "ep-s7zn2880"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -4137,6 +4205,11 @@
     },
     {
       "source": "wikipedia:en",
+      "id": "List of The Backyardigans episodes",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
       "id": "The Backyardigans",
       "retrieved": "2026-12-07"
     },
@@ -4244,7 +4317,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -4304,6 +4377,9 @@
       "source": "wikidata"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -4373,6 +4449,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

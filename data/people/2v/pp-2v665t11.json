@@ -12,6 +12,13 @@
     "ja": "アレックス・バーネット",
     "nl": "Alex Burnett"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Alex James Burnett"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1987-07-26",
   "birth_place": "Anaheim",
   "biography": {
@@ -45,6 +52,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -73,6 +83,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
