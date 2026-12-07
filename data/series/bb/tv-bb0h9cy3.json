@@ -1,0 +1,754 @@
+{
+  "id": "tv-bb0h9cy3",
+  "title": {
+    "ar": "ملعون",
+    "de": "Cursed – Die Auserwählte",
+    "en": "Cursed",
+    "es": "Cursed",
+    "fi": "Cursed",
+    "fr": "Cursed : La Rebelle",
+    "he": "מקוללת",
+    "hu": "Cursed: Átkozott",
+    "id": "Cursed",
+    "it": "Cursed",
+    "ja": "ニミュエ 選ばれし少女",
+    "ko": "저주받은 소녀",
+    "pt": "Cursed",
+    "ru": "Проклятая",
+    "sv": "Cursed",
+    "tr": "Cursed",
+    "vi": "Lời nguyền số mệnh",
+    "zh": "亞瑟王傳說：詛咒"
+  },
+  "original_language": "en",
+  "aliases": [
+    {
+      "lang": "ar",
+      "title": "سيدة البحيرة"
+    },
+    {
+      "lang": "ko",
+      "title": "커스트"
+    }
+  ],
+  "overview": {
+    "ar": "ملعون (الإنجليزية: Cursed) هو مسلسل فنتازيا ودراما أمريكي، مبني على رواية مرسومة بنفس اسم المسلسل من تأليف فرانك ميلر وتوم ويلر.",
+    "de": "Cursed ist eine Fantasyserie, die auf den gleichnamigen Roman von Frank Miller und Tom Wheeler basiert. Die Serie ist eine Neuinterpretation der Artussaga und erscheint beim Streaming-Dienstleister Netflix.",
+    "en": "Cursed is an American fantasy drama television series that premiered on Netflix on July 17, 2020. It is based on the 2019 graphic novel of the same name by Frank Miller and Tom Wheeler. It is a re-imagining of the Arthurian legend set in a fantasy version of medieval Great Britain and stars Katherine Langford as Nimue, the Lady of the Lake. In July 2021, the series was canceled after one season.",
+    "es": "Cursed (en español, Maldita) es una serie de televisión web estadounidense de drama y fantasía, producida junto a una novela homónima de Frank Miller y Tom Wheeler. La serie se estrenó el 17 de julio de 2020 en Netflix.",
+    "fi": "Cursed on yhdysvaltalainen fantasiadraamasarja, jonka ovat luoneet Frank Miller ja Tom Wheeler. Televisiosarja sai ensi-iltansa Netflixissä 17. heinäkuuta 2020, ja se perustuu Frank Millerin ja Tom Wheelerin samannimiseen romaaniin. Heinäkuussa 2021 ilmoitettiin, että sarja peruttiin yhden kauden jälkeen.",
+    "fr": "Cursed : La Rebelle (Cursed) est une série télévisée fantastique américaine en dix épisodes d'environ 55 minutes, basée sur le roman graphique sortie en 2019 du même nom de Frank Miller et Tom Wheeler publiée par Simon & Schuster. La série est mise en ligne le 17 juillet 2020 sur la plateforme de vidéo à la demande Netflix et réalisée dans les locaux de Pinewood Studios.",
+    "he": "מכשפת (באנגלית: Cursed) היא סדרת טלוויזיה מסוגת פנטזיית דרמה המבוססת על קומיקס עתידי באותו השם שנכתב על ידי היוצרים פרנק מילר וטים וילר, שעלתה לשידור ב-17 ביולי 2020 בכל הפלטפורמות של שירות הזרמת המדיה \"נטפליקס\". ביולי 2021, נמסר על ביטולה של הסדרה.",
+    "hu": "A Cursed: Átkozott (eredeti cím: Cursed) 2020-től vetített amerikai akció–fantasy–dráma sorozat, amelyet Frank Miller és Tom Wheeler alkotott, a Cursed című regényük alapján.",
+    "id": "Cursed adalah serial Amerika web televisi drama fantasi berdasarkan novel bergambar dengan nama yang sama oleh Frank Miller and Tom wheller.",
+    "it": "Cursed è una serie televisiva fantasy-drammatica statunitense uscita su Netflix dal 17 luglio 2020, basata sull'omonimo romanzo illustrato di Frank Miller e Tom Wheeler. La serie è ambientata nel Regno Unito. Dopo una prima stagione di 10 episodi la serie non è stata rinnovata da Netflix.",
+    "ja": "『ニミュエ 選ばれし少女』（原題: Cursed）は、アメリカ合衆国のファンタジー・テレビドラマシリーズである。フランク・ミラー、トム・ウィーラーによるグラフィック・ノベルを原作に、アーサー王伝説の湖の乙女ニミュエの冒険を描く。出演はキャサリン・ラングフォード、デヴォン・テレル、グスタフ・スカルスガルドなど。2020年7月17日にNetflixオリジナル作品として全世界へ配信された。",
+    "ko": "《저주받은 소녀》(영어: Cursed)는 2020년 7월 넷플릭스에서 공개된 드라마이다. 프랭크 밀러가 쓰고 톰 휠러가 그린 동명의 만화가 원작으로 아서왕 전설의 등장인물 니무에를 주인공으로 한다. 캐서린 랭퍼드, 데번 터렐, 구스타프 스카르스고르드가 출연한다.",
+    "pt": "Cursed é uma série de televisão norte-americana de fantasia dramática baseada no romance ilustrado homônimo de Frank Miller e Tom Wheeler, que estreou na Netflix em 17 de julho de 2020. O local definido para a série é o Reino Unido. Em julho de 2021, a série foi cancelada após uma temporada.",
+    "ru": "«Проклятая» — американский драматический веб-сериал, премьера которого состоялась 17 июля 2020 года на Netflix, по мотивам иллюстрированного одноименного романа Фрэнка Миллера и Тома Уилера. В главных ролях Кэтрин Лэнгфорд, Дэниел Шарман, Девон Террелл, Густав Скарсгорд.",
+    "sv": "Cursed är en amerikansk TV-serie för drama, baserad på den illustrerade romanen med samma namn av Frank Miller och Tom Wheeler. Serien hade premiär på Netflix den 17 juli 2020.",
+    "tr": "Cursed, 17 Temmuz 2020'de Netflix'te prömiyeri yapılan Frank Miller ve Tom Wheeler'ın aynı adlı çizgi romanına dayanan İngiliz-Amerikan fantastik drama web televizyon dizisidir. Dizinin set konumu İngiltere'dir.",
+    "zh": "《天命之咒》（英語：Cursed）是一部美國劇情網路劇集，改編自法蘭克·米勒和湯姆·威勒的同名繪本小說，於2020年7月17日在線上串流媒體平台Netflix首播。2021年7月，本劇在第一季後被取消。"
+  },
+  "type": "scripted",
+  "status": "ended",
+  "first_aired": "2020-07-17",
+  "last_aired": "2021-07-09",
+  "countries": [
+    "US"
+  ],
+  "networks": [
+    "Netflix"
+  ],
+  "studios": [
+    "Netflix"
+  ],
+  "genres": [
+    "fantasy",
+    "drama",
+    "adventure"
+  ],
+  "external_ids": {
+    "imdb": "tt8210856",
+    "tmdb": "83125",
+    "tvdb": "369950",
+    "tvmaze": "35691",
+    "wikidata": "Q55608702"
+  },
+  "credits": [
+    {
+      "person": "pp-nys18cny",
+      "role": "actor",
+      "character": "Nimue"
+    },
+    {
+      "person": "pp-btr37rh8",
+      "role": "actor",
+      "character": "Arthur"
+    },
+    {
+      "person": "pp-dhqtrwjx",
+      "role": "actor",
+      "character": "Merlin"
+    },
+    {
+      "person": "pp-d9th8ep9",
+      "role": "actor",
+      "character": "Weeping Monk / Lancelot"
+    },
+    {
+      "person": "pp-d6vyha92",
+      "role": "actor",
+      "character": "Father Carden"
+    },
+    {
+      "person": "pp-7vmw49rt",
+      "role": "actor",
+      "character": "Sister Igraine / Morgana"
+    },
+    {
+      "person": "pp-67z6dpx4",
+      "role": "actor",
+      "character": "King Uther"
+    },
+    {
+      "person": "pp-00fm93zt",
+      "role": "actor",
+      "character": "Lenore"
+    },
+    {
+      "person": "pp-p14s46b5",
+      "role": "actor",
+      "character": "the Green Knight / Gawain"
+    },
+    {
+      "person": "pp-yg0b26s5",
+      "role": "actor",
+      "character": "Pym"
+    },
+    {
+      "person": "pp-9hkbkvkq",
+      "role": "actor",
+      "character": "Red Spear"
+    },
+    {
+      "person": "pp-vzccejv5",
+      "role": "actor",
+      "character": "Sister Iris"
+    },
+    {
+      "person": "pp-4x9p12cg",
+      "role": "actor",
+      "character": "Lady Lunete"
+    },
+    {
+      "person": "pp-me87twrs",
+      "role": "actor",
+      "character": "Squirrel / Percival"
+    },
+    {
+      "person": "pp-xdmn0exw",
+      "role": "actor",
+      "character": "Kaze"
+    },
+    {
+      "person": "pp-ygpx696z",
+      "role": "actor",
+      "character": "Cumber"
+    },
+    {
+      "person": "pp-tahjrx9z",
+      "role": "actor",
+      "character": "Wroth"
+    },
+    {
+      "person": "pp-19g16a13",
+      "role": "actor",
+      "character": "Jonah"
+    },
+    {
+      "person": "pp-51hv2bbw",
+      "role": "actor",
+      "character": "Sir Ector"
+    },
+    {
+      "person": "pp-1127zzjv",
+      "role": "actor",
+      "character": "Rugen the Leper King"
+    },
+    {
+      "person": "pp-hdw9nm8g",
+      "role": "creator"
+    },
+    {
+      "person": "pp-1jqwcbp8",
+      "role": "creator"
+    },
+    {
+      "person": "pp-kmn9q8x8",
+      "role": "director"
+    },
+    {
+      "person": "pp-hdw9nm8g",
+      "role": "writer"
+    },
+    {
+      "person": "pp-ace6kvz1",
+      "role": "composer"
+    }
+  ],
+  "episodes": [
+    {
+      "id": "ep-wf4hnmrd",
+      "title": {
+        "en": "Nimue"
+      },
+      "overview": {
+        "en": "Nimue is Fey, living in a little village outside of Hawksbridge. Because of her magical abilities she is not well integrated. During a ritual she is chosen to be the new summoner. But, because Nimue is not interested she chooses to flee with her best friend Pym. As the boat she was planning to leave on has already left, they meet Arthur. After they enrage Bors, they are chased into a forest where they hide. Back in the village, the red paladins have already attacked and destroyed the village. Nimue's dying mother, Lenore gives her daughter a sword to bring to Merlin. As Nimue runs away she uses the sword to kill the wolves, who had followed her."
+      },
+      "aired": "2020-07-17",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Cursed (2020 TV series)",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-x4skkm6h",
+      "title": {
+        "en": "Cursed"
+      },
+      "overview": {
+        "en": "While Nimue is looking for Squirrel, she remembers, a demon attacked her when she was still a young fey and she defended herself with her summoning abilities. In the present she is assaulted by a red paladin, who she fights with the Hidden. Squirrel is kidnapped by the weeping Monk to bait Squirrel's friends and kills them. Father Carden finds the almost dead red paladin, which Nimue fought earlier and sends his sons to search for her. Meanwhile, Nimue sneaks into the city and meets Arthur. After they are recognized by Bors, they run away and hide. There, Nimue tells Arthur of her mission, to bring the sword to Merlin. Later, Arthur steals the sword to bring it to Merlin, while Nimue is sleeping in a safe spot. Rain turns to blood in King Uther's castle which results in Merlin fleeing from the King's rage. After fleeing from King Uther Merlin meets the Widow and asks her for an object to transport Fey Fire."
+      },
+      "aired": "2020-07-17",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Cursed (2020 TV series)",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-8b65j887",
+      "title": {
+        "en": "Alone"
+      },
+      "overview": {
+        "en": "Arthur rides to Gramaire to ask for an audience with his uncle. He wants support to join a tournament. After Arthur lies about the swords history, Bors arrives and uncovers the truth. Arthur is captured by red paladins, who take the sword. Meanwhile, Nimue wakes up in an abbey full of red paladins. A sister named Igraine cares for her. Sister Iris suspects Nimue to be a demon. Nimue, stating her name is Alice, becomes a sister herself and heals a deeply injured red paladin with fey medicine, one Nimue herself injured. The weeping monk smells that a Fey is present, so Father Carden lets all sisters group up. Nimue flees with help from Igraine who reveals that her real name is Morgana and that she is Arthur's sister. Igraine tells Nimue that Arthur probably went to Gramaire. Merlin gets the cursed object from the Widow and asks for an audience at Rugens."
+      },
+      "aired": "2020-07-17",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Cursed (2020 TV series)",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-a0kb5wb5",
+      "title": {
+        "en": "The Red Lake"
+      },
+      "overview": {
+        "en": "Pym gets picked up by a fisherman. Arthur flees from the red paladins. Nimue is picked up by a Fey-smuggler, who drives her to Gramaire, where she again meets Arthur. Together they search for the sword. On their way they find the Fey-smuggler dead. Nearby is another wagon, in which Nimue finds the sword and uses it to arrange a massacre in a lake, where red paladins wash themselves, causing the lake to get red. Afterwards they follow signs in the trees to a safe city, named Nemos, where many Feys hide from the red paladins. Pym flees from the fisherman. Merlin talks to Rugen and steals some fey fire and runs away. Sister Iris burns down the abbey and flees."
+      },
+      "aired": "2020-07-17",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Cursed (2020 TV series)",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-tptzqkhk",
+      "title": {
+        "en": "The Joining"
+      },
+      "overview": {
+        "en": "The Ice King Cumber addresses a War against King Uther. Pym joins their opponents, the red Spear, as a healer. Merlin rides back to Uther and gets arrested. Sister Iris, now obsessed with killing Nimue, joins the Fey in Nemos. Morgana appears in Nemos and gets Nimue to write a letter to Merlin. The pope forces Father Carden to increase his efforts to kill the Wolf-Blood Witch. Merlin is about to be executed, but Nimue's letter saves him, as the letter tells that the Wolf-Blood Witch will bring him the sword. The leader of the fey arrives, the Green Knight, whom Nimue knows as Gawain. Squirrel also gets to Nemos. By a druid ritual, Merlin and Nimue talk to each other and Nimue realizes that he is her father."
+      },
+      "aired": "2020-07-17",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Cursed (2020 TV series)",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-ztwc13an",
+      "title": {
+        "en": "Festa and Moreii"
+      },
+      "overview": {
+        "en": "Nimue rides with Kaze and Morgana to an old castle, named Festa and Moreii. The weeping Monk starts burning the feys fields, so Gawain creates a group to defend the last windmill. Arthur joins him, although they don't like each other. Merlin shows Nimue his past with Lenore. They first met, when Merlin had deep pain, so Lenore took out the sword out of him, causing him to lose his magic. After times of love, he is enraged and she asks him to leave. Merlin also shows Nimue, how to control her powers. Later, Nimue sees another memory of Merlin, in which he kills children, inducing Nimue wanting to leave. As knights of king Uther arrive, she flees with her allies, letting Merlin alone. Meanwhile, the weeping Monk attacks Arthur."
+      },
+      "aired": "2020-07-17",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Cursed (2020 TV series)",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-b9wk13pa",
+      "title": {
+        "en": "Bring Us In Good Ale"
+      },
+      "overview": {
+        "en": "Gawain saves Arthur and they entrench themselves in the mill. Rugen pays a bounty hunter to kill Merlin. Merlin demands a favor of an old friend. Nimue, Kaze and Morgana enter a cave, in which an old invisible witch, named Callieach dwells. After Nimue impulsively throws the sword in a canyon due to Merlin's warning that the sword will shape her for revenge and death just as it did him, Morgana searches for the sword and meets an obsessed dead Celia, who appears and speaks through the power of the Callieach and tries to convince Morgana to use the sword for herself. Pym offers the idea to attack the red paladins, but they are overrun as they overestimate themselves. The red paladins start burning the mill. Arthur and Gawain fight through some red paladins until they are saved by Nimue's magic which turns the Red Paladins on each other. Merlin leagues with Cumber by bringing him the midwife who assisted the Queen in swapping her stillborn child for a peasant child who became Uther Pendragon. Back in Nemos Nimue is celebrated and now known as the Queen of the Fey."
+      },
+      "aired": "2020-07-17",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Cursed (2020 TV series)",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-fqp6kg5w",
+      "title": {
+        "en": "The Fey Queen"
+      },
+      "overview": {
+        "en": "The weeping Monk has found Nemos. Nimue and the Fey run away and attack Gramaire to take their resources and use the city to remain safe for a few days until the ships to flee arrive. Cumber spreads the information that he is the true heir of the crown, while rejecting the help from Father Carden and Merlin. The Queen Mother tells Uther of his true heritage. Merlin meets the Widow, who tells him that Nimue will die. Pym, now reunited with Nimue asks her to heal Dof, but he dies as she is weakened from taking Gramaire. Morgana sees the Widow taking the souls of the wounded Red Paladin due to being infected by Callieach and one of her spiders. On a rescue mission Gawain is injured by and kidnapped by the Weeping Monk. Nimue becomes more obsessed with the power of the sword and fights with Arthur about leaving Gramaire, but finally sees reason only to discover the ships are not coming. King Uther groups up with Father Carden and starts an attack on Gramaire."
+      },
+      "aired": "2020-07-17",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Cursed (2020 TV series)",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-mha37gvz",
+      "title": {
+        "en": "Poisons"
+      },
+      "overview": {
+        "en": "The bounty hunter dies while trying to kill Merlin, but manages to poison Merlin. Merlin flees to Nimue and tells her the Ice King's offer of safety in his dungeons if she surrenders the sword. Nimue grants him to live in Gramaire, but doesn't accept the offer. King Uther also sends a similar offer, but Nimue declines. Shortly after, King Uther poisons his mother with spiced wine as revenge for killing his birth mother in the same fashion. Gawain gets tortured by Brother Salt but does not speak. Gawain talks to the Weeping Monk and tells him that he knows he is Fey but will not betray a Fey brother to the Red Paladins and encourages him to join the Fey. Squirrel tries to save Gawain, but fails and is also captured. Nimue accepts another offer from Uther, in which he offers her ships in exchange for her. Nimue and Arthur sleep together as a goodbye. Cumber accepts Father Carden's offer to kill the Wolf-Blood Witch."
+      },
+      "aired": "2020-07-17",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Cursed (2020 TV series)",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-j497gkaq",
+      "title": {
+        "en": "The Sacrifice"
+      },
+      "overview": {
+        "en": "Consummating her relationship with Arthur, Nimue convinces him to lead the Fey should Uther betray them. Morgana confronts the Widow, who informs her the Dark Gods have cursed her, then threatens her life and departs. Nimue entrusts Morgana with the Sword and has her leave the city to keep it safe. Learning the Fey have safely reached the harbour, Nimue hands herself over to Uther as payment. Cumber's army attacks Arthur and the Fey as they dock, but Red Spear's army helps them repel the attack. Nimue demands Uther release Squirrel and Gawain in exchange for the Sword, but after finding Gawain dead, she lashes out, earning the Paladins's attention. The Weeping Monk rescues Squirrel and they flee, killing several Trinity Guards. Morgana kills and becomes the Widow, rescues Nimue before the Paladins can execute her, and gives her the Sword so she can behead father Carden. Fighting off the Paladins, Morgana leads Nimue to Merlin and the three flee Uther's camp, but Iris pursues and fires an arrow that sends Nimue over a waterfall to her apparent death. Enraged, Merlin reclaims the Sword and with it his magic, killing many Paladins and escaping with Morgana. On the road, Squirrel and the Weeping Monk reveal their true names: Percival and Lancelot. Iris, her face scarred by Merlin's wrathful lightning, receives her place in the Trinity for killing the Wolf-Blood Witch."
+      },
+      "aired": "2020-07-17",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Cursed (2020 TV series)",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    }
+  ],
+  "orderings": {
+    "aired": {
+      "type": "aired",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-wf4hnmrd",
+            "ep-x4skkm6h",
+            "ep-8b65j887",
+            "ep-a0kb5wb5",
+            "ep-tptzqkhk",
+            "ep-ztwc13an",
+            "ep-b9wk13pa",
+            "ep-fqp6kg5w",
+            "ep-mha37gvz",
+            "ep-j497gkaq"
+          ]
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q55608702",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:ar",
+      "id": "ملعون (مسلسل)",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:de",
+      "id": "Cursed – Die Auserwählte",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Cursed (2020 TV series)",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:es",
+      "id": "Maldita (serie de televisión)",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:fi",
+      "id": "Cursed (televisiosarja)",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:fr",
+      "id": "Cursed : La Rebelle",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:he",
+      "id": "מכשפת",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:hu",
+      "id": "Cursed: Átkozott",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:id",
+      "id": "Cursed (seri TV 2020)",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:it",
+      "id": "Cursed (serie televisiva 2020)",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:ja",
+      "id": "ニミュエ 選ばれし少女",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:ko",
+      "id": "저주받은 소녀",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:pt",
+      "id": "Cursed (2020)",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:ru",
+      "id": "Проклятая (телесериал)",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:sv",
+      "id": "Cursed (TV-serie)",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:tr",
+      "id": "Cursed (dizi, 2020)",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:zh",
+      "id": "天命之咒",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "provenance": {
+    "aliases": {
+      "source": "wikidata"
+    },
+    "countries": {
+      "source": "wikidata"
+    },
+    "credits": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tvdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tvmaze": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "first_aired": {
+      "source": "wikidata"
+    },
+    "genres": {
+      "source": "wikidata"
+    },
+    "last_aired": {
+      "source": "wikidata"
+    },
+    "networks": {
+      "source": "wikidata"
+    },
+    "orderings.aired": {
+      "source": "wikipedia:en"
+    },
+    "original_language": {
+      "source": "wikidata"
+    },
+    "overview.ar": {
+      "source": "wikipedia:ar"
+    },
+    "overview.de": {
+      "source": "wikipedia:de"
+    },
+    "overview.en": {
+      "source": "wikipedia:en"
+    },
+    "overview.es": {
+      "source": "wikipedia:es"
+    },
+    "overview.fi": {
+      "source": "wikipedia:fi"
+    },
+    "overview.fr": {
+      "source": "wikipedia:fr"
+    },
+    "overview.he": {
+      "source": "wikipedia:he"
+    },
+    "overview.hu": {
+      "source": "wikipedia:hu"
+    },
+    "overview.id": {
+      "source": "wikipedia:id"
+    },
+    "overview.it": {
+      "source": "wikipedia:it"
+    },
+    "overview.ja": {
+      "source": "wikipedia:ja"
+    },
+    "overview.ko": {
+      "source": "wikipedia:ko"
+    },
+    "overview.pt": {
+      "source": "wikipedia:pt"
+    },
+    "overview.ru": {
+      "source": "wikipedia:ru"
+    },
+    "overview.sv": {
+      "source": "wikipedia:sv"
+    },
+    "overview.tr": {
+      "source": "wikipedia:tr"
+    },
+    "overview.zh": {
+      "source": "wikipedia:zh"
+    },
+    "status": {
+      "source": "wikidata"
+    },
+    "studios": {
+      "source": "wikidata"
+    },
+    "title.ar": {
+      "source": "wikidata"
+    },
+    "title.de": {
+      "source": "wikidata"
+    },
+    "title.en": {
+      "source": "wikidata"
+    },
+    "title.es": {
+      "source": "wikidata"
+    },
+    "title.fi": {
+      "source": "wikidata"
+    },
+    "title.fr": {
+      "source": "wikidata"
+    },
+    "title.he": {
+      "source": "wikidata"
+    },
+    "title.hu": {
+      "source": "wikidata"
+    },
+    "title.id": {
+      "source": "wikidata"
+    },
+    "title.it": {
+      "source": "wikidata"
+    },
+    "title.ja": {
+      "source": "wikidata"
+    },
+    "title.ko": {
+      "source": "wikidata"
+    },
+    "title.pt": {
+      "source": "wikidata"
+    },
+    "title.ru": {
+      "source": "wikidata"
+    },
+    "title.sv": {
+      "source": "wikidata"
+    },
+    "title.tr": {
+      "source": "wikidata"
+    },
+    "title.vi": {
+      "source": "wikidata"
+    },
+    "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
+      "source": "wikidata"
+    }
+  }
+}
