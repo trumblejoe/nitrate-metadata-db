@@ -41,6 +41,7 @@
     "sv": "Esmeralda är en mexikansk telenovela från 1997, med Leticia Calderón, Fernando Colunga, Enrique Lizalde, Laura Zapata och Ana Patricia Rojo i huvudrollerna.",
     "tr": "Esmeralda, 1997'de Televisa için Salvador Mejía Alejandre tarafından üretilen bir Meksika telenovela'sıdır. Delia Fiallo tarafından yaratılan aynı adlı 1970 Venezuela telenovela'sının uyarlamasıdır."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1997-05-05",
   "last_aired": "1997-11-26",
@@ -49,6 +50,9 @@
   ],
   "networks": [
     "Las Estrellas"
+  ],
+  "studios": [
+    "Grupo Televisa"
   ],
   "external_ids": {
     "imdb": "tt0211802",
@@ -267,6 +271,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -325,6 +332,9 @@
       "source": "wikidata"
     },
     "title.tr": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

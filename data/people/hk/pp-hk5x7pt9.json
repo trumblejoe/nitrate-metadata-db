@@ -13,6 +13,13 @@
     "sv": "Bert Selen",
     "zh": "伯特·沙倫"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Bert Jacobus Martinus Selen"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1985-08-30",
   "birth_place": "Kessel",
   "biography": {
@@ -50,6 +57,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -81,6 +91,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

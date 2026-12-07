@@ -86,6 +86,7 @@
     "vi": "Jake và những cướp biển vùng đất Hứa (nguyên tên tiếng Anh: Jake and the Never Land Pirates) là loạt phim hoạt hình cướp biển được phát sóng trên kênh Disney Junior.",
     "zh": "傑克與夢幻島海盜(Jake and the Never Land Pirates)是一部音樂劇動畫，在迪士尼青少年頻道播出。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2011-02-14",
   "last_aired": "2016-11-06",
@@ -96,10 +97,14 @@
     "Disney Jr.",
     "Disney Channel"
   ],
+  "studios": [
+    "Disney Television Animation"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://disneyjunior.com/jake-and-the-never-land-pirates",
   "external_ids": {
     "imdb": "tt1833403",
     "tmdb": "34891",
@@ -2994,6 +2999,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -3075,6 +3083,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -3139,6 +3150,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

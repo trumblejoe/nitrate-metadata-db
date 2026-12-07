@@ -62,6 +62,7 @@
     "vi": "Zig & Sharko là một bộ phim hoạt hình truyền hình câm thể loại hài hước của Pháp do Olivier Jean-Marie sáng tạo và hãng Xilam Animation sản xuất. Nội dung bộ phim xoay quanh cuộc chiến sinh tồn và rượt đuổi hài hước giữa Zig – một chú linh cẩu nâu sống trên hòn đảo hoang hoang vắng – và Sharko – một chú cá mập trắng lớn, nhằm giành lấy nàng tiên cá xinh đẹp Marina.",
     "zh": "《鯊魚哥》（英文名：Zig and Sharko）是一部由Xilam Animation製作的法國動畫。於台灣迪士尼頻道播出，另有配音版的《鯊魚哥說笑》。 香港ViuTVsix在2021年1月2日至5月15日播出第一季，同年5月16日起播出第二季，內容以15分鐘版本的《鯊魚哥與美人魚》為主。"
   },
+  "type": "scripted",
   "first_aired": "2012-12-21",
   "countries": [
     "FR"
@@ -71,10 +72,14 @@
     "Gulli",
     "M6"
   ],
+  "studios": [
+    "Xilam"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 7,
+  "homepage": "https://xilam.com/media/zig-sharko/?lang=en/",
   "external_ids": {
     "imdb": "tt2046005",
     "tmdb": "39952",
@@ -225,6 +230,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -291,6 +299,9 @@
     "runtime_minutes": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -349,6 +360,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

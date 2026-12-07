@@ -15,6 +15,13 @@
     "sv": "Sara Chase",
     "zh": "莎拉·潔絲"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "莎拉·雀斯"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1983",
   "birth_place": "Hartford",
   "biography": {
@@ -56,6 +63,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -93,6 +103,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

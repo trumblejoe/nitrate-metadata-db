@@ -17,6 +17,13 @@
     "ru": "Дина де Марко",
     "sv": "Dina de Marco"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Dinazar Núñez Jiménez"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1937-07-06",
   "death_date": "1998-06-17",
   "birth_place": "Mexico City",
@@ -62,6 +69,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -105,6 +115,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

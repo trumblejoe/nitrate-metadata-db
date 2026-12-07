@@ -61,6 +61,7 @@
     "sv": "K.C. Hemlig agent (originaltitel: K.C. Undercover) är en amerikansk ungdomsserie som hade premiär 2015 på Disney Channel och som efter tre säsonger avslutades 2018.",
     "uk": "Кей Сі. Під прикриттям — американський комедійний телесеріал, створений Корінн Маршалл, який транслювався на Disney Channel з 18 січня 2015 року по 2 лютого 2018 року. У серіалі зіграли Зендея, Вероніка Данн, Каміл Макфадден, Трініте Стокс, Теммі Таунсенд і Кадім Хардісон."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2015-01-18",
   "last_aired": "2018-02-02",
@@ -70,10 +71,14 @@
   "networks": [
     "Disney Channel"
   ],
+  "studios": [
+    "It's a Laugh Productions"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://disneychannel.disney.com/kc-undercover",
   "external_ids": {
     "imdb": "tt3598030",
     "tmdb": "61915",
@@ -3592,6 +3597,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -3664,6 +3672,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -3722,6 +3733,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

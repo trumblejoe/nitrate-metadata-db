@@ -15,6 +15,21 @@
     "sv": "Valentín Pimstein",
     "tr": "Valentín Pimstein"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Valentin Pimstein"
+    },
+    {
+      "lang": "ru",
+      "name": "Пимштейн, Валентин"
+    },
+    {
+      "lang": "tr",
+      "name": "Valentín Pimstein Weiner"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1925-08-09",
   "death_date": "2017-06-27",
   "birth_place": "Santiago",
@@ -60,6 +75,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -97,6 +115,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
