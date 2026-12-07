@@ -21,6 +21,13 @@
     "ru": "Эдвард Малхейр",
     "sv": "Edward Mulhare"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "Mulhare"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1923-04-08",
   "death_date": "1997-05-24",
   "birth_place": "Cork",
@@ -36,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q550703",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +71,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -121,6 +131,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

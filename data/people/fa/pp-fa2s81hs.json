@@ -4,6 +4,21 @@
     "en": "Trevor Salter",
     "ko": "트레버 솔터"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Trevor F. Salter"
+    },
+    {
+      "lang": "en",
+      "name": "Trevor Fitzgerald Salter"
+    },
+    {
+      "lang": "ko",
+      "name": "트레버 피츠제럴드 솔터"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1990",
   "birth_place": "San Diego",
   "external_ids": {
@@ -15,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q114109267",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -34,10 +49,16 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
     "name.ko": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

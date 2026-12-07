@@ -21,6 +21,13 @@
     "tr": "Jim McBride",
     "zh": "吉姆·麥克布萊德"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "吉姆·麥布萊"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1941-09-16",
   "birth_place": "New York City",
   "biography": {
@@ -35,7 +42,7 @@
     {
       "source": "wikidata",
       "id": "Q1670475",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -60,6 +67,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -117,6 +127,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

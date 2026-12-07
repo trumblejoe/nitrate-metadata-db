@@ -82,6 +82,7 @@
     "uk": "«Перворо́дні» (англ. The Originals) — американський телесеріал, який розробила Джулі Плек як спін-оф шоу «Щоденники вампіра», в центрі якого є кілька основних персонажів із серіалу.",
     "zh": "《創始吸血鬼》（英語：The Originals）是一部美國奇幻超自然科幻電視影集，2013年10月3日於CW電視網首播。本劇作為《噬血Y世代》的衍生劇，也是基於噬血Y世代宇宙擴展的第一部電視連續劇。故事主要講述吸血鬼狼人混血兒克勞斯·米卡森和他的家族捲入紐奧良的超自然政治當中。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2013-10-03",
   "last_aired": "2018-08-01",
@@ -90,6 +91,9 @@
   ],
   "networks": [
     "The CW"
+  ],
+  "studios": [
+    "Warner Bros. Television Studios"
   ],
   "genres": [
     "drama",
@@ -5348,12 +5352,125 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-07k49aan",
+      "title": {
+        "en": "The Awakening: Part 1"
+      },
+      "aired": "2014-11-10",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Originals episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-p8317are",
+      "title": {
+        "en": "The Awakening: Part 2"
+      },
+      "aired": "2014-11-17",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Originals episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-dq987krm",
+      "title": {
+        "en": "The Awakening: Part 3"
+      },
+      "aired": "2014-11-24",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Originals episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-16qreqes",
+      "title": {
+        "en": "The Awakening: Part 4"
+      },
+      "aired": "2014-12-08",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Originals episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-07k49aan",
+            "ep-p8317are",
+            "ep-dq987krm",
+            "ep-16qreqes"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -5471,14 +5588,32 @@
             "ep-6jyhf54n"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-07k49aan": {
+          "airs_before_season": 2,
+          "airs_before_episode": 7
+        },
+        "ep-16qreqes": {
+          "airs_before_season": 2,
+          "airs_before_episode": 10
+        },
+        "ep-dq987krm": {
+          "airs_before_season": 2,
+          "airs_before_episode": 9
+        },
+        "ep-p8317are": {
+          "airs_before_season": 2,
+          "airs_before_episode": 8
+        }
+      }
     }
   },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q4307100",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -5503,12 +5638,12 @@
     {
       "source": "wikipedia:en",
       "id": "List of The Originals episodes",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
       "id": "The Originals (TV series)",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -5711,6 +5846,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -5784,6 +5922,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

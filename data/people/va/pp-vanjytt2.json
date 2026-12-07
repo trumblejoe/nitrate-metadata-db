@@ -11,6 +11,21 @@
     "zh-Hans": "朴正學",
     "zh-Hant": "朴正赫"
   },
+  "other_names": [
+    {
+      "lang": "ja",
+      "name": "パク・ジョンハク"
+    },
+    {
+      "lang": "zh",
+      "name": "朴正学"
+    },
+    {
+      "lang": "zh",
+      "name": "鄭俊元"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1964-11-14",
   "external_ids": {
     "imdb": "nm1041145",
@@ -21,7 +36,7 @@
     {
       "source": "wikidata",
       "id": "Q16180846",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -35,6 +50,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -62,6 +80,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -16,6 +16,7 @@
     "sv": "Steve Coulter",
     "uk": "Стів Култер"
   },
+  "gender": "male",
   "birth_date": "1960-10-02",
   "birth_place": "Ottawa",
   "external_ids": {
@@ -27,7 +28,7 @@
     {
       "source": "wikidata",
       "id": "Q16298556",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -44,6 +45,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {

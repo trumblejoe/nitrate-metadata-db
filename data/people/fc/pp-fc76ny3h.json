@@ -9,6 +9,13 @@
     "ru": "Элби Марбер",
     "sv": "Albie Marber"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Марбер, Элби"
+    }
+  ],
+  "gender": "male",
   "birth_date": "2001-09-20",
   "external_ids": {
     "imdb": "nm6430326",
@@ -19,7 +26,7 @@
     {
       "source": "wikidata",
       "id": "Q106388225",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -33,6 +40,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {
@@ -54,6 +64,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

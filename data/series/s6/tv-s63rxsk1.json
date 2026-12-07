@@ -87,6 +87,7 @@
     "uk": "«Світляк» (англ. Firefly) — американський науково-фантастичний телесеріал, створений сценаристом та режисером Джоссом Відоном — творцем телесеріалів Баффі — переможниця вампірів та Енджел.",
     "zh": "《寧靜號》（英語：Firefly）是一部美國科幻電視劇，2002年9月20日於美國和加拿大首播，以傳統西部電影為原型，自然主義為設定，劇中大量使用中文，呈獻出一部與眾不同的科幻戲劇。此劇由喬斯·溫登自製自編自導，他與提姆·米尼爾（Tim Minear）共同擔任執行製片，他的製作公司「Mutant Enemy」也曾製作過電視劇《捉鬼者巴菲》和《夜行天使》。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2002-09-20",
   "last_aired": "2003-08-19",
@@ -95,6 +96,10 @@
   ],
   "networks": [
     "Fox Broadcasting Company"
+  ],
+  "studios": [
+    "Mutant Enemy Productions",
+    "20th Century Fox Television"
   ],
   "genres": [
     "western",
@@ -1634,7 +1639,7 @@
     {
       "source": "wikidata",
       "id": "Q11622",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -1870,6 +1875,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1943,6 +1951,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

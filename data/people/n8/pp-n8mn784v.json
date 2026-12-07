@@ -23,6 +23,13 @@
     "tr": "Tina Holmes",
     "zh": "蒂娜·荷姆斯"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Холмс, Тина"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1973-07-13",
   "birth_place": "New York City",
   "biography": {
@@ -37,7 +44,7 @@
     {
       "source": "wikidata",
       "id": "Q2599535",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -62,6 +69,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -125,6 +135,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

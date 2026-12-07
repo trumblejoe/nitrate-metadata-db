@@ -25,6 +25,13 @@
     "zh-Hans": "洪钟贤",
     "zh-Hant": "洪鐘賢"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Hong Jong Hyeon"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1990-02-02",
   "birth_place": "Seoul",
   "biography": {
@@ -39,7 +46,7 @@
     {
       "source": "wikidata",
       "id": "Q486578",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +71,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -133,6 +143,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

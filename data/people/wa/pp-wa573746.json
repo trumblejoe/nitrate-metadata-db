@@ -28,6 +28,33 @@
     "zh-Hans": "艾德·奥罗斯",
     "zh-Hant": "艾德·歐羅斯"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Edward Oross"
+    },
+    {
+      "lang": "cs",
+      "name": "Edward Orss"
+    },
+    {
+      "lang": "ru",
+      "name": "Эд О’Росс"
+    },
+    {
+      "lang": "zh",
+      "name": "埃德·奧斯"
+    },
+    {
+      "lang": "zh",
+      "name": "艾德·奧羅斯"
+    },
+    {
+      "lang": "zh",
+      "name": "艾德·欧罗斯"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1949-07-04",
   "birth_place": "Pittsburgh",
   "biography": {
@@ -42,7 +69,7 @@
     {
       "source": "wikidata",
       "id": "Q1262126",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -67,6 +94,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -145,6 +175,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

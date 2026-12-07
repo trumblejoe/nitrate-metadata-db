@@ -10,6 +10,13 @@
     "pt-BR": "Vince Howard",
     "ru": "Винс Ховард"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Vince House"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1929-07-21",
   "death_date": "2002-07-18",
   "birth_place": "St. Louis",
@@ -25,7 +32,7 @@
     {
       "source": "wikidata",
       "id": "Q7931521",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -55,6 +62,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -77,6 +87,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
