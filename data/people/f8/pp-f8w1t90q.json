@@ -17,6 +17,25 @@
     "ru": "Кэтрин Бёхер",
     "sv": "Katherine Boecher"
   },
+  "other_names": [
+    {
+      "lang": "fr",
+      "name": "Boecher"
+    },
+    {
+      "lang": "de",
+      "name": "Katherine Camille Boecher"
+    },
+    {
+      "lang": "de",
+      "name": "Pippi Boecher"
+    },
+    {
+      "lang": "de",
+      "name": "Pippi B."
+    }
+  ],
+  "gender": "female",
   "birth_date": "1981-08-10",
   "birth_place": "Beaumont",
   "external_ids": {
@@ -28,7 +47,7 @@
     {
       "source": "wikidata",
       "id": "Q3194025",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -45,6 +64,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -90,6 +112,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

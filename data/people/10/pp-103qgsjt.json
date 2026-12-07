@@ -27,6 +27,25 @@
     "zh-Hans": "詹姆斯·达伦",
     "zh-Hant": "詹姆斯·達倫"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "James William Ercolani"
+    },
+    {
+      "lang": "en",
+      "name": "Jimmy Darren"
+    },
+    {
+      "lang": "ja",
+      "name": "ジェームス・ダレン"
+    },
+    {
+      "lang": "ja",
+      "name": "ジェイムス・ダーレン"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1936-06-08",
   "death_date": "2024-09-02",
   "birth_place": "Philadelphia",
@@ -42,7 +61,7 @@
     {
       "source": "wikidata",
       "id": "Q1345794",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -70,6 +89,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -145,6 +167,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

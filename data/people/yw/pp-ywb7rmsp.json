@@ -23,6 +23,29 @@
     "tr": "Carol Potter",
     "uk": "Керол Поттер"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Carol Elizabeth Potter"
+    },
+    {
+      "lang": "de",
+      "name": "Carol Potter Eastman"
+    },
+    {
+      "lang": "sv",
+      "name": "Potter"
+    },
+    {
+      "lang": "ru",
+      "name": "Поттер, Кэрол"
+    },
+    {
+      "lang": "ko",
+      "name": "캐롤 포터"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1948-05-21",
   "birth_place": "New York City",
   "biography": {
@@ -37,7 +60,7 @@
     {
       "source": "wikidata",
       "id": "Q242440",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -62,6 +85,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -125,6 +151,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

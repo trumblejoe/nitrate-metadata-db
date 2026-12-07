@@ -3,6 +3,7 @@
   "name": {
     "en": "Frank Thackery"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0856845",
     "wikidata": "Q140248625"
@@ -11,7 +12,7 @@
     {
       "source": "wikidata",
       "id": "Q140248625",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -19,6 +20,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

@@ -17,6 +17,13 @@
     "tr": "John McPherson",
     "zh": "约翰·麦克弗森"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John Alan McPherson"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1941-12-30",
   "death_date": "2007-12-21",
   "birth_place": "Los Angeles",
@@ -32,7 +39,7 @@
     {
       "source": "wikidata",
       "id": "Q1225238",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -60,6 +67,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -105,6 +115,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -22,6 +22,25 @@
     "zh": "艾伦·穆尔黑德",
     "zh-Hant": "亞倫・穆赫德"
   },
+  "other_names": [
+    {
+      "lang": "el",
+      "name": "Άαρον Σκοτ Μούρχεντ"
+    },
+    {
+      "lang": "ru",
+      "name": "Мурхед, Аарон"
+    },
+    {
+      "lang": "zh",
+      "name": "亞倫·穆赫德"
+    },
+    {
+      "lang": "zh",
+      "name": "亞倫·摩爾黑德"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1987-12-17",
   "birth_place": "Tampa",
   "biography": {
@@ -36,7 +55,7 @@
     {
       "source": "wikidata",
       "id": "Q17285309",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +80,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -121,6 +143,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

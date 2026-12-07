@@ -121,6 +121,7 @@
     "vi": "Thuần huyết (tên gốc tiếng Anh: True Blood) là bộ phim viễn tưởng kinh dị Mỹ được sản xuất dưới tay của Alan Ball dựa trên bộ tiểu thuyết The Southern Vampire Mysteries của Charlaine Harris.",
     "zh": "《真愛如血》（英語：True Blood）是一部由艾倫·鮑爾開創的美國恐怖奇幻電視劇。根據莎蓮·哈里斯的暢銷系列小説《南方吸血鬼謎案》所改編。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2008-09-07",
   "last_aired": "2014-08-24",
@@ -130,6 +131,9 @@
   "networks": [
     "HBO"
   ],
+  "studios": [
+    "HBO"
+  ],
   "genres": [
     "fantasy",
     "horror",
@@ -137,6 +141,7 @@
     "romance"
   ],
   "runtime_minutes": 55,
+  "homepage": "https://www.hbo.com/true-blood",
   "external_ids": {
     "imdb": "tt0844441",
     "tmdb": "10545",
@@ -6153,7 +6158,7 @@
     {
       "source": "wikidata",
       "id": "Q186219",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -6317,6 +6322,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -6413,6 +6421,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -6495,6 +6506,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

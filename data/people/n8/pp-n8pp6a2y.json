@@ -18,6 +18,17 @@
     "ru": "Сара Скотт",
     "sv": "Sarah Scott"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Sarah M. Scott"
+    },
+    {
+      "lang": "de",
+      "name": "Pia Scott"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1983-09-28",
   "birth_place": "Lincoln",
   "external_ids": {
@@ -29,7 +40,7 @@
     {
       "source": "wikidata",
       "id": "Q2224495",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -46,6 +57,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -94,6 +108,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

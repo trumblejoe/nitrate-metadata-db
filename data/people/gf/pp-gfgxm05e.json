@@ -16,6 +16,13 @@
     "ru": "Харви Фрост",
     "sv": "Harvey Frost"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "F. Harvey Frost"
+    }
+  ],
+  "gender": "male",
   "birth_place": "Hampstead",
   "external_ids": {
     "imdb": "nm0296501",
@@ -26,7 +33,7 @@
     {
       "source": "wikidata",
       "id": "Q3128032",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -40,6 +47,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -82,6 +92,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

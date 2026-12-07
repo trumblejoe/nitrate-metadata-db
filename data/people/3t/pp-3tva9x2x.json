@@ -17,6 +17,13 @@
     "sv": "Andrew Black",
     "tr": "Andrew Black"
   },
+  "other_names": [
+    {
+      "lang": "nb",
+      "name": "Andy Black"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1974",
   "biography": {
     "en": "Andrew Black (born 1974) is a Scottish film director."
@@ -30,7 +37,7 @@
     {
       "source": "wikidata",
       "id": "Q2846563",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -52,6 +59,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -97,6 +107,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

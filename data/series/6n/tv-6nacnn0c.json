@@ -260,6 +260,7 @@
     "vi": "CSI: NY (tạm dịch: Đội điều tra hiện trường: New York) là một bộ phim truyền hình hình sự, trinh thám nhiều tập khởi chiếu từ ngày 22 tháng 9 năm 2004 trên kênh truyền hình CBS.",
     "zh": "《CSI犯罪現場：紐約》（英語：CSI: New York，簡稱CSI: NY）是一部美國刑事電視影集，首播於2004年9月22日。它是《CSI犯罪現場》的第二個衍生影集（spinoff）。首次出現是在《CSI犯罪現場: 邁阿密－CSI: Miami》第二季的23集（NonStop），劇中主角何瑞修（Horatio Caine）前往紐約市追捕一名從邁阿密逃逸的謀殺嫌犯。有趣的是，影集在美國播映的時段與國家廣播公司的《法網遊龍》（Law & Order）一樣，而後者是以紐約市為舞臺的老牌犯罪影集。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2004-09-22",
   "last_aired": "2013-02-22",
@@ -269,11 +270,15 @@
   "networks": [
     "CBS"
   ],
+  "studios": [
+    "CBS"
+  ],
   "genres": [
     "crime",
     "drama"
   ],
   "runtime_minutes": 43,
+  "homepage": "https://www.cbs.com/primetime/csi_ny/",
   "external_ids": {
     "imdb": "tt0395843",
     "tmdb": "2458",
@@ -10692,7 +10697,7 @@
     {
       "source": "wikidata",
       "id": "Q192259",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -10851,6 +10856,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -10944,6 +10952,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -11026,6 +11037,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

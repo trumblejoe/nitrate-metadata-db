@@ -9,6 +9,17 @@
     "nl": "Jon Collin Barclay",
     "ru": "Джон Коллин"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jon Collin"
+    },
+    {
+      "lang": "cs",
+      "name": "Jon Barclay"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm1661218",
     "tmdb": "1099879",
@@ -18,7 +29,7 @@
     {
       "source": "wikidata",
       "id": "Q24250892",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -29,6 +40,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -50,6 +64,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

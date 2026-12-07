@@ -58,6 +58,7 @@
     "uk": "Пан Робот або Містер Робот (англ. Mr. Robot) — американський психологічний серіал, створений Семом Есмейлом для USA Network, який транслювався з 24 червня 2015 по 22 грудня 2019 року.",
     "zh": "《黑客军团》（英語：Mr. Robot，台湾译《骇客军团》）是一部由山姆·艾斯梅爾開創，於2015年6月24日在USA電視台開播的美国心理犯罪惊悚電視劇。本劇試播集提前於2015年5月27日在網路上釋出。在首播之前，本劇已获第2季续订。2016年8月16日，USA宣布續訂第3季。 2017年12月13日，USA宣布續訂第4季。。2018年8月，確定第4季會在2019年播放，共有13集，而且也是最後一季。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2015-06-24",
   "last_aired": "2019-12-22",
@@ -67,10 +68,15 @@
   "networks": [
     "USA Network"
   ],
+  "studios": [
+    "Universal Content Productions",
+    "Anonymous Content"
+  ],
   "genres": [
     "drama",
     "thriller"
   ],
+  "homepage": "https://www.whoismrrobot.com/",
   "external_ids": {
     "imdb": "tt4158110",
     "tmdb": "62560",
@@ -3121,7 +3127,7 @@
     {
       "source": "wikidata",
       "id": "Q18844729",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -3265,6 +3271,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -3346,6 +3355,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -3419,6 +3431,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

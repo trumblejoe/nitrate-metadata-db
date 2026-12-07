@@ -12,6 +12,17 @@
     "ru": "Георг Фенэди",
     "sv": "Georg Fenady"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "George Feandy"
+    },
+    {
+      "lang": "en",
+      "name": "George Fenady"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1930-06-29",
   "death_date": "2008-05-29",
   "external_ids": {
@@ -23,7 +34,7 @@
     {
       "source": "wikidata",
       "id": "Q104388787",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -40,6 +51,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -70,6 +84,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

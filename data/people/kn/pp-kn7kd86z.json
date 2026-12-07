@@ -19,6 +19,21 @@
     "zh-Hans": "贝薇莉·埃利奥特",
     "zh-Hant": "貝薇莉·埃利奧特"
   },
+  "other_names": [
+    {
+      "lang": "fr",
+      "name": "Beverley Elliot"
+    },
+    {
+      "lang": "fr",
+      "name": "Beverly Elliott"
+    },
+    {
+      "lang": "ja",
+      "name": "ビバリー・エリオット"
+    }
+  ],
+  "gender": "female",
   "birth_place": "Listowel",
   "external_ids": {
     "imdb": "nm0254379",
@@ -29,7 +44,7 @@
     {
       "source": "wikidata",
       "id": "Q2900378",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -43,6 +58,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -94,6 +112,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

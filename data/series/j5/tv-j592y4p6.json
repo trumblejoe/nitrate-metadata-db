@@ -107,6 +107,7 @@
     "vi": "Ngày xửa ngày xưa (tiếng Anh: Once Upon a Time) là một bộ phim truyền hình cổ tích của Mỹ, phát sóng chính thức trên ABC. Loạt phim được tạo ra bởi hai tác giả của Tron: Legacy (Trò chơi Ảo giác) và Mất tích, Edward Kitsis và Adam Horowitz.",
     "zh": "《童話鎮》（英語：Once Upon a Time 又譯：傳說、童話歸來、童話小镇；直譯為在很久很久以前）是一部於2011年-2018年在ABC電視台播出美國童話電視劇。本劇由Edward Kitsis和Adam Horowitz開發。2013年推出衍生劇《奇境傳說》。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2011-10-23",
   "last_aired": "2018-05-18",
@@ -115,6 +116,9 @@
   ],
   "networks": [
     "American Broadcasting Company"
+  ],
+  "studios": [
+    "ABC Signature"
   ],
   "genres": [
     "fantasy",
@@ -12049,7 +12053,7 @@
     {
       "source": "wikidata",
       "id": "Q23673",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -12309,6 +12313,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -12397,6 +12404,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

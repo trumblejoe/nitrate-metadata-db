@@ -28,6 +28,21 @@
     "zh": "約翰·諾伯",
     "zh-Hans": "约翰·诺伯"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "Noble"
+    },
+    {
+      "lang": "ru",
+      "name": "Ноубл, Джон"
+    },
+    {
+      "lang": "zh",
+      "name": "約翰·諾貝爾"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1948-08-20",
   "birth_place": "Port Pirie",
   "biography": {
@@ -42,7 +57,7 @@
     {
       "source": "wikidata",
       "id": "Q312399",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -67,6 +82,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -145,6 +163,9 @@
       "source": "wikidata"
     },
     "name.zh-Hans": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

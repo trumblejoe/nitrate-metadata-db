@@ -9,6 +9,7 @@
     "nl": "Carlo Bernard",
     "ru": "Карло Бернард"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0076166",
     "tmdb": "121479",
@@ -18,7 +19,7 @@
     {
       "source": "wikidata",
       "id": "Q21694263",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -29,6 +30,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

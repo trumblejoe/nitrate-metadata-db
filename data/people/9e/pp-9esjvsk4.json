@@ -25,6 +25,17 @@
     "zh-Hans": "妮莎·加納特拉",
     "zh-Hant": "妮莎·嘉娜卓"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "尼莎·加纳特拉"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "妮莎·迦納特拉"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1974-06-25",
   "birth_place": "Vancouver",
   "biography": {
@@ -39,7 +50,7 @@
     {
       "source": "wikidata",
       "id": "Q1261154",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +75,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -133,6 +147,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

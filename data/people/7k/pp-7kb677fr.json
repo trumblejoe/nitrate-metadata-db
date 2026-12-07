@@ -9,6 +9,7 @@
     "nl": "Tom Kauffman",
     "ru": "Том Кауффман"
   },
+  "gender": "male",
   "birth_place": "Hastings",
   "external_ids": {
     "imdb": "nm3171597",
@@ -19,7 +20,7 @@
     {
       "source": "wikidata",
       "id": "Q47517202",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -33,6 +34,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

@@ -12,16 +12,18 @@
     "sv": "Dana Ledoux Miller",
     "uk": "Дана Леду Міллер"
   },
+  "gender": "female",
   "birth_date": "1982-12-29",
   "external_ids": {
     "imdb": "nm2834849",
+    "tmdb": "1513971",
     "wikidata": "Q21694269"
   },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q21694269",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -31,7 +33,13 @@
     "external_ids.imdb": {
       "source": "wikidata"
     },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {

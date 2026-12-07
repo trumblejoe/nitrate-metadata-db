@@ -7,6 +7,7 @@
     "nb": "Dana Calvo",
     "sv": "Dana Calvo"
   },
+  "gender": "female",
   "external_ids": {
     "wikidata": "Q21694267"
   },
@@ -14,11 +15,14 @@
     {
       "source": "wikidata",
       "id": "Q21694267",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
