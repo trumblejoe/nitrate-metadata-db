@@ -59,6 +59,7 @@
     "vi": "Devil May Cry (デビル メイ クライ) là loạt anime vào năm 2007 do hãng MADHOUSE sản xuất, được chuyển thể từ trò chơi điện tử khá nổi tiếng của hãng Capcom. Phim được trình chiếu lần đầu trên hệ thống TV WOWOW tại Nhật Bản vào ngày 14 tháng 6 năm 2007 và tổng cộng có 12 tập.",
     "zh": "《惡魔獵人》（日語：デビルメイクライ）是由卡普空的遊戲《惡魔獵人系列》改編的日本電視動畫，由動畫公司MADHOUSE製作於2007年6月14日至9月6日期間共播放12集。故事背景發生在《惡魔獵人》和《惡魔獵人2》之間的某個時間點。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2007-06-14",
   "last_aired": "2007-09-06",
@@ -68,11 +69,15 @@
   "networks": [
     "WOWOW"
   ],
+  "studios": [
+    "Madhouse"
+  ],
   "genres": [
     "action",
     "anime",
     "horror"
   ],
+  "homepage": "http://dmc-tv.com/",
   "external_ids": {
     "anidb": "4776",
     "imdb": "tt1048049",
@@ -584,6 +589,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -650,6 +658,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -705,6 +716,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

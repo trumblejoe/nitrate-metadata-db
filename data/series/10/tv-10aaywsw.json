@@ -48,6 +48,7 @@
     "tr": "Rebelde (Rebel olarak da bilinir) Meksika yapımı televizyon dizisidir. Aslında Arjantin'de yayınlanan Rebelde Way adlı yapımın Meksika uyarlamasıdır.3 sezon boyunca yayınlanmış olan dizinin son bölümü 2 Haziran 2006 tarihinde yayınlanmıştır.",
     "uk": "«Бунтарі» (ісп. Rebelde) — мексиканська теленовела виробництва Televisa. Прем'єрний показ відбувся на каналі Las Estrellas 4 жовтня 2004 — 2 червня 2006 років. Римейк аргентинського телесеріалу «Буремний шлях» (2002—2003)."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2004-10-04",
   "last_aired": "2006-06-02",
@@ -57,10 +58,14 @@
   "networks": [
     "Las Estrellas"
   ],
+  "studios": [
+    "Grupo Televisa"
+  ],
   "genres": [
     "drama"
   ],
   "runtime_minutes": 40,
+  "homepage": "http://www.esmas.com/rebelde/",
   "external_ids": {
     "imdb": "tt0414766",
     "tmdb": "12637",
@@ -214,6 +219,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -271,6 +279,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -326,6 +337,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

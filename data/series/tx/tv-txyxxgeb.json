@@ -101,6 +101,7 @@
     "uk": "Король тигрів: Вбивство, хаос та божевілля (З заголовком на екрані як просто Король тигрів , або Tiger King) — це американський кримінальний документальний мінісеріал оснований на реальних подіях про життя зоопарку Джо Екзотика. Він вийшов на Netflix 20 березня 2020 року. Цей серіал фокусується на невеликому, але глибоко взаємопов'язаному суспільстві природоохоронців великих котів, таких як Керол Баскін, власниця Big Cat Rescue, та колекціонерів, таких як Джо Екзотик, яких Баскін звинувачує у зловживанні та експлуатації диких тварин.",
     "zh": "《养虎为患》（英語：Tiger King，港台译《虎王》），原名《虎王：谋杀，混乱与疯狂》（英語：Tiger King: Murder, Mayhem and Madness）是记述动物园看护怪人乔的2020年美国真实犯罪题材系列纪录片。影片于2020年3月20日在Netflix上线。影片聚焦了由大猫保护主义者卡萝尔·巴斯金等人组成的小型救援组织大猫救援，与被巴斯金指控虐待剥削野生动物的怪人乔等野生动物收藏家直接的矛盾冲突。由乔尔·麦克哈尔主持的特辑于2020年4月12日上线，内容为专访参与纪录片的人士。"
   },
+  "type": "documentary",
   "status": "ended",
   "first_aired": "2020-03-20",
   "last_aired": "2020-04-12",
@@ -461,12 +462,44 @@
           "source": "wikipedia:en"
         }
       }
+    },
+    {
+      "id": "ep-ffx38k6b",
+      "title": {
+        "en": "The Tiger King and I"
+      },
+      "aired": "2020-04-12",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Tiger King",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-ffx38k6b"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -497,7 +530,12 @@
             "ep-b56e5ga2"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-ffx38k6b": {
+          "airs_after_season": 1
+        }
+      }
     }
   },
   "sources": [
@@ -767,6 +805,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

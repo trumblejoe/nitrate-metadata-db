@@ -110,6 +110,7 @@
     "vi": "Yu-Gi-Oh! 5D's (遊☆戯☆王5D's（ファイブディーズ）, Yūgiō Faibu Dīzu, \"Vua trò chơi: năm con rồng toả sáng\") là một seri thuộc Yu-Gi-Oh! được bắt đầu phát sóng ở Nhật Bản từ 2 tháng 4 năm 2008, và thay thế Yu-Gi-Oh! GX (phát sóng với tên Yu-Gi-Oh! Duel Monsters GX ở Nhật Bản). 5D's cũng là seri Yu-Gi-Oh! đầu tiên được chiếu trên màn ảnh rộng.",
     "zh": "《遊戲王5D's》（日語：遊☆戯☆王5D's）是《遊戲王》系列動畫之一，自2008年4月2日起在日本首播，於2011年3月30日完結，全劇154集。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2008-04-02",
   "last_aired": "2011-03-30",
@@ -119,11 +120,15 @@
   "networks": [
     "TV Tokyo"
   ],
+  "studios": [
+    "Gallop"
+  ],
   "genres": [
     "action",
     "anime"
   ],
   "runtime_minutes": 23,
+  "homepage": "http://www.tv-tokyo.co.jp/contents/yugioh/index2.html",
   "external_ids": {
     "anidb": "5739",
     "imdb": "tt1196094",
@@ -5066,12 +5071,91 @@
           "source": "wikipedia:en"
         }
       }
+    },
+    {
+      "id": "ep-3w62vv4z",
+      "title": {
+        "en": "Evolving Duel! Stardust Dragon Vs. Red Dragon Archfiend / Evolving Duel! Stardust VS Red Demons",
+        "ja": "進化する決闘！ スターダスト VS レッド・デーモンズ"
+      },
+      "overview": {
+        "en": "Shown at the 2008 Jump Festa anime tour, this non-canon episode features a turbo duel between Yusei Fudo and Jack Atlas, promoting the Crimson Crisis booster packs from the trading card game. Yusei and Jack summon their Stardust Dragon and Red Dragon Archfiend respectively and power them up to their Assault Modes. They both then face off against each other, with both of them at a stalemate, until Yusei plays the trap card Synchro Destructor, from his Graveyard. During his turn, Yusei has Stardust Dragon attack Red Dragon Archfiend, destroying Jack's monster, and then activates Synchro Destructor, whose effect reduces Jack's remaining life points down to 0, resulting in Yusei being the winner."
+      },
+      "aired": "2008-11-25",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Yu-Gi-Oh! 5D's episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        },
+        "title.ja": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-sjqac97q",
+      "title": {
+        "en": "Yu-Gi-Oh! Bonds Beyond Time / Yu-Gi-Oh! Movie: Super Fusion! Bonds that Transcend Time",
+        "ja": "劇場版 遊☆戯☆王 ～超融合！時空を越えた絆～"
+      },
+      "overview": {
+        "en": "This movie takes place near the end of Season 3, right before the events of Crash Town (Episodes 86-92). Yusei Fudo travels back in time and fights alongside Yugi Muto, and Jaden Yuki, to stop a new enemy named Paradox from destroying the future of dueling, by ruining the past. This canon movie follows the plot line developed in 3 of the Yu-Gi-Oh! franchise's anime series: Yu-Gi-Oh! Duel Monsters, Yu-Gi-Oh! GX, and Yu-Gi-Oh! 5D's."
+      },
+      "aired": "2010-01-23",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Yu-Gi-Oh! 5D's episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        },
+        "title.ja": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-3w62vv4z",
+            "ep-sjqac97q"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -5251,7 +5335,17 @@
             "ep-8z89yfpn"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-3w62vv4z": {
+          "airs_before_season": 2,
+          "airs_before_episode": 9
+        },
+        "ep-sjqac97q": {
+          "airs_before_season": 4,
+          "airs_before_episode": 2
+        }
+      }
     }
   },
   "sources": [
@@ -5390,6 +5484,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -5462,6 +5559,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -5523,6 +5623,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
