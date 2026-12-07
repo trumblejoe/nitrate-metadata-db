@@ -4879,30 +4879,6 @@
       }
     },
     {
-      "id": "ep-t118wrvb",
-      "title": {
-        "en": "The Maquis"
-      },
-      "overview": {
-        "en": "Federation colonists reject a treaty with Cardassia and take matters into their own hands, forming a terrorist group called 'The Maquis'. Federation colonists reject a treaty with Cardassia and take matters into their own hands by planning to destroy a weapons depot at the Cardassian Bryma colony."
-      },
-      "sources": [
-        {
-          "source": "wikipedia:en",
-          "id": "List of Star Trek: Deep Space Nine episodes",
-          "retrieved": "2026-12-06"
-        }
-      ],
-      "provenance": {
-        "overview.en": {
-          "source": "wikipedia:en"
-        },
-        "title.en": {
-          "source": "wikipedia:en"
-        }
-      }
-    },
-    {
       "id": "ep-c8ye6yd5",
       "title": {
         "en": "The Maquis"
@@ -4910,14 +4886,18 @@
       "overview": {
         "en": "Federation colonists reject a treaty with Cardassia and take matters into their own hands, forming a terrorist group called 'The Maquis'. Federation colonists reject a treaty with Cardassia and take matters into their own hands by planning to destroy a weapons depot at the Cardassian Bryma colony."
       },
+      "aired": "1994-05-01",
       "sources": [
         {
           "source": "wikipedia:en",
           "id": "List of Star Trek: Deep Space Nine episodes",
-          "retrieved": "2026-12-06"
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "overview.en": {
           "source": "wikipedia:en"
         },
@@ -20233,6 +20213,104 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-jtsbw53x",
+      "title": {
+        "cs": "Makisté",
+        "de": "Der Maquis",
+        "en": "The Maquis",
+        "fi": "Maquis",
+        "it": "La ribellione"
+      },
+      "overview": {
+        "cs": "Makisté (v anglickém originále The Maquis; v původním českém překladu Makvis) je dvoudílná, v pořadí dvacátá a dvacátá první epizoda druhé sezóny seriálu Star Trek: Stanice Deep Space Nine.",
+        "de": "Der Maquis (Originaltitel: The Maquis) ist eine Doppelfolge der US-amerikanischen Science-Fiction-Fernsehserie Star Trek: Deep Space Nine. Es handelt sich um die 20. und die 21. Folge der zweiten Staffel. Sie wurde in den Vereinigten Staaten über Syndication vermarktet und erstmals am 24. April und 1. Mai 1994 auf verschiedenen Fernsehsendern ausgestrahlt. In Deutschland war sie zum ersten Mal am 23. und 26. September 1994 in einer synchronisierten Fassung auf Sat.1 zu sehen.",
+        "en": "Federation colonists reject a treaty with Cardassia and take matters into their own hands, forming a terrorist group called 'The Maquis'. Federation colonists reject a treaty with Cardassia and take matters into their own hands by planning to destroy a weapons depot at the Cardassian Bryma colony."
+      },
+      "aired": "1994-04-24",
+      "external_ids": {
+        "wikidata": "Q7750266"
+      },
+      "credits": [
+        {
+          "person": "pp-s2rvva32",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-whxbnyp1",
+          "role": "director"
+        },
+        {
+          "person": "pp-8e78htxt",
+          "role": "director"
+        },
+        {
+          "person": "pp-vf9pssyg",
+          "role": "writer"
+        },
+        {
+          "person": "pp-we4jejzq",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q7750266",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:cs",
+          "id": "Makisté (Star Trek: Stanice Deep Space Nine)",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:de",
+          "id": "Der Maquis",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Star Trek: Deep Space Nine episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.cs": {
+          "source": "wikipedia:cs"
+        },
+        "overview.de": {
+          "source": "wikipedia:de"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.cs": {
+          "source": "wikidata"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.fi": {
+          "source": "wikidata"
+        },
+        "title.it": {
+          "source": "wikidata"
+        }
+      }
     }
   ],
   "orderings": {
@@ -20286,7 +20364,7 @@
             "ep-pf9z6hsp",
             "ep-brtqkjdd",
             "ep-5cbvdhzp",
-            "ep-t118wrvb",
+            "ep-jtsbw53x",
             "ep-c8ye6yd5",
             "ep-9rydq244",
             "ep-rmwmwrh3",
@@ -20482,12 +20560,12 @@
     {
       "source": "wikipedia:en",
       "id": "List of Star Trek: Deep Space Nine episodes",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
       "id": "Star Trek: Deep Space Nine",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
