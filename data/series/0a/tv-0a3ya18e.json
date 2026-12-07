@@ -104,6 +104,7 @@
     "ru": "«Я́, Кла́вдий» (англ. I, Claudius) — мини-сериал производства Би-би-си (1976), поставленный режиссёром Хербертом Уайзом, экранизация одноимённого романа Роберта Грейвза и его продолжения «Божественный Клавдий».",
     "sv": "Jag, Claudius (originaltitel: I, Claudius) är en brittisk TV-serie från 1976. Den handlar om kejsar Claudius liv, med Derek Jacobi i titelrollen och regisserad av Herbert Wise. Serien hade 12 avsnitt, varav det första hade dubbel programlängd. Den bygger på Robert Graves romaner Jag, Claudius (1934) och Claudius – guden och hans hustru Messalina (1934)."
   },
+  "type": "miniseries",
   "status": "ended",
   "first_aired": "1976-09-20",
   "last_aired": "1976-12-06",
@@ -112,6 +113,10 @@
   ],
   "networks": [
     "BBC Two"
+  ],
+  "studios": [
+    "BBC",
+    "London Films"
   ],
   "genres": [
     "drama",
@@ -416,6 +421,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -468,6 +476,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -60,6 +60,7 @@
     "uk": "Області темряви або Без меж (англ. Limitless) — американська драмедія, на основі фільму з однойменною назвою 2011 року, прем'єра якого відбулася 22 вересня 2015 року на каналі CBS, з Джейком Макдорманом, Дженніфер Карпентер, Гіллом Гарпером і Мері Елізабет Мастрантоніо в головних ролях.",
     "zh": "《藥命效應》（英語：Limitless）是一部美国电视剧，于2015年9月22日在CBS首播。 本劇是改編自小說《The Dark Fields》的同名電影的續集，故事設定於電影版的四年後。2015年10月23日宣布預訂第一季全季22集。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2015-09-22",
   "last_aired": "2016-04-26",
@@ -69,11 +70,17 @@
   "networks": [
     "CBS"
   ],
+  "studios": [
+    "CBS Studios",
+    "K/O Paper Products",
+    "Relativity Media"
+  ],
   "genres": [
     "drama",
     "science_fiction",
     "action"
   ],
+  "homepage": "https://www.paramountplus.com/shows/limitless/",
   "external_ids": {
     "imdb": "tt4422836",
     "tmdb": "62687",
@@ -2406,6 +2413,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2481,6 +2491,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -2542,6 +2555,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

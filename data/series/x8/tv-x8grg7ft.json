@@ -79,6 +79,7 @@
     "uk": "«Велике кохання» (англ. Big Love) — це американська телевізійна драма каналу HBO про вигадану сім'ю мормонів-фундаменталістів, що проживає в Юті і практикує полігамію. В серіалі знімалися Білл Пекстон, Хлоя Севіньї, Джінн Тріпплхорн, Джінніфер Ґудвін, Гаррі Дін Стентон, Аманда Сейфрід, Дуглас Сміт, Грейс Забріскі та Метт Росс.",
     "zh": "《三棲大丈夫》（英語：Big Love）是由HBO製作的一部電視劇，於2006年3月至2011年3月之間播出，戲劇主題是有關一個美國猶他州摩門教基本教義派，又奉行一夫多妻制的生活的家庭之中，所發生的故事，主要演員包括比爾·派斯頓、珍妮·翠柏虹、科洛·塞維尼、吉妮佛·古德溫、亞曼達·塞佛瑞、布魯斯·鄧恩等。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2006-03-12",
   "last_aired": "2011-03-20",
@@ -92,6 +93,7 @@
     "drama"
   ],
   "runtime_minutes": 50,
+  "homepage": "http://www.hbo.com/big-love",
   "external_ids": {
     "imdb": "tt0421030",
     "tmdb": "4392",
@@ -3469,12 +3471,116 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-7m5rf9cr",
+      "title": {
+        "en": "Post-Partum"
+      },
+      "overview": {
+        "en": "Set 5 years prior to season one – shows Nicki worrying about her place in the family after giving birth to son Wayne."
+      },
+      "aired": "2007-06-04",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Big Love episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-7zztn2vt",
+      "title": {
+        "en": "Meet the Babysitter"
+      },
+      "overview": {
+        "en": "Set 3 years prior to season one – introduces the clan to Margene, an ex-Home Plus employee who takes a job as the family's babysitter."
+      },
+      "aired": "2007-06-04",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Big Love episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-fwexm4cd",
+      "title": {
+        "en": "Moving Day"
+      },
+      "overview": {
+        "en": "Set 14 months prior to season one – finds the three wives teaming up to try to convince Bill to move to a bigger residence."
+      },
+      "aired": "2007-06-04",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Big Love episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-7m5rf9cr",
+            "ep-7zztn2vt",
+            "ep-fwexm4cd"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -3553,7 +3659,18 @@
             "ep-nxtr8f5s"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-7m5rf9cr": {
+          "airs_after_season": 1
+        },
+        "ep-7zztn2vt": {
+          "airs_after_season": 1
+        },
+        "ep-fwexm4cd": {
+          "airs_after_season": 1
+        }
+      }
     }
   },
   "sources": [
@@ -3575,6 +3692,11 @@
     {
       "source": "wikipedia:en",
       "id": "Big Love",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Big Love episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -3689,6 +3811,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -3696,7 +3821,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -3825,6 +3950,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

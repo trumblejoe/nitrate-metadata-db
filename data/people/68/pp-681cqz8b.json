@@ -15,6 +15,49 @@
     "zh-Hans": "乔恩·史都华",
     "zh-Hant": "喬恩·史都華"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jonathan \"Jon\" Stewart"
+    },
+    {
+      "lang": "en",
+      "name": "Jonathan Stuart Leibowitz"
+    },
+    {
+      "lang": "en",
+      "name": "Jonathan Stewart"
+    },
+    {
+      "lang": "sv",
+      "name": "Stewart"
+    },
+    {
+      "lang": "ru",
+      "name": "Стюарт, Джон"
+    },
+    {
+      "lang": "ar",
+      "name": "جون ستيوارت كوميدي أمريكي"
+    },
+    {
+      "lang": "he",
+      "name": "ג'ונתן סטוארט לייבוביץ"
+    },
+    {
+      "lang": "ja",
+      "name": "ジョナサン・スチュアート・レイボビッツ"
+    },
+    {
+      "lang": "ja",
+      "name": "ジョン・スチュアート・レイボヴィッツ"
+    },
+    {
+      "lang": "ja",
+      "name": "ジョナサン・レイボビッツ"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1962-11-28",
   "birth_place": "New York City",
   "biography": {
@@ -56,6 +99,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -93,6 +139,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

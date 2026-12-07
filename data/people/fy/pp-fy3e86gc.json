@@ -19,6 +19,13 @@
     "ru": "Джон Пол",
     "sv": "John Paul"
   },
+  "other_names": [
+    {
+      "lang": "cs",
+      "name": "John E. Paul"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1921-04-20",
   "death_date": "1995-02-23",
   "birth_place": "Hertfordshire",
@@ -62,6 +69,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -113,6 +123,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
