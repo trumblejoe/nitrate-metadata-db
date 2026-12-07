@@ -25,6 +25,17 @@
     "zh-Hans": "劳伦斯·康纳",
     "zh-Hant": "勞倫斯·康納"
   },
+  "other_names": [
+    {
+      "lang": "cs",
+      "name": "Lawrence M. Konner"
+    },
+    {
+      "lang": "ru",
+      "name": "Коннер, Лоуренс"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1949-09-14",
   "birth_place": "Brooklyn",
   "biography": {
@@ -39,7 +50,7 @@
     {
       "source": "wikidata",
       "id": "Q4572341",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +75,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -133,6 +147,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

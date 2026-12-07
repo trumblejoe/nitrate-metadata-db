@@ -13,6 +13,17 @@
     "zh-Hans": "萨川昭夫",
     "zh-Hant": "薩川昭夫"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Сацукава, Акио"
+    },
+    {
+      "lang": "ja",
+      "name": "さつかわ あきお"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1962-01-05",
   "birth_place": "Hyōgo Prefecture",
   "external_ids": {
@@ -24,7 +35,7 @@
     {
       "source": "wikidata",
       "id": "Q11622273",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -41,6 +52,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {
@@ -74,6 +88,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

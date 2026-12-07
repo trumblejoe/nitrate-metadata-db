@@ -25,6 +25,25 @@
     "zh-Hans": "朱莉·皮莱克",
     "zh-Hant": "朱莉·皮萊克"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Плек, Джули"
+    },
+    {
+      "lang": "zh",
+      "name": "茱莉‧普雷克"
+    },
+    {
+      "lang": "zh",
+      "name": "朱莉·普莱克"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "朱莉·普萊克"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1972-05-26",
   "birth_place": "Los Angeles",
   "biography": {
@@ -39,7 +58,7 @@
     {
       "source": "wikidata",
       "id": "Q3811118",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +83,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -133,6 +155,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

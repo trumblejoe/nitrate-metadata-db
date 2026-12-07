@@ -208,6 +208,7 @@
     "vi": "Grey's Anatomy (tiếng Việt: Ca phẫu thuật của Grey) là một bộ phim truyền hình dài tập về y khoa của Mỹ lần đầu được công chiếu trên kênh American Broadcasting Company (ABC) với tư cách là một sự thay thế giữa mùa vào ngày 27 tháng 3 năm 2005. Bộ phim này tập trung vào cuộc sống giả tưởng của các thực tập sinh, nội trú và bác sĩ giảng viên phẫu thuật, khi họ theo đuổi con đường y khoa trong khi cố gắng duy trì một cuộc sống và những mối quan hệ riêng tư. Tiêu đề bộ phim là một cách chơi chữ với Gray's Anatomy, một cuốn sách giáo khoa về giải phẫu cơ thể người được viết bởi Henry Gray. Ban đầu bộ phim bắt đầu với Shonda Rhimes, người đóng vai trò là nhà sản xuất điều hành, cùng với Betsy Beers, Mark Gordon, Krista Vernoff, Rob Corn, Mark Wilding và Allan Heinberg. Mặc dù bối cảnh trong phim đặt ở Seattle tại bệnh viện giả tưởng Grey-Sloan Memorial (tên trước đây là Seattle Grace-Mercy West), nó chủ yếu được quay tại Los Angeles, California. Bộ phim ban đầu được đặt tên là Complications, một sự ám chỉ tới các trình tự thủ thuật phức tạp trong y khoa cũng như cuộc sống cá nhân của dàn nhân vật chính.",
     "zh": "《實習醫生》（英語：Grey's Anatomy）是一部以醫學為主題，在美國十分受歡迎的黃金時段影集。曾多次獲得艾美獎，第一季在2005年3月27日（美國地區）於美國廣播公司首播，故事主要圍繞在由艾蓮·朋佩歐飾演的梅莉迪絲·葛蕾（Meredith Grey），影集的原文標題也來自於梅若迪絲的姓氏「葛蕾」（Grey），她是华盛顿州西雅圖恩典醫院的外科實習醫生。本劇同時也有許多其他人物參與，但梅莉迪絲·葛蕾是最主要的角色，幾乎在每一集的開頭和結尾擔任旁白的工作，有時其他演員也會擔任旁白的工作。目前已播放至第二十二季，成為盤踞美國電視熱門時段最久的醫療劇集。"
   },
+  "type": "scripted",
   "first_aired": "2005-03-27",
   "countries": [
     "US"
@@ -215,9 +216,18 @@
   "networks": [
     "American Broadcasting Company"
   ],
+  "studios": [
+    "ShondaLand",
+    "20th Television",
+    "Lionsgate Television",
+    "The Mark Gordon Company",
+    "eOne Television",
+    "ABC Signature"
+  ],
   "genres": [
     "drama"
   ],
+  "homepage": "https://abc.com/shows/greys-anatomy",
   "external_ids": {
     "imdb": "tt0413573",
     "tmdb": "1416",
@@ -23424,7 +23434,7 @@
     {
       "source": "wikidata",
       "id": "Q438406",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -23593,6 +23603,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -23683,6 +23696,9 @@
     "overview.zh": {
       "source": "wikipedia:zh"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -23771,6 +23787,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

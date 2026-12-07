@@ -12,6 +12,7 @@
     "pl": "Jenny Klein",
     "ru": "Дженни Клейн"
   },
+  "gender": "female",
   "birth_place": "Skokie",
   "external_ids": {
     "imdb": "nm3160583",
@@ -22,7 +23,7 @@
     {
       "source": "wikidata",
       "id": "Q69101217",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -36,6 +37,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

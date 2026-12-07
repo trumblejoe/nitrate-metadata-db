@@ -143,6 +143,7 @@
     "vi": "Neon Genesis Evangelion (Nhật: 新世紀エヴァンゲリオン (Tân thế kỷ Evangelion), Hepburn: Shin Seiki Evangerion, n.đ. 'Phúc âm của Thế kỷ mới'), còn được rút gọn là Evangelion hoặc Eva, là một bộ anime truyền hình do Gainax và Tatsunoko Production hợp tác sản xuất, đồng thời do Anno Hideaki làm đạo diễn. Phim được phát sóng trên TV Tokyo và các đài liên kết từ tháng 10 năm 1995 đến tháng 3 năm 1996. Nội dung phim lấy bối cảnh mười lăm năm sau một thảm họa toàn cầu tại thành phố kiên cố tương lai Tokyo-3, theo chân cậu thiếu niên Ikari Shinji. Cậu được Ikari Gendō – cha mình tuyển dụng vào tổ chức bí ẩn Nerv. Shinji phải điều khiển Evangelion – một cỗ máy khổng lồ cơ sinh học, để chiến đấu với những sinh vật được gọi là Angel.",
     "zh": "《新世纪福音战士》（日語：『新世紀エヴァンゲリオン』；英語：Neon Genesis Evangelion，通称EVA或NGE）是一部由庵野秀明执导，GAINAX和龙之子制作公司制作的日本电视动画，于1995年10月至1996年3月在东京电视台首播。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1995-10-04",
   "last_aired": "1996-03-27",
@@ -152,12 +153,17 @@
   "networks": [
     "TX Network"
   ],
+  "studios": [
+    "Gainax",
+    "Tatsunoko Production"
+  ],
   "genres": [
     "anime",
     "drama",
     "fantasy",
     "action"
   ],
+  "homepage": "http://www.evangelion.co.jp/index.html",
   "external_ids": {
     "anidb": "22",
     "imdb": "tt0112159",
@@ -220,7 +226,7 @@
     {
       "source": "wikidata",
       "id": "Q662",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -392,6 +398,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -485,6 +494,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -570,6 +582,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

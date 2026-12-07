@@ -6,6 +6,7 @@
     "es": "Meredith Glynn",
     "nl": "Meredith Glynn"
   },
+  "gender": "female",
   "external_ids": {
     "wikidata": "Q52230334"
   },
@@ -13,11 +14,14 @@
     {
       "source": "wikidata",
       "id": "Q52230334",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

@@ -195,6 +195,7 @@
     "vi": "Desperate Housewives (hay được biết đến với tựa tiếng Việt là Những bà nội trợ kiểu Mỹ; tạm dịch: Những bà nội trợ tuyệt vọng) là một sê-ri truyền hình hài tâm lý huyền bí Mỹ sáng lập bởi Marc Cherry và sản xuất bởi ABC Studios và Cherry Productions. Bộ phim được trình chiếu trên ABC từ ngày 3 tháng 10 năm 2004 đến ngày 13 tháng 5 năm 2012. Giám đốc sản xuất Cherry đồng thời cũng đảm nhận vai trò điều hành chương trình. Những đồng giám đốc sản xuất khác từ mùa thứ tư gồm Marc Cherry, Bob Daily, George W. Perkins, John Pardee, Joey Murphy, David Grossman, Larry Shaw và Sabrina Wind.",
     "zh": "《慾望師奶》（英語：Desperate Housewives），是美國廣播公司（ABC）製播的一部電視肥皂劇及懸疑劇情影集。劇情背景設在虛構小鎮—紫藤里，描繪了瑪麗愛麗絲·楊格（Mary Alice Young，序章自盡的郊區家庭主婦）眼中鄰居及好友四位家庭主婦十三年間的生活，總共播出八季。除了日常生活面臨的問題及身為家庭主婦的煩惱外，同時這些家庭主婦們也面對著秘密、犯罪，以及表面上看似漂亮及完美－實際上並不是那麼一回事的鄰居們。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2004-10-03",
   "last_aired": "2012-05-13",
@@ -203,6 +204,10 @@
   ],
   "networks": [
     "American Broadcasting Company"
+  ],
+  "studios": [
+    "Touchstone Television",
+    "ABC Signature"
   ],
   "genres": [
     "comedy",
@@ -14597,7 +14602,7 @@
     {
       "source": "wikidata",
       "id": "Q131758",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -14857,6 +14862,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -14945,6 +14953,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

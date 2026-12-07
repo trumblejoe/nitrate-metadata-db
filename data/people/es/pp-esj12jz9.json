@@ -21,6 +21,13 @@
     "sv": "Peter Ellis",
     "tr": "Peter Ellis"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Peter James Ellis"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1948-01-28",
   "death_date": "2006-04-24",
   "birth_place": "London",
@@ -36,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q7173843",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +71,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -121,6 +131,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -6,6 +6,7 @@
     "es": "Barbara Brown",
     "nl": "Barbara Brown"
   },
+  "gender": "female",
   "external_ids": {
     "imdb": "nm0113073",
     "tmdb": "1934040",
@@ -15,7 +16,7 @@
     {
       "source": "wikidata",
       "id": "Q106465248",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -26,6 +27,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

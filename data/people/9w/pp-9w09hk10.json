@@ -7,6 +7,13 @@
     "es": "Rob Greenlea",
     "nl": "Rob Greenlea"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Rob J. Greenlea"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0339111",
     "tmdb": "1261680",
@@ -16,7 +23,7 @@
     {
       "source": "wikidata",
       "id": "Q66855204",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -27,6 +34,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -42,6 +52,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

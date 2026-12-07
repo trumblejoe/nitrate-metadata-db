@@ -9,6 +9,13 @@
     "nl": "Akiko Odawara",
     "ru": "Акико Одавара"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Одавара, Акико"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "wikidata": "Q16265034"
   },
@@ -16,11 +23,14 @@
     {
       "source": "wikidata",
       "id": "Q16265034",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -42,6 +52,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

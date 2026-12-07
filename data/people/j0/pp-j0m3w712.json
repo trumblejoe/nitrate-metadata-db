@@ -23,6 +23,17 @@
     "zh-Hans": "罗莎琳德·霍爾斯特德",
     "zh-Hant": "羅莎琳德·霍爾斯特德"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "蘿薩蘭德·豪斯特德"
+    },
+    {
+      "lang": "zh",
+      "name": "罗莎琳德·霍尔斯特德"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1984-07-18",
   "birth_place": "London Borough of Islington",
   "biography": {
@@ -37,7 +48,7 @@
     {
       "source": "wikidata",
       "id": "Q3442232",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -62,6 +73,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -125,6 +139,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

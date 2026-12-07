@@ -31,6 +31,25 @@
     "zh-Hans": "罗林·布兰考",
     "zh-Hant": "洛琳·布萊克"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "Bracco"
+    },
+    {
+      "lang": "ru",
+      "name": "Лорейн Бракко"
+    },
+    {
+      "lang": "ko",
+      "name": "로레인 브라코"
+    },
+    {
+      "lang": "zh",
+      "name": "羅林·布蘭考"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1954-10-02",
   "birth_place": "Brooklyn",
   "biography": {
@@ -45,7 +64,7 @@
     {
       "source": "wikidata",
       "id": "Q229319",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -70,6 +89,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -157,6 +179,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

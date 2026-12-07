@@ -26,6 +26,25 @@
     "zh-Hans": "玛蒂·纳克森",
     "zh-Hant": "馬蒂·諾克森"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Martha Mills Noxon"
+    },
+    {
+      "lang": "ru",
+      "name": "Ноксон, Марти"
+    },
+    {
+      "lang": "ar",
+      "name": "مارثا ميلز نوكسون"
+    },
+    {
+      "lang": "zh",
+      "name": "马蒂·诺克森"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1964-08-25",
   "birth_place": "North Hollywood",
   "biography": {
@@ -40,7 +59,7 @@
     {
       "source": "wikidata",
       "id": "Q1421616",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -65,6 +84,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -137,6 +159,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

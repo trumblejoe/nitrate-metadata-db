@@ -6,6 +6,7 @@
     "pl": "David Greenspan",
     "tr": "David Greenspan"
   },
+  "gender": "male",
   "birth_date": "1972-11-02",
   "birth_place": "New York City",
   "external_ids": {
@@ -17,7 +18,7 @@
     {
       "source": "wikidata",
       "id": "Q113660678",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -34,6 +35,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

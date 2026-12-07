@@ -7,6 +7,7 @@
     "fr": "Michael Medico",
     "nl": "Michael Medico"
   },
+  "gender": "male",
   "external_ids": {
     "wikidata": "Q106515425"
   },
@@ -14,11 +15,14 @@
     {
       "source": "wikidata",
       "id": "Q106515425",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {

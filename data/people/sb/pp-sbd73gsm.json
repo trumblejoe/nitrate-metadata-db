@@ -11,6 +11,7 @@
     "ru": "Рик Скарри",
     "sv": "Rick Scarry"
   },
+  "gender": "male",
   "birth_date": "1942-11-14",
   "birth_place": "Delaware",
   "external_ids": {
@@ -22,7 +23,7 @@
     {
       "source": "wikidata",
       "id": "Q7331716",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -39,6 +40,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

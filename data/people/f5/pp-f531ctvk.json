@@ -24,6 +24,13 @@
     "zh-Hans": "罗布·本尼迪克特",
     "zh-Hant": "羅布·本尼迪克特"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Robert Patrick Benedict"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1970-09-21",
   "birth_place": "Columbia",
   "biography": {
@@ -38,7 +45,7 @@
     {
       "source": "wikidata",
       "id": "Q1109470",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +70,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +139,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

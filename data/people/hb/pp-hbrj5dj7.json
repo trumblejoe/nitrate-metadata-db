@@ -25,6 +25,17 @@
     "zh-Hans": "陶德·鲍耶斯",
     "zh-Hant": "托德·鮑耶斯"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "托德·博伊斯"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "陶德·鮑耶斯"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1961-07-01",
   "birth_place": "Columbus",
   "biography": {
@@ -39,7 +50,7 @@
     {
       "source": "wikidata",
       "id": "Q3530246",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +75,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -133,6 +147,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

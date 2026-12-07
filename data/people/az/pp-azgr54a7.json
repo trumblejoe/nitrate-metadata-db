@@ -17,6 +17,13 @@
     "zh-Hans": "查勒兹·比森",
     "zh-Hant": "查勒茲·比森"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "查爾斯·比森"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1957-05-10",
   "death_date": "2021-04-26",
   "biography": {
@@ -31,7 +38,7 @@
     {
       "source": "wikidata",
       "id": "Q5075512",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -56,6 +63,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -101,6 +111,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

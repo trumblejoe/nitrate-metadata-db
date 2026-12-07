@@ -21,6 +21,13 @@
     "tr": "Geoff Shotz",
     "vi": "Geoff Shotz"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Geoffrey Wing Shotz"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0795223",
     "tmdb": "1545533",
@@ -30,7 +37,7 @@
     {
       "source": "wikidata",
       "id": "Q105801348",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -41,6 +48,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -98,6 +108,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

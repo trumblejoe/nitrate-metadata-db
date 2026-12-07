@@ -23,6 +23,21 @@
     "zh-Hans": "茜艾拉·甘布尔",
     "zh-Hant": "茜艾拉·甘布林"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Гэмбл, Сера"
+    },
+    {
+      "lang": "zh",
+      "name": "賽拉·甘布林"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "茜艾拉·甘布爾"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1983-09-20",
   "birth_place": "New York City",
   "biography": {
@@ -37,7 +52,7 @@
     {
       "source": "wikidata",
       "id": "Q405214",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -62,6 +77,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -125,6 +143,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -24,6 +24,21 @@
     "zh-Hans": "本·艾德兰德",
     "zh-Hant": "本·艾德蘭德"
   },
+  "other_names": [
+    {
+      "lang": "cs",
+      "name": "Benjamin Edlund"
+    },
+    {
+      "lang": "zh",
+      "name": "班·埃德倫德"
+    },
+    {
+      "lang": "zh",
+      "name": "本·埃德伦德"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1968-09-20",
   "birth_place": "Pembroke",
   "biography": {
@@ -38,7 +53,7 @@
     {
       "source": "wikidata",
       "id": "Q4885582",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +78,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -129,6 +147,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

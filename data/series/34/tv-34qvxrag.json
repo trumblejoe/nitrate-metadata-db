@@ -203,6 +203,7 @@
     "vi": "Dragon Ball Z (Nhật: ドラゴンボール Z (ゼット), Hepburn: Doragon Bōru Zetto, viết tắt là DBZ) là seri anime Nhật Bản sản xuất bởi Toei Animation. Dragon Ball Z là phần tiếp theo của Anime Dragon Ball và của tác giả Toriyama Arika. Truyện (Manga) của phần phim này được xuất bản từ năm 1988 đến 1995 bao gồm 325 chương truyện từ chương 195 đến chương 519 trên tạp chí Weekly Shōnen Jump. Anime Dragon Ball Z được chiếu lần đầu tiên ở Nhật Bản Fuji TV từ 25 tháng 4 năm 1989 đến 31 tháng 1 năm 1996.",
     "zh": "《七龍珠Z》（日語：ドラゴンボールZ，英語：Dragon Ball Z）是改編自日本漫畫家鳥山明漫畫《七龍珠》第195話至第519話的內容，並於1989年4月26日到1996年1月31日播放。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1989-04-26",
   "last_aired": "1996-01-31",
@@ -212,6 +213,9 @@
   "networks": [
     "Fuji Television"
   ],
+  "studios": [
+    "Toei Animation"
+  ],
   "genres": [
     "action",
     "anime",
@@ -219,6 +223,7 @@
     "fantasy",
     "science_fiction"
   ],
+  "homepage": "http://www.dragonballz.com/",
   "external_ids": {
     "anidb": "1530",
     "imdb": "tt0121220",
@@ -11038,7 +11043,7 @@
     {
       "source": "wikidata",
       "id": "Q477916",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -11212,6 +11217,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -11308,6 +11316,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -11393,6 +11404,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

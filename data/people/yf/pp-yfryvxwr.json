@@ -4,6 +4,7 @@
     "en": "Kellie Cyrus",
     "es": "Kellie Cyrus"
   },
+  "gender": "female",
   "external_ids": {
     "imdb": "nm0194299",
     "tmdb": "1341721",
@@ -13,7 +14,7 @@
     {
       "source": "wikidata",
       "id": "Q118126486",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -24,6 +25,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

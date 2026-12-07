@@ -25,6 +25,25 @@
     "vi": "Geary McLeod",
     "zh": "盖瑞·麦克劳德"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "McLeod, Geary"
+    },
+    {
+      "lang": "en",
+      "name": "Geary McCleod"
+    },
+    {
+      "lang": "en",
+      "name": "Gearey McLeod"
+    },
+    {
+      "lang": "en",
+      "name": "Geary V. McLeod"
+    }
+  ],
+  "gender": "male",
   "birth_place": "Boston",
   "external_ids": {
     "imdb": "nm0004500",
@@ -35,7 +54,7 @@
     {
       "source": "wikidata",
       "id": "Q75667679",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -49,6 +68,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -118,6 +140,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

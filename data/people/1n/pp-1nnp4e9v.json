@@ -21,6 +21,21 @@
     "zh-Hans": "罗伯·哈代",
     "zh-Hant": "羅伯·哈代"
   },
+  "other_names": [
+    {
+      "lang": "cs",
+      "name": "Robert Hardy"
+    },
+    {
+      "lang": "zh",
+      "name": "羅布·哈迪"
+    },
+    {
+      "lang": "zh",
+      "name": "羅伯·哈帝"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1971-07-22",
   "birth_place": "Philadelphia",
   "biography": {
@@ -35,7 +50,7 @@
     {
       "source": "wikidata",
       "id": "Q7340178",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -60,6 +75,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -117,6 +135,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

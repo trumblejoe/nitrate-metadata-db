@@ -4,6 +4,7 @@
     "en": "Tony Solomons",
     "es": "Tony Solomons"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0813446",
     "tmdb": "137466",
@@ -13,7 +14,7 @@
     {
       "source": "wikidata",
       "id": "Q118126254",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -24,6 +25,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {
