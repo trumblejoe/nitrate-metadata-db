@@ -88,6 +88,7 @@
     "vi": "Thung lũng Silicon là một bộ phim truyền hình hài của Mỹ do Mike Judge, John Altschuler và Dave Krinsky sáng tạo. Phim được công chiếu trên kênh HBO vào ngày 6 tháng 4 năm 2014, kéo dài sáu mùa với tổng số 53 tập. Mùa cuối được phát sóng vào ngày 8 tháng 12 năm 2019. Loạt phim nhại lại văn hóa của Thung lũng Silicon, xoay quanh lập trình viên Richard Hendricks do Thomas Middleditch thủ vai, thành lập công ty khởi nghiệp có tên Pied Piper, cố gắng đấu tranh và duy trì công ty của mình trước sự cạnh tranh từ các công ty lớn. Phim có sự tham gia của các diễn viên như T.J. Miller, Josh Brener, Martin Starr, Kumail Nanjiani, Zach Woods, Amanda Crew, Matt Ross và Jimmy O. Yang.",
     "zh": "《硅谷》（英語：Silicon Valley，星馬译《硅谷群瞎传》，香港译《矽谷群英》，台湾译《矽谷群瞎传》），一部美国电视喜剧，讲述了硅谷六位年轻人的创业故事。全剧由有线电视网HBO播出，于2014年4月6日首播。第一季共有8集，HBO 随后续订了第二季， 于2015年4月12日首播。 2015年4月13日，HBO宣布续订了本剧的第三季，于2016年4月24日播出。 2016年4月21日，HBO宣布续订第四季，在2017年播出。2017年，HBO宣布续订了本剧的第五季，在2018年3月开始播出。HBO續訂第六季也是最後一季，共有7集，於2019年10月27日播出。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2014-04-06",
   "last_aired": "2019-12-08",
@@ -97,10 +98,14 @@
   "networks": [
     "HBO"
   ],
+  "studios": [
+    "HBO"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 30,
+  "homepage": "https://www.hbo.com/silicon-valley",
   "external_ids": {
     "imdb": "tt2575988",
     "tmdb": "60573",
@@ -3510,6 +3515,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -3594,6 +3602,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -3661,6 +3672,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

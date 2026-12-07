@@ -16,6 +16,17 @@
     "ru": "Любош Фишер",
     "sv": "Luboš Fišer"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Lubos Fiser"
+    },
+    {
+      "lang": "en",
+      "name": "Lubos Fischer"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1935-09-30",
   "death_date": "1999-06-22",
   "birth_place": "Prague",
@@ -61,6 +72,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.cs": {
       "source": "wikidata"
     },
@@ -101,6 +115,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

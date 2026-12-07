@@ -7,6 +7,13 @@
     "nl": "František Váša",
     "ru": "Франтишек Ваша"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Ваша, Франтишек"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1899-10-12",
   "death_date": "1975-03-04",
   "birth_place": "Kralice",
@@ -33,6 +40,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.cs": {
       "source": "wikidata"
     },
@@ -46,6 +56,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

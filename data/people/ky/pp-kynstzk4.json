@@ -12,6 +12,13 @@
     "nl": "Edgar Dutka",
     "tr": "Edgar Dutka"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Dutka"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1941-05-21",
   "birth_place": "Wiener Neustadt",
   "external_ids": {
@@ -42,6 +49,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.cs": {
       "source": "wikidata"
     },
@@ -70,6 +80,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

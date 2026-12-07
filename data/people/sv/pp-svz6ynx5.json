@@ -16,6 +16,17 @@
     "zh": "雷·沃森",
     "zh-Hant": "雷格·華生"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Reginald James Watson"
+    },
+    {
+      "lang": "ar",
+      "name": "ريجنالد جيمس واتسون"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1926-08-27",
   "death_date": "2019-10-08",
   "birth_place": "Brisbane",
@@ -61,6 +72,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -101,6 +115,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

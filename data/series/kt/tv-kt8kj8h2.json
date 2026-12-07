@@ -94,6 +94,7 @@
     "uk": "«Похмурі пригоди Біллі та Менді» (англ. The Grim Adventures of Billy & Mandy) — американський мультсеріал, створений Максвеллом Атомсом для Cartoon Network.",
     "zh": "《愛酷一族》（英語：The Grim Adventures of Billy & Mandy）是一部由馬克斯韋爾·阿湯姆斯為卡通頻道創作的美國動畫電視影集。該故事主要描述一個極其愚蠢又樂天的男孩大鼻以及一個憤世嫉俗、無情的女孩酷蒂。兩人因為贏得拯救大鼻寵物倉鼠的凌波舞比賽，而得到強大的死神阿飄作為他們「永遠的好朋友」。儘管阿飄心不甘情不願地為這兩個孩子服務，但他擁有各種神秘物品、法術和其他能力，常常導致大鼻和酷蒂與超自然现象、角色或情境互動。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2001-08-24",
   "last_aired": "2007-11-09",
@@ -103,12 +104,16 @@
   "networks": [
     "Cartoon Network"
   ],
+  "studios": [
+    "Cartoon Network Studios"
+  ],
   "genres": [
     "children",
     "comedy",
     "horror"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://www.cartoonnetwork.com/tv_shows/billymandy/",
   "external_ids": {
     "imdb": "tt0292800",
     "tmdb": "897",
@@ -339,6 +344,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -429,6 +437,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -508,6 +519,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

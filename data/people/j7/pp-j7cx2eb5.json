@@ -15,6 +15,13 @@
     "pt-BR": "Jackie Woodburne",
     "sv": "Jackie Woodburne"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jacqueline Anne Woodburne"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1956-02-05",
   "birth_place": "Carrickfergus",
   "biography": {
@@ -56,6 +63,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -93,6 +103,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

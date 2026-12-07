@@ -150,6 +150,7 @@
     "tr": "Hey Arnold! Amerikan yapımı çizgi film dizisidir. Nickelodeon kanalında yayınlanmaktadır. Türkiye'de de bir dönem CNBC-e'de de yayınlanmıştır.",
     "uk": "Гей, Арнольде! (англ. Hey Arnold!) — анімаційний телевізійний серіал виробництва телеканалу Nickelodeon. Демонструвався з 7 жовтня 1996 до 8 червня 2004 року. В Україні мультсеріал транслювався на каналі ICTV з 12 жовтня 1998 по 21 грудня 2001 року. На каналі Кіно з 7 вересня 2009 року. З 2010 року мультсеріал демонструвався каналом QTV. З 2015 року транслювався на телеканалі ПравдаТУТ. З 2023 року мультсеріал транслювався на каналі Comedy Central Україна."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1996-09-09",
   "last_aired": "2004-06-08",
@@ -160,12 +161,17 @@
     "Nickelodeon",
     "RTL"
   ],
+  "studios": [
+    "Snee-Oosh",
+    "Nickelodeon Animation Studio"
+  ],
   "genres": [
     "comedy",
     "drama",
     "children"
   ],
   "runtime_minutes": 23,
+  "homepage": "http://www.nick.com/hey-arnold/",
   "external_ids": {
     "imdb": "tt0115200",
     "tmdb": "537",
@@ -1181,6 +1187,9 @@
         "en": "Save the Tree / New Teacher",
         "hu": "Mentsük meg a fát / Az új tanár"
       },
+      "overview": {
+        "en": "\"Save the Tree\": Arnold and the gang must stop Big Bob from chopping down the oldest tree in town.\"New Teacher\": When the kids make their new teacher, Mr. Simmons, quit his job, the replacement makes them realize what they lost. Note: This is the first appearance of the new teacher, Mr. Simmons, and General Sgt. Goose. The portion of \"Save the Tree\" after Arnold leaves his bed was made to be viewed in ChromaDepth 3D as part of Nickelodeon's \"3D NoggleVision\" event."
+      },
       "aired": "1997-09-22",
       "external_ids": {
         "imdb": "tt0600796",
@@ -1190,6 +1199,11 @@
         {
           "source": "wikidata",
           "id": "Q114517782",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -1202,6 +1216,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -1217,6 +1234,9 @@
         "en": "Helga's Love Potion / Gerald's Secret",
         "hu": "Szerelmi bájital / Gerald titka"
       },
+      "overview": {
+        "en": "\"Helga's Love Potion\": Helga drinks a potion to lose all of her feelings for Arnold.\"Gerald's Secret\": Gerald's secret is revealed; he does not know how to ride a bike, so Arnold tries to teach him how. Note: Helga's dream sequence in \"Helga's Love Potion\" was made to be viewed in ChromaDepth 3D as part of Nickelodeon's \"3D NoggleVision\" event."
+      },
       "aired": "1997-09-24",
       "external_ids": {
         "imdb": "tt0600777",
@@ -1226,6 +1246,11 @@
         {
           "source": "wikidata",
           "id": "Q114464162",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -1238,6 +1263,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -1253,6 +1281,9 @@
         "en": "The Big Scoop / Harold's Kitty",
         "hu": "A nagy szenzáció / Harold cicája"
       },
+      "overview": {
+        "en": "\"The Big Scoop\": Arnold and Gerald compete against Helga in the school newspaper, but they find out that Helga is adding fake information for her newspaper. When one story begins to frighten all the students, Arnold and Gerald do some investigating, and print the truth-exposing Helga's fabrications. \"Harold's Kitty\": Arnold and Harold rescue what they believe to be a stray kitten from the trashcan. As Arnold hangs up flyers, the mean and tough Harold forms a bond with the kitten, who ends up belonging to a grumpy old lady, Mrs. Ryle. When Harold refuses to give up the kitten, who he has named Cupcake, the police, Mrs. Ryle, and Harold's parents show up to take it back as Harold barricades himself in the house with the kitten. Note: This is first episode to feature Phillip Van Dyke as the voice for Arnold, as well as the first episode of the second season in production order."
+      },
       "aired": "1997-09-29",
       "external_ids": {
         "imdb": "tt1171314",
@@ -1262,6 +1293,11 @@
         {
           "source": "wikidata",
           "id": "Q114534466",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -1274,6 +1310,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -1289,6 +1328,9 @@
         "en": "Longest Monday / Eugene's Pet",
         "hu": "A leghosszabb hétfő / Jenci állatkája"
       },
+      "overview": {
+        "en": "\"Longest Monday\": Schoolyard tradition has it that on the first Monday of June each year, the fifth graders throw the fourth graders into trash cans. So, Arnold and Gerald try to make a run for it. As more people are thrown into trash cans and the fifth graders know all the routes, Arnold and Gerald find out eluding the fifth graders is harder that they thought.\"Eugene's Pet\": After Arnold accidentally kills Eugene's fish with a yo-yo, he must do something to make up for it. Note: This is the first appearances of Wolfgang, Edmund, Mickey the Weasel, and the other 5th graders. Wolfgang was voiced by Toran Caudell, who voiced Arnold in the first season."
+      },
       "aired": "1997-10-01",
       "external_ids": {
         "imdb": "tt0600783",
@@ -1298,6 +1340,11 @@
         {
           "source": "wikidata",
           "id": "Q114539650",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -1310,6 +1357,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -1325,6 +1375,9 @@
         "en": "Monkey Business / Big Caesar",
         "hu": "Majomparádé / A Nagy Cézár"
       },
+      "overview": {
+        "en": "Monkey Business\": An organ grinder's monkey kisses Helga, who is convinced she has caught \"monkeynucleosis.\"\"Big Caesar\": Arnold and Gerald do a spot of fishing, determined to catch the pond's biggest fish, the legendary \"Big Caesar."
+      },
       "aired": "1997-10-06",
       "external_ids": {
         "imdb": "tt0600785",
@@ -1334,6 +1387,11 @@
         {
           "source": "wikidata",
           "id": "Q114489081",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -1346,6 +1404,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -1361,6 +1422,9 @@
         "en": "Ransom / Ms. Perfect",
         "hu": "A nyomozás / A kis tökéletes"
       },
+      "overview": {
+        "en": "\"Ransom\": Gerald and Arnold get on the case when Timberly's doll goes missing.\"Ms. Perfect\": Lila, the new girl, is disliked at school by Helga and the other girls for seeming to be absolutely perfect and a big hit with all the boys. The girls soon play a prank on Lila, causing paint to spill all over her in front of the school. They soon accept her after they see how upset she is and learn that her dad has been unemployed for some time, leading to the two having little to no food in the house. Note: This is the first appearances of Lila and Big Patty."
+      },
       "aired": "1997-10-08",
       "external_ids": {
         "imdb": "tt0600794",
@@ -1370,6 +1434,11 @@
         {
           "source": "wikidata",
           "id": "Q114506801",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -1382,6 +1451,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -1397,6 +1469,9 @@
         "en": "Arnold's Halloween",
         "hu": "Az űrlények"
       },
+      "overview": {
+        "en": "\"Steely Phil\": Arnold's Grandpa enters a Chinese Checkers tournament to reclaim his pride lost forty years ago. Note: Robby Fisher's name is a parody of Bobby Fischer. \"Quantity Time\": Helga's mother tries to let Helga and her father, Bob, bond after she learns the two of them will be home all week (as it's Spring Break for Helga). Miriam decides to take an impromptu vacation to her mother's, leaving father and daughter on their own-with Bob knowing nothing about his daughter."
+      },
       "aired": "1997-10-29",
       "external_ids": {
         "imdb": "tt0789463",
@@ -1406,6 +1481,11 @@
         {
           "source": "wikidata",
           "id": "Q114541110",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -1418,6 +1498,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -1433,6 +1516,9 @@
         "en": "Arnold Saves Sid / Hookey",
         "hu": "Arnold életet ment / Lógás a suliból"
       },
+      "overview": {
+        "en": "\"Arnold Saves Sid\": After Arnold saves Sid from an injury, Sid devotes himself to paying Arnold back with unending kindness.\"Hookey\": Arnold and Gerald skip school, but their day is ruined by their fear of being found out."
+      },
       "aired": "1997-10-13",
       "external_ids": {
         "imdb": "tt0600736",
@@ -1442,6 +1528,11 @@
         {
           "source": "wikidata",
           "id": "Q114490801",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -1454,6 +1545,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -1469,6 +1563,9 @@
         "en": "Freeze Frame / Phoebe Cheats",
         "hu": "A nyomozás / A csalás"
       },
+      "overview": {
+        "en": "\"Freeze Frame\": Arnold and Gerald go around the city following \"Porkpie\", a mysterious man caught on film. They suspect, because of the clues, that Porkpie is planning to kill \"Marty\", who turns out to be Mr. Green.\"Phoebe Cheats\": In this variation of \"The Tell-Tale Heart\", Phoebe plagiarizes from a poetry book and uses one of the poems as her entry in a poetry contest. She wins, with her prize being a trophy resembling poet Emily Dickinson. Then, the trophy haunts Phoebe into confessing. Guest star: Carol Kane as Emily Dickinson trophy"
+      },
       "aired": "1997-10-15",
       "external_ids": {
         "imdb": "tt0600762",
@@ -1478,6 +1575,11 @@
         {
           "source": "wikidata",
           "id": "Q114536196",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -1490,6 +1592,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -1505,6 +1610,9 @@
         "en": "Mudbowl / Gerald Moves Out",
         "hu": "A nagy mérkőzés / Gerald elköltözik"
       },
+      "overview": {
+        "en": "\"Mudbowl\": Wolfgang and his gang of fifth graders challenge Arnold and his friends to a football game, but he has to first persuade them that his plays are good enough for them to win.\"Gerald Moves Out\": Gerald, getting tired of his family bugging him, moves out of his home and into Arnold's boarding house, only to realize emancipation is not all it is cracked up to be."
+      },
       "aired": "1997-10-20",
       "external_ids": {
         "imdb": "tt0600787",
@@ -1514,6 +1622,11 @@
         {
           "source": "wikidata",
           "id": "Q114526310",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -1526,6 +1639,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -1541,6 +1657,9 @@
         "en": "The High Life / Best Friends",
         "hu": "A nagymenő / Jóbarátnők"
       },
+      "overview": {
+        "en": "\"The High Life\": Gerald becomes an entrepreneur out of selling watches until the market becomes saturated.\"Best Friends\": Rhonda and Nadine have a falling-out over working on a project at school, leaving Arnold to work with both of them separately. Arnold tries to bring the two best friends back together."
+      },
       "aired": "1997-10-22",
       "external_ids": {
         "imdb": "tt0600806",
@@ -1550,6 +1669,11 @@
         {
           "source": "wikidata",
           "id": "Q114481878",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -1562,6 +1686,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -1577,6 +1704,9 @@
         "en": "Steely Phil / Quantity Time",
         "hu": "Acélos Phil / Helga vakációja"
       },
+      "overview": {
+        "en": "\"Hall Monitor\": Phoebe becomes hall monitor and asks Helga for tips. She becomes overwhelmed by the \"power\" and soon everyone wants the old Phoebe back – even Helga, once she realizes Phoebe's also giving her detentions.\"Harold's Bar Mitzvah\": Harold runs away from his Bar Mitzvah, thinking he will retain his childhood this way. Guest star: Elliott Gould as Rabbi Goldberg"
+      },
       "aired": "1997-11-10",
       "external_ids": {
         "imdb": "tt0600801",
@@ -1586,6 +1716,11 @@
         {
           "source": "wikidata",
           "id": "Q114551674",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -1598,6 +1733,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -1757,6 +1895,9 @@
         "en": "Eugene Goes Bad / What's Opera, Arnold?",
         "hu": "Jenci rosszfiú lesz / Lássunk egy operát!"
       },
+      "overview": {
+        "en": "\"Tour de Pond\": Arnold and a descendant of his grandpa's arch enemy, Rex Smythe-Higgins, compete in a boat race.\"Teachers' Strike\": Teachers of Arnold's school go on strike because of inadequate funding; he and his friends are on cloud nine, only to find out that every lost school day will be taken from their summer vacation, and that their teachers have taken jobs at their favorite hangouts, turning fun into school."
+      },
       "aired": "1997-11-24",
       "external_ids": {
         "imdb": "tt0600760",
@@ -1766,6 +1907,11 @@
         {
           "source": "wikidata",
           "id": "Q114548229",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -1778,6 +1924,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -1900,6 +2049,9 @@
       "title": {
         "en": "Helga Blabs It All / Harold the Butcher"
       },
+      "overview": {
+        "en": "\"Helga Blabs It All\": While under the influence of laughing gas, Helga leaves a message on Arnold's answering machine confessing her love for him. When she finally comes to, she realizes that she has to get to Arnold's answering machine and delete the message before anyone else can hear it, encountering obstacles along the way. \"Harold the Butcher\": As punishment for shoplifting a ham (which he isn't even allowed to eat because he's Jewish), Harold is forced to work for Mr. Green at his butcher shop for a week."
+      },
       "aired": "1998-08-31",
       "external_ids": {
         "imdb": "tt0600772",
@@ -1909,6 +2061,11 @@
         {
           "source": "wikidata",
           "id": "Q114550122",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -1921,6 +2078,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -1933,6 +2093,9 @@
         "en": "Dangerous Lumber / Mr. Hyunh Goes Country",
         "hu": "A veszélyes ütés / A dalnok"
       },
+      "overview": {
+        "en": "\"Dangerous Lumber\": Arnold has a lethal baseball bat swing, causing him to unintentionally knock out other players, so he decides never to play the sport again, mere days before a game against the fifth graders. \"Mr. Hyunh Goes Country\": Mr. Hyunh has a talent for country singing, so Arnold and Gerald, after recording a CD with him at the local studio, become his managers and make him a big star, much to his dislike. Their biggest gig is on-stage the Grand Ole Opry, Mr. Hyunh's favorite show. He must decide to become world famous and tour or not. Guest star: Ron Perlman as Mickey Kaline, Randy Travis as Mr. Hyunh's singing voice / Travis Randall"
+      },
       "aired": "1998-09-02",
       "external_ids": {
         "imdb": "tt0600753",
@@ -1942,6 +2105,11 @@
         {
           "source": "wikidata",
           "id": "Q114476514",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -1954,6 +2122,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -1969,6 +2140,9 @@
         "en": "Casa Paradiso / Gerald's Tonsils",
         "hu": "A paradicsomszálló / Gerald mandulája"
       },
+      "overview": {
+        "en": "\"Career Day\": Arnold gets paired with the grouchy Jolly Olly Man as part of Career Day, while Helga gets paired with a police officer, Gerald with a fire fighter and Phoebe with Ernie at the demolition site. The other kids think it is the best job, as he gets to be around ice cream all day. Arnold helps the Jolly Olly man be nicer to his customers and please his boss, who happens to be his dad- whose just as grumpy. \"Hey Harold!\": Harold is invited to Rhonda's party, though he does not want to go as he thinks nobody will dance with him. While there, he dances with and befriends the female bully, Big Patty, who also had nobody to dance with. The two spend the next day together hanging out, much to the teasing of Stinky and Sid, who begin to tease him by saying he is smitten with her. They already tease Big Patty for being \"big and dumb\", which upsets Harold."
+      },
       "aired": "1998-10-21",
       "external_ids": {
         "imdb": "tt1350101",
@@ -1978,6 +2152,11 @@
         {
           "source": "wikidata",
           "id": "Q114532022",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -1990,6 +2169,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2005,6 +2187,9 @@
         "en": "Arnold's Room / Helga vs. Big Patty",
         "hu": "Arnold szobája / Helgát megverik"
       },
+      "overview": {
+        "en": "\"Casa Paradiso\": When an irritated Grandpa Phil decides to sell the boarding house to go live in a condo, Arnold and the boarders try to get him to change his mind. \"Gerald's Tonsils\": Days before the school's choir recital, Gerald gets a botched tonsillectomy that makes his voice deeper."
+      },
       "aired": "1998-09-07",
       "external_ids": {
         "imdb": "tt0600740",
@@ -2014,6 +2199,11 @@
         {
           "source": "wikidata",
           "id": "Q114514301",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -2026,6 +2216,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2041,6 +2234,9 @@
         "en": "Stinky Goes Hollywood / Olga Gets Engaged",
         "hu": "Stinky Hollywoodba megy / Olga menyasszony"
       },
+      "overview": {
+        "en": "\"Arnold's Room\": Sid pretends that Arnold's room is his room when he studies with Lorenzo, a rich classmate. \"Helga vs. Big Patty\": Sixth grade tough girl Big Patty challenges Helga to a fight after Helga cracks mean jokes about her."
+      },
       "aired": "1998-09-09",
       "external_ids": {
         "imdb": "tt0600802",
@@ -2050,6 +2246,11 @@
         {
           "source": "wikidata",
           "id": "Q114494275",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -2062,6 +2263,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2077,6 +2281,9 @@
         "en": "Curly Snaps / Preteen Scream",
         "hu": "Fürtös kiborul / A bálvány"
       },
+      "overview": {
+        "en": "\"Stinky Goes Hollywood\": Stinky becomes the new Yahoo Soda poster child, until he discovers that he was hired as a joke. \"Olga Gets Engaged\": Helga's perfect sister, Olga, returns; this time, she's engaged to be married to a man named Doug who smooth-talks his way into letting Big Bob and Miriam marry their perfect daughter. While Helga wants nothing more than to see her sister crash and burn, she soon discovers that Doug has a mistress and is only marrying Olga to sponge off Big Bob by working at his beeper store and must choose to either let Olga ruin her life or stop the wedding from happening."
+      },
       "aired": "1998-09-14",
       "external_ids": {
         "imdb": "tt0600752",
@@ -2086,6 +2293,11 @@
         {
           "source": "wikidata",
           "id": "Q114503881",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -2098,6 +2310,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2149,6 +2364,9 @@
         "en": "Sid's Revenge / Roller Coaster",
         "hu": "Sid bosszúja / Hullámvasúton"
       },
+      "overview": {
+        "en": "\"Best Man\": Coach Wittenberg assigns Arnold the duty of best man at his second wedding to his ex-wife, Tish Wittenberg, while Helga is assigned to be the maid of honor. \"Cool Party\": Rhonda holds a cool-people-only party at her house. In retaliation, Arnold and his friends hold a \"geek\" party on the roof of his boarding house further up the street, leaving Rhonda's party deserted as the cool-party is boring and only about Rhonda."
+      },
       "aired": "1998-11-02",
       "external_ids": {
         "imdb": "tt0600799",
@@ -2158,6 +2376,11 @@
         {
           "source": "wikidata",
           "id": "Q114480793",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -2170,6 +2393,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2185,6 +2411,9 @@
         "en": "The Aptitude Test / Oskar Gets a Job",
         "hu": "Az alkalmassági teszt / Oszkár állást keres"
       },
+      "overview": {
+        "en": "\"Curly Snaps\": Curly locks himself in the principal's office after being skipped as Ball Monitor, the person who collects kick balls after recess. \"Preteen Scream\": Phoebe wins a chance to meet her favorite singer, Ronnie Matthews, and Helga comes along (despite that she doesn't like him)...but, during dinner at a diner, Helga warms up to Ronnie when he gushes about how he can do whatever he wants because of his fame and confesses that he doesn't write his own songs or even sing them. Guest star: Bronson Pinchot as Ronnie Matthews"
+      },
       "aired": "1998-09-16",
       "external_ids": {
         "imdb": "tt1034874",
@@ -2194,6 +2423,11 @@
         {
           "source": "wikidata",
           "id": "Q114508144",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -2206,6 +2440,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2257,6 +2494,9 @@
         "en": "Career Day / Hey Harold!",
         "hu": "A karrier napja / A buli"
       },
+      "overview": {
+        "en": "\"The Aptitude Test\": Thanks to an aptitude test mix-up, Helga thinks she's going to be dumb in the future and gives up on her dreams of being creative while Harold discovers that he's a genius. \"Oskar Gets a Job\": Oskar gets a job as a newspaper carrier to get money to payback a finance, but uses Arnold as cover for his laziness- making excuses as to why he cannot do his job."
+      },
       "aired": "1998-10-14",
       "external_ids": {
         "imdb": "tt0600749",
@@ -2266,6 +2506,11 @@
         {
           "source": "wikidata",
           "id": "Q114540313",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -2278,6 +2523,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2329,6 +2577,9 @@
         "en": "Arnold & Lila / Grand Prix",
         "hu": "Arnold szerelmes / A nagy verseny"
       },
+      "overview": {
+        "en": "Arnold and Helga are sick of their families' Thanksgiving traditions. Arnold's grandma confuses Thanksgiving with Fourth of July and vice versa, so his Thanksgiving meal consists of hotdogs and watching fireworks. When the others will not help him convince Gertie otherwise, he leaves. Helga is upset that her family ignores her, even on Thanksgiving, with Olga forcing everyone to help with the meal, then taking all the credit. Miriam ignores Helga's handmade centerpiece in favor of Olga's, and Big Bob just wants to watch the football game. Helga leaves when her family puts her down for having nothing to be thankful for. They meet and go to Mr. Simmons', only to realize that, compared to Thanksgiving with his family, theirs are not so bad after all. Arnold returns to a turkey and fireworks, Helga returns to a frantic family, who are on the phone with the police and making flyers to find her."
+      },
       "aired": "1998-11-18",
       "external_ids": {
         "imdb": "tt0793913",
@@ -2338,6 +2589,11 @@
         {
           "source": "wikidata",
           "id": "Q114517540",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -2350,6 +2606,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2365,6 +2624,9 @@
         "en": "Arnold's Thanksgiving",
         "hu": "A hálaadási ünnep"
       },
+      "overview": {
+        "en": "\"Helga's Show\": Helga's stand-up jokes about the kids in school offends them. \"The Flood\": The town is flooded, and Arnold's class is trapped in the school."
+      },
       "aired": "1998-11-23",
       "external_ids": {
         "imdb": "tt0600741",
@@ -2374,6 +2636,11 @@
         {
           "source": "wikidata",
           "id": "Q114491027",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -2386,6 +2653,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2401,6 +2671,9 @@
         "en": "Helga's Show / The Flood",
         "hu": "Helga showja / Az árvíz"
       },
+      "overview": {
+        "en": "\"Part Time Friends\": Arnold is okay with working with Gerald at Mrs. Vitello's flower shop after she's injured and puts Gerald in charge, but not with working for Gerald, which causes the friendship to hit a snag and Arnold quits. Note: This episode was released on the VHS of \"Hey Arnold!: Partners\" on July 28, 1998, before it aired on television. \"Biosquare\": As a science assignment, Arnold and Helga have to work together, and get along with each other, for 24 hours in the Sunset Arms greenhouse when they become locked inside."
+      },
       "aired": "1998-11-30",
       "external_ids": {
         "imdb": "tt1589776",
@@ -2410,6 +2683,11 @@
         {
           "source": "wikidata",
           "id": "Q114482568",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -2422,6 +2700,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2545,6 +2826,9 @@
         "en": "School Play",
         "hu": "Az iskolaszínház"
       },
+      "overview": {
+        "en": "After hearing that Arnold is Romeo in the school play of Romeo and Juliet, Helga does everything she can to get the part of Juliet and kiss him."
+      },
       "aired": "1998-12-21",
       "external_ids": {
         "imdb": "tt0600797",
@@ -2554,6 +2838,11 @@
         {
           "source": "wikidata",
           "id": "Q114535953",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -2566,6 +2855,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2581,6 +2873,9 @@
         "en": "Full Moon / Student Teacher",
         "hu": "Telihold / A gyakorlótanár"
       },
+      "overview": {
+        "en": "\"Full Moon\": Harold, Stinky and Sid accidentally frame Arnold for mooning Principal Wartz, despite him being an innocent bystander. \"Student Teacher\": Helga's sister Olga comes home for spring break and becomes a classroom aide in Helga's class, much to Helga's dismay. Note: This is the first episode to use digital ink and paint."
+      },
       "aired": "1999-03-10",
       "external_ids": {
         "imdb": "tt1590459",
@@ -2590,6 +2885,11 @@
         {
           "source": "wikidata",
           "id": "Q114523303",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -2602,6 +2902,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2617,6 +2920,9 @@
         "en": "Big Gino / Jamie O in Love",
         "hu": "A Nagy Gino / Jamie O. szerelmes"
       },
+      "overview": {
+        "en": "\"Big Gino\": After Sid works off a debt with loan shark Big Gino, the two become friends, but when Sid is told to give Arnold a swirlie, he has to choose between the two. \"Jamie O in Love\": Gerald's older brother Jamie O has a sudden burst of kindness when he finds a girlfriend, but Arnold and Gerald soon find out that the girl is just using Jamie O. Gerald is conflicted between telling his brother the truth, risking Jamie O to go back to his mean nature, or keeping it a secret and take advantage of his brother's kindness."
+      },
       "aired": "1999-03-15",
       "external_ids": {
         "imdb": "tt0600748",
@@ -2626,6 +2932,11 @@
         {
           "source": "wikidata",
           "id": "Q114492051",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -2638,6 +2949,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2653,6 +2967,9 @@
         "en": "Eugene's Birthday / Stinky's Pumpkin",
         "hu": "Jenci születésnapja / Stinky zöldsége"
       },
+      "overview": {
+        "en": "\"Eugene's Birthday\": After losing Eugene's birthday party invitations, Arnold feels obliged to throw him another party, but it does not work out.\"Stinky's Pumpkin\": Stinky grows a huge pumpkin to enter in a city competition to prove he's good at something, despite his family telling him nothing has grown on their land for years. Note: This is the first episode to feature Spencer Klein as the voice for Arnold, and also the first episode of the fourth season in production order."
+      },
       "aired": "1999-03-17",
       "external_ids": {
         "imdb": "tt0600761",
@@ -2662,6 +2979,11 @@
         {
           "source": "wikidata",
           "id": "Q114464729",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -2674,6 +2996,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2689,6 +3014,9 @@
         "en": "The Beeper Queen / Oskar Can't Read?",
         "hu": "A mobilkirálynő / Oszkár nem tud olvasni"
       },
+      "overview": {
+        "en": "\"The Beeper Queen\": After Bob pops his spine, Miriam runs Big Bob's Beepers. At first the job turns her into an attentive mother, packing lunches for Helga, driving her to school, and helping her with homework. She soon gets in over her head and forgets about her family. Helga must help her come to her senses.\"Oskar Can't Read?\": Arnold finds out that Oskar is illiterate and tries to teach him to read. The final test is to take Oskar to the other side of town and he must find his way home, with only a map and written directions."
+      },
       "aired": "1999-03-29",
       "external_ids": {
         "imdb": "tt0600745",
@@ -2698,6 +3026,11 @@
         {
           "source": "wikidata",
           "id": "Q114546656",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -2710,6 +3043,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2725,6 +3061,9 @@
         "en": "Dinner for Four / Phoebe Skips",
         "hu": "Vacsora négy főre / Phoebe hatodikos lesz"
       },
+      "overview": {
+        "en": "\"Dinner for Four\": Helga wants to show Arnold that she can be as sophisticated as Lila is by taking him, Gerald, and Phoebe out to dinner with a coupon she won. She devises a plan to get out of paying when she discovers they're at the wrong restaurant. \"Phoebe Skips\": Phoebe is promoted to the sixth grade, but ignores Helga when she tells Phoebe that her new so-called \"friends\" are just using her to do their homework. She learns the hard way when a younger girl is also moved up to 6th grade, and her \"friends\" ditch Phoebe for the new girl. Phoebe runs crying to Helga, who welcomes Phoebe back and plots to get back at the older girls."
+      },
       "aired": "1999-03-31",
       "external_ids": {
         "imdb": "tt0600755",
@@ -2734,6 +3073,11 @@
         {
           "source": "wikidata",
           "id": "Q114473973",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -2746,6 +3090,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2761,6 +3108,9 @@
         "en": "Helga's Parrot / Chocolate Turtles",
         "hu": "Helga papagája / Csokiteknősök"
       },
+      "overview": {
+        "en": "\"Helga's Parrot\": A sleep-talking Helga confides into Bob's parrot about her love for Arnold. The next day, the parrot flies into Arnold's window, and it is up to Helga to get it.\"Chocolate Turtles\": Crisis strikes when Gerald's little sister, Timberly, eats a stock of chocolate turtles that he and Arnold are supposed to sell for a local scout organization."
+      },
       "aired": "1999-04-05",
       "external_ids": {
         "imdb": "tt0600780",
@@ -2770,6 +3120,11 @@
         {
           "source": "wikidata",
           "id": "Q114514481",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -2782,6 +3137,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2797,6 +3155,9 @@
         "en": "Love and Cheese / Weighing Harold",
         "hu": "Szerelem és sajt / Harold lefogy"
       },
+      "overview": {
+        "en": "\"Love and Cheese\": Helga tries to separate Arnold from Lila while at the annual Cheese Fair. \"Weighing Harold\": Harold, after discovering his friends think he is obese, decides to go on a weight-loss cruise. When he comes back, though, he is noticeably larger."
+      },
       "aired": "1999-04-07",
       "external_ids": {
         "imdb": "tt0600784",
@@ -2806,6 +3167,11 @@
         {
           "source": "wikidata",
           "id": "Q114486871",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -2818,6 +3184,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2833,6 +3202,9 @@
         "en": "Back to School / Egg Story",
         "hu": "Nagypapa suliba megy / Tojástörténet"
       },
+      "overview": {
+        "en": "\"Back to School\": After Grandpa tells Arnold that he never got his grade school diploma, Arnold convinces him to come to go back to school at P.S. 118. \"Egg Story\": Arnold and Helga must care for an egg for a school project about parenting. Meanwhile, Rhonda and Harold are project partners and must also take care of an egg."
+      },
       "aired": "1999-09-11",
       "external_ids": {
         "imdb": "tt1590458",
@@ -2842,6 +3214,11 @@
         {
           "source": "wikidata",
           "id": "Q114526676",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -2854,6 +3231,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2869,6 +3249,9 @@
         "en": "It Girl / Deconstructing Arnold",
         "hu": "A szupermodell / Arnold visszavonul"
       },
+      "overview": {
+        "en": "\"It Girl\": Helga becomes a model, but she quits after she gets irritated at everyone dressing like her.\"Deconstructing Arnold\": Arnold's classmates are tired of constantly telling them the right thing to do, so he stops giving them advice. Nevertheless, when his classmates get into sticky situations, they are in desperate need of it. Guest star: Michael McKean as Johnny Stitches"
+      },
       "aired": "1999-09-18",
       "external_ids": {
         "imdb": "tt0600781",
@@ -2878,6 +3261,11 @@
         {
           "source": "wikidata",
           "id": "Q114479399",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -2890,6 +3278,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2905,6 +3296,9 @@
         "en": "Grudge Match / Polishing Rhonda",
         "hu": "A nagy mérkőzés / Rózit nevelik"
       },
+      "overview": {
+        "en": "\"Grudge Match\": After getting in a car accident, Bob and Grandpa Phil face off on the golf green, with the loser having to pay for the damage to both cars.\"Polishing Rhonda\": Rhonda attends a finishing school after a fight with Big Patty, but is far from impressive with her snobby attitude. Realizing her name and money will not help her, she seeks help from fellow student Big Patty, who has been excelling in the school with her politeness and humble nature."
+      },
       "aired": "1999-09-25",
       "external_ids": {
         "imdb": "tt0600767",
@@ -2914,6 +3308,11 @@
         {
           "source": "wikidata",
           "id": "Q114479298",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -2926,6 +3325,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2941,6 +3343,9 @@
         "en": "Weird Cousin / Baby Oskar",
         "hu": "A furcsa unokatestvér / Oszkár baba"
       },
+      "overview": {
+        "en": "\"Weird Cousin\": Arnold's boring country cousin, Arnie, comes to visit. Lila immediately falls for him and them begin to spend time together, making Arnold jealous. Arnie however, has an interest in Helga. \"Baby Oskar\": Oskar has to take care of his infant cousin-in-law (also named Oskar), while his mother, Nancy is away. He complains about the baby getting all of Suzie's attention, which irritates her. When she is called off to work, it is Oskar's job to look after the infant. He begins to bond with the baby, and takes matters into his own hands when the baby appears ill."
+      },
       "aired": "1999-10-09",
       "external_ids": {
         "imdb": "tt0600812",
@@ -2950,6 +3355,11 @@
         {
           "source": "wikidata",
           "id": "Q114533994",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -2962,6 +3372,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2977,6 +3390,9 @@
         "en": "Grandpa's Sister / Synchronized Swimming",
         "hu": "A nagypapa nővére / A vízibalett"
       },
+      "overview": {
+        "en": "\"Grandpa's Sister\": Phil's twin sister, Mitzi comes for a visit, bringing along an unsettled conflict between them. \"Synchronized Swimming\": Arnold and the guys are part of a synchronized swimming team led by Coach Wittenburg. Guest Star: Phyllis Diller as Mitzi Shortman"
+      },
       "aired": "1999-10-16",
       "external_ids": {
         "imdb": "tt0600766",
@@ -2986,6 +3402,11 @@
         {
           "source": "wikidata",
           "id": "Q114543750",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -2998,6 +3419,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -3013,6 +3437,9 @@
         "en": "Helga Sleepwalks / Fighting Families",
         "hu": "Helga alvajáró / Családok versenye"
       },
+      "overview": {
+        "en": "\"Helga Sleepwalks\": After eating pork rinds, Helga sleepwalks, uttering her secret about Arnold as she does so. \"Fighting Families\": Arnold, Grandpa, Grandma, Ernie and Mr. Hyunh compete on a game show against a \"perfect\" family from PS 119. Guest star: Ryan Seacrest as Fighting Families Host. Note: This episode was dedicated to Mike Bond, who died before this episode aired."
+      },
       "aired": "1999-10-23",
       "external_ids": {
         "imdb": "tt0600773",
@@ -3022,6 +3449,11 @@
         {
           "source": "wikidata",
           "id": "Q114462658",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -3034,6 +3466,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -3049,6 +3484,9 @@
         "en": "Headless Cabbie / Friday the 13th",
         "hu": "A fej nélküli kocsis / Péntek 13"
       },
+      "overview": {
+        "en": "\"Headless Cabbie\": Arnold tells an urban legend about a decapitated taxi driver. The gang goes out, only to find the details in the story are becoming real.\"Friday the 13th\": Arnold and Gerald try to prove superstitions are fictitious, only for it all to backfire on them."
+      },
       "aired": "1999-10-30",
       "external_ids": {
         "imdb": "tt0600770",
@@ -3058,6 +3496,11 @@
         {
           "source": "wikidata",
           "id": "Q114478883",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -3070,6 +3513,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -3085,6 +3531,9 @@
         "en": "Veterans Day",
         "hu": "A veteránok napja"
       },
+      "overview": {
+        "en": "Arnold's Grandpa recalls his adventures as a soldier in the Second World War, outwitting a regiment of Nazis, while Gerald's dad, Martin, remembers his own time serving in Vietnam. Gerald thinks his father is not a real hero, being just a file clerk, while Arnold believes Grandpa is telling another tall tale, especially after Grandpa is called out during his story for claiming he fought and beat up Hitler (which Grandpa does admit he made up). However, both boys are proven wrong when Arnold sees a statue dedicated to his grandpa, and a visitor from Martin's past shows up."
+      },
       "aired": "1999-11-06",
       "external_ids": {
         "imdb": "tt0600811",
@@ -3094,6 +3543,11 @@
         {
           "source": "wikidata",
           "id": "Q114531078",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -3106,6 +3560,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -3121,6 +3578,9 @@
         "en": "Helga on the Couch",
         "hu": "Helga és a pszichológus"
       },
+      "overview": {
+        "en": "A child psychiatrist, Dr. Bliss, shadows students at PS 118, quickly following Helga and noting her behavior, especially towards Arnold. After punching Brainy in the face, Helga is sent to Dr. Bliss's office for an appointment. Helga confides in Dr. Bliss about her social life, family life and her secret crush on Arnold. Guest star: Kathy Baker as Dr. Bliss"
+      },
       "aired": "1999-12-04",
       "external_ids": {
         "imdb": "tt0600774",
@@ -3130,6 +3590,11 @@
         {
           "source": "wikidata",
           "id": "Q114524303",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -3142,6 +3607,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -3157,6 +3625,9 @@
         "en": "Dino Checks Out",
         "hu": "Dino visszatér"
       },
+      "overview": {
+        "en": "Dino Spumoni is found missing and then declared dead after what appears to be a suicide attempt. but Arnold finds out that this is not the case, and he secretly lives in the boarding house, believing that his work will skyrocket in value after his \"death\". Guest star: Harvey Korman as Don Reynolds Note: The episode begins without the normal opening."
+      },
       "aired": "1999-12-11",
       "external_ids": {
         "imdb": "tt0600756",
@@ -3166,6 +3637,11 @@
         {
           "source": "wikidata",
           "id": "Q114500427",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
           "retrieved": "2026-12-07"
         }
       ],
@@ -3178,6 +3654,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -3764,12 +4243,116 @@
           "source": "wikipedia:en"
         }
       }
+    },
+    {
+      "id": "ep-svjr1n5d",
+      "title": {
+        "en": "Arnold"
+      },
+      "overview": {
+        "en": "Arnold accidentally knocks Harold out during a baseball game, and he gives Arnold 24 hours to live before he beats him to a pulp. Note: The plot for the pilot was later used in Season 1, Episode 17b, \"24 Hours to Live.\" The pilot was also shown as a theatrical short before the 1996 Nickelodeon film, Harriet the Spy, but not being released on home video on February 25, 1997, for the first version, and also not being officially released on home video until November 20, 2018, on the Hey Arnold!: The Ultimate Collection DVD set. It also aired once as part of Nick in the Afternoon."
+      },
+      "aired": "1996-07-10",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-axv37198",
+      "title": {
+        "en": "Hey Arnold!: The Movie"
+      },
+      "overview": {
+        "en": "Arnold, Gerald and Helga try to save their neighborhood from an evil businessman named Scheck who is trying to demolish their neighborhood to put up a shopping mall."
+      },
+      "aired": "2002-06-28",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-dgag1pbx",
+      "title": {
+        "en": "Hey Arnold!: The Jungle Movie"
+      },
+      "overview": {
+        "en": "Arnold's class wins a field trip to San Lorenzo, the location of his missing parents. He uses this opportunity to get answers and try to find out what happened to them."
+      },
+      "aired": "2017-11-24",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hey Arnold! episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-svjr1n5d",
+            "ep-axv37198",
+            "ep-dgag1pbx"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -3893,7 +4476,20 @@
             "ep-d1raan0r"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-axv37198": {
+          "airs_before_season": 5,
+          "airs_before_episode": 17
+        },
+        "ep-dgag1pbx": {
+          "airs_after_season": 5
+        },
+        "ep-svjr1n5d": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        }
+      }
     }
   },
   "sources": [
@@ -4044,6 +4640,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -4125,6 +4724,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -4189,6 +4791,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

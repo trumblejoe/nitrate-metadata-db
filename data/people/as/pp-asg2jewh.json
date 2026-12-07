@@ -10,6 +10,13 @@
     "pt": "María Zarattini",
     "pt-BR": "María Zarattini"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Maria Zarattini"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1955",
   "death_date": "2019-04-21",
   "birth_place": "Padua",
@@ -44,6 +51,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -66,6 +76,9 @@
       "source": "wikidata"
     },
     "name.pt-BR": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

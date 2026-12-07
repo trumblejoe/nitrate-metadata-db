@@ -11,6 +11,13 @@
     "pl": "Petr Skoumal",
     "ru": "Петр Скоумал"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Скоумал, Петр"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1938-03-07",
   "death_date": "2014-09-28",
   "birth_place": "Prague",
@@ -56,6 +63,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.cs": {
       "source": "wikidata"
     },
@@ -81,6 +91,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

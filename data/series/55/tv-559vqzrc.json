@@ -67,6 +67,7 @@
     "vi": "Neighbours (tạm dịch: Hàng xóm) là một bộ phim kịch truyền hình Úc. Nó lần đầu tiên được phát sóng trên Seven Network trên 18 tháng 3 năm 1985. Nó được tạo ra bởi Reg Watson, người đề xuất ý tưởng thực hiện một chương trình tập trung vào những câu chuyện thực tế và đóng vai người lớn và thanh thiếu niên nói chuyện cởi mở và giải quyết vấn đề của họ với nhau. Seven quyết định ủy thác các chương trình sau sự thành công của Sons and Daughters, được phát sóng trên mạng. Mặc dù thành công tại Melbourne, Neighbours tụt lại trên thị trường Sydney và đấu tranh trong nhiều tháng trước khi Seven hủy nó. Chương trình được ngay lập tức mua lại mạng đối thủ Ten. Sau khi tiếp sản xuất của chương trình, các mạng mới đã xây dựng bộ bản sao vì Seven phá hủy các gốc để ngăn chặn đối thủ của nó từ việc thu thập chúng. Ten bắt đầu sàng lọc Neighbours vào ngày 20 tháng 1 năm 1986, cởi nơi trước loạt rời đi và bắt đầu với tập phim 171. Neighbourstừ đó đã trở thành bộ phim truyền hình dài nhất trong truyền hình Úc và vào năm 2005, nó được giới thiệu chung vào Logie Hall of Fame. Ngày 11 tháng 1 năm 2011 Neighbours đã được chuyển đến kênh truyền hình Eleven.",
     "zh": "《家有芳鄰》（英語：Neighbours）是一套澳洲電視肥皂劇，於1985年3月18日在澳洲七號電視網播放。播放初期，本劇因為於悉尼地區的收視低迷而被七號電視網腰斬。本劇其後被十號電視網購入並且播出至今。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1985-03-18",
   "last_aired": "2025-12-11",
@@ -78,10 +79,16 @@
     "Network 10",
     "Amazon Freevee"
   ],
+  "studios": [
+    "Reg Grundy Organisation",
+    "Fremantle",
+    "Amazon MGM Studios"
+  ],
   "genres": [
     "soap"
   ],
   "runtime_minutes": 22,
+  "homepage": "https://www.neighbours.com",
   "external_ids": {
     "imdb": "tt0088580",
     "tmdb": "2674",
@@ -340,6 +347,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -421,6 +431,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -497,6 +510,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -9,6 +9,13 @@
     "nl": "Hannah Monson",
     "ru": "Ханна Монсон"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Hannah Eve Monson"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1992-04-21",
   "birth_place": "Mildura",
   "biography": {
@@ -50,6 +57,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -69,6 +79,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
