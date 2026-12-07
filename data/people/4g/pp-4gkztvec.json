@@ -1,0 +1,47 @@
+{
+  "id": "pp-4gkztvec",
+  "name": {
+    "en": "Bob Kushell"
+  },
+  "birth_date": "1969-01-29",
+  "biography": {
+    "en": "Bob Kushell (born January 29, 1969) is an American television writer and producer."
+  },
+  "external_ids": {
+    "imdb": "nm0476274",
+    "tmdb": "1213904",
+    "wikidata": "Q2839300"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q2839300",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Bob Kushell",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
