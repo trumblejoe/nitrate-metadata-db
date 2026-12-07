@@ -35,7 +35,7 @@ class QueueTest {
         addToList(list, queue, listOf(QueueItem(QueueKind.SERIES, "Q1", "One", 20), QueueItem(QueueKind.MOVIE, "Q2", "Two", 9, "fantasy")), "Asked for.")
         assertEquals(listOf("Q1", "Q2"), listItems(list.readText()))
         assertTrue("movie Q2          # Two (9 Wikipedias; fantasy)" in list.readText())
-        assertEquals("# Queue\nimports/scripted-focus.txt 1-300 update\nimports/requested.txt 1-\n", queue.readText())
+        assertEquals("# Queue\nimports/requested.txt 1-\nimports/scripted-focus.txt 1-300 update\n", queue.readText(), "new shows go ahead of updates")
 
         // Still queued (open-ended): the new entry is taken by that line, no second line.
         addToList(list, queue, listOf(QueueItem(QueueKind.SERIES, "Q3", "Three", 5)), "Asked for.")

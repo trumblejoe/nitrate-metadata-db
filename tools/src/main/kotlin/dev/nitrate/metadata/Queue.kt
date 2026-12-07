@@ -81,7 +81,8 @@ internal fun findByTitle(http: Http, wikidata: Wikidata, kind: QueueKind, title:
 
 /**
  * Appends [items] to the import list [list] (made if missing) and queues the new entries: a line
- * `<list> <first new line>-` in [queue] unless the queue already has a line for that list.
+ * `<list> <first new line>-` in [queue], ahead of any update lines, unless the queue already has a
+ * line for that list working to its end.
  * Returns the items written.
  */
 internal fun addToList(list: Path, queue: Path, items: List<QueueItem>, header: String): List<QueueItem> {
@@ -94,8 +95,11 @@ internal fun addToList(list: Path, queue: Path, items: List<QueueItem>, header: 
     val queued = queue.exists() && queue.readText().lines().map { it.substringBefore('#').trim().split(Regex("\\s+")) }
         .any { it.firstOrNull() == relative && (it.getOrNull(1) ?: "0").let { n -> n == "0" || n.endsWith("-") } }
     if (!queued) {
-        val text = if (queue.exists()) queue.readText() else ""
-        queue.writeText(text + (if (text.isEmpty() || text.endsWith("\n")) "" else "\n") + "$relative $first-\n")
+        // New entries go ahead of updates (entries already here, imported again), so new shows come first.
+        val lines = (if (queue.exists()) queue.readText() else "").lines().dropLastWhile { it.isEmpty() }.toMutableList()
+        val firstUpdate = lines.indexOfFirst { l -> l.substringBefore('#').trim().split(Regex("\\s+")).getOrNull(2) == "update" }
+        lines.add(if (firstUpdate >= 0) firstUpdate else lines.size, "$relative $first-")
+        queue.writeText(lines.joinToString("\n") + "\n")
     }
     return items
 }
