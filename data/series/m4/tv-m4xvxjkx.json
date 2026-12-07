@@ -58,6 +58,7 @@
     "uk": "«Веро́ніка Марс» (англ. Veronica Mars) — популярний американський телесеріал, молодіжна детективна драма комедійного характеру. Головня героїня серіалу — підліток Вероніка Марс, яка після школи допомагає своєму батькові, приватному детективу, із розслідуваннями. Автор ідеї — Роб Томас. Виконавиця головної ролі — акторка Крістен Белл (грала школярку старших класів у віці від 23—24 років). Шоу тривало три сезони — прем'єра відбулася 22 вересня 2004-го року на каналі United Paramount Network (UPN), а фінал — 22 травня 2007 року на каналі The CW Television Network (The CW). Серіал виробляли компанії Warner Bros. Television, Silver Pictures Television, Stu Segall Productions, а також Rob Thomas Productions. Джоель Сільвер і Роб Томас продюсували всі сезони, а Даян Раггьєро взяла на себе цю функцію лише в третьому.",
     "zh": "《美眉校探》（英語：Veronica Mars）是一部美国青春劇及侦探剧，编剧是罗伯·托马斯。该剧2004年9月22日首播，在UPN播放两年，并在2007年5月22日结束。该剧由克莉絲汀·貝爾主演。该剧主角是韦罗妮卡，一位高中毕业生，她在侦探父亲的指导下成为了一名私家侦探。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2004-09-22",
   "last_aired": "2019-07-19",
@@ -4715,12 +4716,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-979ef88e",
+      "title": {
+        "en": "Veronica Mars"
+      },
+      "overview": {
+        "en": "Nine years after the events of the show's third season, former teenage sleuth Veronica Mars has left the fictional town of Neptune, California, and moved to New York City, where she is in a relationship with Stosh \"Piz\" Piznarski and has a job offer from the prestigious law firm Truman-Mann and Associates. She is contacted by her ex-boyfriend Logan Echolls, now a Lieutenant in the United States Navy, who has been accused of murdering his girlfriend Carrie Bishop, a fellow Neptune High student who became a self-destructive pop star under the stage name \"Bonnie DeVille\". He is being bombarded for offers of representation from lawyers, and Veronica agrees to return to Neptune and help Logan find one who will best represent him. She reunites with her father Keith Mars, Neptune's former sheriff-turned-private investigator, who shows her how corruption and classism are rife under Sheriff Dan Lamb."
+      },
+      "aired": "2014-03-08",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Veronica Mars episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-979ef88e"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -4813,14 +4852,19 @@
             "ep-kkhhg7ax"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-979ef88e": {
+          "airs_after_season": 3
+        }
+      }
     }
   },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q4529",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -4839,8 +4883,13 @@
     },
     {
       "source": "wikipedia:en",
+      "id": "List of Veronica Mars episodes",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
       "id": "Veronica Mars",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -4966,7 +5015,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -5113,6 +5162,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

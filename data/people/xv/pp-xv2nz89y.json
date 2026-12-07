@@ -32,6 +32,29 @@
     "zh-Hans": "安妮·巴克斯特",
     "zh-Hant": "安妮·巴克斯特"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "Baxter"
+    },
+    {
+      "lang": "ru",
+      "name": "Энн Бэкстер"
+    },
+    {
+      "lang": "ru",
+      "name": "Бакстер Энн"
+    },
+    {
+      "lang": "ko",
+      "name": "앤 박스터"
+    },
+    {
+      "lang": "zh",
+      "name": "安妮·柏絲德"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1923-05-07",
   "death_date": "1985-12-12",
   "birth_place": "Michigan City",
@@ -47,7 +70,7 @@
     {
       "source": "wikidata",
       "id": "Q228906",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -75,6 +98,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -165,6 +191,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

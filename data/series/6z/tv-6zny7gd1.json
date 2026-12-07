@@ -75,6 +75,7 @@
     "tr": "Scooby-Doo, Where Are You!, Hanna-Barbera'nın ilk uzun canlandırmasıdır ve Cumartesi sabahı çizgi filmidir Scooby-Doo. 13 Eylül 1969'da sabah 10:30'da EST'de gösterildi ve iki sezon için CBS'te yarım saat uzun gösterildi. 25 bölüm yapıldı (17 tanesi 1969-1970 arası gösterildi) ve 8 tanesi de (1970-1971 arası gösterildi)",
     "zh": "《叔比狗，你在哪里！》（英語：Scooby-Doo, Where Are You!）是知名美國卡通《叔比狗系列》的第一部动画，由美國動畫公司汉纳-巴伯拉制片公司的Joe Ruby和Ken Spears两人于1969年创作，一共3季。本節目和其變體節目《史酷比的新鮮事》卡通頻道播出。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1969-09-13",
   "last_aired": "1970-10-31",
@@ -83,6 +84,9 @@
   ],
   "networks": [
     "CBS"
+  ],
+  "studios": [
+    "Hanna-Barbera"
   ],
   "genres": [
     "horror",
@@ -2321,7 +2325,7 @@
     {
       "source": "wikidata",
       "id": "Q936279",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -2530,6 +2534,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2591,6 +2598,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

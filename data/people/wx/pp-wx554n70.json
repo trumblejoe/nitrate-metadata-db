@@ -20,6 +20,7 @@
     "sv": "Mark Fergus",
     "uk": "Марк Фергюс"
   },
+  "gender": "male",
   "birth_place": "Queens",
   "external_ids": {
     "imdb": "nm1318843",
@@ -30,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q615343",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -44,6 +45,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {

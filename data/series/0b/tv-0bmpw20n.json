@@ -71,6 +71,7 @@
     "vi": "Blindspot (Điểm mù) là một bộ phim truyền hình tội phạm của Mỹ được tạo ra bởi Martin Gero, với sự tham gia của Sullivan Stapleton và Jaimie Alexander. Bộ phim được công chiếu vào ngày 21 tháng 9 năm 2015. Một đơn đặt hàng chín trở lại đã được đưa ra vào ngày 9 tháng 10 năm 2015, đưa mùa đầu tiên lên tổng cộng 22 tập, cộng với tập bổ sung đưa thứ tự đến 23 tập.",
     "zh": "《盲點》（英語：Blindspot）是一部於2015年9月21日在NBC開播、由馬丁·格羅開創的美國犯罪影集。2015年5月1日，NBC預訂了本劇。2015年10月9日，NBC預訂了全季22集集數。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2015-09-21",
   "last_aired": "2020-07-23",
@@ -80,11 +81,16 @@
   "networks": [
     "NBC"
   ],
+  "studios": [
+    "Warner Bros. Television Studios",
+    "Berlanti Productions"
+  ],
   "genres": [
     "crime",
     "drama",
     "thriller"
   ],
+  "homepage": "http://www.nbc.com/blindspot",
   "external_ids": {
     "imdb": "tt4474344",
     "tmdb": "62710",
@@ -5010,7 +5016,7 @@
     {
       "source": "wikidata",
       "id": "Q19858482",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -5164,6 +5170,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -5251,6 +5260,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -5321,6 +5333,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
