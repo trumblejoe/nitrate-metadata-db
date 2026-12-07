@@ -9,6 +9,7 @@
     "sv": "Steve Lee",
     "uk": "Стів Лі"
   },
+  "gender": "male",
   "external_ids": {
     "wikidata": "Q20053987"
   },
@@ -16,11 +17,14 @@
     {
       "source": "wikidata",
       "id": "Q20053987",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

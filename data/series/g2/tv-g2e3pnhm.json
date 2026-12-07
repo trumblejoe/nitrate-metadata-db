@@ -60,6 +60,7 @@
     "uk": "«Сонік Ікс» (яп. ソニックX, Сонікку Еккусу, англ. Sonic X) — аніме-серіал виробництва компанії TMS Entertainment за мотивами відеоігор серії «Sonic the Hedgehog» виробництва компанії «Sega». Було випущено два пілотних трейлера, після чого було здійснено деякі зміни. Спочатку планувалося створити 52 серії, що транслювалися на телеканалі TV Tokyo з 6 квітня 2003 року по 28 березня 2004 року; проте наступні 26 серій вийшли в ефір за межами Японії в 2005—2006 роках. 4Kids Entertainment випустила адаптовану версію серіалу в США. Телеканал «Jetix» випустив серіал в Європі, Австралії, Бразилії та Латинській Америці. У Канаді мультсеріал транслювався на YTV.",
     "zh": "「音速小子X」（日語：ソニックX、英語：Sonic X）是一部由日本東京電視台和TMS娛樂製作的動畫。風靡全日本的SEGA熱門電玩「音速小子X」(SONICX)"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2003-04-06",
   "last_aired": "2004-03-28",
@@ -68,6 +69,9 @@
   ],
   "networks": [
     "TV Tokyo"
+  ],
+  "studios": [
+    "TMS Entertainment"
   ],
   "genres": [
     "anime",
@@ -78,6 +82,7 @@
     "drama"
   ],
   "runtime_minutes": 25,
+  "homepage": "http://www.sonicteam.com/sonicx/",
   "external_ids": {
     "anidb": "662",
     "imdb": "tt0367413",
@@ -4917,7 +4922,7 @@
     {
       "source": "wikidata",
       "id": "Q428130",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -5069,6 +5074,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -5156,6 +5164,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -5232,6 +5243,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

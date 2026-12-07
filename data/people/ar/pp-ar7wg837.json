@@ -10,6 +10,7 @@
     "sv": "Justin Ridge",
     "uk": "Джастін Рідж"
   },
+  "gender": "male",
   "external_ids": {
     "wikidata": "Q20053986"
   },
@@ -17,11 +18,14 @@
     {
       "source": "wikidata",
       "id": "Q20053986",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

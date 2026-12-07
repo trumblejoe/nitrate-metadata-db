@@ -17,6 +17,7 @@
     "sv": "Scott McGinnis",
     "uk": "Скотт Макґінніс"
   },
+  "gender": "male",
   "birth_date": "1958-11-19",
   "birth_place": "Glendale",
   "external_ids": {
@@ -28,7 +29,7 @@
     {
       "source": "wikidata",
       "id": "Q2260984",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -45,6 +46,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

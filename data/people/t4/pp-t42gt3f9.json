@@ -8,6 +8,13 @@
     "ru": "Афина Иветт Портильо",
     "sv": "Athena Yvette Portillo"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Athena Portillo"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm3397554",
     "wikidata": "Q20054005"
@@ -16,7 +23,7 @@
     {
       "source": "wikidata",
       "id": "Q20054005",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -24,6 +31,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -42,6 +52,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

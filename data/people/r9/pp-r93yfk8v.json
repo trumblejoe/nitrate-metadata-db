@@ -21,6 +21,17 @@
     "ru": "Олли Барбьери",
     "sv": "Ollie Barbieri"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Барбьери, Олли"
+    },
+    {
+      "lang": "ar",
+      "name": "اولي باربييري"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1991-11-12",
   "birth_place": "Bath",
   "external_ids": {
@@ -32,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q1336963",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -49,6 +60,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -106,6 +120,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

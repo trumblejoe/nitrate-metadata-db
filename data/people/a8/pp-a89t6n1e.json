@@ -4,6 +4,13 @@
     "en": "Keiichirō Furuya",
     "ja": "古谷渓一郎"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Keiichiro Furuya"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "wikidata": "Q131898287"
   },
@@ -11,17 +18,23 @@
     {
       "source": "wikidata",
       "id": "Q131898287",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
     "name.ja": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

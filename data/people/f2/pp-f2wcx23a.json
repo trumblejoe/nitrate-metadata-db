@@ -10,6 +10,17 @@
     "zh": "吉村清子",
     "zh-Hant": "吉村清子"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Yoshimura Kiyoko"
+    },
+    {
+      "lang": "ru",
+      "name": "Ёсимура, Киёко"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm2163915",
     "tmdb": "1491864",
@@ -19,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q11413285",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -30,6 +41,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {
@@ -54,6 +68,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

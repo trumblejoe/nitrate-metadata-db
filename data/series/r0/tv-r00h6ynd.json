@@ -88,6 +88,7 @@
     "vi": "Star Wars Rebels là một chương trình hoạt hình CGI 3D của Mỹ được sản xuất bởi Lucasfilm. Chương trình lấy thời điểm 14 năm sau sự kiện của bộ phim Sự trả thù của người Sith và 5 năm trước Niềm hi vọng mới. Rebels lấy bối cảnh khi Đế Chế Thiên Hà đang lên nắm quyền và mở rộng ảnh hưởng của chúng trên khắp thiên hà, lực lượng của Đế Chế đang truy đuổi những Jedi cuối cùng còn sống sót trong khi đó thì mầm mống của một lực lượng nổi dậy được hình thành. Phong cách hình ảnh của chương trình dựa trên các bức phác thảo ban đầu của Ralph McQuarrie cho bộ ba phần Star Wars đầu tiên.",
     "zh": "《星球大战：义军崛起》（英語：Star Wars: Rebels，香港译《星球大战：反抗军起义》，台湾译《星际大战：反抗军起义》）是2014年迪士尼推出的星際大戰系列電視動畫劇集，亦為自2012年迪士尼收購盧卡斯影業後雙方攜手推出的第一部作品。本劇集發生時間從《星際大戰三部曲：西斯大帝的復仇》的14年後、《星際大戰四部曲：曙光乍現》的5年前開始，描述第66號密令執行後，全銀河的絕地武士被大舉屠殺的黑暗時期。達斯·維達、達斯·魔爾、歐比王·肯諾比、威爾霍夫·塔金、莉亞公主、貝奧·歐嘉納、藍道·卡利森、蒙·莫斯瑪，以及機器人R2-D2、C-3PO等經典角色，都以3D動畫樣貌呈現。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2014-10-03",
   "last_aired": "2018-03-05",
@@ -97,6 +98,10 @@
   "networks": [
     "Disney XD"
   ],
+  "studios": [
+    "Lucasfilm",
+    "Lucasfilm Animation"
+  ],
   "genres": [
     "science_fiction",
     "action",
@@ -104,6 +109,7 @@
     "animation"
   ],
   "runtime_minutes": 22,
+  "homepage": "https://www.starwars.com/series/star-wars-rebels",
   "external_ids": {
     "imdb": "tt2930604",
     "tmdb": "60554",
@@ -4102,12 +4108,149 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-y6zrxhym",
+      "title": {
+        "en": "The Machine in the Ghost"
+      },
+      "overview": {
+        "en": "Following a raid on an Imperial supply convoy, the Ghost is pursued by TIE fighters, which take out its shields and communication system. Only one TIE fighter remains after a dogfight and Chopper destroys it."
+      },
+      "aired": "2014-08-11",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Star Wars Rebels episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-nf9vbhq7",
+      "title": {
+        "en": "Art Attack"
+      },
+      "overview": {
+        "en": "Sabine infiltrates a TIE fighter landing platform to create a diversion for the Ghost to escape. She taunts the Stormtroopers to chase her and leaves behind an explosive that covers them with purple paint."
+      },
+      "aired": "2014-08-18",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Star Wars Rebels episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-282877b6",
+      "title": {
+        "en": "Entanglement"
+      },
+      "overview": {
+        "en": "Zeb walks through an alley on Lothal and intervenes when he sees two Stormtroopers harassing a salesman. The Stormtroopers call for reinforcements and they fire at him, but accidentally cause a fuel leak in a TIE fighter, which explodes."
+      },
+      "aired": "2014-08-25",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Star Wars Rebels episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-c9c16dtb",
+      "title": {
+        "en": "Property of Ezra Bridger"
+      },
+      "overview": {
+        "en": "Ezra witnesses the Ghost shoot down a TIE fighter and goes to the wreckage. When the pilot shows no gratitude to Ezra for saving him, Ezra steals from him several items, including his helmet. The pilot fires at Ezra, who evades and incapacitates him with an energy slingshot before walking away wearing the helmet."
+      },
+      "aired": "2014-09-01",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Star Wars Rebels episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-y6zrxhym",
+            "ep-nf9vbhq7",
+            "ep-282877b6",
+            "ep-c9c16dtb"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -4203,14 +4346,32 @@
             "ep-yj6gh2kn"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-282877b6": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        },
+        "ep-c9c16dtb": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        },
+        "ep-nf9vbhq7": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        },
+        "ep-y6zrxhym": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        }
+      }
     }
   },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q28787",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -4240,12 +4401,12 @@
     {
       "source": "wikipedia:en",
       "id": "List of Star Wars Rebels episodes",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
       "id": "Star Wars Rebels",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -4379,6 +4540,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -4475,6 +4639,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -4554,6 +4721,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
