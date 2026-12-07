@@ -184,7 +184,7 @@ class Importer(
             genres = genres(e, item).also { if (it.isNotEmpty()) p.wd("genres") },
             tags = genreTags(e),
             runtimeMinutes = runtime(e)?.also { p.wd("runtime_minutes") },
-            externalIds = externalIds(e, mapOf("tvdb" to "P4835", "tmdb" to "P4983", "imdb" to "P345", "anidb" to "P5646", "tvmaze" to "P8600"), p),
+            externalIds = externalIds(e, Kind.SERIES, mapOf("tvdb" to "P4835", "tmdb" to "P4983", "imdb" to "P345", "anidb" to "P5646", "tvmaze" to "P8600"), p),
             credits = credits(e, p, cast = true, guests = false, "P170" to Role.CREATOR, "P57" to Role.DIRECTOR, "P58" to Role.WRITER, "P86" to Role.COMPOSER, "P162" to Role.PRODUCER),
             episodes = uniqueEpisodeIds(freshEpisodes, old?.id ?: seriesId, item, name),
             orderings = orderings,
@@ -238,7 +238,7 @@ class Importer(
             studios = e.items("P272").mapNotNull { wikidata.entity(it)?.label() }.distinct().also { if (it.isNotEmpty()) p.wd("studios") },
             genres = genres(e, item).also { if (it.isNotEmpty()) p.wd("genres") },
             tags = genreTags(e),
-            externalIds = externalIds(e, mapOf("tmdb" to "P4947", "imdb" to "P345"), p),
+            externalIds = externalIds(e, Kind.MOVIE, mapOf("tmdb" to "P4947", "imdb" to "P345"), p),
             credits = credits(e, p, cast = true, guests = false, "P57" to Role.DIRECTOR, "P58" to Role.WRITER, "P86" to Role.COMPOSER, "P162" to Role.PRODUCER),
         ).let { it.copy(sources = p.records, provenance = p.provenance) }
 
@@ -277,7 +277,7 @@ class Importer(
                 deathDate = death?.takeIf { birth == null || it >= birth },
                 birthPlace = e.items("P19").firstNotNullOfOrNull { wikidata.entity(it)?.label() }?.also { p.wd("birth_place") },
                 biography = biography,
-                externalIds = externalIds(e, mapOf("imdb" to "P345", "tmdb" to "P4985"), p),
+                externalIds = externalIds(e, Kind.PERSON, mapOf("imdb" to "P345", "tmdb" to "P4985"), p),
             ).let { it.copy(sources = p.records, provenance = p.provenance) }
             val merged = merge(old?.let { encode(Person.serializer(), it) }, encode(Person.serializer(), fresh), isSeries = false, what = "person $item")
             save(pathFor(id), Person.serializer(), merged)
@@ -303,7 +303,7 @@ class Importer(
             overview = overviews(e, p),
             aired = e.times("P577").mapNotNull { it.day() }.minOrNull()?.also { p.wd("aired") },
             runtimeMinutes = runtime(e)?.also { p.wd("runtime_minutes") },
-            externalIds = externalIds(e, mapOf("imdb" to "P345"), p),
+            externalIds = externalIds(e, Kind.EPISODE, mapOf("imdb" to "P345"), p),
             credits = credits(e, p, cast = false, guests = true, "P57" to Role.DIRECTOR, "P58" to Role.WRITER),
         ).let { it.copy(sources = p.records, provenance = p.provenance) }
     }
@@ -586,15 +586,15 @@ class Importer(
         e.values("P2047").filterIsInstance<WdValue.Quantity>().firstOrNull { it.unit == MINUTE }
             ?.amount?.toDoubleOrNull()?.toInt()?.takeIf { it in 1..1000 }
 
-    private fun externalIds(e: WdEntity, properties: Map<String, String>, p: Recorder): Map<String, String> = buildMap {
-        put(WIKIDATA, e.id)
-        properties.forEach { (source, property) -> e.strings(property).firstOrNull()?.let { put(source, it) } }
-    }.filter { (source, value) -> idLooksRight(source, value) }.onEach { p.wd("external_ids.${it.key}") }
-
-    private fun idLooksRight(source: String, value: String) = when (source) {
-        "imdb" -> Regex("^(tt|nm)[0-9]{7,}$").matches(value)
-        WIKIDATA -> Regex("^Q[1-9][0-9]*$").matches(value)
-        else -> Regex("^[1-9][0-9]*$").matches(value)
+    /** [e]'s ids on other sites, keeping only values the validator accepts for a [kind] (Wikidata sometimes puts a title's IMDb id on a person). */
+    private fun externalIds(e: WdEntity, kind: Kind, properties: Map<String, String>, p: Recorder): Map<String, String> {
+        val formats = EXTERNAL_IDS.getValue(kind)
+        return buildMap {
+            put(WIKIDATA, e.id)
+            properties.forEach { (source, property) ->
+                e.strings(property).firstOrNull { formats[source]?.matches(it) == true }?.let { put(source, it) }
+            }
+        }.filter { (source, value) -> formats[source]?.matches(value) == true }.onEach { p.wd("external_ids.${it.key}") }
     }
 
     /** Credits: the cast (in billing order where Wikidata has it) and each crew role, as people to import. */

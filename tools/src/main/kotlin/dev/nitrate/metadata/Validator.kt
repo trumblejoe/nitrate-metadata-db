@@ -48,7 +48,7 @@ private val YEAR_OR_MONTH = Regex("^[0-9]{4}(-[0-9]{2})?$")
 private const val MAX_RUNTIME = 1000
 
 /** Which external ids each kind of entry may carry, and what each looks like. */
-private val EXTERNAL_IDS: Map<Kind, Map<String, Regex>> = run {
+internal val EXTERNAL_IDS: Map<Kind, Map<String, Regex>> = run {
     val number = Regex("^[1-9][0-9]*$")
     val imdbTitle = Regex("^tt[0-9]{7,}$")
     val wikidata = Regex("^Q[1-9][0-9]*$")
