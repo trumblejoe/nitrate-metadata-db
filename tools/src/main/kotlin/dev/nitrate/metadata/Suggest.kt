@@ -41,6 +41,30 @@ internal fun seriesGroup(genres: Collection<String>): SeriesGroup = when {
     else -> SeriesGroup.UNKNOWN
 }
 
+private val DOCUMENTARY_WORDS = listOf("documentary", "docuseries", "nature program", "nature documentary", "true crime")
+private val TALK_WORDS = listOf("talk show", "chat show", "late-night")
+private val GAME_WORDS = listOf("game show", "quiz", "panel game")
+private val NEWS_WORDS = listOf("news")
+
+/** Miniseries on Wikidata (instance of). */
+internal val MINISERIES_CLASSES = setOf("Q1259759")
+
+/**
+ * What kind of show a series is, from its Wikidata classes ([instanceOf]) and its (lower-case,
+ * English) genre labels; null when they don't say. Unscripted kinds win over the words they share
+ * with scripted ones (a "reality drama" is reality).
+ */
+internal fun seriesType(instanceOf: Collection<String>, genres: Collection<String>): SeriesType? = when {
+    genres.mentions(REALITY_WORDS) -> SeriesType.REALITY
+    genres.mentions(GAME_WORDS) -> SeriesType.GAME_SHOW
+    genres.mentions(TALK_WORDS) -> SeriesType.TALK_SHOW
+    genres.mentions(NEWS_WORDS) && !genres.mentions(FOCUS_WORDS + SCRIPTED_WORDS) -> SeriesType.NEWS
+    genres.mentions(DOCUMENTARY_WORDS) -> SeriesType.DOCUMENTARY
+    instanceOf.any { it in MINISERIES_CLASSES } -> SeriesType.MINISERIES
+    genres.mentions(FOCUS_WORDS + SCRIPTED_WORDS) -> SeriesType.SCRIPTED
+    else -> null
+}
+
 /** A series worth importing: its item, name, genres and number of Wikipedia editions. */
 class Candidate(val item: String, val name: String, val genres: List<String>, val editions: Int, val group: SeriesGroup)
 

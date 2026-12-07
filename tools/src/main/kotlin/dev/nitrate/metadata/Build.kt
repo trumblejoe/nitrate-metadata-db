@@ -20,7 +20,7 @@ import kotlinx.serialization.Serializable
 // The build is deterministic: the same data gives the same bytes (rows go in sorted, nothing
 // time- or machine-dependent is stored), so a release is only needed when the hash changes.
 
-const val SCHEMA_VERSION = 6
+const val SCHEMA_VERSION = 7
 const val DATABASE_FILE = "nitrate-metadata.sqlite"
 const val ARCHIVE_FILE = "$DATABASE_FILE.gz"
 const val MANIFEST_FILE = "nitrate-metadata.json"
@@ -132,7 +132,7 @@ private val SCHEMA = """
         PRIMARY KEY (tag, field, lang)
     ) WITHOUT ROWID;
     CREATE TABLE series (
-        id TEXT PRIMARY KEY, original_language TEXT NOT NULL, status TEXT,
+        id TEXT PRIMARY KEY, original_language TEXT NOT NULL, type TEXT, status TEXT,
         first_aired TEXT, last_aired TEXT, year INTEGER, runtime_minutes INTEGER, homepage TEXT
     ) WITHOUT ROWID;
     -- collection is the film series' Wikidata item, in collections.
@@ -306,7 +306,7 @@ private class SqliteWriter(private val connection: Connection) {
     }
 
     private fun series(s: Series) {
-        insert("series", s.id, s.originalLanguage, s.status?.name?.lowercase(), s.firstAired, s.lastAired, s.firstAired?.take(4)?.toInt(), s.runtimeMinutes, s.homepage)
+        insert("series", s.id, s.originalLanguage, s.type?.let { SeriesType.serializer().descriptor.getElementName(it.ordinal) }, s.status?.name?.lowercase(), s.firstAired, s.lastAired, s.firstAired?.take(4)?.toInt(), s.runtimeMinutes, s.homepage)
         texts(s.id, "title", s.title)
         texts(s.id, "overview", s.overview)
         searchable(s.id, s.title, s.aliases)

@@ -23,6 +23,7 @@ data class Series(
     val originalLanguage: String,
     val aliases: List<Alias> = emptyList(),
     val overview: Localized = emptyMap(),
+    val type: SeriesType? = null,
     val status: SeriesStatus? = null,
     val firstAired: String? = null,
     val lastAired: String? = null,
@@ -46,6 +47,18 @@ data class Series(
     val sources: List<EntrySource> = emptyList(),
     val provenance: SortedMap<Provenance> = emptyMap(),
 )
+
+/** What kind of show it is. */
+@Serializable
+enum class SeriesType {
+    @SerialName("scripted") SCRIPTED,
+    @SerialName("miniseries") MINISERIES,
+    @SerialName("reality") REALITY,
+    @SerialName("documentary") DOCUMENTARY,
+    @SerialName("talk_show") TALK_SHOW,
+    @SerialName("news") NEWS,
+    @SerialName("game_show") GAME_SHOW,
+}
 
 @Serializable
 enum class SeriesStatus {

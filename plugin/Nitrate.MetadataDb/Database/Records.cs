@@ -102,7 +102,8 @@ public sealed record SeriesRecord(
     IReadOnlyList<TagRecord> Tags,
     IReadOnlyList<string>? Studios = null,
     string? Homepage = null,
-    IReadOnlyList<string>? Trailers = null)
+    IReadOnlyList<string>? Trailers = null,
+    string? Type = null)
     : Entry(Id, Texts, ExternalIds);
 
 /// <summary>A movie.</summary>

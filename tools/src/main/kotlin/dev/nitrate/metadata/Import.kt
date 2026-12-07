@@ -182,6 +182,7 @@ class Importer(
             originalLanguage = language.also { p.wd("original_language") },
             aliases = aliases(e, title).also { if (it.isNotEmpty()) p.wd("aliases") },
             overview = overview,
+            type = seriesType(e.items("P31"), e.items("P136").mapNotNull { wikidata.entity(it)?.labels?.get("en")?.lowercase() })?.also { p.wd("type") },
             status = status,
             firstAired = firstAired,
             lastAired = lastAired?.takeIf { firstAired == null || it >= firstAired },

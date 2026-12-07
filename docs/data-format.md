@@ -109,8 +109,9 @@ Three different things vary between versions of a show, and only the first two a
 
 So a Spanish Blu-ray with an English dub is the broadcast cut (same episodes, same ordering) with an extra audio track, and needs no ordering of its own unless its discs number the episodes differently (then it is `dvd`). The streaming version is a `digital` ordering (say `netflix`, made by Netflix), whether watched in Spanish with subtitles or dubbed in English; a library set to English shows its English titles, one set to Spanish its Spanish ones.
 
-Series fields, in order: `id`, `title` (must include the `original_language`), `original_language`, `aliases` (`[{"lang": "en", "title": "…"}]`), `overview`, `status` (`continuing`, `ended`, `upcoming`), `first_aired`, `last_aired`, `countries`, `networks`, `studios` (production companies), `genres`, `tags`, `runtime_minutes`, `homepage`, `trailers`, `content_ratings`, `external_ids`, `credits`, `episodes`, `orderings`.
+Series fields, in order: `id`, `title` (must include the `original_language`), `original_language`, `aliases` (`[{"lang": "en", "title": "…"}]`), `overview`, `type`, `status` (`continuing`, `ended`, `upcoming`), `first_aired`, `last_aired`, `countries`, `networks`, `studios` (production companies), `genres`, `tags`, `runtime_minutes`, `homepage`, `trailers`, `content_ratings`, `external_ids`, `credits`, `episodes`, `orderings`.
 
+- `type`: `scripted`, `miniseries`, `reality`, `documentary`, `talk_show`, `news` or `game_show`. Imports take it from Wikidata's classes (miniseries) and genres; left out when they don't say.
 - `homepage`: the official website, a plain `http://` or `https://` address of at most 500 characters with no user name or password in it. It's the only link an entry may hold; a contributor's change to it is held for a look.
 - `trailers`: `[{"site": "youtube", "key": "dQw4w9WgXcQ"}]`, the site and its id for the video, never a link (the plugin makes the address). Only videos Wikidata marks as trailers are imported, never other videos of a title, which can be the whole film.
 

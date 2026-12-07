@@ -28,6 +28,7 @@ public class ProviderTests
         Assert.Equal(["Drama", "Mystery"], s.Genres);
         Assert.Equal(["Example One", "Example Studios"], s.Studios);
         Assert.Equal("https://www.example.org/lighthouse-keepers", s.HomePageUrl);
+        Assert.Equal("scripted", Example.Database().Series(Example.Series)!.Type);
         Assert.Equal(["https://www.youtube.com/watch?v=aBcDeFgHiJk"], s.RemoteTrailers.Select(t => t.Url));
         Assert.Equal(["Island", "Isolation"], s.Tags);
         Assert.Equal(["United Kingdom"], s.ProductionLocations);

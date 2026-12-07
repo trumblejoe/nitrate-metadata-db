@@ -58,6 +58,18 @@ class NewFieldsTest {
     }
 
     @Test
+    fun `series type comes from classes and genres`() {
+        assertEquals(SeriesType.SCRIPTED, seriesType(listOf("Q5398426"), listOf("drama television series")))
+        assertEquals(SeriesType.MINISERIES, seriesType(listOf("Q1259759"), listOf("historical drama")))
+        assertEquals(SeriesType.REALITY, seriesType(listOf("Q5398426"), listOf("reality television", "drama")))
+        assertEquals(SeriesType.GAME_SHOW, seriesType(emptyList(), listOf("game show")))
+        assertEquals(SeriesType.TALK_SHOW, seriesType(emptyList(), listOf("late-night talk show")))
+        assertEquals(SeriesType.DOCUMENTARY, seriesType(listOf("Q1259759"), listOf("nature documentary")))
+        assertEquals(SeriesType.NEWS, seriesType(emptyList(), listOf("news program")))
+        assertEquals(null, seriesType(emptyList(), emptyList()))
+    }
+
+    @Test
     fun `episode types come from where episodes fall`() {
         val seasons = listOf(
             Season(1, episodes = listOf("a1", "a2", "a3")),

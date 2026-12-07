@@ -13,7 +13,7 @@ namespace Nitrate.MetadataDb.Database;
 public sealed partial class MetadataDatabase
 {
     /// <summary>The schema versions this plugin reads.</summary>
-    public const int SupportedSchemaVersion = 6;
+    public const int SupportedSchemaVersion = 7;
 
     private readonly string _path;
 
@@ -91,7 +91,7 @@ public sealed partial class MetadataDatabase
     /// <summary>A series, or null.</summary>
     public SeriesRecord? Series(string id) => Read(c =>
     {
-        using var command = Command(c, "SELECT original_language, status, first_aired, last_aired, year, runtime_minutes, homepage FROM series WHERE id = $id", ("$id", id));
+        using var command = Command(c, "SELECT original_language, status, first_aired, last_aired, year, runtime_minutes, homepage, type FROM series WHERE id = $id", ("$id", id));
         using var r = command.ExecuteReader();
         if (!r.Read())
         {
@@ -102,7 +102,7 @@ public sealed partial class MetadataDatabase
             id, r.GetString(0), StringOrNull(r, 1), StringOrNull(r, 2), StringOrNull(r, 3), IntOrNull(r, 4), IntOrNull(r, 5),
             Texts(c, id), ExternalIds(c, id), Genres(c, id), Values(c, id, "network"), Values(c, id, "country"),
             Pairs(c, "SELECT country, rating FROM content_ratings WHERE entity_id = $id", id), Credits(c, id), Tags(c, id),
-            Values(c, id, "studio"), TextSafety.SafeUrl(StringOrNull(r, 6)), Trailers(c, id));
+            Values(c, id, "studio"), TextSafety.SafeUrl(StringOrNull(r, 6)), Trailers(c, id), StringOrNull(r, 7));
     });
 
     /// <summary>A movie, or null.</summary>
