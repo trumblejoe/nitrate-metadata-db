@@ -129,6 +129,7 @@
     "uk": "«Клуб Мікі Мауса» (англ. Mickey Mouse Clubhouse) — американський інтерактивний дитячий телесеріал, створений компанією «Disney Television Animation». Транслювався з 5 травня 2006 року у програмному блоці «Playhouse Disney», призначеному для дітей дошкільного віку, на «Disney Channel». З 14 лютого 2011 року перейшов на телеканал «Disney Junior». Загалом мультсеріал отримав позитивні відгуки критиків.",
     "zh": "《米奇妙妙屋》（英語：Mickey Mouse Clubhouse）是由迪士尼影视动画制作的一部面向学龄前儿童的美国电视动画，从2006年开始播出至2016年。这也是迪士尼影视动画的第一部电脑动画剧集。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2006-05-05",
   "last_aired": "2016-11-06",
@@ -140,6 +141,9 @@
     "Disney Jr.",
     "Disney Channel"
   ],
+  "studios": [
+    "Disney Television Animation"
+  ],
   "genres": [
     "comedy",
     "fantasy",
@@ -147,6 +151,7 @@
     "children"
   ],
   "runtime_minutes": 30,
+  "homepage": "http://disneyjunior.com/mickey-mouse-clubhouse",
   "external_ids": {
     "imdb": "tt0784896",
     "tmdb": "3934",
@@ -5646,12 +5651,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-vjw2303c",
+      "title": {
+        "en": "Space Suit"
+      },
+      "overview": {
+        "en": "In the series' pilot episode, Mickey, Minnie, Donald, Goofy and Pluto pretend to be astronauts."
+      },
+      "aired": "2005-11-15",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Mickey Mouse Clubhouse episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-vjw2303c"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -5797,7 +5840,13 @@
             "ep-bmzjraxf"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-vjw2303c": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        }
+      }
     }
   },
   "sources": [
@@ -5819,6 +5868,11 @@
     {
       "source": "wikipedia:de",
       "id": "Micky Maus Wunderhaus",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Mickey Mouse Clubhouse episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -5948,6 +6002,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -5955,7 +6012,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -6032,6 +6089,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -6102,6 +6162,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

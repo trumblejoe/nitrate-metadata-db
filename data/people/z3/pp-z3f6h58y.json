@@ -14,6 +14,17 @@
     "zh-Hans": "杰丝·奥本海默",
     "zh-Hant": "傑絲·奧本海默"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jessurun James Oppenheimer"
+    },
+    {
+      "lang": "zh",
+      "name": "傑斯·奧本海默"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1913-11-11",
   "death_date": "1988-12-27",
   "birth_place": "San Francisco",
@@ -59,6 +70,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -93,6 +107,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

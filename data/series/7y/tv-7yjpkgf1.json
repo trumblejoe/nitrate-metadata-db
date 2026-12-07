@@ -75,6 +75,7 @@
     "vi": "Peep and that Big Wide World là một bộ phim truyền hình hoạt hình giáo dục của Mỹ được tạo ra bởi Discovery Kids. Peep and the Big Wide World đã trở thành một bộ phim thường xuyên vào năm 2004. Chương trình được thực hiện trên mạng truyền hình cáp Discovery Kids có liên quan.",
     "zh": "《小皮大世界》（英語：Peep and the Big Wide World）是一部Flash動畫系列，取材於1988年的加拿大同名短片電影。2004年4月17日開播，2009年11月21日播畢。影集總共五大季，總共60集。適合觀看年齡族群為：3到6歲孩童 ，透過淺顯易懂的口語模式帶領兒童學習到自然、環境、天氣等主題。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2004-04-12",
   "last_aired": "2011-12-23",
@@ -88,10 +89,15 @@
     "Discovery Kids",
     "TLC"
   ],
+  "studios": [
+    "WGBH-TV",
+    "9 Story Media Group"
+  ],
   "genres": [
     "comedy",
     "children"
   ],
+  "homepage": "http://www.peepandthebigwideworld.com",
   "external_ids": {
     "imdb": "tt0389668",
     "tmdb": "1812",
@@ -1998,6 +2004,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2065,6 +2074,9 @@
       "source": "wikipedia:zh"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -2155,6 +2167,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -15,6 +15,13 @@
     "sv": "Bob Carroll Jr.",
     "zh": "小鮑伯·卡羅爾"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Robert Gordon Carroll"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1918-08-12",
   "death_date": "2007-01-27",
   "birth_place": "McKeesport",
@@ -60,6 +67,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -97,6 +107,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

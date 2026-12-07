@@ -12,6 +12,13 @@
     "nl": "Bob Weiskopf",
     "sv": "Bob Weiskopf"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Robert Weiskopf"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1914-03-13",
   "death_date": "2001-02-20",
   "birth_place": "Chicago",
@@ -57,6 +64,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -85,6 +95,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -95,6 +95,7 @@
     "vi": "The Owl House (tạm dịch: Nhà cú) là một loạt phim hoạt hình của Mỹ được tạo ra bởi Dana Terrace và Disney Television Animation sản xuất. Phim được công chiếu trên Disney Channel vào ngày 10 tháng 1 năm 2020 đến ngày 8 tháng 4 năm 2023.",
     "zh": "《奇幻貓頭鷹小屋》（英語：The Owl House）是一部美國的奇幻電視動畫劇集，由達娜·泰瑞斯創作，於2020年1月10日在迪士尼頻道首播。該劇講述了少女露絲·諾西達（羅夫萊斯飾）被傳送到一個奇幻世界後學習魔法的故事，並結識了女巫伊丹·克勞索（馬利克飾）和她的惡魔室友魔王（赫希飾）。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2020-01-10",
   "last_aired": "2023-04-08",
@@ -105,6 +106,9 @@
     "Disney Channel",
     "Disney XD"
   ],
+  "studios": [
+    "Disney–ABC Domestic Television"
+  ],
   "genres": [
     "fantasy",
     "comedy",
@@ -114,6 +118,7 @@
     "children"
   ],
   "runtime_minutes": 22,
+  "homepage": "https://disneynow.com/shows/the-owl-house",
   "external_ids": {
     "imdb": "tt8050756",
     "tmdb": "92685",
@@ -2370,6 +2375,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2460,6 +2468,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2542,6 +2553,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

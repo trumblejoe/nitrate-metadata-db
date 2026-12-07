@@ -15,6 +15,13 @@
     "ru": "Джерри Хауснер",
     "sv": "Jerry Hausner"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "James Bernard Hausner"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1909-05-05",
   "death_date": "1993-04-01",
   "birth_place": "Cleveland",
@@ -60,6 +67,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -97,6 +107,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

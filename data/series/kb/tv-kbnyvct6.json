@@ -75,6 +75,7 @@
     "vi": "María la del Barrio là một bộ phim truyền hình thuộc thể loại telenovela của México được tạo ra bởi Vivian Pestalozzi. Bộ phim được trình chiếu trên Canal de las Estrellas từ ngày 14 tháng 8 đến ngày 26 tháng 4 năm 1995. Phim có sự tham gia của dàn diễn viên Thalía và Fernando Colunga.",
     "zh": "《玛丽亚·拉·德尔·巴里奥》（西班牙語：María la del Barrio）是一部由安杰利·内斯玛·梅迪纳為特莱维萨製作的墨西哥電視劇。由坦莉雅和費爾南多·科倫加主演。本劇於1995年8月14日至1996年4月26日在明星频道播出。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1995-08-14",
   "last_aired": "1996-04-26",
@@ -83,6 +84,9 @@
   ],
   "networks": [
     "Las Estrellas"
+  ],
+  "studios": [
+    "Grupo Televisa"
   ],
   "runtime_minutes": 60,
   "external_ids": {
@@ -353,6 +357,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -429,6 +436,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
