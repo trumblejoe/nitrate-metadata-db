@@ -51,12 +51,17 @@ fun parseEpisodeList(wikitext: String): List<WpSeason> {
             aired = params["OriginalAirDate"]?.let(::startDate),
             summary = params["ShortSummary"]?.let(::cleanText)?.ifBlank { null },
         )
-        // A row for a double episode numbers each part: EpisodeNumber_1, EpisodeNumber2_1, EpisodeNumber_2…
+        // A row for a multi-part episode numbers each part (EpisodeNumber_1, EpisodeNumber2_1,
+        // EpisodeNumber_2…), and may title and date each one (Title_1, OriginalAirDate_2); what a part
+        // doesn't give, it shares with the row.
         val parts = generateSequence(1) { it + 1 }.takeWhile { "EpisodeNumber_$it" in params || "EpisodeNumber2_$it" in params }.toList()
         bySeason.getOrPut(heading) { mutableListOf() } += if (parts.isEmpty()) listOf(episode) else parts.map { n ->
             episode.copy(
                 overall = params["EpisodeNumber_$n"]?.let(::cleanText)?.let(::leadingInt),
                 inSeason = params["EpisodeNumber2_$n"]?.let(::cleanText)?.let(::leadingInt),
+                title = (params["Title_$n"] ?: params["RTitle_$n"])?.let(::cleanText)?.ifBlank { null } ?: episode.title,
+                altTitle = params["AltTitle_$n"]?.let(::cleanText)?.ifBlank { null } ?: episode.altTitle,
+                aired = params["OriginalAirDate_$n"]?.let(::startDate) ?: episode.aired,
             )
         }
     }
@@ -88,9 +93,10 @@ fun checkedSeasons(seasons: List<WpSeason>, problems: MutableList<String>, speci
     val found = mutableListOf<WpEpisode>()
     numbered.forEach { whole ->
         val number = whole.number ?: if (single) 1 else null
-        // Rows without any number inside a numbered season are specials shown among its episodes.
-        val loose = whole.episodes.filter { it.inSeason == null && it.overall == null }
-        val season = if (number != null && number > 0 && loose.isNotEmpty() && loose.size < whole.episodes.size && whole.episodes.any { it.inSeason != null }) {
+        // Rows numbered 0 in the season, or not numbered at all, inside a numbered season are specials
+        // shown among its episodes (a film listed with the season it led into: Razor in season 4).
+        val loose = whole.episodes.filter { it.inSeason == 0 || (it.inSeason == null && it.overall == null) }
+        val season = if (number != null && number > 0 && loose.isNotEmpty() && loose.size < whole.episodes.size && whole.episodes.any { (it.inSeason ?: 0) > 0 }) {
             found += loose
             whole.copy(episodes = whole.episodes - loose.toSet())
         } else {
@@ -120,14 +126,19 @@ fun checkedSeasons(seasons: List<WpSeason>, problems: MutableList<String>, speci
             }
         }
     }
-    // A film in two parts is one special (its row numbers each part); a special listed twice, once.
-    specials?.addAll(found.distinctBy { Triple(it.title, it.aired, it.summary) })
+    // A film in two parts is one special (its row numbers each part); a special listed twice (in the
+    // list and in a season's table), once: the first, from the list's own specials.
+    specials?.addAll(found.distinctBy { specialKey(it) })
     return result
 }
 
 private val HEADING = Regex("(?m)^(={2,4})\\s*(.+?)\\s*\\1\\s*$")
 private val TRANSCLUSION = Regex("\\{\\{\\s*(:|#section-h:|#section:|#lst:|#lsth:)\\s*([^|}]+)")
 private val SEASON_WORD = Regex("(?i)\\b(season|series|part|book|chapter|volume|temporada|staffel|saison|cour)\\s+(\\d+)\\b")
+
+/** What makes two rows the same special: the title (letters and digits only) and the air date. */
+internal fun specialKey(row: WpEpisode): Pair<String, String?> =
+    (row.title ?: row.summary ?: "").lowercase().replace(Regex("[^\\p{L}\\p{N}]+"), "") to row.aired
 
 /** The season number a heading names ("Season 2 (2019)", "Part 5", "Series 3"); 0 for specials, webisodes and films. */
 internal fun seasonNumber(heading: String): Int? {

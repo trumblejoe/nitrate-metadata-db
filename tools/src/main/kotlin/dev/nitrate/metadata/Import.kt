@@ -535,7 +535,7 @@ class Importer(
         problems.forEach { note("$item ($name): Wikipedia's season articles: $it") }
         if (checked.isEmpty()) return null
         note("$item ($name): ${checked.size} season(s) read from their own Wikipedia articles")
-        val seasonSpecials = specials.filter { it.first in checked }.sortedBy { it.first }.map { it.second }.distinctBy { (row, _) -> Triple(row.title, row.aired, row.summary) }
+        val seasonSpecials = specials.filter { it.first in checked }.sortedBy { it.first }.map { it.second }.distinctBy { (row, _) -> specialKey(row) }
         return EpisodeList(pages.getValue(checked.keys.first()), checked, pages.filterKeys { it in checked }, seasonSpecials)
     }
 
@@ -561,8 +561,21 @@ class Importer(
                     wd.zip(wp).map { (epItem, row) -> Slot(epItem, row) }
                 }
                 wd != null && wp != null -> {
-                    note("$item ($name): season $number has ${wd.size} episodes on Wikidata but ${wp.size} on Wikipedia; Wikidata's kept, please check")
-                    wd.map { Slot(it, null) }
+                    // Wikidata's numbering is kept; Wikipedia's rows still fill in the episodes they
+                    // clearly are (the same air date, or the same title).
+                    val rows = wp.toMutableList()
+                    val slots = wd.map { epItem ->
+                        val ep = episodes[epItem]
+                        val date = ep?.times("P577")?.mapNotNull { it.day() }?.minOrNull()
+                        val titles = ep?.labels?.values.orEmpty().map { normalize(it) }.toSet()
+                        fun named(row: WpEpisode) = listOfNotNull(row.title, row.altTitle, row.nativeTitle).any { normalize(it) in titles }
+                        val row = rows.filter { date != null && it.aired == date }.let { same -> same.singleOrNull() ?: same.singleOrNull(::named) }
+                            ?: rows.filter(::named).singleOrNull()
+                        row?.let { rows.remove(it) }
+                        Slot(epItem, row)
+                    }
+                    note("$item ($name): season $number has ${wd.size} episodes on Wikidata but ${wp.size} on Wikipedia; Wikidata's kept (${slots.count { it.row != null }} matched to Wikipedia's rows), please check")
+                    slots
                 }
                 wd != null -> wd.map { Slot(it, null) }
                 else -> {

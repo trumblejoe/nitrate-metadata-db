@@ -128,6 +128,28 @@ class EpisodeListsTest {
     }
 
     @Test
+    fun `a season's table holding a film numbered 0 and a three-part finale, as Battlestar Galactica's season 4 does`() {
+        val text = """
+            == Specials ==
+            {{Episode list |RTitle=''Razor'' |OriginalAirDate={{Start date|2007|11|24}} |ShortSummary=The list's own words.}}
+            == Season 4 ==
+            {{Episode list |NumParts=2 |EpisodeNumber_1=54 |EpisodeNumber_2=55 |EpisodeNumber2_1=0 |EpisodeNumber2_2=0 |RTitle=''Razor'' |OriginalAirDate={{Start date|2007|11|24}} |ShortSummary=The season's words.}}
+            {{Episode list |EpisodeNumber=56 |EpisodeNumber2=1 |Title=Opening |OriginalAirDate={{Start date|2008|4|4}}}}
+            {{Episode list |EpisodeNumber=57 |EpisodeNumber2=2 |Title=Daybreak (Part 1) |OriginalAirDate={{Start date|2009|3|13}} |ShortSummary=Flashbacks.}}
+            {{Episode list |NumParts=2 |EpisodeNumber_1=58 |EpisodeNumber_2=59 |EpisodeNumber2_1=3 |EpisodeNumber2_2=4 |Title_1=Daybreak (Part 2) |Title_2=Daybreak (Part 3) |OriginalAirDate={{Start date|2009|3|20}} |OriginalAirDate_2={{Start date|2009|3|21}} |ShortSummary=The final battle.}}
+        """.trimIndent()
+        val problems = mutableListOf<String>()
+        val specials = mutableListOf<WpEpisode>()
+        val season = checkedSeasons(parseEpisodeList(text), problems, specials).getValue(4)
+        assertEquals(listOf("Opening", "Daybreak (Part 1)", "Daybreak (Part 2)", "Daybreak (Part 3)"), season.map { it.title })
+        assertEquals(listOf("2008-04-04", "2009-03-13", "2009-03-20", "2009-03-21"), season.map { it.aired }, "a part's own date, else the row's")
+        assertEquals("The final battle.", season.last().summary)
+        assertEquals(listOf("Razor"), specials.map { it.title }, "the film once, though listed twice and in two parts")
+        assertEquals("The list's own words.", specials.single().summary)
+        assertEquals(emptyList(), problems)
+    }
+
+    @Test
     fun `a whole season under a heading without a number isn't taken for specials`() {
         val text = "== Season 1 ==\n" + row(1, 1, "A") + "\n== The Return ==\n" + (2..7).joinToString("\n") { row(it, null, "R$it") }
         val problems = mutableListOf<String>()
