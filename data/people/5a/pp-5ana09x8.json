@@ -8,6 +8,21 @@
     "nl": "Jordana Taylor",
     "ru": "Джордана Тейлор"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Джордан Мазарати"
+    },
+    {
+      "lang": "de",
+      "name": "Jordan Mazarati"
+    },
+    {
+      "lang": "ru",
+      "name": "Джордан"
+    }
+  ],
+  "gender": "female",
   "birth_date": "2003-01-13",
   "birth_place": "Los Angeles",
   "external_ids": {
@@ -19,7 +34,7 @@
     {
       "source": "wikidata",
       "id": "Q89150498",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -38,6 +53,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -54,6 +72,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

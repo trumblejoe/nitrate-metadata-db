@@ -20,6 +20,13 @@
     "tr": "Anna Musky-Goldwyn",
     "vi": "Anna Musky-Goldwyn"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Anna Jenness Musky-Goldwyn"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1990-05-08",
   "external_ids": {
     "imdb": "nm3953543",
@@ -30,7 +37,7 @@
     {
       "source": "wikidata",
       "id": "Q66861934",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -44,6 +51,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -98,6 +108,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

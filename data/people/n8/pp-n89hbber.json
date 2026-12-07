@@ -12,6 +12,17 @@
     "nl": "Lewis Gould",
     "ru": "Льюис Гулд"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Lewis H. Gould"
+    },
+    {
+      "lang": "en",
+      "name": "Lew Gould"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0332434",
     "tmdb": "1218284",
@@ -21,7 +32,7 @@
     {
       "source": "wikidata",
       "id": "Q22753413",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -32,6 +43,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -62,6 +76,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

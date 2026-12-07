@@ -22,6 +22,13 @@
     "tr": "Jess Kardos",
     "vi": "Jess Kardos"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jessica Kardos"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm3637677",
     "tmdb": "2296151",
@@ -31,7 +38,7 @@
     {
       "source": "wikidata",
       "id": "Q66902451",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -42,6 +49,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -102,6 +112,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

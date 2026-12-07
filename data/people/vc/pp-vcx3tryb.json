@@ -6,6 +6,7 @@
     "nl": "Jay Jackson",
     "ru": "Джей Джексон"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm3085284",
     "tmdb": "1093709",
@@ -15,7 +16,7 @@
     {
       "source": "wikidata",
       "id": "Q95625436",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -26,6 +27,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

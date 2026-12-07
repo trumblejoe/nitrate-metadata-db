@@ -23,6 +23,13 @@
     "uk": "Пол Сперер",
     "vi": "Paul Sparer"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Paul Israel Sparer"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1923-12-19",
   "death_date": "1999-11-19",
   "birth_place": "Boston",
@@ -38,7 +45,7 @@
     {
       "source": "wikidata",
       "id": "Q16014475",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -66,6 +73,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -129,6 +139,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

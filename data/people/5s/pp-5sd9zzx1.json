@@ -10,6 +10,13 @@
     "nl": "Sam Schacht",
     "ru": "Сэм Шахт"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Sam Schact"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1936-04-19",
   "death_date": "2023-01-05",
   "birth_place": "The Bronx",
@@ -22,7 +29,7 @@
     {
       "source": "wikidata",
       "id": "Q22575705",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -42,6 +49,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -66,6 +76,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

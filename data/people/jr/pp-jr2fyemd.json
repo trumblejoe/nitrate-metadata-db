@@ -17,6 +17,7 @@
     "ru": "Дженни Робертсон",
     "sv": "Jenny Robertson"
   },
+  "gender": "female",
   "birth_date": "1963-11-02",
   "birth_place": "Cincinnati",
   "external_ids": {
@@ -28,7 +29,7 @@
     {
       "source": "wikidata",
       "id": "Q1566207",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -45,6 +46,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

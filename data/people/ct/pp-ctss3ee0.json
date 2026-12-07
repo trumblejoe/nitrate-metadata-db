@@ -5,6 +5,13 @@
     "es": "Jackey Vinson",
     "nl": "Jackey Vinson"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jack Vinson"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1976-05-16",
   "external_ids": {
     "imdb": "nm0899092",
@@ -15,7 +22,7 @@
     {
       "source": "wikidata",
       "id": "Q22928424",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -31,6 +38,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -38,6 +48,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

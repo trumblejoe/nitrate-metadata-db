@@ -20,6 +20,13 @@
     "ru": "Джон Флориа",
     "sv": "John Florea"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Johnny Florea"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1916-05-28",
   "death_date": "2000-08-25",
   "birth_place": "Alliance",
@@ -35,7 +42,7 @@
     {
       "source": "wikidata",
       "id": "Q3181505",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +70,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -117,6 +127,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

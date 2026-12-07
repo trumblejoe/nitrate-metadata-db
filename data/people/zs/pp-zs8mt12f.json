@@ -20,6 +20,17 @@
     "sv": "Susan Hogan",
     "uk": "Сьюзан Гоґан"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Susan King"
+    },
+    {
+      "lang": "ko",
+      "name": "수전 킹"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1950",
   "birth_place": "Vancouver",
   "biography": {
@@ -34,7 +45,7 @@
     {
       "source": "wikidata",
       "id": "Q3505573",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -59,6 +70,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -113,6 +127,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

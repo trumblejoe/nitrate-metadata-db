@@ -21,6 +21,7 @@
     "tr": "Cindy Lichtman",
     "vi": "Cindy Lichtman"
   },
+  "gender": "female",
   "external_ids": {
     "imdb": "nm0509078",
     "tmdb": "1588303",
@@ -30,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q66902222",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -41,6 +42,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {

@@ -24,6 +24,21 @@
     "uk": "Реймонд Ентоні Томас",
     "vi": "Raymond Anthony Thomas"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Anthony Thomas"
+    },
+    {
+      "lang": "en",
+      "name": "Ray Anthony Thomas"
+    },
+    {
+      "lang": "en",
+      "name": "Raymond Thomas"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1956-12-19",
   "birth_place": "Kentwood",
   "external_ids": {
@@ -35,7 +50,7 @@
     {
       "source": "wikidata",
       "id": "Q22761566",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -52,6 +67,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -118,6 +136,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

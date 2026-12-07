@@ -7,6 +7,7 @@
     "nl": "Graham Sack",
     "ru": "Грэм Сэк"
   },
+  "gender": "male",
   "birth_date": "1981-05-05",
   "external_ids": {
     "imdb": "nm0755228",
@@ -17,7 +18,7 @@
     {
       "source": "wikidata",
       "id": "Q22893798",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -31,6 +32,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

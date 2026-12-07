@@ -31,6 +31,21 @@
     "zh-Hans": "朱莉安娜·尼科尔森",
     "zh-Hant": "茱莉安娜·妮克遜"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Николсон, Джулианна"
+    },
+    {
+      "lang": "ko",
+      "name": "줄리안 니콜슨"
+    },
+    {
+      "lang": "zh",
+      "name": "朱丽安妮·尼科尔森"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1971-07-01",
   "birth_place": "Medford",
   "biography": {
@@ -45,7 +60,7 @@
     {
       "source": "wikidata",
       "id": "Q259663",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -70,6 +85,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -157,6 +175,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

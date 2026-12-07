@@ -23,6 +23,17 @@
     "zh-Hans": "比尔·雷蒙德",
     "zh-Hant": "比爾·雷蒙德"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "William Joseph Raymond"
+    },
+    {
+      "lang": "ko",
+      "name": "윌리엄 조지프 레이먼드"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1938-09-09",
   "birth_place": "San Francisco",
   "biography": {
@@ -37,7 +48,7 @@
     {
       "source": "wikidata",
       "id": "Q2390478",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -62,6 +73,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -125,6 +139,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

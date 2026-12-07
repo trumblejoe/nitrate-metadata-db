@@ -23,6 +23,13 @@
     "tr": "David Lansbury",
     "vi": "David Lansbury"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "David Anthony Lansbury"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1961-02-25",
   "external_ids": {
     "imdb": "nm0487050",
@@ -33,7 +40,7 @@
     {
       "source": "wikidata",
       "id": "Q21517082",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -47,6 +54,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -110,6 +120,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

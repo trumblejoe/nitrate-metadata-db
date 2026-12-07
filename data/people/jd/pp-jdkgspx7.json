@@ -22,6 +22,21 @@
     "tr": "Mary Mara",
     "zh": "瑪麗·瑪拉"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Мара, Мэри"
+    },
+    {
+      "lang": "ru",
+      "name": "Мэри Тереза Мара"
+    },
+    {
+      "lang": "ja",
+      "name": "マリー・マーラ"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1960-09-21",
   "death_date": "2022-06-26",
   "birth_place": "Syracuse",
@@ -37,7 +52,7 @@
     {
       "source": "wikidata",
       "id": "Q536235",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -65,6 +80,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -125,6 +143,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

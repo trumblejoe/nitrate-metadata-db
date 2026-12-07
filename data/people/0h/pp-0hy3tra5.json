@@ -7,6 +7,7 @@
     "nl": "Sarah Nicole Jones",
     "ru": "Сара Николь Джонс"
   },
+  "gender": "female",
   "external_ids": {
     "imdb": "nm5099297",
     "wikidata": "Q64562544"
@@ -15,7 +16,7 @@
     {
       "source": "wikidata",
       "id": "Q64562544",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -23,6 +24,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

@@ -22,6 +22,13 @@
     "tr": "Stephen Joyce",
     "vi": "Stephen Joyce"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Steven Joyce"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1931-03-07",
   "death_date": "2017-01-26",
   "birth_place": "New York City",
@@ -34,7 +41,7 @@
     {
       "source": "wikidata",
       "id": "Q22667650",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -54,6 +61,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -114,6 +124,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

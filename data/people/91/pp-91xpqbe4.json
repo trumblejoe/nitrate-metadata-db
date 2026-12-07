@@ -10,6 +10,13 @@
     "ru": "Брюс Катцман",
     "tr": "Bruce Katzman"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Katz Bruceman"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1951-12-19",
   "birth_place": "New York City",
   "external_ids": {
@@ -21,7 +28,7 @@
     {
       "source": "wikidata",
       "id": "Q22670010",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -38,6 +45,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -62,6 +72,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

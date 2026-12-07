@@ -21,6 +21,13 @@
     "tr": "Lisa Chandler",
     "vi": "Lisa Chandler"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Lisa Marie Chandler"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm3446783",
     "tmdb": "1075842",
@@ -30,7 +37,7 @@
     {
       "source": "wikidata",
       "id": "Q96613974",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -41,6 +48,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -98,6 +108,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

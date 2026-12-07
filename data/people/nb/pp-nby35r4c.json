@@ -21,6 +21,13 @@
     "sv": "Peggy Rea",
     "tr": "Peggy Rea"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Peggy Jane Rea"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1921-03-31",
   "death_date": "2011-02-05",
   "birth_place": "Los Angeles",
@@ -36,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q487206",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +71,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -121,6 +131,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -6,6 +6,7 @@
     "nl": "Sarah Robson",
     "ru": "Сара Робсон"
   },
+  "gender": "female",
   "external_ids": {
     "imdb": "nm2996654",
     "tmdb": "3081455",
@@ -15,7 +16,7 @@
     {
       "source": "wikidata",
       "id": "Q95981317",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -26,6 +27,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

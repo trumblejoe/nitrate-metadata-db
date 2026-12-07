@@ -15,6 +15,7 @@
     "ru": "Гаретт Баллок",
     "sv": "Garett Bullock"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm1698518",
     "tmdb": "1641954",
@@ -24,7 +25,7 @@
     {
       "source": "wikidata",
       "id": "Q96637917",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -35,6 +36,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

@@ -20,6 +20,13 @@
     "zh": "凯瑟琳·博罗维茨",
     "zh-Hant": "凱薩琳·博羅維茨"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Katherine Turturro"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1954-07-05",
   "birth_place": "Chicago",
   "external_ids": {
@@ -31,7 +38,7 @@
     {
       "source": "wikidata",
       "id": "Q5958562",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -48,6 +55,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -102,6 +112,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

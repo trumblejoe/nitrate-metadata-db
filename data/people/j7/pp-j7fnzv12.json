@@ -23,6 +23,13 @@
     "sv": "James Noble",
     "tr": "James Noble"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "James Wilkes Noble"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1922-03-05",
   "death_date": "2016-03-28",
   "birth_place": "Dallas",
@@ -38,7 +45,7 @@
     {
       "source": "wikidata",
       "id": "Q1322133",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -66,6 +73,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +139,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

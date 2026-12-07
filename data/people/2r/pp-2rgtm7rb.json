@@ -21,6 +21,13 @@
     "tr": "Mary-Joan Negro",
     "vi": "Mary-Joan Negro"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Mary Joan Negro"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1951-01-09",
   "birth_place": "Yonkers",
   "biography": {
@@ -34,7 +41,7 @@
     {
       "source": "wikidata",
       "id": "Q22665421",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -56,6 +63,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -113,6 +123,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

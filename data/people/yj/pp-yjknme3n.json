@@ -28,6 +28,13 @@
     "vi": "Gloria Foster",
     "zh": "格洛麗亞·福斯特"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Фостер, Глория"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1933-11-15",
   "death_date": "2001-09-29",
   "birth_place": "Chicago",
@@ -43,7 +50,7 @@
     {
       "source": "wikidata",
       "id": "Q455234",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -71,6 +78,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -149,6 +159,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

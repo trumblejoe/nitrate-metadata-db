@@ -10,6 +10,17 @@
     "nl": "John Ramsey",
     "ru": "Джон Рэмси"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John Jules Ramsey"
+    },
+    {
+      "lang": "en",
+      "name": "John Ramsay"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1927-07-26",
   "death_date": "1990-01-25",
   "birth_place": "Berlin",
@@ -24,7 +35,7 @@
     {
       "source": "wikidata",
       "id": "Q6254176",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -51,6 +62,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -73,6 +87,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

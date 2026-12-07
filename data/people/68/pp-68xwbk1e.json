@@ -16,6 +16,13 @@
     "ru": "Сэм Грэй",
     "sv": "Sam Gray"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Samuel Gray"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1923-07-18",
   "birth_place": "Chicago",
   "external_ids": {
@@ -27,7 +34,7 @@
     {
       "source": "wikidata",
       "id": "Q22563868",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -44,6 +51,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -86,6 +96,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

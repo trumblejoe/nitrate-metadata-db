@@ -6,6 +6,13 @@
     "es": "Chris Tammaro",
     "nl": "Chris Tammaro"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Christopher Tammaro"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0848699",
     "tmdb": "1421739",
@@ -15,7 +22,7 @@
     {
       "source": "wikidata",
       "id": "Q66829609",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -28,6 +35,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -38,6 +48,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

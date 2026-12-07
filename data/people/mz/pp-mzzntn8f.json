@@ -21,6 +21,7 @@
     "tr": "Bruce Crawford",
     "vi": "Bruce Crawford"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm2646478",
     "tmdb": "1560018",
@@ -30,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q89366036",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -41,6 +42,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {

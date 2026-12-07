@@ -8,6 +8,13 @@
     "nl": "Peggy Roeder",
     "ru": "Пегги Ройдер"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Peggy Röder"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm0388395",
     "tmdb": "36093",
@@ -17,7 +24,7 @@
     {
       "source": "wikidata",
       "id": "Q22810752",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -28,6 +35,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -46,6 +56,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

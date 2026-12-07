@@ -15,6 +15,7 @@
     "ru": "Джек Фишер",
     "sv": "Jack Fisher"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm7693842",
     "tmdb": "1850355",
@@ -24,7 +25,7 @@
     {
       "source": "wikidata",
       "id": "Q89374744",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -35,6 +36,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

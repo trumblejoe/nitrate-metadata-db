@@ -22,6 +22,13 @@
     "tr": "Tim Ransom",
     "vi": "Tim Ransom"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Timothy Ransom Wilson"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1963-04-19",
   "birth_place": "Binghamton",
   "external_ids": {
@@ -33,7 +40,7 @@
     {
       "source": "wikidata",
       "id": "Q21515017",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -50,6 +57,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -110,6 +120,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

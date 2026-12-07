@@ -15,6 +15,7 @@
     "ru": "Карл Ситон",
     "sv": "Carl Seaton"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0780825",
     "tmdb": "945045",
@@ -24,7 +25,7 @@
     {
       "source": "wikidata",
       "id": "Q66860775",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -35,6 +36,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

@@ -31,6 +31,25 @@
     "zh-Hans": "玛丽·贝丝·赫特",
     "zh-Hant": "瑪麗·貝絲·赫特"
   },
+  "other_names": [
+    {
+      "lang": "es",
+      "name": "Mary Beth Supinger"
+    },
+    {
+      "lang": "de",
+      "name": "Mary Supinger"
+    },
+    {
+      "lang": "ru",
+      "name": "Мэри Бет Херт"
+    },
+    {
+      "lang": "ru",
+      "name": "Хёрт, Мэри Бет"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1946-09-26",
   "death_date": "2026-03-28",
   "birth_place": "Marshalltown",
@@ -46,7 +65,7 @@
     {
       "source": "wikidata",
       "id": "Q271460",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -74,6 +93,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -161,6 +183,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

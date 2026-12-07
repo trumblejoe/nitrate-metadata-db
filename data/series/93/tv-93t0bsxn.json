@@ -103,6 +103,7 @@
     "vi": "The Falcon and the Winter Soldier (tạm dịch tiếng Việt: Chim ưng và Chiến binh mùa đông) là một bộ phim truyền hình ngắn tập Mỹ do Malcolm Spellman tạo ra cho dịch vụ phát trực tuyến Disney+, dựa trên các nhân vật của Marvel Comics là Sam Wilson / Falcon và Bucky Barnes / Winter Soldier. Đây là bộ phim truyền hình thứ 2 lấy bối cảnh trong Vũ trụ Điện ảnh Marvel (MCU) và liên kết trực tiếp với các bộ phim khác của MCU. Các sự kiện của loạt phim diễn ra sau phần phim Avengers: Hồi kết (2019). Loạt phim do Marvel Studios sản xuất, Spellman làm biên kịch chính và được chỉ đạo bởi Kari Skogland.",
     "zh": "《猎鹰与冬兵》（英語：The Falcon and the Winter Soldier，香港译《飞隼与寒冬战士》，台湾译《猎鹰与酷寒战士》）是一部美國超級英雄類型的網路劇集，改編自漫威漫畫旗下的兩位超級英雄角色「獵鷹」山姆·威爾森和「酷寒戰士」巴奇·巴恩斯。本劇集是漫威影業開發製作的漫威電影宇宙的第2部電視劇作品，與漫威電影宇宙系列電影處於同一架空世界和共同世界，於線上串流媒體平台Disney+首播。麥爾坎·斯貝爾曼主創並擔當首席編劇，卡莉·斯考格蘭德擔當導演。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2021-03-19",
   "last_aired": "2021-04-23",
@@ -112,10 +113,14 @@
   "networks": [
     "Disney+"
   ],
+  "studios": [
+    "Marvel Studios"
+  ],
   "genres": [
     "drama"
   ],
   "runtime_minutes": 54,
+  "homepage": "https://www.marvel.com/tv-shows/the-falcon-and-the-winter-soldier/1",
   "external_ids": {
     "imdb": "tt9208876",
     "tmdb": "88396",
@@ -953,7 +958,7 @@
     {
       "source": "wikidata",
       "id": "Q65979734",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -1122,6 +1127,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1218,6 +1226,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1294,6 +1305,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

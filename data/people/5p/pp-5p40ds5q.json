@@ -11,6 +11,7 @@
     "sv": "Peter Tait",
     "uk": "Пітер Тайл"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0846913",
     "tmdb": "186448",
@@ -20,7 +21,7 @@
     {
       "source": "wikidata",
       "id": "Q95831300",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -31,6 +32,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {

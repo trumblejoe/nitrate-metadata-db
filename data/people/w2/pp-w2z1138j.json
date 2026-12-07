@@ -8,6 +8,7 @@
     "it": "John MacKay",
     "nl": "John MacKay"
   },
+  "gender": "male",
   "birth_date": "1924-09-23",
   "death_date": "1999-12-14",
   "birth_place": "California",
@@ -20,7 +21,7 @@
     {
       "source": "wikidata",
       "id": "Q22639387",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -40,6 +41,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

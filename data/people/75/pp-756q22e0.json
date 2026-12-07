@@ -29,6 +29,21 @@
     "zh-Hans": "乔安娜·梅林",
     "zh-Hant": "喬安娜·梅林"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Joann Merlin"
+    },
+    {
+      "lang": "it",
+      "name": "Joann Ratne"
+    },
+    {
+      "lang": "en",
+      "name": "Joann Ratner"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1931-07-15",
   "death_date": "2023-10-15",
   "birth_place": "Chicago",
@@ -44,7 +59,7 @@
     {
       "source": "wikidata",
       "id": "Q1690817",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -72,6 +87,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -153,6 +171,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -3,6 +3,13 @@
   "name": {
     "ja": "シェリル・ジャニーニ"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Didi"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1948-06-15",
   "birth_place": "Monessen",
   "external_ids": {
@@ -14,7 +21,7 @@
     {
       "source": "wikidata",
       "id": "Q22665702",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -33,7 +40,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ja": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

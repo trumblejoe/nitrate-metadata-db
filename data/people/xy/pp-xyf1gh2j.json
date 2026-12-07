@@ -21,6 +21,13 @@
     "tr": "Matthew Maala",
     "vi": "Matthew Maala"
   },
+  "other_names": [
+    {
+      "lang": "ja",
+      "name": "マシュー・マーラ"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm5279759",
     "tmdb": "1918898",
@@ -30,7 +37,7 @@
     {
       "source": "wikidata",
       "id": "Q66829736",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -41,6 +48,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -98,6 +108,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

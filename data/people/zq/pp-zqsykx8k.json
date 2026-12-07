@@ -9,6 +9,29 @@
     "nl": "Dan Karlok",
     "ru": "Дэн Карлок"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Dan Karlock"
+    },
+    {
+      "lang": "en",
+      "name": "Dan 'Eugene' Karlok"
+    },
+    {
+      "lang": "en",
+      "name": "Dan 'Sparky' Karlok"
+    },
+    {
+      "lang": "en",
+      "name": "Dan Eugene Karlok"
+    },
+    {
+      "lang": "en",
+      "name": "Daniel Karlok"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0439536",
     "tmdb": "171503",
@@ -18,7 +41,7 @@
     {
       "source": "wikidata",
       "id": "Q22704803",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -29,6 +52,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -50,6 +76,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

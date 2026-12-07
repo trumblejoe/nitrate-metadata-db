@@ -24,6 +24,13 @@
     "zh-Hans": "丹尼尔·休·凯利",
     "zh-Hant": "丹尼爾·休·凱利"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Daniel Hugh-Kelly"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1952-08-10",
   "birth_place": "Elizabeth",
   "biography": {
@@ -38,7 +45,7 @@
     {
       "source": "wikidata",
       "id": "Q345955",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +70,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +139,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

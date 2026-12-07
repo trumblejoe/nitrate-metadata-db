@@ -24,6 +24,13 @@
     "tr": "Beatrice Winde",
     "vi": "Beatrice Winde"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Beatrice Lucille Williams"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1924-01-05",
   "death_date": "2004-01-03",
   "birth_place": "Chicago",
@@ -39,7 +46,7 @@
     {
       "source": "wikidata",
       "id": "Q546857",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -67,6 +74,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -133,6 +143,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

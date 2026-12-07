@@ -24,6 +24,13 @@
     "zh-Hans": "丽莎·埃默里",
     "zh-Hant": "麗莎·埃默里"
   },
+  "other_names": [
+    {
+      "lang": "zh-Hant",
+      "name": "麗莎·埃默裏"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1952-01-29",
   "birth_place": "Pittsburgh",
   "biography": {
@@ -38,7 +45,7 @@
     {
       "source": "wikidata",
       "id": "Q2184199",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +70,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +139,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

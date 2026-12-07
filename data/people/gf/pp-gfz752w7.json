@@ -30,6 +30,25 @@
     "zh-Hans": "亨利·杰克曼",
     "zh-Hant": "亨利·普萊斯·傑克曼"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Henry Pryce Jackman"
+    },
+    {
+      "lang": "ru",
+      "name": "Джекман, Генри"
+    },
+    {
+      "lang": "hi",
+      "name": "हेनरी प्राइस जैकमैन"
+    },
+    {
+      "lang": "zh",
+      "name": "亨利·積曼"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1974-06-01",
   "birth_place": "Hillingdon",
   "biography": {
@@ -44,7 +63,7 @@
     {
       "source": "wikidata",
       "id": "Q1356888",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -69,6 +88,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -153,6 +175,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

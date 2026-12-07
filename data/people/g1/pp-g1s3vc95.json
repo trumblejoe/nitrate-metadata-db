@@ -11,6 +11,13 @@
     "nl": "Adam Trese",
     "tr": "Adam Trese"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Adam Scott Trese"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1969-01-04",
   "birth_place": "New York City",
   "external_ids": {
@@ -22,7 +29,7 @@
     {
       "source": "wikidata",
       "id": "Q22687856",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -39,6 +46,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -66,6 +76,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

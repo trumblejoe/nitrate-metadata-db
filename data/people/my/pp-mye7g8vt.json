@@ -11,6 +11,21 @@
     "ru": "Том Тэмми",
     "sv": "Tom Tammi"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Paavo Tom Tammi"
+    },
+    {
+      "lang": "en",
+      "name": "Tom V. V. Tammi"
+    },
+    {
+      "lang": "en",
+      "name": "Tom V.V. Tammi"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1945-09-02",
   "external_ids": {
     "imdb": "nm0848716",
@@ -21,7 +36,7 @@
     {
       "source": "wikidata",
       "id": "Q16990785",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -35,6 +50,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -62,6 +80,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

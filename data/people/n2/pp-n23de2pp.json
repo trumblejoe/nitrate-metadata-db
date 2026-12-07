@@ -9,6 +9,13 @@
     "nl": "Arthur W. Forney",
     "sv": "Arthur W. Forney"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Arthur Forney"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0286517",
     "tmdb": "1218026",
@@ -18,7 +25,7 @@
     {
       "source": "wikidata",
       "id": "Q22680823",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -29,6 +36,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -50,6 +60,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

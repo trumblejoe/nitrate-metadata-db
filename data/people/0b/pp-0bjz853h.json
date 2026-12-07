@@ -8,6 +8,7 @@
     "nl": "Alexa Najera",
     "ru": "Алекса Найера"
   },
+  "gender": "female",
   "birth_date": "2001",
   "birth_place": "Mexico City",
   "external_ids": {
@@ -19,7 +20,7 @@
     {
       "source": "wikidata",
       "id": "Q23815614",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -36,6 +37,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

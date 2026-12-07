@@ -20,6 +20,7 @@
     "tr": "Mason Trueblood",
     "vi": "Mason Trueblood"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm3962212",
     "tmdb": "1295541",
@@ -29,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q92768888",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -40,6 +41,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {

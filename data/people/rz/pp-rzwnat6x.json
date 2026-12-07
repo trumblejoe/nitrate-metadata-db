@@ -21,6 +21,7 @@
     "tr": "Alix Sternberg",
     "vi": "Alix Sternberg"
   },
+  "gender": "female",
   "external_ids": {
     "imdb": "nm3653367",
     "tmdb": "1962774",
@@ -30,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q105592451",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -41,6 +42,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {

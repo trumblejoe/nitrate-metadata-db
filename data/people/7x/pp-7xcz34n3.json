@@ -21,6 +21,13 @@
     "ru": "Рон МакЛарти",
     "sv": "Ron McLarty"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Ronald William McLarty"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1947-04-26",
   "death_date": "2020-02-08",
   "birth_place": "Providence",
@@ -36,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q7364157",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +71,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -121,6 +131,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

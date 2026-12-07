@@ -23,6 +23,13 @@
     "tr": "Jimmie Ray Weeks",
     "vi": "Jimmie Ray Weeks"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jimmy Ray Weeks"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1942-03-21",
   "birth_place": "Seattle",
   "external_ids": {
@@ -34,7 +41,7 @@
     {
       "source": "wikidata",
       "id": "Q22673536",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -51,6 +58,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -114,6 +124,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -22,6 +22,13 @@
     "tr": "Jack Richardson",
     "vi": "Jack Richardson"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jack Carter Richardson"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1935",
   "death_date": "2012-07-01",
   "birth_place": "New York City",
@@ -36,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q3805637",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +68,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -121,6 +131,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

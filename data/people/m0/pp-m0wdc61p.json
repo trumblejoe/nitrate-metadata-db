@@ -6,6 +6,7 @@
     "fr": "Vanessa Reisen",
     "nl": "Vanessa Reisen"
   },
+  "gender": "female",
   "external_ids": {
     "wikidata": "Q75104737"
   },
@@ -13,11 +14,14 @@
     {
       "source": "wikidata",
       "id": "Q75104737",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

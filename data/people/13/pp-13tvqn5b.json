@@ -12,6 +12,7 @@
     "ru": "Люк Рейлли",
     "tr": "Luke Reilly"
   },
+  "gender": "male",
   "birth_date": "1949-04-03",
   "birth_place": "New York City",
   "external_ids": {
@@ -22,7 +23,7 @@
     {
       "source": "wikidata",
       "id": "Q22673847",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -36,6 +37,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

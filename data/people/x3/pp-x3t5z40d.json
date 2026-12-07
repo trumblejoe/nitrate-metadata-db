@@ -10,6 +10,17 @@
     "nl": "Jennifer Estlin",
     "ru": "Дженифер Коэн"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jennifer Bill"
+    },
+    {
+      "lang": "en",
+      "name": "Jennifer Leah Cohen"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1964-11-21",
   "birth_place": "Cleveland",
   "external_ids": {
@@ -21,7 +32,7 @@
     {
       "source": "wikidata",
       "id": "Q22946290",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -38,6 +49,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -62,6 +76,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

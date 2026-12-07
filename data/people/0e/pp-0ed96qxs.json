@@ -8,6 +8,25 @@
     "nl": "Marc Laub",
     "ru": "Марк Лоуб"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Marc M. Laub"
+    },
+    {
+      "lang": "en",
+      "name": "Mark M. Laub"
+    },
+    {
+      "lang": "en",
+      "name": "Mark Laub"
+    },
+    {
+      "lang": "ru",
+      "name": "Марк Лауб"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0490658",
     "tmdb": "64798",
@@ -17,7 +36,7 @@
     {
       "source": "wikidata",
       "id": "Q22813388",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -28,6 +47,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -46,6 +68,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

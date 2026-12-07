@@ -16,6 +16,7 @@
     "ru": "Джек Гуолтни",
     "sv": "Jack Gwaltney"
   },
+  "gender": "male",
   "birth_date": "1960-09-15",
   "external_ids": {
     "imdb": "nm0350304",
@@ -26,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q2570669",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -40,6 +41,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

@@ -20,6 +20,13 @@
     "tr": "J. Holtham",
     "vi": "J. Holtham"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jason Holtham"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm2799630",
     "tmdb": "2339934",
@@ -29,7 +36,7 @@
     {
       "source": "wikidata",
       "id": "Q91443833",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -40,6 +47,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -94,6 +104,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

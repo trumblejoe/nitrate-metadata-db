@@ -23,6 +23,7 @@
     "tr": "Lucy Loken",
     "vi": "Lucy Loken"
   },
+  "gender": "female",
   "birth_date": "1999-01-26",
   "birth_place": "Burbank",
   "external_ids": {
@@ -34,7 +35,7 @@
     {
       "source": "wikidata",
       "id": "Q92061562",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -51,6 +52,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {

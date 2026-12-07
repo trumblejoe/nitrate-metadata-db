@@ -11,6 +11,13 @@
     "nl": "Michael Caffey",
     "ru": "Майкл Кэффи"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Michael Terrance Caffey"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1930-07-14",
   "death_date": "2017-05-05",
   "birth_place": "San Francisco",
@@ -26,7 +33,7 @@
     {
       "source": "wikidata",
       "id": "Q14702009",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -56,6 +63,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -81,6 +91,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

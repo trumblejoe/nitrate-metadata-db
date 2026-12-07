@@ -9,6 +9,7 @@
     "nl": "Lee Brock",
     "ru": "Ли Брок"
   },
+  "gender": "female",
   "birth_date": "1959-07-01",
   "birth_place": "Denver",
   "external_ids": {
@@ -19,7 +20,7 @@
     {
       "source": "wikidata",
       "id": "Q22695814",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -33,6 +34,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

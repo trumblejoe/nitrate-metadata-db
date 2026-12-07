@@ -12,6 +12,29 @@
     "nl": "Steve Cohen",
     "ru": "Стив Коэн"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "S.E. Cohen"
+    },
+    {
+      "lang": "en",
+      "name": "Steve E. Cohen"
+    },
+    {
+      "lang": "en",
+      "name": "Steven A. Cohen"
+    },
+    {
+      "lang": "en",
+      "name": "Steven Cohen"
+    },
+    {
+      "lang": "cs",
+      "name": "S. E. Cohen"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0000712",
     "tmdb": "171042",
@@ -21,7 +44,7 @@
     {
       "source": "wikidata",
       "id": "Q22662502",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -32,6 +55,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -62,6 +88,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -27,6 +27,17 @@
     "vi": "John McMartin",
     "zh": "約翰·麥克馬丁"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John Francis McMartin"
+    },
+    {
+      "lang": "cs",
+      "name": "John MacMartin"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1929-11-18",
   "death_date": "2016-07-06",
   "birth_place": "Warsaw",
@@ -42,7 +53,7 @@
     {
       "source": "wikidata",
       "id": "Q2027352",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -70,6 +81,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -145,6 +159,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -11,6 +11,7 @@
     "nl": "John Seitz",
     "ru": "Джон Зейц"
   },
+  "gender": "male",
   "birth_date": "1937-11-16",
   "death_date": "2005-07-04",
   "birth_place": "Louisville",
@@ -23,7 +24,7 @@
     {
       "source": "wikidata",
       "id": "Q22575692",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -43,6 +44,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

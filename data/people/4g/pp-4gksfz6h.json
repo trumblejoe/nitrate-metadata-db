@@ -6,6 +6,13 @@
     "nl": "Timothy Wheeler",
     "ru": "Тимоти Уилер"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Tim Wheeler"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0923974",
     "tmdb": "3569682",
@@ -15,7 +22,7 @@
     {
       "source": "wikidata",
       "id": "Q22920206",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -28,6 +35,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -38,6 +48,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

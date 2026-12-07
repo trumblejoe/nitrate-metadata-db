@@ -21,6 +21,13 @@
     "tr": "Robert Sella",
     "vi": "Robert Sella"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Robby Sella"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0783269",
     "tmdb": "171459",
@@ -30,7 +37,7 @@
     {
       "source": "wikidata",
       "id": "Q22942970",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -41,6 +48,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -98,6 +108,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -13,6 +13,13 @@
     "ru": "Кэти Кристоферсон",
     "sv": "Kathy Christopherson"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Кристоферсон, Кэти"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1966-03-08",
   "birth_place": "Chicago",
   "external_ids": {
@@ -24,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q4241310",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -41,6 +48,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -74,6 +84,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -21,6 +21,7 @@
     "tr": "Anne Hollister",
     "vi": "Anne Hollister"
   },
+  "gender": "female",
   "external_ids": {
     "imdb": "nm4274760",
     "wikidata": "Q92095517"
@@ -29,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q92095517",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -37,6 +38,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {

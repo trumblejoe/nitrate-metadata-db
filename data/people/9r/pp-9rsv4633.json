@@ -13,6 +13,13 @@
     "ru": "Том О’Рурк",
     "sv": "Tom O'Rourke"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Том О'Рурк"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1944-03-28",
   "death_date": "2009-09-13",
   "birth_place": "Greenwich Village",
@@ -25,7 +32,7 @@
     {
       "source": "wikidata",
       "id": "Q22943048",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -45,6 +52,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -78,6 +88,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
