@@ -28,6 +28,25 @@
     "zh-Hans": "雪莱·亨尼格",
     "zh-Hant": "雪莉·海妮格"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Хенниг, Шелли"
+    },
+    {
+      "lang": "zh",
+      "name": "雪莉·海尼格"
+    },
+    {
+      "lang": "zh",
+      "name": "雪利·亨宁"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "雪利·亨寧"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1987-01-02",
   "birth_place": "New Orleans",
   "biography": {
@@ -42,7 +61,7 @@
     {
       "source": "wikidata",
       "id": "Q258710",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -67,6 +86,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -145,6 +167,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

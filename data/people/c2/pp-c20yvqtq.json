@@ -25,6 +25,25 @@
     "zh-Hans": "约翰·派桑诺",
     "zh-Hant": "約翰·派桑諾"
   },
+  "other_names": [
+    {
+      "lang": "cs",
+      "name": "John Nicolino Paesano"
+    },
+    {
+      "lang": "ja",
+      "name": "ジョン・ペーザーノ"
+    },
+    {
+      "lang": "zh",
+      "name": "約翰·佩薩諾"
+    },
+    {
+      "lang": "zh",
+      "name": "約翰·帕薩諾"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1977-02-20",
   "birth_place": "Birmingham",
   "biography": {
@@ -39,7 +58,7 @@
     {
       "source": "wikidata",
       "id": "Q16734003",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +83,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -133,6 +155,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -3,6 +3,7 @@
   "name": {
     "en": "David Reed"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm3593780",
     "tmdb": "130069",
@@ -12,7 +13,7 @@
     {
       "source": "wikidata",
       "id": "Q135415456",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -23,6 +24,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

@@ -165,6 +165,7 @@
     "uk": "«Зоряний шлях: Вояджер» (англ. Star Trek: Voyager) — четвертий науково-фантастичний телесеріал на основі всесвіту епопеї «Зоряний шлях» (англ. Star Trek), створений Ріком Берманом , Майклом Піллерів і Джері Тейлором.",
     "zh": "《星际旅行：航海家号》（Star Trek: Voyager，簡写為ST:VGR、ST:VOY、ST:V、VGR或VOY）是一部以吉恩·羅登貝瑞创造的《星际旅行》虚构宇宙设定为背景的科幻电视剧，為《星际旅行：下一代》與《星际旅行：深空九号》的續集，從1995年至2001年一共製播了七季。編劇為瑞克·博曼（Rick Berman）、麥克·派勒（Michael Piller）以及傑瑞·泰勒（Jeri Taylor）。这部电视剧是《星际旅行》中，第一部以女艦長為主角的电视剧。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1995-01-16",
   "last_aired": "2001-05-23",
@@ -174,11 +175,15 @@
   "networks": [
     "UPN"
   ],
+  "studios": [
+    "Warner Bros. Television Studios"
+  ],
   "genres": [
     "science_fiction",
     "adventure"
   ],
   "runtime_minutes": 45,
+  "homepage": "https://intl.startrek.com/shows/star-trek-voyager",
   "external_ids": {
     "imdb": "tt0112178",
     "tmdb": "1855",
@@ -20640,7 +20645,7 @@
     {
       "source": "wikidata",
       "id": "Q156329",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -20794,6 +20799,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -20881,6 +20889,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -20960,6 +20971,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -29,6 +29,25 @@
     "vi": "John Rhys-Davies",
     "zh": "约翰·里斯·戴维斯"
   },
+  "other_names": [
+    {
+      "lang": "it",
+      "name": "John Rhys Davies"
+    },
+    {
+      "lang": "cs",
+      "name": "Jonathan Rhys-Davies"
+    },
+    {
+      "lang": "ru",
+      "name": "Рис-Дэвис, Джон"
+    },
+    {
+      "lang": "zh",
+      "name": "約翰·里斯·戴維斯"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1944-05-05",
   "birth_place": "Ammanford",
   "biography": {
@@ -43,7 +62,7 @@
     {
       "source": "wikidata",
       "id": "Q16455",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -68,6 +87,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -149,6 +171,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

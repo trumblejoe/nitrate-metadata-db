@@ -92,6 +92,7 @@
     "uk": "«Самурай Джек» — американський мультсеріал, створений режисером Дженнді Тартаковським, вироблений «Cartoon Network», на чиєму каналу транслювався з 2001 по 2004 рік. Він виділяється з ряду схожих проєктів мінімалістичним кінематографічним стилем і анімацією, виконаною за допомогою flash.",
     "zh": "《傑克武士》（英語：Samurai Jack）是美國動作冒險動畫劇集，由格恩迪·塔塔科夫斯基為卡通頻道創作。由華納兄弟電視公司發行，在參與第一個原創系列《德克斯特的實驗室》的工作後，塔塔科夫斯基便根據1972年電視劇《功夫》，以及自身對於武侠文化、武士道的迷戀構想了《傑克武士》。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2001-08-10",
   "last_aired": "2017-05-20",
@@ -102,6 +103,11 @@
     "Cartoon Network",
     "Adult Swim"
   ],
+  "studios": [
+    "Cartoon Network Studios",
+    "Image Production House",
+    "Venus Centre"
+  ],
   "genres": [
     "fantasy",
     "action",
@@ -110,6 +116,7 @@
     "drama"
   ],
   "runtime_minutes": 22,
+  "homepage": "https://www.adultswim.com/videos/samurai-jack/",
   "external_ids": {
     "imdb": "tt0278238",
     "tmdb": "2723",
@@ -2898,7 +2905,7 @@
     {
       "source": "wikidata",
       "id": "Q694101",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -3052,6 +3059,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -3142,6 +3152,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -3215,6 +3228,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

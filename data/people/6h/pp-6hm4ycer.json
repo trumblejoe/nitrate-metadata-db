@@ -28,6 +28,17 @@
     "zh-Hans": "马特·杰拉尔德",
     "zh-Hant": "馬特·傑拉爾德"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Matthew Gerald"
+    },
+    {
+      "lang": "zh",
+      "name": "麥特·傑拉德"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1970-05-02",
   "birth_place": "Miami",
   "biography": {
@@ -42,7 +53,7 @@
     {
       "source": "wikidata",
       "id": "Q1889482",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -67,6 +78,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -145,6 +159,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

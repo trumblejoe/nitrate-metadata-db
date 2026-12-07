@@ -88,6 +88,7 @@
     "uk": "Чорний список (англ. The Blacklist) — американський телесеріал, що вийшов на екрани 2013 року на телеканалі NBC. Створений Джоном Бокенкампом, разом із Джеймсом Спейдером і Меган Бун у головних ролях.",
     "zh": "《黑名单》（英語：The Blacklist，马来西亚译《罪恶黑名单》，新加坡译《罪恶黑名单》，香港译《黑名单》，台湾译《谍海黑名单》），是一部由喬·柏根坎普（Jon Bokenkamp）編劇製作，詹姆斯·斯派德、梅根·布恩 、萊恩·艾格爾德、迪亞哥·克萊坦霍夫等人演出的美國連續劇。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2013-09-23",
   "last_aired": "2023-07-13",
@@ -97,12 +98,16 @@
   "networks": [
     "NBC"
   ],
+  "studios": [
+    "Sony Pictures Television"
+  ],
   "genres": [
     "crime",
     "thriller",
     "drama"
   ],
   "runtime_minutes": 45,
+  "homepage": "http://www.nbc.com/the-blacklist",
   "external_ids": {
     "imdb": "tt2741602",
     "tmdb": "46952",
@@ -12170,7 +12175,7 @@
     {
       "source": "wikidata",
       "id": "Q13148212",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -12329,6 +12334,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -12422,6 +12430,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -12504,6 +12515,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

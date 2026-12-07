@@ -6,6 +6,7 @@
     "es": "Kurt Wetherill",
     "nl": "Kurt Wetherill"
   },
+  "gender": "male",
   "birth_date": "1986-02-14",
   "birth_place": "Laramie",
   "external_ids": {
@@ -17,7 +18,7 @@
     {
       "source": "wikidata",
       "id": "Q37944349",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -34,6 +35,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

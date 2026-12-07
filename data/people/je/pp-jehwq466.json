@@ -29,6 +29,29 @@
     "zh-Hans": "本·埃尔顿",
     "zh-Hant": "本·埃爾頓"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Benjamin Charles Elton"
+    },
+    {
+      "lang": "es",
+      "name": "Benjamin Elton"
+    },
+    {
+      "lang": "sv",
+      "name": "Elton"
+    },
+    {
+      "lang": "zh",
+      "name": "班·埃爾頓"
+    },
+    {
+      "lang": "zh",
+      "name": "賓·埃爾頓"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1959-05-03",
   "birth_place": "Catford",
   "biography": {
@@ -43,7 +66,7 @@
     {
       "source": "wikidata",
       "id": "Q436712",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -68,6 +91,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -149,6 +175,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

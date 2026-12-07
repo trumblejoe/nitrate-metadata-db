@@ -8,6 +8,13 @@
     "ru": "Джуди Гисон",
     "uk": "Джуді Ґісон"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Гисон, Джуди"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1948-09-10",
   "birth_place": "Arundel",
   "biography": {
@@ -22,7 +29,7 @@
     {
       "source": "wikidata",
       "id": "Q2181858",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -49,6 +56,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.el": {
       "source": "wikidata"
     },
@@ -65,6 +75,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

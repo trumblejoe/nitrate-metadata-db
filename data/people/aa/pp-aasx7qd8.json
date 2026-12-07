@@ -12,6 +12,7 @@
     "ru": "Снеха Курс",
     "sv": "Sneha Koorse"
   },
+  "gender": "female",
   "external_ids": {
     "imdb": "nm3054695",
     "tmdb": "1293687",
@@ -21,7 +22,7 @@
     {
       "source": "wikidata",
       "id": "Q69116558",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -32,6 +33,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

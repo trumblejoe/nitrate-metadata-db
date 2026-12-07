@@ -22,6 +22,17 @@
     "uk": "Нед Віцціні",
     "vi": "Ned Vizzini"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Edison Price Vizzini"
+    },
+    {
+      "lang": "en",
+      "name": "Ned Price Vizzini"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1981-04-04",
   "death_date": "2013-12-19",
   "birth_place": "New York City",
@@ -37,7 +48,7 @@
     {
       "source": "wikidata",
       "id": "Q1973897",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -65,6 +76,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -125,6 +139,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

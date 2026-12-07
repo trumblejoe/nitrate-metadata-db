@@ -7,6 +7,13 @@
     "nl": "Charles Holland",
     "ru": "Чарльз Холланд"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Charles D. Holland"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0390635",
     "tmdb": "158367",
@@ -16,7 +23,7 @@
     {
       "source": "wikidata",
       "id": "Q78343465",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -27,6 +34,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -42,6 +52,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

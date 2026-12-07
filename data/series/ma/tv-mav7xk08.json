@@ -80,6 +80,7 @@
     "vi": "The Witcher là một sê-ri phim truyền hình chính kịch kỳ ảo của Mỹ được sản xuất bởi Lauren Schmidt Hissrich. Phim được xây dựng dựa trên bộ sách cùng tên của nhà văn người Ba Lan Andrzej Sapkowski. Phần phim đầu tiên, bao gồm tám tập, đã được phát hành toàn bộ trên nền tảng Netflix vào ngày 20 tháng 12 năm 2019. Mùa thứ hai của sê-ri này được công bố sẽ phát hành vào năm 2021.",
     "zh": "《獵魔士》（英語：The Witcher）是一部美國和波蘭合拍的奇幻網路影集，改編自波蘭作家安傑·薩普科夫斯基的同名系列小說。以虛構中世紀風格被稱為“大陸”的世界為背景，《獵魔士》探索了利維亞的傑洛特和奇莉公主的傳說，他們因命運而相連。本劇由勞倫·施密特·赫斯里希所開創，亨利·卡維爾、芙蕾雅·艾倫和安雅·夏隆查主演。"
   },
+  "type": "scripted",
   "first_aired": "2019-12-20",
   "countries": [
     "US",
@@ -88,6 +89,11 @@
   ],
   "networks": [
     "Netflix"
+  ],
+  "studios": [
+    "Platige Image",
+    "Netflix",
+    "Cinesite"
   ],
   "genres": [
     "fantasy",
@@ -2414,7 +2420,7 @@
     {
       "source": "wikidata",
       "id": "Q47500433",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -2657,6 +2663,9 @@
     "overview.zh": {
       "source": "wikipedia:zh"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2739,6 +2748,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

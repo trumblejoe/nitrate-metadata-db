@@ -21,6 +21,7 @@
     "ru": "Кристофер Редмэн",
     "sv": "Christopher Redman"
   },
+  "gender": "male",
   "birth_date": "1980-01-01",
   "birth_place": "Brampton",
   "external_ids": {
@@ -32,7 +33,7 @@
     {
       "source": "wikidata",
       "id": "Q2966634",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -49,6 +50,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
