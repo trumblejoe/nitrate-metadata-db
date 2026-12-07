@@ -64,6 +64,24 @@ public class MetadataDatabaseTests
     }
 
     [Fact]
+    public void ReadsEditionsBestFirst()
+    {
+        var movie = _db.Editions(Example.Movie);
+        Assert.Equal(["us-4k-extended", "us-bluray"], movie.Select(e => e.Key));
+        var best = movie[0];
+        Assert.Equal((1, "uhd_bluray", "2160p", "dolby_atmos", "7.1.4", 2), (best.Rank, best.Format, best.Resolution, best.AudioFormat, best.AudioChannels, best.Discs));
+        Assert.Equal(["dolby_vision", "hdr10"], best.Hdr);
+        Assert.Equal(["free"], best.Regions);
+        Assert.Equal("Extended Edition", best.CutName.Text("en", null));
+        Assert.Empty(movie[1].Hdr);
+        Assert.Equal(Localized.Empty.All, movie[1].CutName.All);
+
+        var series = _db.Editions(Example.Series);
+        Assert.Equal([("us-bluray", "dvd"), ("uk-dvd", "dvd-uk")], series.Select(e => (e.Key, e.Ordering!)));
+        Assert.Empty(_db.Editions("tv-nothing0"));
+    }
+
+    [Fact]
     public void ReadsEachOrderingsTypeDefaultAndMaker()
     {
         var orderings = _db.Orderings(Example.Series).ToDictionary(o => o.Key);

@@ -201,5 +201,37 @@
         }
       ]
     }
+  },
+  "editions": {
+    "uk-dvd": {
+      "format": "dvd",
+      "country": "GB",
+      "regions": [
+        "2"
+      ],
+      "released": "2020-11-16",
+      "resolution": "576i",
+      "audio": {
+        "format": "dolby_digital",
+        "channels": "2.0"
+      },
+      "discs": 3,
+      "ordering": "dvd-uk"
+    },
+    "us-bluray": {
+      "format": "bluray",
+      "country": "US",
+      "regions": [
+        "A"
+      ],
+      "released": "2021-03",
+      "resolution": "1080p",
+      "audio": {
+        "format": "dts_hd_ma",
+        "channels": "5.1"
+      },
+      "discs": 2,
+      "ordering": "dvd"
+    }
   }
 }

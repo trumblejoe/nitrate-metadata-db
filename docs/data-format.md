@@ -109,7 +109,7 @@ Three different things vary between versions of a show, and only the first two a
 
 So a Spanish Blu-ray with an English dub is the broadcast cut (same episodes, same ordering) with an extra audio track, and needs no ordering of its own unless its discs number the episodes differently (then it is `dvd`). The streaming version is a `digital` ordering (say `netflix`, made by Netflix), whether watched in Spanish with subtitles or dubbed in English; a library set to English shows its English titles, one set to Spanish its Spanish ones.
 
-Series fields, in order: `id`, `title` (must include the `original_language`), `original_language`, `aliases` (`[{"lang": "en", "title": "…"}]`), `overview`, `type`, `status` (`continuing`, `ended`, `upcoming`), `first_aired`, `last_aired`, `countries`, `networks`, `studios` (production companies), `genres`, `tags`, `runtime_minutes`, `homepage`, `trailers`, `content_ratings`, `external_ids`, `credits`, `episodes`, `orderings`.
+Series fields, in order: `id`, `title` (must include the `original_language`), `original_language`, `aliases` (`[{"lang": "en", "title": "…"}]`), `overview`, `type`, `status` (`continuing`, `ended`, `upcoming`), `first_aired`, `last_aired`, `countries`, `networks`, `studios` (production companies), `genres`, `tags`, `runtime_minutes`, `homepage`, `trailers`, `content_ratings`, `external_ids`, `credits`, `episodes`, `orderings`, `editions` (see [Editions](#editions)).
 
 - `type`: `scripted`, `miniseries`, `reality`, `documentary`, `talk_show`, `news` or `game_show`. Imports take it from Wikidata's classes (miniseries) and genres; left out when they don't say.
 - `homepage`: the official website, a plain `http://` or `https://` address of at most 500 characters with no user name or password in it. It's the only link an entry may hold; a contributor's change to it is held for a look.
@@ -316,7 +316,7 @@ Example (a made-up series):
 
 ## Movie
 
-Fields, in order: `id`, `title`, `original_language`, `aliases`, `overview`, `tagline`, `release_dates`, `runtime_minutes`, `countries`, `studios`, `genres`, `tags`, `homepage`, `trailers`, `collection`, `content_ratings`, `external_ids`, `credits`, `sources`, `provenance`. A release date has a `country`, a `date` and a `type`: `premiere`, `theatrical`, `digital`, `physical` or `tv`. `homepage` and `trailers` are as for series.
+Fields, in order: `id`, `title`, `original_language`, `aliases`, `overview`, `tagline`, `release_dates`, `runtime_minutes`, `countries`, `studios`, `genres`, `tags`, `homepage`, `trailers`, `collection`, `content_ratings`, `external_ids`, `credits`, `editions` (see [Editions](#editions)), `sources`, `provenance`. A release date has a `country`, a `date` and a `type`: `premiere`, `theatrical`, `digital`, `physical` or `tv`. `homepage` and `trailers` are as for series.
 
 `collection` is the film series the movie belongs to, from which media servers make box sets: `{"name": {"en": "Star Wars"}, "external_ids": {"wikidata": "Q22092344", "tmdb": "10"}}`. The Wikidata item is required, so every movie of a series names the same one, and every movie naming it must give it the same name (imports reuse the name already in the data). `tmdb` is the TMDB collection id, taken from Wikidata, for Jellyfin's automatic box sets.
 
@@ -434,6 +434,44 @@ On a series, episode, movie or person:
 - **A value without provenance was added by a contributor.** When you correct an imported value, remove its provenance entry: it's yours now, and imports will leave it alone.
 - `ai_generated: true` marks text an AI wrote, condensed or translated from its `source`. Only `overview`, `tagline` and `biography` may be AI-written.
 - Episodes have their own `sources` and `provenance`. Tags carry their source themselves.
+
+## Editions
+
+Series and movies can list their home-video releases (Blu-ray, DVD), so people can see the best version there is and what each release holds. Contributors add them by hand; imports never add or change them (no open source we may copy has them: Blu-ray.com's terms forbid copying). Facts about the discs only: no reviews, scores, prices, cover art, packaging or barcodes. Streaming quality is left out.
+
+`editions` is keyed like orderings, by a short name chosen for the entry (lower case words joined by hyphens: `us-bluray`, `uk-4k-extended`):
+
+```json
+"editions": {
+  "us-4k-extended": {
+    "format": "uhd_bluray",
+    "country": "US",
+    "regions": ["free"],
+    "released": "2022",
+    "resolution": "2160p",
+    "hdr": ["dolby_vision", "hdr10"],
+    "audio": {"format": "dolby_atmos", "channels": "7.1.4"},
+    "discs": 2,
+    "cut_name": {"en": "Extended Edition"},
+    "cut_description": {"en": "Adds twelve minutes of scenes cut from the cinema release."}
+  }
+}
+```
+
+| Field | |
+| --- | --- |
+| `format` | Required: `uhd_bluray`, `bluray`, `bluray_3d`, `hd_dvd` or `dvd`. |
+| `country` | Where it was released (ISO 3166-1 alpha-2). |
+| `regions` | Disc regions it plays in: `A`, `B`, `C` for Blu-ray (and Ultra HD and 3D), `1` to `8` for DVD, or `free` alone for region-free. HD DVD had no regions: use `free` or leave it out. |
+| `released` | When it came out: `2017-12-20`, `2017-12` or `2017`. |
+| `resolution` | `2160p` (Ultra HD Blu-ray only), `1080p`, `1080i`, `720p` (Blu-ray, 3D and HD DVD), `576p`, `576i`, `480p`, `480i`. |
+| `hdr` | Ultra HD Blu-ray only: `dolby_vision`, `hdr10_plus`, `hdr10`, `hlg`, as many as it carries. |
+| `audio` | Its best audio track: `format` (`dolby_atmos`, `dts_x`, `dolby_truehd`, `dts_hd_ma`, `lpcm`, `dolby_digital_plus`, `dts`, `dolby_digital`, `mpeg`) and `channels` (`2.0`, `5.1`, `7.1`, or with height speakers `7.1.4`). |
+| `discs` | How many discs. |
+| `cut_name`, `cut_description` | Which cut it holds and what differs in it, per language. Leave both out for the cut first released; a description needs a name. |
+| `ordering` | Series only: the key of the ordering its discs follow (`dvd`, `aired`). |
+
+The best edition isn't stored: the database ranks each entry's editions by resolution, then the best HDR format, then the best audio, then the format (`docs/database.md`).
 
 ## Not yet in the format
 

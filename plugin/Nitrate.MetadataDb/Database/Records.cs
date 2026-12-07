@@ -180,6 +180,26 @@ public sealed record OrderingRecord(
     string? Replaces,
     string? Released);
 
+/// <summary>
+/// A home-video release of a series or movie (Blu-ray, DVD): what is on the discs, and its place
+/// among the entry's editions (rank 1 is the best there is).
+/// </summary>
+public sealed record EditionRecord(
+    string Key,
+    string Format,
+    string? Country,
+    IReadOnlyList<string> Regions,
+    string? Released,
+    string? Resolution,
+    IReadOnlyList<string> Hdr,
+    string? AudioFormat,
+    string? AudioChannels,
+    int? Discs,
+    string? Ordering,
+    int Rank,
+    Localized CutName,
+    Localized CutDescription);
+
 /// <summary>Who made an ordering: a name, or a person (with their names).</summary>
 public sealed record MakerRecord(string? Name, string? PersonId, Localized PersonName);
 

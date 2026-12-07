@@ -44,6 +44,8 @@ data class Series(
     val episodes: List<Episode> = emptyList(),
     /** Keyed by a short name chosen for the series ([ORDERING_KEY]); one of type `aired` is required once there are episodes. */
     val orderings: SortedMap<Ordering> = emptyMap(),
+    /** Home-video releases (Blu-ray, DVD), keyed like orderings ([ORDERING_KEY]). Contributors' only: imports never add them. */
+    val editions: SortedMap<Edition> = emptyMap(),
     val sources: List<EntrySource> = emptyList(),
     val provenance: SortedMap<Provenance> = emptyMap(),
 )
@@ -174,9 +176,89 @@ data class Movie(
     val contentRatings: SortedMap<String> = emptyMap(),
     val externalIds: SortedMap<String> = emptyMap(),
     val credits: List<Credit> = emptyList(),
+    /** Home-video releases (Blu-ray, DVD), keyed like orderings ([ORDERING_KEY]). Contributors' only: imports never add them. */
+    val editions: SortedMap<Edition> = emptyMap(),
     val sources: List<EntrySource> = emptyList(),
     val provenance: SortedMap<Provenance> = emptyMap(),
 )
+
+/**
+ * One home-video release of a show or movie: what is on the discs, so people can find the best
+ * version there is. Facts only (no reviews, prices, cover art or barcodes), filled in by contributors.
+ */
+@Serializable
+data class Edition(
+    val format: DiscFormat,
+    /** Where it was released (ISO 3166-1 alpha-2). */
+    val country: String? = null,
+    /** Disc regions it plays in: A, B, C for Blu-ray, 1 to 8 for DVD, or `free` alone. */
+    val regions: List<String> = emptyList(),
+    /** When it came out: 2017-12-20, 2017-12 or 2017. */
+    val released: String? = null,
+    val resolution: Resolution? = null,
+    val hdr: List<HdrFormat> = emptyList(),
+    /** Its best audio track. */
+    val audio: EditionAudio? = null,
+    val discs: Int? = null,
+    /** Which cut it holds ("Director's Cut", "Extended Edition"); not set for the cut first released. */
+    val cutName: Localized = emptyMap(),
+    /** What differs in that cut. */
+    val cutDescription: Localized = emptyMap(),
+    /** Series only: the key of the ordering its discs follow (`dvd`, `aired`). */
+    val ordering: String? = null,
+)
+
+@Serializable
+enum class DiscFormat {
+    @SerialName("uhd_bluray") UHD_BLURAY,
+    @SerialName("bluray") BLURAY,
+    @SerialName("bluray_3d") BLURAY_3D,
+    @SerialName("hd_dvd") HD_DVD,
+    @SerialName("dvd") DVD,
+}
+
+/** Best first. */
+@Serializable
+enum class Resolution(val lines: Int) {
+    @SerialName("2160p") P2160(2160),
+    @SerialName("1080p") P1080(1080),
+    @SerialName("1080i") I1080(1080),
+    @SerialName("720p") P720(720),
+    @SerialName("576p") P576(576),
+    @SerialName("576i") I576(576),
+    @SerialName("480p") P480(480),
+    @SerialName("480i") I480(480),
+}
+
+/** Best first. */
+@Serializable
+enum class HdrFormat {
+    @SerialName("dolby_vision") DOLBY_VISION,
+    @SerialName("hdr10_plus") HDR10_PLUS,
+    @SerialName("hdr10") HDR10,
+    @SerialName("hlg") HLG,
+}
+
+@Serializable
+data class EditionAudio(
+    val format: AudioFormat,
+    /** Speaker layout: 2.0, 5.1, 7.1, or with height speakers 7.1.4. */
+    val channels: String? = null,
+)
+
+/** Best first. */
+@Serializable
+enum class AudioFormat {
+    @SerialName("dolby_atmos") DOLBY_ATMOS,
+    @SerialName("dts_x") DTS_X,
+    @SerialName("dolby_truehd") DOLBY_TRUEHD,
+    @SerialName("dts_hd_ma") DTS_HD_MA,
+    @SerialName("lpcm") LPCM,
+    @SerialName("dolby_digital_plus") DOLBY_DIGITAL_PLUS,
+    @SerialName("dts") DTS,
+    @SerialName("dolby_digital") DOLBY_DIGITAL,
+    @SerialName("mpeg") MPEG,
+}
 
 /** A trailer: a video on a site, by the site's own id for it (never a link). */
 @Serializable

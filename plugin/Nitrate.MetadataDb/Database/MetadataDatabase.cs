@@ -13,7 +13,7 @@ namespace Nitrate.MetadataDb.Database;
 public sealed partial class MetadataDatabase
 {
     /// <summary>The schema versions this plugin reads.</summary>
-    public const int SupportedSchemaVersion = 7;
+    public const int SupportedSchemaVersion = 8;
 
     private readonly string _path;
 
@@ -185,6 +185,25 @@ public sealed partial class MetadataDatabase
             return new OrderingRecord(row.Key, row.Type, row.IsDefault, OrderingText(c, seriesId, row.Key, "name"), OrderingText(c, seriesId, row.Key, "description"),
                 makers, row.Version, row.Replaces, row.Released);
         }).ToList();
+    }) ?? [];
+
+    /// <summary>A series' or movie's editions (by its <c>NitrateDb</c> id), best first.</summary>
+    public IReadOnlyList<EditionRecord> Editions(string entityId) => Read(c =>
+    {
+        var editions = new List<EditionRecord>();
+        using (var command = Command(c, "SELECT edition, format, country, regions, released, resolution, hdr, audio_format, audio_channels, discs, ordering, rank FROM editions WHERE entity_id = $e ORDER BY rank", ("$e", entityId)))
+        using (var r = command.ExecuteReader())
+        {
+            while (r.Read())
+            {
+                editions.Add(new EditionRecord(
+                    r.GetString(0), r.GetString(1), StringOrNull(r, 2), List(StringOrNull(r, 3)), StringOrNull(r, 4), StringOrNull(r, 5),
+                    List(StringOrNull(r, 6)), StringOrNull(r, 7), StringOrNull(r, 8), IntOrNull(r, 9), StringOrNull(r, 10), r.GetInt32(11),
+                    Database.Localized.Empty, Database.Localized.Empty));
+            }
+        }
+
+        return editions.Select(e => e with { CutName = EditionText(c, entityId, e.Key, "cut_name"), CutDescription = EditionText(c, entityId, e.Key, "cut_description") }).ToList();
     }) ?? [];
 
     /// <summary>How many episodes an ordering of a series numbers.</summary>
@@ -556,6 +575,23 @@ public sealed partial class MetadataDatabase
 
         return new Localized(byLanguage);
     }
+
+    private static Localized EditionText(SqliteConnection c, string entityId, string edition, string field)
+    {
+        using var command = Command(c, "SELECT lang, value FROM edition_texts WHERE entity_id = $e AND edition = $k AND field = $f",
+            ("$e", entityId), ("$k", edition), ("$f", field));
+        using var r = command.ExecuteReader();
+        var byLanguage = new Dictionary<string, string>(StringComparer.Ordinal);
+        while (r.Read())
+        {
+            byLanguage[r.GetString(0)] = r.GetString(1);
+        }
+
+        return new Localized(byLanguage);
+    }
+
+    private static IReadOnlyList<string> List(string? commaSeparated) =>
+        string.IsNullOrEmpty(commaSeparated) ? [] : commaSeparated.Split(',');
 
     private static Dictionary<string, string> ExternalIds(SqliteConnection c, string id) =>
         Pairs(c, "SELECT source, value FROM external_ids WHERE entity_id = $id", id);

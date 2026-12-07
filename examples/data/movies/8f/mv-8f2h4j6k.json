@@ -52,5 +52,45 @@
       "person": "pp-e5f6g7h8",
       "role": "director"
     }
-  ]
+  ],
+  "editions": {
+    "us-4k-extended": {
+      "format": "uhd_bluray",
+      "country": "US",
+      "regions": [
+        "free"
+      ],
+      "released": "2022",
+      "resolution": "2160p",
+      "hdr": [
+        "dolby_vision",
+        "hdr10"
+      ],
+      "audio": {
+        "format": "dolby_atmos",
+        "channels": "7.1.4"
+      },
+      "discs": 2,
+      "cut_name": {
+        "en": "Extended Edition"
+      },
+      "cut_description": {
+        "en": "Adds twelve minutes of scenes cut from the cinema release."
+      }
+    },
+    "us-bluray": {
+      "format": "bluray",
+      "country": "US",
+      "regions": [
+        "A"
+      ],
+      "released": "2019-06-04",
+      "resolution": "1080p",
+      "audio": {
+        "format": "dolby_truehd",
+        "channels": "7.1"
+      },
+      "discs": 1
+    }
+  }
 }

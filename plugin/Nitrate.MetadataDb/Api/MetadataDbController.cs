@@ -27,8 +27,28 @@ public sealed record OrderingInfo(
     int Episodes);
 
 /// <summary>
-/// The database and the GitHub sign-in, for server admins only: from the plugin's dashboard page,
-/// and from Nitrate's admin tools. The GitHub token itself never leaves the server.
+/// One home-video edition of a series or movie, for Nitrate's details pages: rank 1 is the best
+/// there is. Codes (format, resolution, hdr, audio) are the database's own (docs/database.md).
+/// </summary>
+public sealed record EditionInfo(
+    string Key,
+    int Rank,
+    string Format,
+    string? Country,
+    IReadOnlyList<string> Regions,
+    string? Released,
+    string? Resolution,
+    IReadOnlyList<string> Hdr,
+    string? AudioFormat,
+    string? AudioChannels,
+    int? Discs,
+    string? Ordering,
+    IReadOnlyDictionary<string, string> CutName,
+    IReadOnlyDictionary<string, string> CutDescription);
+
+/// <summary>
+/// The database and the GitHub sign-in, for server admins only (editions excepted): from the
+/// plugin's dashboard page, and from Nitrate's admin tools. The GitHub token itself never leaves the server.
 /// </summary>
 [ApiController]
 [Authorize]
@@ -78,6 +98,17 @@ public class MetadataDbController : ControllerBase
             o.MadeBy.Select(m => TextSafety.Clean(m.Name) ?? m.PersonName.Text(null, null) ?? m.PersonId ?? string.Empty).ToList(),
             o.Version, o.Replaces, o.Released, _db.EpisodeCount(id, o.Key))).ToList();
     }
+
+    /// <summary>
+    /// A series' or movie's home-video editions (by its <c>NitrateDb</c> id), best first. Open data,
+    /// so any signed-in user may read it.
+    /// </summary>
+    [HttpGet("Entries/{id}/Editions")]
+    [ProducesResponseType(StatusCodes.Status200OK)]
+    public ActionResult<IReadOnlyList<EditionInfo>> Editions([FromRoute] string id) =>
+        _db.Editions(id).Select(e => new EditionInfo(
+            e.Key, e.Rank, e.Format, e.Country, e.Regions, e.Released, e.Resolution, e.Hdr, e.AudioFormat, e.AudioChannels,
+            e.Discs, e.Ordering, e.CutName.All, e.CutDescription.All)).ToList();
 
     /// <summary>Checks for a newer database now, and installs it.</summary>
     [HttpPost("Database/Update")]

@@ -35,7 +35,7 @@ dotnet test plugin/Nitrate.MetadataDb.Tests
 
 ## The admin API
 
-All routes need a signed-in user: the review routes a metadata editor or server admin, `Me` anyone, the rest a server admin. The review routes answer in camelCase JSON.
+All routes need a signed-in user: the review routes a metadata editor or server admin, `Me` and editions anyone, the rest a server admin. The review routes answer in camelCase JSON.
 
 | Route | |
 | --- | --- |
@@ -44,6 +44,7 @@ All routes need a signed-in user: the review routes a metadata editor or server 
 | `GET /NitrateMetadataDb/Coverage?limit=100` | The series and movies in this server's libraries that have a `NitrateDb` id, least complete first (score and top gaps; at most 1000). |
 | `GET /NitrateMetadataDb/Status` | The database in use, the last update, and the GitHub sign-in. |
 | `GET /NitrateMetadataDb/Series/{id}/Orderings` | A series' orderings (by its `NitrateDb` id): key, type, default, name, description, who made it, version, release and episode count, for choosing one. |
+| `GET /NitrateMetadataDb/Entries/{id}/Editions` | A series' or movie's home-video editions (by its `NitrateDb` id), best first: rank, format, country, regions, release, resolution, HDR formats, best audio, disc count, the ordering a series' discs follow, and the cut's name and description. An empty list when it has none. |
 | `POST /NitrateMetadataDb/Database/Update` | Checks for a newer database now. |
 | `POST /NitrateMetadataDb/GitHub/SignIn` | Starts signing in; the answer has the code to enter and where. |
 | `POST /NitrateMetadataDb/GitHub/SignOut` | Signs out. |

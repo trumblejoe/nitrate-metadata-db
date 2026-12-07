@@ -20,7 +20,7 @@ import kotlinx.serialization.Serializable
 // The build is deterministic: the same data gives the same bytes (rows go in sorted, nothing
 // time- or machine-dependent is stored), so a release is only needed when the hash changes.
 
-const val SCHEMA_VERSION = 7
+const val SCHEMA_VERSION = 8
 const val DATABASE_FILE = "nitrate-metadata.sqlite"
 const val ARCHIVE_FILE = "$DATABASE_FILE.gz"
 const val MANIFEST_FILE = "nitrate-metadata.json"
@@ -255,6 +255,22 @@ private val SCHEMA = """
         PRIMARY KEY (series_id, ordering, episode_id)
     ) WITHOUT ROWID;
 
+    -- Home-video releases of series and movies, from contributors. format is uhd_bluray, bluray,
+    -- bluray_3d, hd_dvd or dvd. regions and hdr are comma-separated lists (A,B or free, and
+    -- dolby_vision,hdr10). ordering is the series ordering the discs follow. rank orders an entry's
+    -- editions best first (1 is the best there is) by resolution, then HDR, then audio, then format.
+    CREATE TABLE editions (
+        entity_id TEXT NOT NULL, edition TEXT NOT NULL, format TEXT NOT NULL, country TEXT, regions TEXT,
+        released TEXT, resolution TEXT, hdr TEXT, audio_format TEXT, audio_channels TEXT, discs INTEGER,
+        ordering TEXT, rank INTEGER NOT NULL,
+        PRIMARY KEY (entity_id, edition)
+    ) WITHOUT ROWID;
+    -- Which cut each edition holds: field is cut_name or cut_description.
+    CREATE TABLE edition_texts (
+        entity_id TEXT NOT NULL, edition TEXT NOT NULL, field TEXT NOT NULL, lang TEXT NOT NULL, value TEXT NOT NULL,
+        PRIMARY KEY (entity_id, edition, field, lang)
+    ) WITHOUT ROWID;
+
     -- Title search over series, movies and people: titles, aliases and names in every language.
     CREATE VIRTUAL TABLE search USING fts5 (
         entity_id UNINDEXED, lang UNINDEXED, text,
@@ -316,6 +332,7 @@ private class SqliteWriter(private val connection: Connection) {
         values(s.id, "network", s.networks)
         values(s.id, "studio", s.studios)
         trailers(s.id, s.trailers)
+        editions(s.id, s.editions)
         tags(s.id, s.tags)
         provenance(s.id, s.sources, s.provenance)
         common(s.id, s.contentRatings, s.externalIds, s.credits)
@@ -362,6 +379,7 @@ private class SqliteWriter(private val connection: Connection) {
         values(m.id, "genre", m.genres)
         values(m.id, "studio", m.studios)
         trailers(m.id, m.trailers)
+        editions(m.id, m.editions)
         tags(m.id, m.tags)
         provenance(m.id, m.sources, m.provenance)
         m.releaseDates.forEachIndexed { i, r -> insert("release_dates", m.id, i, r.country, r.date, r.type.name.lowercase()) }
@@ -397,6 +415,23 @@ private class SqliteWriter(private val connection: Connection) {
         trailers.forEachIndexed { i, t -> insert("trailers", id, i, VideoSite.serializer().descriptor.getElementName(t.site.ordinal), t.key) }
     }
 
+    private fun editions(id: String, editions: Map<String, Edition>) {
+        val ranks = rankEditions(editions)
+        editions.toSortedMap().forEach { (key, e) ->
+            insert(
+                "editions", id, key, wire(DiscFormat.serializer().descriptor, e.format.ordinal), e.country,
+                e.regions.joinToString(",").ifEmpty { null }, e.released,
+                e.resolution?.let { wire(Resolution.serializer().descriptor, it.ordinal) },
+                e.hdr.sorted().joinToString(",") { wire(HdrFormat.serializer().descriptor, it.ordinal) }.ifEmpty { null },
+                e.audio?.let { wire(AudioFormat.serializer().descriptor, it.format.ordinal) }, e.audio?.channels, e.discs, e.ordering, ranks.getValue(key),
+            )
+            e.cutName.toSortedMap().forEach { (lang, text) -> insert("edition_texts", id, key, "cut_name", lang, text) }
+            e.cutDescription.toSortedMap().forEach { (lang, text) -> insert("edition_texts", id, key, "cut_description", lang, text) }
+        }
+    }
+
+    private fun wire(descriptor: kotlinx.serialization.descriptors.SerialDescriptor, ordinal: Int) = descriptor.getElementName(ordinal)
+
     private fun values(id: String, kind: String, values: List<String>) {
         values.forEachIndexed { i, v -> insert("entity_values", id, kind, i, v) }
     }
@@ -414,4 +449,20 @@ private class SqliteWriter(private val connection: Connection) {
         titles.toSortedMap().forEach { (lang, text) -> insert("search", id, lang, text) }
         aliases.forEach { insert("search", id, it.lang, it.title) }
     }
+}
+
+/**
+ * Each edition's place, best first (1 is the best there is): by resolution, then the best HDR
+ * format, then the best audio, then the format; ties by key. Unknowns count as worst.
+ */
+internal fun rankEditions(editions: Map<String, Edition>): Map<String, Int> {
+    val worst = Int.MAX_VALUE
+    val order = compareBy<Map.Entry<String, Edition>>(
+        { it.value.resolution?.ordinal ?: worst },
+        { it.value.hdr.minOfOrNull { h -> h.ordinal } ?: worst },
+        { it.value.audio?.format?.ordinal ?: worst },
+        { it.value.format.ordinal },
+        { it.key },
+    )
+    return editions.entries.sortedWith(order).mapIndexed { i, e -> e.key to i + 1 }.toMap()
 }

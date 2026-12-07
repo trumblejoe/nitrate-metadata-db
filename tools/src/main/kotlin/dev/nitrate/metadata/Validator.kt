@@ -47,6 +47,8 @@ private val GENRE_ID = Regex("^[a-z][a-z0-9_]*$")
 private val YEAR_OR_MONTH = Regex("^[0-9]{4}(-[0-9]{2})?$")
 private const val MAX_RUNTIME = 1000
 internal const val MAX_URL = 500
+private const val MAX_DISCS = 200
+private val CHANNELS = Regex("^[1-9][0-9]?\\.[0-9](\\.[0-9]{1,2})?$")
 internal val HOMEPAGE = Regex("^https?://[A-Za-z0-9.-]+(:[0-9]{1,5})?(/[^\\s\"<>]*)?$")
 internal val YOUTUBE_ID = Regex("^[A-Za-z0-9_-]{11}$")
 
@@ -286,6 +288,7 @@ private class Validator(private val root: Path) {
             episodeIds.filter { it !in placedSomewhere }.sorted().forEach {
                 fail("episode $it: not in any ordering (every episode needs a place in at least one)")
             }
+            editions(s.editions, s.orderings)
         }
 
         /** Checks an ordering, and returns the episodes it places. */
@@ -377,7 +380,52 @@ private class Validator(private val root: Path) {
             externalIds("external_ids", Kind.MOVIE, m.externalIds)
             credits("credits", m.credits, onEpisode = false)
             provenance("", Movie.serializer(), m, m.sources, m.provenance)
+            editions(m.editions, null)
         }
+
+        /** Editions; [orderings] is the series' (null for a movie, whose editions name none). */
+        private fun editions(editions: Map<String, Edition>, orderings: Map<String, Ordering>?) {
+            editions.forEach { (key, e) ->
+                val at = "editions.$key"
+                if (!ORDERING_KEY.matches(key) || key.length > 40) fail("$at: keys are lower case words joined by hyphens, like us-bluray or uk-4k-extended")
+                e.country?.let { country("$at: country", it) }
+                val allowed = when (e.format) {
+                    DiscFormat.BLURAY, DiscFormat.BLURAY_3D, DiscFormat.UHD_BLURAY -> setOf("A", "B", "C")
+                    DiscFormat.DVD -> (1..8).mapTo(hashSetOf()) { "$it" }
+                    DiscFormat.HD_DVD -> emptySet()
+                }
+                e.regions.forEach { r ->
+                    when {
+                        r == "free" -> if (e.regions.size > 1) fail("$at: regions: free stands alone")
+                        r !in allowed -> fail("$at: regions: $r isn't a ${fmt(e.format)} region (${(allowed.sorted() + "free").joinToString()})")
+                    }
+                }
+                duplicates("$at: regions", e.regions)
+                e.released?.let { partialDate("$at: released", it) }
+                e.resolution?.let { r ->
+                    val ok = when (e.format) {
+                        DiscFormat.UHD_BLURAY -> r == Resolution.P2160
+                        DiscFormat.BLURAY, DiscFormat.BLURAY_3D, DiscFormat.HD_DVD -> r.lines in 480..1080
+                        DiscFormat.DVD -> r.lines <= 576
+                    }
+                    if (!ok) fail("$at: resolution: a ${fmt(e.format)} can't hold ${Resolution.serializer().descriptor.getElementName(r.ordinal)}")
+                }
+                if (e.hdr.isNotEmpty() && e.format != DiscFormat.UHD_BLURAY) fail("$at: hdr: only Ultra HD Blu-rays carry HDR")
+                duplicates("$at: hdr", e.hdr.map { it.name })
+                e.audio?.channels?.let { if (!CHANNELS.matches(it)) fail("$at: audio: channels: not a layout like 2.0, 5.1 or 7.1.4") }
+                e.discs?.let { if (it !in 1..MAX_DISCS) fail("$at: discs: $it discs?") }
+                localized("$at: cut_name", e.cutName)
+                localized("$at: cut_description", e.cutDescription)
+                if (e.cutDescription.isNotEmpty() && e.cutName.isEmpty()) fail("$at: cut_description needs a cut_name")
+                when {
+                    e.ordering == null -> Unit
+                    orderings == null -> fail("$at: ordering: only series editions follow an ordering")
+                    e.ordering !in orderings -> fail("$at: ordering: this series has no ordering ${e.ordering}")
+                }
+            }
+        }
+
+        private fun fmt(f: DiscFormat) = DiscFormat.serializer().descriptor.getElementName(f.ordinal)
 
         fun person(p: Person) {
             localized("name", p.name, required = true)
