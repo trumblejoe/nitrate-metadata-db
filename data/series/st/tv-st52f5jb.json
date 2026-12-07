@@ -68,6 +68,7 @@
     "vi": "Ms. Marvel (tạm dịch tiếng Việt: Quý cô Marvel) là bộ phim truyền hình ngắn tập Mỹ do Bisha K. Ali tạo ra cho dịch vụ phát trực tuyến Disney+, dựa trên nhân vật Marvel Comics Kamala Khan / Ms. Marvel. Đây dự định là loạt phim truyền hình thứ bảy trong Vũ trụ Điện ảnh Marvel (MCU) do Marvel Studios sản xuất, chia sẻ tính liên tục với các phim của loạt phim này. Ali đóng vai trò là biên kịch chính cùng với Adil El Arbi và Bilall Fallah lãnh đạo nhóm chỉ đạo.",
     "zh": "《惊奇少女》（英語：Ms. Marvel，香港译《Ms. Marvel》）是一部美國劇情超級英雄類型的網路影集，改編自漫威漫畫的角色「驚奇少女」卡瑪拉·克汗。影集是漫威影業開發製作的漫威電影宇宙的第7部電視劇作品，與漫威電影宇宙系列電影處於同一架空世界和共同世界，於線上串流媒體平台Disney+首播。碧莎·K·阿里主創並擔當首席編劇。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2022-06-08",
   "last_aired": "2022-07-13",
@@ -77,11 +78,15 @@
   "networks": [
     "Disney+"
   ],
+  "studios": [
+    "Marvel Studios"
+  ],
   "genres": [
     "action",
     "adventure",
     "comedy"
   ],
+  "homepage": "https://www.marvel.com/tv-shows/ms-marvel/1",
   "external_ids": {
     "imdb": "tt10857164",
     "tmdb": "92782",
@@ -690,7 +695,7 @@
     {
       "source": "wikidata",
       "id": "Q84712813",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -849,6 +854,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -936,6 +944,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1009,6 +1020,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

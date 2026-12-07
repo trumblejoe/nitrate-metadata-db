@@ -76,6 +76,7 @@
     "vi": "Trái tim ngừng nhịp (tiếng Anh: Heartstopper) là một series phim truyền hình trực tuyến tuổi teen thuộc thể loại hài kịch lãng mạn, tuổi mới lớn của Vương quốc Anh trên Netflix, được chuyển thể từ bộ truyện tranh trực tuyến và tiểu thuyết đồ họa cùng tên của Alice Oseman. Phim được biên kịch bởi chính Alice Oseman và xoay quanh Charlie Spring (Joe Locke), một cậu học sinh đồng tính đem lòng yêu người anh cùng lớp mà cậu ngồi cạnh, Nick Nelson (Kit Connor). Series cũng khám phá cuộc sống của Tao (William Gao), Elle (Yasmin Finney), Tara (Corinna Brown) và Darcy (Kizzy Edgell).",
     "zh": "《戀愛修課》（英語：Heartstopper）是一部Netflix英國青少年浪漫喜劇影集，改編自艾莉絲·歐斯曼的同名網路漫畫和圖畫小說。由艾莉絲·歐斯曼編劇，在2022年4月22日於Netflix上播放。故事主要敘說同性戀高一生查理·史普林（由和喬·洛克飾演）愛上了新班級中坐在他旁邊的橄欖球校隊隊員尼克·尼爾森（基特·康納飾）的經過，也探索周遭好友阿陶（高鑫飾）、艾兒（雅斯敏·芬尼飾）、塔拉（柯琳娜·布朗飾）、達西（基茲·埃格爾飾）的生活。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2022-04-22",
   "last_aired": "2026-07-17",
@@ -84,6 +85,9 @@
   ],
   "networks": [
     "Netflix"
+  ],
+  "studios": [
+    "See-Saw Films"
   ],
   "genres": [
     "comedy",
@@ -880,12 +884,50 @@
           "source": "wikipedia:en"
         }
       }
+    },
+    {
+      "id": "ep-46ht71en",
+      "title": {
+        "en": "Heartstopper Forever"
+      },
+      "overview": {
+        "en": "Partially adapted from Heartstopper volume 6 and Oseman's novella Nick and Charlie."
+      },
+      "aired": "2026-07-17",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Heartstopper episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-46ht71en"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -925,14 +967,19 @@
             "ep-szpxd3f2"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-46ht71en": {
+          "airs_after_season": 3
+        }
+      }
     }
   },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q106623586",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -957,12 +1004,12 @@
     {
       "source": "wikipedia:en",
       "id": "Heartstopper (TV series)",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
       "id": "List of Heartstopper episodes",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -1186,6 +1233,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1268,6 +1318,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

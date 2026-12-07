@@ -151,6 +151,7 @@
     "vi": "Mahō Shōjo Madoka ☆ Magica (魔法少女まどか☆マギカ, Mahō Shōjo Madoka ☆ Magica Ma pháp thiếu nữ Madoka Magica) (viết tắt là Madoka Magica) là loạt anime truyền hình năm 2011 do Magica Quartet sáng tạo và Shaft vẽ hoạt hình. Bộ phim kể về 1 nhóm nữ sinh trung học với nhân vật trung tâm là Kaname Madoka, họ đã lập khế ước với sinh vật kỳ lạ Kyubey để trở thành ma pháp thiếu nữ (mahō shōjo) nhằm đạt được ước nguyện của mình, đổi lại họ phải chiến đấu chống lại những ma nữ (majo) đang đe đọa thành phố. Sau khi trải qua nhiều trận chiến với ma nữ, họ dần hiểu được rằng công việc mình đang làm đầy thống khổ và chông gai đến chừng nào.",
     "zh": "《魔法少女小圓》（日語：魔法少女まどか☆マギカ；拉丁語：Puella Magi Madoka Magica）是由日本動畫公司SHAFT製作、新房昭之執導、2011年1月開始播放的原創電視動畫，全12話。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2011-01-07",
   "last_aired": "2011-04-22",
@@ -160,6 +161,9 @@
   "networks": [
     "TBS Television"
   ],
+  "studios": [
+    "Shaft"
+  ],
   "genres": [
     "anime",
     "drama",
@@ -167,6 +171,7 @@
     "travel",
     "mystery"
   ],
+  "homepage": "https://www.madoka-magica.com/tv/",
   "external_ids": {
     "anidb": "8069",
     "imdb": "tt1773185",
@@ -193,7 +198,7 @@
     {
       "source": "wikidata",
       "id": "Q53353",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -345,6 +350,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -424,6 +432,9 @@
       "source": "wikipedia:zh"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -511,6 +522,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

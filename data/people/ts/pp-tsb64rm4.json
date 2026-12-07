@@ -23,10 +23,25 @@
     "sv": "Sebastian Croft",
     "zh": "賽巴斯汀·克羅夫特"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Bash Croft"
+    },
+    {
+      "lang": "en",
+      "name": "Sebastian Theodore Kemble Croft"
+    },
+    {
+      "lang": "zh",
+      "name": "塞巴斯蒂安·克羅夫特"
+    }
+  ],
+  "gender": "male",
   "birth_date": "2001-12-16",
   "birth_place": "Oxford",
   "biography": {
-    "en": "Sebastian Theodore Kemble \"Bash\" Croft (born 16 December 2001) is an English actor and musician. He began his career as a child actor on stage before making his television debut as Young Ned Stark in Game of Thrones (2016). He earned a BAFTA Children's Award nomination for his role in Horrible Histories: The Movie – Rotten Romans (2019). He has since starred in the Netflix series Heartstopper (2022–2024) and took part in the second series of The Celebrity Traitors, which he won alongside Romesh Ranganathan."
+    "en": "Sebastian Theodore Kemble \"Bash\" Croft (born 16 December 2001) is an English actor and musician. He began his career as a child actor on stage before making his television debut as Young Ned Stark in Game of Thrones (2016). He earned a BAFTA Children's Award nomination for his role in Horrible Histories: The Movie – Rotten Romans (2019). He has since starred in the Netflix series Heartstopper (2022–2024) and took part in the second series of The Celebrity Traitors."
   },
   "external_ids": {
     "imdb": "nm7509185",
@@ -37,12 +52,12 @@
     {
       "source": "wikidata",
       "id": "Q24004789",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
       "id": "Sebastian Croft",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -62,6 +77,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -125,6 +143,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

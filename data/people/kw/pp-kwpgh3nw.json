@@ -7,6 +7,17 @@
     "nl": "Jenny Walser",
     "uk": "Дженні Волсер"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jennifer Walser"
+    },
+    {
+      "lang": "en",
+      "name": "Jennifer Catherine Walser"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1995-05-01",
   "birth_place": "Westminster",
   "biography": {
@@ -21,7 +32,7 @@
     {
       "source": "wikidata",
       "id": "Q106917279",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -48,6 +59,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -61,6 +75,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

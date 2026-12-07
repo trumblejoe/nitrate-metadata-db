@@ -11,6 +11,21 @@
     "zh": "塞尔达尔·德尼兹",
     "zh-Hant": "些達·戴尼茲"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Sam Deniz"
+    },
+    {
+      "lang": "en",
+      "name": "Johnny Gilletti"
+    },
+    {
+      "lang": "ar",
+      "name": "سيردار دينيز"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1969-02-06",
   "birth_place": "Ankara",
   "external_ids": {
@@ -22,7 +37,7 @@
     {
       "source": "wikidata",
       "id": "Q50573912",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -39,6 +54,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -66,6 +84,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

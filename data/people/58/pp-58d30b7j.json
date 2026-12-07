@@ -10,6 +10,13 @@
     "zh": "卡姆鲁斯·约翰逊",
     "zh-Hant": "卡姆魯斯·強森"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "CamRus"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1994-12-22",
   "birth_place": "Kingsland",
   "biography": {
@@ -24,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q78026564",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -51,6 +58,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -73,6 +83,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

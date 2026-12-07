@@ -27,6 +27,29 @@
     "zh-Hans": "安妮·弗莱彻",
     "zh-Hant": "安妮·弗萊徹"
   },
+  "other_names": [
+    {
+      "lang": "pt",
+      "name": "Anne Marie Fletcher"
+    },
+    {
+      "lang": "sv",
+      "name": "Fletcher"
+    },
+    {
+      "lang": "cs",
+      "name": "Anne 'Mama' Fletcher"
+    },
+    {
+      "lang": "ru",
+      "name": "Флетчер, Энн"
+    },
+    {
+      "lang": "ko",
+      "name": "앤 플레쳐"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1966-05-01",
   "birth_place": "Detroit",
   "biography": {
@@ -41,7 +64,7 @@
     {
       "source": "wikidata",
       "id": "Q242557",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -66,6 +89,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -141,6 +167,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

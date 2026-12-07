@@ -75,6 +75,7 @@
     "uk": "«Антураж» (англ. Entourage) — американський телесеріал компанії HBO, створений Дагом Елліном, який оповідає про сходження молодої зірки кіно — Вінсента Чейза. У серіалі розповідається, як головний герой і його друзі дитинства з району Квінз міста Нью-Йорк направляються на недружню землю Голлівуду. Даг Еллін, Марк Волберг і Стівен Левінсон працювали в проєкті виконавчими продюсерами, побудувавши сюжет на вільному викладі життєвого досвіду Волберга як кінозірки.",
     "zh": "《我家也有大明星》（英語：Entourage，發行商過去也曾用過《大明星小跟班》的片名翻譯）是一齣由HBO頻道自製的美國喜劇類電視影集。第一季於2004年7月18日首播，2011年9月11日正式完結，全劇共8季96集。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2004-07-18",
   "last_aired": "2011-09-11",
@@ -89,6 +90,7 @@
     "drama"
   ],
   "runtime_minutes": 28,
+  "homepage": "http://www.hbo.com/entourage/",
   "external_ids": {
     "imdb": "tt0387199",
     "tmdb": "1940",
@@ -6008,12 +6010,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-k5eyk0rg",
+      "title": {
+        "en": "Entourage"
+      },
+      "overview": {
+        "en": "Continuing where the series left off, Vincent Chase, who separated from his wife after nine days of marriage, wants to do something new in his career. He decides he will only accept his next project if he can also direct."
+      },
+      "aired": "2015-06-03",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Entourage episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-k5eyk0rg"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -6150,14 +6190,19 @@
             "ep-sedxg786"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-k5eyk0rg": {
+          "airs_after_season": 8
+        }
+      }
     }
   },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q253205",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -6177,7 +6222,12 @@
     {
       "source": "wikipedia:en",
       "id": "Entourage (American TV series)",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Entourage episodes",
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -6301,6 +6351,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -6308,7 +6361,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -6461,6 +6514,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

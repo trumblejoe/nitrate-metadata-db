@@ -14,6 +14,13 @@
     "ru": "Майкл С. Бланделл",
     "sv": "Michael C. Blundell"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Michael Blundell"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0089885",
     "tmdb": "1110075",
@@ -23,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q91911582",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -34,6 +41,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -70,6 +80,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

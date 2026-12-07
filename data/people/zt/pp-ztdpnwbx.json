@@ -21,6 +21,17 @@
     "uk": "Гаррієт Кейнс",
     "zh": "哈里特·凯恩斯"
   },
+  "other_names": [
+    {
+      "lang": "uk",
+      "name": "Гарріет Кайнс"
+    },
+    {
+      "lang": "zh",
+      "name": "哈莉葉特·肯斯"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1993-09-17",
   "birth_place": "Nottingham",
   "biography": {
@@ -35,7 +46,7 @@
     {
       "source": "wikidata",
       "id": "Q18588198",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -60,6 +71,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -117,6 +131,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

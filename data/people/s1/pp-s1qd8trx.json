@@ -23,6 +23,13 @@
     "zh": "詹姆斯·帕特里克·斯托特罗",
     "zh-Hant": "詹姆斯·派屈克·史多特勞斯"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "James Stoteraux"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm1008217",
     "tmdb": "1214625",
@@ -32,7 +39,7 @@
     {
       "source": "wikidata",
       "id": "Q91914493",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -43,6 +50,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -106,6 +116,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
