@@ -156,6 +156,7 @@
     "uk": "Життя Робота Підлітка, або Робот підліток (скорочено MLAATR) англ. My Life as a Teenage Robot — американський анімаційний науково-фантастичний телевізійний серіал про супергероїв, створений Робом Рензетті для каналу Nickelodeon. Вироблений анімаційною студією Frederator Studios спільно з Nickelodeon Animation Studio і випущений Paramount Television у Сполучених Штатах та Nelvana в Канаді разом із студією Rough Draft Studios, що надавала послуги анімації. Серіал демонструє пригоди дівчинки-робота на ім'я XJ-9, або Дженні, як вона бажає, щоб її називали, яка намагається відкинути свої обов'язки захисту Землі, намагаючись жити нормальним людським життям, як звичайний підліток.",
     "zh": "《我的青少年机器人时代》，或《青少年机器人》（英語：My Life as a Teenage Robot，缩写为Teenage Robot）， 是由罗布·伦泽蒂为尼克儿童频道创作的美国超级英雄科学幻想电视动画片，它是由弗雷德瑞特工作室与尼克动画工作室联合制作的 该系列以一个虚构的小镇穿莫顿为背景，讲述了一个名叫XJ.9的半机器人可動人偶女孩的冒险故事，但她更喜欢被叫作珍妮。她在青少年时期尝试过着正常的青少年生活，同时也兼顾保护地球的职责。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2003-08-01",
   "last_aired": "2007-03-30",
@@ -165,12 +166,16 @@
   "networks": [
     "Nickelodeon"
   ],
+  "studios": [
+    "Frederator Studios"
+  ],
   "genres": [
     "science_fiction",
     "fantasy",
     "comedy"
   ],
   "runtime_minutes": 23,
+  "homepage": "http://frederator.com/series/my-life-as-a-teenage-robot/",
   "external_ids": {
     "imdb": "tt0318233",
     "tmdb": "178",
@@ -1540,6 +1545,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1621,6 +1629,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1691,6 +1702,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

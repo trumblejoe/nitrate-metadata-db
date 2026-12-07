@@ -19,6 +19,13 @@
     "ru": "Леонард Фриман",
     "sv": "Leonard Freeman"
   },
+  "other_names": [
+    {
+      "lang": "es",
+      "name": "Leonard B. Freeman"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1920-10-31",
   "death_date": "1974-01-20",
   "birth_place": "Sonoma",
@@ -34,7 +41,7 @@
     {
       "source": "wikidata",
       "id": "Q2885608",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -62,6 +69,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -113,6 +123,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

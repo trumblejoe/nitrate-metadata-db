@@ -11,6 +11,13 @@
     "ru": "Артуро дель Пуэрто",
     "zh": "亞圖羅·德·波多"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "阿圖羅·德爾·普埃爾托"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1976-10-24",
   "birth_place": "Río Piedras",
   "biography": {
@@ -52,6 +59,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -77,6 +87,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

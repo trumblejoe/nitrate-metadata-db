@@ -105,6 +105,7 @@
     "sv": "Hercules (engelska: Hercules: The Legendary Journeys) är amerikansk äventyrsserie inspelad mellan 1995 och 1999 med Kevin Sorbo i titelrollen som Herkules.",
     "uk": "«Геркулес: Легендарні подорожі» (англ. Hercules: The Legendary Journeys) — це відомий телесеріал в стилі фентезі американсько-новозеландського виробництва. Ґрунтується на античних легендах про Геркулеса. Впродовж шести сезонів серіал мав найбільші рейтинги за всю телевізійну історію."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1995-01-16",
   "last_aired": "1999-11-22",
@@ -6317,12 +6318,182 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-1v64g6h8",
+      "title": {
+        "en": "Hercules and the Amazon Women"
+      },
+      "overview": {
+        "en": "On the even of Iolaus's marriage, a village of men seeks Hercules's aid to defeat a band of mysterious creatures. Hercules discovers that these \"creatures\" are the women of the village, who have left their chauvinistic men and aligned themselves with Hera."
+      },
+      "aired": "1994-04-25",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hercules: The Legendary Journeys episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-ew1n0jrr",
+      "title": {
+        "en": "Hercules and the Lost Kingdom"
+      },
+      "overview": {
+        "en": "Hercules comes to the aid of a young woman who is seeking the lost city of Troy. Eventually, he leads her to a camp of refugees from a city taken over by Hera's Blue Priests. Hercules helps the refugees take back the city."
+      },
+      "aired": "1994-05-02",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hercules: The Legendary Journeys episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-04bmcwhw",
+      "title": {
+        "en": "Hercules and the Circle of Fire"
+      },
+      "overview": {
+        "en": "When all the Earth's fire begins to go out, Hercules and Deianeira seek to stop the world from freezing."
+      },
+      "aired": "1994-10-31",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hercules: The Legendary Journeys episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-ts96cd7y",
+      "title": {
+        "en": "Hercules in the Underworld"
+      },
+      "overview": {
+        "en": "As villagers begin disappearing, it is discovered that they had fallen through a crack in the Earth and plunged straight into Hades. Coming to the rescue, Hercules faces one of his most difficult challenges and must prove himself as a man as well as a god."
+      },
+      "aired": "1994-11-07",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hercules: The Legendary Journeys episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-m7ne6ww0",
+      "title": {
+        "en": "Hercules in the Maze of the Minotaur"
+      },
+      "overview": {
+        "en": "Hercules has settled down to spend time with his family, but, when a distant village is threatened by an unseen monster, he is called upon to help save the village."
+      },
+      "aired": "1994-11-14",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Hercules: The Legendary Journeys episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-1v64g6h8",
+            "ep-ew1n0jrr",
+            "ep-04bmcwhw",
+            "ep-ts96cd7y",
+            "ep-m7ne6ww0"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -6464,7 +6635,29 @@
             "ep-91rs247x"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-04bmcwhw": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        },
+        "ep-1v64g6h8": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        },
+        "ep-ew1n0jrr": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        },
+        "ep-m7ne6ww0": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        },
+        "ep-ts96cd7y": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        }
+      }
     }
   },
   "sources": [
@@ -6496,6 +6689,11 @@
     {
       "source": "wikipedia:en",
       "id": "Hercules: The Legendary Journeys",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Hercules: The Legendary Journeys episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -6607,7 +6805,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -6742,6 +6940,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

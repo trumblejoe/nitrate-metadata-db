@@ -14,6 +14,13 @@
     "pt-BR": "Harry Endo",
     "sv": "Harry Endo"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Ichito Endo"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1922-07-20",
   "death_date": "2009-01-09",
   "birth_place": "Denver",
@@ -55,6 +62,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -89,6 +99,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
