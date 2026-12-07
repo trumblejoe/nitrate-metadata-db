@@ -6,6 +6,13 @@
     "es": "Stephen P. Neary",
     "nl": "Stephen P. Neary"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Stephen Neary"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1985-08-02",
   "external_ids": {
     "imdb": "nm2921996",
@@ -32,6 +39,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -42,6 +52,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

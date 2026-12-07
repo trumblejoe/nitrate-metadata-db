@@ -5,6 +5,13 @@
     "nl": "Bill Steinkellner",
     "sv": "Bill Steinkellner"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "William Edward Steinkellner"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1949-02-05",
   "external_ids": {
     "imdb": "nm0826137",
@@ -31,6 +38,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -38,6 +48,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

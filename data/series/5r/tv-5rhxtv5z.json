@@ -134,6 +134,7 @@
     "vi": "Star Wars: The Clone Wars (Chiến tranh giữa các vì sao: Chiến tranh vô tính) là một chương trình hoạt họa 3D kĩ xảo CGI của Hoa Kỳ thành lập bởi George Lucas và được sản xuất bởi Lucasfilm và CGCG Inc. Sê-ri bắt đầu với một bộ phim lẻ được phát hành vào ngày 15 tháng 8 năm 2008, và ra mắt trên trên Cartoon Network vào ngày 3 tháng 10, 2008. Các sự kiện trong phim xảy ra trong thiên hà giả tưởng Star Wars trong 3 năm giữa 2 phần phim Attack of the clones và Revenge of the Sith. Bộ phim bắt đầu George Lucas đã nói rằng sẽ chắc chắn có hơn 100 tập phim được sản xuất. Dave Filoni là đạo diễn của loạt phim, mỗi tập dài trung bình khoảng 22 phút, trong khung thời gian chiếu là nửa giờ.Trailer đầu tiên của loạt phim được giới thiệu trên trang web Star Wars vào tháng 5, 2007.",
     "zh": "《星際大戰：複製人之戰》（英語：Star Wars: The Clone Wars）是星際大戰系列描寫複製人之戰的影視作品之一，接續2008年電影《星際大戰：複製人之戰》敘述後半的戰役。美國電影公司盧卡斯影業於2008年推出第一季，於2014年推出最終季第六季，但還未播完盧卡斯影業就被迪士尼收購。收購後迪士尼迅速取消相關播出及製作事業，轉而製作《星際大戰：反抗軍起義》（Star Wars Rebels），2018年7月，盧卡斯影業在聖地牙哥國際漫畫展宣布將會推出系列第七季，將未完結的故事補完，共有12集的第七季也是最後一季於2020年2月21日起在Disney+播出。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2008-10-03",
   "last_aired": "2020-05-04",
@@ -145,6 +146,9 @@
     "Netflix",
     "Disney+"
   ],
+  "studios": [
+    "Lucasfilm"
+  ],
   "genres": [
     "children",
     "science_fiction",
@@ -154,6 +158,7 @@
     "drama"
   ],
   "runtime_minutes": 21,
+  "homepage": "https://www.starwars.com/series/star-wars-the-clone-wars",
   "external_ids": {
     "imdb": "tt0458290",
     "tmdb": "4194",
@@ -7056,12 +7061,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-e7xrvcm5",
+      "title": {
+        "en": "Star Wars: The Clone Wars"
+      },
+      "overview": {
+        "en": "As more star systems get swept into the Clone Wars, the valiant Jedi Knights struggle to maintain order. Anakin Skywalker and his Padawan learner Ahsoka Tano embark on a mission that brings them face-to-face with Jabba the Hutt. Plotting against them is Sith Master Count Dooku and his agent, Asajj Ventress - who would ensure that the Jedi fail. Meanwhile, Yoda and Obi-Wan Kenobi lead the clone army against the forces of the dark side."
+      },
+      "aired": "2008-08-15",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Star Wars: The Clone Wars episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-e7xrvcm5"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -7230,7 +7273,13 @@
             "ep-zg3ccrec"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-e7xrvcm5": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        }
+      }
     }
   },
   "sources": [
@@ -7262,6 +7311,11 @@
     {
       "source": "wikipedia:el",
       "id": "Star Wars: Ο Πόλεμος των Κλώνων (τηλεοπτική σειρά, 2008)",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Star Wars: The Clone Wars episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -7396,6 +7450,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -7403,7 +7460,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -7489,6 +7546,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -7565,6 +7625,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

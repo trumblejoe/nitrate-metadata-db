@@ -25,6 +25,17 @@
     "vi": "William Smithers",
     "zh": "威廉·史密瑟斯"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Marion Smithers"
+    },
+    {
+      "lang": "ja",
+      "name": "ウィリアム・スミサーズ"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1927-07-10",
   "death_date": "2026-05-26",
   "birth_place": "Richmond",
@@ -68,6 +79,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -137,6 +151,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

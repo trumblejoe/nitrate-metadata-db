@@ -99,6 +99,7 @@
     "vi": "Teen Titans Go! (tựa đề tiếng Việt: Biệt đội Thiếu niên Titan xuất kích!), viết tắt là TTG, là loạt phim hoạt hình Mỹ được phát triển bởi Aaron Horvath và Michael Jelenic và công chiếu trên kênh Cartoon Network vào ngày 23 tháng 4 năm 2013, dựa trên nhóm siêu anh hùng giả tưởng của DC Comics. Loạt phim được công bố sau sự phổ biến của các phim ngắn về New Teen Titans của DC Nation. Các công ty sản xuất bao gồm DC Entertainment và Warner Bros. Animation, với việc tạo hoạt hình được gia công cho Copernicus Studios và Bardel Entertainment tại Canada.",
     "zh": "《少年悍將GO！》（英語：Teen Titans Go!）是2013年由美國卡通頻道和華納（Warner Bros.）共同製作的卡通電視節目。也是DC系列《少年悍將》漫畫的改編卡通，跟前作不同點在於，本作畫法以萌系畫風呈現，更大的特點是它著重在喜劇效果上，沒有前作的黑暗、嚴肅氣氛，劇中多圍繞在少年悍將們沒有大人陪同、拯救世界之閒暇之餘的平時生活。本作最大的看點是製作組將許多DC漫畫的人物做為背景角色呈現。本作含有許多諷刺現實之內容。"
   },
+  "type": "scripted",
   "first_aired": "2013-04-23",
   "countries": [
     "US"
@@ -106,12 +107,16 @@
   "networks": [
     "Cartoon Network"
   ],
+  "studios": [
+    "Warner Bros. Animation"
+  ],
   "genres": [
     "action",
     "children",
     "comedy"
   ],
   "runtime_minutes": 11,
+  "homepage": "https://www.cartoonnetwork.co.uk/show/teen-titans-go",
   "external_ids": {
     "imdb": "tt2771780",
     "tmdb": "45140",
@@ -11913,6 +11918,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -11997,6 +12005,9 @@
     "runtime_minutes": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -12079,6 +12090,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

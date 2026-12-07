@@ -16,6 +16,13 @@
     "sv": "Leonard Katzman",
     "tr": "Leonard Katzman"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Кацман, Леонард"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1927-09-02",
   "death_date": "1996-09-05",
   "birth_place": "New York City",
@@ -61,6 +68,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -101,6 +111,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

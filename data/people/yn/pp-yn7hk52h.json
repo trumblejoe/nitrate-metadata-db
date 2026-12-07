@@ -15,6 +15,13 @@
     "ru": "Ирвинг Мур",
     "sv": "Irving J. Moore"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Irving Joseph Moore"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1919-04-07",
   "death_date": "1993-07-02",
   "birth_place": "Chicago",
@@ -60,6 +67,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -97,6 +107,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

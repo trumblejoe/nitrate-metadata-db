@@ -63,6 +63,7 @@
     "vi": "The Office là một loạt phim truyền hình hài kịch tình huống theo dạng phim tài liệu châm biến của Anh lần đầu phát sóng trên BBC Two vào ngày 9 tháng 7 năm 2001. Do Ricky Gervais và Stephen Merchant sáng lập, viết kịch bản và đạo diễn, loạt phim mô tả cuộc sống hàng ngày của các nhân viên văn phòng tại chi nhánh Slough của công ty giấy Wernham Hogg. Gervais cũng đã đóng vai nhân vật chính David Brent.",
     "zh": "《办公室风云》（英語：The Office）是一部英国喜剧電視剧集，2001年7月在BBC2台首播，编剧和导演为瑞吉·葛文及史蒂芬·默錢特。故事發生在一間位於斯勞市的虚构紙張公司Wernham Hogg Paper Company裡，劇情描述公司职员的日常生活。该剧內容虽然是虚构，拍攝手法卻采用了纪录片的形式。"
   },
+  "type": "documentary",
   "status": "ended",
   "first_aired": "2001-07-09",
   "last_aired": "2003-12-27",
@@ -78,6 +79,7 @@
     "documentary"
   ],
   "runtime_minutes": 30,
+  "homepage": "https://www.bbc.co.uk/comedy/theoffice/",
   "external_ids": {
     "imdb": "tt0290978",
     "tmdb": "2996",
@@ -826,12 +828,116 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-kev0t74c",
+      "title": {
+        "en": "Christmas Special: Part 1"
+      },
+      "overview": {
+        "en": "Sometime after the previous series, the BBC returns to several individuals who were made famous by the documentary. David is revealed to have squandered his generous redundancy package on a music career. During a disastrous appearance at a Blind Date-style event, where he dresses in a tacky Austin Powers outfit, he finds that other personalities like Howard Brown prove to be more popular and liked than him. At Wernham Hogg, Gareth is made General Manager and has also introduced sweeping changes that finally replace David's methods, which Gareth admits were unprofessional. Tim still works there but has an annoying pregnant desk mate as his only company. David constantly visits the office uninvited in what he believes is a \"morale boost\" for his former staff. Neil eventually bans David from returning during work hours. In Florida, Dawn and Lee are shown to have settled down, but Lee continues to show no respect for her ambitions or happiness. With the annual Christmas party coming soon, the camera crew offers to fly them back to attend."
+      },
+      "aired": "2003-12-26",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (British TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-gcs7db9v",
+      "title": {
+        "en": "Christmas Special: Part 2"
+      },
+      "overview": {
+        "en": "In an effort to look good in front of Neil and his peers who have since abandoned him, David looks for a woman to take to the party. Three attempts fail miserably, but his fourth date expresses a genuine interest in David and joins him. During the party, David finally stands up to Chris Finch's behaviour towards him and humbles Neil with his attractive date. Dawn leaves early with Lee, as their plane back to America is due to leave soon. As part of the Secret Santa, Tim gifts Dawn an oil painting set accompanied with a card in which he writes \"Never give up!\" Touched by Tim's sensitivity, Dawn finally leaves Lee and returns to the party and kisses Tim. In gathering for a group photo, David finally makes everyone genuinely laugh with a Frank Spencer impression."
+      },
+      "aired": "2003-12-27",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (British TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-pn1wtsfa",
+      "title": {
+        "en": "The Return of Brent"
+      },
+      "overview": {
+        "en": "David starts a new career as a talent manager in the music industry, trying to help rapper Dom Johnson (Doc Brown) secure his big break. [Note: Brent was the only returning character from The Office.]"
+      },
+      "aired": "2013-03-15",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Office (British TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-kev0t74c",
+            "ep-gcs7db9v",
+            "ep-pn1wtsfa"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -861,7 +967,19 @@
             "ep-f0j6qmp6"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-gcs7db9v": {
+          "airs_after_season": 3
+        },
+        "ep-kev0t74c": {
+          "airs_before_season": 3,
+          "airs_before_episode": 2
+        },
+        "ep-pn1wtsfa": {
+          "airs_after_season": 3
+        }
+      }
     }
   },
   "sources": [
@@ -888,6 +1006,11 @@
     {
       "source": "wikipedia:de",
       "id": "The Office",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of The Office (British TV series) episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -1017,6 +1140,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1024,7 +1150,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -1177,6 +1303,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
