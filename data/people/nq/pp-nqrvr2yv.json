@@ -30,6 +30,29 @@
     "vi": "Mary Tyler Moore",
     "zh": "瑪麗·泰勒·摩爾"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "Moore, Mary Tyler"
+    },
+    {
+      "lang": "ru",
+      "name": "Мур, Мэри Тайлер"
+    },
+    {
+      "lang": "ko",
+      "name": "마리 타일러 무어"
+    },
+    {
+      "lang": "ko",
+      "name": "마리 테일러 무어"
+    },
+    {
+      "lang": "ko",
+      "name": "메리 테일러 무어"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1936-12-29",
   "death_date": "2017-01-25",
   "birth_place": "Brooklyn Heights",
@@ -73,6 +96,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -157,6 +183,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

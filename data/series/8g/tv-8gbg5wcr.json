@@ -230,6 +230,7 @@
     "uk": "«Шоу 70-х» (англ. That '70s Show) — американський телевізійний підлітковий ситком. Події серіалу розгортаються у другій половині 1970-х років у вигаданому містечку Пойнт Плейс, у штаті Вісконсин. Прем'єра відбулася на каналі Fox 23 серпня 1998 року, останній епізод вийшов 18 травня 2006 року.",
     "zh": "《70年代秀》（英語：That '70s Show）是美國的一部情景喜劇。于1998年8月23日開始在福克斯電視台播出。在播出了8季之後，于2006年5月18日播畢。敍述在1976年5月17日至1979年12月31日期間威斯康辛州一個虛擬小鎮的故事。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1998-08-23",
   "last_aired": "2006-05-18",
@@ -239,10 +240,15 @@
   "networks": [
     "Fox Broadcasting Company"
   ],
+  "studios": [
+    "20th Television",
+    "The Carsey-Werner Company"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 22,
+  "homepage": "https://www.carseywerner.com/show/that-70s-show/",
   "external_ids": {
     "imdb": "tt0165598",
     "tmdb": "52",
@@ -18256,12 +18262,149 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-bhvb6aa3",
+      "title": {
+        "en": "That '70s Special"
+      },
+      "overview": {
+        "en": "The cast and crew discuss the show and its run ahead of the series' 100th episode."
+      },
+      "aired": "2002-04-30",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of That '70s Show episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-421jqdcf",
+      "title": {
+        "en": "That '70s KISS Show"
+      },
+      "overview": {
+        "en": "The cast tries to sneak past security guards in order to get behind-the-scenes of a Kiss concert."
+      },
+      "aired": "2002-08-30",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of That '70s Show episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-7h39yy31",
+      "title": {
+        "en": "That '70s Bloopers"
+      },
+      "overview": {
+        "en": "A blooper reel from episodes of the show."
+      },
+      "aired": "2004-05-12",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of That '70s Show episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-xy123w8m",
+      "title": {
+        "en": "That '70s Show: The Final Goodbye"
+      },
+      "overview": {
+        "en": "The cast and crew showcase highlights from the show, as they prepare for the series finale."
+      },
+      "aired": "2006-05-11",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of That '70s Show episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-bhvb6aa3",
+            "ep-421jqdcf",
+            "ep-7h39yy31",
+            "ep-xy123w8m"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -18502,7 +18645,24 @@
             "ep-69pkpcze"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-421jqdcf": {
+          "airs_after_season": 4
+        },
+        "ep-7h39yy31": {
+          "airs_before_season": 6,
+          "airs_before_episode": 23
+        },
+        "ep-bhvb6aa3": {
+          "airs_before_season": 4,
+          "airs_before_episode": 25
+        },
+        "ep-xy123w8m": {
+          "airs_before_season": 8,
+          "airs_before_episode": 21
+        }
+      }
     }
   },
   "sources": [
@@ -18534,6 +18694,11 @@
     {
       "source": "wikipedia:el",
       "id": "That '70s Show",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of That '70s Show episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -18663,6 +18828,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -18670,7 +18838,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -18753,6 +18921,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -18832,6 +19003,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

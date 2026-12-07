@@ -123,6 +123,7 @@
     "vi": "Pokémon hay còn được biết với tên trong tiếng Nhật là Pocket Monsters (ポケットモンスター, Pocket Monsters) là một loạt phim hoạt hình được phát sóng trên truyền hình tại Nhật Bản từ ngày 1 tháng 4 năm 1997 trên TV Tokyo. Đây là một phần của nhượng quyền thương mại truyền thông thương hiệu Pokémon, dựa trên loạt trò chơi video Pokémon của The Pokémon Company. Ở Việt Nam, một số phần series đã được công chiếu.",
     "zh": "《寶可夢系列》（英文：Pokémon或Pocket Monsters）動畫，改編自遊戲寶可夢系列，由日本的東京電視台播放，1997年4月1日開播迄今，成為東京電視台最長壽節目。"
   },
+  "type": "scripted",
   "first_aired": "1997-04-01",
   "countries": [
     "JP"
@@ -130,6 +131,13 @@
   "networks": [
     "TV Tokyo",
     "TX Network"
+  ],
+  "studios": [
+    "OLM, Inc.",
+    "Shogakukan",
+    "Nintendo",
+    "Creatures",
+    "Game Freak"
   ],
   "genres": [
     "anime",
@@ -140,6 +148,7 @@
     "comedy",
     "drama"
   ],
+  "homepage": "https://www.pokemon.com/us/pokemon-episodes/",
   "external_ids": {
     "anidb": "230",
     "imdb": "tt0168366",
@@ -389,6 +398,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -475,6 +487,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "studios": {
+      "source": "wikidata"
     },
     "title.ar": {
       "source": "wikidata"
@@ -564,6 +579,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

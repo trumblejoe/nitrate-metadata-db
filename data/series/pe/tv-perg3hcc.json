@@ -166,6 +166,7 @@
     "vi": "The O.C. là một chương trình truyền hình Hoa Kỳ, được chiếu trên hệ thống truyền hình FOX từ ngày 5 tháng 8 năm 2003 đến 22 tháng 2, 2007. Chương trình được tạo ra bởi Josh Schwartz, và miêu tả đời sống của một nhóm vị thành niên hư cấu và gia đình họ tại Quận Cam, California, một nơi nổi tiếng là giàu có. Đến nay, chương trình đã được phát sóng trên hơn 50 quốc gia trên thế giới.",
     "zh": "《橘郡风云》（英語：The O.C.）是一套美國電視影集，經常被定位為肥皂劇類型。而此劇英文原名「The O.C.」代表加州的富裕县奥兰治县。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2003-08-05",
   "last_aired": "2007-02-22",
@@ -175,10 +176,14 @@
   "networks": [
     "Fox Broadcasting Company"
   ],
+  "studios": [
+    "Fake Empire Productions"
+  ],
   "genres": [
     "soap"
   ],
   "runtime_minutes": 41,
+  "homepage": "http://www.the-oc.com/",
   "external_ids": {
     "imdb": "tt0362359",
     "tmdb": "2673",
@@ -5105,12 +5110,71 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-zw3gkxj7",
+      "title": {
+        "en": "The O.C.: Obsess Completely"
+      },
+      "aired": "2004-09-16",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The O.C. episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-tp19km94",
+      "title": {
+        "en": "Welcome to The O.C.: A Day in the Life"
+      },
+      "aired": "2004-09-23",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The O.C. episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-zw3gkxj7",
+            "ep-tp19km94"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -5223,7 +5287,15 @@
             "ep-13nkv7p9"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-tp19km94": {
+          "airs_after_season": 1
+        },
+        "ep-zw3gkxj7": {
+          "airs_after_season": 1
+        }
+      }
     }
   },
   "sources": [
@@ -5255,6 +5327,11 @@
     {
       "source": "wikipedia:el",
       "id": "California Teens",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of The O.C. episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -5394,6 +5471,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -5401,7 +5481,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -5490,6 +5570,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -5575,6 +5658,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

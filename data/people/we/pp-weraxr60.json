@@ -7,6 +7,13 @@
     "nl": "Phil Rubenstein",
     "ru": "Фил Рубенстайн"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Philip Martin Rubenstein"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1940-08-03",
   "death_date": "1992-06-26",
   "birth_place": "The Bronx",
@@ -52,6 +59,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -65,6 +75,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

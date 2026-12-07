@@ -17,6 +17,13 @@
     "sv": "Sam Whipple",
     "uk": "Сем Віппл"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Sampson E. Whipple"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1960-09-25",
   "death_date": "2002-06-03",
   "birth_place": "Venice",
@@ -62,6 +69,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -105,6 +115,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

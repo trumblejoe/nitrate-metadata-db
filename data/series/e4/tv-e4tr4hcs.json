@@ -47,6 +47,7 @@
     "vi": "Papás por conveniencia là một bộ phim truyền hình dài tập của México do Rosy Ocampo sản xuất cho TelevisaUnivision. Phim có sự tham gia của José Ron và Ariadne Díaz.Phim được phát sóng trên Las Estrellas từ ngày 21 tháng 10 năm 2024 đến ngày 9 tháng 2 năm 2025. Vào tháng 2 năm 2025, một bộ phim truyền hình tiếp theo đã được xác nhận.",
     "zh": "《爸爸們為了方便》（西班牙語：Papás por conveniencia）是羅西·奧坎波為特莱维萨製作的墨西哥電視連續劇。 該片由何塞·羅恩和阿里亞德涅·迪亞斯主演。 該系列於2024年10月21日至2025年2月9日在明星频道上播出。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2024-10-21",
   "last_aired": "2025-02-09",
@@ -60,6 +61,7 @@
     "romance",
     "comedy"
   ],
+  "homepage": "https://www.lasestrellas.tv/telenovelas/papas-por-conveniencia",
   "external_ids": {
     "imdb": "tt32187140",
     "tmdb": "247885",
@@ -1840,6 +1842,9 @@
     },
     {
       "id": "ep-w0fh9qft",
+      "title": {
+        "en": "Estás en el infierno"
+      },
       "aired": "2026-02-01",
       "sources": [
         {
@@ -1851,11 +1856,17 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
         }
       }
     },
     {
       "id": "ep-tvt1dtjb",
+      "title": {
+        "en": "Mi compañero de vida"
+      },
       "aired": "2026-02-01",
       "sources": [
         {
@@ -1866,6 +1877,9 @@
       ],
       "provenance": {
         "aired": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
           "source": "wikipedia:en"
         }
       }
@@ -2120,6 +2134,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2259,6 +2276,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -7,6 +7,21 @@
     "nl": "Robert P. Lieb",
     "ru": "Роберт П. Либ"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Bob Lieb"
+    },
+    {
+      "lang": "en",
+      "name": "Robert Lieb"
+    },
+    {
+      "lang": "en",
+      "name": "Rob Lieb"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1914-09-15",
   "death_date": "2002-09-28",
   "birth_place": "Pelham",
@@ -41,6 +56,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -54,6 +72,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

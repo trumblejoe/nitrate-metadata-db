@@ -6,6 +6,13 @@
     "nl": "Dave Schiff",
     "ru": "Дэйв Шифф"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "David Schiff"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0771466",
     "tmdb": "1212424",
@@ -28,6 +35,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -38,6 +48,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

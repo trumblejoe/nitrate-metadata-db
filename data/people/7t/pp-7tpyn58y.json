@@ -23,6 +23,13 @@
     "tr": "John Ingle",
     "uk": "Джон Інґл"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John Houston Ingle"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1928-05-07",
   "death_date": "2012-09-16",
   "birth_place": "Tulsa",
@@ -66,6 +73,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +139,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

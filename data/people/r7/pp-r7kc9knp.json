@@ -8,6 +8,17 @@
     "nl": "Robert Alan Beuth",
     "ru": "Роберт Элан Бьют"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Bob Beuth"
+    },
+    {
+      "lang": "en",
+      "name": "Robert Beuth"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1957-11-30",
   "biography": {
     "en": "Robert Alan Beuth (born November 30, 1957) is an American actor, artist, and dramatist best known for portraying television character roles, with more than 50 to his name over a career now spanning four decades. He has worked prolifically in both comedy and drama, but is most notable for portraying the role of Mueller on two seasons of the syndicated talk-show spoof Night Stand with Dick Dietrick, in 1996 and 1997. Beuth also has an extensive repertoire in commercials, in feature films, and (in particular) on stage, where his work encompasses acting, playwriting, and – most renownedly – the design and sculpting of theatrical masks and puppets."
@@ -45,6 +56,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -61,6 +75,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

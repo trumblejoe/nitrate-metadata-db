@@ -20,6 +20,13 @@
     "sv": "Bruno Alexander",
     "vi": "Bruno Alexander"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Bruno Elbern"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1999-11-12",
   "birth_place": "Hamburg",
   "external_ids": {
@@ -48,6 +55,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -102,6 +112,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

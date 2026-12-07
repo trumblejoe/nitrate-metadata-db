@@ -15,6 +15,13 @@
     "ru": "Ширли Престиа",
     "sv": "Shirley Prestia"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Shirley Rose Prestia"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1947-08-18",
   "death_date": "2011-10-08",
   "birth_place": "New Orleans",
@@ -60,6 +67,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -97,6 +107,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

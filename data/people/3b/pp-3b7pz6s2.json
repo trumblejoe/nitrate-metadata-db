@@ -7,6 +7,13 @@
     "nl": "Richard V. Licata",
     "ru": "Ричард В. Ликата"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Richard Licata"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1948-11-23",
   "birth_place": "Brooklyn",
   "external_ids": {
@@ -37,6 +44,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -50,6 +60,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
