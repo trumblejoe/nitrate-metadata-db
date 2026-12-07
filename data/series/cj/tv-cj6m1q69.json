@@ -57,6 +57,7 @@
     "vi": "Heated Rivalry là một chương trình truyền hình nhiều tập lãng mạn thể thao của Canada do Jacob Tierney sáng tác, viết kịch bản, đạo diễn, được phát sóng trên Crave. Dựa trên bộ sách Game Changers của Rachel Reid, cốt truyện xoay quanh mối tình bí mật của Shane Hollander (Hudson Williams) và Ilya Rozanov (Connor Storrie), hai địch thủ khúc côn cầu trên băng.",
     "zh": "《烈愛對決》（英語：Heated Rivalry）是一部加拿大体育爱情电视剧，由雅各·提爾尼为加拿大Crave平台開創兼执导。領銜主演包括哈德森·威廉斯和康納·史托瑞。该剧改编自瑞秋·里德的《Game Changers》系列小说，故事讲述了两位职业冰球运动员——加拿大选手肖恩·霍兰德（Shane Hollander）和俄罗斯选手伊利亚·罗扎诺夫（Ilya Rozanov）在冰场上的敌对关系背后，隐藏着一段炽热的秘密恋情。"
   },
+  "type": "scripted",
   "first_aired": "2025-11-28",
   "countries": [
     "CA"
@@ -64,11 +65,16 @@
   "networks": [
     "Crave"
   ],
+  "studios": [
+    "Bell Media",
+    "Accent Aigu Entertainment"
+  ],
   "genres": [
     "drama",
     "sport",
     "romance"
   ],
+  "homepage": "https://www.crave.ca/en/series/heated-rivalry-59137",
   "external_ids": {
     "imdb": "tt35495073",
     "tmdb": "301507",
@@ -565,7 +571,7 @@
     {
       "source": "wikidata",
       "id": "Q136813219",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -729,6 +735,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -816,6 +825,9 @@
     "overview.zh": {
       "source": "wikipedia:zh"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -874,6 +886,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

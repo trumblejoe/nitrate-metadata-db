@@ -16,6 +16,21 @@
     "ru": "Боб Майнор",
     "sv": "Robert Lee Minor"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Bob Lee Minor"
+    },
+    {
+      "lang": "en",
+      "name": "Bob Minor"
+    },
+    {
+      "lang": "en",
+      "name": "Robert Minor"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1944-01-01",
   "birth_place": "Birmingham",
   "biography": {
@@ -30,7 +45,7 @@
     {
       "source": "wikidata",
       "id": "Q7346816",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -55,6 +70,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -97,6 +115,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

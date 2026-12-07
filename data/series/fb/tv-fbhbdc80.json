@@ -102,6 +102,7 @@
     "vi": "Khách sạn ánh trăng (tiếng tiếng Hàn: 호텔 델루나; Romaja: Hotel Delluna; tiếng Anh: Hotel Del Luna) là một bộ phim truyền hình của Hàn Quốc với sự tham gia của Lee Ji-eun (IU) và Yeo Jin-goo. Được viết bởi hai chị em biên kịch họ Hong của Hàn Quốc: Hong Jeong-eun và Hong Mi-ran, phát sóng trên tvN vào thứ 7, chủ nhật hàng tuần và bắt đầu từ ngày 13 tháng 7 năm 2019.",
     "zh": "《德魯納酒店》（韓語：호텔 델루나，英語：Hotel Del Luna），為韓國tvN電視台於2019年7月13日起播出的週末連續劇，由《當你沉睡時》的吳忠煥導演與《我女友是九尾狐》、《主君的太陽》、《花遊記》等作品的洪氏姊妹之洪定恩和洪美蘭作家合作打造。此劇以繁華的韓國首爾市中心擁有陳舊外觀，只向無法離開的靈魂們展示其華麗的真面目的「德魯納酒店」為背景，講述負責經營酒店的精英具燦星（呂珍九飾），因為影響命運的往事而成為「德魯納酒店」的人類經理，他與像月亮般高傲美麗的社長張滿月（李知恩飾）一起經營酒店時的故事。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2019-07-13",
   "last_aired": "2019-09-01",
@@ -111,10 +112,14 @@
   "networks": [
     "tvN"
   ],
+  "studios": [
+    "Studio Dragon"
+  ],
   "genres": [
     "fantasy",
     "comedy"
   ],
+  "homepage": "http://program.tving.com/tvn/hoteldelluna",
   "external_ids": {
     "imdb": "tt10220588",
     "tmdb": "90447",
@@ -573,7 +578,7 @@
     {
       "source": "wikidata",
       "id": "Q61981835",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -727,6 +732,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -814,6 +822,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -893,6 +904,9 @@
       "source": "wikidata"
     },
     "title.zh-Hans": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

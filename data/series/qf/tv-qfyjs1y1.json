@@ -230,6 +230,7 @@
     "uk": "«Зоряний шлях: Глибокий космос 9» (англ. Star Trek: Deep Space Nine) — науково-фантастичний телевізійний серіал, який був створений у всесвіті «Зоряного шляху». Тривав у оригінальному показі з 3 січня 1993 року по 2 червня 1999 року, отримавши 7 сезонів та 179 епізодів.",
     "zh": "《銀河前哨》（英語：Star Trek: Deep Space Nine，簡稱為DS9），是一部于1993年正式开播的科幻电视剧集，一共拍摄了7季，并于1999年正式结束。应布兰登·塔奇科夫的请求，赖克·伯曼和迈克尔·皮勒创作了这部以吉恩·罗登伯里的《星际迷航》虚构宇宙为故事背景的电视剧，并由派拉蒙影业出品。主要的作者除了伯曼与皮勒外，还包括电视剧运作人艾拉·史蒂文·贝尔、罗伯特·休伊特·沃尔夫、罗纳德·道尔·穆尔、彼得·艾伦·菲尔兹、乔·梅诺斯基、勒内·埃切瓦里亚、理查德·曼宁，以及汉斯·拜姆勒。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1993-01-03",
   "last_aired": "1999-06-02",
@@ -239,11 +240,15 @@
   "networks": [
     "broadcast syndication"
   ],
+  "studios": [
+    "Warner Bros. Television Studios"
+  ],
   "genres": [
     "science_fiction",
     "adventure"
   ],
   "runtime_minutes": 45,
+  "homepage": "https://www.paramountplus.com/shows/star_trek_deep_space_nine/",
   "external_ids": {
     "imdb": "tt0106145",
     "tmdb": "580",
@@ -20452,7 +20457,7 @@
     {
       "source": "wikidata",
       "id": "Q108774",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -20606,6 +20611,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -20693,6 +20701,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -20775,6 +20786,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

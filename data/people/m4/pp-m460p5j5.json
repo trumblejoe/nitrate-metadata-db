@@ -24,6 +24,13 @@
     "sv": "Robert Rusler",
     "zh": "羅伯特·拉斯勒"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Раслер, Роберт"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1965-09-20",
   "birth_place": "Fort Wayne",
   "biography": {
@@ -38,7 +45,7 @@
     {
       "source": "wikidata",
       "id": "Q687218",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +70,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +139,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

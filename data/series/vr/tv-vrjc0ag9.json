@@ -165,6 +165,7 @@
     "vi": "The Legend of Korra (tạm dịch: Truyền Thuyết Korra) là một series phim hoạt hình truyền hình Mỹ được tạo bởi Bryan Konietzko và Michael Dante DiMartino và được Nickelodeon được phát sóng từ ngày 14 tháng 4 năm 2012 đến ngày 19 tháng 12 năm 2014. Đây là phần tiếp theo của loạt phim Avatar: The Last Airbender trước đó của Konietzko và DiMartino, được phát sóng từ năm 2005 đến 2008, bộ phim được chịu ảnh hưởng mạnh mẽ của phong cách anime với phần lớn hoạt ảnh được thực hiện bởi Studio Mir của Hàn Quốc và một số bởi Pierrot Co của Nhật Bản.",
     "zh": "《柯拉傳奇》（英語：The Legend of Korra），也通稱作《降世神通：柯拉傳奇》（英語：Avatar: The Legend of Korra），是一部美國動畫劇集。該劇由麥可·但丁·迪馬蒂諾和布莱恩·科尼祖克創作。本劇為《降世神通：最後的氣宗》之續作，承襲了東亞色彩的武術和元素的世界觀，有鑑於前作的成功令電視台投入續作的企劃。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2012-04-14",
   "last_aired": "2014-12-19",
@@ -175,6 +176,11 @@
   ],
   "networks": [
     "Nickelodeon"
+  ],
+  "studios": [
+    "Nickelodeon Animation Studio",
+    "Studio Mir",
+    "Studio Pierrot"
   ],
   "genres": [
     "fantasy",
@@ -226,12 +232,13 @@
       },
       "overview": {
         "el": "«Καλώς ήρθατε στη Δημοκρατική Πόλη» (πρωτότυπος τίτλος: «Welcome to Republic City») ονομάζεται το πρώτο επεισόδιο του πρώτου κύκλου της Αμερικανικής τηλεοπτικής σειράς κινουμένων σχεδίων του Nickelodeon Ο Θρύλος της Κόρρα, η οποία είναι συνέχεια της σειράς Άβαταρ: Ο Τελευταίος Ανεμοδαμαστής. Σε σενάριο από τους δημιουργούς και των δύο σειρών Μάικλ Τάντε ΝτιΜάρτινο και Μπράιαν Κονιέτζκο και σκηνοθεσία από τους Χοακίμ Ντος Σάντος και Κι Χιούν Ριγιού, το επεισόδιο έκανε πρεμιέρα στο Nickelodeon στις 14 Απριλίου του 2012. Το επεισόδιο έλαβε θετικά σχόλια από τους κριτικούς.",
-        "en": "\"Welcome to Republic City\" is the series premiere of the American animated television series The Legend of Korra, a sequel to Avatar: The Last Airbender. Written by series creators Michael Dante DiMartino and Bryan Konietzko and directed by Joaquim Dos Santos and Ki Hyun Ryu, the episode premiered online on March 24, 2012 and on Nickelodeon on April 14, 2012, beginning the series' first season.",
+        "en": "After Aang's death, the Order of the White Lotus discovers the new Avatar, Korra, in the Southern Water Tribe. By the age of 17, Korra has mastered waterbending, earthbending, and firebending, but cannot yet airbend. Kept under lock and key by White Lotus for her own protection, she is frustrated by her isolation from the rest of the world, and anticipates completing her training with Master Tenzin, the son of Katara and Aang, and the only airbending master. However Tenzin also serves on the council of the United Republic (a nation created by Avatar Aang and Firelord Zuko) and civil unrest in the capital, Republic City, forces him to postpone her training. Unwilling to live under the strict confines of her life with the White Lotus anymore, Korra absconds from her compound on her polar bear-dog Naga and stows away on a vessel bound for Republic City. After a clash with triads, she is arrested by Republic City's metalbending police force, until Tenzin bails her out and allows her to stay with him. Meanwhile, the anti-bender \"Equalist\" movement's numbers are swelling due to inequities between benders and non-benders and its extremist militant arm is beginning to kidnap benders.",
         "es": "«Welcome to Republic City» (en castellano «Bienvenido a Ciudad República») es el primer episodio de la serie de Nickelodeon La leyenda de Korra. La serie fue estrenada en Nickelodeon el 14 de abril de 2012, como secuela a la serie original, Avatar: la leyenda de Aang.",
         "he": "ברוכה הבאה לרפאבליק סיטי / ברוכה הבאה לרפבליק סיטי (באנגלית: Welcome to Republic City) הוא שמו של פרק הבכורה בעונה הפותחת של סדרת הטלוויזיה המונפשת \"האגדה של קורה\".",
         "id": "\"Welcome to Republic City\" adalah episode pertama dari serial Nickelodeon The Legend of Korra. Serial tersebut tayang perdana di Nickelodeon pada 14 April 2012, sebagai sekuel dari serial aslinya, Avatar: The Last Airbender.",
         "ru": "«Добро пожаловать в Республиканский город» (англ. Welcome to Republic City) — первый эпизод мультсериала «Аватар: Легенда о Корре». Премьера состоялась 14 апреля 2012 года в США и 26 августа в России на канале Nickelodeon."
       },
+      "aired": "2012-04-14",
       "external_ids": {
         "imdb": "tt2150017",
         "wikidata": "Q81896"
@@ -267,8 +274,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Welcome to Republic City",
-          "retrieved": "2026-12-06"
+          "id": "The Legend of Korra season 1",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:es",
@@ -292,6 +299,9 @@
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "credits": {
           "source": "wikidata"
         },
@@ -366,6 +376,7 @@
         "zh-Hant": "風中一葉"
       },
       "overview": {
+        "en": "Frustrated by her continued inability to bend air, Korra visits Republic City's pro-bending arena against Tenzin's wishes. There, she befriends Bolin and Mako, two brothers on the \"Fire Ferrets\" pro-bending team. Filling in for their absent third member Korra initially suffers due to her inexperience, but wins the match using airbending principles. Tenzin, impressed, allows Korra to stay on the team.",
         "es": "Una hoja en el viento —título original en inglés A Leaf in the Wind— es el segundo episodio de la serie de Nickelodeon, la leyenda de Korra. Fue estrenado el 14 de abril de 2012.",
         "ru": "«Лист на ветру» (англ. A Leaf in the Wind) — второй эпизод мультсериала «Аватар: Легенда о Корре». Оригинальная премьера состоялась 14 апреля, а в России 2 сентября на канале Nickelodeon."
       },
@@ -399,6 +410,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:es",
           "id": "Una hoja en el viento",
           "retrieved": "2026-12-06"
@@ -421,6 +437,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.es": {
           "source": "wikipedia:es"
@@ -473,6 +492,7 @@
         "zh-Hant": "天啟"
       },
       "overview": {
+        "en": "Trying to collect money for their pro-bending fees, Bolin is recruited by the Triple Threat Triads, but they are all abducted by the Equalists. At an Equalist rally, the movement's leader Amon demonstrates his ability to permanently remove the bending powers of the captive gangsters, but Mako and Korra rescue Bolin before Amon can do the same to him.",
         "ru": "«Откровение» (англ. The Revelation) — третий эпизод мультсериала «Аватар: Легенда о Корре». Премьера которого состоялась 21 апреля в США и 9 сентября в России на канале Nickelodeon."
       },
       "aired": "2012-04-21",
@@ -505,6 +525,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:ru",
           "id": "Откровение (Легенда о Корре)",
           "retrieved": "2026-12-06"
@@ -522,6 +547,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -565,6 +593,7 @@
         "zh-Hant": "黑暗中的聲音"
       },
       "overview": {
+        "en": "Republic City Councilman Tarrlok creates a task force to capture Amon, and eventually recruits the reluctant Korra. Mako gains a paramour in Asami Sato, the daughter of industrialist Hiroshi Sato, who sponsors the Fire Ferrets in the competition. After some success on the task force, Korra challenges Amon to a duel. She is ambushed and captured by Equalists, but Amon, not wishing to make her a martyr, does not take away her bending but implies that he will eventually do so. Shortly after, Tenzin finds her, deeply traumatized and terrified as a consequence of the attack.",
         "ru": "«Голос в ночи» (англ. The Voice in the Night) — четвёртый эпизод первого сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2012-04-28",
@@ -597,6 +626,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:ru",
           "id": "Голос в ночи",
           "retrieved": "2026-12-06"
@@ -614,6 +648,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -657,6 +694,7 @@
         "zh-Hant": "鬥爭精神"
       },
       "overview": {
+        "en": "Mako courts Hiroshi's daughter, Asami, much to the annoyance of Korra, who spends an evening with Bolin instead. Later, she kisses Mako, upsetting Bolin and the Fire Ferrets' chances in the championship. By the end of the episode, the Fire Ferrets forgive each other and advance to the championship match against the three-time defending champions, the popular and highly arrogant Wolfbats.",
         "ru": "«Дух соревнования» (англ. The Spirit of Competition) — пятый эпизод первого сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2012-05-05",
@@ -689,6 +727,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:ru",
           "id": "Дух соревнования",
           "retrieved": "2026-12-06"
@@ -706,6 +749,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -749,6 +795,7 @@
         "zh-Hant": "勝利屬於..."
       },
       "overview": {
+        "en": "Amon threatens to attack the pro-bending arena if the Council does not cancel the championship. However, Chief Lin Beifong, head of Republic City's metalbending police force and Toph's daughter, promises to protect the stadium. The Wolfbats win the match by bribing the referees to ignore foul play. After the match is over, the Equalists, having infiltrated the arena in force, neutralize Chief Beifong's metalbenders using electric gloves, and Amon strips the Wolfbats of their bending abilities before a shocked crowd. Korra and Beifong free themselves and fight the Equalists, but the Equalists escape in an airship and the arena is heavily damaged in the fray.",
         "ru": "«Победителем становится…» (англ. And the Winner Is…) — шестой эпизод первого сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2012-05-12",
@@ -781,6 +828,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:ru",
           "id": "Победителем становится…",
           "retrieved": "2026-12-06"
@@ -798,6 +850,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -841,6 +896,7 @@
         "zh-Hant": "浩劫餘波"
       },
       "overview": {
+        "en": "Tarrlok calls for Lin Beifong's resignation as chief of police, while Mako and Bolin move into the Sato mansion. While visiting them, Korra overhears implications that Hiroshi Sato is colluding with the Equalists and informs Chief Beifong and Tenzin, who find no evidence. An Equalist claiming to be disillusioned with the war reveals that Sato has a secret factory under his mansion, used to manufacture weapons for the Equalists. When Korra, Tenzin, and Beifong discover the secret factory, they are attacked by Equalists using large combat machines built by Sato, who reveals that the source was a trap. Beifong's metalbending officers are captured and taken to Amon, but Mako, Bolin, and Asami rescue Korra, Tenzin, and Beifong. Beifong decides to resign her post and rescue her officers, while Korra offers Mako, Bolin, and Asami sanctuary on Tenzin's Air Temple Island.",
         "ru": "«Последствия» (англ. The Aftermath) — седьмой эпизод первого сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2012-05-19",
@@ -874,6 +930,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:ru",
           "id": "Последствия (Легенда о Корре)",
           "retrieved": "2026-12-06"
@@ -891,6 +952,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -937,6 +1001,7 @@
         "zh-Hant": "兩極相通"
       },
       "overview": {
+        "en": "At his inauguration as Beifong's replacement, Police Chief Saikhan vows to support Tarrlok's task force, leading Tenzin and Korra to quarrel with Tarrlok. Korra expresses frustration with her inability to airbend, and Tenzin tells her to obtain help from her past lives. Asami, Mako, Bolin, and Korra form a new \"Team Avatar\", patrolling the city and capturing Equalists, to Tarrlok's disapproval. Tarrlok places all non-benders under a curfew, and orders the arrest of a mob who refuses to disperse in obedience of the curfew. Korra tries to free the unarmed civilians, and Tarrlok arrests her friends to stop her. Later that night, she seeks Tarrlok out in private and he proposes to free her friends if she begins to fall in line with his wishes, but finding him to be corrupt, she angrily rebukes him and a bending battle ensues. Korra eventually gets the upper hand in the fight, only to have her fortunes reversed when Tarrlok reveals a dark secret: he is a bloodbender, able to manipulate human flesh through the water in the body. Tarrlok easily takes Korra captive using these skills and moves her to a cabin outside Republic City.",
         "ru": "«Когда встречаются крайности» (англ. When Extremes Meet) — восьмой эпизод первого сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2012-06-02",
@@ -969,6 +1034,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:ru",
           "id": "Когда встречаются крайности",
           "retrieved": "2026-12-06"
@@ -986,6 +1056,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -1029,7 +1102,7 @@
         "zh-Hant": "過去之外"
       },
       "overview": {
-        "en": "\"Out of the Past\" is the ninth episode of the first season of the American animated television series The Legend of Korra, a sequel to Avatar: The Last Airbender. The show follows Avatar Korra (Janet Varney), the only person capable of bending all four elements (water, earth, fire, and air), as she tries to maintain balance in the world, with this season focusing on her battle with Amon (Steve Blum) and his group of equalists as they intend to remove bending abilities from the world using Amon's ability to take bending away from an individual.",
+        "en": "Tarrlok locks Korra in a platinum box in the mountains, publicly claiming that Equalists abducted her. In response, Lin Beifong frees Korra's friends from prison and, with Tenzin's help, the five of them infiltrate the Equalist hideout, where Beifong frees her troops but an Equalist reveals that they had nothing to do with Korra's capture. Confronting Tarrlok in City Hall, a witness exposes Tarrlok's bloodbending powers, which Tarrlok uses to disable the group and escape. Meanwhile, Korra learns from Aang's past that 42 years prior, the mobster Yakone escaped trial by bloodbending the court, whereupon Aang removed his bending powers. Tarrlok confirms that he is Yakone's son, attempting to rule Republic City from a political seat rather than through crime. When Equalists track him back to Korra, his bloodbending proves ineffective against Amon, who takes away his bending. Korra escapes and reunites with Naga, who returns her to her friends.",
         "ru": "«Послание из прошлого» (англ. Out of the Past) — девятый эпизод первого сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2012-06-09",
@@ -1063,8 +1136,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Out of the Past (The Legend of Korra)",
-          "retrieved": "2026-12-06"
+          "id": "The Legend of Korra season 1",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:ru",
@@ -1130,6 +1203,7 @@
         "zh-Hant": "潮汐之變"
       },
       "overview": {
+        "en": "After recovering from her abduction, Korra tells her story, and Tenzin asks Lin to protect his family while he attends the morning's council meeting. Tenzin is attacked at City Hall, and despite defeating his would-be abductors, he learns that the other council members have been captured by Equalists and that the city is under a full-scale attack by Equalists armed with Sato's newest weaponry and military technology. Amon's airships bomb Republic City as Tenzin reaches police headquarters and wires the United Forces, the United Republic's military, for help. Equalist 'mecha-tanks' capture Chief Saikhan and many officers. Korra and her friends rescue Tenzin. Tenzin's wife, Pemma gives birth to her fourth child, Rohan, as Equalist airships arrive at Air Temple Island. Lin Beifong, aided by Tenzin's other three airbending children, defeats the invaders. Korra goes into hiding and Tenzin flees with his family to preserve the last airbenders. Lin destroys an airship pursuing them, but is captured and refuses to reveal Korra's whereabouts, and is stripped of her bending. Korra's team enters the city sewers and General Iroh, the grandchild of former Firelord Zuko and commander of a fleet of United Forces warships, answers Republic City's plea.",
         "ru": "«Перелом» (англ. Turning the Tides) — десятый эпизод первого сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2012-06-16",
@@ -1162,6 +1236,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:ru",
           "id": "Перелом (Легенда о Корре)",
           "retrieved": "2026-12-06"
@@ -1179,6 +1258,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -1222,6 +1304,7 @@
         "zh-Hant": "驚天秘密"
       },
       "overview": {
+        "en": "Korra and her friends hide in hobo camp underground until Iroh's fleet arrives; but the fleet is promptly disabled by Equalist mines, aircraft, and torpedoes. Korra saves Iroh from drowning, and they regroup with the others. Korra and Mako go in search of Amon, while Iroh, Bolin and Asami sabotage the Equalist airbase to prevent the sinking of a relief fleet under Commander Bumi, Tenzin's older brother. Korra and Mako discover Tarrlok captive in Air Temple Island, where he apologizes for his treatment of Korra and reveals that Amon is his brother, Noatak, who ran away due to Yakone's mistreatment of his children. Meanwhile, the assault on the Equalists' mountain airbase goes poorly when the attackers fall prey to an electric fence.",
         "ru": "«Скелеты в шкафу» (англ. Skeletons in the Closet) — одиннадцатый эпизод первого сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2012-06-23",
@@ -1254,6 +1337,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:ru",
           "id": "Скелеты в шкафу (Легенда о Корре)",
           "retrieved": "2026-12-06"
@@ -1271,6 +1359,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -1316,7 +1407,7 @@
       },
       "overview": {
         "el": "«Το τέλος του παιχνιδιού» (πρωτότυπος τίτλος: «Endgame») ονομάζεται το δωδέκατο και τελευταίο επεισόδιο του πρώτου κύκλου της Αμερικανικής τηλεοπτικής σειράς κινουμένων σχεδίων του Nickelodeon Ο Θρύλος της Κόρρα, η οποία είναι συνέχεια της σειράς Άβαταρ: Ο Τελευταίος Ανεμοδαμαστής. Σε σενάριο από τους δημιουργούς και των δύο σειρών Μάικλ Τάντε ΝτιΜάρτινο και Μπράιαν Κονιέτζκο και σκηνοθεσία από τους Χοακίμ Ντος Σάντος και Κι Χιούν Ριγιού, το επεισόδιο έκανε πρεμιέρα στο Nickelodeon στις 23 Ιουνίου του 2012. Το επεισόδιο έλαβε θετικά σχόλια από τους κριτικούς.",
-        "en": "\"Endgame\" is the twelfth and final episode of the first season of the American animated television series The Legend of Korra, a sequel to Avatar: The Last Airbender. Production occurred under the code 1123 and the episode was directed by Joaquim Dos Santos and Ki Hyun Ryu and written by the Avatar franchise creators Michael Dante DiMartino and Bryan Konietzko. \"Endgame\" originally aired on Nickelodeon on June 23, 2012, and was animated by Studio Mir.",
+        "en": "Bolin, Asami, and Iroh are captured by Hiroshi Sato and the Equalists, but rescued by Naga. While Asami and Bolin fight Hiroshi and his mecha-tanks, Iroh destroys the Equalist bombers. Korra and Mako confront Amon at an Equalist rally, and expose him as a bender. Amon denies it and reveals that he has captured Tenzin and his young family. Korra and Mako free them, but Amon overpowers Mako and Korra, and removes Korra's bending abilities except for her airbending, which she later unlocks and uses against him. Expelled by her, Amon falls into the sea, and his escape unmasks him publicly as a waterbender. He flees Republic City, along with Tarrlok, who later explodes their boat and themselves. At the South Pole, Katara is unable to heal Korra's severance from water, earth, and fire. As Korra sits weeping at a cliff's edge, Aang's spirit fully restores her spiritual connection and bending abilities and Korra enters the Avatar State to restore Beifong's bending abilities. Everyone watches in awe and amazement with Tenzin addressing her as Avatar Korra.",
         "ru": "«Конец игры» (англ. Endgame) — двенадцатый эпизод первого сезона американского мультсериала «Аватар: Легенда о Корре»."
       },
       "aired": "2012-06-23",
@@ -1355,8 +1446,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Endgame (The Legend of Korra)",
-          "retrieved": "2026-12-06"
+          "id": "The Legend of Korra season 1",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:ru",
@@ -1428,6 +1519,7 @@
         "zh-Hant": "神清氣爽"
       },
       "overview": {
+        "en": "Two weeks after Harmonic Convergence, portions of Republic City have become covered in spirit vines and after Korra cannot remove them, President Raiko expels her from the city. Around the world, people begin to spontaneously develop the ability to airbend, including Bumi. Tenzin, Korra, and her friends embark on an airship trip to attempt to recruit these people into a new Air Nomad nation. Meanwhile, the dangerous criminal Zaheer (Henry Rollins) escapes from a remote prison thanks to his own new airbending skills.",
         "ru": "«Глоток свежего воздуха» (англ. A Breath of Fresh Air) — первый эпизод третьего сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-06-27",
@@ -1448,6 +1540,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 3",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:ru",
           "id": "Глоток свежего воздуха",
           "retrieved": "2026-12-06"
@@ -1465,6 +1562,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -1508,7 +1608,7 @@
         "zh-Hant": "重生"
       },
       "overview": {
-        "en": "Book Three: Change is the third season of the animated television series The Legend of Korra, created by Michael Dante DiMartino and Bryan Konietzko, and consists of thirteen episodes (\"chapters\"), all animated by South Korean animation studio Studio Mir. The season began airing on Nickelodeon in the U.S. on June 27, 2014. After leaked episodes and following declining ratings, the series stopped airing on Nickelodeon after episode 8 on July 25, 2014. Episodes 9 to 13 of Book Three were subsequently made available on the Internet weekly through Nickelodeon's website and on digital download platforms.",
+        "en": "Traveling across the Earth Kingdom with Team Avatar and Jinora, Tenzin finds that most of the new airbenders are not willing to uproot their lives to join the new Air Nation, although they find a first recruit in Kai, a sly young thief trying to escape Earth Kingdom authorities. Meanwhile, Zaheer liberates the earthbender Ghazan (Peter Giles) and the armless waterbender Ming-Hua (Grey DeLisle) from their respective prisons and is apparently intent on abducting or killing the Avatar. An elderly Zuko (Bruce Davison) travels to the North Pole, where the last member of Zaheer's band is being kept.",
         "ru": "«Возрождение» (англ. Rebirth) — второй эпизод третьего сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-06-27",
@@ -1524,8 +1624,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Rebirth (The Legend of Korra)",
-          "retrieved": "2026-12-06"
+          "id": "The Legend of Korra season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:ru",
@@ -1588,6 +1688,7 @@
         "zh-Hant": "土強女王"
       },
       "overview": {
+        "en": "Team Avatar arrive in Ba Sing Se as part of their search for new airbenders, and receive an ambivalent welcome from Queen Hou-Ting, who is of the belief that Avatar Aang manipulated her father in his time on the throne. Korra reluctantly agrees to a tax collection effort on the Queen's behalf in order to gain her cooperation, fighting off bandits with Asami during the mission. The queen nevertheless continues to claim that there are no airbenders in the city. Meanwhile, Kai absconds from the group to pickpocket, and while looking for him, Mako and Bolin meet the family of their late father. They learn that the city's secret police, the Dai Li (who are now more firmly under the control of the throne, but are still sinister in nature) are capturing new airbenders, and indeed Kai is arrested and forced to serve in the army. At the North Pole, Zuko, the new northern water tribe chiefs Desna and Eska, and Korra's father Tonraq visit Zaheer's last imprisoned comrade, his girlfriend P'Li, a dangerous firebender.",
         "ru": "«Царица Земли» (англ. The Earth Queen) — третий эпизод третьего сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-06-27",
@@ -1608,6 +1709,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 3",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:ru",
           "id": "Царица Земли",
           "retrieved": "2026-12-06"
@@ -1625,6 +1731,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -1668,6 +1777,7 @@
         "zh-Hant": "存亡之秋"
       },
       "overview": {
+        "en": "At the North Pole, Zaheer and his team free P'Li from her icy prison, and she is revealed to be a powerful combustion-bender. In Ba Sing Se, Lin Beifong arrives to warn Korra about the threat to her life. With Lin's aid, Team Avatar liberate the press-ganged airbenders. After escaping the Dai Li and the Earth Queen's wrath, Tenzin takes the airbenders to the Northern Air Temple on their consent, while Lin, Korra, and her friends search for more airbenders.",
         "ru": "«В опасном положении» (англ. In Harm’s Way) — четвёртый эпизод третьего сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-07-11",
@@ -1680,6 +1790,11 @@
           "source": "wikidata",
           "id": "Q67000826",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:ru",
@@ -1696,6 +1811,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -1739,6 +1857,7 @@
         "zh-Hant": "煆金世家"
       },
       "overview": {
+        "en": "Team Avatar arrive in Zaofu, a metal city led by Suyin Beifong (Anne Heche), Lin's estranged half-sister and the mother of Opal (Alyson Stoner), a new airbender. Korra begins training Opal, but cannot convince Lin to mend the rift between herself and Suyin. In Republic City, Zaheer infiltrates Air Temple Island in an attempt to find Korra but escapes after he is identified and attacked by Kya.",
         "ru": "«Клан Металла» (англ. The Metal Clan) — пятый эпизод третьего сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-07-11",
@@ -1759,6 +1878,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 3",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:ru",
           "id": "Клан Металла",
           "retrieved": "2026-12-06"
@@ -1776,6 +1900,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -1819,6 +1946,7 @@
         "zh-Hant": "痛苦往事"
       },
       "overview": {
+        "en": "While Korra learns metalbending from Suyin, Lin confronts memories of her youth: as a young police officer, she was scarred by Suyin while apprehending her at a crime scene, and their mother Toph covered up the incident before sending Suyin away and resigning as police chief. After a violent confrontation, the sisters reconcile with one another. Meanwhile, Zaheer and his crew escape Republic City after a car chase with police and Zaheer, who proves capable of entering the spirit world, ascertains the Avatar's whereabouts.",
         "ru": "«Старые раны» (англ. Old Wounds) — шестой эпизод третьего сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-07-18",
@@ -1831,6 +1959,11 @@
           "source": "wikidata",
           "id": "Q67000828",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:ru",
@@ -1847,6 +1980,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -1890,6 +2026,7 @@
         "zh-Hant": "原始氣宗"
       },
       "overview": {
+        "en": "At the Northern Air Temple, Tenzin finds it difficult to teach the new airbenders about Air Nomad culture. At Bumi's suggestion, he imposes a strict training regime, causing more stress and exhaustion. Jinora and Kai discover a herd of young sky bison and are abducted by poachers. With Jinora calling on the aid of spirits, they call to the other airbenders for help, and the criminals are easily overwhelmed. Tenzin promises to consider granting Jinora her airbending master tattoos.",
         "ru": "«Первые маги воздуха» (англ. Original Airbenders) — седьмой эпизод третьего сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-07-18",
@@ -1910,6 +2047,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 3",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:ru",
           "id": "Первые маги воздуха",
           "retrieved": "2026-12-06"
@@ -1927,6 +2069,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -1970,6 +2115,7 @@
         "zh-Hant": "內亂"
       },
       "overview": {
+        "en": "In Zaofu, Korra and Bolin continue to learn metalbending, and Opal leaves for the Northern Air Temple. At night, Zaheer and his team infiltrate Zaofu and capture Korra, but Team Avatar, backed up by Lin, Suyin and a contingent of metalbenders, are able to rescue the avatar, and the assailants retreat. In the subsequent investigation, Korra and her friends discover that Suyin's adviser Aiwei has been aiding Zaheer, but he escapes through a secret tunnel. Later, with the help of Suyin, Team Avatar sneaks out of Zaofu to pursue the attackers.",
         "ru": "«Затаившийся враг» (англ. The Terror Within) — восьмой эпизод третьего сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-07-25",
@@ -1982,6 +2128,11 @@
           "source": "wikidata",
           "id": "Q67000830",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:ru",
@@ -1998,6 +2149,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -2041,6 +2195,7 @@
         "zh-Hant": "追蹤"
       },
       "overview": {
+        "en": "Team Avatar follows Aiwei to the Misty Palms Oasis, and Korra enters the Spirit World to find Aiwei and Zaheer meeting there. Zaheer throws Aiwei into the Fog of Lost Souls and explains the goals of his secret society, the Red Lotus, to Korra: a malevolent offshoot of the Order of the White Lotus, they want to overthrow governments, in service of the ideological belief that chaos is the natural state of the world. While Zaheer stalls for time, his allies close in on Korra's inanimate body. Bolin and Mako are overpowered, while Asami, fleeing on Naga with Korra's body, is captured by the Earth Queen's forces. The Red Lotus follows in pursuit.",
         "ru": "«Засада» (англ. The Stakeout) — девятый эпизод третьего сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-08-01",
@@ -2061,6 +2216,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 3",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:ru",
           "id": "Засада (Легенда о Корре)",
           "retrieved": "2026-12-06"
@@ -2078,6 +2238,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -2121,6 +2284,7 @@
         "zh-Hant": "後庭花謝"
       },
       "overview": {
+        "en": "En route by airship to Ba Sing Se, Korra and Asami escape from their cell but crash-land the airship in the desert. Working with the airship's crew, they escape a massive desert animal and arrive back at the oasis. In Ba Sing Se, the Red Lotus propose to exchange Mako and Bolin for Korra to the Earth Queen. After hearing of Korra's escape, they attack and defeat the Dai Li, and Zaheer uses his airbending to asphyxiate the Earth Queen to death. The Red Lotus destroys part of the city's inner walls, announcing that the city belongs to the people, and chaos breaks out. Zaheer frees Mako and Bolin and gives them a message for Korra. At the oasis, Asami and Korra meet Tonraq, Zuko, and Lin and hear about the revolution.",
         "ru": "«Да здравствует царица» (англ. Long Live the Queen) — десятый эпизод третьего сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-08-08",
@@ -2141,6 +2305,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 3",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:ru",
           "id": "Да здравствует царица",
           "retrieved": "2026-12-06"
@@ -2158,6 +2327,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -2201,6 +2373,7 @@
         "zh-Hant": "最後通牒"
       },
       "overview": {
+        "en": "As the inner city of Ba Sing Se is looted and razed, and riots and fires spread throughout the outer city, Mako and Bolin escape with their family to the Misty Palms Oasis. They tell Korra that Zaheer intends to kill the airbenders at the Northern Air Temple unless she surrenders to him. After speaking to Iroh in the spirit world, Korra uses the Metal Clan's radio to contact Tenzin just as the Red Lotus attacks the Temple. Tenzin resists the invaders with his siblings while the other airbenders attempt to escape. After the defenders are overpowered, the Red Lotus throws Kya and Bumi off the mountain and subdue the exhausted and badly beaten Tenzin.",
         "ru": "«Ультиматум» (англ. The Ultimatum) — одиннадцатый эпизод третьего сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-08-15",
@@ -2213,6 +2386,11 @@
           "source": "wikidata",
           "id": "Q67000833",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:ru",
@@ -2229,6 +2407,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -2272,6 +2453,7 @@
         "zh-Hant": "入虛無如風"
       },
       "overview": {
+        "en": "Korra agrees to give herself up to the Red Lotus to save the airbenders, but as she does so, her friends discover that Zaheer has already removed the hostages from the temple. Ghazan traps Tenzin, Asami, Mako, and Bolin with lava and flees with Ming-Hua, but Korra's friends escape successfully thanks to Bolin's new-found lavabending skills, though the Northern Air Temple is critically damaged in the process. Meanwhile, Lin, Suyin, and her metalbenders fight P'Li. Suyin breaks the deadlock by killing P'Li with the contained force of her own combustion-bending. Zaheer fights Korra and Tonraq, who is thrown off a cliff but saved by the metalbender captain Kuvira (Zelda Williams). Zaheer escapes with the unconscious Korra using his own newfound ability to fly.",
         "ru": "«Войди в пустоту» (англ. Enter the Void) — двенадцатый эпизод третьего сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-08-22",
@@ -2292,6 +2474,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 3",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:ru",
           "id": "Войди в пустоту",
           "retrieved": "2026-12-06"
@@ -2309,6 +2496,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -2352,7 +2542,7 @@
         "zh-Hant": "紅蓮妖毒"
       },
       "overview": {
-        "en": "\"Venom of the Red Lotus\" is the thirteenth and final episode of the third season of the American animated television series The Legend of Korra, a sequel to Avatar: The Last Airbender, and the 39th episode overall. The show follows Avatar Korra (Janet Varney), the only person capable of bending all four elements (water, earth, fire, and air), as she tries to maintain balance in the world, with this season focusing on her battle with The Red Lotus, led by Zaheer (Henry Rollins), as they intend to create an anarchist world free from government and the Avatar.",
+        "en": "The Red Lotus tortures a chained Korra by poisoning her with mercury, in order to force her to the point of death, triggering the Avatar State before they kill her, which would end the cycle of the Avatar's rebirth. However, a wrathful Korra overpowers her captors and fights Zaheer in the skies. Meanwhile, her friends find and rescue the airbenders. After Mako electrocutes Ming-Hua, he and Bolin narrowly escape Ghazan's collapsing the Red Lotus's lair on top of himself. As Korra is about to succumb to the poison, Jinora leads the airbenders to pull Zaheer out of the sky with a massive air vortex formed from their combined bending. Zaheer is captured, and Suyin metalbends the poison out of Korra. Two weeks later, in Republic City, a weakened Korra, using a wheelchair, watches as Tenzin anoints Jinora as an airbending master and rededicates the Air Nomads to a nomadic life of service to the world, following Korra's example.",
         "ru": "«Яд Красного лотоса» (англ. Venom of the Red Lotus) — тринадцатый эпизод третьего сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-08-22",
@@ -2374,8 +2564,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Venom of the Red Lotus",
-          "retrieved": "2026-12-06"
+          "id": "The Legend of Korra season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:ru",
@@ -2441,6 +2631,7 @@
         "zh-Hant": "時移事往"
       },
       "overview": {
+        "en": "Three years after the defeat of Zaheer, the vain Prince Wu is about to be crowned Earth King, and Mako is assigned as his bodyguard. In the Earth Kingdom, Opal and Kai try to protect a community from bandits with limited success. Kuvira, who now styles herself the \"Great Uniter\", appears at the head of an army that includes Bolin, Varrick and his assistant Zhu Li. She offers the governor supplies and protection – if he submits his state to her sovereignty. The governor reluctantly agrees, and their conversation reveals that this has become a pattern as Kuvira consolidates more and more of the Earth Kingdom under her authority, which begins to appear increasingly despotic. Elsewhere, a despondent Korra is fighting and losing cage matches, having apparently renounced her identity as the Avatar.",
         "ru": "«Три года спустя» (англ. After All These Years) — первый эпизод четвёртого сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-10-03",
@@ -2453,6 +2644,11 @@
           "source": "wikidata",
           "id": "Q67000836",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 4",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:ru",
@@ -2469,6 +2665,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -2512,7 +2711,7 @@
         "zh-Hant": "踽踽獨行"
       },
       "overview": {
-        "en": "\"Korra Alone\" is the second episode of the fourth season of the American animated television series The Legend of Korra, a sequel to Avatar: The Last Airbender, and the 41st episode overall. The show follows Avatar Korra (Janet Varney), the only person capable of bending all four elements (water, earth, fire, and air), as she tries to maintain balance in the world, with this season focusing on her battle with Kuvira (Zelda Williams) as she plans to take over the Earth Kingdom and turn it into a dictatorship.",
+        "en": "Over the past three years, a despondent Korra has been slowly recovering her health with the aid of physical therapy and healing administered by Katara at the South Pole, following her torture and poisoning at the hands of the Red Lotus. However, the effects of the assault and the other suffering and losses that she has faced has left her psychologically traumatized, and haunted by doubts that she will ever be the same again, and she has not been into the Avatar State since the assault. Tricking her family and friends into believing she has returned to Republic City, she is in fact wandering aimlessly throughout the world, isolating herself as much as possible from human contact. She is haunted by a dark vision of herself as she appeared in the fight with Zaheer, which appears to watch her wherever she goes. A spirit leads her into the banyan swamps which previously featured in Avatar: The Last Airbender, where her doppelganger apparition chases her down and attacks her, and she suffers a hallucination of drowning, but regains consciousness in the abode of Toph Beifong.",
         "ru": "«Корра одна» (англ. Korra Alone) — второй эпизод четвёртого сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-10-10",
@@ -2534,8 +2733,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Korra Alone",
-          "retrieved": "2026-12-06"
+          "id": "The Legend of Korra season 4",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:ru",
@@ -2601,6 +2800,7 @@
         "zh-Hant": "登基大典"
       },
       "overview": {
+        "en": "At Wu's coronation in Republic City, Kuvira refuses to yield power to him, instead announcing that she will consolidate the territories under her control into a new Earth Empire. This creates a rift between her and the other world leaders including Suyin, as well as between Bolin and Mako, who has to protect the unpopular Wu from angry supporters of Kuvira. Meanwhile, in the banyan swamp, Toph agrees to help Korra regain her strength, though her methodology largely consists of browbeating Korra and beating her up with still formidable earthbending. She finds residual metal poison inside Korra but can't remove it – Korra subconsciously resists, scarred by her previous traumas. Meanwhile, Tenzin sends Jinora, Ikki, and Meelo to search for Korra, and Varrick experiments on spirit vines for Kuvira.",
         "ru": "«Коронация» (англ. The Coronation) — третий эпизод четвёртого сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-10-17",
@@ -2621,6 +2821,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 4",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:ru",
           "id": "Коронация (Легенда о Корре)",
           "retrieved": "2026-12-06"
@@ -2638,6 +2843,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -2681,6 +2889,7 @@
         "zh-Hant": "心之召喚"
       },
       "overview": {
+        "en": "While the young airbenders look far and wide for Korra, Ikki is briefly captured by two Earth Empire soldiers. Based on what they say, Ikki leads the trio to the Foggy Swamp. There, Korra is still haunted by visions of being hurt by her past enemies, but manages to connect to the siblings through the great banyan-grove tree's roots. After they beg her to resume her Avatar duties to face Kuvira, Toph's advice helps Korra to let go of her fears, bend the rest of the poison out of herself and re-enter the Avatar State.",
         "ru": "«Зов» (англ. The Calling) — четвёртый эпизод четвёртого сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-10-24",
@@ -2693,6 +2902,11 @@
           "source": "wikidata",
           "id": "Q67000839",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 4",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:ru",
@@ -2709,6 +2923,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -2752,6 +2969,7 @@
         "zh-Hant": "大敵當前"
       },
       "overview": {
+        "en": "As Kuvira's army marches on Zaofu, Suyin refuses to let her city join the new empire, and Korra tries in vain to negotiate a peaceful outcome. Varrick and Bolin come to realize the totalitarian nature of Kuvira's rule, but their escape is foiled by Kuvira's fiancé, Suyin's son Baatar Jr. (Todd Haberkorn). While Zhu Li pledges her allegiance to Kuvira, Varrick is forced to weaponize the spirit vines for her, and Bolin is to be sent to a \"reeducation\" camp. In Republic City, Asami reconnects with her imprisoned father, Hiroshi.",
         "ru": "«Враг у ворот» (англ. Enemy at the Gates) — пятый эпизод четвёртого сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-10-31",
@@ -2764,6 +2982,11 @@
           "source": "wikidata",
           "id": "Q67000840",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 4",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:ru",
@@ -2780,6 +3003,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -2823,6 +3049,7 @@
         "zh-Hant": "造福之役"
       },
       "overview": {
+        "en": "After Suyin and her twin sons are captured while infiltrating Kuvira's camp to take her out, Kuvira agrees to a duel with Korra to decide control of Zaofu. Although now free of the effects of the Red Lotus poison, Korra remains off-balance and Kuvira goads her to gain further advantage, consistently outmaneuvering Korra. Unable to otherwise gain the advantage, Korra enters the Avatar State and prepares to deliver a devastating blow, until she hallucinates a vision of her dark spectre in Kuvira's place and collapses to the ground. Opal, Jinora, Ikki and Meelo save Korra and flee with her on the back of an air bison. Meanwhile, Varrick and Bolin escape after Varrick improvises a spirit vine bomb. Kuvira forces Zaofu's citizens to submit, and has Baatar Jr. and Zhu Li continue work on the vine superweapon.",
         "ru": "«Битва за Заофу» (англ. The Battle of Zaofu) — шестой эпизод четвёртого сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-11-07",
@@ -2843,6 +3070,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 4",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:ru",
           "id": "Битва за Заофу",
           "retrieved": "2026-12-06"
@@ -2860,6 +3092,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -2903,6 +3138,7 @@
         "zh-Hant": "久別重逢"
       },
       "overview": {
+        "en": "As Korra reunites with her friends in Republic City, Wu is abducted on Kuvira's orders. Korra, Asami, and Mako rescue him from a train and hide him with Mako's family in Asami's mansion. Meanwhile, Bolin and Varrick encounter escapees from Kuvira's prison camps, which now house anyone not of Earth Kingdom blood, and help them escape from the now walled-in Empire. In the swamp, Kuvira's forces begins harvesting the spirit tree's vines.",
         "ru": "«Воссоединение» (англ. Reunion) — седьмой эпизод четвёртого сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-11-14",
@@ -2923,6 +3159,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 4",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:ru",
           "id": "Воссоединение (Легенда о Корре)",
           "retrieved": "2026-12-06"
@@ -2940,6 +3181,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -2983,6 +3227,7 @@
         "zh-Hant": "回首前塵"
       },
       "overview": {
+        "en": "In a clip show episode, Mako, Korra, and Bolin recollect their past. Mako tells Wu about his romantic entanglements and eventual breakup with Asami and Korra. Korra talks to Asami about her confrontations with Amon, Unalaq, Vaatu, and Zaheer. Varrick presents Bolin's life to the Earth Empire refugees in the style of an action film pitch in which Bolin defeats all of Korra's previous enemies.",
         "ru": "«Воспоминания» (англ. Remembrances) — восьмой эпизод четвёртого сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-11-21",
@@ -3007,6 +3252,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 4",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:ru",
           "id": "Воспоминания (Легенда о Корре)",
           "retrieved": "2026-12-06"
@@ -3024,6 +3274,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -3067,6 +3320,7 @@
         "zh-Hant": "淬煉昇華"
       },
       "overview": {
+        "en": "In Republic City, Fire Lord Izumi and Tenzin refuse to endorse Raiko's proposed offensive against Kuvira even after Bolin and Varrick bring word of her vine weapons research. Reacting to Kuvira's harvesting of the spirit vines in the swamp, vines in Republic City begin to attack random people, Jinora included, trapping them in the Spirit World. Korra's psychological trauma prevents her from meditating to enter the Spirit World. Unable to think of another way to let go of the fear that continues to handicap, Korra decides to confront the real Zaheer in his prison. Zaheer, disgusted with the rise of a tyrant like Kuvira, who stands as the antithesis to the philosophies of the Red Lotus, proposes to help Korra. He assists her in learning to pass beyond the trauma of her past hardships, and helps her step into the Spirit World, where Korra speaks with Raava for the first time in many years. Using her restored ability to communicate with the spirits, Korra calms the volatile vines and frees Jinora and the other human captives. Meanwhile, Bolin attempts and fails to make up with Opal, but agrees to help her and Lin rescue their family.",
         "ru": "«За дикими лианами» (англ. Beyond the Wilds) — девятый эпизод четвёртого сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-11-28",
@@ -3079,6 +3333,11 @@
           "source": "wikidata",
           "id": "Q67000844",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 4",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:ru",
@@ -3095,6 +3354,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -3138,6 +3400,7 @@
         "zh-Hant": "親情無價"
       },
       "overview": {
+        "en": "Near Zaofu, Opal, Lin, and Bolin are joined by Toph and track the Beifong prisoners to a facility where Baatar Jr. and Zhu Li are testing a vine energy supercannon. A rescue plan takes form, but tensions run high between the previously estranged Toph and Lin. Zhu Li proves to have been feigning her loyalty to Kuvira and attempts to sabotage the weapon, but her effort is discovered by Kuvira. The rescue team frees the captive Beifongs, who engage Kuvira and her forces together, before being forced to flee by Kuvira's superior numbers. Lin and Toph find a measure of reconciliation. Zhu Li reveals that Kuvira is planning an imminent attack on Republic City; she is determined to retake all of the lands which the Earth Kingdom had once ceded to the United Republic. Meanwhile, Korra tries and fails to convince the spirits to help defend Republic City.",
         "ru": "«Операция „Бейфонг“» (англ. Operation Beifong) — десятый эпизод четвёртого сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-12-05",
@@ -3158,6 +3421,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 4",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:ru",
           "id": "Операция «Бейфонг»",
           "retrieved": "2026-12-06"
@@ -3175,6 +3443,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -3218,6 +3489,7 @@
         "zh-Hant": "恩斷義絕"
       },
       "overview": {
+        "en": "Wu and Mako help evacuate Republic City, and Asami and Varrick build a fleet of flying mecha-suits to defend it. But Kuvira's forces attack earlier than expected. Her superweapon, now mounted on a giant mecha, devastates the Republic's navy, forcing Raiko to surrender. Korra and the airbenders capture the mecha's creator, Baatar Jr. After Korra threatens to keep him from Kuvira forever, he attempts to convince Kuvira to end the attack, but she has the mecha fire on his position, in an attempt to take out the Avatar and her allies.",
         "ru": "«Гамбит Кувиры» (англ. Kuvira’s Gambit) — одиннадцатый эпизод четвёртого сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-12-12",
@@ -3230,6 +3502,11 @@
           "source": "wikidata",
           "id": "Q67000846",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 4",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:ru",
@@ -3246,6 +3523,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -3289,6 +3569,7 @@
         "zh-Hant": "絕地反攻"
       },
       "overview": {
+        "en": "Barely surviving Kuvira's attack, Korra and her friends look for ways to take down the colossus. They discover that the exterior and joints of the behemoth mecha tank are made entirely of rarefied platinum and thus immune to metal bending. After paint bombs, lavabending, metal cables, collapsed buildings, Korra's bending, and an electromagnetic pulse set up by Varrick all fail to stop the giant mecha for long, Lin frees Hiroshi Sato, who proposes to take the mecha down from the inside. Asami, Hiroshi, and the newly engaged Varrick and Zhu Li attach plasma torches to the two remaining flight suits, then engage the colossus. After Hiroshi sacrifices his life by allowing the mecha to crush his flight suit in order to gain enough time to cut open a hole to the interior of the colossus, Korra's assault team is able to enter it.",
         "ru": "«День колосса» (англ. Day of the Colossus) — двенадцатый эпизод четвёртого сезона американского мультсериала «Легенда о Корре»."
       },
       "aired": "2014-12-19",
@@ -3309,6 +3590,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 4",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:ru",
           "id": "День колосса",
           "retrieved": "2026-12-06"
@@ -3326,6 +3612,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -3369,6 +3658,7 @@
         "zh-Hant": "最後一搏"
       },
       "overview": {
+        "en": "In the mech's control room, Korra and Kuvira fight one another. Meanwhile, Team Avatar begin to take the giant apart from the inside. Suyin and Lin disable its arm and weapon, and Bolin and Mako detonate its power source, with Mako risking and nearly losing his life to blow the colossus into several pieces. Korra and Kuvira crash-land in the city's spirit wilds, and Kuvira activates the discarded cannon, triggering a staggering and self-sustaining release of energy powered by the vines surrounding them. Leaping to block the beam of the weapon from annihilating Kuvira, Korra enters the Avatar State and channels the massive outpouring of spirit energy, redirecting it and miraculously creating a third portal into the Spirit World. Emerging into the spirit world, Kuvira and Korra commiserate over their hardships and the mistakes they have made, and Kuvira concedes defeat and is arrested upon returning to the physical world. Weeks later, at Zhu Li and Varrick's wedding, Wu announces his intent to abdicate in favor of democratic Earth states. Korra and Asami plan a trip together to the spirit world; in the last scene of the series, the two walk hand-in-hand into the new spirit portal.",
         "ru": "«Последний оплот» (англ. The Last Stand) — тринадцатый эпизод четвёртого сезона «Легенды о Корре», который завершает мультсериал."
       },
       "aired": "2014-12-19",
@@ -3389,6 +3679,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 4",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:ru",
           "id": "Последний оплот",
           "retrieved": "2026-12-06"
@@ -3406,6 +3701,881 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.ru": {
+          "source": "wikipedia:ru"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.he": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.ru": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hans": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-h2htcj8d",
+      "title": {
+        "en": "Rebel Spirit"
+      },
+      "overview": {
+        "en": "Six months after the defeat of Amon and the Equalists, Korra believes she has mastered airbending, Mako works as a policeman, Bolin fares poorly in pro-bending with the new \"Fire Ferrets\", and Asami tries to keep Future Industries intact. Team Avatar joins Tenzin and his family in a visit to the Southern Water Tribe for the winter solstice. The festivities are disrupted by the rampage of a dark spirit, which neither Korra nor Tenzin can calm or repel. Unalaq, Korra's uncle and the chief of the Northern Water Tribe ultimately assuages the spirit's anger with a \"spiritual\" form of waterbending. Despite the misgivings of her father, who has a strained relationship with his brother, Korra apprentices herself to Unalaq to continue her spiritual development, rebuffing previous mentor Tenzin in the process."
+      },
+      "aired": "2013-09-13",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 2",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-cj131687",
+      "title": {
+        "en": "The Southern Lights"
+      },
+      "overview": {
+        "en": "Korra and company journey with Unalaq and his children Desna and Eska to the South Pole, where Korra is to attempt to return the long-absent Southern Lights, at Unalaq's urging. When Korra learns that her father was once banished from the Northern Water Tribe for causing a spirit rampage, and that he and Tenzin were responsible for her seclusion in her youth, she insists on Tonraq returning home, and tensions begin to grow between herself and Tenzin. At the South Pole, Korra succeeds in returning the southern lights by opening a blocked \"spirit portal\" one of two gateways which allows access to the spirit world and regulates the flow of spiritual energy between the two worlds. Returning from the pole, Korra's party discover that Northern Water Tribe have come to occupy the south at Unalaq's direction, to initiate a \"reunification\" of the two tribes. At the Southern Air Temple, Jinora is strongly drawn to the statues of the past avatars, particular that of her grandfather Aang and an unidentified carving of another ancient Avatar."
+      },
+      "aired": "2013-09-13",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 2",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-e7q6xw8v",
+      "title": {
+        "en": "Civil Wars"
+      },
+      "overview": {
+        "en": "Part 1: As the Southerners resist Northern occupation, Unalaq offers to protect the southern portal while Korra opens its northern counterpart, claiming that this will deepen the connection between humanity and the spirits and prevent further dark spirit attacks. Eccentric Southern Tribe inventor and entrepreneur Varrick, whose business suffers from Unalaq's blockade, begins a revolt. Korra prevents an abduction of Unalaq by Southern rebels. As she tries to reconcile with her mother, Senna, and Tonraq, Unalaq appears to arrest them for conspiring to assassinate him. At the Southern Air Temple, Ikki disappears and Tenzin, Kya, and Bumi search for her while recalling their childhood with their late father, Avatar Aang. ---- Part 2: After her father is sentenced to life in prison for conspiring to assassinate Unalaq, Korra discovers that Unalaq staged the trial, as well as Tonraq's much earlier banishment from the Northern Tribe, where Tonraq had been expected to succeed as chief. With the help of her friends and Varrick, Korra frees Tonraq and other condemned rebels from prison, and extracts Bolin from an impending forced marriage to Eska. She promises to seek the United Republic's support for the Southern rebellion. At the Southern Air Temple, Ikki and Tenzin each reconcile with their siblings."
+      },
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 2",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-q96fqjda",
+      "title": {
+        "en": "Civil Wars"
+      },
+      "overview": {
+        "en": "Part 1: As the Southerners resist Northern occupation, Unalaq offers to protect the southern portal while Korra opens its northern counterpart, claiming that this will deepen the connection between humanity and the spirits and prevent further dark spirit attacks. Eccentric Southern Tribe inventor and entrepreneur Varrick, whose business suffers from Unalaq's blockade, begins a revolt. Korra prevents an abduction of Unalaq by Southern rebels. As she tries to reconcile with her mother, Senna, and Tonraq, Unalaq appears to arrest them for conspiring to assassinate him. At the Southern Air Temple, Ikki disappears and Tenzin, Kya, and Bumi search for her while recalling their childhood with their late father, Avatar Aang. ---- Part 2: After her father is sentenced to life in prison for conspiring to assassinate Unalaq, Korra discovers that Unalaq staged the trial, as well as Tonraq's much earlier banishment from the Northern Tribe, where Tonraq had been expected to succeed as chief. With the help of her friends and Varrick, Korra frees Tonraq and other condemned rebels from prison, and extracts Bolin from an impending forced marriage to Eska. She promises to seek the United Republic's support for the Southern rebellion. At the Southern Air Temple, Ikki and Tenzin each reconcile with their siblings."
+      },
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 2",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-8fc1me0t",
+      "title": {
+        "de": "Die Friedenstruppen",
+        "en": "Peacekeepers",
+        "he": "משכיני השלום",
+        "ja": "治安の維持",
+        "ru": "Миротворцы",
+        "zh": "和平衛士",
+        "zh-Hans": "和平卫士",
+        "zh-Hant": "和平衛士"
+      },
+      "overview": {
+        "en": "In Republic City, tensions between Southern and Northern Water Tribe people rise as a Southern Water Tribe cultural center is bombed. Mako, back in the police force, tries to track down the culprits while Varrick produces anti-Northern propaganda \"movers\" (motion pictures) starring Bolin. Korra fails to persuade President Raiko to send troops in support of the Southern rebellion. A conflicted Mako reveals Korra's plan to suborn General Iroh to commit the United Forces to the war to Raiko. Korra sets off on a sea voyage to the Fire Nation to seek the Fire Lord's support, but is pursued by Eska and Desna, and eventually swallowed by a gargantuan dark spirit.",
+        "ru": "«Миротворцы» (англ. Peacekeepers) — пятый эпизод второго сезона американского мультсериала «Легенда о Корре»."
+      },
+      "aired": "2013-10-04",
+      "external_ids": {
+        "imdb": "tt2268102",
+        "wikidata": "Q67000814"
+      },
+      "credits": [
+        {
+          "person": "pp-t76w6xw9",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q67000814",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 2",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:ru",
+          "id": "Миротворцы (Легенда о Корре)",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.ru": {
+          "source": "wikipedia:ru"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.he": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.ru": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hans": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-f3n5rtnx",
+      "title": {
+        "de": "Verdeckte Ermittlung",
+        "en": "The Sting",
+        "he": "העוקץ",
+        "ja": "おとり捜査",
+        "ru": "Приманка",
+        "zh": "圈套",
+        "zh-Hans": "圈套",
+        "zh-Hant": "圈套"
+      },
+      "overview": {
+        "en": "Mako and Asami investigate the theft of a shipment of Future Industries mecha-tanks bound for the Southern rebels, and enlist the Triple Threat Triads for a sting operation. They are double-crossed and find Asami's warehouses looted. In desperation, Asami sells a controlling share of Future Industries to Varrick before Mako identifies him as the instigator of the various bombings and thefts, though he lacks the evidence to convince his superiors. An amnesiac Korra washes ashore on a Fire Nation island.",
+        "ru": "«Приманка» (англ. The Sting) — шестой эпизод второго сезона американского мультсериала «Легенда о Корре»."
+      },
+      "aired": "2013-10-11",
+      "external_ids": {
+        "imdb": "tt2268108",
+        "wikidata": "Q67000815"
+      },
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q67000815",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 2",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:ru",
+          "id": "Приманка (Легенда о Корре)",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.ru": {
+          "source": "wikipedia:ru"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.he": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.ru": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hans": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-zkxg8rbf",
+      "title": {
+        "de": "Wie alles begann",
+        "en": "Beginnings",
+        "ja": "始まり",
+        "ru": "Начало начал"
+      },
+      "overview": {
+        "en": "Part 1: While being healed by the Fire Sages, Korra has visions of Wan, the first Avatar, who lived 10,000 years earlier. At this time, humans lived on the shells of the giant lion turtles to protect themselves from the spirit wilds that dominate the physical world. Wan and his friends live in poverty, under the nepotistic family that rules his city. As a form of protection, the lion turtles grant the power to bend elements for a limited time when humans venture into the wilds. After Wan violates the prohibition against bringing his bending into the city to steal food for his friends, he is banished, but allowed to keep his firebending. He survives by befriending the spirits in the forest. Two years later, while exploring, he encounters two powerful spirits battling each other. One of the spirits, Vaatu, asks Wan for assistance, when he is held down by the other, Raava. When Wan separates the two, Vaatu escapes. Raava, explains that she is the spirit of light and peace, and Vaatu is the spirit of darkness and war; by inadvertently freeing Vaatu, Wan has inadvertently initiated an age of darkness for the world. ---- Part 2: Vaatu turns other spirits dark and threatens to destroy the world. To stop Vaatu, Wan resolves to master additional elements with Raava's help, and prepare for the 'Harmonic Convergence', during which Vaatu and an increasingly weakened Raava will battle for the world's fate. Wan and Raava fail to stop a war initiated between the humans and spirits by Vaatu. At the Southern spirit portal, Wan and Raava enter the spirit world and join the battle against Vaatu by having Raava temporarily inhabit Wan. The battle goes poorly, but when the Convergence begins, Wan and Raava fuse together permanently, thereby becoming the first Avatar. After sealing Vaatu in the Tree of Time, Wan convinces the spirits to return to the spirit world and seals the portals, becoming the \"bridge\" between the two worlds. Years later, a dying Wan lies on a battlefield and apologizes to Raava for not bringing peace to the world. Raava says that their journey has just begun; they will have many lives together in the avatar cycle of reincarnation. Korra awakens, memories restored, and leaves the island to stop Unalaq's plans for the next Harmonic Convergence, which is weeks away.",
+        "ru": "«Начало начал» (англ. Beginnings) — седьмой и восьмой эпизод второго сезона американского мультсериала «Легенда о Корре»."
+      },
+      "aired": "2013-10-18",
+      "external_ids": {
+        "wikidata": "Q110158170"
+      },
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q110158170",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 2",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:ru",
+          "id": "Начало начал",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.ru": {
+          "source": "wikipedia:ru"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.ru": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-q9vfzq53",
+      "title": {
+        "en": "Beginnings"
+      },
+      "overview": {
+        "en": "Part 1: While being healed by the Fire Sages, Korra has visions of Wan, the first Avatar, who lived 10,000 years earlier. At this time, humans lived on the shells of the giant lion turtles to protect themselves from the spirit wilds that dominate the physical world. Wan and his friends live in poverty, under the nepotistic family that rules his city. As a form of protection, the lion turtles grant the power to bend elements for a limited time when humans venture into the wilds. After Wan violates the prohibition against bringing his bending into the city to steal food for his friends, he is banished, but allowed to keep his firebending. He survives by befriending the spirits in the forest. Two years later, while exploring, he encounters two powerful spirits battling each other. One of the spirits, Vaatu, asks Wan for assistance, when he is held down by the other, Raava. When Wan separates the two, Vaatu escapes. Raava, explains that she is the spirit of light and peace, and Vaatu is the spirit of darkness and war; by inadvertently freeing Vaatu, Wan has inadvertently initiated an age of darkness for the world. ---- Part 2: Vaatu turns other spirits dark and threatens to destroy the world. To stop Vaatu, Wan resolves to master additional elements with Raava's help, and prepare for the 'Harmonic Convergence', during which Vaatu and an increasingly weakened Raava will battle for the world's fate. Wan and Raava fail to stop a war initiated between the humans and spirits by Vaatu. At the Southern spirit portal, Wan and Raava enter the spirit world and join the battle against Vaatu by having Raava temporarily inhabit Wan. The battle goes poorly, but when the Convergence begins, Wan and Raava fuse together permanently, thereby becoming the first Avatar. After sealing Vaatu in the Tree of Time, Wan convinces the spirits to return to the spirit world and seals the portals, becoming the \"bridge\" between the two worlds. Years later, a dying Wan lies on a battlefield and apologizes to Raava for not bringing peace to the world. Raava says that their journey has just begun; they will have many lives together in the avatar cycle of reincarnation. Korra awakens, memories restored, and leaves the island to stop Unalaq's plans for the next Harmonic Convergence, which is weeks away."
+      },
+      "aired": "2013-10-18",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 2",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-krtd8e48",
+      "title": {
+        "de": "Wege in die Geisterwelt",
+        "en": "The Guide",
+        "he": "ההדרכה",
+        "ja": "導く者",
+        "ru": "Проводник",
+        "zh": "指引",
+        "zh-Hans": "指引",
+        "zh-Hant": "指引"
+      },
+      "overview": {
+        "en": "Korra seeks Tenzin's help to enter the spirit world; but much to Tenzin's frustration, their attempts fail; Korra is instead guided by Jinora, who proves to have a strong connection to the spirits. In Republic City, Mako continues his investigation of Varrick. When Asami goes to cheer Mako up, his apartment is raided by the police and they find evidence, planted by Varrick, that he was responsible for the thefts from Future Industries, resulting in his second arrest. At the South Pole, Unalaq fails to open the sealed North Pole portal himself, and reports to Vaatu, who promises that Korra shall come to them.",
+        "ru": "«Проводник» (англ. The Guide) — девятый эпизод второго сезона американского мультсериала «Легенда о Корре»."
+      },
+      "aired": "2013-11-01",
+      "external_ids": {
+        "imdb": "tt2268120",
+        "wikidata": "Q67000816"
+      },
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q67000816",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 2",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:ru",
+          "id": "Проводник (Легенда о Корре)",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.ru": {
+          "source": "wikipedia:ru"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.he": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.ru": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hans": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-gpmhs2xy",
+      "title": {
+        "de": "Ein neues spirituelles Zeitalter",
+        "en": "A New Spiritual Age",
+        "he": "עידן רוחני חדש",
+        "ja": "新たな精霊の時代",
+        "ru": "Новая эра духов",
+        "zh": "神靈新紀元",
+        "zh-Hans": "神灵新纪元",
+        "zh-Hant": "神靈新紀元"
+      },
+      "overview": {
+        "en": "In the spirit world with Jinora, Korra must contend with the difficult relationships between spirits. When the two are separated, Korra is transformed into a childlike version of herself. She is rescued by Iroh, who has \"retired\" into the spirit world and who teaches her that she must exert strong control over her emotions in the spirit world, among other lessons, allowing Korra to travel to the Tree of Time, where the portals meet in the spirit world. Meanwhile, Jinora finds Wan Shi Tong's library and convinces the Spirit of Knowledge to allow her to learn about the spirit portals. While learning that Vaatu's seal can indeed be broken if both portals are opened during Harmonic Convergence, Jinora learns that Wan Shi Tong is in league with Unalaq. Attempting to rescue Jinora, Korra is forced by Unalaq to open the northern portal. After a short battle, Korra is rescued by a friendly spirit and forced out of the spirit world without Jinora, whose inanimate physical body remains in a coma-like state.",
+        "ru": "«Новая эра духов» (англ. A New Spiritual Age) — десятый эпизод второго сезона американского мультсериала «Легенда о Корре»."
+      },
+      "aired": "2013-11-08",
+      "external_ids": {
+        "imdb": "tt2268124",
+        "wikidata": "Q67000817"
+      },
+      "credits": [
+        {
+          "person": "pp-t76w6xw9",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q67000817",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 2",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:ru",
+          "id": "Новая эра духов",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.ru": {
+          "source": "wikipedia:ru"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.he": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.ru": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hans": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-x8y19b4n",
+      "title": {
+        "de": "Die Nacht der tausend Sterne",
+        "en": "Night of a Thousand Stars",
+        "he": "ליל אלף הכוכבים",
+        "ja": "星の降る夜",
+        "ru": "Ночь тысячи звёзд",
+        "zh": "千星之夜",
+        "zh-Hans": "千星之夜",
+        "zh-Hant": "千星之夜"
+      },
+      "overview": {
+        "en": "Bolin visits Mako in prison, and Mako tries to warn his brother against Varrick. Disbelieving him, Bolin goes to the finale of his \"movers\" series, which President Raiko is also attending. During the performance, Bolin foils an apparent attempt to kidnap President Raiko. When he interrogates one of the kidnappers, the man incriminates Varrick, who is promptly arrested, with Mako freed. Korra warns President Raiko about Harmonic Convergence and Unalaq's plans, but President Raiko retains his army to defend Republic City. Korra turns to Varrick, who agrees to give her his personal battleship. At the South Pole, Tonraq is defeated in a grueling duel by Unalaq.",
+        "ru": "«Ночь тысячи звёзд» (англ. Night of a Thousand Stars) — одиннадцатый эпизод второго сезона американского мультсериала «Легенда о Корре»."
+      },
+      "aired": "2013-11-15",
+      "runtime_minutes": 22,
+      "external_ids": {
+        "imdb": "tt2268116",
+        "wikidata": "Q67000818"
+      },
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q67000818",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 2",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:ru",
+          "id": "Ночь тысячи звёзд",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.ru": {
+          "source": "wikipedia:ru"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.he": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.ru": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hans": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-vtrmd1xy",
+      "title": {
+        "de": "Die harmonische Konvergenz",
+        "en": "Harmonic Convergence",
+        "he": "מיזוג הרמוני",
+        "ja": "調和の収束",
+        "ru": "Гармоничное сближение",
+        "zh": "九星連珠",
+        "zh-Hans": "九星连珠",
+        "zh-Hant": "九星連珠"
+      },
+      "overview": {
+        "en": "Senna tells Korra and her friends that the Southern resistance has been defeated and Tonraq captured. Meanwhile, Jinora nears death. With Harmonic Convergence hours away, Korra and her friends stage a frontal attack on the fortified South Pole, wherein everybody except Bumi is captured. Bumi infiltrates the camp and through a series of absurdities which mirror the supposed \"tall tales\" which he often tells, annihilates all opposition, freeing Korra and her friends. Korra and numerous of her allies follow Unalaq into the portal, while Asami takes an injured Tonraq to Katara for healing. While Tenzin, Kya, and Bumi seek Jinora, Korra goes to close the portals while Mako and Bolin hold off Unalaq, who reveals that he plans to unite with Vaatu to become a Dark Avatar and rule the world. Korra is too late to close the portal and Harmonic Convergence begins; Vaatu is freed for the first time in 10,000 years.",
+        "ru": "«Гармоничное сближение» (англ. Harmonic Convergence) — двенадцатый эпизод второго сезона американского мультсериала «Легенда о Корре»."
+      },
+      "aired": "2013-11-15",
+      "external_ids": {
+        "imdb": "tt2268112",
+        "wikidata": "Q67000819"
+      },
+      "credits": [
+        {
+          "person": "pp-t76w6xw9",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q67000819",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 2",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:ru",
+          "id": "Гармоничное сближение",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.ru": {
+          "source": "wikipedia:ru"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.he": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.ru": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hans": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-xbhr1f6k",
+      "title": {
+        "de": "Finsternis bricht herein",
+        "en": "Darkness Falls",
+        "he": "אפלה יורדת",
+        "ja": "闇の到来",
+        "ru": "Тьма опускается",
+        "zh": "黑暗降臨",
+        "zh-Hans": "黑暗降临",
+        "zh-Hant": "黑暗降臨"
+      },
+      "overview": {
+        "en": "Korra tries to imprison Vaatu while Mako and Bolin attempt to keep Unalaq out of the spirit world. Aided by Desna and Eska, Unalaq overpowers Mako and Bolin, ambushes Korra, and merges with Vaatu, becoming the Dark Avatar. Korra and Unalaq then battle each other in their respective Avatar States. In the Spirit World, Tenzin and his siblings meet Iroh, who indicates how to find Jinora. The siblings then venture into the Fog of Lost Souls, which drives humans mad with their self-doubts. Kya and Bumi succumb to the fog and Tenzin nearly does as well, but is visited by a vision of Aang, by whose advice Tenzin clears the fog and frees his relatives, accepted his destiny as separate from that of his father for the first time in his life. Mako and Bolin convince Eska and Desna to free them, but cannot render aid to Korra in time; Vaatu tears Raava out of Korra and Unalaq severs her connection with her past lives. Jinora senses the destruction of Raava and goes to help. Unalaq transforms into \"Unavaatu\", a powerful dark spirit, and departs into the physical world to destroy it and remake it in a fashion of his own choosing.",
+        "ru": "«Тьма опускается» (англ. Darkness Falls) — тринадцатый эпизод второго сезона американского мультсериала «Легенда о Корре»."
+      },
+      "aired": "2013-11-22",
+      "external_ids": {
+        "imdb": "tt2268110",
+        "wikidata": "Q67000820"
+      },
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q67000820",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 2",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:ru",
+          "id": "Тьма опускается",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.ru": {
+          "source": "wikipedia:ru"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.he": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.ru": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hans": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-0xvsvyag",
+      "title": {
+        "de": "Licht in der Finsternis",
+        "en": "Light in the Dark",
+        "he": "אור באפלה",
+        "ja": "闇の中の光",
+        "ru": "Свет во тьме",
+        "zh": "黑暗之光",
+        "zh-Hans": "黑暗之光",
+        "zh-Hant": "黑暗之光"
+      },
+      "overview": {
+        "en": "Tenzin and his siblings find Korra and her friends wounded and unconscious. Unavaatu attacks Republic City. During the attack, Varrick escapes prison. In the Spirit World, Kya heals Korra, whom Tenzin leads to the Tree of Time, telling her to meditate within it. While meditating, Korra unlocks previously untapped spiritual potential and teleports to Republic City to discover a fragment of Raava within Vaatu; both spirits cannot exist without each other and one will always regrow from within the other. Jinora's spirit illuminates the fragment, and Korra withdraws Raava and purifies Unavaatu, killing Unalaq and defeating Vaatu. Tenzin, Kya, Bumi, Mako, Bolin, Desna and Eska defend Korra's body from attacking dark spirits. Korra and Raava return and use the Convergence to re-merge; the Avatar Spirit is reformed, but Korra's link with the previous Avatars appears to remain lost. After some contemplation, Korra decides to leave the spirit portals open, believing that spirits and humans can find a way to coexist and should be allowed the chance. She also declares the Southern Water Tribe to now be independent from the North as its own state. Korra and Mako break up, but pledge to remain friends.",
+        "ru": "«Свет во тьме» (англ. Light in the Dark) — четырнадцатый эпизод второго сезона американского мультсериала «Легенда о Корре»."
+      },
+      "aired": "2013-11-22",
+      "external_ids": {
+        "imdb": "tt2268122",
+        "wikidata": "Q67000821"
+      },
+      "credits": [
+        {
+          "person": "pp-6ec5sxsv",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q67000821",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The Legend of Korra season 2",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:ru",
+          "id": "Свет во тьме (Легенда о Корре)",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -3459,6 +4629,25 @@
           ]
         },
         {
+          "number": 2,
+          "episodes": [
+            "ep-h2htcj8d",
+            "ep-cj131687",
+            "ep-e7q6xw8v",
+            "ep-q96fqjda",
+            "ep-8fc1me0t",
+            "ep-f3n5rtnx",
+            "ep-zkxg8rbf",
+            "ep-q9vfzq53",
+            "ep-krtd8e48",
+            "ep-gpmhs2xy",
+            "ep-x8y19b4n",
+            "ep-vtrmd1xy",
+            "ep-xbhr1f6k",
+            "ep-0xvsvyag"
+          ]
+        },
+        {
           "number": 3,
           "episodes": [
             "ep-wyfndge4",
@@ -3501,7 +4690,7 @@
     {
       "source": "wikidata",
       "id": "Q18790",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -3526,7 +4715,27 @@
     {
       "source": "wikipedia:en",
       "id": "The Legend of Korra",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "The Legend of Korra season 1",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "The Legend of Korra season 2",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "The Legend of Korra season 3",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "The Legend of Korra season 4",
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -3662,7 +4871,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -3745,6 +4954,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -3821,6 +5033,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

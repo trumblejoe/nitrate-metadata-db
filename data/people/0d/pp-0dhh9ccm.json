@@ -6,6 +6,7 @@
     "ko": "김동욱",
     "sv": "Kim Dong-wook"
   },
+  "gender": "male",
   "external_ids": {
     "wikidata": "Q123944155"
   },
@@ -13,11 +14,14 @@
     {
       "source": "wikidata",
       "id": "Q123944155",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {

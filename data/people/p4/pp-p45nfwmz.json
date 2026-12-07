@@ -5,6 +5,21 @@
     "fr": "Bianca Nugara",
     "sv": "Bianca Nugara"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Bianca Olivia Nugara"
+    },
+    {
+      "lang": "en",
+      "name": "Biaah Nugara"
+    },
+    {
+      "lang": "en",
+      "name": "Bia Nugara"
+    }
+  ],
+  "gender": "female",
   "birth_place": "Toronto",
   "external_ids": {
     "imdb": "nm9601855",
@@ -15,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q138752859",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -31,6 +46,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -38,6 +56,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

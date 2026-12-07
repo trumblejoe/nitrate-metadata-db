@@ -7,6 +7,7 @@
     "nl": "Jack Shearer",
     "ru": "Джек Ширер"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0790436",
     "tmdb": "1228876",
@@ -16,7 +17,7 @@
     {
       "source": "wikidata",
       "id": "Q23014185",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -27,6 +28,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

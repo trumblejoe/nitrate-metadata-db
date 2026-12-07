@@ -13,6 +13,7 @@
     "ru": "Ф. Дж. Рио",
     "sv": "F.J. Rio"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0727798",
     "tmdb": "1225950",
@@ -22,7 +23,7 @@
     {
       "source": "wikidata",
       "id": "Q2331053",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -33,6 +34,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

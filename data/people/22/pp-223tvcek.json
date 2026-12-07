@@ -15,6 +15,7 @@
     "ru": "Хершель Спарбер",
     "sv": "Herschel Sparber"
   },
+  "gender": "male",
   "birth_date": "1943-10-18",
   "birth_place": "Gary",
   "external_ids": {
@@ -26,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q5744348",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -43,6 +44,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

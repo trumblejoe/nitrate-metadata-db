@@ -173,6 +173,7 @@
     "uk": "«Зоряний шлях: Ентерпрайз» (англ. Star Trek: Enterprise) — науково-фантастичний телевізійний серіал, створений Ріком Берманом і Бренном Брагою. Є шостим телевізійним серіалом (включаючи анімаційний) епопеї «Зоряний шлях».",
     "zh": "《星艦前傳》（英語：Star Trek: Enterprise，簡稱為ST:ENT或ENT）是一部将剧情设定在《星艦奇航記》的宇宙的科幻电视连续剧。于2001年9月26日在美国首映。记述联邦建立前，第一艘曲速5级的地球星舰企業號（NX-01）全体成员的历险故事。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2001-09-26",
   "last_aired": "2005-05-13",
@@ -182,12 +183,16 @@
   "networks": [
     "UPN"
   ],
+  "studios": [
+    "Warner Bros. Television Studios"
+  ],
   "genres": [
     "science_fiction",
     "action",
     "adventure"
   ],
   "runtime_minutes": 44,
+  "homepage": "https://intl.startrek.com/shows/star-trek-enterprise",
   "external_ids": {
     "imdb": "tt0244365",
     "tmdb": "314",
@@ -261,6 +266,7 @@
         "zh-Hant": "衝擊波 (下)"
       },
       "overview": {
+        "en": "As a group of Suliban take over Enterprise, Captain Archer tries to return to the 22nd century.",
         "nl": "Shockwave: Part 2 is de 26ste aflevering van de serie Star Trek: Enterprise en tevens de openingsaflevering van het tweede seizoen van de serie."
       },
       "aired": "2002-09-18",
@@ -325,6 +331,11 @@
           "retrieved": "2026-12-06"
         },
         {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
+        },
+        {
           "source": "wikipedia:nl",
           "id": "Shockwave: Part 2",
           "retrieved": "2026-12-06"
@@ -342,6 +353,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "overview.nl": {
           "source": "wikipedia:nl"
@@ -381,7 +395,7 @@
       },
       "overview": {
         "cs": "Carbon Creek (v anglickém originále Carbon Creek) je epizoda seriálu Star Trek: Enterprise. Jde o druhý díl druhé řady pátého seriálu ze světa Star Treku.",
-        "en": "\"Carbon Creek\" is the second episode of the second season of the science fiction television series Star Trek: Enterprise, the 28th episode overall. It first aired on September 25, 2002, on UPN in the United States. Only three of the main cast appear in this episode. It features a flashback story, and T'Pol tells how first contact between humans and Vulcans actually happened far earlier than the date officially celebrated. In 1957 (shortly after the launch of Sputnik) a Vulcan ship crashes in North America and the three surviving Vulcans, including her great-grandmother T'Mir, also played by Jolene Blalock, attempt to live among the local people. It was directed by James A. Contner, his second episode of Enterprise as director. It was filmed partly on location in Crestline, California.",
+        "en": "Sub-Commander T'Pol relates the tale of a Vulcan crew stranded on Earth in the 1950s.",
         "nl": "Carbon Creek is de tweede aflevering van het tweede seizoen van Star Trek: Enterprise en gaat over een aantal gestrande Vulcans op Aarde in de 20e eeuw."
       },
       "aired": "2002-09-25",
@@ -428,8 +442,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Carbon Creek (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -483,7 +497,7 @@
         "zh-Hant": "雷區"
       },
       "overview": {
-        "en": "\"Minefield\" is the twenty-ninth episode (production #203) of the science fiction television series Star Trek: Enterprise, the third episode of the second season. In this episode, which aired on UPN on October 2, 2002, the spaceship the Enterprise is rocked by an explosion, and the crew tries to deal with the situation.",
+        "en": "Enterprise snags a cloaked mine and Lieutenant Reed and Captain Archer race to disable it during first contact with the Romulan Star Empire.",
         "nl": "Minefield is de derde aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 28e aflevering van de serie, uitgezonden in 2002. In de aflevering komt een officier in gevaar bij het ontmantelen van een mijn."
       },
       "aired": "2002-10-02",
@@ -545,8 +559,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Minefield (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -605,7 +619,7 @@
       },
       "overview": {
         "cs": "Konečná (v anglickém originále Dead Stop) je epizoda seriálu Star Trek: Enterprise. Jde o čtvrtý díl druhé řady pátého seriálu ze světa Star Treku.",
-        "en": "\"Dead Stop\" is the thirtieth episode (production #204) of the science fiction television series Star Trek: Enterprise, the fourth of the second season. The episode aired on UPN on October 9, 2002. It was directed by Star Trek: Voyager cast member Roxann Dawson.",
+        "en": "Heavily damaged by the Romulan mine, Enterprise is repaired by an unmanned and automated sentient alien repair station.",
         "nl": "Dead Stop is de vierde aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 29e aflevering van de serie, voor het eerst uitgezonden in 2002."
       },
       "aired": "2002-10-09",
@@ -676,8 +690,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Dead Stop",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -740,7 +754,7 @@
         "zh-Hant": "醫療室的一夜"
       },
       "overview": {
-        "en": "\"A Night In Sickbay\" is the thirty-first episode of the American science fiction television series Star Trek: Enterprise, the fifth episode of season two. It first aired on October 16, 2002, on UPN within the United States. The episode was written by executive producers Brannon Braga and Rick Berman, and directed by David Straiton.",
+        "en": "The Captain's beagle, Porthos, becomes ill from an alien pathogen, and Captain Archer frets in Sickbay waiting for him to recover.",
         "nl": "A Night in Sickbay is de vijfde aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 30e aflevering van de serie, voor het eerst uitgezonden in 2002."
       },
       "aired": "2002-10-16",
@@ -806,8 +820,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "A Night in Sickbay",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -864,7 +878,7 @@
         "zh-Hant": "掠奪者"
       },
       "overview": {
-        "en": "\"Marauders\" is the sixth episode of the second season of the American science fiction television series Star Trek: Enterprise, the 32nd episode overall. It first aired on October 30, 2002, on UPN within the United States. The story was created by executive producers Rick Berman and Brannon Braga with a teleplay by David Wilcox. A similar premise had been included in the original pitch for Star Trek by Gene Roddenberry.",
+        "en": "Captain Archer barters for deuterium from a mining colony plagued by Klingon marauders, who are seeking deuterium as well.",
         "nl": "Marauders is de zesde aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 31e aflevering van de serie, voor het eerst uitgezonden in 2002."
       },
       "aired": "2002-10-30",
@@ -922,8 +936,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Marauders (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -980,7 +994,7 @@
         "zh-Hant": "第7個"
       },
       "overview": {
-        "en": "\"The Seventh\" is the thirty-third episode (production #207) of the television series Star Trek: Enterprise, the seventh of the second season. The episode aired on UPN on November 6, 2002. In the Star Trek universe, a spaceship has set out from Earth in the 2100s to explore the galaxy.",
+        "en": "Sub-Commander T'Pol is reactivated as a Vulcan intelligence agent, reawakening a dark secret from her past.",
         "nl": "The Seventh is de zevende aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 32e aflevering van de serie, voor het eerst uitgezonden in 2002."
       },
       "aired": "2002-11-06",
@@ -1046,8 +1060,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "The Seventh",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -1104,7 +1118,7 @@
         "zh-Hant": "通信器"
       },
       "overview": {
-        "en": "\"The Communicator\" is the thirty-fourth episode (production #208) of the television series Star Trek: Enterprise, the eighth of the second season. The episode aired on UPN on November 13, 2002. Set in the 22nd century, the starship Enterprise has set out from Earth to explore the galaxy.",
+        "en": "After an away mission, Lieutenant Reed discovers that his communicator was lost on a pre-warp planet; he and Captain Archer are then captured trying to retrieve it.",
         "nl": "The Communicator is de achtste aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 33e aflevering van de serie, voor het eerst uitgezonden in 2002."
       },
       "aired": "2002-11-13",
@@ -1166,8 +1180,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "The Communicator (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -1226,7 +1240,7 @@
       },
       "overview": {
         "cs": "Singularita (v anglickém originále Singularity) je epizoda seriálu Star Trek: Enterprise. Jde o devátý díl druhé řady pátého seriálu ze světa Star Treku.",
-        "en": "\"Singularity\" is the thirty-fifth episode (production #209) of the television series Star Trek: Enterprise, the ninth of the second season. The episode aired on UPN on November 20, 2002. The science fiction episode is set in the 22nd century of the Star Trek universe, where the NX-01 Enterprise with Captain Archer is exploring space.",
+        "en": "Enterprise charts a course through a trinary star system to investigate a black hole, and the crew find themselves suffering from a condition similar to OCD.",
         "nl": "Singularity is de negende aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 34e aflevering van de serie, voor het eerst uitgezonden in 2002."
       },
       "aired": "2002-11-20",
@@ -1293,8 +1307,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Singularity (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -1357,7 +1371,7 @@
         "zh-Hant": "黃粱一夢"
       },
       "overview": {
-        "en": "\"Vanishing Point\" is the 36th episode (production #210) of the television series Star Trek: Enterprise, the tenth of the second season. Hoshi is on an away mission which requires teleportation for evacuation. Hoshi is the communications officer aboard the starship NX-01 Enterprise, on this television show set in the 22nd century of the Star Trek science fiction universe.",
+        "en": "After her first trip through the transporter, Ensign Sato finds herself becoming incorporeal, with the crew believing she has perished.",
         "nl": "Vanishing Point is de tiende aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 35e aflevering van de serie, voor het eerst uitgezonden in 2002."
       },
       "aired": "2002-11-27",
@@ -1423,8 +1437,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Vanishing Point (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -1481,7 +1495,7 @@
         "zh-Hant": "貴重的貨船"
       },
       "overview": {
-        "en": "\"Precious Cargo\" is the thirty-seventh episode (production #211) of the American science fiction television series Star Trek: Enterprise. The episode aired on UPN on December 11, 2002. It is the eleventh episode of the series' second season.",
+        "en": "While answering a distress call, Commander Tucker is kidnapped along with a demanding alien princess.",
         "nl": "Precious Cargo is de elfde aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 36e aflevering van de serie, voor het eerst uitgezonden in 2002."
       },
       "aired": "2002-12-11",
@@ -1542,8 +1556,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Precious Cargo (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -1600,7 +1614,7 @@
         "zh-Hant": "甬道"
       },
       "overview": {
-        "en": "\"The Catwalk\" (S02, E12) is the thirty-eighth episode (production #212) of the science-fiction television series Star Trek: Enterprise. To survive a radiation storm, the entire crew of the Enterprise is forced to shelter inside one of the starship's warp nacelles. Tensions rise and the motives and strange behaviour of the passengers they took on are questioned.",
+        "en": "The Enterprise crew takes refuge inside one of the warp nacelles to avoid an inescapable radiation belt.",
         "nl": "The Catwalk is de twaalfde aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 36e aflevering van de serie, voor het eerst uitgezonden in 2002."
       },
       "aired": "2002-12-18",
@@ -1662,8 +1676,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "The Catwalk",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -1720,7 +1734,7 @@
         "zh-Hant": "黎明"
       },
       "overview": {
-        "en": "\"Dawn\" is the thirty-ninth episode (production #213) of the television series Star Trek: Enterprise, the thirteenth of the second season. The episode aired on UPN on January 8, 2003. Set in the 2100s of the Star Trek universe, the starship Enterprise has set out to explore the galaxy.",
+        "en": "Commander Tucker is fired upon by an Arkonian ship and is then stranded on a planet with his attacker.",
         "nl": "Dawn is de dertiende aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 37e aflevering van de serie, voor het eerst uitgezonden in 2003."
       },
       "aired": "2003-01-08",
@@ -1782,8 +1796,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Dawn (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -1840,7 +1854,7 @@
         "zh-Hant": "污名"
       },
       "overview": {
-        "en": "\"Stigma\" is the fortieth episode (production #214) of the television series Star Trek: Enterprise, the fourteenth of the second season. The episode aired on UPN on February 5, 2003. This science fiction episode has a story about a spacecraft crew in the 22nd century, dealing with an alien disease, and also acts as a morality play via an analogy about sexually transmitted diseases and oppressed minorities within society.",
+        "en": "Sub-Commander T'Pol learns she has Pa'nar Syndrome, contracted from her mind meld in \"Fusion\", and faces being ostracized by Vulcan society.",
         "he": "ביקום הבדיוני של \"מסע בין כוכבים\", תסמונת פא'נאר (באנגלית: Pa'nar Syndrome) היא מחלה נוירולוגית בדיונית, קטלנית לוולקנים, המועברת ביניהם במהלך מיזוג מוחות. נכון למאה ה-22, רק חלק קטן מהוולקנים מאמינים שיש להם את היכולת ליזום מיזוג מוחות, וכי מיזוג על ידי וולקנים איננו מקובל על החברה הוולקנית הכללית. לכן, אנשים הסובלים מתסמונת פא'נאר סובלים גם מסטיגמה, בדומה לנשאי וחולי HIV.",
         "nl": "Stigma is de veertiende aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 38e aflevering van de serie, voor het eerst uitgezonden in 2003."
       },
@@ -1907,8 +1921,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Stigma (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:he",
@@ -1973,7 +1987,7 @@
         "zh-Hant": "停火"
       },
       "overview": {
-        "en": "\"Cease Fire\" is the 41st episode (production #215) of the television series Star Trek: Enterprise, the 15th episode of the second season. The episode aired on UPN on February 12, 2003. The series, set in the 22nd century of the Star Trek universe, follows the crew of the starship Enterprise, as they explore the galaxy under command of Captain Jonathan Archer.",
+        "en": "Captain Archer negotiates a cease fire between the Andorians and the Vulcans.",
         "nl": "Cease Fire is de vijftiende aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 39e aflevering van de serie, voor het eerst uitgezonden in 2003."
       },
       "aired": "2003-02-12",
@@ -2040,8 +2054,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Cease Fire (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -2100,7 +2114,7 @@
       },
       "overview": {
         "cs": "Čas budoucí (v anglickém originále Future Tense) je epizoda seriálu Star Trek: Enterprise. Jde o šestnáctý díl druhé řady pátého seriálu ze světa Star Treku.",
-        "en": "\"Future Tense\" is the 42nd episode (production #216) of the television series Star Trek: Enterprise, the 16th of the second season. Set in the 22nd century of the Star Trek universe, a spaceship and its crew deal with aliens as they explore space.",
+        "en": "Enterprise finds a derelict ship, only to be attacked by both Suliban and Tholian ships.",
         "nl": "Future Tense is de zestiende aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 40e aflevering van de serie, voor het eerst uitgezonden in 2003. In deze aflevering blijkt dat de Enterprise met de vondst van een ruimteschip de aandacht van de Suliban en de Tholians hebben gekregen."
       },
       "aired": "2003-02-19",
@@ -2167,8 +2181,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Future Tense (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -2229,7 +2243,7 @@
         "zh-Hant": "監獄"
       },
       "overview": {
-        "en": "\"Canamar\" is the forty-third episode of the science fiction television series Star Trek: Enterprise, the seventeenth of the second season (production #217). The episode aired on UPN on February 26, 2003.",
+        "en": "Mistaken as smugglers, Captain Archer and Commander Tucker find themselves on a prisoner transport ship.",
         "nl": "Canamar is de 17e aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 41e aflevering van de serie, voor het eerst uitgezonden in 2003. In deze aflevering wordt een aantal bemanningsleden van de Enterprise voor smokkelaars aangezien, en worden zij op gevangenentransport gezet."
       },
       "aired": "2003-02-26",
@@ -2291,8 +2305,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Canamar",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -2343,7 +2357,7 @@
         "zh-Hant": "心靈穿越"
       },
       "overview": {
-        "en": "\"The Crossing\" is the forty-fourth episode of the television series Star Trek: Enterprise, the eighteenth of the second season. The episode aired on UPN on April 2, 2003.",
+        "en": "Incorporeal aliens attempt to take over Enterprise.",
         "nl": "The Crossing is de 18e aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 42e aflevering van de serie, voor het eerst uitgezonden in 2003."
       },
       "aired": "2003-04-02",
@@ -2366,8 +2380,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "The Crossing (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -2424,7 +2438,7 @@
         "zh-Hant": "審判"
       },
       "overview": {
-        "en": "\"Judgment\" is the nineteenth episode of the second season of Star Trek: Enterprise, the forty-fifth episode overall. It first aired April 9, 2003, on UPN.",
+        "en": "Captain Archer is arrested and imprisoned by the Klingons for allegedly conspiring against the Empire.",
         "nl": "Judgment is de 19e aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 43e aflevering van de serie, voor het eerst uitgezonden in 2003."
       },
       "aired": "2003-04-09",
@@ -2490,8 +2504,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Judgment (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -2547,7 +2561,7 @@
         "zh-Hant": "地平線號"
       },
       "overview": {
-        "en": "\"Horizon\" is the twentieth episode of the second season of the science fiction television series Star Trek: Enterprise, and originally aired on April 16, 2003, on UPN. The episode was written by André Bormanis and directed by James A. Contner. The episode's guest stars included Nicole Forester, who had previously appeared in Star Trek: Deep Space Nine; Joan Pringle; and Corey Mendell Parker.",
+        "en": "After the death of his father, Ensign Mayweather visits his family on their cargo ship and begins to reconsider his place aboard Enterprise.",
         "nl": "Horizon is de 20e aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 44e aflevering van de serie, voor het eerst uitgezonden in 2003."
       },
       "aired": "2003-04-16",
@@ -2609,8 +2623,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Horizon (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -2664,7 +2678,7 @@
         "zh-Hant": "突破"
       },
       "overview": {
-        "en": "\"The Breach\" is the twenty-first episode of the second season and forty-seventh episode of the television series Star Trek: Enterprise. It originally aired on April 23, 2003, on UPN. This episode was written by Chris Black and John Shiban from a story by Daniel McCarthy; Robert Duncan McNeill directs. Guest stars include Henry Stram, Mark Chaet, Laura Putney, D.C. Douglas and Jamison Yang alongside the main cast of the show.",
+        "en": "Due to the demands of a militant faction, Enterprise is asked to retrieve Denobulan geologists from an alien cave. Dr. Phlox must treat a patient with racist views against his people.",
         "nl": "The Breach is de 21e aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 45e aflevering van de serie, voor het eerst uitgezonden in 2003."
       },
       "aired": "2003-04-23",
@@ -2687,8 +2701,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "The Breach (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -2744,7 +2758,7 @@
         "zh-Hant": "生育伴侶"
       },
       "overview": {
-        "en": "\"Cogenitor\" is the 48th episode of the television series Star Trek: Enterprise, the 22nd episode of the second season. It originally aired April 30, 2003 on UPN.",
+        "en": "Enterprise encounters the Vissians and Commander Tucker finds himself troubled by the fact the Vissians are a three-sexed species.",
         "nl": "Cogenitor is de 22e aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 46e aflevering van de serie, voor het eerst uitgezonden in 2003."
       },
       "aired": "2003-04-30",
@@ -2823,8 +2837,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Cogenitor",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -2881,7 +2895,7 @@
       },
       "overview": {
         "cs": "Regenerace (v anglickém originále Regeneration) je epizoda seriálu Star Trek: Enterprise. Jde o dvacátý třetí díl druhé řady pátého seriálu ze světa Star Treku.",
-        "en": "\"Regeneration\" is the forty-ninth episode of the American science fiction television series Star Trek: Enterprise, the twenty-third episode of the second season. It first aired on May 7, 2003, on UPN in the United States. The episode was written by Mike Sussman and Phyllis Strong, and was directed by David Livingston. It was a follow-up to the feature film Star Trek: First Contact.",
+        "en": "A group of Borg (from Star Trek: First Contact) are revived after a century frozen in the Arctic ice.",
         "nl": "Regeneration is de 23e aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 47e aflevering van de serie, voor het eerst uitgezonden in 2003."
       },
       "aired": "2003-05-07",
@@ -2948,8 +2962,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Regeneration (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -3015,7 +3029,7 @@
         "zh-Hant": "首飛"
       },
       "overview": {
-        "en": "\"First Flight\" is the fiftieth episode of the American science fiction television series Star Trek: Enterprise, the twenty-fourth episode of the second season. It first aired on May 14, 2003, on UPN. It was written by John Shiban and Chris Black, and was directed by Star Trek: The Next Generation actor LeVar Burton (Geordi La Forge).",
+        "en": "Upon the death of a close friend, Captain Archer tells Sub-Commander T'Pol about his early career as an experimental warp engine pilot.",
         "nl": "First Flight is de 24e aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 48e aflevering van de serie, voor het eerst uitgezonden in 2003."
       },
       "aired": "2003-05-14",
@@ -3066,8 +3080,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "First Flight (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -3124,7 +3138,7 @@
         "zh-Hant": "懸賞"
       },
       "overview": {
-        "en": "\"Bounty\" is the 51st episode of Star Trek: Enterprise, the 25th episode of the second season. It presents the Tellarite aliens, seen previously in \"Journey to Babel\" of the original series. There is a Pon Farr sub-plot with T'Pol. The episode aired on UPN on May 14, 2003.",
+        "en": "A Tellarite captures Captain Archer in order to collect a reward from the Klingons who have been searching for him since the events of \"Judgment\".",
         "nl": "Bounty is de 25e aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 49e aflevering van de serie, voor het eerst uitgezonden in 2003."
       },
       "aired": "2003-05-14",
@@ -3194,8 +3208,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Bounty (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -3255,7 +3269,7 @@
       "overview": {
         "cs": "Delfská oblast (v anglickém originále The Expanse) je epizoda seriálu Star Trek: Enterprise. Jde o dvacátý šestý díl druhé řady pátého seriálu ze světa Star Treku.",
         "de": "Die Ausdehnung (Originaltitel: The Expanse) ist die 52. Episode der US-amerikanischen Science-Fiction-Fernsehserie Enterprise. Zugleich ist sie die letzte Episode der zweiten Staffel und die letzte Episode vor der Umbenennung des Serientitels in Star Trek: Enterprise. Die Handlung spielt am 24. April 2153 und bildet die wesentliche Grundlage für die dritte Staffel, die einen episodenübergreifenden Handlungsbogen erzählt.",
-        "en": "\"The Expanse\" is the fifty-second episode of Star Trek: Enterprise, the twenty-sixth episode and finale of the second season. The episode aired on UPN on May 21, 2003. The episode launched a change of direction for the series, starting with a cataclysmic attack on the Star Trek version of Earth and introducing a new alien foe, the Xindi.",
+        "en": "After an alien attack on Earth, Enterprise is refitted before being sent into the Delphic Expanse. Sub-Commander T'Pol resigns her commission with the Vulcan High Command, and Commander Tucker is troubled by the death of his sister.",
         "nl": "The Expanse is de 26e aflevering van het tweede seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 50e aflevering van de serie, voor het eerst uitgezonden in 2003."
       },
       "aired": "2003-05-21",
@@ -3317,8 +3331,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "The Expanse (Star Trek: Enterprise episode)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 2",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -3385,7 +3399,7 @@
       },
       "overview": {
         "de": "Die Xindi (Originaltitel: The Xindi) ist die 53. Episode der US-amerikanischen Science-Fiction-Fernsehserie Enterprise. Zugleich ist sie die erste Episode der dritten Staffel und die erste Episode nach der Umbenennung des Serientitels in Star Trek: Enterprise.",
-        "en": "\"The Xindi\" is the 53rd episode of the American science fiction television series Star Trek: Enterprise, the first episode of the third season. It first aired on September 10, 2003, on UPN. The episode was written by executive producers Rick Berman and Brannon Braga, and directed by Allan Kroeker.",
+        "en": "Captain Archer and Lieutenant Reed visit a mining facility in order to track down a Xindi.",
         "nl": "The Xindi is de eerste aflevering van het derde seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 51e aflevering van de serie, voor het eerst uitgezonden in 2003."
       },
       "aired": "2003-09-17",
@@ -3430,8 +3444,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "The Xindi",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -3491,7 +3505,7 @@
         "zh-Hant": "異象"
       },
       "overview": {
-        "en": "\"Anomaly\" is the 54th episode of the American science fiction television series Star Trek: Enterprise, the second episode of the third season. The episode was written by co-producer Mike Sussman and directed by David Straiton, his fifth for the show. The episode aired on UPN on September 17, 2003.",
+        "en": "The crew of Enterprise encounters the rigours of the Delphic Expanse first-hand, and deal with pirates operating from a giant cloaked alien sphere.",
         "nl": "Anomaly is de tweede aflevering van het derde seizoen van de Amerikaanse sciencefictiontelevisieserie Star Trek: Enterprise. Het is de 52e aflevering van de serie, voor het eerst uitgezonden in 2003, geregisseerd door David Straiton."
       },
       "aired": "2003-09-17",
@@ -3550,8 +3564,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Anomaly (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -3611,7 +3625,7 @@
         "zh-Hant": "滅絕"
       },
       "overview": {
-        "en": "\"Extinction\" is the 55th episode of the American science fiction television series Star Trek: Enterprise, the third episode of season three. It first aired on September 24, 2003 on UPN in the United States. This was the first episode to include the prefix \"Star Trek\" in the title of the series. Set in the 22nd century just prior to the formation of the United Federation of Planets, the series follows the adventures of Starfleet's first Warp 5 starship, Enterprise, registration NX-01.",
+        "en": "While pursuing the Xindi, three crew members are exposed to an alien virus and begin to mutate into Loque'eque, a long-dead alien race.",
         "nl": "Extinction, de derde aflevering van seizoen drie van Star Trek: Enterprise, gaat over een virus dat Jonathan Archer, Malcolm Reed en Hoshi Sato in een andere levensvorm verandert."
       },
       "aired": "2003-09-24",
@@ -3673,8 +3687,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Extinction (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -3738,7 +3752,7 @@
         "zh-Hant": "拉金"
       },
       "overview": {
-        "en": "\"Rajiin\" is the 56th episode of the American science fiction television series Star Trek: Enterprise, the fourth episode of season three. It first aired on October 1, 2003, on UPN in the United States. It was written by Brent V. Friedman and Chris Black from a story idea from Friedman and Paul Brown, and directed by Mike Vejar.",
+        "en": "A slave girl Archer rescues from an alien bazaar seeks refuge aboard Enterprise but betrays the crew instead.",
         "nl": "Rajiin is de 56e aflevering van de serie Star Trek: Enterprise. Het verhaal gaat over Rajiin, die aan boord van de USS Enterprise NX-01 wordt genomen. Seizoen drie van deze serie kent slechts één verhaal, met meerdere plots. Deze aflevering is dus slechts een onderdeel van dit verhaal."
       },
       "aired": "2003-10-01",
@@ -3804,8 +3818,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Rajiin",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -3856,7 +3870,7 @@
         "zh-Hant": "衝動"
       },
       "overview": {
-        "en": "\"Impulse\" is the fifty-seventh episode of the American science fiction television series Star Trek: Enterprise, the fifth episode of season three. The episode was written by story editor Jonathan Fernandez from a story by Fernandez and Terry Matalas. It first aired October 8, 2003 on UPN in the United States. The episode was described by Paramount Pictures as \"as close to a horror show as Star Trek gets\".",
+        "en": "Enterprise encounters a Vulcan ship whose crew has become unstable due to Trellium-D exposure. Sub-Commander T'Pol soon begins to exhibit the same symptoms.",
         "nl": "Impulse is de 56e aflevering van de serie Star Trek: Enterprise van 97 afleveringen in totaal."
       },
       "aired": "2003-10-08",
@@ -3922,8 +3936,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Impulse (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -3980,7 +3994,7 @@
         "zh-Hant": "放逐"
       },
       "overview": {
-        "en": "\"Exile\" is the fifty-eighth episode of the American science fiction television series Star Trek: Enterprise, the sixth episode of season three. It first aired on October 15, 2003 on UPN in the United States, and was the first time the show was broadcast in High Definition. The episode was written by Phyllis Strong and directed by former Star Trek: Voyager actress Roxann Dawson.",
+        "en": "A Beauty and the Beast-like tale involving Ensign Sato encountering a potentially helpful telepath on a deserted world.",
         "nl": "Exile is de 57e aflevering van de serie Star Trek: Enterprise van 97 afleveringen in totaal. Hierin biedt een telepaat aan om de USS Enterprise NX-01 te helpen bij hun zoektocht naar de Xindi, maar vraagt hiervoor een hoge prijs."
       },
       "aired": "2003-10-15",
@@ -4038,8 +4052,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Exile (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -4096,7 +4110,7 @@
         "zh-Hant": "船貨"
       },
       "overview": {
-        "en": "\"The Shipment\" is the fifty-ninth episode of the American science fiction television series Star Trek: Enterprise, the seventh episode of season three. It first aired on October 29, 2003 on UPN in the United States. The episode was written by Chris Black and Brent V. Friedman. It was directed by David Straiton, his sixth episode of the series at that point.",
+        "en": "Captain Archer learns of kemocite, a key element in a new weapon being built to destroy Earth, and seeks to follow its supply to the superweapon.",
         "nl": "The Shipment is de 58e aflevering van de serie Star Trek: Enterprise van 97 afleveringen in totaal. Hierin probeert de bemanning van de USS Enterprise NX-01 het proces van de constructie van een superwapen door de Xindi te vertragen."
       },
       "aired": "2003-10-22",
@@ -4158,8 +4172,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "The Shipment (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -4216,7 +4230,7 @@
         "zh-Hant": "模糊"
       },
       "overview": {
-        "en": "\"Twilight\" is the eighth episode of the third season of the American science fiction television series Star Trek: Enterprise, originally broadcast on UPN on November 5, 2003. It was the sixtieth episode of the series overall. It was written by co-producer Michael Sussman, and directed by former Star Trek: Voyager actor Robert Duncan McNeill.",
+        "en": "A parasite causes Captain Archer to lose his short-term memory, and he (with the help of T'Pol and Doctor Phlox) seeks a way to change the past.",
         "nl": "Twilight is de 59e aflevering van de serie Star Trek: Enterprise van 97 afleveringen in totaal. Hierin probeert de bemanning van de USS Enterprise NX-01 de laatste 6.000 mensen te beschermen en een medische procedure die het verleden ongedaan kan maken uit te voeren."
       },
       "aired": "2003-11-05",
@@ -4283,8 +4297,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Twilight (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -4341,7 +4355,7 @@
         "zh-Hant": "北邊之星"
       },
       "overview": {
-        "en": "\"North Star\" is the 61st episode of the American science fiction television series Star Trek: Enterprise, the ninth episode of the third season. It first aired on November 12, 2003, on UPN. It was written by David A. Goodman and directed by David Straiton.",
+        "en": "Investigating a planet found to be inhabited by humans, the crew find a town resembling the American \"Old West\".",
         "nl": "North Star is de 60e aflevering van de serie Star Trek: Enterprise van 97 afleveringen in totaal. Hierin stuit de bemanning van de USS Enterprise NX-01 op een kolonie van mensen die in een Wild West-setting leven. Opmerkelijk is dat blijkt dat de planeet al geruime tijd door mensen wordt bewoond, terwijl de mensheid nog niet lang in staat is om ruimtereizen te maken."
       },
       "aired": "2003-11-12",
@@ -4403,8 +4417,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "North Star (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -4461,7 +4475,7 @@
         "zh-Hant": "相似"
       },
       "overview": {
-        "en": "\"Similitude\" is the tenth episode from the third season of the science fiction television series Star Trek: Enterprise. It first aired on UPN on November 19, 2003 and was the 62nd episode in the series. Captain Archer orders a short-lived clone of Trip Tucker to be made to save Tucker's life. This episode won an Emmy for musical composition.",
+        "en": "Commander Tucker becomes comatose after an accident, and a rapid-growing clone is created for the purpose of harvesting brain tissue.",
         "nl": "Similitude is de 61e aflevering van de serie Star Trek: Enterprise van 97 afleveringen in totaal."
       },
       "aired": "2003-11-19",
@@ -4523,8 +4537,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Similitude (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -4579,7 +4593,7 @@
         "zh-Hant": "卡朋特街"
       },
       "overview": {
-        "en": "\"Carpenter Street\" is the 63rd episode of the American science fiction television series Star Trek: Enterprise, the eleventh episode of season three. It first aired on November 26, 2003, on UPN in the United States. It was written by executive producers Rick Berman and Brannon Braga and directed by Mike Vejar.",
+        "en": "With the help of Temporal Agent Daniels, Captain Archer and Sub-Commander T'Pol go back to 2004 Detroit to stop a group of Reptilians from developing a biological weapon.",
         "nl": "Carpenter Street is de 62e aflevering van de serie Star Trek: Enterprise van 97 afleveringen in totaal."
       },
       "aired": "2003-11-26",
@@ -4634,8 +4648,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Carpenter Street (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -4686,7 +4700,7 @@
         "zh-Hant": "神界"
       },
       "overview": {
-        "en": "Star Trek: Enterprise is an American science fiction television series that originally aired on the UPN network from September 26, 2001 to May 13, 2005. Until the episode \"Extinction\" towards the start of the third season, the series was called simply Enterprise without the Star Trek prefix. The series aired for 97 (DVD and original broadcast) or 98 (syndicated) episodes across four seasons, centering on the adventures of the 22nd century starship Enterprise. They are the first deep space explorers in Starfleet, using the first Warp 5 equipped vessel. It was set within the universe of the Star Trek franchise, with the series placed earlier in the chronology than Star Trek: The Original Series.",
+        "en": "Religious zealots seek to execute Captain Archer, for supposed acts of sphere desecration, after hijacking Enterprise.",
         "nl": "Chosen Realm is de 63e aflevering van de serie Star Trek: Enterprise van 97 afleveringen in totaal."
       },
       "aired": "2004-01-14",
@@ -4737,8 +4751,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Chosen Realm",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -4797,7 +4811,7 @@
       },
       "overview": {
         "cs": "Zkušební oblast (v anglickém originále Proving Ground) je epizoda seriálu Star Trek: Enterprise. Jde o třináctý díl třetí řady pátého seriálu ze světa Star Treku.",
-        "en": "\"Proving Ground\" is the thirteenth episode from the third season of the science fiction television series Star Trek: Enterprise. It is the sixty-fifth episode of the series, first airing on UPN on January 21, 2004.",
+        "en": "Xindi scientists test their new, planet-killing weapon in an asteroid field as Captain Archer is suddenly assisted by Andorians in the Delphic Expanse.",
         "nl": "Proving Ground is de 64e aflevering van de serie Star Trek: Enterprise van 97 afleveringen in totaal."
       },
       "aired": "2004-01-21",
@@ -4864,8 +4878,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Proving Ground (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -4928,7 +4942,7 @@
         "zh-Hant": "謀略"
       },
       "overview": {
-        "en": "\"Stratagem\" is the sixty-sixth episode of the science fiction television series Star Trek: Enterprise, the fourteenth episode of the third season. The episode aired on UPN on February 4, 2004. Set in the 22nd century, it follows the journey of the Starfleet spaceship Enterprise.",
+        "en": "A Xindi scientist, Degra, is tricked into giving Captain Archer information about the location of the new superweapon.",
         "nl": "Stratagem is de 65e aflevering van de serie Star Trek: Enterprise van 97 afleveringen in totaal."
       },
       "aired": "2004-02-04",
@@ -4994,8 +5008,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Stratagem (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -5052,7 +5066,7 @@
         "zh-Hant": "預兆"
       },
       "overview": {
-        "en": "\"Harbinger\" is the sixty-seventh episode of Star Trek: Enterprise, the fifteenth episode from the third season. The episode aired on UPN on February 11, 2004. \"Harbinger\" works together three plot lines in a single episode: the T'Pol-Tucker relationship, the Hayes (the MACO commander) and Reed tension and uncovering the nature of a mysterious alien discovered in an anomaly and its possible links to the expanse sphere builders. Guest star Thomas Kopache plays the alien guest and Noa Tishby plays Amanda Cole, the third in the T'Pol-Tucker love triangle.",
+        "en": "Enterprise encounters a dying alien, one of the Sphere Builders, for the first time.",
         "nl": "Harbinger is de 66e aflevering van de serie Star Trek: Enterprise van 97 afleveringen in totaal."
       },
       "aired": "2004-02-11",
@@ -5118,8 +5132,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Harbinger (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -5176,7 +5190,7 @@
         "zh-Hant": "醫生的命令"
       },
       "overview": {
-        "en": "\"Doctor's Orders\" is the sixteenth episode from the third season of the science fiction television series Star Trek: Enterprise. It is the sixty-eighth episode of the series, first airing on UPN on February 18, 2004.",
+        "en": "As Enterprise passes through a \"trans-dimensional disturbance,\" the crew is put into hibernation, leaving Doctor Phlox in control of the ship.",
         "nl": "Doctor's Orders is de 67e aflevering van de televisieserie Star Trek: Enterprise van 97 afleveringen in totaal."
       },
       "aired": "2004-02-18",
@@ -5203,8 +5217,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Doctor's Orders (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -5261,7 +5275,7 @@
         "zh-Hant": "孵化場"
       },
       "overview": {
-        "en": "\"Hatchery\" is the seventeenth episode of the third season of the American science fiction television series Star Trek: Enterprise, the 69th overall. It was written by André Bormanis and Michael Sussman, and was directed by Michael Grossman; his first episode of Star Trek. The episode aired on UPN on February 25, 2004.",
+        "en": "Captain Archer becomes overly protective of an Insectoid hatchery, to the point of endangering their mission.",
         "nl": "Hatchery is de 68e aflevering van de televisieserie Star Trek: Enterprise van 97 afleveringen in totaal."
       },
       "aired": "2004-02-25",
@@ -5320,8 +5334,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Hatchery (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -5377,7 +5391,7 @@
         "zh-Hant": "Azati主星"
       },
       "overview": {
-        "en": "\"Azati Prime\" is the eighteenth episode of the third season of the American science fiction television series Star Trek: Enterprise, the 70th overall. The episode aired on UPN on March 3, 2004. The episode was written by Manny Coto from a story developed by Coto, Rick Berman and Brannon Braga. It was directed by Allan Kroeker, his second of the season. The episode featured several guest actors, including those playing members of the Xindi Council, as well as Matt Winston who reprised his role of Temporal Agent Daniels for the second time this season.",
+        "en": "Finding the superweapon on Azati Prime, Captain Archer embarks on a suicide mission to destroy it, and Enterprise suffers a devastating attack by the Xindi.",
         "nl": "Azati Prime is de 69e aflevering van de televisieserie Star Trek: Enterprise van 97 afleveringen in totaal."
       },
       "aired": "2004-03-03",
@@ -5439,8 +5453,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Azati Prime",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -5494,7 +5508,7 @@
         "zh-Hant": "損壞"
       },
       "overview": {
-        "en": "\"Damage\" is the seventy-first episode of the science fiction television series Star Trek: Enterprise, the nineteenth episode of the third season. It is set in the 22nd century of the Star Trek universe, with Captain Archer commanding the Starfleet starship NX-01 Enterprise in its maiden flight to explore space and to meet alien species. The episode aired on UPN on April 21, 2004.",
+        "en": "Enterprise, now heavily damaged, seeks a warp coil from an alien vessel but is forced to steal it.",
         "nl": "Damage is de 70e aflevering van de televisieserie Star Trek: Enterprise van 97 afleveringen in totaal."
       },
       "aired": "2004-04-24",
@@ -5517,8 +5531,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Damage (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -5576,7 +5590,7 @@
         "zh-Hant": "為了忘卻的記憶"
       },
       "overview": {
-        "en": "\"The Forgotten\" is the seventy-second episode of the American science fiction television series Star Trek: Enterprise, the twentieth episode of season three. It first aired on April 28, 2004, on UPN in the United States.",
+        "en": "Captain Archer deals with the loss of 18 crew members and continues negotiations with two of the five Xindi species.",
         "nl": "The Forgotten is de 71e aflevering van de televisieserie Star Trek: Enterprise van 97 afleveringen in totaal."
       },
       "aired": "2004-04-28",
@@ -5646,8 +5660,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "The Forgotten (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -5706,7 +5720,7 @@
         "zh-Hant": "企業號²"
       },
       "overview": {
-        "en": "\"E²\" (pronounced \"E-Squared\") is the seventy-third episode of the American science fiction television series Star Trek: Enterprise, the twenty-first episode of season three. It first aired on May 5, 2004, on UPN in the United States. The episode was the fifth of the season written by Mike Sussman, and it was directed by Star Trek: Voyager alumnus Roxann Dawson, her fourth of the third season."
+        "en": "The Enterprise crew meet their own descendants from an alternate timeline in the past."
       },
       "aired": "2004-05-05",
       "runtime_minutes": 42,
@@ -5760,8 +5774,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "E²",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -5807,7 +5821,7 @@
         "zh-Hant": "議會"
       },
       "overview": {
-        "en": "\"The Council\" is the seventy-fourth episode of the American science fiction television series Star Trek: Enterprise, the twenty-second episode of season three. It first aired on May 12, 2004, on UPN in the United States. The episode was the fifth of the series written by Manny Coto, and it was directed by David Livingston, his fourth of the third season."
+        "en": "Captain Archer speaks at the Xindi Council, sparking a civil war for control of the superweapon."
       },
       "aired": "2004-05-12",
       "runtime_minutes": 42,
@@ -5873,8 +5887,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "The Council (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -5922,7 +5936,7 @@
         "zh-Hant": "倒計時"
       },
       "overview": {
-        "en": "\"Countdown\" is the 23rd episode of the third season of the American science fiction television series Star Trek: Enterprise and is the 76th overall episode. It first aired on May 19, 2004, on UPN in the United States. Set in the 22nd century, the series follows the adventures of the first Starfleet starship, Enterprise, registration NX-01. Season three of Enterprise features an ongoing story-line that follows an attack on Earth by aliens called the Xindi, a group of aliens that did not appear in preceding series."
+        "en": "Captain Archer seeks the support of the Aquatics in order to tip the war in their favor."
       },
       "aired": "2004-05-19",
       "runtime_minutes": 42,
@@ -5988,8 +6002,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Countdown (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -6036,7 +6050,7 @@
         "zh-Hant": "零點時刻"
       },
       "overview": {
-        "en": "\"Zero Hour\" is the twenty-fourth and season finale episode of the third season of the American science fiction television series Star Trek: Enterprise, the seventy-seventh episode overall. It first aired on May 26, 2004, on UPN within the United States. Set in the 22nd century, the series follows the adventures of the first Starfleet starship, Enterprise, registration NX-01. Season three features an ongoing story following an attack on Earth by previously unknown aliens called the Xindi."
+        "en": "The final showdown with the Reptilians and their Guardian allies occurs."
       },
       "aired": "2004-05-26",
       "runtime_minutes": 42,
@@ -6111,8 +6125,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Zero Hour (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -6163,6 +6177,9 @@
         "sv": "Storm Front, del I",
         "zh": "暴風前線 (上)",
         "zh-Hant": "暴風前線 (上)"
+      },
+      "overview": {
+        "en": "After destroying the Xindi weapon, Enterprise finds itself in the 20th century during World War II with Nazis in control of the North Eastern USA. Archer joins Silik to stop the alien Nazis, restore the timeline and end the Temporal Cold War."
       },
       "aired": "2004-10-08",
       "runtime_minutes": 42,
@@ -6220,6 +6237,11 @@
           "source": "wikidata",
           "id": "Q42595960",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -6234,6 +6256,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "runtime_minutes": {
           "source": "wikidata"
@@ -6267,6 +6292,9 @@
         "sv": "Storm Front, del II",
         "zh": "暴風前線 (下)",
         "zh-Hant": "暴風前線 (下)"
+      },
+      "overview": {
+        "en": "After destroying the Xindi weapon, Enterprise finds itself in the 20th century during World War II with Nazis in control of the North Eastern USA. Archer joins Silik to stop the alien Nazis, restore the timeline and end the Temporal Cold War."
       },
       "aired": "2004-10-15",
       "runtime_minutes": 42,
@@ -6324,6 +6352,11 @@
           "source": "wikidata",
           "id": "Q42596046",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -6338,6 +6371,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "runtime_minutes": {
           "source": "wikidata"
@@ -6373,7 +6409,7 @@
         "zh-Hant": "家鄉"
       },
       "overview": {
-        "en": "\"Home\" is the third episode of the fourth season of the American science fiction television series Star Trek: Enterprise. It first aired on October 22, 2004, on UPN in the United States. It was the second episode of the season directed by Allan Kroeker and the first in season four to be written by Michael Sussman."
+        "en": "Enterprise is welcomed home after saving Earth and the crew takes a much needed vacation. Tucker and T'Pol visit Vulcan where T'Pol must consider marriage to Koss. Erika Hernandez becomes captain of the Columbia and renews her acquaintance with Archer. Phlox encounters prejudice on Earth."
       },
       "aired": "2004-10-22",
       "runtime_minutes": 42,
@@ -6434,8 +6470,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Home (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -6487,7 +6523,7 @@
         "zh-Hant": "邊境"
       },
       "overview": {
-        "en": "\"Borderland\" is the fourth episode of the fourth season of the science fiction television series Star Trek: Enterprise. It originally aired on October 29, 2004, on UPN. The script was written by Ken LaZebnik, and was directed by David Livingston. The episode featured the first appearance of Star Trek: The Next Generation actor Brent Spiner in Enterprise. It also featured guest appearances by Bobbi Sue Luther and WWE wrestler Big Show."
+        "en": "Dr. Arik Soong restores his relationship with his genetically-enhanced \"children\"."
       },
       "aired": "2004-10-29",
       "runtime_minutes": 42,
@@ -6557,8 +6593,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Borderland (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -6607,7 +6643,7 @@
         "zh-Hant": "十二號冷藏站"
       },
       "overview": {
-        "en": "\"Cold Station 12\" is the fifth episode of the fourth season of the American science fiction television series Star Trek: Enterprise, the eighty-first episode overall. It was directed by Mike Vejar from a script by Alan Brennert, and aired on November 5, 2004, on UPN. It comprises the middle-act of a three-episode arc, preceded by \"Borderland\" and followed by \"The Augments\"."
+        "en": "A space station crew is held hostage as Dr. Arik Soong and his Augments work to obtain hundreds of Augment embryos in hopes of creating an Augment population."
       },
       "aired": "2004-11-05",
       "runtime_minutes": 42,
@@ -6673,8 +6709,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Cold Station 12",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -6723,7 +6759,7 @@
         "zh-Hant": "強化人"
       },
       "overview": {
-        "en": "\"The Augments\" is the sixth episode of the fourth season of the American science fiction television series Star Trek: Enterprise, the eighty-second episode overall. It is the last of a three-story episode arc, preceded by \"Borderland\", and \"Cold Station 12\". \"The Augments\" was directed by LeVar Burton, from a script by Michael Sussman."
+        "en": "Dr. Arik Soong finds himself overthrown as \"father\" of the Augments and Archer rushes to prevent the destruction of a Klingon colony. As a result of his dashed hopes of enhancing humans, Soong turns in a new direction of research."
       },
       "aired": "2004-11-12",
       "runtime_minutes": 42,
@@ -6789,8 +6825,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "The Augments",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -6839,7 +6875,7 @@
         "zh-Hant": "試煉場"
       },
       "overview": {
-        "en": "\"The Forge\" is the seventh episode of the fourth season of the American science-fiction television Star Trek: Enterprise, and originally aired on November 19, 2004, on UPN. Directed by Michael Grossman, the script was written by Judith and Garfield Reeves-Stevens, and formed the first part of a three-episode arc which continued in \"Awakening\" and concluded in \"Kir'Shara\".",
+        "en": "Earth's embassy on Vulcan is partially destroyed by a bomb, killing Admiral Forrest. Archer and T'Pol travel to Vulcan in search of an alleged terrorist group blamed for the explosion, of which T'Pol's mother is a member.",
         "nl": "The Forge is het eerste deel van een driedelige aflevering in seizoen 4 van de televisieserie Star Trek: Enterprise. Het is aflevering 83 van de serie (van 97 in totaal) en gaat over de Syrrannites, een groep personen die wordt belaagd door de autoriteiten op de planeet Vulcan."
       },
       "aired": "2004-11-19",
@@ -6905,8 +6941,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "The Forge (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 4",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -6963,7 +6999,7 @@
         "zh-Hant": "覺醒"
       },
       "overview": {
-        "en": "\"Awakening\" is the eighth episode of the fourth season of the American science fiction television series Star Trek: Enterprise, and originally aired on November 26, 2004, on UPN. The script was written by André Bormanis and the episode was directed by Star Trek: Voyager alumna Roxann Dawson. The episode was the first of the season for both Bormanis and Dawson. The episode is the second of a three-part episode arc which started in \"The Forge\" and concludes in \"Kir'Shara\".",
+        "en": "Archer and T'Pol find T'Pau and T'Pol's mother and learn that Archer is carrying Surak's katra.",
         "nl": "Awakening is de 84e aflevering van Star Trek: Enterprise van 97 in totaal. Het verhaal gaat over Jonathan Archer en T'Pol, die in het kamp van de Syrrannites vastzitten; een groep die mogelijk verantwoordelijk is voor een terroristische aanslag op Vulcan."
       },
       "aired": "2004-11-26",
@@ -7024,8 +7060,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Awakening (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 4",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -7081,7 +7117,7 @@
         "zh-Hant": "基爾莎拉"
       },
       "overview": {
-        "en": "\"Kir'Shara\" is the ninth episode of the fourth season of the American science fiction television series Star Trek: Enterprise. It was writer Michael Sussman's third episode of the season, while it was director David Livingston's second. The episode was the third in a three-part story arc, following on from the episodes \"The Forge\" and \"Awakening\". The title \"Kir'Shara\" refers to a Vulcan religious relic, and the three part Vulcan story arc explored themes relating to the Protestant Reformation resulting in comparisons to books such as The Da Vinci Code and The Celestine Prophecy, while the Kir'Shara itself was compared to the Nag Hammadi library.",
+        "en": "Archer and T'Pol bring back the Kir'Shara (Surak's artifact) that will lead to vast changes in the Vulcan world. T'Pol's Pa'nar Syndrome is cured by T'Pau.",
         "nl": "Kir'Shara is een aflevering uit de serie Star Trek: Enterprise. Deze aflevering is een vervolg van de aflevering Awakening."
       },
       "aired": "2004-12-03",
@@ -7108,8 +7144,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Kir'Shara",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 4",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -7163,7 +7199,7 @@
         "zh-Hant": "神匠"
       },
       "overview": {
-        "en": "\"Daedalus\" is the tenth episode of the fourth season of the American science fiction television series Star Trek: Enterprise. Set in the 22nd century, the series follows the adventures of the first Starfleet starship Enterprise, registration NX-01. In this episode, as the crew of Enterprise help Doctor Emory Erickson (Bill Cobbs) conduct experimental transporter tests, a dangerous anomaly is detected on board.",
+        "en": "Dr. Emory Erickson, inventor of the transporter, conducts a long-range experiment in order to recover his lost son.",
         "nl": "Daedalus is een aflevering van de Amerikaanse televisieserie Star Trek: Enterprise. De uitvinder van de transporter komt aan boord van de USS Enterprise NX-01 voor een experiment."
       },
       "aired": "2005-01-14",
@@ -7214,8 +7250,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Daedalus (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 4",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:nl",
@@ -7272,7 +7308,7 @@
         "zh-Hant": "觀察者效應"
       },
       "overview": {
-        "en": "\"Observer Effect\" is the eleventh episode of the fourth season of the American science fiction television series Star Trek: Enterprise and the eighty-eighth overall. It was first aired on January 21, 2005, on UPN. It was written by Judith and Garfield Reeves-Stevens, and directed by Mike Vejar. Set in the 22nd century, the series follows the adventures of the first Starfleet starship, Enterprise, registration NX-01. This episode sees alien entities test the Enterprise crew by observing their reactions to a deadly silicon-based infection. Actual first contact with these aliens – the Organians – would occur about a century later, during the events of the original series Star Trek episode \"Errand of Mercy\"."
+        "en": "Organians test the Enterprise crew by observing their reactions to a deadly silicon-based infection."
       },
       "aired": "2005-01-21",
       "runtime_minutes": 42,
@@ -7333,8 +7369,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Observer Effect (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -7384,7 +7420,7 @@
         "zh-Hant": "巴別一號星"
       },
       "overview": {
-        "en": "\"Babel One\" is the twelfth episode of the fourth season of the American science fiction television series Star Trek: Enterprise, and originally aired on UPN on January 28, 2005. The episode was written by Mike Sussman and André Bormanis, and directed by David Straiton. \"Babel One\" was the first of a three-part story which continued in the episodes \"United\" and \"The Aenar\". The arc was intended to precede the Romulan War which had been mentioned in previously aired episodes of the franchise, while \"Babel One\" was a reference to the Star Trek: The Original Series episode \"Journey to Babel\"."
+        "en": "Andorians threaten war on the Tellarites after apparently being attacked by a Tellarite vessel en route to trade talks."
       },
       "aired": "2005-01-28",
       "runtime_minutes": 42,
@@ -7454,8 +7490,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Babel One",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -7507,7 +7543,7 @@
         "zh-Hant": "聯盟"
       },
       "overview": {
-        "en": "\"United\" is the 13th episode of the fourth season of the American science fiction television series Star Trek: Enterprise and the 89th episode overall. It was first broadcast on UPN on February 4, 2005. It is the second of a three-part story which included the previous episode \"Babel One\", and the following episode, \"The Aenar\". \"United\" was written by Judith and Garfield Reeves-Stevens from a story idea by show runner Manny Coto. It was directed by David Livingston, his third of the season."
+        "en": "Archer and Shran engage in mortal combat as Archer tries to unite the Andorians and Tellarites who are being set at each other's throats by a remote-controlled Romulan vessel."
       },
       "aired": "2005-02-04",
       "runtime_minutes": 42,
@@ -7573,8 +7609,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "United (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -7623,7 +7659,7 @@
         "zh-Hant": "和平戰爭"
       },
       "overview": {
-        "en": "\"The Aenar\" is the fourteenth episode of the fourth season of the American science fiction television series Star Trek: Enterprise, and originally aired on UPN on February 11, 2005. It was written by André Bormanis from a story by Manny Coto, and was directed by Mike Vejar. \"The Aenar\" was the third installment of a three-part story which concluded the events of episodes \"Babel One\" and \"United\"."
+        "en": "The drone Romulan ship that attacked the Andorians is under the control of an Aenar, an offshoot race of the Andorians. Archer and Shran join forces to rescue the Aenar and stop the Romulan plot."
       },
       "aired": "2005-02-11",
       "runtime_minutes": 42,
@@ -7689,8 +7725,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "The Aenar",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -7740,7 +7776,7 @@
         "zh-Hant": "苦惱"
       },
       "overview": {
-        "en": "\"Affliction\" is the fifteenth episode of the fourth season of the American science fiction television series Star Trek: Enterprise, and originally aired on UPN on February 18, 2005. The script was written by Mike Sussman from a story by executive producer Manny Coto. It was the second episode of Enterprise to be directed by Michael Grossman. The episode is the first of a two-part story, which concludes with \"Divergence\"."
+        "en": "Phlox is kidnapped by the Klingons who are seeking to cure a disease caused by an attempt to create Klingon/Augment hybrids; T'Pol's mental abilities grow after she conducts her first mind meld."
       },
       "aired": "2005-02-18",
       "runtime_minutes": 42,
@@ -7809,8 +7845,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Affliction (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -7863,7 +7899,7 @@
         "zh-Hant": "越軌"
       },
       "overview": {
-        "en": "\"Divergence\" is the sixteenth episode of the fourth season of the American science fiction television series Star Trek: Enterprise. It originally aired on February 25, 2005 in the United States on UPN. It was the fourth episode of Enterprise to be written by Judith and Garfield Reeves-Stevens, and was the first episode of a Star Trek series directed by David Barrett. \"Divergence\" is the second part of a two part story, following on from \"Affliction\"."
+        "en": "With the Columbias help, the Enterprise crew grapples with sabotage to their ship as they pursue the truth behind the kidnapping of Phlox. The disease is cured, but genetic mutations will make many Klingons appear human-like for generations to come."
       },
       "aired": "2005-02-25",
       "runtime_minutes": 42,
@@ -7928,8 +7964,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Divergence (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -7981,7 +8017,7 @@
         "zh-Hant": "束縛"
       },
       "overview": {
-        "en": "\"Bound\" is the seventeenth episode of the fourth season of the American science fiction television series Star Trek: Enterprise, originally broadcast on UPN on April 15, 2005. It was written by showrunner Manny Coto, and directed by Allan Kroeker. The episode featured the return of the Orion slave girls, which had been originally seen in the original pilot of Star Trek: The Original Series, \"The Cage\"."
+        "en": "As a gift for negotiating with the Orion Syndicate, Archer receives three Orion Slave Girls, but these \"gifts\" have their own agenda. Meanwhile, Trip and T'Pol come to terms with the psychic bond that has been created between them."
       },
       "aired": "2005-04-15",
       "runtime_minutes": 42,
@@ -8042,8 +8078,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Bound (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -8091,6 +8127,9 @@
         "sv": "In a Mirror, Darkly, del I",
         "zh": "黑暗的鏡面 (上)",
         "zh-Hant": "黑暗的鏡面 (上)"
+      },
+      "overview": {
+        "en": "In the Mirror Universe, Commander Archer mutinies against Captain Forrest in order to capture a future Earth ship found in Tholian space and Archer commandeers the 23rd-century Defiant from the Tholians and uses it in a nefarious power grab."
       },
       "aired": "2005-04-22",
       "runtime_minutes": 42,
@@ -8141,6 +8180,11 @@
           "source": "wikidata",
           "id": "Q42594881",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -8155,6 +8199,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "runtime_minutes": {
           "source": "wikidata"
@@ -8189,6 +8236,9 @@
         "sv": "In a Mirror, Darkly, del II",
         "zh": "黑暗的鏡面 (下)",
         "zh-Hant": "黑暗的鏡面 (下)"
+      },
+      "overview": {
+        "en": "In the Mirror Universe, Commander Archer mutinies against Captain Forrest in order to capture a future Earth ship found in Tholian space and Archer commandeers the 23rd-century Defiant from the Tholians and uses it in a nefarious power grab."
       },
       "aired": "2005-04-29",
       "runtime_minutes": 42,
@@ -8244,6 +8294,11 @@
           "source": "wikidata",
           "id": "Q42594945",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -8258,6 +8313,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "runtime_minutes": {
           "source": "wikidata"
@@ -8295,7 +8353,7 @@
         "zh-Hant": "心魔"
       },
       "overview": {
-        "en": "\"Demons\" is the twentieth episode of the fourth season of the American science fiction television series Star Trek: Enterprise, and originally aired on May 6, 2005, on UPN. The episode was written by showrunner Manny Coto and directed by LeVar Burton. \"Demons\" is the first part of a two part story, concluding with \"Terra Prime\"."
+        "en": "A xenophobic faction of humanity threatens to undermine talks to form a new coalition of planets."
       },
       "aired": "2005-05-06",
       "runtime_minutes": 42,
@@ -8349,8 +8407,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Demons (Star Trek: Enterprise)",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -8398,7 +8456,7 @@
         "zh-Hant": "盛世地球"
       },
       "overview": {
-        "en": "\"Terra Prime\" is the 21st episode of the fourth season of the American science fiction television series Star Trek: Enterprise, and originally aired on UPN on May 13, 2005. The story was developed by Judith and Garfield Reeves-Stevens, along with André Bormanis, and developed into a script by the Reeves-Stevenses and show runner Manny Coto. The episode is the second of a two-part story, which started in \"Demons\". The episode was directed by Marvin Rush, his second for the series."
+        "en": "A human isolationist leader threatens to destroy Starfleet Command unless all aliens leave Earth immediately. His bargaining tool: a baby cloned from DNA belonging to Trip and T'Pol."
       },
       "aired": "2005-05-13",
       "runtime_minutes": 42,
@@ -8467,8 +8525,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Terra Prime",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -8517,7 +8575,7 @@
         "zh-Hant": "踏上征程"
       },
       "overview": {
-        "en": "\"These Are the Voyages...\" is the series finale of the American science fiction television series Star Trek: Enterprise. The 22nd episode of the fourth season and the 98th of the series overall, it first aired on UPN in the United States on May 13, 2005. It is a frame story in which the 22nd-century events of Star Trek: Enterprise are recounted in a 24th-century holodeck re-creation that is folded into the Star Trek: The Next Generation episode \"The Pegasus\", which aired eleven years earlier. It features guest stars Jonathan Frakes, Marina Sirtis and Jeffrey Combs, as well as a voice cameo from Brent Spiner. Series creators Rick Berman and Brannon Braga, who co-wrote the episode, conceived \"These Are the Voyages...\" as a valentine to Star Trek fans.",
+        "en": "Two centuries in the future, two crew members of the USS Enterprise (NCC-1701-D) (Commander William Riker and Counselor Deanna Troi) observe a holodeck creation of the final voyage of the NX-01 in 2161 (six years after the events of \"Terra Prime\") as it returns to Earth for decommissioning and the signing of the United Federation of Planets charter.",
         "es": "«Estos son los viajes...» (título original: «These are the voyages...») es el episodio final de la serie de televisión Star Trek: Enterprise, el vigésimo segundo de la cuarta temporada y el 98.º de la cuenta global. Fue emitido por primera vez el 13 de mayo de 2005 en Estados Unidos. La historia ocurre en forma simultánea con el episodio «La Pegasus» de la serie Star Trek: The Next Generation y está ambientada en el año 2370, cuando el comandante William Riker está dividido entre la lealtad que siente que le debe su anterior comandante y su obligación de reportarle a Picard sobre el desarrollo de un dispositivo de ocultamiento. Riker acude a la holocubierta y revisa, en busca de guía, los eventos del siglo XXII, cuando la tripulación del Enterprise comandado por el capitán Archer viaja rumbo a la Tierra para la firma de la Carta de la Federación y la formación de la Federación de Planetas Unidos.",
         "fr": "Le Dernier Voyage est le dernier épisode de la série télévisée de science-fiction Star Trek: Enterprise, diffusée sur le réseau américain UPN. C'est le 22e épisode de la quatrième saison et le 98e épisode de la série dans son ensemble. Il a été diffusé le 13 mai 2005 aux États-Unis, et a été mal accueilli par la critique et les fans.",
         "nl": "These Are the Voyages... is de 22e aflevering van het vierde seizoen van Star Trek: Enterprise, en tevens de laatste aflevering die is gemaakt van deze serie. Het verhaal gaat over William T. Riker en Deanna Troi, die een holografische simulatie gebruiken om een dilemma van Riker op te lossen. Dit programma toont de laatste missie van de USS Enterprise NX-01 voordat hij in opslag wordt geplaatst, en toont tevens de stichting van de Verenigde Federatie van Planeten.",
@@ -8600,8 +8658,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "These Are the Voyages...",
-          "retrieved": "2026-12-06"
+          "id": "Star Trek: Enterprise season 4",
+          "retrieved": "2026-12-07"
         },
         {
           "source": "wikipedia:es",
@@ -8680,12 +8738,3043 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-w3g7hmmf",
+      "title": {
+        "cs": "Setkání u Broken Bow",
+        "de": "Aufbruch ins Unbekannte",
+        "en": "Broken Bow",
+        "fi": "Ensimmäinen tehtävä",
+        "it": "Prima missione",
+        "ja": "夢への旅立ち",
+        "pl": "Broken Bow 1",
+        "ru": "Разорванный круг",
+        "zh": "干戈玉帛",
+        "zh-Hans": "干戈玉帛",
+        "zh-Hant": "干戈玉帛"
+      },
+      "overview": {
+        "cs": "Setkání u Broken Bow (v anglickém originále Broken Bow) je úvodní dvojdílná epizoda seriálu Star Trek: Enterprise. Jde o první a druhý díl první řady pátého seriálu ze světa Star Treku.",
+        "de": "Aufbruch ins Unbekannte ist der Pilotfilm der US-amerikanischen, später in Star Trek: Enterprise umbenannten Science-Fiction-Fernsehserie Enterprise, der fünften, im fiktionalen Star-Trek-Universum angesiedelten Realfilm-Fernsehserie. Die Handlung spielt im Jahr 2151 und damit über 100 Jahre vor der von Raumschiff Enterprise. 2001 entstanden und im September desselben Jahres in den USA erstausgestrahlt, strahlte ihn der deutsche Fernsehsender Sat.1 erst im März 2003 und über ein Jahr nach seiner deutschen VHS-Veröffentlichung als Auftakt zu der Serie erstmals aus. Zugleich der Auftakt zur ersten Staffel, wird der 90-minütige Film als erste und zweite Episode der Serie gezählt.",
+        "en": "Enterprise (NX-01) is launched, and Captain Archer finds himself in the middle of a Temporal Cold War involving Klingons and Suliban. * Originally shown as a Two-hour Pilot Movie, but in syndication is shown as two separate episodes.",
+        "es": "«Broken Bow» es el primer episodio en dos partes de la serie de televisión de ciencia ficción Enterprise (más tarde rebautizada como Star Trek: Enterprise). Originalmente se emitió como un episodio de doble duración, pero se dividió en dos partes para su distribución, aunque los lanzamientos en medios domésticos y streaming mantienen su formato original de un episodio. En 2001 se publicó una novelización del episodio, escrita por Diane Carey. El episodio ganó el premio Emmy 2002 por mejores efectos visuales especiales para una serie y también fue nominado por edición de sonido y maquillaje.",
+        "nl": "Broken Bow is de pilot van de serie Star Trek: Enterprise. De aflevering gaat over de eerste missie van het schip USS Enterprise NX-01 in de ruimte, waarbij hun opdracht is een gewonde Klingon naar zijn thuisplaneet Kronos te brengen. Ondertussen stuiten ze op een vijandig ras met de naam Suliban. De kapitein van het schip, Jonathan Archer moet zowel de Suliban bestrijden als zijn schip heel houden. Uiteindelijk blijkt dat hij met zijn bemanning verstrikt is geraakt in een oorlog die de Temporale Koude Oorlog heet. Hierin vechten facties met technologie uit verschillende eeuwen hun conflict door middel van manipulatie en tijdreizen uit op een niet-gezette tijdlijn, die het verloop van de continuïteit beïnvloeden. Archer weet met zijn schip en bemanning zonder al te veel kleerscheuren (tijdelijk) uit de strijd te komen.",
+        "ru": "Разорванный круг (англ. Broken Bow) — пилотный эпизод первого сезона сериала Энтерпрайз популярной научно-фантастической медиафраншизы Звёздный путь.",
+        "zh": "《干戈玉帛》（Broken Bow）是星艦奇航記剧集《星际旅行：企業號》第一季第1、2集的名称。在这两集中，人类与克林贡人实现了第一次接觸；地球联邦的第一艘星舰“企業號（NX-01）”展开首航。而进取号的船长強納森·亞契意外地发现自己被卷入了未来的一场时空冷战之中。"
+      },
+      "aired": "2001-09-26",
+      "runtime_minutes": 86,
+      "external_ids": {
+        "wikidata": "Q2629417"
+      },
+      "credits": [
+        {
+          "person": "pp-enm5cxbr",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-achskaqw",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-xwyrbhsd",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-ybpc1rz1",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-z5fwh1x6",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-aqbyd03k",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-ppdpg41a",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-4vccvwrq",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-0tt5xm83",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-y1wnhy5d",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-9n133k10",
+          "role": "director"
+        },
+        {
+          "person": "pp-vf9pssyg",
+          "role": "writer"
+        },
+        {
+          "person": "pp-enbatjah",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q2629417",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:cs",
+          "id": "Setkání u Broken Bow",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:de",
+          "id": "Aufbruch ins Unbekannte",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:es",
+          "id": "Broken Bow",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:nl",
+          "id": "Broken Bow (Star Trek)",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:ru",
+          "id": "Разорванный круг (Звёздный путь: Энтерпрайз)",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:zh",
+          "id": "干戈玉帛",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.cs": {
+          "source": "wikipedia:cs"
+        },
+        "overview.de": {
+          "source": "wikipedia:de"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.es": {
+          "source": "wikipedia:es"
+        },
+        "overview.nl": {
+          "source": "wikipedia:nl"
+        },
+        "overview.ru": {
+          "source": "wikipedia:ru"
+        },
+        "overview.zh": {
+          "source": "wikipedia:zh"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
+        },
+        "title.cs": {
+          "source": "wikidata"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.fi": {
+          "source": "wikidata"
+        },
+        "title.it": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.pl": {
+          "source": "wikidata"
+        },
+        "title.ru": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hans": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-h76jm35n",
+      "title": {
+        "en": "Broken Bow"
+      },
+      "overview": {
+        "en": "Enterprise (NX-01) is launched, and Captain Archer finds himself in the middle of a Temporal Cold War involving Klingons and Suliban. * Originally shown as a Two-hour Pilot Movie, but in syndication is shown as two separate episodes."
+      },
+      "aired": "2001-09-26",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-ackhxne3",
+      "title": {
+        "cs": "Bojuj nebo uteč",
+        "de": "Freund oder Feind",
+        "en": "Fight or Flight",
+        "it": "Vincere la paura",
+        "ja": "死のファースト・コンタクト",
+        "ru": "Бежать или сражаться",
+        "zh": "打還是跑",
+        "zh-Hant": "打還是跑"
+      },
+      "overview": {
+        "cs": "Bojuj nebo uteč (v anglickém originále Fight or Flight) je epizoda seriálu Star Trek: Enterprise. Jde o třetí díl první řady pátého seriálu ze světa Star Treku.",
+        "en": "Ensign Sato faces her fears on an alien ship whose crew was murdered, while Lieutenant Reed tries to upgrade the ship's defense system.",
+        "es": "«Fight or Flight» es el tercer episodio de la serie de televisión Star Trek: Enterprise. «Fight or Flight» fue escrito por Brannon Braga y Rick Berman. Allan Kroeker fue el director del episodio; anteriormente había dirigido «Endgame», el final de Star Trek: Voyager.",
+        "nl": "Fight or Flight is de tweede aflevering van de serie Star Trek: Enterprise van 97 in totaal.",
+        "ru": "Бежать или сражаться (англ. Fight or Flight ) — третья серия первого сезона сериала «Энтерпрайз» из саги Звёздный путь.Энтерпрайз наталкивается на заброшенный корабль, на борту несколько трупов и некоторые из них убиты явно не просто так. И возможно убийцы всё ещё неподалёку…"
+      },
+      "aired": "2001-10-03",
+      "runtime_minutes": 44,
+      "external_ids": {
+        "imdb": "tt0572209",
+        "wikidata": "Q1974429"
+      },
+      "credits": [
+        {
+          "person": "pp-zzbx1sh6",
+          "role": "guest_star",
+          "character": "T'Pol"
+        },
+        {
+          "person": "pp-jshjck18",
+          "role": "guest_star",
+          "character": "Trip Tucker"
+        },
+        {
+          "person": "pp-v9pv1zc4",
+          "role": "guest_star",
+          "character": "Malcolm Reed"
+        },
+        {
+          "person": "pp-2svmqw6q",
+          "role": "guest_star",
+          "character": "Phlox"
+        },
+        {
+          "person": "pp-19npxknz",
+          "role": "guest_star",
+          "character": "Travis Mayweather"
+        },
+        {
+          "person": "pp-tgxkk6qx",
+          "role": "guest_star",
+          "character": "Hoshi Sato"
+        },
+        {
+          "person": "pp-wrgwx0a9",
+          "role": "guest_star",
+          "character": "Jonathan Archer"
+        },
+        {
+          "person": "pp-ad09nqy5",
+          "role": "guest_star",
+          "character": "Alien Captain"
+        },
+        {
+          "person": "pp-5rg4v8jn",
+          "role": "director"
+        },
+        {
+          "person": "pp-vf9pssyg",
+          "role": "writer"
+        },
+        {
+          "person": "pp-enbatjah",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q1974429",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:cs",
+          "id": "Bojuj nebo uteč",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:es",
+          "id": "Fight or Flight (Star Trek: Enterprise)",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:nl",
+          "id": "Fight or Flight (aflevering van Star Trek: Enterprise)",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:ru",
+          "id": "Бежать или сражаться",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.cs": {
+          "source": "wikipedia:cs"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.es": {
+          "source": "wikipedia:es"
+        },
+        "overview.nl": {
+          "source": "wikipedia:nl"
+        },
+        "overview.ru": {
+          "source": "wikipedia:ru"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
+        },
+        "title.cs": {
+          "source": "wikidata"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.it": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.ru": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-5fbj7j14",
+      "title": {
+        "cs": "Tajemný nový svět",
+        "de": "Geister­geschichten",
+        "en": "Strange New World",
+        "it": "Strani, nuovi mondi",
+        "ja": "風が呼んだエイリアン",
+        "ru": "Этот странный новый мир…",
+        "zh": "陌生新世界",
+        "zh-Hant": "陌生新世界"
+      },
+      "overview": {
+        "cs": "Tajemný nový svět (v anglickém originále Strange New World) je epizoda seriálu Star Trek: Enterprise. Jde o čtvrtý díl první řady pátého seriálu ze světa Star Treku.",
+        "en": "A storm traps an away team in a cave on an alien world, and pollen spores cause them to experience psychosis.",
+        "es": "\"Strange New World\" es el cuarto episodio de la serie de televisión Star Trek: Enterprise y fue escrito por Mike Sussman y Phyllis Strong basado en una historia de los productores Brannon Braga y Rick Berman. David Livingston se desempeñó como director del episodio.",
+        "nl": "Strange New World is de derde aflevering van de serie Star Trek: Enterprise van 97 in totaal.",
+        "ru": "«Этот странный новый мир…» (англ. Strange new world...) — четвёртая серия фантастического сериала «Звёздный путь: Энтерпрайз» из саги Звёздный путь."
+      },
+      "aired": "2001-10-10",
+      "runtime_minutes": 44,
+      "external_ids": {
+        "imdb": "tt0572242",
+        "wikidata": "Q1973469"
+      },
+      "credits": [
+        {
+          "person": "pp-2svmqw6q",
+          "role": "guest_star",
+          "character": "Phlox"
+        },
+        {
+          "person": "pp-jshjck18",
+          "role": "guest_star",
+          "character": "Trip Tucker"
+        },
+        {
+          "person": "pp-zzbx1sh6",
+          "role": "guest_star",
+          "character": "T'Pol"
+        },
+        {
+          "person": "pp-v9pv1zc4",
+          "role": "guest_star",
+          "character": "Malcolm Reed"
+        },
+        {
+          "person": "pp-tgxkk6qx",
+          "role": "guest_star",
+          "character": "Hoshi Sato"
+        },
+        {
+          "person": "pp-19npxknz",
+          "role": "guest_star",
+          "character": "Travis Mayweather"
+        },
+        {
+          "person": "pp-wrgwx0a9",
+          "role": "guest_star",
+          "character": "Jonathan Archer"
+        },
+        {
+          "person": "pp-whxbnyp1",
+          "role": "director"
+        },
+        {
+          "person": "pp-w7b2wbnm",
+          "role": "writer"
+        },
+        {
+          "person": "pp-xxwzgdb9",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q1973469",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:cs",
+          "id": "Tajemný nový svět",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:es",
+          "id": "Strange New World",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:nl",
+          "id": "Strange New World",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:ru",
+          "id": "Этот странный новый мир...",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.cs": {
+          "source": "wikipedia:cs"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.es": {
+          "source": "wikipedia:es"
+        },
+        "overview.nl": {
+          "source": "wikipedia:nl"
+        },
+        "overview.ru": {
+          "source": "wikipedia:ru"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
+        },
+        "title.cs": {
+          "source": "wikidata"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.it": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.ru": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-cyp6bt2n",
+      "title": {
+        "cs": "Nečekané setkání",
+        "de": "In guter Hoffnung",
+        "en": "Unexpected",
+        "it": "Inatteso",
+        "ja": "予期せぬ侵入者",
+        "ru": "Неожиданность",
+        "zh": "出乎意料",
+        "zh-Hant": "出乎意料"
+      },
+      "overview": {
+        "cs": "Nečekané setkání (v anglickém originále Unexpected) je epizoda seriálu Star Trek: Enterprise. Jde o pátý díl první řady pátého seriálu ze světa Star Treku.",
+        "en": "Commander Tucker helps an alien crew fix their engines, has an \"interspecies encounter\" in a holodeck, and returns to find himself pregnant.",
+        "es": "\"Unexpected\" es el quinto episodio de la serie de televisión Star Trek: Enterprise. Se emitió por UPN el 17 de octubre de 2001; fue escrito por Brannon Braga y Rick Berman, con la dirección de Mike Vejar.",
+        "nl": "Unexpected is de vierde aflevering van de serie Star Trek: Enterprise van 97 in totaal.",
+        "ru": "Неожиданность (англ. Unexpected) — четвёртая серия первого сезона сериала «Энтерпрайз» из саги Звёздный путь. Энтерпрайз контактирует с Ксилирианцами, и коммандер Такер неожиданно беременеет от инопланетянки."
+      },
+      "aired": "2001-10-17",
+      "runtime_minutes": 44,
+      "external_ids": {
+        "imdb": "tt0572263",
+        "wikidata": "Q1975616"
+      },
+      "credits": [
+        {
+          "person": "pp-zzbx1sh6",
+          "role": "guest_star",
+          "character": "T'Pol"
+        },
+        {
+          "person": "pp-19npxknz",
+          "role": "guest_star",
+          "character": "Travis Mayweather"
+        },
+        {
+          "person": "pp-wrgwx0a9",
+          "role": "guest_star",
+          "character": "Jonathan Archer"
+        },
+        {
+          "person": "pp-v9pv1zc4",
+          "role": "guest_star",
+          "character": "Malcolm Reed"
+        },
+        {
+          "person": "pp-2svmqw6q",
+          "role": "guest_star",
+          "character": "Phlox"
+        },
+        {
+          "person": "pp-jshjck18",
+          "role": "guest_star",
+          "character": "Trip Tucker"
+        },
+        {
+          "person": "pp-tgxkk6qx",
+          "role": "guest_star",
+          "character": "Hoshi Sato"
+        },
+        {
+          "person": "pp-q3ab7820",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-h1ew9czz",
+          "role": "director"
+        },
+        {
+          "person": "pp-vf9pssyg",
+          "role": "writer"
+        },
+        {
+          "person": "pp-enbatjah",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q1975616",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:cs",
+          "id": "Nečekané setkání",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:es",
+          "id": "Unexpected (Star Trek: Enterprise)",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:nl",
+          "id": "Unexpected (Star Trek)",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:ru",
+          "id": "Неожиданность (Звёздный путь: Энтерпрайз)",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.cs": {
+          "source": "wikipedia:cs"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.es": {
+          "source": "wikipedia:es"
+        },
+        "overview.nl": {
+          "source": "wikipedia:nl"
+        },
+        "overview.ru": {
+          "source": "wikipedia:ru"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
+        },
+        "title.cs": {
+          "source": "wikidata"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.it": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.ru": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-2fgcqktw",
+      "title": {
+        "en": "Terra Nova",
+        "ja": "植民星テラ・ノヴァの謎",
+        "zh": "地球新星",
+        "zh-Hant": "地球新星"
+      },
+      "overview": {
+        "cs": "Terra Nova (v anglickém originále Terra Nova) je epizoda seriálu Star Trek: Enterprise. Jde o šestý díl první řady pátého seriálu ze světa Star Treku.",
+        "en": "Enterprise is sent to learn what happened to an early Human colony called Terra Nova.",
+        "es": "\"Terra Nova\" es el sexto episodio de la serie de televisión Star Trek: Enterprise, y fue escrito por Antoinette Stella a partir de una historia de los creadores Brannon Braga y Rick Berman. LeVar Burton fue el director del episodio.",
+        "hu": "A Terra Nova (latin: új föld), más néven Eta Cassiopeia III egy M osztályú (emberek által lakható) bolygó a Star Trek-univerzumban. A Star Trek: Enterprise sorozatban fordul elő először.",
+        "nl": "Terra Nova is de vijfde aflevering van de serie Star Trek: Enterprise."
+      },
+      "aired": "2001-10-24",
+      "runtime_minutes": 44,
+      "external_ids": {
+        "imdb": "tt0572244",
+        "wikidata": "Q2435282"
+      },
+      "credits": [
+        {
+          "person": "pp-wrgwx0a9",
+          "role": "guest_star",
+          "character": "Jonathan Archer"
+        },
+        {
+          "person": "pp-tgxkk6qx",
+          "role": "guest_star",
+          "character": "Hoshi Sato"
+        },
+        {
+          "person": "pp-jshjck18",
+          "role": "guest_star",
+          "character": "Trip Tucker"
+        },
+        {
+          "person": "pp-19npxknz",
+          "role": "guest_star",
+          "character": "Travis Mayweather"
+        },
+        {
+          "person": "pp-v9pv1zc4",
+          "role": "guest_star",
+          "character": "Malcolm Reed"
+        },
+        {
+          "person": "pp-zzbx1sh6",
+          "role": "guest_star",
+          "character": "T'Pol"
+        },
+        {
+          "person": "pp-2svmqw6q",
+          "role": "guest_star",
+          "character": "Phlox"
+        },
+        {
+          "person": "pp-dbs1kytp",
+          "role": "director"
+        },
+        {
+          "person": "pp-a5vmg8qa",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q2435282",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:cs",
+          "id": "Terra Nova (Star Trek: Enterprise)",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:es",
+          "id": "Terra Nova (Star Trek: Enterprise)",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:hu",
+          "id": "Terra Nova (Star Trek)",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:nl",
+          "id": "Terra Nova (Star Trek)",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.cs": {
+          "source": "wikipedia:cs"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.es": {
+          "source": "wikipedia:es"
+        },
+        "overview.hu": {
+          "source": "wikipedia:hu"
+        },
+        "overview.nl": {
+          "source": "wikipedia:nl"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-319z8jrp",
+      "title": {
+        "cs": "Střet s Andoriany",
+        "de": "Doppeltes Spiel",
+        "en": "The Andorian Incident",
+        "it": "Il caso andoriano",
+        "ja": "汚された聖地",
+        "zh": "安多利人事件",
+        "zh-Hant": "安多利人事件"
+      },
+      "overview": {
+        "cs": "Střet s Andoriany (v anglickém originále The Andorian Incident) je epizoda seriálu Star Trek: Enterprise. Jde o sedmý díl první řady pátého seriálu ze světa Star Treku.",
+        "en": "Captain Archer, Commander Tucker, and Sub-Commander T'Pol are taken hostage by Andorians in a Vulcan monastery called P'Jem.",
+        "es": "\"The Andorian Incident\" es el séptimo episodio de la serie de televisión Star Trek: Enterprise, siendo escrito por Brannon Braga, Fred Dekker y Rick Berman. Roxann Dawson fue la directora del episodio. Como uno de los episodios más significativos de la primera temporada, los eventos del episodio continuarían resonando en la tercera y cuarta temporada. Esto afectaría, en particular, a T'Pol y su familia..",
+        "nl": "The Andorian Incident is de zesde aflevering van de serie Star Trek: Enterprise van 97 afleveringen in totaal."
+      },
+      "aired": "2001-10-31",
+      "runtime_minutes": 44,
+      "external_ids": {
+        "imdb": "tt0572247",
+        "wikidata": "Q744652"
+      },
+      "credits": [
+        {
+          "person": "pp-19npxknz",
+          "role": "guest_star",
+          "character": "Travis Mayweather"
+        },
+        {
+          "person": "pp-tgxkk6qx",
+          "role": "guest_star",
+          "character": "Hoshi Sato"
+        },
+        {
+          "person": "pp-d195g0jy",
+          "role": "guest_star",
+          "character": "Thy'lek Shran"
+        },
+        {
+          "person": "pp-wrgwx0a9",
+          "role": "guest_star",
+          "character": "Jonathan Archer"
+        },
+        {
+          "person": "pp-v9pv1zc4",
+          "role": "guest_star",
+          "character": "Malcolm Reed"
+        },
+        {
+          "person": "pp-2svmqw6q",
+          "role": "guest_star",
+          "character": "Phlox"
+        },
+        {
+          "person": "pp-zzbx1sh6",
+          "role": "guest_star",
+          "character": "T'Pol"
+        },
+        {
+          "person": "pp-jshjck18",
+          "role": "guest_star",
+          "character": "Trip Tucker"
+        },
+        {
+          "person": "pp-ad09nqy5",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-q3ab7820",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-tq4mqwd8",
+          "role": "director"
+        },
+        {
+          "person": "pp-vf9pssyg",
+          "role": "writer"
+        },
+        {
+          "person": "pp-enbatjah",
+          "role": "writer"
+        },
+        {
+          "person": "pp-nk2q6y8y",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q744652",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:cs",
+          "id": "Střet s Andoriany",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:es",
+          "id": "The Andorian Incident",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:nl",
+          "id": "The Andorian Incident",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.cs": {
+          "source": "wikipedia:cs"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.es": {
+          "source": "wikipedia:es"
+        },
+        "overview.nl": {
+          "source": "wikipedia:nl"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
+        },
+        "title.cs": {
+          "source": "wikidata"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.it": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-w26g0hqp",
+      "title": {
+        "cs": "Ledy se lámou",
+        "de": "Das Eis bricht",
+        "en": "Breaking the Ice",
+        "it": "Rompere il ghiaccio",
+        "ja": "彗星は去り行くとも",
+        "zh": "破冰之旅",
+        "zh-Hant": "破冰之旅"
+      },
+      "overview": {
+        "cs": "Ledy se lámou (v anglickém originále Breaking the Ice) je epizoda seriálu Star Trek: Enterprise. Jde o osmý díl první řady pátého seriálu ze světa Star Treku.",
+        "en": "Lieutenant Reed and Ensign Mayweather extract a rare chemical on a comet while Sub-Commander T'Pol considers marriage to Koss.",
+        "es": "\"Breaking the Ice\" es el octavo episodio de la serie de televisión Star Trek: Enterprise, y fue escrito por Maria Jacquemetton y Andre Jacquemetton. Terry Windell se desempeñó como director del episodio. El episodio fue nominado al premio Emmy de 2002 por efectos visuales.",
+        "nl": "Breaking the Ice is de zevende aflevering van de serie Star Trek: Enterprise van 97 afleveringen in totaal."
+      },
+      "aired": "2001-11-07",
+      "runtime_minutes": 44,
+      "external_ids": {
+        "imdb": "tt0572182",
+        "wikidata": "Q2524188"
+      },
+      "credits": [
+        {
+          "person": "pp-wrgwx0a9",
+          "role": "guest_star",
+          "character": "Jonathan Archer"
+        },
+        {
+          "person": "pp-2svmqw6q",
+          "role": "guest_star",
+          "character": "Phlox"
+        },
+        {
+          "person": "pp-zzbx1sh6",
+          "role": "guest_star",
+          "character": "T'Pol"
+        },
+        {
+          "person": "pp-v9pv1zc4",
+          "role": "guest_star",
+          "character": "Malcolm Reed"
+        },
+        {
+          "person": "pp-19npxknz",
+          "role": "guest_star",
+          "character": "Travis Mayweather"
+        },
+        {
+          "person": "pp-tgxkk6qx",
+          "role": "guest_star",
+          "character": "Hoshi Sato"
+        },
+        {
+          "person": "pp-jshjck18",
+          "role": "guest_star",
+          "character": "Trip Tucker"
+        },
+        {
+          "person": "pp-czr0hap7",
+          "role": "director"
+        },
+        {
+          "person": "pp-gmx7ctks",
+          "role": "writer"
+        },
+        {
+          "person": "pp-3g00233b",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q2524188",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:cs",
+          "id": "Ledy se lámou",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:es",
+          "id": "Breaking the Ice",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:nl",
+          "id": "Breaking the Ice",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.cs": {
+          "source": "wikipedia:cs"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.es": {
+          "source": "wikipedia:es"
+        },
+        "overview.nl": {
+          "source": "wikipedia:nl"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
+        },
+        "title.cs": {
+          "source": "wikidata"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.it": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-0peem5fm",
+      "title": {
+        "cs": "Civilizace",
+        "de": "Die Saat",
+        "en": "Civilization",
+        "it": "Una questione di civiltà",
+        "ja": "狙われた星アカーリ",
+        "zh": "文明",
+        "zh-Hant": "文明"
+      },
+      "overview": {
+        "cs": "Civilizace (v anglickém originále Civilization) je epizoda seriálu Star Trek: Enterprise. Jde o devátý díl první řady pátého seriálu ze světa Star Treku. Poprvé byla vysílána 14. listopadu 2001 v USA.",
+        "en": "Captain Archer and an away team go undercover to a pre-industrial civilization in order to investigate an unexpected sensor reading.",
+        "es": "\"Civilización\" es el noveno episodio de la serie de televisión Star Trek: Enterprise, y fue escrito por Phyllis Strong y Michael Sussman. Mike Vejar fue el director del episodio.",
+        "nl": "Civilization is de achtste aflevering van de serie Star Trek: Enterprise van 97 in totaal."
+      },
+      "aired": "2001-11-14",
+      "runtime_minutes": 44,
+      "external_ids": {
+        "imdb": "tt0572190",
+        "wikidata": "Q2364567"
+      },
+      "credits": [
+        {
+          "person": "pp-tgxkk6qx",
+          "role": "guest_star",
+          "character": "Hoshi Sato"
+        },
+        {
+          "person": "pp-wrgwx0a9",
+          "role": "guest_star",
+          "character": "Jonathan Archer"
+        },
+        {
+          "person": "pp-jshjck18",
+          "role": "guest_star",
+          "character": "Trip Tucker"
+        },
+        {
+          "person": "pp-2svmqw6q",
+          "role": "guest_star",
+          "character": "Phlox"
+        },
+        {
+          "person": "pp-v9pv1zc4",
+          "role": "guest_star",
+          "character": "Malcolm Reed"
+        },
+        {
+          "person": "pp-zzbx1sh6",
+          "role": "guest_star",
+          "character": "T'Pol"
+        },
+        {
+          "person": "pp-19npxknz",
+          "role": "guest_star",
+          "character": "Travis Mayweather"
+        },
+        {
+          "person": "pp-q3ab7820",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-h1ew9czz",
+          "role": "director"
+        },
+        {
+          "person": "pp-w7b2wbnm",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q2364567",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:cs",
+          "id": "Civilizace (Star Trek: Enterprise)",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:es",
+          "id": "Civilization (Star Trek: Enterprise)",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:nl",
+          "id": "Civilization (Star Trek)",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.cs": {
+          "source": "wikipedia:cs"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.es": {
+          "source": "wikipedia:es"
+        },
+        "overview.nl": {
+          "source": "wikipedia:nl"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
+        },
+        "title.cs": {
+          "source": "wikidata"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.it": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-3rv49whs",
+      "title": {
+        "cs": "Dítě Štěstěny",
+        "de": "Familienbande",
+        "en": "Fortunate Son",
+        "it": "I figli dello spazio",
+        "ja": "復讐の連鎖",
+        "zh": "幸運之歌",
+        "zh-Hant": "幸運之歌"
+      },
+      "overview": {
+        "cs": "Dítě Štěstěny (v anglickém originále Fortunate Son) je epizoda seriálu Star Trek: Enterprise. Jde o desátý díl první řady pátého seriálu ze světa Star Treku.",
+        "en": "The cargo ship Fortunate is damaged by Nausicaan pirates and Enterprise offers a helping hand, only to find the acting-captain has secret plans.",
+        "es": "\"Fortunate Son\" es el décimo episodio de la serie de televisión Star Trek: Enterprise, y fue escrito por James Duff. LeVar Burton fue el director del episodio.",
+        "nl": "Fortunate Son is de tiende aflevering van de serie Star Trek: Enterprise van 97 in totaal."
+      },
+      "aired": "2001-11-21",
+      "runtime_minutes": 44,
+      "external_ids": {
+        "imdb": "tt0572211",
+        "wikidata": "Q2390392"
+      },
+      "credits": [
+        {
+          "person": "pp-v9pv1zc4",
+          "role": "guest_star",
+          "character": "Malcolm Reed"
+        },
+        {
+          "person": "pp-19npxknz",
+          "role": "guest_star",
+          "character": "Travis Mayweather"
+        },
+        {
+          "person": "pp-tgxkk6qx",
+          "role": "guest_star",
+          "character": "Hoshi Sato"
+        },
+        {
+          "person": "pp-2svmqw6q",
+          "role": "guest_star",
+          "character": "Phlox"
+        },
+        {
+          "person": "pp-wrgwx0a9",
+          "role": "guest_star",
+          "character": "Jonathan Archer"
+        },
+        {
+          "person": "pp-zzbx1sh6",
+          "role": "guest_star",
+          "character": "T'Pol"
+        },
+        {
+          "person": "pp-jshjck18",
+          "role": "guest_star",
+          "character": "Trip Tucker"
+        },
+        {
+          "person": "pp-q3ab7820",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-dbs1kytp",
+          "role": "director"
+        },
+        {
+          "person": "pp-63048mb3",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q2390392",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:cs",
+          "id": "Dítě Štěstěny",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:es",
+          "id": "Fortunate Son (Star Trek: Enterprise)",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:nl",
+          "id": "Fortunate Son (Star Trek)",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.cs": {
+          "source": "wikipedia:cs"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.es": {
+          "source": "wikipedia:es"
+        },
+        "overview.nl": {
+          "source": "wikipedia:nl"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
+        },
+        "title.cs": {
+          "source": "wikidata"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.it": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-phz8a91h",
+      "title": {
+        "cs": "Studená fronta",
+        "de": "Kalter Krieg",
+        "en": "Cold Front",
+        "it": "Guerra temporale",
+        "ja": "時を見つめる男",
+        "zh": "冷戰前線",
+        "zh-Hans": "冷锋",
+        "zh-Hant": "冷戰前線"
+      },
+      "overview": {
+        "cs": "Studená fronta (v anglickém originále Cold Front) je epizoda seriálu Star Trek: Enterprise. Jde o jedenáctý díl první řady pátého seriálu ze světa Star Treku.",
+        "en": "Captain Archer learns that Crewman Daniels is covertly helping to fight the Temporal Cold War against Silik and members of the Suliban Cabal.",
+        "es": "\"Cold Front\" es el undécimo episodio de la serie de televisión Star Trek: Enterprise. Fue escrito por Stephen Beck y Tim Finch con Robert Duncan McNeill sirviendo como director. El episodio revela más sobre el arco argumental de la Guerra Fría Temporal presentado por primera vez en \"Broken Bow\", donde el Capitán Archer se enfrenta a un miembro de su tripulación que afirma ser de novecientos años en el futuro y está allí para capturar a un agente Suliban que ha abordado la Enterprise.",
+        "nl": "Cold Front is de tiende aflevering van de serie Star Trek: Enterprise van 97 in totaal."
+      },
+      "aired": "2001-11-28",
+      "runtime_minutes": 44,
+      "external_ids": {
+        "imdb": "tt0572192",
+        "wikidata": "Q2139300"
+      },
+      "credits": [
+        {
+          "person": "pp-19npxknz",
+          "role": "guest_star",
+          "character": "Travis Mayweather"
+        },
+        {
+          "person": "pp-v9pv1zc4",
+          "role": "guest_star",
+          "character": "Malcolm Reed"
+        },
+        {
+          "person": "pp-tgxkk6qx",
+          "role": "guest_star",
+          "character": "Hoshi Sato"
+        },
+        {
+          "person": "pp-jshjck18",
+          "role": "guest_star",
+          "character": "Trip Tucker"
+        },
+        {
+          "person": "pp-wrgwx0a9",
+          "role": "guest_star",
+          "character": "Jonathan Archer"
+        },
+        {
+          "person": "pp-zzbx1sh6",
+          "role": "guest_star",
+          "character": "T'Pol"
+        },
+        {
+          "person": "pp-2svmqw6q",
+          "role": "guest_star",
+          "character": "Phlox"
+        },
+        {
+          "person": "pp-rc476ywz",
+          "role": "director"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q2139300",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:cs",
+          "id": "Studená fronta (Star Trek: Enterprise)",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:es",
+          "id": "Cold Front",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:nl",
+          "id": "Cold Front",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.cs": {
+          "source": "wikipedia:cs"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.es": {
+          "source": "wikipedia:es"
+        },
+        "overview.nl": {
+          "source": "wikipedia:nl"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
+        },
+        "title.cs": {
+          "source": "wikidata"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.it": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hans": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-072svmh5",
+      "title": {
+        "en": "Silent Enemy"
+      },
+      "overview": {
+        "en": "Ensign Sato tries to find out what Lieutenant Reed's favorite food is, while Captain Archer deals with a secretive and aggressive alien first contact."
+      },
+      "aired": "2001-12-12",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-mztqah11",
+      "title": {
+        "en": "Dear Doctor"
+      },
+      "overview": {
+        "en": "Doctor Phlox and Captain Archer must decide the fate of two species suffering from an evolutionary pandemic."
+      },
+      "aired": "2002-01-16",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-w4vm0mc9",
+      "title": {
+        "en": "Sleeping Dogs"
+      },
+      "overview": {
+        "en": "Ensign Sato, Lieutenant Reed and Sub-Commander T'Pol attempt to help an unresponsive Klingon ship escape the crushing pressures of a gas giant."
+      },
+      "aired": "2002-01-23",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-dsmq86g8",
+      "title": {
+        "cs": "Stíny P'Jem",
+        "de": "Im Schatten von P'Jem",
+        "en": "Shadows of P'Jem",
+        "it": "Le ombre di P'Jem",
+        "ja": "恩讐を越えて",
+        "zh": "神廟陰霾",
+        "zh-Hant": "神廟陰霾"
+      },
+      "overview": {
+        "cs": "Stíny P'Jem (v anglickém originále Shadows of P'Jem) je epizoda seriálu Star Trek: Enterprise. Jde o patnáctý díl první řady pátého seriálu ze světa Star Treku.",
+        "en": "Sub-Commander T'Pol is recalled to Vulcan. During her final away mission, she and Captain Archer are kidnapped, leading to another confrontation between Vulcans and Andorians.",
+        "nl": "Shadows of P'Jem is de veertiende aflevering van de serie Star Trek: Enterprise van 97 in totaal. In deze aflevering worden kapitein Jonathan Archer en overste T'Pol gevangengenomen op een planeet waar oorlog is, in het Coridaanse zonnestelsel."
+      },
+      "aired": "2002-02-06",
+      "runtime_minutes": 44,
+      "external_ids": {
+        "imdb": "tt0572232",
+        "wikidata": "Q2324529"
+      },
+      "credits": [
+        {
+          "person": "pp-d195g0jy",
+          "role": "guest_star",
+          "character": "Thy'lek Shran"
+        },
+        {
+          "person": "pp-h1ew9czz",
+          "role": "director"
+        },
+        {
+          "person": "pp-vf9pssyg",
+          "role": "writer"
+        },
+        {
+          "person": "pp-enbatjah",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q2324529",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:cs",
+          "id": "Stíny P'Jem",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:nl",
+          "id": "Shadows of P'Jem",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.cs": {
+          "source": "wikipedia:cs"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.nl": {
+          "source": "wikipedia:nl"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
+        },
+        "title.cs": {
+          "source": "wikidata"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.it": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-v8ch172v",
+      "title": {
+        "cs": "Raketoplán jedna",
+        "de": "Allein",
+        "en": "Shuttlepod One",
+        "it": "Navetta uno",
+        "ja": "引き裂かれたクルー",
+        "zh": "穿梭機1號",
+        "zh-Hant": "穿梭機1號"
+      },
+      "overview": {
+        "cs": "Raketoplán jedna (v anglickém originále Shuttlepod One) je epizoda seriálu Star Trek: Enterprise. Jde o šestnáctý díl první řady pátého seriálu ze světa Star Treku.",
+        "en": "After finding debris from Enterprise, Lieutenant Reed and Commander Tucker are stranded in a shuttlepod far from help.",
+        "nl": "Shuttlepod One is de vijftiende aflevering van de serie Star Trek: Enterprise van 97 in totaal. In deze aflevering moeten luitenant Malcolm Reed en Trip Tucker zien te overleven in een Shuttle waarin het ijzig koud is en te weinig zuurstof om lang te overleven. En dat terwijl hun moederschip, de Enterprise, geen idee heeft van hun alsmaar verslechterende situatie."
+      },
+      "aired": "2002-02-13",
+      "runtime_minutes": 44,
+      "external_ids": {
+        "imdb": "tt0763253",
+        "wikidata": "Q762939"
+      },
+      "credits": [
+        {
+          "person": "pp-wrgwx0a9",
+          "role": "guest_star",
+          "character": "Jonathan Archer"
+        },
+        {
+          "person": "pp-2svmqw6q",
+          "role": "guest_star",
+          "character": "Phlox"
+        },
+        {
+          "person": "pp-zzbx1sh6",
+          "role": "guest_star",
+          "character": "T'Pol"
+        },
+        {
+          "person": "pp-v9pv1zc4",
+          "role": "guest_star",
+          "character": "Malcolm Reed"
+        },
+        {
+          "person": "pp-19npxknz",
+          "role": "guest_star",
+          "character": "Travis Mayweather"
+        },
+        {
+          "person": "pp-tgxkk6qx",
+          "role": "guest_star",
+          "character": "Hoshi Sato"
+        },
+        {
+          "person": "pp-jshjck18",
+          "role": "guest_star",
+          "character": "Trip Tucker"
+        },
+        {
+          "person": "pp-whxbnyp1",
+          "role": "director"
+        },
+        {
+          "person": "pp-vf9pssyg",
+          "role": "writer"
+        },
+        {
+          "person": "pp-enbatjah",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q762939",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:cs",
+          "id": "Raketoplán jedna",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:nl",
+          "id": "Shuttlepod One",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.cs": {
+          "source": "wikipedia:cs"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.nl": {
+          "source": "wikipedia:nl"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
+        },
+        "title.cs": {
+          "source": "wikidata"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.it": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-jnkfpyjw",
+      "title": {
+        "en": "Fusion"
+      },
+      "overview": {
+        "en": "Enterprise encounters a crew of emotional Vulcans; Sub-Commander T'Pol experiences an illicit mind meld, with unsettling results."
+      },
+      "aired": "2002-02-20",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-jz6n11je",
+      "title": {
+        "en": "Rogue Planet"
+      },
+      "overview": {
+        "en": "While exploring an uncharted planet, Enterprise crew members encounter a group of aliens who are hunting down indigenous creatures (Wraiths) for sport. Stephanie Niznik guest stars as the wraith alien."
+      },
+      "aired": "2002-02-27",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-g7xmx60h",
+      "title": {
+        "cs": "Zisk",
+        "de": "Raumpiraten",
+        "en": "Acquisition",
+        "it": "Acquisizione",
+        "ja": "獲物たちの罠",
+        "zh": "證據採集",
+        "zh-Hant": "證據採集"
+      },
+      "overview": {
+        "cs": "Zisk (v anglickém originále Acquisition) je epizoda seriálu Star Trek: Enterprise. Jde o devatenáctý díl první řady pátého seriálu ze světa Star Treku.",
+        "en": "A group of Ferengi hijack Enterprise, but Commander Tucker, Captain Archer and Sub-Commander T'Pol resist the pirates in order to win back their ship.",
+        "nl": "Acquisition is de achttiende aflevering van de serie Star Trek: Enterprise van 97 in totaal."
+      },
+      "aired": "2002-03-27",
+      "runtime_minutes": 44,
+      "external_ids": {
+        "imdb": "tt0572173",
+        "wikidata": "Q2787702"
+      },
+      "credits": [
+        {
+          "person": "pp-zzbx1sh6",
+          "role": "guest_star",
+          "character": "T'Pol"
+        },
+        {
+          "person": "pp-v9pv1zc4",
+          "role": "guest_star",
+          "character": "Malcolm Reed"
+        },
+        {
+          "person": "pp-jshjck18",
+          "role": "guest_star",
+          "character": "Trip Tucker"
+        },
+        {
+          "person": "pp-wrgwx0a9",
+          "role": "guest_star",
+          "character": "Jonathan Archer"
+        },
+        {
+          "person": "pp-2svmqw6q",
+          "role": "guest_star",
+          "character": "Phlox"
+        },
+        {
+          "person": "pp-d195g0jy",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-tgxkk6qx",
+          "role": "guest_star",
+          "character": "Hoshi Sato"
+        },
+        {
+          "person": "pp-w0da7ztm",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-19npxknz",
+          "role": "guest_star",
+          "character": "Travis Mayweather"
+        },
+        {
+          "person": "pp-54rwppr7",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-fz51819p",
+          "role": "director"
+        },
+        {
+          "person": "pp-gmx7ctks",
+          "role": "writer"
+        },
+        {
+          "person": "pp-3g00233b",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q2787702",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:cs",
+          "id": "Zisk (Star Trek: Enterprise)",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:nl",
+          "id": "Acquisition",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.cs": {
+          "source": "wikipedia:cs"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.nl": {
+          "source": "wikipedia:nl"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
+        },
+        "title.cs": {
+          "source": "wikidata"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.it": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-ffjtfwxb",
+      "title": {
+        "cs": "Tajemství oázy",
+        "de": "Schiff der Geister",
+        "en": "Oasis",
+        "fr": "Vaisseau fantôme",
+        "it": "Oasi",
+        "ja": "閉ざされたオアシス",
+        "zh": "綠洲",
+        "zh-Hant": "綠洲"
+      },
+      "overview": {
+        "cs": "Tajemství oázy (v anglickém originále Oasis) je epizoda seriálu Star Trek: Enterprise. Jde o dvacátý díl první řady pátého seriálu ze světa Star Treku.",
+        "en": "Captain Archer and an away team find a mysterious crew apparently alive on a ship that crash-landed years ago. René Auberjonois, from Deep Space Nine, guest stars as their leader.",
+        "nl": "Oasis is de negentiende aflevering van de serie Star Trek: Enterprise van 97 in totaal."
+      },
+      "aired": "2002-04-03",
+      "runtime_minutes": 44,
+      "external_ids": {
+        "imdb": "tt0572226",
+        "wikidata": "Q2313211"
+      },
+      "credits": [
+        {
+          "person": "pp-tgxkk6qx",
+          "role": "guest_star",
+          "character": "Hoshi Sato"
+        },
+        {
+          "person": "pp-jshjck18",
+          "role": "guest_star",
+          "character": "Trip Tucker"
+        },
+        {
+          "person": "pp-2svmqw6q",
+          "role": "guest_star",
+          "character": "Phlox"
+        },
+        {
+          "person": "pp-v9pv1zc4",
+          "role": "guest_star",
+          "character": "Malcolm Reed"
+        },
+        {
+          "person": "pp-zzbx1sh6",
+          "role": "guest_star",
+          "character": "T'Pol"
+        },
+        {
+          "person": "pp-19npxknz",
+          "role": "guest_star",
+          "character": "Travis Mayweather"
+        },
+        {
+          "person": "pp-wrgwx0a9",
+          "role": "guest_star",
+          "character": "Jonathan Archer"
+        },
+        {
+          "person": "pp-1ny39ce2",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-49pc7m9q",
+          "role": "director"
+        },
+        {
+          "person": "pp-nws32ma0",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q2313211",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:cs",
+          "id": "Tajemství oázy",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:nl",
+          "id": "Oasis (Star Trek)",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.cs": {
+          "source": "wikipedia:cs"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.nl": {
+          "source": "wikipedia:nl"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
+        },
+        "title.cs": {
+          "source": "wikidata"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.fr": {
+          "source": "wikidata"
+        },
+        "title.it": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-4nfche6m",
+      "title": {
+        "cs": "Zadrženi",
+        "de": "In sicherem Gewahrsam",
+        "en": "Detained",
+        "it": "Prigionieri",
+        "ja": "テンダーの虜囚",
+        "zh": "集中營",
+        "zh-Hant": "集中營"
+      },
+      "overview": {
+        "cs": "Zadrženi (v anglickém originále Detained) je epizoda seriálu Star Trek: Enterprise. Jde o dvacátý první díl první řady pátého seriálu ze světa Star Treku.",
+        "en": "Captain Archer and Ensign Mayweather find themselves imprisoned in a Suliban internment camp run by the Tandarans.",
+        "nl": "Detained is de twintigste aflevering van de serie Star Trek: Enterprise van 97 in totaal."
+      },
+      "aired": "2002-04-24",
+      "runtime_minutes": 44,
+      "external_ids": {
+        "imdb": "tt0572202",
+        "wikidata": "Q2134825"
+      },
+      "credits": [
+        {
+          "person": "pp-zzbx1sh6",
+          "role": "guest_star",
+          "character": "T'Pol"
+        },
+        {
+          "person": "pp-v9pv1zc4",
+          "role": "guest_star",
+          "character": "Malcolm Reed"
+        },
+        {
+          "person": "pp-jshjck18",
+          "role": "guest_star",
+          "character": "Trip Tucker"
+        },
+        {
+          "person": "pp-wrgwx0a9",
+          "role": "guest_star",
+          "character": "Jonathan Archer"
+        },
+        {
+          "person": "pp-19npxknz",
+          "role": "guest_star",
+          "character": "Travis Mayweather"
+        },
+        {
+          "person": "pp-2svmqw6q",
+          "role": "guest_star",
+          "character": "Phlox"
+        },
+        {
+          "person": "pp-tgxkk6qx",
+          "role": "guest_star",
+          "character": "Hoshi Sato"
+        },
+        {
+          "person": "pp-whxbnyp1",
+          "role": "director"
+        },
+        {
+          "person": "pp-w7b2wbnm",
+          "role": "writer"
+        },
+        {
+          "person": "pp-xxwzgdb9",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q2134825",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:cs",
+          "id": "Zadrženi",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:nl",
+          "id": "Detained (Star Trek: Enterprise)",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.cs": {
+          "source": "wikipedia:cs"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.nl": {
+          "source": "wikipedia:nl"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
+        },
+        "title.cs": {
+          "source": "wikidata"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.it": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-57v7tk43",
+      "title": {
+        "en": "Vox Sola",
+        "ja": "漂流生命体の叫び",
+        "zh": "孤寂之聲",
+        "zh-Hant": "孤寂之聲"
+      },
+      "overview": {
+        "en": "A strange, symbiotic alien creature boards Enterprise and starts kidnapping members of the crew.",
+        "nl": "Vox Sola is de 21e aflevering van de serie Star Trek: Enterprise van 97 in totaal."
+      },
+      "aired": "2002-05-01",
+      "runtime_minutes": 44,
+      "external_ids": {
+        "imdb": "tt0572266",
+        "wikidata": "Q2360335"
+      },
+      "credits": [
+        {
+          "person": "pp-tgxkk6qx",
+          "role": "guest_star",
+          "character": "Hoshi Sato"
+        },
+        {
+          "person": "pp-jshjck18",
+          "role": "guest_star",
+          "character": "Trip Tucker"
+        },
+        {
+          "person": "pp-zzbx1sh6",
+          "role": "guest_star",
+          "character": "T'Pol"
+        },
+        {
+          "person": "pp-19npxknz",
+          "role": "guest_star",
+          "character": "Travis Mayweather"
+        },
+        {
+          "person": "pp-wrgwx0a9",
+          "role": "guest_star",
+          "character": "Jonathan Archer"
+        },
+        {
+          "person": "pp-2svmqw6q",
+          "role": "guest_star",
+          "character": "Phlox"
+        },
+        {
+          "person": "pp-v9pv1zc4",
+          "role": "guest_star",
+          "character": "Malcolm Reed"
+        },
+        {
+          "person": "pp-tq4mqwd8",
+          "role": "director"
+        },
+        {
+          "person": "pp-nk2q6y8y",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q2360335",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:nl",
+          "id": "Vox Sola",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.nl": {
+          "source": "wikipedia:nl"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-3kmqejnh",
+      "title": {
+        "en": "Fallen Hero"
+      },
+      "overview": {
+        "en": "Enterprise finds itself under attack while transporting a controversial Vulcan ambassador."
+      },
+      "aired": "2002-05-08",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-mb0hzpy4",
+      "title": {
+        "cs": "Napříč pouští",
+        "de": "Durch die Wüste",
+        "en": "Desert Crossing",
+        "it": "Attraverso il deserto",
+        "ja": "幻影の戦士",
+        "zh": "沙漠漫步",
+        "zh-Hant": "沙漠漫步"
+      },
+      "overview": {
+        "cs": "Napříč pouští (v anglickém originále Desert Crossing) je epizoda seriálu Star Trek: Enterprise. Jde o dvacátý čtvrtý díl první řady pátého seriálu ze světa Star Treku.",
+        "en": "Commander Tucker and Captain Archer are invited to a desert planet by a man named Zobral, only to discover that he has ulterior motives.",
+        "nl": "Desert Crossing is de 23e aflevering van de serie Star Trek: Enterprise van 97 in totaal."
+      },
+      "aired": "2002-05-08",
+      "runtime_minutes": 44,
+      "external_ids": {
+        "imdb": "tt0572201",
+        "wikidata": "Q2309926"
+      },
+      "credits": [
+        {
+          "person": "pp-jshjck18",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-tgxkk6qx",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-19npxknz",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-v9pv1zc4",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-zzbx1sh6",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-2svmqw6q",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-wrgwx0a9",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-ndnzs33d",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-s4y68q5h",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-vp9g50wa",
+          "role": "director"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q2309926",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:cs",
+          "id": "Napříč pouští",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:nl",
+          "id": "Desert Crossing",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.cs": {
+          "source": "wikipedia:cs"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.nl": {
+          "source": "wikipedia:nl"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
+        },
+        "title.cs": {
+          "source": "wikidata"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.it": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-qmxkcvqb",
+      "title": {
+        "cs": "Dva dny a dvě noci",
+        "de": "Zwei Tage auf Risa",
+        "en": "Two Days and Two Nights",
+        "it": "Due giorni e due notti",
+        "ja": "楽園での出来事",
+        "zh": "兩天兩夜",
+        "zh-Hant": "兩天兩夜"
+      },
+      "overview": {
+        "cs": "Dva dny a dvě noci (v anglickém originále Two Days and Two Nights) je epizoda seriálu Star Trek: Enterprise. Jde o dvacátý pátý díl první řady pátého seriálu ze světa Star Treku.",
+        "en": "Enterprise finally arrives for shore leave on Risa. While there, the crew experience more than they are later willing to admit.",
+        "nl": "Two Days and Two Nights is de 24e aflevering van de serie Star Trek: Enterprise van 97 in totaal."
+      },
+      "aired": "2002-05-15",
+      "runtime_minutes": 44,
+      "external_ids": {
+        "imdb": "tt0572262",
+        "wikidata": "Q2720471"
+      },
+      "credits": [
+        {
+          "person": "pp-19npxknz",
+          "role": "guest_star",
+          "character": "Travis Mayweather"
+        },
+        {
+          "person": "pp-2svmqw6q",
+          "role": "guest_star",
+          "character": "Phlox"
+        },
+        {
+          "person": "pp-wrgwx0a9",
+          "role": "guest_star",
+          "character": "Jonathan Archer"
+        },
+        {
+          "person": "pp-v9pv1zc4",
+          "role": "guest_star",
+          "character": "Malcolm Reed"
+        },
+        {
+          "person": "pp-jshjck18",
+          "role": "guest_star",
+          "character": "Trip Tucker"
+        },
+        {
+          "person": "pp-zzbx1sh6",
+          "role": "guest_star",
+          "character": "T'Pol"
+        },
+        {
+          "person": "pp-tgxkk6qx",
+          "role": "guest_star",
+          "character": "Hoshi Sato"
+        },
+        {
+          "person": "pp-3vxt6227",
+          "role": "director"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q2720471",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:cs",
+          "id": "Dva dny a dvě noci",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:nl",
+          "id": "Two Days and Two Nights",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.cs": {
+          "source": "wikipedia:cs"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.nl": {
+          "source": "wikipedia:nl"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
+        },
+        "title.cs": {
+          "source": "wikidata"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.it": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-j16hwyrm",
+      "title": {
+        "de": "Die Schockwelle, Teil I",
+        "en": "Shockwave, Part I",
+        "it": "Onda d'urto (prima parte)",
+        "nl": "Shockwave: Part 1",
+        "sv": "Shockwave, del I",
+        "zh": "衝擊波 (上)",
+        "zh-Hant": "衝擊波 (上)"
+      },
+      "overview": {
+        "en": "Enterprise is recalled to Earth after the crew is blamed for the accidental destruction of a colony world. En route, it is hijacked by Suliban and Captain Archer is trapped in the future.",
+        "nl": "Shockwave: Part 1 is de 25e aflevering van de serie Star Trek: Enterprise van 97 in totaal."
+      },
+      "aired": "2002-05-22",
+      "runtime_minutes": 44,
+      "external_ids": {
+        "imdb": "tt0572233",
+        "wikidata": "Q42596397"
+      },
+      "credits": [
+        {
+          "person": "pp-jshjck18",
+          "role": "guest_star",
+          "character": "Trip Tucker"
+        },
+        {
+          "person": "pp-tgxkk6qx",
+          "role": "guest_star",
+          "character": "Hoshi Sato"
+        },
+        {
+          "person": "pp-wrgwx0a9",
+          "role": "guest_star",
+          "character": "Jonathan Archer"
+        },
+        {
+          "person": "pp-2svmqw6q",
+          "role": "guest_star",
+          "character": "Phlox"
+        },
+        {
+          "person": "pp-zzbx1sh6",
+          "role": "guest_star",
+          "character": "T'Pol"
+        },
+        {
+          "person": "pp-v9pv1zc4",
+          "role": "guest_star",
+          "character": "Malcolm Reed"
+        },
+        {
+          "person": "pp-19npxknz",
+          "role": "guest_star",
+          "character": "Travis Mayweather"
+        },
+        {
+          "person": "pp-5rg4v8jn",
+          "role": "director"
+        },
+        {
+          "person": "pp-vf9pssyg",
+          "role": "writer"
+        },
+        {
+          "person": "pp-enbatjah",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q42596397",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Star Trek: Enterprise season 1",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:nl",
+          "id": "Shockwave: Part 1",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.nl": {
+          "source": "wikipedia:nl"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.it": {
+          "source": "wikidata"
+        },
+        "title.nl": {
+          "source": "wikidata"
+        },
+        "title.sv": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-w3g7hmmf",
+            "ep-h76jm35n",
+            "ep-ackhxne3",
+            "ep-5fbj7j14",
+            "ep-cyp6bt2n",
+            "ep-2fgcqktw",
+            "ep-319z8jrp",
+            "ep-w26g0hqp",
+            "ep-0peem5fm",
+            "ep-3rv49whs",
+            "ep-phz8a91h",
+            "ep-072svmh5",
+            "ep-mztqah11",
+            "ep-w4vm0mc9",
+            "ep-dsmq86g8",
+            "ep-v8ch172v",
+            "ep-jnkfpyjw",
+            "ep-jz6n11je",
+            "ep-g7xmx60h",
+            "ep-ffjtfwxb",
+            "ep-4nfche6m",
+            "ep-57v7tk43",
+            "ep-3kmqejnh",
+            "ep-mb0hzpy4",
+            "ep-qmxkcvqb",
+            "ep-j16hwyrm"
+          ]
+        },
         {
           "number": 2,
           "episodes": [
@@ -8780,7 +11869,7 @@
     {
       "source": "wikidata",
       "id": "Q380519",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -8805,7 +11894,27 @@
     {
       "source": "wikipedia:en",
       "id": "Star Trek: Enterprise",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Star Trek: Enterprise season 1",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Star Trek: Enterprise season 2",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Star Trek: Enterprise season 3",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Star Trek: Enterprise season 4",
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -8929,6 +12038,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -8936,7 +12048,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -9014,6 +12126,9 @@
       "source": "wikidata"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -9095,6 +12210,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

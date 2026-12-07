@@ -14,7 +14,19 @@
     "zh": "趙賢哲",
     "zh-Hans": "赵贤哲"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jo Hyeon-cheol"
+    },
+    {
+      "lang": "zh",
+      "name": "曹賢哲"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1986-12-24",
+  "birth_place": "Seoul",
   "biography": {
     "en": "Cho Hyun-chul (Korean: 조현철; born December 24, 1986) is a South Korean actor. He gained recognition for his roles in the television series Hotel del Luna (2019), D.P. (2021–2023), Inspector Koo (2021), as well as the films The First Lap (2017) and Samjin Company English Class (2020)."
   },
@@ -27,7 +39,7 @@
     {
       "source": "wikidata",
       "id": "Q42407184",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -42,6 +54,9 @@
     "birth_date": {
       "source": "wikidata"
     },
+    "birth_place": {
+      "source": "wikidata"
+    },
     "external_ids.imdb": {
       "source": "wikidata"
     },
@@ -49,6 +64,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -85,6 +103,9 @@
       "source": "wikidata"
     },
     "name.zh-Hans": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

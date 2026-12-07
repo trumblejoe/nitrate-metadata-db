@@ -29,6 +29,25 @@
     "zh-Hans": "弗朗索瓦·阿诺德",
     "zh-Hant": "弗朗索瓦·阿諾德"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Francois Arnaud"
+    },
+    {
+      "lang": "zh",
+      "name": "弗朗柯斯·阿諾德"
+    },
+    {
+      "lang": "zh",
+      "name": "法蘭索瓦·阿諾德"
+    },
+    {
+      "lang": "fr",
+      "name": "François Landriault-Barbeau"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1985-07-05",
   "birth_place": "Montreal",
   "biography": {
@@ -43,7 +62,7 @@
     {
       "source": "wikidata",
       "id": "Q970787",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -68,6 +87,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -149,6 +171,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

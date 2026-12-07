@@ -6,6 +6,7 @@
     "fr": "Slavic Rogozine",
     "sv": "Slavic Rogozine"
   },
+  "gender": "male",
   "birth_date": "1995-09-07",
   "birth_place": "Russia",
   "external_ids": {
@@ -17,7 +18,7 @@
     {
       "source": "wikidata",
       "id": "Q138752735",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -34,6 +35,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {

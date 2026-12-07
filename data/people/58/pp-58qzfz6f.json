@@ -6,6 +6,13 @@
     "ru": "Бенджамин Рой",
     "sv": "Benjamin Roy"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Benjamin Eli"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm7030298",
     "tmdb": "2523788",
@@ -15,7 +22,7 @@
     {
       "source": "wikidata",
       "id": "Q138708830",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -28,6 +35,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -38,6 +48,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

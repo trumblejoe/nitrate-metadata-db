@@ -13,6 +13,13 @@
     "ru": "Тим Хедрик",
     "uk": "Тім Гендрік"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Хедрик, Тим"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0373388",
     "tmdb": "1252484",
@@ -22,7 +29,7 @@
     {
       "source": "wikidata",
       "id": "Q26204996",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -33,6 +40,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -66,6 +76,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

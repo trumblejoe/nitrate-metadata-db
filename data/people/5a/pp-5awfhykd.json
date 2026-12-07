@@ -21,6 +21,17 @@
     "zh-Hans": "杨·埃利亚斯堡",
     "zh-Hant": "楊·埃利亞斯堡"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jan Pringle Eliasberg"
+    },
+    {
+      "lang": "ru",
+      "name": "Элиасберг Ян"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1954-01-06",
   "birth_place": "New York City",
   "biography": {
@@ -35,7 +46,7 @@
     {
       "source": "wikidata",
       "id": "Q3161655",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -60,6 +71,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -117,6 +131,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

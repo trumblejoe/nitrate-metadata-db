@@ -79,12 +79,19 @@
     "vi": "Ngôi trường xác sống ( tiếng Hàn Quốc: 지금 우리 학교는, Latinh hoá: jigeum uli haggyoneun, Hanja:只今 우리 學校는, tiếng Anh: All of Us Are Dead) là một bộ phim truyền hình kinh dị về đại dịch zombie của Hàn Quốc ra mắt năm 2022. Phim có sự tham gia của dàn diễn viên Park Ji-hu, Yoon Chan-young, Cho Yi-hyun, Park Solomon, Yoo In-soo, Lee Yoo-mi, Kim Byung-chul, Lee Kyu-hyung và Jeon Bae-soo. Tác phẩm kể về một nhóm học sinh, chống lại zombie khi xuất hiện một loại virus lây nhiễm có khả năng biến con người thành xác sống. Bộ phim dựa trên webtoon Now at Our School của Joo Dong-geun, được phát hành từ năm 2009 đến năm 2011. Bộ phim được quay tại trường trung học nữ sinh Sunghee ở Andong, Hàn Quốc. Bộ phim nhanh chóng trở thành 1 Hiện tượng gây cơn sốt toàn cầu , sau khi phát hành All of us are dead Đứng thứ 4 trong Những bộ phim Hàn Quốc có nhiều lượt xem nhất mọi thời đại của NETFLIX",
     "zh": "《殭屍校園》（韓語：지금 우리 학교는／只今 우리 學校는，英語：All of Us Are Dead），為2022年1月28日上線的Netflix韓國驚悚劇集，由《愛上王世子》導演李在奎與《遇見愛》、《L.U.C.A：物種起源》編劇千成日合作打造，故事改編自朱東根創作連載於Webtoon的網絡漫畫《極度恐慌》。此劇講述在喪屍病毒肆虐的孝山市高中裡，無路可逃的學生們以及想要營救他們的人們經歷了無法預測的極端狀況後發生的故事。"
   },
+  "type": "scripted",
   "first_aired": "2022-01-28",
   "countries": [
     "KR"
   ],
   "networks": [
     "Netflix"
+  ],
+  "studios": [
+    "SLL",
+    "Kim Jong-hak Production",
+    "Film Monster",
+    "npio Entertainment"
   ],
   "genres": [
     "horror"
@@ -462,7 +469,7 @@
     {
       "source": "wikidata",
       "id": "Q96414952",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -689,6 +696,9 @@
     "overview.zh": {
       "source": "wikipedia:zh"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -762,6 +772,9 @@
       "source": "wikidata"
     },
     "title.zh-Hans": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
