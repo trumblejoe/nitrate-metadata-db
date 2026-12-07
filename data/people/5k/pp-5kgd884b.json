@@ -6,6 +6,13 @@
     "en": "Carolina Rivera",
     "es": "Carolina Rivera"
   },
+  "other_names": [
+    {
+      "lang": "es",
+      "name": "Ana Carolina Rivera"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1966-06-14",
   "birth_place": "Mexico City",
   "external_ids": {
@@ -36,6 +43,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -46,6 +56,9 @@
       "source": "wikidata"
     },
     "name.es": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

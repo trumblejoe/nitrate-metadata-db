@@ -16,6 +16,17 @@
     "ru": "Рене Робертс",
     "sv": "Renee Roberts"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Irene Roberts"
+    },
+    {
+      "lang": "ru",
+      "name": "Робертс, Рене"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1908-09-24",
   "death_date": "1996-02-06",
   "birth_place": "England",
@@ -61,6 +72,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -101,6 +115,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -13,6 +13,13 @@
     "ru": "Дуглас Аргент",
     "sv": "Douglas Argent"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Douglas George Charles Argent"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1921-05-21",
   "death_date": "2010-10-30",
   "birth_place": "Bexleyheath",
@@ -58,6 +65,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -89,6 +99,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

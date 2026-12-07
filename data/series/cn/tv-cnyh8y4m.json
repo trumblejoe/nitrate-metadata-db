@@ -48,6 +48,7 @@
     "tr": "Carinha de Anjo, 2016 yılında SBT kanalında yayınlanan Brezilya telenovelası.",
     "vi": "Carinha de Anjo (tạm dịch: Khuôn mặt & thiên thần) là một bộ phim truyền hình thuộc thể loại telenovela của hãng truyền hình SBT, ra mắt lần đầu năm 2016."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2016-11-21",
   "last_aired": "2018-06-06",
@@ -57,9 +58,13 @@
   "networks": [
     "Sistema Brasileiro de Televisão"
   ],
+  "studios": [
+    "Sistema Brasileiro de Televisão"
+  ],
   "genres": [
     "children"
   ],
+  "homepage": "https://www.sbt.com.br/carinhadeanjo/",
   "external_ids": {
     "imdb": "tt6267820",
     "tmdb": "95532",
@@ -186,6 +191,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -241,6 +249,9 @@
       "source": "wikipedia:vi"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -307,6 +318,9 @@
       "source": "wikidata"
     },
     "title.vi": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

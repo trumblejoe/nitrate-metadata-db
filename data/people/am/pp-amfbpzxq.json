@@ -17,6 +17,13 @@
     "ru": "Бэллард Беркли",
     "sv": "Ballard Berkeley"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Ballard Blascheck"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1904-08-06",
   "death_date": "1988-01-16",
   "birth_place": "Margate",
@@ -62,6 +69,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -105,6 +115,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

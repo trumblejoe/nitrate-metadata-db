@@ -17,6 +17,17 @@
     "sv": "Martin Pasko",
     "zh": "马丁·帕斯科"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Marty Pasko"
+    },
+    {
+      "lang": "en",
+      "name": "Jean-Claude Rochefort"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1954-08-04",
   "death_date": "2020-05-10",
   "birth_place": "Montreal",
@@ -62,6 +73,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -105,6 +119,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

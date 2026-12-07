@@ -126,6 +126,7 @@
     "tr": "Fawlty Towers, 1975 ve 1979 yıllarında BBC ve BBC Two televizyonunda yayınlanan Britanyalı sitcom dizisidir. Toplamda iki sezonda altışar bölüm olmak üzere 12 bölüm çekilmiştir. Dizi John Cleese ve o dönemdeki eşi Connie Booth tarafından yazılmıştır. İlk serinin yönetmenliğini ve yapımcılığını John Howard Davies üstlenirken, ikinci seride yapımcı Douglas Ardent, yönetmen ise Bob Spiers olmuştur. Dizi Torquay'deki hayali Fawlty Towers otelinde geçer. Dizi otelin sahibi ve işletmecisi olan Basil Fawlty (Cleese), karısı Sybil (Prunella Scales), kat görevlisi Polly (Booth) ve İspanyol garson Manuel (Andrew Sachs) etrafında geçer. Dizi, İngiliz Film Enstitüsü tarafından 2000 yılında profesyonel sanatçılar tarafından oluşturulan sıralamada tüm zamanların en iyi İngiliz televizyon dizisi seçilmiştir.",
     "zh": "《非常大酒店》（英語：Fawlty Towers，也译作弗尔蒂旅馆）是一部英國處境喜劇，1975年和1979年在英國廣播公司第二台分别播出了两季共12集。本剧由约翰·克里斯和他时任妻子康尼·布符自编自演。1975年版本由約翰·霍瓦德·戴維斯担任制片人，第二輯則於1979年播放，由杜格拉斯·亞津製作，導演為鮑卜·斯拜也。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1975-09-19",
   "last_aired": "1979-10-25",
@@ -135,10 +136,14 @@
   "networks": [
     "BBC Two"
   ],
+  "studios": [
+    "BBC"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 30,
+  "homepage": "https://www.fawltysite.net",
   "external_ids": {
     "imdb": "tt0072500",
     "tmdb": "2207",
@@ -1215,6 +1220,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1296,6 +1304,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1372,6 +1383,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

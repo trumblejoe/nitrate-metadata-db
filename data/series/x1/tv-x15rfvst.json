@@ -77,6 +77,7 @@
     "vi": "Veep (Phó Tổng thống) là một bộ phim truyền hình thuộc thể loại hài chính trị của đài cáp HBO. Phim kể về câu chuyện của một phó tổng thống hư cấu, Selina Meyer (Julia Louis-Dreyfus thủ vai), người sẽ là tổng thống tiếp theo của Hoa Kỳ. Loạt phim truyền hình này được sản xuất bởi Armando Lannucci, người đã từng làm loạt phim hài chính trị Anh The Thick of It, và cũng là biên kịch và đạo diễn trong seri phim ăn theo In the Loop (2009), tất cả các phim trên đều cùng thuộc một thể loại.",
     "zh": "《副人之仁》（英語：Veep）是一部於2012年4月22日在HBO開播的美國情景喜劇。本劇由《幕後危機》與電影《人人有份》的編劇阿曼多·伊安努奇開創，並由原班人馬製作團製作。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2012-04-22",
   "last_aired": "2019-05-12",
@@ -86,9 +87,13 @@
   "networks": [
     "HBO"
   ],
+  "studios": [
+    "HBO"
+  ],
   "genres": [
     "comedy"
   ],
+  "homepage": "http://www.hbo.com/veep",
   "external_ids": {
     "imdb": "tt1759761",
     "tmdb": "2947",
@@ -4456,6 +4461,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -4537,6 +4545,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -4607,6 +4618,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -15,6 +15,13 @@
     "ru": "Нэнси Стин",
     "sv": "Nancy Steen"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Nancy Jane Steen"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1950-01-31",
   "birth_place": "Shoreview",
   "biography": {
@@ -56,6 +63,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -93,6 +103,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

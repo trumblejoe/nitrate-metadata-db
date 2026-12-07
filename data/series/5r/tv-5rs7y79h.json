@@ -74,6 +74,7 @@
     "uk": "«Літаючий Цирк Монті Пайтона» (англ. Monty Python's Flying Circus) — британське скетч-шоу, що вперше вийшло в ефір 5 жовтня 1969 року. Сценаристами та виконавцями головних ролей виступили учасники комік-гурту Монті Пайтон. 45 серій шоу, об'єднані в 4 сезони, складаються з окремих скетчів та сюрреалістичних анімацій Террі Гілліама, об'єднаних не загальним сюжетом, а якоюсь ідеєю, частіше абсурдною. «Літаючий цирк» не тільки зробив знаменитими учасників Монті Пайтон, але і серйозно вплинув на подальший розвиток комедійного жанру.",
     "zh": "《巨蟒剧团之飞翔的马戏团》（英語：Monty Python's Flying Circus），英国六人喜剧团体蒙提·派森的电视喜剧系列。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1969-10-05",
   "last_aired": "1974-12-05",
@@ -83,6 +84,9 @@
   "networks": [
     "BBC One",
     "BBC Two"
+  ],
+  "studios": [
+    "BBC"
   ],
   "genres": [
     "comedy"
@@ -167,6 +171,10 @@
       "title": {
         "en": "Whither Canada?"
       },
+      "overview": {
+        "en": "*It's Wolfgang Amadeus Mozart/Famous Deaths *Italian Lesson – written by Michael Palin and Terry Jones *Whizzo Butter – a parody of the commercials for Stork SB Margarine; the word 'Whizzo' would be used throughout the series as the title of various companies and products, such as 'The Whizzo Quality Assortment' produced by the 'Whizzo Chocolate Company' (within the Crunchy Frog sketch of Episode 6). *It's the Arts: **Interview with Sir Edward Ross **Arthur 'Two Sheds' Jackson – written by John Cleese and Graham Chapman **Picasso/Cycling Race – introduced as \"the momentous artistic event in which Pablo Picasso is doing a specially commissioned painting for us whilst riding a bicycle.\" *The Funniest Joke in the World – first appearance of The Colonel"
+      },
+      "aired": "1969-10-05",
       "external_ids": {
         "imdb": "tt0758095",
         "wikidata": "Q142131019"
@@ -186,9 +194,17 @@
           "source": "wikidata",
           "id": "Q142131019",
           "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Monty Python's Flying Circus episodes",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "credits": {
           "source": "wikidata"
         },
@@ -197,6 +213,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -1245,12 +1264,83 @@
           "source": "wikipedia:en"
         }
       }
+    },
+    {
+      "id": "ep-q2qeykpw",
+      "title": {
+        "en": "Blödeln für Deutschland (Fooling around for Germany)"
+      },
+      "overview": {
+        "en": "*An Introduction to Monty Python By Frau Newsreader Claudia Doren *The Journey of The Olympic Flame *Monty Python's Guide to Albrecht Dürer *Anita Ekberg Sings Albrecht Dürer *The Merchant of Venice as performed by a herd of cows *Doctor Breeder *Flashers' Love Story (animated) *Little Red Riding Hood *Silly Olympics *Stake Your Claim *The Lumberjack Song with The Austrian Border Police *The Bavarian Restaurant Note: Edited versions of the \"Little Red Riding Hood\" and \"Silly Olympics\" sketches were dubbed into English for use in the Python stage shows. The \"Flashers' Love Story\" animated segment was also used. The Stake Your Claim sketch was included on the English-language record Another Monty Python Record."
+      },
+      "aired": "1972-01-03",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Monty Python's Flying Circus episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-c29xd0t4",
+      "title": {
+        "en": "Blödeln auf die feine Englische Art (Fooling around in the fine English way)"
+      },
+      "overview": {
+        "en": "*William Tell *Euro Sex Maniacs *The Sycophancy Show *Mouse Reserve/Fish Park *Chicken Mining *Heinrich Bonner, Fleabuster (animated) *The Philosophers' Football Match – Greeks vs Germans, First Half *Colin \"Bomber\" Harris vs Colin \"Bomber\" Harris *The Philosophers' Football Match – Greeks vs Germans, Second Half *10 Seconds of Sex *I Want A Hearing Aid *The Tale of Happy Valley (The Princess with The Wooden Teeth) Note: Both parts of \"The Philosophers' Football Match\" were included in the Python stage shows. An abridged version of \"The Tale of Happy Valley\" was recorded for the English-language record Monty Python's Previous Record. \"Colin 'Bomber' Harris vs Colin 'Bomber' Harris\" and \"I Want a Hearing Aid\" were both originally performed on At Last the 1948 Show, which predated Monty Python."
+      },
+      "aired": "1972-12-18",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Monty Python's Flying Circus episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-q2qeykpw",
+            "ep-c29xd0t4"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -1304,7 +1394,16 @@
             "ep-q4m9hcfa"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-c29xd0t4": {
+          "airs_before_season": 3,
+          "airs_before_episode": 10
+        },
+        "ep-q2qeykpw": {
+          "airs_after_season": 2
+        }
+      }
     }
   },
   "sources": [
@@ -1552,6 +1651,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1622,6 +1724,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

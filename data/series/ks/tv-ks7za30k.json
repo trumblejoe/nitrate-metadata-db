@@ -105,6 +105,7 @@
     "sv": "Police Academy (även känd som Police Academy: The Animated Series) är en amerikansk animerad TV-serie från Warner Bros och Ruby-Spears Productions 1988-1989, baserad på Polisskolan.",
     "tr": "Polis Akademisi (Police Academy: The Animated Series), Warner Bros & Ruby-Spears, 1988-1989."
   },
+  "type": "scripted",
   "first_aired": "1988-09-01",
   "countries": [
     "US",
@@ -112,6 +113,9 @@
   ],
   "networks": [
     "broadcast syndication"
+  ],
+  "studios": [
+    "Ruby-Spears"
   ],
   "genres": [
     "comedy"
@@ -3219,6 +3223,9 @@
     "runtime_minutes": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -3286,6 +3293,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

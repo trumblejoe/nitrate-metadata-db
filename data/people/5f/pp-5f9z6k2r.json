@@ -9,6 +9,13 @@
     "nl": "Jessica O'Toole",
     "ru": "Джессика О’Тул"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Джессика О'Тул"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm1890301",
     "tmdb": "63710",
@@ -31,6 +38,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -50,6 +60,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

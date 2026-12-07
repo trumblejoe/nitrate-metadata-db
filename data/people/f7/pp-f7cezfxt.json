@@ -14,6 +14,21 @@
     "zh-Hans": "埃里克·埃德尔",
     "zh-Hant": "埃里克·埃德爾"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Айдл Эрик"
+    },
+    {
+      "lang": "ru",
+      "name": "Айдл"
+    },
+    {
+      "lang": "zh",
+      "name": "艾力·伊度"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1943-03-29",
   "birth_place": "South Shields",
   "biography": {
@@ -55,6 +70,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -89,6 +107,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
