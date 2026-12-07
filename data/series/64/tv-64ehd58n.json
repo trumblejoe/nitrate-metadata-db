@@ -79,6 +79,7 @@
     "uk": "«Бути людиною» (англ. «Being Human») — британський фентезійний телесеріал, що виходив у 2008—2013 роках на каналі BBC Three. Серіал створив Тобі Вітхаус. Пілотний епізод було випущено в ефір 18 лютого 2008 року.",
     "zh": "《魔性人心》（英語：Being Human）是一齣英國BBC製作的電視恐怖喜劇，早於2008年2月中首次試播，一輯完全六集的連續劇繼後在2009年1月25日於BBC3台正式開始播放。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2008-02-18",
   "last_aired": "2013-03-10",
@@ -95,6 +96,7 @@
     "horror"
   ],
   "runtime_minutes": 58,
+  "homepage": "https://www.bbc.co.uk/programmes/b00hqlc4",
   "external_ids": {
     "imdb": "tt1349938",
     "tmdb": "7087",
@@ -883,12 +885,50 @@
           "source": "wikipedia:en"
         }
       }
+    },
+    {
+      "id": "ep-16dkmy25",
+      "title": {
+        "en": "Being Human Unearthed"
+      },
+      "overview": {
+        "en": "In Being Human Unearthed it is shown how the series is made. The actors Aidan Turner, Russell Tovey, Lenora Crichlow, Sinead Keenan, Annabel Scholey and Jason Watkins talk about their characters. The writer Toby Whithouse gives a lot of background information. Alex Price is the narrator of the special."
+      },
+      "aired": "2009-03-28",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Being Human (British TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-16dkmy25"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -945,7 +985,12 @@
             "ep-20csczqy"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-16dkmy25": {
+          "airs_after_season": 1
+        }
+      }
     }
   },
   "sources": [
@@ -1099,6 +1144,9 @@
       "source": "wikidata"
     },
     "genres": {
+      "source": "wikidata"
+    },
+    "homepage": {
       "source": "wikidata"
     },
     "last_aired": {
@@ -1261,6 +1309,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

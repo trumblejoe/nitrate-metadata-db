@@ -8,6 +8,13 @@
     "ja": "リッドスター",
     "nl": "Joseph Lidster"
   },
+  "other_names": [
+    {
+      "lang": "ja",
+      "name": "ジョセフ・リドスター"
+    }
+  ],
+  "gender": "male",
   "biography": {
     "en": "Joseph Lidster is an English playwright and screenwriter, best known for his work on the Doctor Who spin-off series Torchwood and The Sarah Jane Adventures."
   },
@@ -20,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q6284958",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -41,6 +48,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -57,6 +67,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

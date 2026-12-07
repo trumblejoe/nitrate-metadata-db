@@ -3,6 +3,13 @@
   "name": {
     "ru": "Джошуа Хейл Фиалков"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Фиалков, Джошуа Хейл"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1979-08-19",
   "birth_place": "Sacramento",
   "biography": {
@@ -44,7 +51,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

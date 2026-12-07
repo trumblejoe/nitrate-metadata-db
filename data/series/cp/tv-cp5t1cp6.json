@@ -111,6 +111,7 @@
     "vi": "The Sarah Jane Adventures (tạm dịch Những cuộc phiêu lưu của Sarah Jane) là một bộ phim truyền hình dành cho thiếu niên của Anh thuộc thể loại khoa học viễn tưởng do đài BBC Cymru Wales (CBBC) sản xuất, sáng tạo bởi Russell T Davies và nhân vật chính do Elisabeth Sladen thủ diễn. Bộ phim là phần ngoại truyện của loạt phim Doctor Who của đài BBC, câu chuyện xoay quanh những cuộc phiêu lưu của Sarah Jane Smith, một nhà báo kiêm thám tử nghiệp dư, người mà trong quá khứ từng có nhiều cuộc du hành xuyên không gian và thời gian cùng với The Doctor trong phim Doctor Who (loạt phim năm 1965). Bộ phim được chính thức chiếu trên BBC One bằng một tập đặc biệt dài 60-phút mang tên \"Invasion of the Bane\", vào ngày 1 tháng Giêng, 2007. 10 tập còn lại của loạt phim dài 25-phút được phát sóng sau đó, từ ngày 24 tháng 9 năm 2007. Phần đầu của loạt phim bao gồm 5 câu chuyện, mỗi câu chuyện kéo dài 2 tập, và phần 2 bao gồm 6 câu chuyện, mỗi câu chuyện cũng kéo dài 2 tập, bắt đầu lên sóng từ ngày 29 tháng 9 năm 2008. Phần 3 tiếp nối cũng bao gồm 6 câu chuyện, mỗi chuyện gồm 2 tập, tồng cộng là 12 câu chuyện, với Russell T Davies là chỉ đạo sản xuất, lên sóng từ 15 tháng 10 năm 2009 đến 20 tháng 11 năm 2009.",
     "zh": "《珍姐科幻大冒險》（英語：The Sarah Jane Adventures）是一套電視劇，由英國廣播公司威爾斯分部（BBC Wales）製作予兒童頻道CBBC。本劇由《異世奇人》監製拉塞爾·T·戴維斯原創，及由伊丽莎白·斯莱登主演。本劇是長壽科幻電視劇《異世奇人》的外傳，講述一名調查記者莎拉·簡·史密斯的歷險，以英國倫敦伊靈區為故事背景。本劇於2007年1月1日在BBC第一台首播，首集60分鐘特別版名為《Invasion of the Bane》，第一季共十集，每集25分鐘，三年內又播出了3季，每季12集。女主角在2011年4月病故，本劇已告終止。此时第五季已经完成了三个故事的拍摄，2011年10月播出了这6集。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2007-01-01",
   "last_aired": "2011-10-18",
@@ -122,6 +123,9 @@
     "Domashny",
     "Carousel"
   ],
+  "studios": [
+    "BBC"
+  ],
   "genres": [
     "fantasy",
     "drama",
@@ -129,6 +133,7 @@
     "horror"
   ],
   "runtime_minutes": 30,
+  "homepage": "https://www.bbc.co.uk/cbbc/shows/the-sarah-jane-adventures",
   "external_ids": {
     "imdb": "tt0862620",
     "tmdb": "203",
@@ -179,6 +184,9 @@
   "episodes": [
     {
       "id": "ep-dqh4w06h",
+      "title": {
+        "en": "Revenge of the Slitheen"
+      },
       "aired": "2007-09-24",
       "sources": [
         {
@@ -190,23 +198,89 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
         }
       }
     },
     {
-      "id": "ep-f7g9j3gz"
+      "id": "ep-f7g9j3gz",
+      "title": {
+        "en": "Eye of the Gorgon"
+      },
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Sarah Jane Adventures serials",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     },
     {
-      "id": "ep-kc11xm7w"
+      "id": "ep-kc11xm7w",
+      "title": {
+        "en": "Warriors of Kudlak"
+      },
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Sarah Jane Adventures serials",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     },
     {
-      "id": "ep-swhf9zb1"
+      "id": "ep-swhf9zb1",
+      "title": {
+        "en": "Whatever Happened to Sarah Jane?"
+      },
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Sarah Jane Adventures serials",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     },
     {
-      "id": "ep-cx87hqsb"
+      "id": "ep-cx87hqsb",
+      "title": {
+        "en": "The Lost Boy"
+      },
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Sarah Jane Adventures serials",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     },
     {
       "id": "ep-pjhm0ten",
+      "title": {
+        "en": "The Last Sontaran"
+      },
       "aired": "2008-09-29",
       "sources": [
         {
@@ -218,41 +292,209 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
         }
       }
     },
     {
-      "id": "ep-8sq0f2f6"
+      "id": "ep-8sq0f2f6",
+      "title": {
+        "en": "The Day of the Clown"
+      },
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Sarah Jane Adventures serials",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     },
     {
-      "id": "ep-tahfjq56"
+      "id": "ep-tahfjq56",
+      "title": {
+        "en": "Secrets of the Stars"
+      },
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Sarah Jane Adventures serials",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     },
     {
-      "id": "ep-273nhmyt"
+      "id": "ep-273nhmyt",
+      "title": {
+        "en": "The Mark of the Berserker"
+      },
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Sarah Jane Adventures serials",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     },
     {
-      "id": "ep-jstxsqp6"
+      "id": "ep-jstxsqp6",
+      "title": {
+        "en": "The Temptation of Sarah Jane Smith"
+      },
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Sarah Jane Adventures serials",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     },
     {
-      "id": "ep-p2aswefn"
+      "id": "ep-p2aswefn",
+      "title": {
+        "en": "Enemy of the Bane"
+      },
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Sarah Jane Adventures serials",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     },
     {
-      "id": "ep-n6cwr1m8"
+      "id": "ep-n6cwr1m8",
+      "title": {
+        "en": "Prisoner of the Judoon"
+      },
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Sarah Jane Adventures serials",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     },
     {
-      "id": "ep-3apadjc9"
+      "id": "ep-3apadjc9",
+      "title": {
+        "en": "The Mad Woman in the Attic"
+      },
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Sarah Jane Adventures serials",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     },
     {
-      "id": "ep-cb4sf1ra"
+      "id": "ep-cb4sf1ra",
+      "title": {
+        "en": "The Wedding of Sarah Jane Smith"
+      },
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Sarah Jane Adventures serials",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     },
     {
-      "id": "ep-6jzdd5c3"
+      "id": "ep-6jzdd5c3",
+      "title": {
+        "en": "The Eternity Trap"
+      },
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Sarah Jane Adventures serials",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     },
     {
-      "id": "ep-1yzhggc1"
+      "id": "ep-1yzhggc1",
+      "title": {
+        "en": "Mona Lisa's Revenge"
+      },
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Sarah Jane Adventures serials",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     },
     {
-      "id": "ep-69vkm4hk"
+      "id": "ep-69vkm4hk",
+      "title": {
+        "en": "The Gift"
+      },
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Sarah Jane Adventures serials",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     },
     {
       "id": "ep-gjkamhhp",
@@ -833,12 +1075,278 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-4agdp49j",
+      "title": {
+        "de": "Invasion der Bane",
+        "en": "Invasion of the Bane",
+        "ja": "ベイン",
+        "ru": "Вторжение Бэйнов",
+        "zh": "60分鍾特別節目",
+        "zh-Hant": "60分鐘特別節目"
+      },
+      "overview": {
+        "en": "The Sarah Jane Adventures is a British science fiction television programme created by Russell T Davies for the British Broadcasting Corporation (BBC). Phil Ford served as the show's head writer. It is a spin-off of the long-running television production Doctor Who. Compared to Doctor Who's family-oriented viewership, The Sarah Jane Adventures is targeted towards a younger audience. The show centres around its titular character, Sarah Jane Smith (portrayed by Elisabeth Sladen), an investigative journalist and former time-travelling companion of the Doctor.",
+        "es": "\"Invasion of the Bane\" es el primer episodio de The Sarah Jane Adventures, una serie de televisión británica de ciencia ficción sobre una mujer llamada Sarah Jane Smith (Elisabeth Sladen). Se emitió el 1 de enero de 2007 y aunque está escrito como un episodio piloto, no lo está. Esto se debe a que se acordó una serie antes de que se escribiera el episodio piloto.",
+        "fr": "Invasion of the Bane (l'invasion du Bane) est le pilote de la série britannique de science-fiction The Sarah Jane Adventures. Il s'agit d'un épisode spécial diffusé le jour du 1er janvier 2007. À ce jour, la série n'a jamais été diffusée en France.",
+        "ru": "Вторжение Бэйнов (англ. Invasion of the Bane) — первая серия британского сериала «Приключения Сары Джейн», ответвления «Доктора Кто», впервые показанная 1 января 2007 года. Так как сериал был утверждён ещё до выхода эпизода, серия является не пилотным, праздничным выпуском, выполняющим вводные функции пилота."
+      },
+      "aired": "2007-01-01",
+      "runtime_minutes": 60,
+      "kind": "special",
+      "external_ids": {
+        "imdb": "tt0917935",
+        "wikidata": "Q55421921"
+      },
+      "credits": [
+        {
+          "person": "pp-0rnmp47y",
+          "role": "director"
+        },
+        {
+          "person": "pp-ydz7xd58",
+          "role": "director"
+        },
+        {
+          "person": "pp-mj9574x1",
+          "role": "writer"
+        },
+        {
+          "person": "pp-9pyzvypr",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q55421921",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "Invasion of the Bane",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:es",
+          "id": "Invasion of the Bane",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:fr",
+          "id": "Invasion of the Bane",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:ru",
+          "id": "Вторжение Бэйнов",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.es": {
+          "source": "wikipedia:es"
+        },
+        "overview.fr": {
+          "source": "wikipedia:fr"
+        },
+        "overview.ru": {
+          "source": "wikipedia:ru"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        },
+        "title.ru": {
+          "source": "wikidata"
+        },
+        "title.zh": {
+          "source": "wikidata"
+        },
+        "title.zh-Hant": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-6f0p1gjd",
+      "title": {
+        "en": "From Raxacoricofallapatorius with Love",
+        "hi": "फ़्रॉम रैक्सकोरिकोफ़ॉलापैटोरियस विद लव",
+        "ru": "Из Раксакорикофаллапаториуса с любовью"
+      },
+      "overview": {
+        "en": "The Sarah Jane Adventures is a British science fiction television programme created by Russell T Davies for the British Broadcasting Corporation (BBC). Phil Ford served as the show's head writer. It is a spin-off of the long-running television production Doctor Who. Compared to Doctor Who's family-oriented viewership, The Sarah Jane Adventures is targeted towards a younger audience. The show centres around its titular character, Sarah Jane Smith (portrayed by Elisabeth Sladen), an investigative journalist and former time-travelling companion of the Doctor.",
+        "fr": "From Raxacoricofallapatorius with Love (Bons baisers de Raxacoricofallapatorius) est un épisode spécial de The Sarah Jane Adventures diffusé à l'occasion de l'émission caritative Red Nose Day. À ce jour, la série n'a jamais été diffusée en France."
+      },
+      "aired": "2009-03-13",
+      "runtime_minutes": 5,
+      "kind": "special",
+      "external_ids": {
+        "imdb": "tt1705782",
+        "wikidata": "Q3088275"
+      },
+      "credits": [
+        {
+          "person": "pp-1fe925zp",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-z2yynn47",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-gs8160ps",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-tdvagjv5",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-4nn25s81",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-a8e9brnj",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-6rj1dca3",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-n2asjpwv",
+          "role": "guest_star"
+        },
+        {
+          "person": "pp-263mrq3h",
+          "role": "director"
+        },
+        {
+          "person": "pp-9pyzvypr",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q3088275",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "From Raxacoricofallapatorius with Love",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:fr",
+          "id": "From Raxacoricofallapatorius with Love",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.fr": {
+          "source": "wikipedia:fr"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.hi": {
+          "source": "wikidata"
+        },
+        "title.ru": {
+          "source": "wikidata"
+        }
+      }
+    },
+    {
+      "id": "ep-x97khy76",
+      "title": {
+        "en": "Farewell, Sarah Jane"
+      },
+      "aired": "2020-04-09",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Sarah Jane Adventures serials",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-4agdp49j",
+            "ep-6f0p1gjd",
+            "ep-x97khy76"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -890,7 +1398,19 @@
             "ep-rwtgxkan"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-4agdp49j": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        },
+        "ep-6f0p1gjd": {
+          "airs_after_season": 3
+        },
+        "ep-x97khy76": {
+          "airs_after_season": 5
+        }
+      }
     }
   },
   "sources": [
@@ -1036,6 +1556,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1114,6 +1637,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1184,6 +1710,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

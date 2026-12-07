@@ -57,6 +57,7 @@
     "uk": "«Лютер» (англ. Luther) — п'ятисезонний британський телесеріал, знятий у жанрі кримінального психологічного трилера та поліційної драми водночас, що здобув широке визнання серед глядачів і професійних кінокритиків.",
     "zh": "《路德探長》（英語：Luther）是一部英國罪案類電視劇，由尼爾·克羅斯（Neil Cross）創作，伊卓瑞斯·艾巴飾演男主角偵緝總督察約翰·路德（John Luther）。第一季六集於2010年5月4日至6月8日在BBC One播出，第二季四集於2011年6月至7月播出，第三季四集於2013年7月播出，第四季二集於2015年12月播出，第五季四集於2019年1月播出。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2010-05-04",
   "last_aired": "2019-01-04",
@@ -71,6 +72,7 @@
     "drama"
   ],
   "runtime_minutes": 60,
+  "homepage": "https://www.bbc.co.uk/programmes/b00s8jk0",
   "external_ids": {
     "imdb": "tt1474684",
     "tmdb": "1426",
@@ -568,12 +570,83 @@
           "source": "wikipedia:en"
         }
       }
+    },
+    {
+      "id": "ep-v5z80khv",
+      "title": {
+        "en": "Meet the Luthers"
+      },
+      "overview": {
+        "en": "A Sport Relief spoof that supposedly takes a look at DCI John Luther's life outside of the force."
+      },
+      "aired": "2016-03-18",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Luther episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-mj4xae71",
+      "title": {
+        "en": "Luther: The Fallen Sun"
+      },
+      "overview": {
+        "en": "A serial killer terrorizes London while disgraced detective John Luther sits behind bars. Haunted by his failure to capture the cyber psychopath who now taunts him, Luther decides to break out of prison to finish the job by any means necessary."
+      },
+      "aired": "2023-02-24",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Luther episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-v5z80khv",
+            "ep-mj4xae71"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -619,7 +692,15 @@
             "ep-jhqhvdhb"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-mj4xae71": {
+          "airs_after_season": 5
+        },
+        "ep-v5z80khv": {
+          "airs_after_season": 4
+        }
+      }
     }
   },
   "sources": [
@@ -755,6 +836,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -885,6 +969,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

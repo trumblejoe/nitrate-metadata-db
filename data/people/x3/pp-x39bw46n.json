@@ -9,6 +9,13 @@
     "nl": "Marcus Fjellström",
     "sv": "Marcus Fjellström"
   },
+  "other_names": [
+    {
+      "lang": "nl",
+      "name": "Marcus Fjellstrom"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1979-11-03",
   "death_date": "2017-09-03",
   "birth_place": "Luleå",
@@ -39,6 +46,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -58,6 +68,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

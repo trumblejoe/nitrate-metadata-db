@@ -27,6 +27,25 @@
     "zh-Hans": "莫妮卡·雷蒙德",
     "zh-Hant": "莫妮卡·雷蒙德"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Monica Maria Raymund"
+    },
+    {
+      "lang": "ru",
+      "name": "Рэймунд, Моника"
+    },
+    {
+      "lang": "uk",
+      "name": "Реймунд Моніка"
+    },
+    {
+      "lang": "ja",
+      "name": "モニカ・レイマンド"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1986-07-26",
   "birth_place": "St. Petersburg",
   "biography": {
@@ -41,7 +60,7 @@
     {
       "source": "wikidata",
       "id": "Q271772",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -66,6 +85,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -141,6 +163,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -46,6 +46,7 @@
     "uk": "Революція (англ. Revolution) — американський постапокаліптичний науково-фантастичний драматичний телесеріал, створений Еріком Кріпке, Дж. Дж. Абрамсом та Брайаном Берком. Пілотний епізод зрежисирував Джон Фавро. Прем'єра відбулася 17 вересня 2012 року, на телеканалі NBC (Ен-Бі-Сі). Серіал налічує два сезони та 42 серії (20 та 22 серії відповідно).",
     "zh": "《灭世》（英語：Revolution；又译：革命、末世、末世革命、末日重生、革命：全球大停电）是一部美国电视剧，于NBC播出。本片由埃里克·克莱普克创造，比利·伯克等人主演。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2012-09-17",
   "last_aired": "2014-05-21",
@@ -55,11 +56,16 @@
   "networks": [
     "NBC"
   ],
+  "studios": [
+    "Warner Bros. Television Studios",
+    "Bad Robot Productions"
+  ],
   "genres": [
     "science_fiction",
     "drama"
   ],
   "runtime_minutes": 45,
+  "homepage": "http://www.nbc.com/revolution",
   "external_ids": {
     "imdb": "tt2070791",
     "tmdb": "1410",
@@ -2850,6 +2856,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2928,6 +2937,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2989,6 +3001,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
