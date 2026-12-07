@@ -58,6 +58,7 @@
     "vi": "The Last Ship là một loạt phim truyền hình hành động của Mỹ, được chuyển thể từ tiểu thuyết cùng tên xuất bản năm 1988 của William Brinkley. Phim được kênh TNT phát sóng lần đầu vào ngày 22 tháng 6 năm 2014 và kết thúc sau năm mùa, với tập cuối phát sóng vào ngày 11 tháng 11 năm 2018.",
     "zh": "《末日孤舰》（英語：The Last Ship）是一部改编自威廉姆·布林克利同名小说的美国后末日时代电视剧。2013年5月，美国特纳电视网发布了该剧的10集剧目，并于美国东部时间2014年6月22日21点播出。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2014-06-22",
   "last_aired": "2018-11-11",
@@ -66,6 +67,9 @@
   ],
   "networks": [
     "TNT"
+  ],
+  "studios": [
+    "Platinum Dunes"
   ],
   "genres": [
     "drama",
@@ -2947,7 +2951,7 @@
     {
       "source": "wikidata",
       "id": "Q15627692",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -3183,6 +3187,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -3253,6 +3260,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

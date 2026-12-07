@@ -3,6 +3,13 @@
   "name": {
     "en": "Erica Watson"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Erica A. Watson"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm5502262",
     "tmdb": "1640010",
@@ -12,7 +19,7 @@
     {
       "source": "wikidata",
       "id": "Q125920619",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -25,7 +32,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

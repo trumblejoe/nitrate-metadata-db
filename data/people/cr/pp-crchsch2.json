@@ -19,6 +19,13 @@
     "pt-BR": "Martha Rountree",
     "sv": "Martha Rountree"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Martha Jane Rountree"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1911-10-23",
   "death_date": "1999-08-23",
   "birth_place": "Gainesville",
@@ -33,7 +40,7 @@
     {
       "source": "wikidata",
       "id": "Q74594",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -58,6 +65,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -109,6 +119,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

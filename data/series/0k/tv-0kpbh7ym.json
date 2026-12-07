@@ -145,6 +145,7 @@
     "vi": "Captain Planet and the Planeteers (tiếng Việt: Đội trưởng Hành tinh và các bạn trẻ Trái đất) là một bộ phim hoạt hình về siêu anh hùng bảo vệ môi trường của Mỹ được sản xuất bởi Barbara Pyle và Ted Turner, và được phát triển bởi Pyle, Nicholas Boxer, Thom Beers, Andy Heyward, Robby London, Bob Forward và Cassandra Schafausen. Bộ phim này do Turner Program Services và DIC Enterprises sản xuất và phát sóng trên TBS và hợp vốn từ ngày 15 tháng 9 năm 1990 đến ngày 5 tháng 12 năm 1992. Phim này được phân phối bởi Turner Program Services và phát sóng từ ngày 11 tháng 9 năm 1993 đến ngày 11 tháng 5 năm 1996. Bộ phim được chiếu lại trong những năm sau đó trên Cartoon Network và Boomerang. Bộ phim này là một hình thức giải trí có nội dung giáo dục và ủng hộ chiến dịch bảo vệ môi trường và được biết đến với việc có một số diễn viên nổi tiếng lồng tiếng cho các nhân vật phản diện. Nó đã tạo ra một sự nhượng quyền thương mại bao gồm tổ chức từ thiện và trò chơi điện tử.",
     "zh": "《地球超人》（英語：Captain Planet and the Planeteers）是一部由美国DIC Entertainment公司（1990年-1993年）、漢納巴伯拉動畫（1993-1996年）和Turner Program Services公司制作的环保主义动画影集。导演為Ted Turner。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1990-09-15",
   "last_aired": "1996-05-11",
@@ -154,11 +155,15 @@
   "networks": [
     "TBS"
   ],
+  "studios": [
+    "DIC Entertainment Corporation"
+  ],
   "genres": [
     "science_fiction",
     "comedy"
   ],
   "runtime_minutes": 30,
+  "homepage": "http://www.turner.com/planet/",
   "external_ids": {
     "imdb": "tt0098763",
     "tmdb": "478",
@@ -3610,7 +3615,7 @@
     {
       "source": "wikidata",
       "id": "Q463974",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -3754,6 +3759,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -3835,6 +3843,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -3896,6 +3907,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

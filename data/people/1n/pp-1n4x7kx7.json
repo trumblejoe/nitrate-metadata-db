@@ -9,6 +9,13 @@
     "id": "Spencer MacPherson",
     "nl": "Spencer MacPherson"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "John Spencer MacPherson"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1997-06-12",
   "birth_place": "Canada",
   "biography": {
@@ -23,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q20753077",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -50,6 +57,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -69,6 +79,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

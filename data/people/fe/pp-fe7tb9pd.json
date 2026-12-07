@@ -11,6 +11,7 @@
     "nl": "Jessica Butler",
     "ru": "Джессика Батлер"
   },
+  "gender": "female",
   "external_ids": {
     "imdb": "nm2718193",
     "tmdb": "1370845",
@@ -20,7 +21,7 @@
     {
       "source": "wikidata",
       "id": "Q18692743",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -31,6 +32,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

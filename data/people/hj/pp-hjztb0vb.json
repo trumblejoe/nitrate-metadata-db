@@ -23,6 +23,13 @@
     "ru": "Гленн Стрейндж",
     "sv": "Glenn Strange"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "George Glenn Strange"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1899-08-16",
   "death_date": "1973-09-20",
   "birth_place": "Otero County",
@@ -38,7 +45,7 @@
     {
       "source": "wikidata",
       "id": "Q1368948",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -66,6 +73,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +139,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

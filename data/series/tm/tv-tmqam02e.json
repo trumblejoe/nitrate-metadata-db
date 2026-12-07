@@ -86,6 +86,7 @@
     "vi": "Lạc ngoài không gian (tựa gốc tiếng Anh: Lost in Space) là một loạt phim truyền hình khoa học viễn tưởng của Hoa Kỳ, kể về cuộc phiêu lưu của một gia đình thực dân không gian sau khi con tàu của họ đi chệch hướng. Phim là bản làm lại của loạt phim cùng tên năm 1965, lấy cảm hứng từ tiểu thuyết The Swiss Family Robinson (1812).",
     "zh": "《迷失太空》（英語：Lost in Space）是一部美国科幻与冒险题材的剧情类网络电视剧。本剧是1965年版同名电视剧的重启版本，而1965年版的《迷失太空》本身也是重启自1812年的小说《海角乐园》。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2018-04-13",
   "last_aired": "2021-12-01",
@@ -94,6 +95,9 @@
   ],
   "networks": [
     "Netflix"
+  ],
+  "studios": [
+    "Legendary Pictures"
   ],
   "genres": [
     "science_fiction"
@@ -1886,12 +1890,46 @@
           "source": "wikipedia:en"
         }
       }
+    },
+    {
+      "id": "ep-vhdh66hw",
+      "title": {
+        "en": "No Place to Hide"
+      },
+      "overview": {
+        "en": "In the year 1997, the Robinson family leaves Earth in the Gemini 12 spaceship and sets out on a journey to be the first humans to colonize Alpha Centauri. Disaster strikes when their ship encounters a meteor storm, veers off course and crash-lands on an alien planet. By December 2001, after a delayed revival from suspended animation, the family has settled in over a six-month period and made the planet their home, but a severe winter is coming and they must journey south. Traveling in their all-terrain \"chariot,\" the family encounters fearsome cyclopean monsters, survives a stormy sea, and explores the cave of an ancient civilization. Eventually they find a tropical region and set up a camp, but unbeknownst to them they are being observed by a pair of humanoid aliens. Guest stars: Don Forbes (TV Commentator), Ford Rainey (The President), Lamar Lundy (The Giant) No Place to Hide was colorized and appears as an extra on the Netflix Lost in Space Season 1 June 4, 2019 Blu-ray release. Note: The characters of Dr. Zachary Smith and the Robot were not in the original pilot. Much of the footage from this episode was reused in the first five official series episodes."
+      },
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Lost in Space episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-vhdh66hw"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -1972,7 +2010,7 @@
     {
       "source": "wikidata",
       "id": "Q25341232",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -1987,12 +2025,12 @@
     {
       "source": "wikipedia:en",
       "id": "List of Lost in Space episodes",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
       "id": "Lost in Space (2018 TV series)",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -2189,6 +2227,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2256,6 +2297,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

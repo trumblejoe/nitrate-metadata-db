@@ -64,6 +64,7 @@
     "tr": "Fatmagül'ün Suçu ne?, 2010-2012 yılları arasında Kanal D'de yayımlanan drama türündeki Türk televizyon dizisidir. İlk bölümü 16 Eylül 2010 tarihinde yayımlandı. Ay Yapım tarafından yapımı gerçekleştirilen dizide dört adamın tecavüzüne uğrayan ve tecavüzcülerden biriyle evlenmek zorunda bırakılan Fatmagül'ün ve onunla evlenmek zorunda kalan Kerim'in hikâyesi işlenmektedir. Fatmagül, sonradan Kerim'in ona tecavüz etmediğini öğrenince aralarında aşk oluşmaya başlamıştır. Dizi, Vedat Türkali'nin 1986'da çevrilen, Fatmagül'ün Suçu ne adlı film için yazdığı senaryoya dayanmaktadır. 1986 yapımı bu sinema filmini Süreyya Duru yönetmiş, başrollerinde Hülya Avşar ve Aytaç Arman oynamıştır. Dizinin senaryosu ise Ece Yörenç ve Melek Gençoğlu tarafından yazılırken, yönetmenliği Hilal Saral yapmaktadır.",
     "uk": "Фатмаґюль (тур. Fatmagül'ün Suçu Ne?) — турецький телесеріал драматичного типу, який транслювався на Kanal D у 2010—2012 роках."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2010-09-16",
   "last_aired": "2012-06-21",
@@ -74,10 +75,14 @@
     "Kanal D",
     "teve2"
   ],
+  "studios": [
+    "Ay Yapım"
+  ],
   "genres": [
     "drama"
   ],
   "runtime_minutes": 91,
+  "homepage": "http://www.ayyapim.com/fatmagul-un-sucu-ne",
   "external_ids": {
     "imdb": "tt1783916",
     "tmdb": "44807",
@@ -99,7 +104,7 @@
     {
       "source": "wikidata",
       "id": "Q996707",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -213,6 +218,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -276,6 +284,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -337,6 +348,9 @@
       "source": "wikidata"
     },
     "title.uk": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

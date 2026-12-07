@@ -79,6 +79,7 @@
     "uk": "Meet the Press — щотижнева інформаційна передача американського телеканалу NBC. Є найстарішою телепрограмою в історії американського мовлення, хоча сучасні випуски мають мало спільного з початковими. Перший випуск програми з'явився в ефірі 6 листопада 1947 року. Основою передачі є висвітлення поточних новин та інтерв'ю відомих людей.",
     "zh": "《與媒體見面》（英語：Meet the Press，另譯：會見媒體、會見新聞界）是由美國國家廣播公司（NBC）製作的新聞訪談節目。該節目是全世界最長壽的電視節目，從1947年11月6日首映持續播出至今。《與媒體見面》也是美國收視率最高的晨間訪談節目。"
   },
+  "type": "talk_show",
   "first_aired": "1947-11-06",
   "countries": [
     "US"
@@ -86,11 +87,15 @@
   "networks": [
     "NBC"
   ],
+  "studios": [
+    "NBC News"
+  ],
   "genres": [
     "talk_show",
     "news"
   ],
   "runtime_minutes": 30,
+  "homepage": "https://www.nbcnews.com/meet-the-press",
   "external_ids": {
     "imdb": "tt0149490",
     "tmdb": "4496",
@@ -116,7 +121,7 @@
     {
       "source": "wikidata",
       "id": "Q1543066",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -255,6 +260,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -327,6 +335,9 @@
     "runtime_minutes": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -394,6 +405,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

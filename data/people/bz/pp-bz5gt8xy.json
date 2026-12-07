@@ -11,6 +11,21 @@
     "ru": "Эверардо Гоут",
     "sv": "Everardo Gout"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Everardo Valerio Gout"
+    },
+    {
+      "lang": "ru",
+      "name": "Эверардо Валерио Гоут"
+    },
+    {
+      "lang": "ru",
+      "name": "Гоут, Эверардо Валерио"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0332740",
     "tmdb": "1192942",
@@ -20,7 +35,7 @@
     {
       "source": "wikidata",
       "id": "Q27891742",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -31,6 +46,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -58,6 +76,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

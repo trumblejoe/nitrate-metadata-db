@@ -73,6 +73,7 @@
     "uk": "«Крізь сніг» або «Снігобур» (англ. Snowpiercer) — американський постапокаліптичний телесеріал, розроблений Джошем Фрідменом для телемережі TNT на основі однойменного фільму і французького графічного роману «Le Transperceneige» Жака Лоба, Бенджаміна Леґранда і Жан-Марка Рошетта. Прем'єра відбулася 17 травня 2020 року.",
     "zh": "《雪国列车》（英語：Snowpiercer）是美国的一部末日幻想/反乌托邦题材的惊悚电视连续剧，于2020年5月17日在特纳电视网首播。本剧根据1982年出版的雅克·勒布、本杰明·罗格朗（Benjamin Legrand）和让-马克·罗切斯特共同创作的科幻系列漫畫《雪国列车》以及2013年由韩国导演奉俊昊翻拍改編的韩国捷克合拍同名电影而改编而成。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2020-05-17",
   "last_aired": "2024-09-22",
@@ -82,12 +83,19 @@
   "networks": [
     "TNT"
   ],
+  "studios": [
+    "CJ ENM Films & Television",
+    "Dog Fish Films",
+    "Studio T",
+    "Tomorrow Studios"
+  ],
   "genres": [
     "science_fiction",
     "thriller",
     "drama"
   ],
   "runtime_minutes": 44,
+  "homepage": "https://www.amc.com/shows/snowpiercer--1068354",
   "external_ids": {
     "imdb": "tt6156584",
     "tmdb": "79680",
@@ -2558,7 +2566,7 @@
     {
       "source": "wikidata",
       "id": "Q60691083",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -2692,6 +2700,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2767,6 +2778,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2834,6 +2848,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
