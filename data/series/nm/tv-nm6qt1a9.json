@@ -19777,12 +19777,71 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-z0zn0nyb",
+      "title": {
+        "en": "Year One"
+      },
+      "aired": "2013-10-02",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Arrow episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-nb562wjg",
+      "title": {
+        "en": "Hitting the Bullseye"
+      },
+      "aired": "2020-01-28",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Arrow episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-z0zn0nyb",
+            "ep-nb562wjg"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -19993,7 +20052,15 @@
             "ep-78cdkskm"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-nb562wjg": {
+          "airs_after_season": 8
+        },
+        "ep-z0zn0nyb": {
+          "airs_after_season": 1
+        }
+      }
     }
   },
   "sources": [
@@ -20030,7 +20097,12 @@
     {
       "source": "wikipedia:en",
       "id": "Arrow (TV series)",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Arrow episodes",
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -20176,7 +20248,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"

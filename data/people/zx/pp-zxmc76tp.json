@@ -17,6 +17,7 @@
   },
   "gender": "female",
   "birth_date": "1970",
+  "birth_place": "London",
   "biography": {
     "en": "Minkie Spiro is a British cinema and TV Director and Executive Producer."
   },
@@ -42,6 +43,9 @@
       "source": "wikipedia:en"
     },
     "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
       "source": "wikidata"
     },
     "external_ids.imdb": {

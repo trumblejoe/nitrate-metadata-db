@@ -3988,12 +3988,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-3vcxsye2",
+      "title": {
+        "en": "Twin Peaks: Fire Walk with Me"
+      },
+      "overview": {
+        "en": "In 1988, FBI agent Chester Desmond is sent to Deer Meadow, Washington, to investigate the murder of drifter and teenage prostitute Teresa Banks. FBI Regional Bureau Chief Gordon Cole has classified the case as a \"Blue Rose\" case—implying that it is of paranormal nature. While searching the trailer park where Teresa lived, Desmond finds her missing ring and is abducted by an unseen force. After Cole and agent Dale Cooper experience a vision of Phillip Jeffries, an agent who has been missing for several years, Cooper is sent to Deer Meadow to find Desmond to no avail. One year later in Twin Peaks, high school homecoming queen Laura Palmer is haunted by dreams about the Black Lodge. Laura, who has been sexually assaulted by BOB for several years, is horrified to find that the pages describing her assault have been torn out her diary. She discovers that BOB is a malevolent spirit who is possessing her father, Leland Palmer. After an encounter with MIKE, Leland recalls repressed memories of him killing Teresa. Psychologically unhinged, Laura goes to a cabin in the woods for an orgy with Ronette, Jacques and Leo. Leland follows her there and, after attacking Jacques and scaring Leo away, takes Laura and Ronette to an abandoned train car. Leland reveals to Laura that BOB wants to possess her. MIKE throws Teresa's ring from the Black Lodge and Laura puts it on, preventing BOB from possessing her. Enraged, Leland bludgeons Laura to death. The next morning, the Twin Peaks Sheriff’s Department finds her body, and as Cooper comforts her spirit in the Black Lodge, she sees an angel that had disappeared from her bedroom painting."
+      },
+      "aired": "1992-08-28",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Twin Peaks episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-3vcxsye2"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -4057,7 +4095,12 @@
             "ep-mzgyjt70"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-3vcxsye2": {
+          "airs_after_season": 2
+        }
+      }
     }
   },
   "sources": [
@@ -4094,12 +4137,12 @@
     {
       "source": "wikipedia:en",
       "id": "List of Twin Peaks episodes",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
       "id": "Twin Peaks",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",

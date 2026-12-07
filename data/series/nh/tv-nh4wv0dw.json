@@ -8761,12 +8761,44 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-ff8qnd8h",
+      "title": {
+        "en": "Retrospective Special"
+      },
+      "aired": "2019-08-28",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Suits episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-ff8qnd8h"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -8946,7 +8978,13 @@
             "ep-y9371dvq"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-ff8qnd8h": {
+          "airs_before_season": 9,
+          "airs_before_episode": 7
+        }
+      }
     }
   },
   "sources": [
@@ -8982,8 +9020,13 @@
     },
     {
       "source": "wikipedia:en",
+      "id": "List of Suits episodes",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
       "id": "Suits (American TV series)",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -9122,7 +9165,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"

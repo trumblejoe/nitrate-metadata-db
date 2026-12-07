@@ -7895,12 +7895,71 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-t6pqx69w",
+      "title": {
+        "en": "Gossip Girl: Revealed"
+      },
+      "aired": "2008-01-28",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Gossip Girl episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-k9n1c4ne",
+      "title": {
+        "en": "Gossip Girl: XOXO"
+      },
+      "aired": "2012-12-17",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Gossip Girl episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-t6pqx69w",
+            "ep-k9n1c4ne"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -8052,7 +8111,16 @@
             "ep-h92af6m9"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-k9n1c4ne": {
+          "airs_after_season": 6
+        },
+        "ep-t6pqx69w": {
+          "airs_before_season": 1,
+          "airs_before_episode": 14
+        }
+      }
     }
   },
   "sources": [
@@ -8089,7 +8157,12 @@
     {
       "source": "wikipedia:en",
       "id": "Gossip Girl",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Gossip Girl episodes",
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -8230,7 +8303,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
