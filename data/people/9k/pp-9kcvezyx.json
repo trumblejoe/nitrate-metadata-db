@@ -6,6 +6,13 @@
     "nl": "Ray Fabi",
     "ru": "Раймон С. Фаби"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Raymond C. Fabi"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1968-03-20",
   "birth_place": "Montreal",
   "external_ids": {
@@ -36,6 +43,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -46,6 +56,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

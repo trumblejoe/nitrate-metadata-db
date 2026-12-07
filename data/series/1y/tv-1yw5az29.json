@@ -54,6 +54,7 @@
     "uk": "Зоряні війни. Війни клонів (англ. Star Wars: Clone Wars) — американський анімаційний серіал, дія якого відбувається у всесвіті «Зоряних воїн» між подіями стрічок «Зоряні війни Епізод II. Атака клонів» і «Зоряні війни. Епізод III. Помста ситхів». Оригінальний серіал був зроблений за замовленням Cartoon Network Studios і вперше показаний в 2003—2005 рр. (25 епізодів довжиною кілька хвилин кожен), а 2005 р. було видано DVD, куди увійшли всі 25 епізодів, згрупованих у два повнометражних фільми.",
     "zh": "《星際大戰：複製人之戰》（英語：Star Wars: Clone Wars）是一部美國動畫電視劇，由格恩迪·塔塔科夫斯基開發、導演，盧卡斯影業和卡通網路工作室為卡通頻道製作。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2003-11-07",
   "last_aired": "2005-03-25",
@@ -62,6 +63,9 @@
   ],
   "networks": [
     "Cartoon Network"
+  ],
+  "studios": [
+    "Lucasfilm"
   ],
   "genres": [
     "children",
@@ -97,6 +101,9 @@
       "title": {
         "en": "Chapter 1"
       },
+      "overview": {
+        "en": "Following the battle of Geonosis from Attack of the Clones, the Clone Wars rage across the galaxy. Obi-Wan Kenobi is given the task of leading the assault on Muunilinst, currently under occupation from the Banking Clan, a Separatist-affiliated corporation. Meanwhile Anakin Skywalker gets command over the space forces as per Palpatine's request. Anakin bids farewell to his secret wife, Senator Padmé Amidala."
+      },
       "aired": "2003-11-07",
       "external_ids": {
         "imdb": "tt0859523",
@@ -113,6 +120,11 @@
           "source": "wikidata",
           "id": "Q51341018",
           "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Star Wars: Clone Wars (2003 TV series) episodes",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -128,6 +140,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -137,6 +152,9 @@
       "id": "ep-33ecwt6k",
       "title": {
         "en": "Chapter 2"
+      },
+      "overview": {
+        "en": "Obi-Wan's ARC troopers are shot down over the capital of Muunilinst as the assault on the Intergalactic Banking Clan's planet begins."
       },
       "aired": "2003-11-10",
       "external_ids": {
@@ -154,6 +172,11 @@
           "source": "wikidata",
           "id": "Q51341116",
           "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Star Wars: Clone Wars (2003 TV series) episodes",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -169,6 +192,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -179,6 +205,10 @@
       "title": {
         "en": "Chapter 3"
       },
+      "overview": {
+        "en": "Pinned down by droid enemy fire, the ARC troopers must make use of their specialist training to reach their target."
+      },
+      "aired": "2003-11-11",
       "external_ids": {
         "imdb": "tt0859525",
         "wikidata": "Q68209914"
@@ -188,14 +218,25 @@
           "source": "wikidata",
           "id": "Q68209914",
           "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Star Wars: Clone Wars (2003 TV series) episodes",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -913,6 +954,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -977,6 +1021,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

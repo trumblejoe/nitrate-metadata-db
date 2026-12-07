@@ -72,6 +72,7 @@
     "vi": "I Am Groot (tạm dịch tiếng Việt: Tôi là Groot) là một bộ phim hoạt hình ngắn nhiều tập do Mỹ sản xuất và chiếu trên dịch vụ Disney+ dựa trên nhân vật Groot của Marvel Comics. Phim có các nhân vật của Vũ trụ Điện ảnh Marvel theo chân Baby Groot tham gia vào nhiều cuộc phiêu lưu khác nhau khiến cậu nhóc gặp rắc rối, được đặt giữa phần kết của bộ phim Vệ binh dải Ngân Hà 2 (2017). Loạt phim được sản xuất bởi Marvel Studios với Lepore đảm nhiệm vai trò biên kịch kiêm đạo diễn chính.",
     "zh": "《我是格魯特》（英語：I Am Groot）是一部美國超級英雄類型的動畫網路影集，改編自漫威漫畫的角色格魯特。影集屬於漫威電影宇宙的系列作品之一，與漫威電影宇宙系列電影處於同一架空世界和共同世界。影集由漫威影業製作，預定於線上串流媒體平台Disney+首播。克絲汀·勒波擔當導演。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2022-08-05",
   "last_aired": "2023-09-06",
@@ -81,6 +82,9 @@
   "networks": [
     "Disney+"
   ],
+  "studios": [
+    "Marvel Studios"
+  ],
   "genres": [
     "fantasy",
     "children",
@@ -88,6 +92,7 @@
     "comedy"
   ],
   "runtime_minutes": 5,
+  "homepage": "https://www.marvel.com/tv-shows/i-am-groot/1",
   "external_ids": {
     "imdb": "tt13623148",
     "tmdb": "232125",
@@ -572,6 +577,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -662,6 +670,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -735,6 +746,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

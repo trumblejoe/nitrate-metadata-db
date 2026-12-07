@@ -4,6 +4,13 @@
     "ar": "ستيف هايز",
     "ru": "Иван Хэйес"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Ivan Hubert Hayes"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1931-01-31",
   "birth_place": "Streatham",
   "external_ids": {
@@ -34,10 +41,16 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

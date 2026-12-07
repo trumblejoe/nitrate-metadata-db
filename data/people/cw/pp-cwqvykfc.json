@@ -14,6 +14,17 @@
     "ru": "Сэм Уайнэнс",
     "sv": "Sam Winans"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Samuel George Winans"
+    },
+    {
+      "lang": "de",
+      "name": "Samuel G. Winans"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1942-03-19",
   "birth_place": "Long Beach",
   "biography": {
@@ -55,6 +66,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -89,6 +103,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

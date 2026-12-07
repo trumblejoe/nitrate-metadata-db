@@ -166,6 +166,7 @@
     "uk": "Codename: Kids Next Door, також відомий просто як Kids Next Door (акронім KND) — американський мультиплікаційний фільм, створений Томом Варбуртом і спродюсований Curious Pictures в Санта-Моніці .",
     "zh": "《小孩大聯盟》（英語：Codename: Kids Next Door）是一部由湯姆·沃伯頓為卡通頻道創作的美國動畫電視系列。故事圍繞著五個多樣化的十歲孩子展開，他們居住在一座高科技樹屋中，利用先進的2×4科技對抗成年人和青少年的壓迫。這些兒童以代號1到5組成第五區，是一個名為「兒童大聯盟」的全球組織的一部分。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2002-12-06",
   "last_aired": "2008-01-21",
@@ -175,6 +176,10 @@
   "networks": [
     "Cartoon Network"
   ],
+  "studios": [
+    "Curious Pictures",
+    "Image Production House"
+  ],
   "genres": [
     "children",
     "adventure",
@@ -183,6 +188,7 @@
     "comedy"
   ],
   "runtime_minutes": 22,
+  "homepage": "https://web.archive.org/web/20140521053902/http://www.cartoonnetwork.com/tv_shows/knd/index.html",
   "external_ids": {
     "imdb": "tt0312109",
     "tmdb": "2660",
@@ -348,6 +354,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -427,6 +436,9 @@
       "source": "wikidata"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -514,6 +526,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

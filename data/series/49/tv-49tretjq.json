@@ -50,6 +50,7 @@
     "uk": "«Ліззі Макгвайр» (англ. Lizzie McGuire) — американський підлітковий ситком, автором персонажів яких є Террі Мінскі. У телесеріалі присутня анімована версія головної героїні, яка постійно виконує монологи. Прем'єра першої серії «Ліззі Макгвайр» відбулася на каналі Disney Channel 12 січня 2001 року. Остання серія показувалася 14 лютого 2004 року. В цілому було знято 65 епізодів. Основна кіноаудиторія складалася із підлітків та юнацтва. Телесеріал виграв у категорії Favorite TV Show на Nickelodeon Kids' Choice Awards у 2002 та у 2003 роках. В Україні серіал транслювався на «Новому каналі».",
     "zh": "《新成长的烦恼》（英語：Lizzie McGuire），是一部流行的美国儿童电视剧，于2001年至2004年在迪士尼频道播出。该剧目标受众群体为青春期前儿童。该剧由泰莉·敏斯基Terry Minsky策划。该剧独具创造性的混合媒体形式从众多迪士尼频道节目中脱颖而出，在播出期间成为频道中的旗舰级节目。该剧制片人史坦·罗格说这部电视剧的视觉效果有些受到《罗拉快跑》的影响。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2001-01-12",
   "last_aired": "2004-02-14",
@@ -2995,12 +2996,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-j59yxzfz",
+      "title": {
+        "en": "The Lizzie McGuire Movie"
+      },
+      "overview": {
+        "en": "Lizzie McGuire has graduated from middle school and takes a trip to Rome, Italy with her class. And what was supposed to be only a normal trip, becomes a teenager's dream come true. Note: Despite serving as the canonical ending of the Lizzie McGuire series, with the main characters graduating middle school, new episodes of the series continued to air for almost a year after the release of the film. Absent: Lalaine as Miranda Sanchez"
+      },
+      "aired": "2003-05-02",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Lizzie McGuire episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-j59yxzfz"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -3076,7 +3115,13 @@
             "ep-nz2mc1wa"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-j59yxzfz": {
+          "airs_before_season": 2,
+          "airs_before_episode": 30
+        }
+      }
     }
   },
   "sources": [
@@ -3098,6 +3143,11 @@
     {
       "source": "wikipedia:de",
       "id": "Lizzie McGuire",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Lizzie McGuire episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -3231,7 +3281,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -3375,6 +3425,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

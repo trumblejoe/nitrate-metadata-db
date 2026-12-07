@@ -63,6 +63,7 @@
     "vi": "Inspector Gadget là một bộ phim hoạt hình truyện tranh khoa học viễn tưởng xoay quanh cuộc phiêu lưu của một thám tử vụng về, láu lỉnh, có tên Inspector Gadget - một con người với nhiều tiện ích bionic được tích hợp trong cơ thể. Kẻ thù của Gadget là Tiến sĩ Claw, thủ lĩnh của một tổ chức tà ác được gọi là \"MAD\" Bộ phim đã ra mắt sản phẩm nhượng quyền Inspector Gadget.",
     "zh": "《神探加杰特》（英語：Inspector Gadget），又译“奇探加杰特”、“G型神探”、台灣迪士尼頻道譯“G型神探顯神通”，“NG大神探”，或是“神探萬事通”，是一部1983年9月10日播出第1季的卡通。影集由美國DiC Entertainment公司制作。後來在1995年出版第2季，總共86集(65+21)，後續在2015年新推出，並全面改為3D動畫。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1983-09-05",
   "last_aired": "1985-11-13",
@@ -75,6 +76,11 @@
     "broadcast syndication",
     "France 3",
     "Crave"
+  ],
+  "studios": [
+    "DIC Entertainment Corporation",
+    "Nelvana",
+    "Field Communications"
   ],
   "genres": [
     "children",
@@ -4151,12 +4157,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-6r08j6d9",
+      "title": {
+        "en": "Winter Olympics"
+      },
+      "overview": {
+        "en": "Dr. Claw tries to sabotage the Winter Olympics by replacing the torch bearer with a M.A.D. agent and the torch with a bomb and makes several attempts on Gadget's life as he balances his vacation in Winterland with an investigation into M.A.D.'s activities in the area. Note: Gadget has a mustache in the pilot, but it was later removed. Metro-Goldwyn-Mayer threatened to sue DIC because the character looked too similar to Inspector Clouseau from The Pink Panther movies. To keep up continuity, when this episode aired in syndicated re-runs, the mustache was explained to be a disguise for that particular case."
+      },
+      "aired": "1982-12-04",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Inspector Gadget (1983 TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-6r08j6d9"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -4253,7 +4297,13 @@
             "ep-n4p3pa0p"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-6r08j6d9": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        }
+      }
     }
   },
   "sources": [
@@ -4285,6 +4335,11 @@
     {
       "source": "wikipedia:en",
       "id": "Inspector Gadget (1983 TV series)",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Inspector Gadget (1983 TV series) episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -4411,7 +4466,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -4488,6 +4543,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -4552,6 +4610,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
