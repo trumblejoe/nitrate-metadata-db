@@ -19,6 +19,7 @@
     }
   ],
   "gender": "male",
+  "birth_place": "Cleveland",
   "biography": {
     "en": "Eric Dean Seaton is an American television director, producer and graphic novelist."
   },
@@ -42,6 +43,9 @@
   "provenance": {
     "biography.en": {
       "source": "wikipedia:en"
+    },
+    "birth_place": {
+      "source": "wikidata"
     },
     "external_ids.imdb": {
       "source": "wikidata"
