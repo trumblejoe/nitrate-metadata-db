@@ -66,6 +66,7 @@
     "vi": "Chowder là một bộ phim hoạt hình của Mỹ do C. H. Greenblatt sáng tạo, phát sóng tập đầu tiên trên kênh Cartoon Network vào ngày 2 tháng 11 năm 2007. Bộ phim xoay quanh một cậu nhóc đầy tham vọng có tên Chowder và những sự việc hàng ngày trong quá trình học việc của cậu tại một công ty cung cấp thực phẩm của bếp trưởng Mung Daal. Mặc dù có ý tốt, Chowder thường rơi vào những tình huống khó khăn do tính tham ăn kinh niên và bản chất đãng trí của cậu.",
     "zh": "《愛吃鬼巧達》（英語：Chowder）是部美國動畫喜劇，在卡通頻道播出。作品講述一個年紀輕輕的廚師學徒巧達和其師父夢多等人周圍的大小故事。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2007-11-02",
   "last_aired": "2010-08-07",
@@ -75,6 +76,10 @@
   "networks": [
     "Cartoon Network"
   ],
+  "studios": [
+    "Cartoon Network Studios",
+    "Hong Ying Animation"
+  ],
   "genres": [
     "children",
     "comedy",
@@ -82,6 +87,7 @@
     "adventure"
   ],
   "runtime_minutes": 16,
+  "homepage": "https://www.cartoonnetworkme.com/show/chowder",
   "external_ids": {
     "imdb": "tt1140100",
     "tmdb": "9907",
@@ -1721,6 +1727,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1811,6 +1820,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1890,6 +1902,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

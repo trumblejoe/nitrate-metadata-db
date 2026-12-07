@@ -117,6 +117,7 @@
     "uk": "Му та Ципа (англ. Cow and Chicken) — американський анімаційний комедійний телесеріал, створений Девідом Файсом для Cartoon Network. Транслювався упродовж чотирьох сезонів (у 1997—1999 роках). Серіал присвячений сюрреалістичним пригодам брата з сестрою, корівки Му та курчати Ципи. Героям протистоїть Червоний Хлопець, мультяшна версія Диявола, що кожної серії перевтілюється у різних персонажів, аби надурити протагоністів.",
     "zh": "《雞與牛》（英語：Cow and Chicken）是一部美國動畫，原創者為大衛·費斯，描述哥哥雞和妹妹牛身邊所發生的一切。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1995-12-15",
   "last_aired": "1999-07-24",
@@ -125,6 +126,10 @@
   ],
   "networks": [
     "Cartoon Network"
+  ],
+  "studios": [
+    "Hanna-Barbera",
+    "Cartoon Network Studios"
   ],
   "genres": [
     "children",
@@ -365,6 +370,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -438,6 +446,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -134,6 +134,7 @@
     "vi": "Sonny with a Chance là một series truyền hình mới của kênh Disney đã tung ra vào 8 tháng 2 năm 2009. Đây là câu chuyện về 1 cô bé 15 tuổi tên là Sonny được tuyển vào một phim truyền hình tên là So Random. Bộ phim sẽ xoay quanh Sonny, các người bạn và gia đình của Sonny tại trường quay và tại Los Angeles.",
     "zh": "《加油！桑妮》（英語：Sonny with a Chance）是美國迪士尼頻道製播的一部美國兒童青少年情境喜劇，由Steve Marmel創作。本劇在美國首播為2009年2月8日，同時也是迪士尼頻道首次使用高解析的方式播出。如同大部分的迪士尼頻道影集，本部作品使用影帶錄製再重新製作成影片播放。在第二季的時候，有一些畫面是在當地拍攝。本部作品也是迪士尼歷年來的影集中首次以劇中劇的方式呈現，其他兩部為《The Famous Jett Jackson》和《舞動青春》（Shake It Up）。本系列由於黛咪·洛瓦托本人之健康問題離開，導致劇集在2011年1月2日結束，已製播的第三季則重新以《鬧青春》（So Random!）為名展開為新系列，但只持續了一季。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2009-02-08",
   "last_aired": "2011-01-02",
@@ -143,10 +144,15 @@
   "networks": [
     "Disney Channel"
   ],
+  "studios": [
+    "It's a Laugh Productions",
+    "ABC Signature"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 22,
+  "homepage": "https://shows.disney.com/sonny-with-a-chance",
   "external_ids": {
     "imdb": "tt1252374",
     "tmdb": "33873",
@@ -2171,6 +2177,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2267,6 +2276,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2352,6 +2364,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -131,6 +131,7 @@
     "tr": "The Ren & Stimpy Show (Türkiye'deki adıyla Ren ve Stimpy), Nickelodeon kanalı için John Kricfalusi tarafından yaratılmış bir Amerikan animasyon televizyon dizisidir. Dizi, duygusal olarak dengesiz bir Chihuahua olan Ren ve iyi huylu ancak ahmak bir kedi olan Stimpy'nin çevresinde gelişmektedir. Dizi, diğer üç orijinal Nicktoons animasyonu olan Rugrats ve Doug ile birlikte 11 Ağustos 1991'de gösterime girmiştir. Yayın hayatı boyunca, karanlık mizahı, cinsel imaları, yetişkin şakaları ve şok değeri sebebiyle tartışmalı bir dizi olmuştur. Yapımcıların bölümleri zamanında teslim edememesi ve Nickelodeon yöneticileri ile Standartlar ve Uygulamalar departmanı ile kötüleşen ilişkiler sonucu Kricfalusi 1992'de diziden ayrılmıştır. Dizi 16 Aralık 1995'te yayın hayatına son vermiştir. \"Sammy and Me (Sammy ve Ben)\" ve \"The Last Temptation (Son Günah)\" bölümleri Nickelodeon yerine 1996 yılında MTV'de yayınlanmıştır.",
     "uk": "«Шоу Рена і Стімпі» (The Ren and Stimpy Show) — американський анімаційний серіал, створений канадським аніматором українського походження Джон Крісфалузі (відомішим як Джон К). Серіал розповідає про пригоди двох антропоморфних звірів, пса Рена і кота Стімпі."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1991-08-11",
   "last_aired": "1995-12-16",
@@ -139,6 +140,10 @@
   ],
   "networks": [
     "Nickelodeon"
+  ],
+  "studios": [
+    "Spümcø",
+    "Nickelodeon Animation Studio"
   ],
   "genres": [
     "children",
@@ -2958,12 +2963,128 @@
           "source": "wikipedia:en"
         }
       }
+    },
+    {
+      "id": "ep-wxy3cbbr",
+      "title": {
+        "en": "Big House Blues"
+      },
+      "overview": {
+        "en": "Ren and Stimpy get caught by the dogcatcher and are sent to the pound, where they meet Jasper and briefly Phil until he has to take \"The Big Sleep\". Ren initially does not understand, but after Jasper explains this to Ren, their lives seem to be on a thin thread until a sweet girl adopts them both."
+      },
+      "aired": "1990-08-10",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Ren & Stimpy Show episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-70mrj4bs",
+      "title": {
+        "de": "Mein Freund, die Glotze",
+        "en": "Man's Best Friend"
+      },
+      "overview": {
+        "en": "Ren and Stimpy learn the true meaning of obedience when George Liquor takes them home with him and swears to make them \"champions\", which does not happen.",
+        "pt": "O Melhor Amigo do Homem (do inglês: Man's Best Friend) é um controverso episódio da série animada de televisão Ren & Stimpy, que foi proibido pela Nickelodeon por conter cenas de agressão. Neste episódio, Ren e Stimpy são adotados por George Liquor, que deseja torná-los campeões, para apresentações em shows de exibição."
+      },
+      "aired": "2003-06-23",
+      "kind": "special",
+      "external_ids": {
+        "imdb": "tt2977642",
+        "wikidata": "Q25217082"
+      },
+      "credits": [
+        {
+          "person": "pp-kfxpb2m0",
+          "role": "director"
+        },
+        {
+          "person": "pp-8qfwm8d7",
+          "role": "writer"
+        },
+        {
+          "person": "pp-kfxpb2m0",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q25217082",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Ren & Stimpy Show episodes",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:pt",
+          "id": "Man's Best Friend",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "overview.pt": {
+          "source": "wikipedia:pt"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-wxy3cbbr",
+            "ep-70mrj4bs"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -3082,7 +3203,16 @@
             "ep-a2e50xbx"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-70mrj4bs": {
+          "airs_after_season": 5
+        },
+        "ep-wxy3cbbr": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        }
+      }
     }
   },
   "sources": [
@@ -3322,6 +3452,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -3398,6 +3531,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

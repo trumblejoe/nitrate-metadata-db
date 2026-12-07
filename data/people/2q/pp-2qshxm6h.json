@@ -11,6 +11,13 @@
     "nl": "Jim Smith",
     "ru": "Джеймс Смит"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "James Carl Jobb"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1954-10-08",
   "death_date": "2025-05-02",
   "birth_place": "Lubbock",
@@ -56,6 +63,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -81,6 +91,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
