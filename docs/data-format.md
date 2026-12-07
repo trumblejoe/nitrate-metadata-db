@@ -60,7 +60,7 @@ Roles are Jellyfin's: `actor`, `guest_star`, `director`, `writer`, `producer`, `
 
 A series file holds the series, all of its episodes, and one or more **orderings** that number them.
 
-- `episodes` describes each episode once: title, overview, `aired`, `runtime_minutes`, `kind`, `parts`, `tags`, `external_ids` (`tvdb`, `tmdb`, `imdb`, `wikidata`, `tvmaze`), `credits`, `sources`, `provenance`. Episodes have no numbers of their own.
+- `episodes` describes each episode once: title, overview, `aired`, `runtime_minutes`, `kind`, `parts`, `cut_of`, `tags`, `external_ids` (`tvdb`, `tmdb`, `imdb`, `wikidata`, `tvmaze`), `credits`, `sources`, `provenance`. Episodes have no numbers of their own.
 - `orderings` numbers the episodes. Each ordering is a list of seasons; each season lists episode ids, and **an episode's number is its position in the list** (the first is episode 1). Specials go in season 0.
 - Orderings are **keyed by a short name chosen for the series**: lower case words joined by hyphens, such as `aired`, `netflix`, `uk-discs` or `fan-condensed-v2`. The key is how a Jellyfin admin chooses one, so keep it stable once merged.
 - Each ordering has a **`type`**:
@@ -91,6 +91,7 @@ A series file holds the series, all of its episodes, and one or more **orderings
 - `absolute` orderings have a single season, 1.
 - A special (an episode in season 0 of some ordering) may say what it is with `kind`: `special` (the default when not said), `film` (a TV film), `webisode` (a web or mini-episode), `extended` (a longer cut of an episode), or bonus material: `recap`, `behind_the_scenes`, `deleted_scenes`. Apps can show bonus material apart from the story. `kind` and `parts` are only for specials.
 - `parts` lists, in order, the specials a combined special joins into one viewing: a webisode series is one special per installment, plus one combined special naming them all. Parts must be other specials of the series, at least two, without repeats, and not combined specials themselves.
+- `cut_of` names the episode a special is another cut of: an extended, uncut or director's cut version, so apps can offer it from that episode. It names an episode of the same series (regular or special) that isn't a cut itself; a cut's `kind`, if given, is `extended`, and a combined special can't be a cut. Movies' cuts are editions instead (see [Editions](#editions)).
 - `specials` places season 0 episodes among the regular ones, as Jellyfin's fields do: `airs_before_season` (with an optional `airs_before_episode`) or `airs_after_season`. The seasons and episodes it names must exist in that ordering.
 
 See `data/series/kb/tv-kb1m46vc.json`, a made-up test series with a broadcast cut, two streaming versions (one a re-cut with its own episodes), and two versions of a fan cut.

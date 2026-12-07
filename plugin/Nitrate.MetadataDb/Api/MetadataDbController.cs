@@ -51,7 +51,8 @@ public sealed record EditionInfo(
 /// <summary>
 /// One of a series' specials, for Nitrate's season 0 page: <see cref="IsBonus"/> marks bonus
 /// material (recaps, featurettes, deleted scenes) to show apart from the story's specials, and
-/// <see cref="Parts"/> lists the installments a combined special joins together.
+/// <see cref="Parts"/> lists the installments a combined special joins together, and
+/// <see cref="CutOf"/> names the episode an extended version is a cut of (to offer it from there).
 /// </summary>
 public sealed record SpecialInfo(
     string Id,
@@ -62,6 +63,7 @@ public sealed record SpecialInfo(
     string? Kind,
     bool IsBonus,
     IReadOnlyList<string> Parts,
+    string? CutOf,
     int? AirsBeforeSeason,
     int? AirsBeforeEpisode,
     int? AirsAfterSeason);
@@ -148,7 +150,7 @@ public class MetadataDbController : ControllerBase
         }
 
         return _db.Specials(id, key).Select(e => new SpecialInfo(
-            e.Id, e.Number, e.Text("title").All, e.Aired, e.RuntimeMinutes, e.Kind, e.IsBonus, e.Parts ?? [],
+            e.Id, e.Number, e.Text("title").All, e.Aired, e.RuntimeMinutes, e.Kind, e.IsBonus, e.Parts ?? [], e.CutOf,
             e.Placement?.AirsBeforeSeason, e.Placement?.AirsBeforeEpisode, e.Placement?.AirsAfterSeason)).ToList();
     }
 

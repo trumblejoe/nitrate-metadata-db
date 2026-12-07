@@ -294,13 +294,22 @@ private class Validator(private val root: Path) {
             specials(s)
         }
 
-        /** Kinds and parts belong to specials: episodes in some ordering's season 0. */
+        /** Kinds, parts and cuts belong to specials: episodes in some ordering's season 0. */
         private fun specials(s: Series) {
             val inSeasonZero = s.orderings.values.flatMap { o -> o.seasons.filter { it.number == 0 }.flatMap { it.episodes } }.toSet()
             val byId = s.episodes.associateBy { it.id }
             s.episodes.forEach { e ->
                 val at = "episode ${e.id}"
-                if ((e.kind != null || e.parts.isNotEmpty()) && e.id !in inSeasonZero) fail("$at: only specials (season 0) have a kind or parts")
+                if ((e.kind != null || e.parts.isNotEmpty() || e.cutOf != null) && e.id !in inSeasonZero) fail("$at: only specials (season 0) have a kind, parts or cut_of")
+                e.cutOf?.let { of ->
+                    when {
+                        of == e.id -> fail("$at: cut_of: names itself")
+                        of !in byId -> fail("$at: cut_of: no episode $of in this series")
+                        byId.getValue(of).cutOf != null -> fail("$at: cut_of: $of is itself a cut of another episode; name that one")
+                    }
+                    if (e.kind != null && e.kind != SpecialKind.EXTENDED) fail("$at: cut_of: a cut's kind is extended")
+                    if (e.parts.isNotEmpty()) fail("$at: cut_of: a combined special isn't a cut of one episode")
+                }
                 e.parts.forEach { part ->
                     when {
                         part == e.id -> fail("$at: parts: lists itself")

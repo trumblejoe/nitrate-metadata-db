@@ -13,7 +13,7 @@ namespace Nitrate.MetadataDb.Database;
 public sealed partial class MetadataDatabase
 {
     /// <summary>The schema versions this plugin reads.</summary>
-    public const int SupportedSchemaVersion = 10;
+    public const int SupportedSchemaVersion = 11;
 
     private readonly string _path;
 
@@ -231,8 +231,8 @@ public sealed partial class MetadataDatabase
         string seriesId;
         string? aired;
         int? runtime;
-        string? kind;
-        using (var command = Command(c, "SELECT series_id, aired, runtime_minutes, kind FROM episodes WHERE id = $id", ("$id", id)))
+        string? kind, cutOf;
+        using (var command = Command(c, "SELECT series_id, aired, runtime_minutes, kind, cut_of FROM episodes WHERE id = $id", ("$id", id)))
         using (var r = command.ExecuteReader())
         {
             if (!r.Read())
@@ -244,6 +244,7 @@ public sealed partial class MetadataDatabase
             aired = StringOrNull(r, 1);
             runtime = IntOrNull(r, 2);
             kind = StringOrNull(r, 3);
+            cutOf = StringOrNull(r, 4);
         }
 
         int? season = null, number = null;
@@ -268,7 +269,7 @@ public sealed partial class MetadataDatabase
         }
 
         var parts = Strings(c, "SELECT part_id FROM episode_parts WHERE episode_id = $id ORDER BY position", id);
-        return new EpisodeRecord(id, seriesId, aired, runtime, Texts(c, id), ExternalIds(c, id), Credits(c, id), season, number, placement, Tags(c, id), kind, parts);
+        return new EpisodeRecord(id, seriesId, aired, runtime, Texts(c, id), ExternalIds(c, id), Credits(c, id), season, number, placement, Tags(c, id), kind, parts, cutOf);
     });
 
     /// <summary>A series' specials (season 0) in <paramref name="ordering"/>, by number.</summary>

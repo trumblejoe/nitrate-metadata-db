@@ -72,6 +72,7 @@ public class MetadataDatabaseTests
         Assert.Equal("special", special.Kind);
         Assert.False(special.IsBonus);
         Assert.Empty(special.Parts!);
+        Assert.Null(special.CutOf);
         Assert.Null(_db.Episode(Example.Return, "aired")!.Kind);
         Assert.True((special with { Kind = "recap" }).IsBonus);
     }

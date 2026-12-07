@@ -83,4 +83,22 @@ class SpecialsTest {
         assertEquals(SpecialKind.WEBISODE, specials.single().kind)
         assertEquals("Example: The Resistance", specials.single().link)
     }
+
+    @Test
+    fun `an extended version names the episode it's a cut of, by title`() {
+        fun ep(id: String, title: String, kind: SpecialKind? = null) = Episode(id, title = mapOf("en" to title), kind = kind)
+        val episodes = listOf(
+            ep("ep-1", "Pegasus"),
+            ep("ep-2", "Pegasus (Extended Version)", SpecialKind.EXTENDED),
+            ep("ep-3", "Razor"),
+            ep("ep-4", "Razor – Unrated Director's Cut", SpecialKind.EXTENDED),
+            ep("ep-5", "Lost Planet (Extended)", SpecialKind.EXTENDED),
+            ep("ep-6", "Pegasus (Uncut)", SpecialKind.SPECIAL),
+        )
+        val cuts = episodes.map(withCuts(episodes, setOf("ep-2", "ep-3", "ep-4", "ep-5", "ep-6"), "en"))
+        assertEquals(listOf(null, "ep-1", null, "ep-3", null, null), cuts.map { it.cutOf })
+        assertEquals("wikipedia:en", cuts[1].provenance["cut_of"]?.source)
+        val twoPegasus = episodes + ep("ep-7", "Pegasus")
+        assertNull(twoPegasus.map(withCuts(twoPegasus, setOf("ep-2"), "en"))[1].cutOf, "no guess when two episodes share the title")
+    }
 }

@@ -258,4 +258,20 @@ class ValidatorTest {
         assertTrue(problems(onePart).any { "lists itself" in it })
         assertTrue(problems(onePart).any { "at least two" in it })
     }
+
+    @Test
+    fun `a cut names another episode of the series, isn't a cut of a cut, and is extended`() {
+        fun special(change: (Episode) -> Episode) = EXAMPLE_SERIES.copy(episodes = EXAMPLE_SERIES.episodes.map { if (it.id == SPECIAL) change(it) else it })
+        assertEquals(emptyList(), problems(special { it.copy(kind = SpecialKind.EXTENDED, cutOf = E1) }))
+        assertEquals(emptyList(), problems(special { it.copy(cutOf = E1) }))
+        assertTrue(problems(special { it.copy(cutOf = SPECIAL) }).any { "names itself" in it })
+        assertTrue(problems(special { it.copy(cutOf = "ep-99999999") }).any { "no episode" in it })
+        assertTrue(problems(special { it.copy(kind = SpecialKind.RECAP, cutOf = E1) }).any { "kind is extended" in it })
+        val onRegular = EXAMPLE_SERIES.copy(episodes = EXAMPLE_SERIES.episodes.map { if (it.id == E2) it.copy(cutOf = E1) else it })
+        assertTrue(problems(onRegular).any { "only specials" in it })
+        val chain = EXAMPLE_SERIES.copy(episodes = EXAMPLE_SERIES.episodes.map {
+            when (it.id) { SPECIAL -> it.copy(cutOf = E2); E2 -> it.copy(cutOf = E1); else -> it }
+        })
+        assertTrue(problems(chain).any { "is itself a cut" in it })
+    }
 }

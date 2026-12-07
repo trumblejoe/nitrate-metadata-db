@@ -214,6 +214,7 @@ class Importer(
                 val e = freshEpisodes[index]
                 freshEpisodes[index] = citing(e.copy(parts = parts.map { idOf.getValue(it.first) }, provenance = e.provenance + ("parts" to Provenance("wikipedia:en"))), "wikipedia:en", parts.first().second)
             }
+            freshEpisodes.replaceAll(withCuts(freshEpisodes, specials.toSet(), language))
             val airedOn = freshEpisodes.associate { it.id to it.aired }
             val regular = seasonIds.mapValues { (_, ids) -> ids.map { airedOn[it] } }
             specials.forEach { id -> placeSpecial(airedOn[id], regular)?.let { specialPlacements[id] = it } }

@@ -64,6 +64,13 @@ class BuildTest {
         assertEquals(listOf("webisode", "webisode", "special"), listOf(p1, p2, SPECIAL).flatMap { strings(out, "SELECT kind FROM episodes WHERE id = ?", it) })
         assertEquals(listOf(p1, p2), strings(out, "SELECT part_id FROM episode_parts WHERE episode_id = ? ORDER BY position", SPECIAL))
         assertEquals(listOf(null), strings(out, "SELECT kind FROM episodes WHERE id = ?", E1))
+
+        val cut = EXAMPLE_SERIES.copy(episodes = EXAMPLE_SERIES.episodes.map { if (it.id == SPECIAL) it.copy(kind = SpecialKind.EXTENDED, cutOf = E1) else it })
+        val withCut = validate(repo(series = listOf(cut)))
+        assertEquals(emptyList(), withCut.problems)
+        val out2 = Files.createTempDirectory("nmdb-build")
+        build(withCut.database, out2, sourceCommit = "abc123")
+        assertEquals(listOf(SPECIAL), strings(out2, "SELECT id FROM episodes WHERE cut_of = ?", E1))
     }
 
     @Test

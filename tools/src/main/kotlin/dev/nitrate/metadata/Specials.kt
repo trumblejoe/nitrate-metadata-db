@@ -30,3 +30,25 @@ internal fun placeSpecial(aired: String?, seasons: Map<Int, List<String?>>): Spe
 /** Specials in the order they aired; those without a date keep their place at the end. */
 internal fun <T> inAiredOrder(specials: List<T>, aired: (T) -> String?): List<T> =
     specials.sortedWith(compareBy(nullsLast()) { aired(it) })
+
+/** The words saying a special is an extended version of an episode, as titles put them: "(Extended Version)", "– Uncut". */
+private val EXTENDED_WORDS = Regex("(?i)\\b(extended|uncut|unrated|director's)(\\s+(version|cut|edition|episode))?\\b")
+
+private fun plainTitle(text: String) = text.lowercase().replace(Regex("[^\\p{L}\\p{N}]+"), "")
+
+/**
+ * For each extended special among [specials] that doesn't name its episode yet, the episode it's a
+ * cut of: the one episode whose title (in [language]) is its own without the words saying so
+ * ("Pegasus (Extended Version)" is a cut of "Pegasus"). Returns how to update each episode.
+ */
+internal fun withCuts(episodes: List<Episode>, specials: Set<String>, language: String): (Episode) -> Episode {
+    fun isCut(e: Episode) = e.id in specials && e.kind == SpecialKind.EXTENDED
+    val byTitle = episodes.filterNot(::isCut).mapNotNull { e -> e.title[language]?.let { plainTitle(it) to e.id } }
+        .groupBy({ it.first }, { it.second })
+    return { e ->
+        val stripped = e.title[language]?.let { EXTENDED_WORDS.replace(it, " ") }
+        val of = if (!isCut(e) || e.cutOf != null || stripped == null) null else byTitle[plainTitle(stripped)]?.singleOrNull()
+        if (of == null || of == e.id) e else e.copy(cutOf = of, provenance = e.provenance + ("cut_of" to Provenance("wikipedia:en")))
+    }
+}
+

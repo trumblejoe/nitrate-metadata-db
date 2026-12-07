@@ -145,6 +145,7 @@ public sealed record PersonRecord(
 /// <summary>An episode, numbered in one ordering.</summary>
 /// <param name="Kind">For a special: special, film, webisode, recap, extended, behind_the_scenes or deleted_scenes (null when not said).</param>
 /// <param name="Parts">For a special that combines others (a webisode series watched in one go): its installments' ids, in order.</param>
+/// <param name="CutOf">For a special that is another cut of an episode (an extended version): that episode's id.</param>
 public sealed record EpisodeRecord(
     string Id,
     string SeriesId,
@@ -158,7 +159,8 @@ public sealed record EpisodeRecord(
     SpecialPlacementRecord? Placement,
     IReadOnlyList<TagRecord> Tags,
     string? Kind = null,
-    IReadOnlyList<string>? Parts = null)
+    IReadOnlyList<string>? Parts = null,
+    string? CutOf = null)
     : Entry(Id, Texts, ExternalIds)
 {
     /// <summary>Kinds of special that are bonus material (recaps, featurettes, deleted scenes) rather than something to watch as part of the story.</summary>

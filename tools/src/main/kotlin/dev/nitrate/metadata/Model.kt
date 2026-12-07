@@ -83,6 +83,11 @@ data class Episode(
      * installments listed apart too), so a file of either kind finds its match.
      */
     val parts: List<String> = emptyList(),
+    /**
+     * Specials only: the episode this is another cut of (an extended or uncut version), so apps can
+     * offer it from that episode. The episode may be a regular one or another special.
+     */
+    val cutOf: String? = null,
     val tags: List<TagRef> = emptyList(),
     val externalIds: SortedMap<String> = emptyMap(),
     val credits: List<Credit> = emptyList(),
