@@ -20,6 +20,17 @@
     "zh-Hans": "安·賽维茲基",
     "zh-Hant": "安妮·史維斯基"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "安妮·塞維茨基"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "安·賽維茲基"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1978-01-12",
   "birth_place": "Oslo",
   "biography": {
@@ -34,7 +45,7 @@
     {
       "source": "wikidata",
       "id": "Q17107235",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -59,6 +70,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -113,6 +127,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -23,6 +23,17 @@
     "vi": "Bill Oberst, Jr.",
     "zh": "小比爾·奧伯斯特"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "William Jr. Oberst"
+    },
+    {
+      "lang": "en",
+      "name": "William Oberst Jr."
+    }
+  ],
+  "gender": "male",
   "birth_date": "1965-11-21",
   "birth_place": "Georgetown",
   "biography": {
@@ -37,7 +48,7 @@
     {
       "source": "wikidata",
       "id": "Q4910389",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -62,6 +73,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -125,6 +139,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

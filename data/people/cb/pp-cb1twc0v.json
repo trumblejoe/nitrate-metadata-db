@@ -22,6 +22,17 @@
     "zh-Hans": "喬納斯·卡爾松",
     "zh-Hant": "喬納斯·卡爾鬆"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Sven Bert Jonas Karlsson"
+    },
+    {
+      "lang": "ko",
+      "name": "스벤 베르트 요나스 칼손"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1971-03-11",
   "birth_place": "Salems församling",
   "biography": {
@@ -36,7 +47,7 @@
     {
       "source": "wikidata",
       "id": "Q1339383",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +72,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -121,6 +135,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

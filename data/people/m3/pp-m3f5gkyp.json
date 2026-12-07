@@ -30,6 +30,33 @@
     "zh-Hans": "爱丽丝·夏娃",
     "zh-Hant": "艾莉絲·伊芙"
   },
+  "other_names": [
+    {
+      "lang": "cs",
+      "name": "Alice Eveová"
+    },
+    {
+      "lang": "cs",
+      "name": "Alice Sophia Eveová"
+    },
+    {
+      "lang": "ru",
+      "name": "Ив, Элис"
+    },
+    {
+      "lang": "uk",
+      "name": "Еліс Софія Ів"
+    },
+    {
+      "lang": "ko",
+      "name": "앨리스 소피아 이브"
+    },
+    {
+      "lang": "en",
+      "name": "Alice Sophia Eve"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1982-02-06",
   "birth_place": "Hammersmith",
   "biography": {
@@ -44,7 +71,7 @@
     {
       "source": "wikidata",
       "id": "Q232786",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -69,6 +96,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -153,6 +183,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

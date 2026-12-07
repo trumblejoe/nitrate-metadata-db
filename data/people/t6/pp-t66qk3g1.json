@@ -22,6 +22,17 @@
     "zh-Hans": "霍华德·戈登",
     "zh-Hant": "霍華德·戈登"
   },
+  "other_names": [
+    {
+      "lang": "es",
+      "name": "Los Kennedy"
+    },
+    {
+      "lang": "de",
+      "name": "Surnow"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1955-12-18",
   "birth_place": "Detroit",
   "biography": {
@@ -36,7 +47,7 @@
     {
       "source": "wikidata",
       "id": "Q707120",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +72,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -121,6 +135,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

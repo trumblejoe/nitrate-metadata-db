@@ -14,6 +14,13 @@
     "ru": "Марк Брюнер",
     "sv": "Mark Bruner"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Mark Linehan Bruner"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm3279855",
     "tmdb": "1365831",
@@ -23,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q92613534",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -34,6 +41,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -70,6 +80,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

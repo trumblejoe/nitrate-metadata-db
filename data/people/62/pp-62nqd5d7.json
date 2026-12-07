@@ -28,6 +28,25 @@
     "zh-Hans": "蒂姆·马特森",
     "zh-Hant": "蒂姆·馬特森"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Timothy Lewis Matthieson"
+    },
+    {
+      "lang": "ru",
+      "name": "Мэтисон, Тим"
+    },
+    {
+      "lang": "ko",
+      "name": "티머시 루이스 매시슨"
+    },
+    {
+      "lang": "zh",
+      "name": "提姆‧馬瑟森"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1947-12-31",
   "birth_place": "Glendale",
   "biography": {
@@ -42,7 +61,7 @@
     {
       "source": "wikidata",
       "id": "Q712457",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -67,6 +86,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -145,6 +167,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

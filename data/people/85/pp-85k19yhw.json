@@ -25,6 +25,29 @@
     "zh-Hans": "罗格·克罗斯",
     "zh-Hant": "羅格·克羅斯"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Roger R. Cross"
+    },
+    {
+      "lang": "es",
+      "name": "Roger R Cross"
+    },
+    {
+      "lang": "sv",
+      "name": "Cross"
+    },
+    {
+      "lang": "ru",
+      "name": "Кросс, Роджер"
+    },
+    {
+      "lang": "ko",
+      "name": "로저 R. 크로스"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1969-10-19",
   "birth_place": "Christiana",
   "biography": {
@@ -39,7 +62,7 @@
     {
       "source": "wikidata",
       "id": "Q1093611",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +87,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -133,6 +159,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

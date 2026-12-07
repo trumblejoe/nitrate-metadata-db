@@ -22,6 +22,17 @@
     "zh-Hans": "普雷斯顿·贝里",
     "zh-Hant": "普雷斯頓·貝里"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "普雷斯顿·贝利"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "普雷斯頓·貝利"
+    }
+  ],
+  "gender": "male",
   "birth_date": "2000-07-25",
   "birth_place": "Portland",
   "biography": {
@@ -36,7 +47,7 @@
     {
       "source": "wikidata",
       "id": "Q4355895",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +72,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -121,6 +135,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

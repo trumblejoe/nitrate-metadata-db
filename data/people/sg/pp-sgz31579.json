@@ -27,6 +27,13 @@
     "vi": "Leanne Best",
     "zh": "利安娜·贝斯特"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Бест, Лиэнн"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1980-06-15",
   "birth_place": "Liverpool",
   "biography": {
@@ -41,7 +48,7 @@
     {
       "source": "wikidata",
       "id": "Q20974081",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -66,6 +73,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -141,6 +151,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

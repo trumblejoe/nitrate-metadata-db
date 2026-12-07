@@ -9,6 +9,7 @@
     "nl": "Tim Delap",
     "ru": "Тим Делап"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm1469243",
     "tmdb": "1256622",
@@ -18,7 +19,7 @@
     {
       "source": "wikidata",
       "id": "Q18030498",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -29,6 +30,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

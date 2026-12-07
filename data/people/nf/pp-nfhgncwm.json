@@ -22,6 +22,13 @@
     "tr": "Nora Kay Foster",
     "vi": "Nora Kay Foster"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Kay Foster"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm0287986",
     "tmdb": "34397",
@@ -31,7 +38,7 @@
     {
       "source": "wikidata",
       "id": "Q98969630",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -42,6 +49,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -102,6 +112,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

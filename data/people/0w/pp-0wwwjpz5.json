@@ -26,6 +26,25 @@
     "vi": "Tom Cullen",
     "zh": "汤姆·卡伦"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Thomas Cullen"
+    },
+    {
+      "lang": "de",
+      "name": "Tom Osborne Cullen"
+    },
+    {
+      "lang": "ru",
+      "name": "Каллен, Том"
+    },
+    {
+      "lang": "ko",
+      "name": "토머스 컬런"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1985-07-17",
   "birth_place": "Aberystwyth",
   "biography": {
@@ -40,7 +59,7 @@
     {
       "source": "wikidata",
       "id": "Q7815481",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -65,6 +84,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -137,6 +159,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

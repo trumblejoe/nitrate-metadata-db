@@ -16,6 +16,25 @@
     "sv": "Nam Kyung-eup",
     "zh": "南慶邑"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Nam Kyeong-eup"
+    },
+    {
+      "lang": "de",
+      "name": "Nam Kyungeup"
+    },
+    {
+      "lang": "de",
+      "name": "Nam Gyeong-eup"
+    },
+    {
+      "lang": "ja",
+      "name": "南京邑"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1958-03-12",
   "external_ids": {
     "imdb": "nm4388690",
@@ -26,7 +45,7 @@
     {
       "source": "wikidata",
       "id": "Q16080834",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -40,6 +59,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -82,6 +104,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

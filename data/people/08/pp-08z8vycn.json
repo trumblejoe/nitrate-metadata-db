@@ -6,6 +6,13 @@
     "fr": "Siena Kelly",
     "nl": "Siena Kelly"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Siena Nicole Kelly"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1996",
   "birth_place": "London Borough of Camden",
   "biography": {
@@ -20,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q107060047",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -47,6 +54,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -57,6 +67,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -28,6 +28,17 @@
     "zh-Hans": "玛克辛·皮克",
     "zh-Hant": "麥欣·皮克"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "瑪克辛·皮克"
+    },
+    {
+      "lang": "zh",
+      "name": "麥辛·皮克"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1974-07-14",
   "birth_place": "Westhoughton",
   "biography": {
@@ -42,7 +53,7 @@
     {
       "source": "wikidata",
       "id": "Q3853137",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -67,6 +78,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -145,6 +159,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -27,6 +27,29 @@
     "zh-Hans": "钱德勒·坎特布瑞",
     "zh-Hant": "錢德勒·坎特布瑞"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "Canterbury"
+    },
+    {
+      "lang": "ru",
+      "name": "Чендлер Кентербери"
+    },
+    {
+      "lang": "ru",
+      "name": "Кентербери, Чандлер"
+    },
+    {
+      "lang": "ko",
+      "name": "챈들러 캔터버리"
+    },
+    {
+      "lang": "zh",
+      "name": "錢德勒坎特布瑞"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1998-12-15",
   "birth_place": "Houston",
   "biography": {
@@ -41,7 +64,7 @@
     {
       "source": "wikidata",
       "id": "Q455893",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -66,6 +89,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -141,6 +167,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -28,6 +28,29 @@
     "vi": "Sarah Paulson",
     "zh": "莎拉·保罗森"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "Paulson"
+    },
+    {
+      "lang": "ru",
+      "name": "Полсон, Сара"
+    },
+    {
+      "lang": "he",
+      "name": "שרה קת'רין פולסון"
+    },
+    {
+      "lang": "ko",
+      "name": "사라 폴슨"
+    },
+    {
+      "lang": "en",
+      "name": "Sarah Catharine Paulson"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1974-12-17",
   "birth_place": "Tampa",
   "biography": {
@@ -42,7 +65,7 @@
     {
       "source": "wikidata",
       "id": "Q257442",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -67,6 +90,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -145,6 +171,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

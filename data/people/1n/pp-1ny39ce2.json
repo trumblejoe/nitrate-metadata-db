@@ -31,6 +31,25 @@
     "zh-Hans": "安妮·沃兴",
     "zh-Hant": "安妮·沃興"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Anne Wersching"
+    },
+    {
+      "lang": "pt",
+      "name": "Anne Marie Wersching"
+    },
+    {
+      "lang": "ru",
+      "name": "Энн Вершинг"
+    },
+    {
+      "lang": "zh",
+      "name": "安妮·沃辛"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1977-03-28",
   "death_date": "2023-01-29",
   "birth_place": "St. Louis",
@@ -46,7 +65,7 @@
     {
       "source": "wikidata",
       "id": "Q239093",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -74,6 +93,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -161,6 +183,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

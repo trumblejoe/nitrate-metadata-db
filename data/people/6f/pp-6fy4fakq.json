@@ -20,6 +20,13 @@
     "sv": "Esther Smith",
     "zh": "埃絲特·史密斯"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "愛絲特·史密夫"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1986-11-28",
   "birth_place": "Stourbridge",
   "biography": {
@@ -34,7 +41,7 @@
     {
       "source": "wikidata",
       "id": "Q19650519",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -59,6 +66,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -113,6 +123,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

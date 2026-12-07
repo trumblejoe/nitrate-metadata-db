@@ -26,10 +26,21 @@
     "zh": "埃里克·金",
     "zh-Hant": "艾瑞克·金"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "King"
+    },
+    {
+      "lang": "ru",
+      "name": "Кинг, Эрик"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1957-08-18",
   "birth_place": "Washington, D.C.",
   "biography": {
-    "en": "Erik King (born April 21, 1963) is an American actor, best known for his portrayal of Sergeant James Doakes on Showtime's television series Dexter. He is also known for his role as Moses Deyell on Oz, and Bobby Davidson on Missing Persons, in addition to roles in the movies Casualties of War, National Treasure and True Crime."
+    "en": "Erik King (born August 18, 1957) is an American actor, best known for his portrayal of Sergeant James Doakes on Showtime's television series Dexter. He is also known for his role as Moses Deyell on Oz, and Bobby Davidson on Missing Persons, in addition to roles in the movies Casualties of War, National Treasure and True Crime."
   },
   "external_ids": {
     "imdb": "nm0454701",
@@ -40,12 +51,12 @@
     {
       "source": "wikidata",
       "id": "Q512896",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
       "id": "Erik King",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -65,6 +76,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -137,6 +151,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

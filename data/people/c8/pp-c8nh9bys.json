@@ -24,6 +24,17 @@
     "zh-Hans": "安妮·墨菲",
     "zh-Hant": "安妮·墨菲"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Anne Frances Murphy"
+    },
+    {
+      "lang": "it",
+      "name": "Annie Frances Murphy"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1986-12-19",
   "birth_place": "Ottawa",
   "biography": {
@@ -38,7 +49,7 @@
     {
       "source": "wikidata",
       "id": "Q26845061",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +74,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +143,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

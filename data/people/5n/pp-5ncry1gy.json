@@ -30,6 +30,25 @@
     "zh-Hans": "彼得·迈克尼科尔",
     "zh-Hant": "彼得·邁克尼科爾"
   },
+  "other_names": [
+    {
+      "lang": "fr",
+      "name": "Peter McNicol"
+    },
+    {
+      "lang": "it",
+      "name": "Peter Mc Nicol"
+    },
+    {
+      "lang": "it",
+      "name": "Peter Mac Nicol"
+    },
+    {
+      "lang": "sv",
+      "name": "Macnicol"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1954-04-10",
   "birth_place": "Dallas",
   "biography": {
@@ -44,7 +63,7 @@
     {
       "source": "wikidata",
       "id": "Q299309",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -69,6 +88,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -153,6 +175,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

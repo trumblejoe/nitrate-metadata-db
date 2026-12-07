@@ -29,6 +29,25 @@
     "zh-Hans": "乔吉娜·坎贝尔",
     "zh-Hant": "喬治娜·坎貝爾"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Georgina Alice Campbell"
+    },
+    {
+      "lang": "ru",
+      "name": "Кэмпбелл, Джорджина"
+    },
+    {
+      "lang": "uk",
+      "name": "Джорджина Еліс Кемпбелл"
+    },
+    {
+      "lang": "zh",
+      "name": "喬吉娜·坎貝爾"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1992-06-12",
   "birth_place": "Sheffield",
   "biography": {
@@ -43,7 +62,7 @@
     {
       "source": "wikidata",
       "id": "Q19956730",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -68,6 +87,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -149,6 +171,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

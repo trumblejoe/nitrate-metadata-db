@@ -12,6 +12,7 @@
     "nl": "Vincent Angell",
     "ru": "Винсент Энджелл"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0029646",
     "tmdb": "154680",
@@ -21,7 +22,7 @@
     {
       "source": "wikidata",
       "id": "Q15136783",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -32,6 +33,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {

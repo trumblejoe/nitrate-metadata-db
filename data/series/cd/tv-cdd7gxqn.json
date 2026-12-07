@@ -78,6 +78,7 @@
     "vi": "Dexter là một loạt phim truyền hình Mỹ, kể về Dexter Morgan (Michael C. Hall), một nhân viên phân tích máu làm việc ở Sở cảnh sát Miami và cũng là một kẻ giết người hàng loạt chuyên đi săn lùng bọn tội phạm vượt qua được các kẽ hở của hệ thống pháp luật. Phần đầu tiên của bộ phim xuất phát từ cuốn tiểu thuyết Darkly Dreaming Dexter (2004) của tác giả Jeff Lindsay. Nó được chuyển thể thành phim truyền hình bởi nhà biên kịch James Manos, Jr..",
     "zh": "《嗜血法医》（英語：Dexter，香港译《嗜血判官》，台湾译《梦魇杀魔》）是一部美国Showtime电视公司於2006年播出的犯罪电视剧。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2006-10-01",
   "last_aired": "2013-09-22",
@@ -87,11 +88,15 @@
   "networks": [
     "Showtime"
   ],
+  "studios": [
+    "Showtime"
+  ],
   "genres": [
     "thriller",
     "crime",
     "drama"
   ],
+  "homepage": "https://www.paramountplus.com/shows/dexter/",
   "external_ids": {
     "imdb": "tt0773262",
     "tmdb": "1405",
@@ -8969,7 +8974,7 @@
     {
       "source": "wikidata",
       "id": "Q23577",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -9133,6 +9138,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -9226,6 +9234,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -9311,6 +9322,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -3,6 +3,7 @@
   "name": {
     "nl": "Rita Estevanovich"
   },
+  "gender": "female",
   "external_ids": {
     "imdb": "nm2400513",
     "tmdb": "229582",
@@ -12,7 +13,7 @@
     {
       "source": "wikidata",
       "id": "Q132092788",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -23,6 +24,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.nl": {
