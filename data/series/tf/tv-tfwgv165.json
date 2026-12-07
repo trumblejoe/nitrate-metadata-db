@@ -3049,12 +3049,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-pn86gdt1",
+      "title": {
+        "en": "Mr. Robot_dec0d3d.doc"
+      },
+      "overview": {
+        "en": "A one-hour special that explored the authenticity and social impact of the series and also previewed the second season. It featured interviews with cast and crew members, as well as experts and journalists in the fields of hacking and cyber security."
+      },
+      "aired": "2016-06-20",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Mr. Robot episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-pn86gdt1"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -3120,7 +3158,12 @@
             "ep-94e3mpcy"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-pn86gdt1": {
+          "airs_after_season": 1
+        }
+      }
     }
   },
   "sources": [
@@ -3151,8 +3194,13 @@
     },
     {
       "source": "wikipedia:en",
+      "id": "List of Mr. Robot episodes",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
       "id": "Mr. Robot",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -3281,7 +3329,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
