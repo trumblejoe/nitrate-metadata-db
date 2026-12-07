@@ -17,6 +17,13 @@
     "pt-BR": "Hans Beimler",
     "sv": "Hans Beimler"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Hans Anthony Beimler"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1953-07-10",
   "birth_place": "Mexico City",
   "biography": {
@@ -31,7 +38,7 @@
     {
       "source": "wikidata",
       "id": "Q5649804",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -56,6 +63,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -101,6 +111,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

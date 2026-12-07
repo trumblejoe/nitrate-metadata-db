@@ -30,10 +30,25 @@
     "vi": "Peyton Reed",
     "zh": "派頓·瑞德"
   },
+  "other_names": [
+    {
+      "lang": "es",
+      "name": "Peyton Tucker Reed"
+    },
+    {
+      "lang": "sv",
+      "name": "Reed"
+    },
+    {
+      "lang": "ru",
+      "name": "Рид, Пейтон"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1964-07-03",
   "birth_place": "Raleigh",
   "biography": {
-    "en": "Peyton Tucker Reed (born July 3, 1964) is an American director of film, television, and commercials. He directed the comedy films Bring It On (2000), Down with Love (2003), The Break-Up (2006), and Yes Man (2008), as well as the superhero film Ant-Man (2015) and its sequels."
+    "en": "Peyton Tucker Reed is an American director of film, television, and commercials. He directed the comedy films Bring It On (2000), Down with Love (2003), The Break-Up (2006), and Yes Man (2008), as well as the superhero film Ant-Man (2015) and its sequels."
   },
   "external_ids": {
     "imdb": "nm0715636",
@@ -44,12 +59,12 @@
     {
       "source": "wikidata",
       "id": "Q944763",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
       "id": "Peyton Reed",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -69,6 +84,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -153,6 +171,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

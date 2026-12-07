@@ -9,6 +9,13 @@
     "ru": "Роберт Ледерман",
     "sv": "Robert Lederman"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Ледерман, Роберт"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0496521",
     "tmdb": "1219383",
@@ -18,7 +25,7 @@
     {
       "source": "wikidata",
       "id": "Q75161522",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -29,6 +36,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -50,6 +60,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

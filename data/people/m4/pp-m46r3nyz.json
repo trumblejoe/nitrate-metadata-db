@@ -26,6 +26,17 @@
     "zh-Hans": "维克多·韦伯斯特",
     "zh-Hant": "維克多·韋伯斯特"
   },
+  "other_names": [
+    {
+      "lang": "pl",
+      "name": "Victor Howard Webster"
+    },
+    {
+      "lang": "ru",
+      "name": "Вебстер, Виктор"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1973-02-07",
   "birth_place": "Calgary",
   "biography": {
@@ -40,7 +51,7 @@
     {
       "source": "wikidata",
       "id": "Q724281",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -65,6 +76,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -137,6 +151,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

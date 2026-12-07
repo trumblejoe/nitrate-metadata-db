@@ -28,6 +28,25 @@
     "zh-Hans": "吉尔·爱兰德",
     "zh-Hant": "吉爾·愛蘭德"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jill Dorothy Ireland"
+    },
+    {
+      "lang": "ru",
+      "name": "Айрленд, Джилл"
+    },
+    {
+      "lang": "ar",
+      "name": "جيل ايرلاند"
+    },
+    {
+      "lang": "zh",
+      "name": "姬兒·愛蘭黛"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1936-04-24",
   "death_date": "1990-05-18",
   "birth_place": "Hounslow",
@@ -43,7 +62,7 @@
     {
       "source": "wikidata",
       "id": "Q175571",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -71,6 +90,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -149,6 +171,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

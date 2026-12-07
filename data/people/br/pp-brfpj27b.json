@@ -20,6 +20,21 @@
     "sv": "John D. F. Black",
     "zh": "約翰·D·F·布萊克"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John Donald Francis Black"
+    },
+    {
+      "lang": "ru",
+      "name": "Джон Дональд Фрэнсис Блэк"
+    },
+    {
+      "lang": "ko",
+      "name": "존 도널드 프랜시스 블랙"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1932-12-30",
   "death_date": "2018-11-29",
   "birth_place": "United States",
@@ -35,7 +50,7 @@
     {
       "source": "wikidata",
       "id": "Q6228142",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +78,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -117,6 +135,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

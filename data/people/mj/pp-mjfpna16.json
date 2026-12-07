@@ -25,6 +25,21 @@
     "zh-Hans": "霍拉提奥·桑斯",
     "zh-Hant": "賀拉素·辛斯"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Horacio Sanz"
+    },
+    {
+      "lang": "zh",
+      "name": "Horatio Sands"
+    },
+    {
+      "lang": "zh",
+      "name": "Horatio Sanchez"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1969-06-04",
   "birth_place": "Santiago",
   "biography": {
@@ -39,7 +54,7 @@
     {
       "source": "wikidata",
       "id": "Q921470",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +79,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -133,6 +151,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

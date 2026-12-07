@@ -15,6 +15,13 @@
     "ru": "Чарльз Максвелл",
     "sv": "Charles Maxwell"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Charles Carlton Maxwell"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1913-12-28",
   "death_date": "1993-08-07",
   "birth_place": "Long Island",
@@ -30,7 +37,7 @@
     {
       "source": "wikidata",
       "id": "Q5080741",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -58,6 +65,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -97,6 +107,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -21,6 +21,17 @@
     "sv": "Marc Daniels",
     "zh": "馬克·丹尼爾斯"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Danny Marcus"
+    },
+    {
+      "lang": "ru",
+      "name": "Дэнни Маркус"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1912-01-27",
   "death_date": "1989-04-23",
   "birth_place": "Pittsburgh",
@@ -36,7 +47,7 @@
     {
       "source": "wikidata",
       "id": "Q708343",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +75,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -121,6 +135,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

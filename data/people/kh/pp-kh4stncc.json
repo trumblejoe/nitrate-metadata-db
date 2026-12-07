@@ -16,6 +16,17 @@
     "ru": "Теодор Маркус",
     "sv": "Theo Marcuse"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Theodore Marcuse"
+    },
+    {
+      "lang": "en",
+      "name": "Theodore Carroll Marcuse"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1920-08-02",
   "death_date": "1967-11-29",
   "birth_place": "Seattle",
@@ -31,7 +42,7 @@
     {
       "source": "wikidata",
       "id": "Q7781468",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -59,6 +70,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -101,6 +115,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -23,6 +23,13 @@
     "zh-Hans": "比尔·扎科特",
     "zh-Hant": "比爾·扎科特"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "William Zuckert"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1915-12-18",
   "death_date": "1997-01-23",
   "birth_place": "The Bronx",
@@ -38,7 +45,7 @@
     {
       "source": "wikidata",
       "id": "Q4911483",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -66,6 +73,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +139,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

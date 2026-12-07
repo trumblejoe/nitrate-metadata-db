@@ -24,6 +24,17 @@
     "zh": "约翰·厄曼",
     "zh-Hant": "約翰・厄曼"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Эрман, Джон"
+    },
+    {
+      "lang": "zh",
+      "name": "約翰·厄曼"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1935-08-03",
   "death_date": "2021-06-25",
   "birth_place": "Chicago",
@@ -39,7 +50,7 @@
     {
       "source": "wikidata",
       "id": "Q3181443",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -67,6 +78,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -133,6 +147,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -3,6 +3,13 @@
   "name": {
     "en": "Sheldon Collins"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Sheldon Samuel Golomb"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1955-01-30",
   "external_ids": {
     "imdb": "nm0172682",
@@ -13,7 +20,7 @@
     {
       "source": "wikidata",
       "id": "Q108404494",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -29,7 +36,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

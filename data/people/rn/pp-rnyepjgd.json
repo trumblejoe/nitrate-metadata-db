@@ -22,6 +22,17 @@
     "ru": "Джон Тэш",
     "sv": "John Tesh"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John Frank Tesh"
+    },
+    {
+      "lang": "en",
+      "name": "John Frank Tesh Jr."
+    }
+  ],
+  "gender": "male",
   "birth_date": "1952-07-09",
   "birth_place": "Garden City",
   "biography": {
@@ -36,7 +47,7 @@
     {
       "source": "wikidata",
       "id": "Q3182586",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +72,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -121,6 +135,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

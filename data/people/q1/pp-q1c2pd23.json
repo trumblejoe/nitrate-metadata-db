@@ -15,6 +15,13 @@
     "sv": "Max Ehrlich",
     "uk": "Макс Ерліх"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Макс Саймон Эрлих"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1909-10-10",
   "death_date": "1983-02-11",
   "birth_place": "Springfield",
@@ -30,7 +37,7 @@
     {
       "source": "wikidata",
       "id": "Q16010344",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -58,6 +65,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -97,6 +107,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

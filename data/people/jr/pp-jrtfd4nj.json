@@ -7,6 +7,7 @@
     "fr": "Barry Schindel",
     "nl": "Barry Schindel"
   },
+  "gender": "male",
   "external_ids": {
     "wikidata": "Q59211794"
   },
@@ -14,11 +15,14 @@
     {
       "source": "wikidata",
       "id": "Q59211794",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

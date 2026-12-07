@@ -24,6 +24,21 @@
     "sv": "Sala Baker",
     "zh": "沙拉·貝克"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "Baker"
+    },
+    {
+      "lang": "ru",
+      "name": "Бейкер, Сала"
+    },
+    {
+      "lang": "ru",
+      "name": "Бэйкер, Сала"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1976-09-22",
   "birth_place": "Wellington",
   "biography": {
@@ -38,7 +53,7 @@
     {
       "source": "wikidata",
       "id": "Q1388807",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +78,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +147,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

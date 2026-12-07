@@ -11,6 +11,13 @@
     "pt-BR": "Mariana Gómez",
     "sv": "Mariana Gómez"
   },
+  "other_names": [
+    {
+      "lang": "es",
+      "name": "Mariana Gómez González"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1992-05-03",
   "birth_place": "Medellín",
   "external_ids": {
@@ -20,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q57901764",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -31,6 +38,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -58,6 +68,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

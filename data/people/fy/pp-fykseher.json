@@ -13,6 +13,13 @@
     "ru": "Билл Роу",
     "uk": "Біл Рой"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "William G. Roe"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1953",
   "external_ids": {
     "imdb": "nm0736200",
@@ -23,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q17304620",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -37,6 +44,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -70,6 +80,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

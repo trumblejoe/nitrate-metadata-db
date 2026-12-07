@@ -7,6 +7,7 @@
     "ru": "Том Кертис",
     "sv": "Tom Curtis"
   },
+  "gender": "male",
   "birth_date": "1912-03-22",
   "death_date": "1983-05-15",
   "external_ids": {
@@ -17,7 +18,7 @@
     {
       "source": "wikidata",
       "id": "Q107049584",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -31,6 +32,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

@@ -13,6 +13,13 @@
     "nl": "Sally Caves",
     "sv": "Sally Caves"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Sarah Higley"
+    }
+  ],
+  "gender": "female",
   "biography": {
     "en": "Sally Caves is the pen name of Sarah Higley, a science fiction writer and professor of English at the University of Rochester. She is best known for creating the Star Trek character Reginald Barclay."
   },
@@ -23,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q7405104",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -36,6 +43,9 @@
       "source": "wikipedia:en"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -69,6 +79,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

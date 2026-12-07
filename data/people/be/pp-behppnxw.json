@@ -9,6 +9,13 @@
     "nb": "Herb Wallerstein",
     "nl": "Herb Wallerstein"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Herbert Wallerstein"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1925-11-28",
   "death_date": "1985-09-27",
   "birth_place": "Brooklyn",
@@ -24,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q19667337",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -54,6 +61,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -73,6 +83,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

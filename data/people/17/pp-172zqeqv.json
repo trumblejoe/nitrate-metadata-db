@@ -19,6 +19,13 @@
     "ru": "Александр Рэйт",
     "sv": "Alexander Wraith"
   },
+  "other_names": [
+    {
+      "lang": "ja",
+      "name": "アレクサンダー・レイス"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1979-06-29",
   "birth_place": "Englewood",
   "external_ids": {
@@ -30,7 +37,7 @@
     {
       "source": "wikidata",
       "id": "Q11257731",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -47,6 +54,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -98,6 +108,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

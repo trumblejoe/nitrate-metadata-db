@@ -70,6 +70,7 @@
     "vi": "Vincenzo (tiếng Hàn: 빈센조; Romaja: Binsenjo) là một bộ phim truyền hình Hàn Quốc với sự tham gia của Song Joong-ki, Jeon Yeo-been và Ok Taec-yeon. Bộ phim được khởi chiếu trên tvN vào ngày 20 tháng 2 năm 2021 và phát sóng vào thứ Bảy và Chủ nhật hàng tuần lúc 21:00 (KST), mỗi tập phim được phát hành trên Netflix ở Hàn Quốc và quốc tế sau khi phát sóng trên tvN.",
     "zh": "《黑道律師文森佐》（韓語：빈센조，羅馬化：Binsenjo，英語：Vincenzo），為韓國tvN於2021年2月20日起播出的週末連續劇，由《成為王的男人》的金熙元導演與《熱血祭司》的朴才範編劇合作打造。此劇講述因組織內部糾紛而從義大利逃到韓國的黑手黨顧問文森佐·卡薩諾（宋仲基飾），在遇上律師洪車瑛（全汝彬飾）後，兩人以黑手黨的方式實現正義的故事。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2021-02-20",
   "last_aired": "2021-05-02",
@@ -79,11 +80,15 @@
   "networks": [
     "tvN"
   ],
+  "studios": [
+    "Logos Film"
+  ],
   "genres": [
     "action",
     "comedy",
     "crime"
   ],
+  "homepage": "http://program.tving.com/tvn/tvnvincenzo",
   "external_ids": {
     "imdb": "tt13433812",
     "tmdb": "117376",
@@ -615,7 +620,7 @@
     {
       "source": "wikidata",
       "id": "Q101252455",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -769,6 +774,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -856,6 +864,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -935,6 +946,9 @@
       "source": "wikidata"
     },
     "title.zh-Hans": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -15,6 +15,7 @@
     "ru": "Роберт Хамнер",
     "sv": "Robert Hamner"
   },
+  "gender": "male",
   "birth_date": "1928-07-07",
   "death_date": "1996-04-25",
   "external_ids": {
@@ -26,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q3435348",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -43,6 +44,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

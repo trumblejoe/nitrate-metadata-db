@@ -4,6 +4,7 @@
     "en": "Bill Blackburn",
     "ru": "Билл Блэкберн"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm1028189",
     "tmdb": "1214943",
@@ -13,7 +14,7 @@
     {
       "source": "wikidata",
       "id": "Q107177832",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -24,6 +25,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

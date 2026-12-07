@@ -16,6 +16,13 @@
     "ru": "Артур Хайнеманн",
     "sv": "Arthur Heinemann"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Art Heinemann"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1906-01-03",
   "death_date": "1960-02",
   "birth_place": "Colorado",
@@ -28,7 +35,7 @@
     {
       "source": "wikidata",
       "id": "Q28465747",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -48,6 +55,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -90,6 +100,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

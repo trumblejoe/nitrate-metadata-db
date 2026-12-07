@@ -22,6 +22,25 @@
     "sv": "John Anderson",
     "zh": "約翰·安德森"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John Robert Anderson"
+    },
+    {
+      "lang": "ru",
+      "name": "Андерсон, Джон"
+    },
+    {
+      "lang": "ja",
+      "name": "ジョン・ロバート・アンダーソン"
+    },
+    {
+      "lang": "ko",
+      "name": "존 로버트 앤더슨"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1922-10-20",
   "death_date": "1992-08-07",
   "birth_place": "Clayton",
@@ -37,7 +56,7 @@
     {
       "source": "wikidata",
       "id": "Q1699151",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -65,6 +84,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -125,6 +147,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

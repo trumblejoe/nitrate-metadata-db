@@ -12,6 +12,7 @@
     "ru": "Дэвид Аманн",
     "sv": "David Amann"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0023897",
     "tmdb": "1224179",
@@ -21,7 +22,7 @@
     {
       "source": "wikidata",
       "id": "Q23001708",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -32,6 +33,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

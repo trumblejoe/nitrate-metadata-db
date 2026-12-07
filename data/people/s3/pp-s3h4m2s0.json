@@ -4,6 +4,7 @@
     "en": "Joe Ann Fogle",
     "es": "Joe Ann Fogle"
   },
+  "gender": "female",
   "external_ids": {
     "imdb": "nm0283943",
     "tmdb": "1455425",
@@ -13,7 +14,7 @@
     {
       "source": "wikidata",
       "id": "Q118126308",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -24,6 +25,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

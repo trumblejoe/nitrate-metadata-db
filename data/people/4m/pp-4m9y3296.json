@@ -25,6 +25,25 @@
     "zh-Hans": "阿兰·奥本海默",
     "zh-Hant": "阿蘭·奧本海默"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Alan Louis Oppenheimer"
+    },
+    {
+      "lang": "zh",
+      "name": "艾倫·奧本海默"
+    },
+    {
+      "lang": "zh",
+      "name": "艾連·奧本海默"
+    },
+    {
+      "lang": "zh",
+      "name": "艾倫·歐本海默"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1930-04-23",
   "birth_place": "New York City",
   "biography": {
@@ -39,7 +58,7 @@
     {
       "source": "wikidata",
       "id": "Q2350830",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +83,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -133,6 +155,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

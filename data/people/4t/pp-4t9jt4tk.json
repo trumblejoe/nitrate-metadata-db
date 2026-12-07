@@ -24,6 +24,17 @@
     "tr": "Tricia O'Neil",
     "vi": "Tricia O'Neil"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Tricia O’Neill"
+    },
+    {
+      "lang": "ru",
+      "name": "Тришиа О'Нил"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1945-03-11",
   "birth_place": "Shreveport",
   "biography": {
@@ -38,7 +49,7 @@
     {
       "source": "wikidata",
       "id": "Q275270",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +74,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +143,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

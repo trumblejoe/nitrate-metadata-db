@@ -18,6 +18,13 @@
     "ru": "Байрон Морроу",
     "sv": "Byron Morrow"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "William Byron Morrow"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1911-09-08",
   "death_date": "2006-05-11",
   "birth_place": "Chicago",
@@ -33,7 +40,7 @@
     {
       "source": "wikidata",
       "id": "Q1018624",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +68,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -109,6 +119,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

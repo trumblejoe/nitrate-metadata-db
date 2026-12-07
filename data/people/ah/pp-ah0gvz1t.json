@@ -3,6 +3,13 @@
   "name": {
     "en": "Alan J. Adler"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Alan Adler"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1948-11-07",
   "external_ids": {
     "imdb": "nm0012098",
@@ -13,7 +20,7 @@
     {
       "source": "wikidata",
       "id": "Q125399463",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -29,7 +36,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

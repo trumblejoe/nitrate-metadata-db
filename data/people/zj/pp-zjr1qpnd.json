@@ -8,6 +8,25 @@
     "ru": "Джон Т. Дуган",
     "tr": "John T. Dugan"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John Kingsbridge"
+    },
+    {
+      "lang": "en",
+      "name": "John Kingbridge"
+    },
+    {
+      "lang": "ru",
+      "name": "Джон Кингбридж"
+    },
+    {
+      "lang": "ru",
+      "name": "Джон Кингсбридж"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1920-10-11",
   "death_date": "1994-12-24",
   "birth_place": "New York City",
@@ -23,7 +42,7 @@
     {
       "source": "wikidata",
       "id": "Q62018401",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -53,6 +72,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -69,6 +91,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -14,6 +14,13 @@
     "ru": "Херберт Кенвит",
     "sv": "Herbert Kenwith"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Herb Kenwith"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1917-07-14",
   "death_date": "2008-01-30",
   "birth_place": "New Jersey",
@@ -29,7 +36,7 @@
     {
       "source": "wikidata",
       "id": "Q5734792",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -57,6 +64,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -93,6 +103,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

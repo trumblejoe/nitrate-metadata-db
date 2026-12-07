@@ -20,6 +20,21 @@
     "zh-Hans": "丹尼斯·麦卡锡",
     "zh-Hant": "丹尼斯·麥卡錫 (作曲家)"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Dennis Mc Carthy"
+    },
+    {
+      "lang": "sv",
+      "name": "McCarthy, Dennis"
+    },
+    {
+      "lang": "zh",
+      "name": "丹尼斯·麥卡錫"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1945-07-03",
   "birth_place": "Los Angeles",
   "biography": {
@@ -34,7 +49,7 @@
     {
       "source": "wikidata",
       "id": "Q1189355",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -59,6 +74,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -113,6 +131,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -22,6 +22,7 @@
     "tr": "Robert Becker",
     "vi": "Robert Becker"
   },
+  "gender": "male",
   "birth_date": "1946-03-24",
   "death_date": "1993-05-06",
   "birth_place": "New York City",
@@ -34,7 +35,7 @@
     {
       "source": "wikidata",
       "id": "Q2156516",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -54,6 +55,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {

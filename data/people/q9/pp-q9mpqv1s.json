@@ -3,6 +3,13 @@
   "name": {
     "en": "Scott Rubenstein"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Scott Ian Rubenstein"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1947-09-28",
   "death_date": "2019-07-25",
   "birth_place": "Brooklyn",
@@ -17,7 +24,7 @@
     {
       "source": "wikidata",
       "id": "Q7437160",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -44,7 +51,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

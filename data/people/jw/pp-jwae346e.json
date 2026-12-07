@@ -21,6 +21,17 @@
     "ru": "Джексон Дуглас",
     "sv": "Jackson Douglas"
   },
+  "other_names": [
+    {
+      "lang": "ja",
+      "name": "ジャクソン・フレデリック・ダグラス"
+    },
+    {
+      "lang": "ko",
+      "name": "잭슨 프레더릭 더글러스"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1969",
   "birth_place": "Kent",
   "external_ids": {
@@ -32,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q330904",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -49,6 +60,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -106,6 +120,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

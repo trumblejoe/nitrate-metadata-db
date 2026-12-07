@@ -13,6 +13,13 @@
     "ru": "Майкл И. Вагнер",
     "sv": "Michael I. Wagner"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Michael Wagner"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1947-09-30",
   "death_date": "1992-04-23",
   "birth_place": "Ohio",
@@ -28,7 +35,7 @@
     {
       "source": "wikidata",
       "id": "Q6831325",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -56,6 +63,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -89,6 +99,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

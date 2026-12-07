@@ -10,6 +10,13 @@
     "pt": "Cristian Rojas",
     "sv": "Cristian Rojas"
   },
+  "other_names": [
+    {
+      "lang": "es",
+      "name": "Cristian rojas"
+    }
+  ],
+  "gender": "male",
   "birth_date": "2001-04-05",
   "birth_place": "Punta Alta",
   "external_ids": {
@@ -20,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q91954792",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -34,6 +41,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -58,6 +68,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
