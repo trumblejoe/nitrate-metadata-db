@@ -7,6 +7,13 @@
     "fr": "Nick Keller",
     "sv": "Nick Keller"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "KellerNick"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm3896484",
     "wikidata": "Q57551959"
@@ -25,6 +32,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -38,6 +48,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

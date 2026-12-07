@@ -13,6 +13,17 @@
     "zh": "福拉·埃文斯·阿金博拉",
     "zh-Hant": "佛拉・伊凡斯 - 耶肯伯拉"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "弗拉·埃文斯-阿金博拉"
+    },
+    {
+      "lang": "zh",
+      "name": "佛拉·伊凡斯-耶肯伯拉"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1994-09-26",
   "birth_place": "London",
   "biography": {
@@ -54,6 +65,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -85,6 +99,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -58,6 +58,7 @@
     "tr": "Unikitty! The Lego Group ve Warner Bros. Animation tarafından Cartoon Network için hazırlanan bir çizgi dizidir. 2014 yapımı Lego Filmi'nde yer alan karakteri de içermektedir.",
     "zh": "《獨角貓》（英語：Unikitty!）是一部2017年喜劇動畫片，由美國华纳兄弟动画公司與丹麥樂高集團共同製作，是以電影《樂高玩電影》中角色『獨角貓』作為主角的衍生外傳作品。节目于2018年8月1日起在中国优酷独家播出。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2017-10-27",
   "last_aired": "2020-08-27",
@@ -68,11 +69,17 @@
   "networks": [
     "Cartoon Network"
   ],
+  "studios": [
+    "The Lego Group",
+    "Warner Bros. Animation",
+    "Renegade Animation"
+  ],
   "genres": [
     "adventure",
     "fantasy",
     "comedy"
   ],
+  "homepage": "https://www.cartoonnetwork.co.uk/show/unikitty",
   "external_ids": {
     "imdb": "tt6874502",
     "tmdb": "74739",
@@ -4431,6 +4438,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -4503,6 +4513,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -4561,6 +4574,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

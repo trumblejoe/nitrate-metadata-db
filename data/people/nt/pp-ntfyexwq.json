@@ -10,6 +10,13 @@
     "sv": "Charlie Bushnell",
     "tr": "Charlie Bushnell"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Charles Bushnell"
+    }
+  ],
+  "gender": "male",
   "birth_date": "2004-06-16",
   "birth_place": "Los Angeles",
   "biography": {
@@ -51,6 +58,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -73,6 +83,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

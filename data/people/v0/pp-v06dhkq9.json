@@ -9,6 +9,17 @@
     "nl": "Casey Alexander",
     "ru": "Кейси Александр"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Casey Raymond Alexander"
+    },
+    {
+      "lang": "ru",
+      "name": "Александр, Кейси"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1975-09-12",
   "birth_place": "Nipomo",
   "biography": {
@@ -50,6 +61,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -69,6 +83,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
