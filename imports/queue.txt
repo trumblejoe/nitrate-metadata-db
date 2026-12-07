@@ -1,5 +1,9 @@
-# What the Import workflow imports next: changing this file on main starts it.
-# The first line that isn't a comment is used: an import list, and how many of its lines to import
-# (0 for all). A run skips entries already imported, so a list can be imported in steps.
-# Filling in the newer fields, and specials with their kinds and webisode installments (schema 10).
-imports/scripted-focus.txt 301-608 update
+# What the Import workflow imports, worked from the top down by itself (docs/importing.md).
+# One line each: "<list> <how many> [update]": how many is 0 for all, N for the first N, or a range
+# of lines A-B; update imports entries already here again, else they're skipped. After each batch
+# the run moves its line on past what was done, and removes it when finished.
+# Entries 301-608 of scripted-focus.txt are being imported by the run that started before the queue ran itself.
+# Then: the first 300 again for the new specials handling, and the other lists.
+imports/scripted-focus.txt 1-300 update
+imports/scripted-other.txt 0 update
+imports/reality-major.txt 0 update
