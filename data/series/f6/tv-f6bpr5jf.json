@@ -64,6 +64,7 @@
     "vi": "Chào mẹ, tạm biệt! (tiếng Hàn: 하이바이, 마마!; Romaja: Haibai, Mama!) là một bộ phim truyền hình Hàn Quốc năm 2020 với sự tham gia của Kim Tae-hee, Lee Kyu-hyung và Go Bo-gyeol, với Yo Je-won đảm nhiệm vai trò đạo diễn. Phim được công chiếu trên kênh truyền hình của đài tvN và nền tảng dịch vụ xem phim trực tuyến Netflix với tập đầu tiên bắt đầu từ 22 tháng 2 cho đến tập cuối vào ngày 19 tháng 4 năm 2020.",
     "zh": "《哈囉掰掰，我是鬼媽媽》（韓語：하이바이, 마마!，英語：Hi Bye, Mama!），為韓國tvN於2020年2月22日至4月19日播出的週末連續劇，由《從天而降的一億顆星》、《Abyss》的柳濟元導演與《Go Back夫婦》的權慧珠作家合作打造。本劇以因事故過世5年的母親、痛失妻子後努力展開新人生的丈夫，及兩人的孩子為主角，劇情描述成為鬼魂的媽媽為了投胎成人，參加49天的「投胎計劃」的故事。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2020-02-22",
   "last_aired": "2020-04-19",
@@ -73,10 +74,14 @@
   "networks": [
     "tvN"
   ],
+  "studios": [
+    "MI.Inc"
+  ],
   "genres": [
     "comedy",
     "drama"
   ],
+  "homepage": "http://program.interest.me/tvn/hibyemama",
   "external_ids": {
     "imdb": "tt11804034",
     "tmdb": "97219",
@@ -209,6 +214,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -273,6 +281,9 @@
       "source": "wikipedia:zh"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -342,6 +353,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -60,6 +60,7 @@
     "sv": "The Leftovers är en amerikansk dramaserie baserad på boken med samma namn, skapad av Damon Lindelof och Tom Perrotta. Det första avsnittet visades den 29 juni 2014 på HBO. Den andra säsongen började sändas den 4 oktober 2015. Den tredje säsongen hade premiär 16 april 2017. I Sverige sändes serien på HBO Nordic.",
     "uk": "Залишені (англ. The Leftovers) — американський драматичний телесеріал, створений Деймоном Лінделофом і Томом Перроттою. Серіал знятий по книзі Тома Перротти «Залишені». Сценарій пілотного епізоду був написаний Деймоном Лінделофом і Томом Перроттом, а режисером став Пітер Берг. Прем'єра серіалу відбулася 29 червня 2014 року."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2014-06-29",
   "last_aired": "2017-06-04",
@@ -69,12 +70,16 @@
   "networks": [
     "HBO"
   ],
+  "studios": [
+    "Warner Bros. Television Studios"
+  ],
   "genres": [
     "fantasy",
     "drama",
     "mystery",
     "thriller"
   ],
+  "homepage": "https://www.hbo.com/the-leftovers",
   "external_ids": {
     "imdb": "tt2699128",
     "tmdb": "54344",
@@ -2126,6 +2131,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2198,6 +2206,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2262,6 +2273,9 @@
       "source": "wikidata"
     },
     "title.zh-Hans": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

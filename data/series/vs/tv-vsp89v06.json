@@ -78,6 +78,7 @@
     "vi": "High School Musical: The Musical: The Series là một bộ phim truyền hình ca nhạc mockumentary của Mỹ được phát trực tuyến trên Disney+, phim sáng tạo bởi Tim Federle dựa trên cảm hứng từ loạt phim High School Musical đình đám. Loạt phim do Chorus Boy và Salty Pictures kết hợp với Disney Channel sản xuất, với Oliver Goldstick đóng vai trò là nhà sản xuất cho bốn tập đầu tiên. Anh đã được Federle kế nhiệm với vai trò là nhà sản xuất trong phần còn lại của mùa đầu tiên và tiếp theo.",
     "zh": "《歌舞青春：再谱乐曲系列》（英語：High School Musical: The Musical: The Series）是一部美国仿纪录片音乐剧电视剧，由蒂姆·费德勒为Disney+创作，灵感来自电影系列《歌曲青春》。该剧由Chorus Boy和Salty Pictures与迪士尼频道联合制作，奥利弗·戈德斯蒂克担任前四集的节目统筹，费德勒接替他担任之后的节目统筹。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2019-11-08",
   "last_aired": "2023-08-09",
@@ -88,9 +89,13 @@
     "Disney+",
     "Disney Channel"
   ],
+  "studios": [
+    "Disney+"
+  ],
   "genres": [
     "drama"
   ],
+  "homepage": "https://disneyplusoriginals.disney.com/show/high-school-musical-the-musical-the-series",
   "external_ids": {
     "imdb": "tt8510382",
     "tmdb": "85801",
@@ -1637,12 +1642,83 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-0krd0egk",
+      "title": {
+        "en": "High School Musical: The Musical: The Series: The Special"
+      },
+      "overview": {
+        "en": "This special features archive making-of footage from the production of the original High School Musical film. Film director Kenny Ortega and cast member Corbin Bleu talk about their experience on the film and meet the cast of High School Musical: The Musical: The Series. Lucas Grabeel also announces his guest appearance on the series. Series creator Tim Federle discusses the song \"Just For a Moment\", and the cast performs at the 2019 D23 Expo in Anaheim, California."
+      },
+      "aired": "2019-12-14",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of High School Musical: The Musical: The Series episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-ak7c3kfg",
+      "title": {
+        "en": "High School Musical: The Musical: The Holiday Special"
+      },
+      "overview": {
+        "en": "A holiday special in which the cast performs Christmas music. A song from the second season, \"Something in the Air\", is featured as a preview, as well as a performance of \"The Perfect Gift\" by Bassett."
+      },
+      "aired": "2020-12-11",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of High School Musical: The Musical: The Series episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-0krd0egk",
+            "ep-ak7c3kfg"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -1701,7 +1777,16 @@
             "ep-6qznyw44"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-0krd0egk": {
+          "airs_before_season": 1,
+          "airs_before_episode": 7
+        },
+        "ep-ak7c3kfg": {
+          "airs_after_season": 1
+        }
+      }
     }
   },
   "sources": [
@@ -1728,6 +1813,11 @@
     {
       "source": "wikipedia:en",
       "id": "High School Musical: The Musical: The Series",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of High School Musical: The Musical: The Series episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -1832,6 +1922,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1839,7 +1932,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -1899,6 +1992,9 @@
       "source": "wikipedia:zh"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -1962,6 +2058,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
