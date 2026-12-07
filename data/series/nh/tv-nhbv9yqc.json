@@ -161,6 +161,7 @@
     "vi": "Thế giới kỳ diệu của Gumball (tiếng Anh: The Amazing World of Gumball, hay còn được viết tắt là TAWOG) - là loạt phim truyền hình hoạt hình dành cho trẻ em của Anh - Mỹ do Ben Bocquelet sáng tạo và sản xuất bởi Cartoon Network. Loạt phim lần đầu tiên lên sóng vào ngày 3 tháng 5 năm 2011. Câu chuyện chủ yếu kể về cuộc sống xung quanh của một cậu bé mèo 12 tuổi tên là Gumball Watterson ở thị trấn Elmore, bạn thân của cậu là chú cá vàng tên là Darwin Watterson, đồng thời là em trai nuôi của cậu. Xuyên suốt tập phim, khán giả cũng sẽ được gặp gỡ các nhân vật khác như: em gái Anais, cha Richard và mẹ Nicole...",
     "zh": "《阿甘妙世界》（英語：The Amazing World of Gumball）是部美國英國動畫喜劇，由位於英國倫敦的卡通頻道歐洲工作室製作，2011年開始在美國卡通頻道播出。班·波克勒特及英國電影和電視藝術學院獎項得獎者 麥克·格雷夫斯（Mic Graves）擔任導演。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2011-05-03",
   "last_aired": "2019-06-24",
@@ -170,6 +171,10 @@
   ],
   "networks": [
     "Cartoon Network"
+  ],
+  "studios": [
+    "Hanna-Barbera Studios Europe",
+    "Image Production House"
   ],
   "genres": [
     "children",
@@ -11612,12 +11617,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-s3zacknj",
+      "title": {
+        "en": "Early Reel"
+      },
+      "overview": {
+        "en": "Prototype versions of Gumball and Darwin try to escape from school by building a Rube Goldberg machine."
+      },
+      "aired": "2008-05-09",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Amazing World of Gumball episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-s3zacknj"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -11888,7 +11931,13 @@
             "ep-6cxk8tc5"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-s3zacknj": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        }
+      }
     }
   },
   "sources": [
@@ -12152,6 +12201,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -12237,6 +12289,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

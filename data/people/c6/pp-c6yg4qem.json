@@ -15,6 +15,13 @@
     "ru": "Шерил Лич",
     "sv": "Sheryl Leach"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Sheryl Lyna Stamps Leach"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1952-12-31",
   "birth_place": "Dallas",
   "biography": {
@@ -56,6 +63,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -93,6 +103,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -206,6 +206,7 @@
     "vi": "Bob The Builder là bộ phim hoạt hình nhi đồng nhiều tập của Anh. Nhân vật chính trong phim là chàng thợ xây Bob. Các nhân vật khác hay xuất hiện là nữ cộng sự của Bob, các phương tiện xây dựng được nhân cách hóa và những người dân trong thị trấn nơi Bob sinh sống.",
     "zh": "《建築師巴布》（英語：Bob the Builder）是一個由基思·查普曼開發的英國兒童電視動畫。自1998年起播出至2011年止。该作品在2015年推出重制版作品，播出至2018年为止。故事以建築師巴布為主角，主軸是合作與解決問題。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1997-05-15",
   "last_aired": "2012-06-09",
@@ -217,6 +218,9 @@
     "BBC One",
     "BBC Two",
     "CBeebies"
+  ],
+  "studios": [
+    "BBC"
   ],
   "genres": [
     "comedy",
@@ -243,6 +247,9 @@
         "de": "Kuschel ist weg",
         "en": "Pilchard in a Pickle"
       },
+      "overview": {
+        "en": "Pilchard goes missing, so Wendy tries to find her, unaware that she is napping in one of the pipes Travis is transporting for Bob and the team to lay."
+      },
       "external_ids": {
         "imdb": "tt1447264",
         "wikidata": "Q116699276"
@@ -252,6 +259,11 @@
           "source": "wikidata",
           "id": "Q116699276",
           "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Bob the Builder episodes",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -260,6 +272,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -275,6 +290,9 @@
         "de": "Buddel hat Angst",
         "en": "Muck Gets Stuck"
       },
+      "overview": {
+        "en": "Muck the dump shovel gets stuck in a dark tunnel, so Bob and the others struggle to get him out."
+      },
       "external_ids": {
         "imdb": "tt1447262",
         "wikidata": "Q116730496"
@@ -284,6 +302,11 @@
           "source": "wikidata",
           "id": "Q116730496",
           "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Bob the Builder episodes",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -292,6 +315,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -6297,6 +6323,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -6379,6 +6408,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

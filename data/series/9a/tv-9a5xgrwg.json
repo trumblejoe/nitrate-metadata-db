@@ -83,6 +83,7 @@
     "uk": "Сайнфелд (англ. Seinfeld) — американський телевізійний серіал, який виходив на телевізійному каналі NBC з 5 липня 1989 до 14 травня 1998, протягом дев'яти сезонів. Автори — Ларрі Девід (англ. Larry David) і гуморист Джеррі Сайнфелд. Останній знявся у головній ролі, граючи самого себе і сміючись з власних недоліків.",
     "zh": "《宋飞传》（英語：Seinfeld，新加坡译《大都会先生》，港澳译《宋飞正传》，台湾译《欢乐单身派对》），又译《辛菲尔德》，是美國國家廣播公司播出的广受欢迎的情景喜剧，每集约20分钟，於1989年7月5日开始播出，至1998年5月14日结束，共九季，180集。目前有些电视台仍在重播该剧。该剧由傑里·賽恩菲爾德（Jerry Seinfeld）和拉里·大卫（Larry David）主创，杰里·辛菲尔德同时饰演同名剧中角色。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1989-07-05",
   "last_aired": "1998-05-14",
@@ -92,10 +93,14 @@
   "networks": [
     "NBC"
   ],
+  "studios": [
+    "Castle Rock Entertainment"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 23,
+  "homepage": "https://www.sonypictures.com/tv/shows/seinfeld/",
   "external_ids": {
     "imdb": "tt0098904",
     "tmdb": "1400",
@@ -15339,6 +15344,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -15429,6 +15437,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -15511,6 +15522,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

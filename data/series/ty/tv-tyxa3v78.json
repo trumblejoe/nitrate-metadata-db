@@ -77,6 +77,7 @@
     "vi": "Terra e Paixão là một bộ phim truyền hình thuộc thể loại telenovela của Brasil được tạo ra bởi Walcyr Carrasco. Bộ phim được trình chiếu trên TV Globo từ ngày 8 tháng 5 năm 2023 đến ngày 19 tháng 1 năm 2024. Phim có sự tham gia của dàn diễn viên Bárbara Reis, Cauã Reymond, Glória Pires, Tony Ramos, Paulo Lessa, Agatha Moreira và Johnny Massaro.",
     "zh": "《地球与激情》（葡萄牙語：Terra e Paixão）是由瓦尔西尔·卡拉什科创作的巴西电视连续剧，于2023年5月8日至2024年1月19日在环球电视网播放。由芭芭拉·雷斯、卡瓦·雷蒙德、格洛里亚·佩雷兹、托尼·拉莫斯、保罗·莱萨、阿加塔·莫雷拉和约翰尼·马萨罗领衔主演。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2023-05-08",
   "last_aired": "2024-01-19",
@@ -86,7 +87,11 @@
   "networks": [
     "TV Globo"
   ],
+  "studios": [
+    "Estúdios Globo"
+  ],
   "runtime_minutes": 60,
+  "homepage": "https://gshow.globo.com/novelas/terra-e-paixao/",
   "external_ids": {
     "imdb": "tt23950448",
     "tmdb": "209265",
@@ -246,6 +251,9 @@
     "first_aired": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -333,6 +341,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -409,6 +420,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

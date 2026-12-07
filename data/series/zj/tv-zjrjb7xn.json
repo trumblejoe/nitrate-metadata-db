@@ -154,6 +154,7 @@
     "vi": "Barney và những người bạn (tiếng Anh: Barney & Friends) là sê-ri truyền hình dành cho trẻ em từ 1 - 8 tuổi của Mỹ. Sê-ri được Sheryl Leach sáng lập và được công ty HIT Entertainment sản xuất. Tập đầu tiên của chương trình ra mắt ngày 6/4/1992 trên kênh PBS. Nhân vật chính của show là một chú khủng long T-rex nhân hóa màu tím, truyền tải kiến thức cho trẻ em qua những trò chơi và bài hát. Đến tháng 9/2009, chương trình dừng phát sóng tập mới.",
     "zh": "《巴尼与朋友》（常用譯名： 恐龍仔班尼（香港）, 小博士邦尼（台灣）、巴尼与朋友（中國大陸）, 紫色小恐龍）（英語：Barney & Friends）， 是一部美国的一个独立的儿童电视节目。节目中的霸王龙巴尼会用唱歌，舞蹈等形式指导观看节目的小朋友。于1992年4月6日开播，並於2010年11月2日結束。主要觀眾對象是二到七歲的兒童。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1992-04-06",
   "last_aired": "2010-11-02",
@@ -163,11 +164,18 @@
   "networks": [
     "PBS"
   ],
+  "studios": [
+    "Lyrick Studios",
+    "Connecticut Public Television",
+    "HIT Entertainment",
+    "WNET"
+  ],
   "genres": [
     "children",
     "music"
   ],
   "runtime_minutes": 30,
+  "homepage": "http://barney.com/",
   "external_ids": {
     "imdb": "tt0144701",
     "tmdb": "4887",
@@ -7705,6 +7713,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -7798,6 +7809,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -7886,6 +7900,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -11,6 +11,13 @@
     "ru": "Ицик Кол",
     "sv": "Itzik Kol"
   },
+  "other_names": [
+    {
+      "lang": "he",
+      "name": "יצחק קול"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1932-01-12",
   "death_date": "2007-07-08",
   "birth_place": "Petah Tikva",
@@ -56,6 +63,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -81,6 +91,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

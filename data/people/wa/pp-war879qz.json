@@ -12,6 +12,13 @@
     "ru": "Кайл Маршалл",
     "zh": "凯尔·马歇尔"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Маршалл, Кайл"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1983-03-10",
   "birth_place": "Eldersley",
   "biography": {
@@ -49,6 +56,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -77,6 +87,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
