@@ -176,7 +176,9 @@ class Wikidata(private val http: Http, private val languages: Collection<String>
                 "&props=labels%7Caliases%7Cclaims%7Csitelinks&languages=${(languages + "mul").joinToString("%7C")}&ids=${batch.joinToString("%7C")}"
             val body = http.get(url) ?: error("Wikidata didn't answer for $batch")
             val entities = DataJson.parseToJsonElement(body).jsonObject["entities"]?.jsonObject ?: error("unexpected Wikidata answer: ${body.take(200)}")
-            batch.forEach { id -> cache[id] = entities[id]?.jsonObject?.let { WdEntity.parse(it) } }
+            // A merged item answers under the item it was merged into, naming the one asked for in "redirects".
+            val redirected = entities.values.mapNotNull { v -> v.jsonObject["redirects"]?.jsonObject?.get("from")?.jsonPrimitive?.content?.let { it to v.jsonObject } }.toMap()
+            batch.forEach { id -> cache[id] = (entities[id]?.jsonObject?.takeIf { "missing" !in it } ?: redirected[id])?.let { WdEntity.parse(it) } }
         }
         return ids.mapNotNull { id -> cache[id]?.let { id to it } }.toMap()
     }

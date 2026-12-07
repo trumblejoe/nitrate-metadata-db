@@ -8,9 +8,11 @@ import kotlin.io.path.exists
 import kotlin.io.path.readText
 import kotlin.io.path.writeText
 import kotlinx.serialization.KSerializer
+import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.jsonPrimitive
 
 // Importing series, movies and people from Wikidata (CC0) and Wikipedia (CC BY-SA 4.0).
 //
@@ -103,6 +105,10 @@ class Importer(
     /** People by Wikidata item: those already in data/, and those this run creates. */
     private val peopleByItem = existing.people.values.mapNotNull { p -> p.externalIds[WIKIDATA]?.let { it to p.id } }.toMap().toMutableMap()
     private val peopleToImport = linkedSetOf<String>()
+
+    /** Which person each outside id (IMDb, TMDB) belongs to: those in data/, and those this run imports. */
+    private val personIdOwners = existing.people.values.flatMap { p -> p.externalIds.filterKeys { it != WIKIDATA }.map { it.toPair() to p.id } }
+        .toMap().toMutableMap()
 
     /** Which series each episode's outside id (IMDb…) belongs to: those in data/, and those this run imports. */
     private val episodeIdOwners = existing.series.values.flatMap { s -> s.episodes.flatMap { ep -> ep.externalIds.filterKeys { it != WIKIDATA }.map { it.toPair() to s.id } } }
@@ -258,14 +264,15 @@ class Importer(
         val entities = wikidata.entities(items)
         wikidata.entities(entities.values.flatMap { it.items("P19") })
         prefetchSummaries(entities.values, listOf("en").filter { it in editions })
+        val skipped = mutableSetOf<String>()
         items.forEach { item ->
-            val e = entities[item] ?: return@forEach note("person $item: not found on Wikidata")
             val id = peopleByItem.getValue(item)
+            val e = entities[item] ?: return@forEach note("person $item: not found on Wikidata").also { if (id !in existing.people) skipped += id }
             val old = existing.people[id]
             val p = Recorder(today).also { it.record(WIKIDATA, item) }
             val names = labels(e).ifEmpty { e.labels["mul"]?.let { mapOf("en" to it) }.orEmpty() }
             names.keys.forEach { p.wd("name.$it") }
-            if (names.isEmpty()) return@forEach note("person $item: no name on Wikidata")
+            if (names.isEmpty()) return@forEach note("person $item: no name on Wikidata").also { if (id !in existing.people) skipped += id }
             val birth = e.times("P569").firstNotNullOfOrNull { it.partial() }?.also { p.wd("birth_date") }
             val death = e.times("P570").firstNotNullOfOrNull { it.partial() }?.also { p.wd("death_date") }
             // Biographies only in English, to keep the number of requests down; other languages can follow.
@@ -278,10 +285,35 @@ class Importer(
                 birthPlace = e.items("P19").firstNotNullOfOrNull { wikidata.entity(it)?.label() }?.also { p.wd("birth_place") },
                 biography = biography,
                 externalIds = externalIds(e, Kind.PERSON, mapOf("imdb" to "P345", "tmdb" to "P4985"), p),
-            ).let { it.copy(sources = p.records, provenance = p.provenance) }
+            ).let { it.copy(sources = p.records, provenance = p.provenance) }.let { person ->
+                // Wikidata sometimes has one person twice: the second keeps no outside ids, so the two can't be confused.
+                val taken = person.externalIds.filter { (source, value) -> source != WIKIDATA && (personIdOwners[source to value] ?: id) != id }.keys
+                taken.forEach { note("person $item: ${it} id ${person.externalIds[it]} already belongs to ${personIdOwners[it to person.externalIds.getValue(it)]}; left out (the same person twice on Wikidata?)") }
+                person.copy(externalIds = person.externalIds - taken, provenance = person.provenance - taken.map { "external_ids.$it" }.toSet())
+                    .also { kept -> kept.externalIds.filterKeys { it != WIKIDATA }.forEach { personIdOwners[it.toPair()] = id } }
+            }
             val merged = merge(old?.let { encode(Person.serializer(), it) }, encode(Person.serializer(), fresh), isSeries = false, what = "person $item")
             save(pathFor(id), Person.serializer(), merged)
         }
+        if (skipped.isNotEmpty()) dropCredits(skipped)
+    }
+
+    /** Takes credits to [people] (who couldn't be imported) out of the series and movies this run wrote. */
+    private fun dropCredits(people: Set<String>) {
+        fun strip(element: JsonElement): JsonElement = when (element) {
+            is JsonObject -> JsonObject(element.mapValues { (key, value) ->
+                if (key == "credits" && value is JsonArray) JsonArray(value.filterNot { (it as? JsonObject)?.get("person")?.jsonPrimitive?.content in people })
+                else strip(value)
+            })
+            is JsonArray -> JsonArray(element.map(::strip))
+            else -> element
+        }
+        written.filter { it.startsWith("data/series/") || it.startsWith("data/movies/") }.forEach { file ->
+            val relative = file.removePrefix("data/")
+            val json = strip(DataJson.parseToJsonElement(data.resolve(relative).readText())).jsonObject
+            if (file.startsWith("data/series/")) save(relative, Series.serializer(), json) else save(relative, Movie.serializer(), json)
+        }
+        note("${people.size} credit(s) to people missing from Wikidata left out")
     }
 
     fun report() = ImportReport(written, notes)
