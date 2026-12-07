@@ -24,6 +24,25 @@
     "zh-Hans": "贾斯汀·布鲁宁",
     "zh-Hant": "賈斯汀·布魯寧"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Bruening"
+    },
+    {
+      "lang": "ru",
+      "name": "Брюнинг, Джастин"
+    },
+    {
+      "lang": "ja",
+      "name": "ジャスティン・ブルーニング"
+    },
+    {
+      "lang": "ko",
+      "name": "저스틴 브루어닝"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1979-09-24",
   "birth_place": "St. Helena",
   "biography": {
@@ -38,7 +57,7 @@
     {
       "source": "wikidata",
       "id": "Q716170",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +82,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +151,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

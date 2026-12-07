@@ -24,6 +24,17 @@
     "zh-Hans": "大衛·邱比特",
     "zh-Hant": "大衛・邱比特"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Cubitt"
+    },
+    {
+      "lang": "zh",
+      "name": "大衛·丘比特"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1965-03-18",
   "birth_place": "London",
   "biography": {
@@ -38,7 +49,7 @@
     {
       "source": "wikidata",
       "id": "Q366821",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +74,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +143,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

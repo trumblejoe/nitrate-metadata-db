@@ -20,6 +20,13 @@
     "ru": "Ричард Дикон",
     "sv": "Richard Deacon"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Richard Lewis Deacon"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1921-05-14",
   "death_date": "1984-08-08",
   "birth_place": "Philadelphia",
@@ -35,7 +42,7 @@
     {
       "source": "wikidata",
       "id": "Q1289785",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +70,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -117,6 +127,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

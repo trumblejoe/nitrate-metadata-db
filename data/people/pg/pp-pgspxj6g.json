@@ -10,6 +10,21 @@
     "ru": "Уилл Хьюстон",
     "zh": "威廉·休斯頓"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Will Houston"
+    },
+    {
+      "lang": "ru",
+      "name": "Уильям Хьюстон"
+    },
+    {
+      "lang": "ja",
+      "name": "ウィル・ヒューストン"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1968-07-19",
   "birth_place": "Sussex",
   "biography": {
@@ -24,7 +39,7 @@
     {
       "source": "wikidata",
       "id": "Q3568711",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -51,6 +66,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -73,6 +91,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
