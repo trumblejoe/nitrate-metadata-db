@@ -46,6 +46,9 @@ private val COUNTRY = Regex("^[A-Z]{2}$")
 private val GENRE_ID = Regex("^[a-z][a-z0-9_]*$")
 private val YEAR_OR_MONTH = Regex("^[0-9]{4}(-[0-9]{2})?$")
 private const val MAX_RUNTIME = 1000
+internal const val MAX_URL = 500
+internal val HOMEPAGE = Regex("^https?://[A-Za-z0-9.-]+(:[0-9]{1,5})?(/[^\\s\"<>]*)?$")
+internal val YOUTUBE_ID = Regex("^[A-Za-z0-9_-]{11}$")
 
 /** Which external ids each kind of entry may carry, and what each looks like. */
 internal val EXTERNAL_IDS: Map<Kind, Map<String, Regex>> = run {
@@ -82,6 +85,9 @@ private class Validator(private val root: Path) {
     /** Which file each id (episodes included) and each external id was seen in. */
     private val idFiles = hashMapOf<String, String>()
     private val externalIdFiles = hashMapOf<Triple<Kind, String, String>, String>()
+
+    /** Each film series' name, by its Wikidata item, and the file that first named it. */
+    private val collections = hashMapOf<String, Pair<Map<String, String>, String>>()
 
     /** Credits to check once every person is known: file, context, person id. */
     private val personRefs = mutableListOf<Triple<String, String, String>>()
@@ -191,8 +197,8 @@ private class Validator(private val root: Path) {
             problems += Problem(file, "can't read: ${e.message?.lineSequence()?.first()}")
             return null
         }
-        // Plain text only, everywhere: links only for the sources' own addresses.
-        val links = if (file.endsWith("/$SOURCES")) setOf("url", "terms_url") else emptySet()
+        // Plain text only, everywhere: links only for the sources' own addresses and entries' official websites.
+        val links = if (file.endsWith("/$SOURCES")) setOf("url", "terms_url") else setOf("homepage")
         unsafeStrings(DataJson.parseToJsonElement(text), links).take(20).forEach { (at, why) -> problems += Problem(file, "$at: $why") }
         if (canonical(serializer, value) != text) {
             problems += Problem(file, "not in canonical form (or has a repeated key): run ./gradlew :tools:run --args=format")
@@ -239,6 +245,9 @@ private class Validator(private val root: Path) {
             if (s.firstAired != null && s.lastAired != null && s.lastAired < s.firstAired) fail("last_aired: before first_aired")
             countries("countries", s.countries)
             names("networks", s.networks)
+            names("studios", s.studios)
+            s.homepage?.let { homepage("homepage", it) }
+            trailers(s.trailers)
             genres("genres", s.genres)
             tags("tags", s.tags)
             s.runtimeMinutes?.let { runtime("runtime_minutes", it) }
@@ -359,6 +368,9 @@ private class Validator(private val root: Path) {
             m.runtimeMinutes?.let { runtime("runtime_minutes", it) }
             countries("countries", m.countries)
             names("studios", m.studios)
+            m.homepage?.let { homepage("homepage", it) }
+            trailers(m.trailers)
+            m.collection?.let { collection(it) }
             genres("genres", m.genres)
             tags("tags", m.tags)
             contentRatings(m.contentRatings)
@@ -369,6 +381,14 @@ private class Validator(private val root: Path) {
 
         fun person(p: Person) {
             localized("name", p.name, required = true)
+            val seenNames = hashSetOf<OtherName>()
+            p.otherNames.forEach { n ->
+                val at = "other_names ${n.lang}"
+                language(at, n.lang)
+                text(at, n.name)
+                if (!seenNames.add(n)) fail("$at: \"${n.name}\" listed twice")
+                if (p.name[n.lang] == n.name) fail("$at: \"${n.name}\" is already the name")
+            }
             p.birthDate?.let { partialDate("birth_date", it) }
             p.deathDate?.let { partialDate("death_date", it) }
             if (p.birthDate != null && p.deathDate != null && p.deathDate < p.birthDate) fail("death_date: before birth_date")
@@ -460,6 +480,34 @@ private class Validator(private val root: Path) {
 
         private fun duplicates(at: String, values: List<String>) {
             values.groupingBy { it }.eachCount().filterValues { it > 1 }.keys.forEach { fail("$at: $it listed twice") }
+        }
+
+        /** An official website: a plain http(s) address, no user name or password in it. */
+        private fun homepage(at: String, url: String) {
+            if (url.length > MAX_URL || !HOMEPAGE.matches(url)) fail("$at: not a web address like https://example.com/show")
+        }
+
+        private fun trailers(trailers: List<Trailer>) {
+            trailers.forEach { t ->
+                if (t.site == VideoSite.YOUTUBE && !YOUTUBE_ID.matches(t.key)) fail("trailers ${t.key}: not a YouTube video id (11 letters, digits, - and _)")
+            }
+            duplicates("trailers", trailers.map { "${t(it.site)}:${it.key}" })
+        }
+
+        private fun t(site: VideoSite) = VideoSite.serializer().descriptor.getElementName(site.ordinal)
+
+        private fun collection(c: MovieCollection) {
+            localized("collection: name", c.name, required = true)
+            c.externalIds.forEach { (source, value) ->
+                when (source) {
+                    "wikidata" -> if (!Regex("^Q[1-9][0-9]*$").matches(value)) fail("collection: external_ids.wikidata: $value isn't a Wikidata item")
+                    "tmdb" -> if (!Regex("^[1-9][0-9]*$").matches(value)) fail("collection: external_ids.tmdb: $value isn't a number")
+                    else -> fail("collection: external_ids.$source: only wikidata and tmdb")
+                }
+            }
+            val item = c.externalIds["wikidata"] ?: return fail("collection: needs external_ids.wikidata, so every movie of the series names the same one")
+            val earlier = collections.putIfAbsent(item, c.name to file)
+            if (earlier != null && earlier.first != c.name) fail("collection: $item is named differently in ${earlier.second}; movies of one series give it the same name")
         }
 
         private fun aliases(aliases: List<Alias>, titles: Map<String, String>) {

@@ -28,9 +28,14 @@ data class Series(
     val lastAired: String? = null,
     val countries: List<String> = emptyList(),
     val networks: List<String> = emptyList(),
+    /** Production companies. */
+    val studios: List<String> = emptyList(),
     val genres: List<String> = emptyList(),
     val tags: List<TagRef> = emptyList(),
     val runtimeMinutes: Int? = null,
+    /** The official website: an http(s) address, the only kind of link entries may hold. */
+    val homepage: String? = null,
+    val trailers: List<Trailer> = emptyList(),
     /** Rating per country (ISO 3166-1 alpha-2), e.g. `US` → `TV-MA`. */
     val contentRatings: SortedMap<String> = emptyMap(),
     val externalIds: SortedMap<String> = emptyMap(),
@@ -149,11 +154,35 @@ data class Movie(
     val studios: List<String> = emptyList(),
     val genres: List<String> = emptyList(),
     val tags: List<TagRef> = emptyList(),
+    val homepage: String? = null,
+    val trailers: List<Trailer> = emptyList(),
+    /** The film series it belongs to (Star Wars, Harry Potter), from which media servers make box sets. */
+    val collection: MovieCollection? = null,
     val contentRatings: SortedMap<String> = emptyMap(),
     val externalIds: SortedMap<String> = emptyMap(),
     val credits: List<Credit> = emptyList(),
     val sources: List<EntrySource> = emptyList(),
     val provenance: SortedMap<Provenance> = emptyMap(),
+)
+
+/** A trailer: a video on a site, by the site's own id for it (never a link). */
+@Serializable
+data class Trailer(
+    val site: VideoSite,
+    val key: String,
+)
+
+@Serializable
+enum class VideoSite {
+    @SerialName("youtube") YOUTUBE,
+}
+
+/** A film series, named in each movie of it; movies of one series all give the same. */
+@Serializable
+data class MovieCollection(
+    val name: Localized,
+    /** `wikidata` (required, so the series is the same one in every movie) and `tmdb`. */
+    val externalIds: SortedMap<String> = emptyMap(),
 )
 
 @Serializable
@@ -177,6 +206,9 @@ data class Person(
     val id: String,
     /** The name as written in each language or script. */
     val name: Localized,
+    /** Other names the person is known by: birth names, stage names, other spellings. */
+    val otherNames: List<OtherName> = emptyList(),
+    val gender: Gender? = null,
     val birthDate: String? = null,
     val deathDate: String? = null,
     val birthPlace: String? = null,
@@ -185,6 +217,20 @@ data class Person(
     val sources: List<EntrySource> = emptyList(),
     val provenance: SortedMap<Provenance> = emptyMap(),
 )
+
+@Serializable
+data class OtherName(
+    val lang: String,
+    val name: String,
+)
+
+/** As the person identifies; trans women are women and trans men men. Left out when unknown or anything else. */
+@Serializable
+enum class Gender {
+    @SerialName("female") FEMALE,
+    @SerialName("male") MALE,
+    @SerialName("non_binary") NON_BINARY,
+}
 
 @Serializable
 data class Alias(

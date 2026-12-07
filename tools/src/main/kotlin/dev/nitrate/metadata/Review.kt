@@ -200,7 +200,12 @@ private fun reviewEntry(
         val (value, source) = after.getValue(key)
         val (oldValue, oldSource) = before[key] ?: (null to null)
         // Text that could carry code (the validator rejects it too; this names who added it).
-        strings(value).firstNotNullOfOrNull { unsafeText(it) }?.let { findings += Finding(Severity.BLOCK, file, "$key: $it (added by $actor)") }
+        val isHomepage = key == "homepage"
+        strings(value).firstNotNullOfOrNull { unsafeText(it, linksAllowed = isHomepage) }?.let { findings += Finding(Severity.BLOCK, file, "$key: $it (added by $actor)") }
+        // A website or trailer sends people somewhere else: a person's change gets a look.
+        if (human && !mayOverride && (isHomepage || key.startsWith("trailers"))) {
+            findings += Finding(Severity.WARN, file, "$key: set to $value by $actor; check where it leads")
+        }
         if (human && isImportSource(source)) {
             when {
                 // Said to come from Wikidata/Wikipedia, but put there by a person: the credit would be false.

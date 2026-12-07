@@ -56,7 +56,10 @@ public class SeriesProvider : IRemoteMetadataProvider<Series, SeriesInfo>
             RunTimeTicks = Lookup.Ticks(s.RuntimeMinutes),
             Genres = s.Genres.Select(g => g.Text(lang, null)).OfType<string>().ToArray(),
             Tags = Lookup.Tags(s.Tags, lang),
-            Studios = Lookup.Safe(s.Networks),
+            // Networks first, then production companies, as other providers give them.
+            Studios = Lookup.Safe(s.Networks.Concat(s.Studios ?? []).Distinct().ToList()),
+            HomePageUrl = s.Homepage,
+            RemoteTrailers = Lookup.Trailers(s.Trailers),
             ProductionLocations = Lookup.Countries(s.Countries),
             OfficialRating = Lookup.Rating(s.ContentRatings, info.MetadataCountryCode),
             Status = s.Status switch

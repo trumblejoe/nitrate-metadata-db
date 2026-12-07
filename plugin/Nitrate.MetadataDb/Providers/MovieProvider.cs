@@ -1,5 +1,6 @@
 using MediaBrowser.Controller.Entities.Movies;
 using MediaBrowser.Controller.Providers;
+using MediaBrowser.Model.Entities;
 using MediaBrowser.Model.Providers;
 using Nitrate.MetadataDb.Database;
 
@@ -58,10 +59,18 @@ public class MovieProvider : IRemoteMetadataProvider<Movie, MovieInfo>
             Genres = m.Genres.Select(g => g.Text(lang, null)).OfType<string>().ToArray(),
             Tags = Lookup.Tags(m.Tags, lang),
             Studios = Lookup.Safe(m.Studios),
+            HomePageUrl = m.Homepage,
+            RemoteTrailers = Lookup.Trailers(m.Trailers),
+            CollectionName = m.Collection?.Name.Text(lang, m.OriginalLanguage),
             ProductionLocations = Lookup.Countries(m.Countries),
             OfficialRating = Lookup.Rating(m.ContentRatings, info.MetadataCountryCode),
         };
         Lookup.SetIds(item, m.Id, m.ExternalIds);
+        if (m.Collection?.Tmdb is { } collection)
+        {
+            // Jellyfin's automatic box sets group movies by their TMDB collection.
+            item.SetProviderId(MetadataProvider.TmdbCollection, collection);
+        }
 
         result.Item = item;
         result.HasMetadata = true;

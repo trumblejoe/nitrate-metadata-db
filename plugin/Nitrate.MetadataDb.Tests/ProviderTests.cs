@@ -26,7 +26,9 @@ public class ProviderTests
         Assert.Equal(new DateTime(2019, 3, 1, 0, 0, 0, DateTimeKind.Utc), s.PremiereDate);
         Assert.Equal(new DateTime(2020, 4, 10, 0, 0, 0, DateTimeKind.Utc), s.EndDate);
         Assert.Equal(["Drama", "Mystery"], s.Genres);
-        Assert.Equal(["Example One"], s.Studios);
+        Assert.Equal(["Example One", "Example Studios"], s.Studios);
+        Assert.Equal("https://www.example.org/lighthouse-keepers", s.HomePageUrl);
+        Assert.Equal(["https://www.youtube.com/watch?v=aBcDeFgHiJk"], s.RemoteTrailers.Select(t => t.Url));
         Assert.Equal(["Island", "Isolation"], s.Tags);
         Assert.Equal(["United Kingdom"], s.ProductionLocations);
         Assert.Equal("15", s.OfficialRating);
@@ -177,6 +179,27 @@ public class ProviderTests
         Assert.Equal("999002", m.ProviderIds["Tmdb"]);
         Assert.Equal([PersonKind.Actor, PersonKind.Director], result.People.Select(p => p.Type));
         Assert.Equal(["Island"], m.Tags);
+        Assert.Equal("https://www.example.org/lighthouse-keepers-film", m.HomePageUrl);
+        Assert.Equal(["https://www.youtube.com/watch?v=kJiHgFeDcBa"], m.RemoteTrailers.Select(t => t.Url));
+        Assert.Equal("The Lighthouse Keepers", m.CollectionName);
+        Assert.Equal("999003", m.ProviderIds["TmdbCollection"]);
+    }
+
+    [Theory]
+    [InlineData("https://example.org/show", true)]
+    [InlineData("http://example.org", true)]
+    [InlineData("javascript:alert(1)", false)]
+    [InlineData("https://user:pass@example.org", false)]
+    [InlineData("https://example.org/\"><script>", false)]
+    [InlineData("ftp://example.org", false)]
+    public void OnlyPlainWebAddressesAreLinked(string url, bool safe) => Assert.Equal(safe ? url : null, TextSafety.SafeUrl(url));
+
+    [Fact]
+    public void TrailersAreBuiltFromVideoIdsOnly()
+    {
+        Assert.Equal("https://www.youtube.com/watch?v=aBcDeFgHiJk", TextSafety.YouTubeUrl("aBcDeFgHiJk"));
+        Assert.Null(TextSafety.YouTubeUrl("x\" onload=\"y"));
+        Assert.Null(TextSafety.YouTubeUrl("https://youtu.be/aBcDeFgHiJk"));
     }
 
     [Fact]

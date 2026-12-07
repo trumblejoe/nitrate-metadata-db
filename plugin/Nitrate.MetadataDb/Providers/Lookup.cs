@@ -42,6 +42,10 @@ internal static class Lookup
     /// <inheritdoc cref="Safe(string?)"/>
     internal static string[] Safe(IEnumerable<string> texts) => TextSafety.Clean(texts);
 
+    /// <summary>Trailer addresses as Jellyfin's remote trailers (already checked when read from the database).</summary>
+    internal static MediaUrl[] Trailers(IReadOnlyList<string>? urls) =>
+        (urls ?? []).Select(u => new MediaUrl { Url = u, Name = "Trailer" }).ToArray();
+
     /// <summary>Jellyfin's provider id keys for the database's external id sources.</summary>
     internal static readonly IReadOnlyDictionary<string, string> JellyfinKeys = new Dictionary<string, string>(StringComparer.Ordinal)
     {

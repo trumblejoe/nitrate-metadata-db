@@ -13,7 +13,7 @@ namespace Nitrate.MetadataDb.Database;
 public sealed partial class MetadataDatabase
 {
     /// <summary>The schema versions this plugin reads.</summary>
-    public const int SupportedSchemaVersion = 5;
+    public const int SupportedSchemaVersion = 6;
 
     private readonly string _path;
 
@@ -91,7 +91,7 @@ public sealed partial class MetadataDatabase
     /// <summary>A series, or null.</summary>
     public SeriesRecord? Series(string id) => Read(c =>
     {
-        using var command = Command(c, "SELECT original_language, status, first_aired, last_aired, year, runtime_minutes FROM series WHERE id = $id", ("$id", id));
+        using var command = Command(c, "SELECT original_language, status, first_aired, last_aired, year, runtime_minutes, homepage FROM series WHERE id = $id", ("$id", id));
         using var r = command.ExecuteReader();
         if (!r.Read())
         {
@@ -101,13 +101,14 @@ public sealed partial class MetadataDatabase
         return new SeriesRecord(
             id, r.GetString(0), StringOrNull(r, 1), StringOrNull(r, 2), StringOrNull(r, 3), IntOrNull(r, 4), IntOrNull(r, 5),
             Texts(c, id), ExternalIds(c, id), Genres(c, id), Values(c, id, "network"), Values(c, id, "country"),
-            Pairs(c, "SELECT country, rating FROM content_ratings WHERE entity_id = $id", id), Credits(c, id), Tags(c, id));
+            Pairs(c, "SELECT country, rating FROM content_ratings WHERE entity_id = $id", id), Credits(c, id), Tags(c, id),
+            Values(c, id, "studio"), TextSafety.SafeUrl(StringOrNull(r, 6)), Trailers(c, id));
     });
 
     /// <summary>A movie, or null.</summary>
     public MovieRecord? Movie(string id) => Read(c =>
     {
-        using var command = Command(c, "SELECT original_language, year, runtime_minutes FROM movies WHERE id = $id", ("$id", id));
+        using var command = Command(c, "SELECT original_language, year, runtime_minutes, homepage, collection FROM movies WHERE id = $id", ("$id", id));
         using var r = command.ExecuteReader();
         if (!r.Read())
         {
@@ -127,7 +128,8 @@ public sealed partial class MetadataDatabase
         return new MovieRecord(
             id, r.GetString(0), IntOrNull(r, 1), IntOrNull(r, 2), Texts(c, id), ExternalIds(c, id), Genres(c, id),
             Values(c, id, "studio"), Values(c, id, "country"),
-            Pairs(c, "SELECT country, rating FROM content_ratings WHERE entity_id = $id", id), releases, Credits(c, id), Tags(c, id));
+            Pairs(c, "SELECT country, rating FROM content_ratings WHERE entity_id = $id", id), releases, Credits(c, id), Tags(c, id),
+            TextSafety.SafeUrl(StringOrNull(r, 3)), Trailers(c, id), StringOrNull(r, 4) is { } collection ? Collection(c, collection) : null);
     });
 
     /// <summary>A person, or null.</summary>
@@ -465,6 +467,18 @@ public sealed partial class MetadataDatabase
             null or DBNull => null,
             var value => Convert.ToString(value, CultureInfo.InvariantCulture),
         };
+    }
+
+    /// <summary>The entry's trailers as addresses, from the site ids the database holds.</summary>
+    private static List<string> Trailers(SqliteConnection c, string id) =>
+        Strings(c, "SELECT key FROM trailers WHERE entity_id = $id AND site = 'youtube' ORDER BY position", id)
+            .Select(TextSafety.YouTubeUrl).OfType<string>().ToList();
+
+    private static CollectionRecord? Collection(SqliteConnection c, string item)
+    {
+        var tmdb = Strings(c, "SELECT tmdb FROM collections WHERE id = $id AND tmdb IS NOT NULL", item).FirstOrDefault();
+        var name = Texts(c, item).GetValueOrDefault("name");
+        return name is null ? null : new CollectionRecord(item, name, tmdb);
     }
 
     private static List<string> Strings(SqliteConnection c, string sql, string id)

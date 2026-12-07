@@ -45,6 +45,31 @@ public static partial class TextSafety
         return cleaned.Length == 0 ? null : cleaned;
     }
 
+    /// <summary>
+    /// A web address that is safe to link to: http or https, a plain host name, no user name or
+    /// password, no spaces, quotes or angle brackets, at most 500 characters; null otherwise.
+    /// </summary>
+    public static string? SafeUrl(string? url)
+    {
+        if (string.IsNullOrEmpty(url) || url.Length > 500 || !WebAddress().IsMatch(url))
+        {
+            return null;
+        }
+
+        return Uri.TryCreate(url, UriKind.Absolute, out var uri) && (uri.Scheme == Uri.UriSchemeHttps || uri.Scheme == Uri.UriSchemeHttp)
+            && string.IsNullOrEmpty(uri.UserInfo) ? url : null;
+    }
+
+    /// <summary>The address of a YouTube video, from its id; null unless the id is one (11 letters, digits, - and _).</summary>
+    public static string? YouTubeUrl(string? key) =>
+        key is not null && YouTubeId().IsMatch(key) ? "https://www.youtube.com/watch?v=" + key : null;
+
+    [GeneratedRegex(@"^https?://[A-Za-z0-9.-]+(:[0-9]{1,5})?(/[^\s""<>]*)?$")]
+    private static partial Regex WebAddress();
+
+    [GeneratedRegex("^[A-Za-z0-9_-]{11}$")]
+    private static partial Regex YouTubeId();
+
     /// <summary>Each text cleaned with <see cref="Clean"/>, leaving out those with nothing left.</summary>
     public static string[] Clean(IEnumerable<string> texts) => texts.Select(Clean).OfType<string>().ToArray();
 

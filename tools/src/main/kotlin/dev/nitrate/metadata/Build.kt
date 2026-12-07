@@ -20,7 +20,7 @@ import kotlinx.serialization.Serializable
 // The build is deterministic: the same data gives the same bytes (rows go in sorted, nothing
 // time- or machine-dependent is stored), so a release is only needed when the hash changes.
 
-const val SCHEMA_VERSION = 5
+const val SCHEMA_VERSION = 6
 const val DATABASE_FILE = "nitrate-metadata.sqlite"
 const val ARCHIVE_FILE = "$DATABASE_FILE.gz"
 const val MANIFEST_FILE = "nitrate-metadata.json"
@@ -133,13 +133,22 @@ private val SCHEMA = """
     ) WITHOUT ROWID;
     CREATE TABLE series (
         id TEXT PRIMARY KEY, original_language TEXT NOT NULL, status TEXT,
-        first_aired TEXT, last_aired TEXT, year INTEGER, runtime_minutes INTEGER
+        first_aired TEXT, last_aired TEXT, year INTEGER, runtime_minutes INTEGER, homepage TEXT
     ) WITHOUT ROWID;
+    -- collection is the film series' Wikidata item, in collections.
     CREATE TABLE movies (
-        id TEXT PRIMARY KEY, original_language TEXT NOT NULL, year INTEGER, runtime_minutes INTEGER
+        id TEXT PRIMARY KEY, original_language TEXT NOT NULL, year INTEGER, runtime_minutes INTEGER, homepage TEXT, collection TEXT
     ) WITHOUT ROWID;
+    -- Film series, by Wikidata item. Their names are in texts (field name) under the same id.
+    CREATE TABLE collections (id TEXT PRIMARY KEY, tmdb TEXT) WITHOUT ROWID;
+    -- gender is female, male or non_binary.
     CREATE TABLE people (
-        id TEXT PRIMARY KEY, birth_date TEXT, death_date TEXT, birth_place TEXT
+        id TEXT PRIMARY KEY, birth_date TEXT, death_date TEXT, birth_place TEXT, gender TEXT
+    ) WITHOUT ROWID;
+    -- Trailers on series and movies: site is youtube, key the site's id for the video.
+    CREATE TABLE trailers (
+        entity_id TEXT NOT NULL, position INTEGER NOT NULL, site TEXT NOT NULL, key TEXT NOT NULL,
+        PRIMARY KEY (entity_id, position)
     ) WITHOUT ROWID;
     CREATE TABLE episodes (
         id TEXT PRIMARY KEY, series_id TEXT NOT NULL, aired TEXT, runtime_minutes INTEGER
@@ -151,12 +160,13 @@ private val SCHEMA = """
         entity_id TEXT NOT NULL, field TEXT NOT NULL, lang TEXT NOT NULL, value TEXT NOT NULL,
         PRIMARY KEY (entity_id, field, lang)
     ) WITHOUT ROWID;
+    -- Other titles of series and movies, and other names of people.
     CREATE TABLE aliases (
         entity_id TEXT NOT NULL, position INTEGER NOT NULL, lang TEXT NOT NULL, title TEXT NOT NULL,
         PRIMARY KEY (entity_id, position)
     ) WITHOUT ROWID;
 
-    -- Ordered lists of plain values: kind is country, genre, network or studio.
+    -- Ordered lists of plain values: kind is country, genre, network or studio (production companies).
     CREATE TABLE entity_values (
         entity_id TEXT NOT NULL, kind TEXT NOT NULL, position INTEGER NOT NULL, value TEXT NOT NULL,
         PRIMARY KEY (entity_id, kind, position)
@@ -231,9 +241,11 @@ private val SCHEMA = """
         field TEXT NOT NULL, lang TEXT NOT NULL, value TEXT NOT NULL,
         PRIMARY KEY (series_id, ordering, number, field, lang)
     ) WITHOUT ROWID;
+    -- type, in the aired ordering only: series_premiere, season_premiere, mid_season_finale,
+    -- season_finale or series_finale, worked out from where the episode falls (EpisodeTypes.kt).
     CREATE TABLE episode_numbers (
         series_id TEXT NOT NULL, ordering TEXT NOT NULL, season INTEGER NOT NULL,
-        number INTEGER NOT NULL, episode_id TEXT NOT NULL,
+        number INTEGER NOT NULL, episode_id TEXT NOT NULL, type TEXT,
         PRIMARY KEY (series_id, ordering, season, number)
     ) WITHOUT ROWID;
     CREATE INDEX episode_numbers_by_episode ON episode_numbers (episode_id, ordering);
@@ -282,13 +294,19 @@ private class SqliteWriter(private val connection: Connection) {
         }
         db.series.values.sortedBy { it.id }.forEach(::series)
         db.movies.values.sortedBy { it.id }.forEach(::movie)
+        // Each film series once (the validator makes sure every movie of one names it the same).
+        db.movies.values.mapNotNull { it.collection }.filter { "wikidata" in it.externalIds }.associateBy { it.externalIds.getValue("wikidata") }
+            .toSortedMap().forEach { (item, c) ->
+                insert("collections", item, c.externalIds["tmdb"])
+                texts(item, "name", c.name)
+            }
         db.governance.locks.sortedBy { it.entry }.forEach { insert("locks", it.entry, it.locked, it.reason) }
         db.people.values.sortedBy { it.id }.forEach(::person)
         statements.values.forEach { it.close() }
     }
 
     private fun series(s: Series) {
-        insert("series", s.id, s.originalLanguage, s.status?.name?.lowercase(), s.firstAired, s.lastAired, s.firstAired?.take(4)?.toInt(), s.runtimeMinutes)
+        insert("series", s.id, s.originalLanguage, s.status?.name?.lowercase(), s.firstAired, s.lastAired, s.firstAired?.take(4)?.toInt(), s.runtimeMinutes, s.homepage)
         texts(s.id, "title", s.title)
         texts(s.id, "overview", s.overview)
         searchable(s.id, s.title, s.aliases)
@@ -296,6 +314,8 @@ private class SqliteWriter(private val connection: Connection) {
         values(s.id, "country", s.countries)
         values(s.id, "genre", s.genres)
         values(s.id, "network", s.networks)
+        values(s.id, "studio", s.studios)
+        trailers(s.id, s.trailers)
         tags(s.id, s.tags)
         provenance(s.id, s.sources, s.provenance)
         common(s.id, s.contentRatings, s.externalIds, s.credits)
@@ -308,7 +328,9 @@ private class SqliteWriter(private val connection: Connection) {
             provenance(e.id, e.sources, e.provenance)
             common(e.id, emptyMap(), e.externalIds, e.credits)
         }
+        val aired = s.episodes.associate { it.id to it.aired }
         s.orderings.toSortedMap().forEach { (name, ordering) ->
+            val types = if (ordering.type == OrderingType.AIRED) episodeTypes(ordering.seasons, aired, s.status == SeriesStatus.ENDED) else emptyMap()
             val ofType = s.orderings.values.count { it.type == ordering.type }
             val isDefault = ordering.type != OrderingType.FAN && (ordering.default || ofType == 1)
             insert("orderings", s.id, name, ordering.type.serialName(), if (isDefault) 1 else 0, ordering.version, ordering.replaces, ordering.released)
@@ -319,7 +341,7 @@ private class SqliteWriter(private val connection: Connection) {
                 insert("seasons", s.id, name, season.number)
                 season.name.toSortedMap().forEach { (lang, text) -> insert("season_texts", s.id, name, season.number, "name", lang, text) }
                 season.overview.toSortedMap().forEach { (lang, text) -> insert("season_texts", s.id, name, season.number, "overview", lang, text) }
-                season.episodes.forEachIndexed { i, id -> insert("episode_numbers", s.id, name, season.number, i + 1, id) }
+                season.episodes.forEachIndexed { i, id -> insert("episode_numbers", s.id, name, season.number, i + 1, id, types[id]?.wire) }
             }
             ordering.specials.toSortedMap().forEach { (id, p) ->
                 insert("special_placements", s.id, name, id, p.airsBeforeSeason, p.airsBeforeEpisode, p.airsAfterSeason)
@@ -330,7 +352,7 @@ private class SqliteWriter(private val connection: Connection) {
     private fun movie(m: Movie) {
         // The year is the earliest release anywhere, which is what file names usually carry.
         val year = m.releaseDates.minOfOrNull { it.date }?.take(4)?.toInt()
-        insert("movies", m.id, m.originalLanguage, year, m.runtimeMinutes)
+        insert("movies", m.id, m.originalLanguage, year, m.runtimeMinutes, m.homepage, m.collection?.externalIds?.get("wikidata"))
         texts(m.id, "title", m.title)
         texts(m.id, "overview", m.overview)
         texts(m.id, "tagline", m.tagline)
@@ -339,6 +361,7 @@ private class SqliteWriter(private val connection: Connection) {
         values(m.id, "country", m.countries)
         values(m.id, "genre", m.genres)
         values(m.id, "studio", m.studios)
+        trailers(m.id, m.trailers)
         tags(m.id, m.tags)
         provenance(m.id, m.sources, m.provenance)
         m.releaseDates.forEachIndexed { i, r -> insert("release_dates", m.id, i, r.country, r.date, r.type.name.lowercase()) }
@@ -346,10 +369,12 @@ private class SqliteWriter(private val connection: Connection) {
     }
 
     private fun person(p: Person) {
-        insert("people", p.id, p.birthDate, p.deathDate, p.birthPlace)
+        insert("people", p.id, p.birthDate, p.deathDate, p.birthPlace, p.gender?.let { Gender.serializer().descriptor.getElementName(it.ordinal) })
         texts(p.id, "name", p.name)
         texts(p.id, "biography", p.biography)
-        searchable(p.id, p.name, emptyList())
+        val otherNames = p.otherNames.map { Alias(it.lang, it.name) }
+        searchable(p.id, p.name, otherNames)
+        aliases(p.id, otherNames)
         provenance(p.id, p.sources, p.provenance)
         common(p.id, emptyMap(), p.externalIds, emptyList())
     }
@@ -366,6 +391,10 @@ private class SqliteWriter(private val connection: Connection) {
 
     private fun aliases(id: String, aliases: List<Alias>) {
         aliases.forEachIndexed { i, a -> insert("aliases", id, i, a.lang, a.title) }
+    }
+
+    private fun trailers(id: String, trailers: List<Trailer>) {
+        trailers.forEachIndexed { i, t -> insert("trailers", id, i, VideoSite.serializer().descriptor.getElementName(t.site.ordinal), t.key) }
     }
 
     private fun values(id: String, kind: String, values: List<String>) {

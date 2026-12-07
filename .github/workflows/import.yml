@@ -10,6 +10,8 @@ name: Import
 # line that isn't a comment says what to import ("imports/scripted-focus.txt 100" for the first 100).
 # Add "update" ("imports/reality-major.txt 0 update") to import entries already here again, to pick
 # up what the sources added since; contributors' values and locked entries are left alone as always.
+# The number can be a range of lines instead ("imports/scripted-focus.txt 301-600 update"), to
+# carry a long update over several runs.
 
 on:
   workflow_dispatch:
@@ -19,7 +21,7 @@ on:
         required: true
         default: imports/scripted-focus.txt
       first:
-        description: Only the first this many lines of the list (0 for all)
+        description: Only the first this many lines of the list (0 for all), or a range of lines like 301-600
         required: true
         default: "100"
       update:
@@ -65,7 +67,7 @@ jobs:
           first="${first:-0}"
           if [ -z "$list" ]; then echo "Nothing queued."; echo "list=" >> "$GITHUB_OUTPUT"; exit 0; fi
           case "$list" in imports/*.txt) ;; *) echo "::error::Not an import list: '$list'"; exit 1 ;; esac
-          [[ "$first" =~ ^[0-9]+$ ]] || { echo "::error::Not a number: '$first'"; exit 1; }
+          [[ "$first" =~ ^[0-9]+(-[0-9]+)?$ ]] || { echo "::error::Not a number or range: '$first'"; exit 1; }
           [ -f "$list" ] || { echo "::error::No such list: $list"; exit 1; }
           echo "list=$list" >> "$GITHUB_OUTPUT"
           echo "first=$first" >> "$GITHUB_OUTPUT"
@@ -93,7 +95,11 @@ jobs:
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           mkdir -p "$RUNNER_TEMP/batches"
           sed 's/#.*//' "$LIST" | grep -E '^[[:space:]]*(series|movie)[[:space:]]+Q[0-9]+' > "$RUNNER_TEMP/all.txt" || true
-          if [ "$FIRST" -gt 0 ]; then head -n "$FIRST" "$RUNNER_TEMP/all.txt" > "$RUNNER_TEMP/todo.txt"; else cp "$RUNNER_TEMP/all.txt" "$RUNNER_TEMP/todo.txt"; fi
+          case "$FIRST" in
+            *-*) sed -n "${FIRST%-*},${FIRST#*-}p" "$RUNNER_TEMP/all.txt" > "$RUNNER_TEMP/todo.txt" ;;
+            0) cp "$RUNNER_TEMP/all.txt" "$RUNNER_TEMP/todo.txt" ;;
+            *) head -n "$FIRST" "$RUNNER_TEMP/all.txt" > "$RUNNER_TEMP/todo.txt" ;;
+          esac
           split -l 10 -d -a 4 "$RUNNER_TEMP/todo.txt" "$RUNNER_TEMP/batches/b"
           : > "$RUNNER_TEMP/notes.txt"
           ok=0; failed=0

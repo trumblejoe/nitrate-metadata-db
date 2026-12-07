@@ -109,7 +109,10 @@ Three different things vary between versions of a show, and only the first two a
 
 So a Spanish Blu-ray with an English dub is the broadcast cut (same episodes, same ordering) with an extra audio track, and needs no ordering of its own unless its discs number the episodes differently (then it is `dvd`). The streaming version is a `digital` ordering (say `netflix`, made by Netflix), whether watched in Spanish with subtitles or dubbed in English; a library set to English shows its English titles, one set to Spanish its Spanish ones.
 
-Series fields, in order: `id`, `title` (must include the `original_language`), `original_language`, `aliases` (`[{"lang": "en", "title": "…"}]`), `overview`, `status` (`continuing`, `ended`, `upcoming`), `first_aired`, `last_aired`, `countries`, `networks`, `genres`, `runtime_minutes`, `content_ratings`, `external_ids`, `credits`, `episodes`, `orderings`.
+Series fields, in order: `id`, `title` (must include the `original_language`), `original_language`, `aliases` (`[{"lang": "en", "title": "…"}]`), `overview`, `status` (`continuing`, `ended`, `upcoming`), `first_aired`, `last_aired`, `countries`, `networks`, `studios` (production companies), `genres`, `tags`, `runtime_minutes`, `homepage`, `trailers`, `content_ratings`, `external_ids`, `credits`, `episodes`, `orderings`.
+
+- `homepage`: the official website, a plain `http://` or `https://` address of at most 500 characters with no user name or password in it. It's the only link an entry may hold; a contributor's change to it is held for a look.
+- `trailers`: `[{"site": "youtube", "key": "dQw4w9WgXcQ"}]`, the site and its id for the video, never a link (the plugin makes the address). Only videos Wikidata marks as trailers are imported, never other videos of a title, which can be the whole film.
 
 Example (a made-up series):
 
@@ -312,7 +315,9 @@ Example (a made-up series):
 
 ## Movie
 
-Fields, in order: `id`, `title`, `original_language`, `aliases`, `overview`, `tagline`, `release_dates`, `runtime_minutes`, `countries`, `studios`, `genres`, `tags`, `content_ratings`, `external_ids`, `credits`, `sources`, `provenance`. A release date has a `country`, a `date` and a `type`: `premiere`, `theatrical`, `digital`, `physical` or `tv`.
+Fields, in order: `id`, `title`, `original_language`, `aliases`, `overview`, `tagline`, `release_dates`, `runtime_minutes`, `countries`, `studios`, `genres`, `tags`, `homepage`, `trailers`, `collection`, `content_ratings`, `external_ids`, `credits`, `sources`, `provenance`. A release date has a `country`, a `date` and a `type`: `premiere`, `theatrical`, `digital`, `physical` or `tv`. `homepage` and `trailers` are as for series.
+
+`collection` is the film series the movie belongs to, from which media servers make box sets: `{"name": {"en": "Star Wars"}, "external_ids": {"wikidata": "Q22092344", "tmdb": "10"}}`. The Wikidata item is required, so every movie of a series names the same one, and every movie naming it must give it the same name (imports reuse the name already in the data). `tmdb` is the TMDB collection id, taken from Wikidata, for Jellyfin's automatic box sets.
 
 ```json
 {
@@ -359,7 +364,10 @@ Fields, in order: `id`, `title`, `original_language`, `aliases`, `overview`, `ta
 
 ## Person
 
-Fields, in order: `id`, `name` (as written in each language or script), `birth_date`, `death_date`, `birth_place`, `biography`, `external_ids`, `sources`, `provenance`.
+Fields, in order: `id`, `name` (as written in each language or script), `other_names`, `gender`, `birth_date`, `death_date`, `birth_place`, `biography`, `external_ids`, `sources`, `provenance`.
+
+- `other_names`: `[{"lang": "en", "name": "…"}]`, names the person is also known by (birth names, stage names, other spellings), never one that is already their `name` in that language.
+- `gender`: `female`, `male` or `non_binary`, as the person identifies (trans women are `female`, trans men `male`). Left out when unknown or anything else.
 
 ```json
 {
@@ -429,7 +437,7 @@ On a series, episode, movie or person:
 ## Not yet in the format
 
 - **Artwork**: waiting on the artwork decision (see `design.md`).
-- **Collections** (film series) and **multi-part episodes** told apart from two-part stories.
+- **Multi-part episodes** told apart from two-part stories.
 - **Which episodes of one cut correspond to which of another** (for carrying watched state across), and **air dates per country**.
 - An editor-friendly JSON Schema, generated from the models.
 

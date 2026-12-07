@@ -18,7 +18,7 @@ The build is **deterministic**: the same data and tools give byte-identical file
 
 Release downloads need the repository to be public.
 
-## Schema (version 5)
+## Schema (version 6)
 
 Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. Ids are the ones from the data files; an id's prefix (`tv-`, `ep-`, `mv-`, `pp-`) says what it names. Dates are ISO text (`2019-03-08`; people's dates can be `1956` or `1956-03`).
 
@@ -28,13 +28,15 @@ Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. I
 | `genres` | Genre ids; their names are in `texts` (field `name`). |
 | `tags` | `id`, `category` (`theme`, `mood`, `setting`, `time_period`, `style`, `content_note`) |
 | `tag_texts` | `tag`, `field` (`name`, `description`), `lang`, `value` |
-| `series` | `id`, `original_language`, `status`, `first_aired`, `last_aired`, `year`, `runtime_minutes` |
-| `movies` | `id`, `original_language`, `year` (earliest release), `runtime_minutes` |
-| `people` | `id`, `birth_date`, `death_date`, `birth_place` |
+| `series` | `id`, `original_language`, `status`, `first_aired`, `last_aired`, `year`, `runtime_minutes`, `homepage` |
+| `movies` | `id`, `original_language`, `year` (earliest release), `runtime_minutes`, `homepage`, `collection` (the film series' Wikidata item, in `collections`) |
+| `collections` | Film series: `id` (Wikidata item), `tmdb` (TMDB collection id, for Jellyfin's box sets); names in `texts` (field `name`) |
+| `people` | `id`, `birth_date`, `death_date`, `birth_place`, `gender` (`female`, `male`, `non_binary`) |
+| `trailers` | `entity_id` (series or movie), `position`, `site` (`youtube`), `key` (the site's video id) |
 | `episodes` | `id`, `series_id`, `aired`, `runtime_minutes` |
 | `texts` | Localized text of any entry: `entity_id`, `field` (`title`, `overview`, `tagline`, `name`, `biography`), `lang`, `value` |
-| `aliases` | `entity_id`, `position`, `lang`, `title` |
-| `entity_values` | Ordered lists: `entity_id`, `kind` (`country`, `genre`, `network`, `studio`), `position`, `value` |
+| `aliases` | Other titles of series and movies, and other names of people: `entity_id`, `position`, `lang`, `title` |
+| `entity_values` | Ordered lists: `entity_id`, `kind` (`country`, `genre`, `network`, `studio` for production companies of series and movies), `position`, `value` |
 | `entity_tags` | `entity_id` (series, episode or movie), `position`, `tag`, `source` (null: added by a contributor), `ai_generated` (1 or 0); indexed by `tag` |
 | `sources` | The sources data may come from: `id`, `name`, `license`, `url`, `attribution` |
 | `entity_sources` | Each entry's records in sources: `entity_id`, `source` (`wikidata`, `wikipedia:en`), `source_id` (item or article title), `retrieved` |
@@ -49,7 +51,7 @@ Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. I
 | `ordering_texts` | `series_id`, `ordering`, `field` (`name`, `description`), `lang`, `value` |
 | `seasons` | `series_id`, `ordering`, `number` |
 | `season_texts` | `series_id`, `ordering`, `number`, `field` (`name`, `overview`), `lang`, `value` |
-| `episode_numbers` | `series_id`, `ordering`, `season`, `number`, `episode_id` |
+| `episode_numbers` | `series_id`, `ordering`, `season`, `number`, `episode_id`, `type` (aired ordering only: `series_premiere`, `season_premiere`, `mid_season_finale`, `season_finale`, `series_finale`; worked out from where the episode falls and its air date, `EpisodeTypes.kt`. A running series' latest season has no finale until the series ends.) |
 | `special_placements` | `series_id`, `ordering`, `episode_id`, `airs_before_season`, `airs_before_episode`, `airs_after_season` |
 | `search` | FTS5 over titles, aliases and people's names in every language: `entity_id`, `lang`, `text`. Accents are ignored. |
 

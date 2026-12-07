@@ -127,7 +127,7 @@ class Importer(
 
         val episodeIds = wikidata.query("SELECT ?item WHERE { ?item wdt:P179 wd:$item; wdt:P31/wdt:P279* wd:Q1983062 }")
         val episodes = wikidata.entities(episodeIds)
-        prefetchReferences(listOf(e) + episodes.values, listOf("P136", "P449", "P495", "P364", "P161", "P57", "P58", "P170", "P86", "P162", "P4908"))
+        prefetchReferences(listOf(e) + episodes.values, listOf("P136", "P449", "P272", "P495", "P364", "P161", "P57", "P58", "P170", "P86", "P162", "P4908"))
         prefetchSummaries(listOf(e) + episodes.values)
 
         val language = originalLanguage(e) ?: return note("$item ($name): no original language on Wikidata, skipped")
@@ -187,6 +187,9 @@ class Importer(
             lastAired = lastAired?.takeIf { firstAired == null || it >= firstAired },
             countries = countries(e).also { if (it.isNotEmpty()) p.wd("countries") },
             networks = e.items("P449").mapNotNull { wikidata.entity(it)?.label() }.distinct().also { if (it.isNotEmpty()) p.wd("networks") },
+            studios = e.items("P272").mapNotNull { wikidata.entity(it)?.label() }.distinct().also { if (it.isNotEmpty()) p.wd("studios") },
+            homepage = homepage(e, p),
+            trailers = trailers(e, p),
             genres = genres(e, item).also { if (it.isNotEmpty()) p.wd("genres") },
             tags = genreTags(e),
             runtimeMinutes = runtime(e)?.also { p.wd("runtime_minutes") },
@@ -212,7 +215,7 @@ class Importer(
         val p = Recorder(today).also { it.record(WIKIDATA, item) }
         val name = e.label() ?: item
         println("Movie $item, $name")
-        prefetchReferences(listOf(e), listOf("P136", "P272", "P495", "P364", "P161", "P57", "P58", "P86", "P162"))
+        prefetchReferences(listOf(e), listOf("P136", "P272", "P495", "P364", "P161", "P57", "P58", "P86", "P162", "P179"))
         prefetchSummaries(listOf(e))
         val releaseCountries = e.statements("P577").mapNotNull { (it.qualifier("P291") as? WdValue.Item)?.id }
         wikidata.entities(releaseCountries)
@@ -244,6 +247,9 @@ class Importer(
             studios = e.items("P272").mapNotNull { wikidata.entity(it)?.label() }.distinct().also { if (it.isNotEmpty()) p.wd("studios") },
             genres = genres(e, item).also { if (it.isNotEmpty()) p.wd("genres") },
             tags = genreTags(e),
+            homepage = homepage(e, p),
+            trailers = trailers(e, p),
+            collection = collection(e, p),
             externalIds = externalIds(e, Kind.MOVIE, mapOf("tmdb" to "P4947", "imdb" to "P345"), p),
             credits = credits(e, p, cast = true, guests = false, "P57" to Role.DIRECTOR, "P58" to Role.WRITER, "P86" to Role.COMPOSER, "P162" to Role.PRODUCER),
         ).let { it.copy(sources = p.records, provenance = p.provenance) }
@@ -265,6 +271,7 @@ class Importer(
         wikidata.entities(entities.values.flatMap { it.items("P19") })
         prefetchSummaries(entities.values, listOf("en").filter { it in editions })
         val skipped = mutableSetOf<String>()
+        val genders = mapOf("Q6581072" to Gender.FEMALE, "Q1052281" to Gender.FEMALE, "Q6581097" to Gender.MALE, "Q2449503" to Gender.MALE, "Q48270" to Gender.NON_BINARY)
         items.forEach { item ->
             val id = peopleByItem.getValue(item)
             val e = entities[item] ?: return@forEach note("person $item: not found on Wikidata").also { if (id !in existing.people) skipped += id }
@@ -273,6 +280,13 @@ class Importer(
             val names = labels(e).ifEmpty { e.labels["mul"]?.let { mapOf("en" to it) }.orEmpty() }
             names.keys.forEach { p.wd("name.$it") }
             if (names.isEmpty()) return@forEach note("person $item: no name on Wikidata").also { if (id !in existing.people) skipped += id }
+            // Other names: Wikidata's aliases in the languages we import, and birth names.
+            val otherNames = (LABEL_LANGUAGES.flatMap { (code, tag) -> e.aliases[code].orEmpty().take(5).map { OtherName(tag, it.trim()) } } +
+                e.values("P1477").filterIsInstance<WdValue.Text>().mapNotNull { t -> tag(t.language)?.let { lang -> plainText(t.text)?.let { OtherName(lang, it) } } })
+                // Each spelling once (the same name is often an alias in many languages), and none that's already a name.
+                .filter { it.name.isNotEmpty() && it.name !in names.values }.distinctBy { it.name }.take(10)
+                .also { if (it.isNotEmpty()) p.wd("other_names") }
+            val gender = e.items("P21").firstNotNullOfOrNull { genders[it] }?.also { p.wd("gender") }
             val birth = e.times("P569").firstNotNullOfOrNull { it.partial() }?.also { p.wd("birth_date") }
             val death = e.times("P570").firstNotNullOfOrNull { it.partial() }?.also { p.wd("death_date") }
             // Biographies only in English, to keep the number of requests down; other languages can follow.
@@ -280,6 +294,8 @@ class Importer(
             val fresh = Person(
                 id = id,
                 name = names,
+                otherNames = otherNames,
+                gender = gender,
                 birthDate = birth,
                 deathDate = death?.takeIf { birth == null || it >= birth },
                 birthPlace = e.items("P19").firstNotNullOfOrNull { wikidata.entity(it)?.label() }?.also { p.wd("birth_place") },
@@ -589,6 +605,35 @@ class Importer(
         if (language !in titles) return null
         titles.keys.forEach { p.wd("$field.$it") }
         return titles
+    }
+
+    /** The official website, the English one first where there are several. */
+    private fun homepage(e: WdEntity, p: Recorder): String? =
+        e.statements("P856").sortedBy { st -> if ((st.qualifier("P407") as? WdValue.Item)?.id == "Q1860") 0 else 1 }
+            .mapNotNull { (it.value as? WdValue.Str)?.value?.trim() }
+            .firstOrNull { it.length <= MAX_URL && HOMEPAGE.matches(it) && unsafeText(it, linksAllowed = true) == null }
+            ?.also { p.wd("homepage") }
+
+    /** YouTube videos Wikidata marks as trailers (P3831 "object has role" = trailer), never other videos, which can be the whole film. */
+    private fun trailers(e: WdEntity, p: Recorder): List<Trailer> =
+        e.statements("P1651").filter { (it.qualifier("P3831") as? WdValue.Item)?.id == "Q622550" }
+            .mapNotNull { (it.value as? WdValue.Str)?.value?.trim() }.filter { YOUTUBE_ID.matches(it) }.distinct().take(5)
+            .map { Trailer(VideoSite.YOUTUBE, it) }.also { if (it.isNotEmpty()) p.wd("trailers") }
+
+    /** Film series named so far, by Wikidata item: those in data/, and those this run named, so every movie of one names it the same. */
+    private val collectionNames = existing.movies.values.mapNotNull { m -> m.collection?.let { c -> c.externalIds["wikidata"]?.let { it to c } } }.toMap().toMutableMap()
+
+    /** The film series the movie is part of (P179), with its TMDB collection id (P11805) for media servers' box sets. */
+    private fun collection(e: WdEntity, p: Recorder): MovieCollection? {
+        val item = e.items("P179").firstOrNull() ?: return null
+        val c = collectionNames[item] ?: run {
+            val entity = wikidata.entity(item) ?: return null
+            val name = labels(entity).ifEmpty { return null }
+            val tmdb = entity.strings("P11805").firstOrNull { Regex("^[1-9][0-9]*$").matches(it) }
+            MovieCollection(name, buildMap { put(WIKIDATA, item); tmdb?.let { put("tmdb", it) } }).also { collectionNames[item] = it }
+        }
+        p.wd("collection")
+        return c
     }
 
     private fun aliases(e: WdEntity, titles: Map<String, String>): List<Alias> =

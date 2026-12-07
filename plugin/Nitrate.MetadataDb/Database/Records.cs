@@ -99,7 +99,10 @@ public sealed record SeriesRecord(
     IReadOnlyList<string> Countries,
     IReadOnlyDictionary<string, string> ContentRatings,
     IReadOnlyList<CreditRecord> Credits,
-    IReadOnlyList<TagRecord> Tags)
+    IReadOnlyList<TagRecord> Tags,
+    IReadOnlyList<string>? Studios = null,
+    string? Homepage = null,
+    IReadOnlyList<string>? Trailers = null)
     : Entry(Id, Texts, ExternalIds);
 
 /// <summary>A movie.</summary>
@@ -116,8 +119,14 @@ public sealed record MovieRecord(
     IReadOnlyDictionary<string, string> ContentRatings,
     IReadOnlyList<ReleaseRecord> Releases,
     IReadOnlyList<CreditRecord> Credits,
-    IReadOnlyList<TagRecord> Tags)
+    IReadOnlyList<TagRecord> Tags,
+    string? Homepage = null,
+    IReadOnlyList<string>? Trailers = null,
+    CollectionRecord? Collection = null)
     : Entry(Id, Texts, ExternalIds);
+
+/// <summary>The film series a movie belongs to: its names, Wikidata item and TMDB collection id.</summary>
+public sealed record CollectionRecord(string Id, Localized Name, string? Tmdb);
 
 /// <summary>A release of a movie.</summary>
 public sealed record ReleaseRecord(string Country, string Date, string Type);
