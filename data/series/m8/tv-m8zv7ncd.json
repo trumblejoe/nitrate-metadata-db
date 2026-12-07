@@ -72,7 +72,7 @@
     "ar": "أنا ويزل هو مسلسل تم إنتاجه في الولايات المتحدة. بدأ عرضه في سنة 1997 على كرتون نتورك. بلغ عدد مواسم المسلسل 5 مواسم، كما بلغ عدد حلقاته 79 حلقة، وتبلغ مدة الحلقة الواحدة 7 دقيقة. تم بث المسلسل لأول مرة بتاريخ 15 يوليو 1997 (1997-07-15) بينما تم بث آخر حلقة منه بتاريخ 16 سبتمبر 1999 .",
     "da": "Jeg Er Væsel (på engelsk: I Am Weasel) er en amerikansk animeret tv-serie produceret af Cartoon Network Studios i co-produktion med Hanna-Barbera, skabt af David Feiss og sendt på Cartoon Network. Dens grundlæggende forudsætning er en noget snoet tage på de klassiske børnerim \" Pop Goes the Weasel\", i virkeligheden, seriens kendingsmelodi, komponeret af Bill Fulton, og sunget af April March, er baseret på den velkendte musicalversion af rimmet.",
     "en": "I Am Weasel is an American animated sitcom created by David Feiss for Cartoon Network. It is the fourth of the network's Cartoon Cartoons and the final to be produced solely by Hanna-Barbera. The series centers on I.M. Weasel (voiced by Michael Dorn), a smart, noble and successful weasel, I.R. Baboon (voiced by Charlie Adler), an idiotic and arrogant baboon who is envious of Weasel and acts as both his rival and friend, and the mischievous, flamboyant Red Guy (also voiced by Adler), who returns from Cow and Chicken to antagonize the duo.",
-    "es": "I Am Weasel (conocida en Hispanoamérica como Soy la Comadreja y en España como Soy Comadreja) es una serie de televisión estadounidense de dibujos animados, creada por David Feiss y producida por Hanna-Barbera para Cartoon Network. Sus episodios, con estilo de comedia absurda, se centran en las hazañas de I.M. Weasel (Michael Dorn), una comadreja inteligente y exitosa que recorre el mundo ejerciendo distintas profesiones, seguida siempre por su rival I.R. Baboon (Charlie Adler), un babuino envidioso e iletrado que interfiere en los viajes de Weasel para robarle el protagonismo. Adler también le da voz al Tipo Rojo o «Red Guy», quien interviene como figura antagónica en varios episodios.",
+    "es": "I Am Weasel –conocida como Soy la Comadreja en Hispanoamérica y Soy Comadreja en España– es una serie de televisión estadounidense de dibujos animados, creada por David Feiss y producida por Hanna-Barbera para Cartoon Network. Sus episodios, con estilo de comedia absurda, se centran en las hazañas de I.M. Weasel (Michael Dorn), una comadreja inteligente y exitosa que recorre el mundo ejerciendo distintas profesiones, seguida siempre por su rival I.R. Baboon (Charlie Adler), un babuino envidioso e iletrado que interfiere en los viajes de Weasel para robarle el protagonismo. Adler también le da voz al Tipo Rojo o «Red Guy», quien interviene como figura antagónica en varios episodios.",
     "fi": "I Am Weasel (Olen Näätä) on David Feissin luoma yhdysvaltalainen animaatiosarja, joka oli viimeinen Hanna-Barberan tuottama sarja. Alun perin sarja oli osa Cow & Chicken -sarjaa, jossa sitä esitettiin ohjelman lopuksi noin 6–7 minuutin ajan. Vuonna 1999 sarja sai kokonaan oman ohjelman, joka kesti 9 jakson verran, jossa jokaisessa oli kolme erillistä 6 minuutin kestoista tarinaa.",
     "fr": "Monsieur Belette (I Am Weasel) est une série d'animation américaine en 79 épisodes de 7 minutes créée par David Feiss, produite par Hanna-Barbera Productions et diffusée entre le 15 juillet 1997 et le 16 septembre 1999 sur Cartoon Network.",
     "he": "אנוכי הסמור (באנגלית: I Am Weasel) היא סדרת טלוויזיה קומית אמריקאית בהנפשה קלאסית. הסדרה נוצרה על ידי דייוויד פיס והופקה על ידי חברת האנה-ברברה באולפני ההנפשה של קרטון נטוורק. לסדרה הופקו 79 פרקים שהתפרסו על 5 עונות.",
@@ -89,6 +89,7 @@
     "uk": "Я Візл (англ. «I am Weasel») — дитячий мультсеріал від творців мультсеріалу «Му та Ципа» про ще більш незвичайну пару — Візла (ласки) і Бабуна (мавпи). Прем'єра мультсеріалу відбулося 16 вересня 1997 року на американському каналі Cartoon Network. Загальне число сезонів — 5, загальна кількість серій — 79.",
     "zh": "《黃鼠狼威索》（英語：I Am Weasel）是一部美國動畫，原創者為大衛·費斯，在Cartoon Network播映。從1997年到2000年，黃鼠狼威索脫離了《雞與牛》，成為一部獨立的動畫，而《雞與牛》中的其他角色也時常出現在這部動畫中。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1997-07-22",
   "last_aired": "2000-03-02",
@@ -97,6 +98,9 @@
   ],
   "networks": [
     "Cartoon Network"
+  ],
+  "studios": [
+    "Hanna-Barbera"
   ],
   "genres": [
     "children",
@@ -3963,6 +3967,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -4030,6 +4037,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

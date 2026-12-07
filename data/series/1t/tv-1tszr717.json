@@ -79,6 +79,7 @@
     "uk": "«VeggieTales» — серія дитячих анімаційних мультфільмів, в яких антропоморфні овочі розповідають захоплюючі історії, засновані на християнстві. Епізоди часто розповідають Біблійні історії, і включають гумористичні посилання на поп-культуру. Мультсеріал розроблений «Big Idea Entertainment» і належить «DreamWorks Animation» через свою дочірню компанію, «Classic Media».",
     "vi": "Chuyện Rau Quả (tiếng Anh: VeggieTales) là loạt phim hoạt hình dành cho trẻ em được tạo bởi Big Idea Productions có các loại rau hình người trong các câu chuyện truyền tải các chủ đề đạo đức dựa trên Kitô giáo. Loạt phim hoạt cũng được Hãng phim Phương Nam mua bản quyền và thuyết minh tiếng Việt phát hành tháng 12 năm 2011."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1993-12-21",
   "last_aired": "2015-03-03",
@@ -88,10 +89,14 @@
   "networks": [
     "NBC"
   ],
+  "studios": [
+    "Big Idea Entertainment"
+  ],
   "genres": [
     "children",
     "comedy"
   ],
+  "homepage": "http://www.veggietales.com/",
   "external_ids": {
     "imdb": "tt0865856",
     "tmdb": "5024",
@@ -229,6 +234,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -296,6 +304,9 @@
       "source": "wikipedia:vi"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -371,6 +382,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

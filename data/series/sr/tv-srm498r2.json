@@ -86,6 +86,7 @@
     "uk": "«Звабливі та вільні» (англ. Cougar Town) — американський комедійний телесеріал виробництва телеканалу ABC. Перша серія вийшла 23 вересня 2009 року. Другий сезон почав транслюватись телеканалом ABC 22 вересня 2010, а закінчив — 25 травня 2011 року. 10 травня 2014 року канал продовжив серіал на шостий, фінальний сезон. 31 березня 2015 року було показано останній епізод серіалу. Пілотна серія вийшла в ефір після «Сучасної сім'ї» та в наш час[коли?] транслюється по середах о 21:30. 8 жовтня 2009 року канал ABC дав офіційне підтвердження продовження зйомок серіалу. Прем'єра другого сезону відбулася у вересні 2010 року.",
     "zh": "《熟女鎮》（英語：Cougar Town）是從2009年開始在美國ABC播出的喜劇電視劇。主演是在《六人行》中出演莫妮卡的柯特妮·考克斯。2010年9月開始，播出第二季。2012年2月14日開始，播出第三季。在播出3季後，遭到ABC取消，第4季起轉由TBS首播。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2009-09-23",
   "last_aired": "2015-03-31",
@@ -96,10 +97,16 @@
     "American Broadcasting Company",
     "TBS"
   ],
+  "studios": [
+    "Doozer",
+    "Coquette Productions",
+    "ABC Signature"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://www.tbs.com/shows/cougar-town/",
   "external_ids": {
     "imdb": "tt1441109",
     "tmdb": "18202",
@@ -6801,6 +6808,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -6879,6 +6889,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -6946,6 +6959,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
