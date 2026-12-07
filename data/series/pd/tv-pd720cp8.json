@@ -77,6 +77,7 @@
     "vi": "Star và cuộc chiến với các thế lực yêu quái (tựa gốc: Star vs. the Forces of Evil) là một sê-ri phim hoạt hình khoa học viễn tưởng được sản xuất bởi Disney. Tập đầu tiên được phát sóng như một thử nghiệm vào ngày 18 tháng 1 năm 2015 và chính thức phát sóng vào ngày 30 tháng 3 năm 2015 trên kênh Disney XD, ngày 18 tháng 1 năm 2015 trên kênh Disney Channel, ngày 8 tháng 11 năm 2015 trên kênh Disney Channel (Châu Á). Chương trình được tạo bởi Daron Nefcy, người đã từng làm việc trong Wander Over Yonder.",
     "zh": "《公主闖天關》（英語：Star vs. the Forces of Evil）是迪士尼電視動畫製作的美國動畫電視喜劇。該系列第一集於2015年1月18日在迪士尼頻道首映，並於2015年3月30日在迪士尼XD正式首映。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2015-01-18",
   "last_aired": "2019-05-19",
@@ -87,6 +88,10 @@
     "Disney XD",
     "Disney Channel"
   ],
+  "studios": [
+    "Disney Television Animation",
+    "Disney XD"
+  ],
   "genres": [
     "fantasy",
     "adventure",
@@ -95,6 +100,7 @@
     "children"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://disneyxd.disney.com/star-vs-the-forces-of-evil",
   "external_ids": {
     "imdb": "tt2758770",
     "tmdb": "61923",
@@ -323,6 +329,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -410,6 +419,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -489,6 +501,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

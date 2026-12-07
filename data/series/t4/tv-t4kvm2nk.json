@@ -328,6 +328,7 @@
     "uk": "Черепашки-ніндзя (англ. Teenage Mutant Ninja Turtles) — американський мультсеріал телеканалу Nickelodeon. Вперше вийшов в ефір 29 вересня 2012 року в США. Через високий рейтинг перших двох серій (3.9 мільйона переглядів) 2 жовтня 2012 року Nickelodeon замовив другий сезон із 26 серій. Премʼєра в Україні відбулася 24 серпня 2013, де вперше було показано перші 16 серій на каналі QTV. З 21 вересня на QTV почали показувати останні серії першого сезону (17-26 серії). Закінчення показу першого сезону в Україні було 5-6 жовтня, проте в США кінець першого сезону був ще 8 серпня. В кінці листопада 2014 року почався показ другого сезону, який також вміщує в себе 26 серій. Показували мультсеріал до початку вересня 2017, після чого телеканал перестав існувати. (Показано 3 сезони)",
     "zh": "《忍者神龟》（英語：Teenage Mutant Ninja Turtles）是一部2012年出品的美国的动画系列，由幻影工作室和尼克罗迪恩动画工作室创作，此片是继1987年《忍者神龟》和2003年《忍者神龟》电视动画系列后，又一部全新制作并采用3D渲染技术出品的电视动画连续剧，于2012年9月29日在尼克国际儿童频道首播。2014年6月14日起每周六晚間17:30 YOYO TV全台首播。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2012-09-28",
   "last_aired": "2017-11-12",
@@ -338,6 +339,9 @@
     "Nickelodeon",
     "Nicktoons"
   ],
+  "studios": [
+    "Mirage Studios"
+  ],
   "genres": [
     "children",
     "action",
@@ -347,6 +351,7 @@
     "comedy"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://www.ninjaturtles.com",
   "external_ids": {
     "imdb": "tt1877889",
     "tmdb": "51817",
@@ -8401,12 +8406,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-304j7fxw",
+      "title": {
+        "en": "Half-Shell Heroes: Blast to the Past"
+      },
+      "overview": {
+        "en": "The turtles are trying to catch Bebop, Rocksteady and Tiger Claw, but during the process they end up in prehistoric times!"
+      },
+      "aired": "2015-11-22",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Teenage Mutant Ninja Turtles (2012 TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-304j7fxw"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -8556,7 +8599,13 @@
             "ep-qwanarqj"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-304j7fxw": {
+          "airs_before_season": 4,
+          "airs_before_episode": 5
+        }
+      }
     }
   },
   "sources": [
@@ -8588,6 +8637,11 @@
     {
       "source": "wikipedia:el",
       "id": "Χελωνονιντζάκια (τηλεοπτική σειρά, 2012)",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Teenage Mutant Ninja Turtles (2012 TV series) episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -8717,6 +8771,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -8724,7 +8781,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -8807,6 +8864,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -8880,6 +8940,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

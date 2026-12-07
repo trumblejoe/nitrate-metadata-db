@@ -25,6 +25,21 @@
     "tr": "Pete Goldfinger",
     "vi": "Pete Goldfinger"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Peter Goldfinger"
+    },
+    {
+      "lang": "en",
+      "name": "Peter B. Goldfinger"
+    },
+    {
+      "lang": "ko",
+      "name": "피터 b. 골드핑거"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm1539257",
     "tmdb": "965416",
@@ -45,6 +60,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -114,6 +132,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

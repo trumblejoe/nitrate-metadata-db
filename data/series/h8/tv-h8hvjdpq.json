@@ -128,6 +128,7 @@
     "uk": "Табір О.С.А. (англ. A.N.T. Farm) — американський ситком, який транслювався на Disney Channel з 6 травня 2011 року по 21 березня 2014 року.",
     "zh": "《天才學園》（英語：A.N.T. Farm）是由迪士尼頻道於2011年5月6日特別預告並於該年6月17日開始定時播出的電視影集。台灣先在2012年3月16日開始以週五首映館的形式首播，每週五21:00播三集，總共播出十五集。另外於2012年4月22日開始每週日凌晨播一集並於當天22:00重播。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2011-05-06",
   "last_aired": "2014-03-21",
@@ -137,6 +138,10 @@
   "networks": [
     "Disney Channel"
   ],
+  "studios": [
+    "It's a Laugh Productions",
+    "ABC Signature"
+  ],
   "genres": [
     "comedy",
     "action",
@@ -144,6 +149,7 @@
     "music"
   ],
   "runtime_minutes": 23,
+  "homepage": "http://disneychannel.disney.com/ant-farm",
   "external_ids": {
     "imdb": "tt1772752",
     "tmdb": "34573",
@@ -4322,6 +4328,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -4406,6 +4415,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -4473,6 +4485,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

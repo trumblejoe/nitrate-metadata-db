@@ -15,6 +15,21 @@
     "sv": "Chuck Menville",
     "tr": "Chuck Menville"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Chuck David Menville"
+    },
+    {
+      "lang": "de",
+      "name": "Charles Menville"
+    },
+    {
+      "lang": "tr",
+      "name": "Charles David Menville"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1940-04-17",
   "death_date": "1992-06-15",
   "birth_place": "Baton Rouge",
@@ -60,6 +75,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -97,6 +115,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
