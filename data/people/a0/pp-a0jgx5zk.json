@@ -7,6 +7,13 @@
     "fr": "Cecilia Gentili",
     "it": "Cecilia Gentili"
   },
+  "other_names": [
+    {
+      "lang": "fr",
+      "name": "Cécilia Gentili"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1972-01-31",
   "death_date": "2024-02-06",
   "birth_place": "Gálvez",
@@ -48,6 +55,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -61,6 +71,9 @@
       "source": "wikidata"
     },
     "name.it": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

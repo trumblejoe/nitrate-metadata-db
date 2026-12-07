@@ -16,6 +16,17 @@
     "tr": "Jon Manchip White",
     "vi": "Jon Manchip White"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John Manchip White"
+    },
+    {
+      "lang": "en",
+      "name": "J. E. Manchip White"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1924-06-23",
   "death_date": "2013-07-31",
   "birth_place": "Cardiff",
@@ -61,6 +72,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -101,6 +115,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

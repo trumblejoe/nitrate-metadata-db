@@ -67,6 +67,7 @@
     "uk": "Падіння (англ. The Fall) — британсько-ірландський кримінальний телесеріал Аллана К'юбітта, спродюсований Artists Studio. Прем'єрний показ відбувся 13 травня 2013 року на телеканалах RTÉ One та BBC Two в Ірландії та Британії. Головні ролі виконали Джилліан Андерсон і Джеймі Дорнан.",
     "zh": "《堕落》（英語：The Fall）是一部北爱尔兰犯罪电视剧，讲述了警司斯特拉·吉布森（吉蓮·安德森饰）追捕杀害职业女性的连环杀人凶手保罗·斯佩克特（傑米·道南饰）的故事。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2013-05-13",
   "last_aired": "2016-10-28",
@@ -78,10 +79,14 @@
     "RTÉ One",
     "BBC Two"
   ],
+  "studios": [
+    "BBC Two"
+  ],
   "genres": [
     "drama"
   ],
   "runtime_minutes": 59,
+  "homepage": "https://www.bbc.co.uk/programmes/p00wrk40",
   "external_ids": {
     "imdb": "tt2294189",
     "tmdb": "49010",
@@ -818,6 +823,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -902,6 +910,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -978,6 +989,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

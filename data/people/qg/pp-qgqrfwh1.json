@@ -17,6 +17,13 @@
     "ru": "Дорин Монтгомери",
     "sv": "Doreen Montgomery"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Doreen Catherine Mary Montgomery"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1913-04-12",
   "death_date": "1992-02-24",
   "birth_place": "Glasgow",
@@ -62,6 +69,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -105,6 +115,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

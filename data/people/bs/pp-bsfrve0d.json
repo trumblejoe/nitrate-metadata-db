@@ -13,6 +13,17 @@
     "sv": "Patrick Ball",
     "uk": "Патрік Болл"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Patrick Marron Ball"
+    },
+    {
+      "lang": "uk",
+      "name": "Патрік Маррон Болл"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1989-11-10",
   "birth_place": "Summerfield",
   "biography": {
@@ -54,6 +65,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -85,6 +99,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

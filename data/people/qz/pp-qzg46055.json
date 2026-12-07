@@ -12,6 +12,25 @@
     "zh-Hans": "印度·摩尔",
     "zh-Hant": "印度·摩爾"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "茵蒂娅·摩尔"
+    },
+    {
+      "lang": "zh",
+      "name": "印蒂亞·摩爾"
+    },
+    {
+      "lang": "zh",
+      "name": "英迪亞·摩爾"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "茵蒂婭·摩爾"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1995-01-17",
   "birth_place": "The Bronx",
   "biography": {
@@ -53,6 +72,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -81,6 +103,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

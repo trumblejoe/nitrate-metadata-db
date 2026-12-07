@@ -57,6 +57,7 @@
     "uk": "«Поза» (англ. Pose, стилізовано як POSE) — американський драматичний музичний телесеріал, створений Раяном Мерфі, Бредом Фелчаком і Стівеном Кенелсом. Прем'єра телешоу відбулася 3 червня 2018 року на каналі FX. У головних ролях — ЕмДжей Родрігес, Домінік Джексон, Індія Мур, Енджел Бісмарк Куріел, Біллі Портер та інші актори.",
     "zh": "《豔放80》（英語：Pose）是一部由萊恩·墨菲，布萊德·佛查克和史蒂芬·卡纳尔開創，於2018年6月3日在FX開播的美国电视剧。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2018-06-03",
   "last_aired": "2021-06-06",
@@ -66,9 +67,14 @@
   "networks": [
     "FX"
   ],
+  "studios": [
+    "Color Force",
+    "Touchstone Television"
+  ],
   "genres": [
     "drama"
   ],
+  "homepage": "https://www.fxnetworks.com/shows/pose",
   "external_ids": {
     "imdb": "tt7562112",
     "tmdb": "79084",
@@ -1170,6 +1176,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1242,6 +1251,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1309,6 +1321,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
