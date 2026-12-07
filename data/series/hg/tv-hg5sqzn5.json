@@ -174,6 +174,7 @@
     "uk": "«Вілл і Грейс» (англ. Will & Grace) — американський комедійний телесеріал-ситком, сюжет якого заснований на стосунках та подіях у житті чотирьох друзів із Нью-Йорка. Прем'єра серіалу відбулася 21 вересня 1998 року на телеканалі NBC. Більшість епізодів і сцен серіалу знімали в павільйоні CBS Studio Center перед глядачами.",
     "zh": "《威尔与格蕾丝》（英語：Will & Grace）是一部美国情景喜剧，根据《威廉·杜鲁门与格蕾丝·阿德勒之间的关系》改编，故事被设定发生在纽约市。该剧自1998年9月21日起在美国全国广播公司播出，于2006年5月18日全剧终，合计播出八季。该剧是同性恋题材中较为知名的电视剧。2017年9月28日，本劇全新第9季正式首播。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1998-09-21",
   "last_aired": "2020-04-23",
@@ -183,10 +184,15 @@
   "networks": [
     "NBC"
   ],
+  "studios": [
+    "Universal Television",
+    "NBC Studios"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 23,
+  "homepage": "https://www.nbc.com/will-and-grace",
   "external_ids": {
     "imdb": "tt0157246",
     "tmdb": "4454",
@@ -13862,6 +13868,7 @@
       "title": {
         "en": "Filthy Phil"
       },
+      "aired": "2020-02-27",
       "sources": [
         {
           "source": "wikipedia:en",
@@ -13870,6 +13877,9 @@
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "title.en": {
           "source": "wikipedia:en"
         }
@@ -13880,6 +13890,7 @@
       "title": {
         "en": "Filthy Phil"
       },
+      "aired": "2020-03-05",
       "sources": [
         {
           "source": "wikipedia:en",
@@ -13888,6 +13899,9 @@
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "title.en": {
           "source": "wikipedia:en"
         }
@@ -14033,12 +14047,110 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-qrnwsah9",
+      "title": {
+        "en": "Say Goodnight, Gracie"
+      },
+      "overview": {
+        "en": "An hour-long series retrospective that preceded the series finale, featuring interviews with the cast, crew, and guest stars."
+      },
+      "aired": "2006-05-18",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Will & Grace episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-jdy1xtwn",
+      "title": {
+        "en": "#VoteHoney"
+      },
+      "overview": {
+        "en": "Will and Grace discuss how upset they are about Donald Trump being a candidate for President of the United States. Karen walks in, voicing her support for Trump, followed by Jack, who does not think he is going to vote because he is undecided. Grace tries to convince him to vote for Hillary Clinton, while Karen tries to convince him to vote for Trump. Shelley Morrison makes a cameo as Rosario. ---- The cast reunited to film a 10-minute scene related to the 2016 United States presidential election where the characters talk about the importance of voting and who they think should win the election. It was released on September 26, 2016. After the release of the webisode, it was rumored the show would get a revival, which was later confirmed by NBC in January 2017."
+      },
+      "aired": "2016-09-26",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Will & Grace episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-903gnw3x",
+      "title": {
+        "en": "A Will & Grace-ful Goodbye"
+      },
+      "aired": "2020-04-23",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Will & Grace episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-qrnwsah9",
+            "ep-jdy1xtwn",
+            "ep-903gnw3x"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -14340,7 +14452,18 @@
             "ep-thvv8mzj"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-903gnw3x": {
+          "airs_after_season": 11
+        },
+        "ep-jdy1xtwn": {
+          "airs_after_season": 8
+        },
+        "ep-qrnwsah9": {
+          "airs_after_season": 8
+        }
+      }
     }
   },
   "sources": [
@@ -14506,6 +14629,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -14596,6 +14722,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -14675,6 +14804,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -90,6 +90,7 @@
     "uk": "«Рубі» (ісп. Rubí) — мексиканська теленовела виробництва телекомпанії Televisa‎. У головних ролях Барбара Морі і Едуардо Сантамарина. Прем'єрний показ відбувся на каналі Las Estrellas 17 травня — 22 жовтня 2004 року.",
     "zh": "《魯比》（西班牙語：Rubí）是何塞·阿爾貝托·卡斯特羅為特莱维萨製作的 2004 年墨西哥電視連續劇。 由芭芭拉·莫里、愛德華多·桑塔馬裡納、傑奎琳·布拉卡蒙特斯、塞巴斯蒂安·魯利、安娜·馬丁主演。"
   },
+  "type": "scripted",
   "first_aired": "2004-05-17",
   "countries": [
     "MX"
@@ -97,7 +98,11 @@
   "networks": [
     "Las Estrellas"
   ],
+  "studios": [
+    "Grupo Televisa"
+  ],
   "runtime_minutes": 60,
+  "homepage": "http://www.esmas.com/rubi/",
   "external_ids": {
     "imdb": "tt0391683",
     "tmdb": "12961",
@@ -287,6 +292,9 @@
     "first_aired": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -371,6 +379,9 @@
     "runtime_minutes": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -447,6 +458,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

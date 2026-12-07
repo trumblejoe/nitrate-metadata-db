@@ -16,6 +16,17 @@
     "zh": "奥特马·古特曼",
     "zh-Hant": "歐特馬・顧特曼"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Гатмен, Отмар"
+    },
+    {
+      "lang": "zh",
+      "name": "歐特馬·顧特曼"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1937-04-24",
   "death_date": "1993-10-13",
   "birth_place": "Münstertal/Schwarzwald",
@@ -61,6 +72,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -101,6 +115,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

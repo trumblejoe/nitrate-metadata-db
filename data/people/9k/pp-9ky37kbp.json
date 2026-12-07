@@ -11,6 +11,17 @@
     "ru": "Кэти Гарретсон",
     "zh": "凱蒂·蓋瑞森"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Kathleen Garretson"
+    },
+    {
+      "lang": "zh",
+      "name": "滑翔降落"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1963-05-15",
   "birth_place": "Nuremberg",
   "biography": {
@@ -52,6 +63,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -77,6 +91,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

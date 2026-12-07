@@ -91,6 +91,7 @@
     "uk": "Pingu — дитячий пластиліновий анімаційний телесеріал, створений Отмаром Гутманном і Ерікою Брюггеманн. Спочатку його виробляли з 1990 по 2000 роки швейцарські компанії The Pygos Group (спочатку Editoy AG, потім Pingu BV) і Pingu Filmstudio (спочатку Trickfilmstudio) у Швейцарії. Пізніше його відродили і демонстрували з 2003 по 2006 рік британські компанії HIT Entertainment і HOT Animation.",
     "zh": "《企鵝家族》（英語：Pingu）是一部由歐特馬·顧特曼創作的瑞士兒童黏土動畫，風格為歐式動畫及3D動畫，第一至四季於1990年開始製作，一開始在瑞士的電視臺播放，後來擴展至各國。而後轉於英國重啟該劇，於2003年起製作第五至六季，該劇於2006年正式完結。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1990-03-07",
   "last_aired": "2006-03-03",
@@ -113,6 +114,7 @@
     "comedy",
     "children"
   ],
+  "homepage": "https://pingu.jp",
   "external_ids": {
     "imdb": "tt0100366",
     "tmdb": "9262",
@@ -4354,12 +4356,133 @@
           "source": "wikipedia:en"
         }
       }
+    },
+    {
+      "id": "ep-377kagtz",
+      "title": {
+        "en": "Hugo"
+      },
+      "overview": {
+        "en": "An early, 30-second short where Pingu (named Hugo at the time) evades a polar bear."
+      },
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Pingu episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-5wwst1vp",
+      "title": {
+        "en": "Splatter Short"
+      },
+      "overview": {
+        "en": "A short only seen on Otmar Gutmann's showreel where an early version of Pingu hops on a tube, accidentally splattering a tall yellow creature."
+      },
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Pingu episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-v970a0p1",
+      "title": {
+        "en": "Pingu: A Story for Kids at School"
+      },
+      "overview": {
+        "en": "A more polished short featuring Pingu and his family from the pilot. Some of the scenes in this pilot were later reanimated for the episodes \"Hello Pingu\" and \"Pingu Looks After the Egg\"."
+      },
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Pingu episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-h49q0drz",
+      "title": {
+        "en": "Pingu at the Wedding Party"
+      },
+      "overview": {
+        "en": "Pingu and his family attend a wedding, but things go wrong with an absent groom, a new arrival, and a damaged gift."
+      },
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Pingu episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-377kagtz",
+            "ep-5wwst1vp",
+            "ep-v970a0p1",
+            "ep-h49q0drz"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -4702,6 +4825,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -4859,6 +4985,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

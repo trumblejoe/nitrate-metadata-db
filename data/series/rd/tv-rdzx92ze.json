@@ -65,6 +65,7 @@
     "vi": "Marimar là một telenovela của México do Inés Rodena tạo ra và Valentín Pimstein và Verónica Pimstein sản xuất cho Televisa. Phim được phát sóng trên Canal de las Estrellas từ ngày 31 tháng 1 đến ngày 26 tháng 8 năm 1994. Bộ phim có sự tham gia của Thalía và Eduardo Capetillo.",
     "zh": "《馬裡馬爾》（西班牙語：Marimar）是由伊內斯·羅德納創作、瓦倫丁‧皮姆斯坦和維羅妮卡·皮姆斯坦於1994年為特莱维萨製作的墨西哥電視連續劇。 由坦莉雅、愛德華多·卡佩蒂略和尚塔爾·安德雷主演。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1994-01-31",
   "last_aired": "1994-08-26",
@@ -73,6 +74,9 @@
   ],
   "networks": [
     "Las Estrellas"
+  ],
+  "studios": [
+    "Grupo Televisa"
   ],
   "external_ids": {
     "imdb": "tt0130410",
@@ -350,6 +354,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -426,6 +433,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -3,6 +3,13 @@
   "name": {
     "en": "Bryan Daly"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Brian Daly"
+    }
+  ],
+  "gender": "male",
   "birth_place": "Barnes",
   "external_ids": {
     "imdb": "nm1378720",
@@ -29,7 +36,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

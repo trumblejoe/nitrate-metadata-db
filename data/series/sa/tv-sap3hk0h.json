@@ -58,6 +58,7 @@
     "tr": "Zoboomafoo, 25 Ocak 1999 ile 21 Kasım 2001 tarihleri arasında PBS kanalında yayınlanmış bir çocuk belgesel programıdır. 2 sezonda toplam 65 bölümü vardır. Programı Chris Kratt ve Martin Kratt sunmuştur. Programda bir de Zoboomafoo (kısaca Zaboo) adında bir sifaka lemuru karakteri yer almaktadır. Lemur, Jovian tarafından canlandırılmaktadır.",
     "vi": "Zoboomafoo là một chương trình truyền hình Mỹ dành cho thiếu nhi mở đường cho những chương trình pha trộn cả giáo dục cả giải trí (edutainment)."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1999-01-25",
   "last_aired": "2001-06-07",
@@ -70,6 +71,9 @@
     "TVO Media Education Group",
     "PBS"
   ],
+  "studios": [
+    "Cookie Jar Group"
+  ],
   "genres": [
     "children",
     "action",
@@ -77,6 +81,7 @@
     "comedy"
   ],
   "runtime_minutes": 26,
+  "homepage": "http://www.pbs.org/zoboo",
   "external_ids": {
     "imdb": "tt0190211",
     "tmdb": "4217",
@@ -2403,6 +2408,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2478,6 +2486,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.da": {
       "source": "wikidata"
     },
@@ -2536,6 +2547,9 @@
       "source": "wikidata"
     },
     "title.vi": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
