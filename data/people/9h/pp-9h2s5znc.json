@@ -13,6 +13,13 @@
     "ru": "Артур Маркс",
     "tr": "Arthur Marks"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Arthur Ronald Marks"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1927-08-02",
   "death_date": "2019-11-13",
   "birth_place": "Los Angeles",
@@ -28,7 +35,7 @@
     {
       "source": "wikidata",
       "id": "Q16846079",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -56,6 +63,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -89,6 +99,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

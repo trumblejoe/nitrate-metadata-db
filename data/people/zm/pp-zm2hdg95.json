@@ -13,6 +13,25 @@
     "ru": "Ланселот Нкубе",
     "sv": "Lancelot Ncube"
   },
+  "other_names": [
+    {
+      "lang": "fr",
+      "name": "Lance Ncube"
+    },
+    {
+      "lang": "sv",
+      "name": "Lancelot Sakile Ncube"
+    },
+    {
+      "lang": "sv",
+      "name": "Lancelot Tsingkatsikou Sakile Ncube"
+    },
+    {
+      "lang": "ru",
+      "name": "Ланс Нкубе"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1996-09-25",
   "birth_place": "Zimbabwe",
   "external_ids": {
@@ -24,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q95606830",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -41,6 +60,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -74,6 +96,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

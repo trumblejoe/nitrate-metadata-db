@@ -26,6 +26,25 @@
     "zh-Hans": "凯蒂·阿赛尔顿",
     "zh-Hant": "凱蒂·阿賽爾頓"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Kathryn Aselton"
+    },
+    {
+      "lang": "ru",
+      "name": "Аселтон, Кэти"
+    },
+    {
+      "lang": "ko",
+      "name": "케이티 아셀튼"
+    },
+    {
+      "lang": "zh",
+      "name": "凱蒂·阿瑟爾頓"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1978-10-01",
   "birth_place": "Milbridge",
   "biography": {
@@ -40,7 +59,7 @@
     {
       "source": "wikidata",
       "id": "Q6377395",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -65,6 +84,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -137,6 +159,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

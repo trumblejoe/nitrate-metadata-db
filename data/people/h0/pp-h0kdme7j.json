@@ -10,6 +10,13 @@
     "pt": "James Schmerer",
     "pt-BR": "James Schmerer"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "James Allen Schmerer"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1938-06-14",
   "death_date": "2019-10-04",
   "birth_place": "Flushing",
@@ -25,7 +32,7 @@
     {
       "source": "wikidata",
       "id": "Q72850796",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -55,6 +62,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -77,6 +87,9 @@
       "source": "wikidata"
     },
     "name.pt-BR": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

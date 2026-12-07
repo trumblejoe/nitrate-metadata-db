@@ -63,6 +63,7 @@
     "uk": "Нормальні люди (англ. Normal People) — ірландський драматичний телевізійний серіал, створений Element Pictures для BBC Three та Hulu спільно з Screen Ireland. За мотивами однойменного роману Саллі Руні, серіал прослідковує стосунки між Мар'янн Шерідан (Дейзі Едгар-Джонс) та Коннеллом Уолдрон (Пол Мескаль), коли ті навігують дорослим життям під час своїх останніх днів у середній школі та студентськими роками у Триніті-коледжі. Сценарій був написали Руні та Еліс Бірч, режисери — Ленні Абрахамсон та Хетті Макдональд.",
     "zh": "《普通人》（英語：Normal People）是由 Element Pictures 联合 Screen Ireland为BBC Three和Hulu制作的爱尔兰青春校園电视迷你剧。该系列改编自萨莉·鲁尼的同名小说《正常人》。该系列主要由鲁尼和爱丽丝·伯奇（Alice Birch）撰写，由藍尼·亞伯漢森和海蒂·麦克唐纳（Hettie Macdonald）共同执导。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2020-04-26",
   "last_aired": "2020-06-02",
@@ -73,10 +74,15 @@
     "Hulu",
     "BBC Three"
   ],
+  "studios": [
+    "Element Pictures",
+    "Screen Ireland"
+  ],
   "genres": [
     "drama",
     "romance"
   ],
+  "homepage": "https://www.bbc.co.uk/programmes/p089g8rs",
   "external_ids": {
     "imdb": "tt9059760",
     "tmdb": "89905",
@@ -468,7 +474,7 @@
     {
       "source": "wikidata",
       "id": "Q81672757",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -597,6 +603,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -669,6 +678,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -730,6 +742,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

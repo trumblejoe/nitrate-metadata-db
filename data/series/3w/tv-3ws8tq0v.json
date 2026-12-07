@@ -114,6 +114,7 @@
     "tr": "Starsky ve Hutch, Paul Michael Glaser ve David Soul'un başrollerini paylaştığı 1975-1979 yılları arasında yayınlanmış kült televizyon dizisidir.",
     "uk": "Старскі та Гатч (англ. Starsky & Hutch) — американський поліційний телесеріал створений продюсером Вільямом Блінном. Транслювався на каналі «ABC» з 30 квітня 1975 до 15 травня 1979 року."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1975-04-30",
   "last_aired": "1979-05-15",
@@ -5157,12 +5158,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-t0f11q93",
+      "title": {
+        "en": "Pilot"
+      },
+      "overview": {
+        "en": "In Bay City, California, there is a shooting in which two teenage lovers are killed. District Attorney Mark Henderson (Albert Morgenstern) thinks the intended targets were Detectives David Michael \"Dave\" Starsky (Paul Michael Glaser) and Kenneth \"Hutch\" Hutchinson (David Soul), because the car the victims were shot in is identical to Starksy's red and white Ford Gran Torino. Starsky and Hutch are told by local criminal Fat Rolly (Michael Lerner) that there's a contract out on Starsky. All indications point to Frank Tallman (Gilbert Green), a local crime lord awaiting trial, where Starsky and Hutch are the main prosecution witnesses. But Tallman denies it, claiming someone is trying to frame him. With the help of their regular informant, Huggy Bear, Starsky and Hutch track down the hitmen, a pair of professionals named Zane (Richard Lynch, in his first of three appearances) and Cannell (Michael Conrad), only to learn that one of the actual victims, 19-year-old Patricia Talbot (Karen Lamm), was indeed the intended target. Starsky and Hutch begin to suspect that Zane and Cannell were hired by someone inside the police department. Note: The pilot features Richard Ward playing Captain Dobey."
+      },
+      "aired": "1975-04-30",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Starsky & Hutch episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-t0f11q93"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -5275,14 +5314,20 @@
             "ep-5jtsh57q"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-t0f11q93": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        }
+      }
     }
   },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q196226",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -5301,8 +5346,13 @@
     },
     {
       "source": "wikipedia:en",
+      "id": "List of Starsky & Hutch episodes",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
       "id": "Starsky & Hutch",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -5423,7 +5473,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -5561,6 +5611,9 @@
       "source": "wikidata"
     },
     "title.zh-Hans": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

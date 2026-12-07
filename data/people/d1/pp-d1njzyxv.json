@@ -18,6 +18,13 @@
     "ru": "Дэн Риба",
     "sv": "Dan Riba"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Daniel Esteban Riba"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1960",
   "external_ids": {
     "imdb": "nm0722713",
@@ -28,7 +35,7 @@
     {
       "source": "wikidata",
       "id": "Q534743",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -42,6 +49,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -90,6 +100,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

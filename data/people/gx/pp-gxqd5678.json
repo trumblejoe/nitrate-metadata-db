@@ -30,6 +30,25 @@
     "zh-Hans": "安迪·怀特菲尔德",
     "zh-Hant": "安迪·懷特菲爾德"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Andrew Whitfield"
+    },
+    {
+      "lang": "ru",
+      "name": "Уитфилд, Энди"
+    },
+    {
+      "lang": "ko",
+      "name": "앤디 윗필드"
+    },
+    {
+      "lang": "ko",
+      "name": "앤디 위필드"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1971-10-17",
   "death_date": "2011-09-11",
   "birth_place": "Amlwch",
@@ -45,7 +64,7 @@
     {
       "source": "wikidata",
       "id": "Q219700",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -73,6 +92,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -157,6 +179,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

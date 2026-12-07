@@ -54,12 +54,18 @@
     "vi": "Masters of the Air là một bộ phim truyền hình ngắn tập về đề tài chiến tranh của Mỹ năm 2024, được biên kịch bởi John Shiban và John Orloff, và do Apple Studios, Playtone và Amblin Television đồng sản xuất. Bộ phim được dựa theo cuốn sách Masters of the Air: America's Bomber Boys Who Fought the Air War Against Nazi Germany của nhà sử học Donald L. Miller, có nội dung xoay quanh những đóng góp của Liên đoàn Ném bom 100, một liên đoàn ném bom hạng nặng Boeing B-17 Flying Fortress của Không lực 8, Không lực Lục quân Hoa Kỳ, tại chiến trường châu Âu trong Chiến tranh Thế giới thứ hai.",
     "zh": "《空戰群英》（英語：Masters of the Air）是一部2024年美國的戰爭主題迷你網路劇集。"
   },
+  "type": "miniseries",
   "first_aired": "2024-01-26",
   "countries": [
     "US"
   ],
   "networks": [
     "Apple TV"
+  ],
+  "studios": [
+    "Playtone",
+    "Amblin Television",
+    "Apple Studios"
   ],
   "genres": [
     "drama",
@@ -602,7 +608,7 @@
     {
       "source": "wikidata",
       "id": "Q72638293",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -813,6 +819,9 @@
     "overview.zh": {
       "source": "wikipedia:zh"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -877,6 +886,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

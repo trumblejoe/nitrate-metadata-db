@@ -152,6 +152,7 @@
     "vi": "Conan – Cậu bé tương lai (Tiếng Nhật: 未来少年コナン phiên âm Hepburn: Mirai Shōnen Konan) là bộ anime chủ đề khoa học viễn tưởng được xưởng phim Nippon Animation sản xuất và đạo diễn bởi Miyazaki Hayao, công chiếu lần đầu tiên trên kênh NHK từ ngày 04 tháng 4 đến ngày 31 tháng 10 năm 1978.",
     "zh": "《未來少年柯南》（日語：未来少年コナン）是一部後末日幻想科幻題材日本動畫系列。改編自美國作家亞歷山大·凱伊1970年發表的科幻小說《恐怖海嘯》（The Incredible Tide）。於1978年4月至10月間在NHK播出，全26集。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1978-04-04",
   "last_aired": "1978-10-31",
@@ -161,6 +162,9 @@
   "networks": [
     "NHK General TV"
   ],
+  "studios": [
+    "Nippon Animation"
+  ],
   "genres": [
     "anime",
     "drama",
@@ -168,6 +172,7 @@
     "adventure"
   ],
   "runtime_minutes": 25,
+  "homepage": "http://www.nippon-animation.co.jp/na/conan/",
   "external_ids": {
     "anidb": "330",
     "imdb": "tt0077013",
@@ -1062,7 +1067,7 @@
     {
       "source": "wikidata",
       "id": "Q697616",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -1179,6 +1184,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1242,6 +1250,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1294,6 +1305,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
