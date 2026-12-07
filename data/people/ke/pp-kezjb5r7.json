@@ -3,6 +3,17 @@
   "name": {
     "en": "Dick Dinman"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Richard Charles Dinman"
+    },
+    {
+      "lang": "en",
+      "name": "Richard Dinman"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1940-10-31",
   "external_ids": {
     "imdb": "nm0227763",
@@ -13,7 +24,7 @@
     {
       "source": "wikidata",
       "id": "Q60964786",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -29,7 +40,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

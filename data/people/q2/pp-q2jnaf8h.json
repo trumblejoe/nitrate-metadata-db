@@ -5,6 +5,7 @@
     "es": "Lester Pine",
     "nl": "Lester Pine"
   },
+  "gender": "male",
   "external_ids": {
     "wikidata": "Q66818849"
   },
@@ -12,11 +13,14 @@
     {
       "source": "wikidata",
       "id": "Q66818849",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

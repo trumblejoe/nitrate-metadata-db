@@ -132,6 +132,7 @@
     "uk": "Колумбо, (рідше Коло́мбо; англ. Columbo) — американський детективний телесеріал про лейтенанта поліції Лос-Анджелеса, детектива у справах убивств.",
     "zh": "《神探可伦坡》（英語：Columbo）是一部美国电视电影系列，由彼得·福克（Peter Falk）主演。自1968年2月20日～2003年1月30日期间，包括2集试播片、本章以及之后陆续推出的特别篇，共69集。故事讲述一位总是穿着一件皱巴巴的棕色风衣，顶着一头乱发，嘴里叼雪茄，开着一辆標緻403的洛杉矶重案组的刑警主角可伦坡（Columbo）。看似不修边幅的他，总是以敏锐的推理能力侦破各种案件，并让犯人无从抵赖。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1968-02-20",
   "last_aired": "2003-01-30",
@@ -141,6 +142,9 @@
   "networks": [
     "NBC",
     "American Broadcasting Company"
+  ],
+  "studios": [
+    "Universal Television"
   ],
   "genres": [
     "crime"
@@ -6493,7 +6497,7 @@
     {
       "source": "wikidata",
       "id": "Q371207",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -6734,6 +6738,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -6810,6 +6817,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

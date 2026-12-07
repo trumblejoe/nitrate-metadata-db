@@ -14,6 +14,21 @@
     "pt-BR": "André Lawrence",
     "ru": "Андре Лоуренс"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Andre Lawrence"
+    },
+    {
+      "lang": "fr",
+      "name": "André Laurence"
+    },
+    {
+      "lang": "fr",
+      "name": "André Lauriault"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1939-02-22",
   "birth_place": "Montreal",
   "external_ids": {
@@ -25,7 +40,7 @@
     {
       "source": "wikidata",
       "id": "Q2848109",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -42,6 +57,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -78,6 +96,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -21,6 +21,17 @@
     "sv": "John Cacavas",
     "uk": "Джон Какавас"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John Harry Cacavas"
+    },
+    {
+      "lang": "ja",
+      "name": "ジョン・カカバス"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1930-08-13",
   "death_date": "2014-01-28",
   "birth_place": "Aberdeen",
@@ -36,7 +47,7 @@
     {
       "source": "wikidata",
       "id": "Q2378400",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +75,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -121,6 +135,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

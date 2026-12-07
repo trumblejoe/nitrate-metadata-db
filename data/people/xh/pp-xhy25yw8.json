@@ -20,6 +20,13 @@
     "ru": "Джонатан Латимер",
     "sv": "Jonathan Latimer"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jonathan Wyatt Latimer"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1906-10-23",
   "death_date": "1983-06-23",
   "birth_place": "Chicago",
@@ -35,7 +42,7 @@
     {
       "source": "wikidata",
       "id": "Q366243",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +70,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -117,6 +127,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

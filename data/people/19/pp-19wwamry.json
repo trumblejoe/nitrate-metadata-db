@@ -25,6 +25,21 @@
     "zh-Hans": "杰姬·科恩",
     "zh-Hant": "傑姬·科恩"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Коэн, Дженджи"
+    },
+    {
+      "lang": "he",
+      "name": "ג'נג'י לזלי כהן"
+    },
+    {
+      "lang": "he",
+      "name": "ג'נג'י קוהאן"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1969-07-05",
   "birth_place": "New York City",
   "biography": {
@@ -39,7 +54,7 @@
     {
       "source": "wikidata",
       "id": "Q846557",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +79,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -133,6 +151,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -86,6 +86,7 @@
     "uk": "«Західне крило» (англ. The West Wing) — американський телесеріал, створений Аароном Соркіним, прем'єра відбулася на телеканалі NBC в 1999—2006 роках. За цей час було знято сім сезонів. У центрі сюжету — робота вигаданої адміністрації президента США від партії демократів Джозайї Бартлета, якого зіграв Мартін Шин.",
     "zh": "《白宮風雲》（英語：The West Wing）是一部以政治為題材的美国電視連續劇，於1999年至2006年期間分七季放送播映，由原創人艾倫·索金擔任前四季的劇本創作與監製，後兩季的監製工作改由約翰·威爾斯擔任。本剧场景设定在白宫西廂，該處是虛構人物民主黨籍總統約書亞·巴特勒的椭圆形办公室和总统高级幕僚办公区所在地。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1999-09-22",
   "last_aired": "2006-05-14",
@@ -95,9 +96,13 @@
   "networks": [
     "NBC"
   ],
+  "studios": [
+    "Warner Bros. Entertainment"
+  ],
   "genres": [
     "drama"
   ],
+  "homepage": "https://www.nbc.com/the-west-wing",
   "external_ids": {
     "imdb": "tt0200276",
     "tmdb": "688",
@@ -19718,7 +19723,7 @@
     {
       "source": "wikidata",
       "id": "Q3577037",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -19877,6 +19882,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -19964,6 +19972,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -20043,6 +20054,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

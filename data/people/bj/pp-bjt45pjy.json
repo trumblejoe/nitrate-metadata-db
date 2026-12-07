@@ -9,6 +9,13 @@
     "nl": "Peter McCabe",
     "ru": "Петер Маккейб"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Pete McCabe"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0564497",
     "tmdb": "2790524",
@@ -18,7 +25,7 @@
     {
       "source": "wikidata",
       "id": "Q23038508",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -29,6 +36,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -50,6 +60,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

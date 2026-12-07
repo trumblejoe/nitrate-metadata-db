@@ -7,6 +7,17 @@
     "nl": "David Dunard",
     "ru": "Дэвид Дунард"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "David S. Dunard"
+    },
+    {
+      "lang": "en",
+      "name": "David Dunnard"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0241784",
     "tmdb": "105708",
@@ -16,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q23152717",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -27,6 +38,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {
@@ -42,6 +56,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

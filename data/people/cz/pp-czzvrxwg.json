@@ -24,6 +24,25 @@
     "zh-Hans": "洛伦佐·詹姆斯·亨利",
     "zh-Hant": "洛倫佐·詹姆斯·亨利"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Хенри, Лоренцо Джеймс"
+    },
+    {
+      "lang": "id",
+      "name": "James Henrie"
+    },
+    {
+      "lang": "ja",
+      "name": "ロレンツォ・ジェームズ・ヘンリー"
+    },
+    {
+      "lang": "ko",
+      "name": "로렌조 제임스 헨리"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1993-06-29",
   "birth_place": "Phoenix",
   "biography": {
@@ -38,7 +57,7 @@
     {
       "source": "wikidata",
       "id": "Q3086608",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +82,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +151,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

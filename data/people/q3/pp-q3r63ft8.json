@@ -18,6 +18,13 @@
     "ru": "Питер Фишер",
     "sv": "Peter S. Fischer"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Peter Steven Fischer"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1935-08-10",
   "death_date": "2023-10-30",
   "birth_place": "Queens",
@@ -33,7 +40,7 @@
     {
       "source": "wikidata",
       "id": "Q7176733",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +68,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -109,6 +119,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

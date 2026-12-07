@@ -9,6 +9,7 @@
     "nl": "Jim D. Gray",
     "ru": "Джим Д. Грэй"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm2284959",
     "tmdb": "1367585",
@@ -18,7 +19,7 @@
     {
       "source": "wikidata",
       "id": "Q24799129",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -29,6 +30,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

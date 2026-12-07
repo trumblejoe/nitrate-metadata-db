@@ -6,6 +6,7 @@
     "fr": "Tina Pine",
     "nl": "Tina Pine"
   },
+  "gender": "female",
   "birth_date": "1923-07-31",
   "death_date": "1998-03-11",
   "external_ids": {
@@ -17,7 +18,7 @@
     {
       "source": "wikidata",
       "id": "Q66818850",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -34,6 +35,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

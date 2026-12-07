@@ -11,6 +11,17 @@
     "nl": "Michael McGuire",
     "ru": "Майкл Макгуайр"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Bryan Michael McGuire"
+    },
+    {
+      "lang": "en",
+      "name": "Michael David McGuire"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1930-06-30",
   "death_date": "2017-12-15",
   "birth_place": "Wisconsin",
@@ -26,7 +37,7 @@
     {
       "source": "wikidata",
       "id": "Q22677560",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -56,6 +67,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -81,6 +95,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

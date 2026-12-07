@@ -25,6 +25,13 @@
     "tr": "John Kerr",
     "vi": "John Kerr"
   },
+  "other_names": [
+    {
+      "lang": "cs",
+      "name": "John Grinham Kerr"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1931-11-15",
   "death_date": "2013-02-02",
   "birth_place": "New York City",
@@ -40,7 +47,7 @@
     {
       "source": "wikidata",
       "id": "Q2364014",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -68,6 +75,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -137,6 +147,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

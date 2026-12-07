@@ -21,6 +21,29 @@
     "tr": "John F. O'Donohue",
     "uk": "Джон Ф. О'Доног'ю"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John F. O'Donahue"
+    },
+    {
+      "lang": "de",
+      "name": "John F. O’Donahue"
+    },
+    {
+      "lang": "de",
+      "name": "John F. Donohue"
+    },
+    {
+      "lang": "de",
+      "name": "John Donohue"
+    },
+    {
+      "lang": "ru",
+      "name": "Джон Ф. О'Донохью"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1946-01-14",
   "death_date": "2026-01-06",
   "birth_place": "New York City",
@@ -36,7 +59,7 @@
     {
       "source": "wikidata",
       "id": "Q2995464",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +87,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -121,6 +147,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

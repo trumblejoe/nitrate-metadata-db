@@ -17,6 +17,7 @@
     "ru": "Эрл Кресс",
     "sv": "Earl Kress"
   },
+  "gender": "male",
   "birth_date": "1951-08-22",
   "death_date": "2011-09-19",
   "birth_place": "Philadelphia",
@@ -29,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q28538243",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -49,6 +50,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {

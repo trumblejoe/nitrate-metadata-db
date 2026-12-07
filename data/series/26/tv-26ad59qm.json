@@ -153,6 +153,7 @@
     "vi": "Baywatch là series phim hành động ăn khách của Mỹ được sản xuất từ năm 1989, do đạo diễn Douglas Schwartz chỉ đạo sản xuất. Phim do hãng The Baywatch Company kết hợp với Tower 12 Productions và Tower 12 Productions đầu tư sản xuất và trình chiếu trên sóng truyền hình của hơn 140 nước trên thế giới với khoảng 1,1 triệu người xem. Phim có tổng cộng 242 tập, được trình chiếu suốt 10 mùa chiếu từ 1989 - 1999.",
     "zh": "《护滩使者》（英語：Baywatch）是在1989年－2001年间播出的美国电视剧，第1季由全国广播公司（NBC）首播，其後廣播聯賣。電視劇捧紅了女主角帕米拉·安德森。中視霹靂劇場在1990年7月15日至1991年3月2日以《霹靂游龍》之名播出，第2季以《新霹靂游龍》之名於1996年7月20日至1997年1月25日播出。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1989-04-23",
   "last_aired": "2001-05-14",
@@ -162,10 +163,14 @@
   "networks": [
     "NBC"
   ],
+  "studios": [
+    "Fremantle"
+  ],
   "genres": [
     "drama"
   ],
   "runtime_minutes": 45,
+  "homepage": "https://www.baywatch.com",
   "external_ids": {
     "imdb": "tt0096542",
     "tmdb": "4386",
@@ -12750,7 +12755,7 @@
     {
       "source": "wikidata",
       "id": "Q223320",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -12914,6 +12919,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -13010,6 +13018,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -13092,6 +13103,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

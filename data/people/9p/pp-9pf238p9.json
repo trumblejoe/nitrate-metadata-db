@@ -20,6 +20,13 @@
     "sv": "Barbara Colby",
     "tr": "Barbara Colby"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Колби, Барбара"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1939-07-02",
   "death_date": "1975-07-24",
   "birth_place": "New York City",
@@ -35,7 +42,7 @@
     {
       "source": "wikidata",
       "id": "Q439951",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +70,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -117,6 +127,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

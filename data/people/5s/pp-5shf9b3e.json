@@ -22,6 +22,13 @@
     "sv": "Jack Smight",
     "zh": "傑克·史麥特"
   },
+  "other_names": [
+    {
+      "lang": "id",
+      "name": "John Ronald Smight"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1925-03-09",
   "death_date": "2003-09-01",
   "birth_place": "Minneapolis",
@@ -37,7 +44,7 @@
     {
       "source": "wikidata",
       "id": "Q606380",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -65,6 +72,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -125,6 +135,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

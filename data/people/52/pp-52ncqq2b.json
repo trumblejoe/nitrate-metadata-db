@@ -15,6 +15,13 @@
     "sv": "William Kelley",
     "zh": "威廉姆·凱利"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "威廉·凱利"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1929-05-27",
   "death_date": "2003-02-03",
   "birth_place": "Staten Island",
@@ -30,7 +37,7 @@
     {
       "source": "wikidata",
       "id": "Q2579582",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -58,6 +65,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -97,6 +107,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -19,6 +19,7 @@
     "ru": "Давид Блок",
     "sv": "David Block"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0088705",
     "tmdb": "200011",
@@ -28,7 +29,7 @@
     {
       "source": "wikidata",
       "id": "Q28790223",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -39,6 +40,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {

@@ -29,6 +29,21 @@
     "zh-Hans": "罗杰·李斯",
     "zh-Hant": "羅傑·李斯"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Рис, Роджер"
+    },
+    {
+      "lang": "ja",
+      "name": "ロジャー・リーズ"
+    },
+    {
+      "lang": "zh",
+      "name": "羅傑·里斯"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1944-05-05",
   "death_date": "2015-07-10",
   "birth_place": "Aberystwyth",
@@ -44,7 +59,7 @@
     {
       "source": "wikidata",
       "id": "Q1750774",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -72,6 +87,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -153,6 +171,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

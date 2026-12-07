@@ -30,6 +30,29 @@
     "zh-Hans": "莉莉·汤姆琳",
     "zh-Hant": "莉莉·湯姆琳"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Mary Jean Tomlin"
+    },
+    {
+      "lang": "es",
+      "name": "Lily Tomlyn"
+    },
+    {
+      "lang": "sv",
+      "name": "Tomlin"
+    },
+    {
+      "lang": "he",
+      "name": "טומלין"
+    },
+    {
+      "lang": "zh",
+      "name": "莉莉·汤霖"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1939-09-01",
   "birth_place": "Detroit",
   "biography": {
@@ -44,7 +67,7 @@
     {
       "source": "wikidata",
       "id": "Q229271",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -69,6 +92,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -153,6 +179,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

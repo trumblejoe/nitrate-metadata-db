@@ -188,6 +188,7 @@
     "vi": "Những câu chuyện về nhà vịt (tên gốc tiếng Anh: DuckTales) là một bộ phim hoạt hình truyền hình Mỹ, được sản xuất bởi Walt Disney Television Animation và được phân phối bởi Buena Vista tivi. Sê-ri phim hoạt hình được công chiếu vào ngày 18 tháng 9 năm 1987 và đã có tổng cộng 100 tập trong bốn mùa, với tập cuối phát sóng vào ngày 28 tháng 11 năm 1990. Dựa trên Uncle Scrooge và các bộ truyện tranh Vũ trụ vịt Donald khác do Carl Barks tạo ra, chương trình đi theo Scrooge McDuck, ba cháu trai của ông là Huey, Dewey và Louie và những người bạn thân của nhóm, trong những cuộc phiêu lưu khác nhau, hầu hết đều liên quan đến việc tìm kiếm kho báu hoặc cản trở những nỗ lực của những kẻ xấu tìm cách đánh cắp tài sản của Scrooge hoặc Số 1 đồng xu của anh ta.",
     "zh": "《唐老鴨俱樂部》（英語：DuckTales）是美國1987年製作的卡通影集，於1987年9月18日至1990年10月28日播映共100集。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1987-09-18",
   "last_aired": "1990-11-28",
@@ -199,11 +200,15 @@
     "Disney Channel",
     "American Broadcasting Company"
   ],
+  "studios": [
+    "Disney Television Animation"
+  ],
   "genres": [
     "adventure",
     "comedy"
   ],
   "runtime_minutes": 22,
+  "homepage": "https://shows.disney.com/ducktales",
   "external_ids": {
     "imdb": "tt0092345",
     "tmdb": "720",
@@ -6691,7 +6696,7 @@
     {
       "source": "wikidata",
       "id": "Q214107",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -6850,6 +6855,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -6943,6 +6951,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -7025,6 +7036,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
