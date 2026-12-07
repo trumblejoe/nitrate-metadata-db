@@ -23,6 +23,17 @@
     "zh-Hans": "约翰·图尔曼",
     "zh-Hant": "約翰・特曼"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "約翰·特曼"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "約翰·圖爾曼"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1900",
   "biography": {
     "en": "John Turman is an American screenwriter and author, known for his work on Marvel Comics film adaptions."
@@ -36,7 +47,7 @@
     {
       "source": "wikidata",
       "id": "Q6261409",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -58,6 +69,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -121,6 +135,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

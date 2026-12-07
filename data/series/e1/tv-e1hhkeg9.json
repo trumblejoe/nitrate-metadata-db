@@ -97,6 +97,7 @@
     "tr": "The Wild Thornberrys, Arlene Klasky, Gábor Csupó, Steve Pepoon, David Silverman ve Stephen Sustarsic tarafından Nickelodeon için yaratılan bir Amerikan çizgi dizidir. Dizi, vahşi yaşam belgeselcisi bir aile olan Thornberrylerin çılgın maceralarını konu alıyor. Bu aile; doğa belgeseli televizyon sunucusu Nigel, eşi ve kamera operatörü Marianne, 16 yaşındaki kızları Debbie, küçük kızları Eliza, evlat edindikleri oğulları Donnie ve Darwin adında bir şempanzeden oluşuyor. Dizi, özellikle hayvanlarla iletişim kurma büyülü yeteneğine sahip olan Eliza'ya odaklanıyor. Thornberry ailesi, her kıtaya ve vahşi yaşam ortamına, herhangi bir araziyi veya su kütlesini geçebilecek güvenlik mekanizmalarına sahip bir eğlence aracı olan ComVee ile seyahat ederek yolculuklarını detaylı bir şekilde belgeliyor. Tipik bölümler, Eliza'nın bir hayvanla arkadaşlık kurması ve ardından kendini tehlikede bulmasıyla ilerliyor.",
     "uk": "«Дика сімейка Торнберрі» (англ. The Wild Thornberrys) — мультсеріал виробництва компанії Nickelodeon. В Україні мультсеріал транслювався у власному озвученні Новим каналом у 2000–2002 роках, і у 2018 телеканалом Paramount Comedy Україна, в озвученні студії 1+1."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1998-09-01",
   "last_aired": "2004-06-11",
@@ -105,6 +106,9 @@
   ],
   "networks": [
     "Nickelodeon"
+  ],
+  "studios": [
+    "Klasky Csupo"
   ],
   "genres": [
     "adventure"
@@ -4052,12 +4056,104 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-ww1bp4v8",
+      "title": {
+        "en": "Pilot"
+      },
+      "overview": {
+        "en": "The Thornberrys get word that the only way to save the funding for their show is to film a segment about the black rhino. Eliza, Darwin and Donnie find it, but Donnie bites the rhino's tail and causes it to charge. This episode was only included in the VHS release, and is not available on DVD."
+      },
+      "aired": "1998-09-01",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Wild Thornberrys episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-f5xaz2js",
+      "title": {
+        "en": "The Wild Thornberrys Movie"
+      },
+      "aired": "2002-12-20",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Wild Thornberrys episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-nhsvf1gm",
+      "title": {
+        "en": "Rugrats Go Wild"
+      },
+      "aired": "2003-06-13",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Wild Thornberrys episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-ww1bp4v8",
+            "ep-f5xaz2js",
+            "ep-nhsvf1gm"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -4174,14 +4270,27 @@
             "ep-ps8340fb"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-f5xaz2js": {
+          "airs_after_season": 4
+        },
+        "ep-nhsvf1gm": {
+          "airs_before_season": 5,
+          "airs_before_episode": 8
+        },
+        "ep-ww1bp4v8": {
+          "airs_before_season": 1,
+          "airs_before_episode": 2
+        }
+      }
     }
   },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q1357944",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -4200,8 +4309,13 @@
     },
     {
       "source": "wikipedia:en",
+      "id": "List of The Wild Thornberrys episodes",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
       "id": "The Wild Thornberrys",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -4317,7 +4431,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -4383,6 +4497,9 @@
       "source": "wikidata"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -4452,6 +4569,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

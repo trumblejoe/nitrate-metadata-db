@@ -5,6 +5,13 @@
     "es": "Jacques Urbont",
     "nl": "Jacques Urbont"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jack Urbont"
+    }
+  ],
+  "gender": "male",
   "biography": {
     "en": "Jacques \"Jack\" Urbont is a composer. Urbont is best known for composing the theme songs for The Marvel Super Heroes cartoon series."
   },
@@ -17,7 +24,7 @@
     {
       "source": "wikidata",
       "id": "Q58973341",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -38,6 +45,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -45,6 +55,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

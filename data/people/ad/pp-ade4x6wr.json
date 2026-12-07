@@ -4,6 +4,17 @@
     "ja": "ロッテ・アンデルセン",
     "ru": "Лотта Андерсен"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Lotte Merete Andersen"
+    },
+    {
+      "lang": "ja",
+      "name": "ロッテ・メレーテ・アンデルセン"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1963-03-18",
   "birth_place": "Rødovre",
   "external_ids": {
@@ -15,7 +26,7 @@
     {
       "source": "wikidata",
       "id": "Q12324918",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -34,10 +45,16 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ja": {
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

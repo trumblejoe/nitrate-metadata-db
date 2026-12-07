@@ -20,6 +20,17 @@
     "tr": "Mikkel Nørgaard",
     "uk": "Міккель Ньорко"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Mikkel Søncksen Nørgaard"
+    },
+    {
+      "lang": "nl",
+      "name": "Mikkel Norgaard"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1974-01-23",
   "birth_place": "Aarhus",
   "external_ids": {
@@ -31,7 +42,7 @@
     {
       "source": "wikidata",
       "id": "Q12327179",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -48,6 +59,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -102,6 +116,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

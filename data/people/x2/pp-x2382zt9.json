@@ -11,6 +11,7 @@
     "sv": "Maja Jul Larsen",
     "tr": "Maja Jul Larsen"
   },
+  "gender": "female",
   "birth_date": "1982-09-26",
   "birth_place": "Copenhagen",
   "external_ids": {
@@ -22,7 +23,7 @@
     {
       "source": "wikidata",
       "id": "Q33159015",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -39,6 +40,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

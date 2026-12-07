@@ -95,6 +95,7 @@
     "vi": "Star Wars: Skeleton Crew (tạm dịch: Star Wars: Phi hành đoàn xương khô) là chương trình truyền hình ngắn tập của Hoa Kỳ được sáng tạo bởi Jon Watts và Christopher Ford dành cho nền tảng chiếu phim trực tuyến Disney+. Đây là một phần thuộc thương hiệu Chiến tranh giữa các vì sao, với bối cảnh được diễn ra trong khung thời gian với The Mandalorian và các phần phim phụ khác liên kết sau các sự kiện trong Sự trở lại của Jedi (1983). Skeleton Crew là câu chuyện kể về bốn đứa bé trên hành trình tìm đường trở về hành tinh quê nhà của mình sau khi bị lạc vào thiên hà cũng như cuộc gặp gỡ của chúng với những người ngoài hành tinh kỳ lạ khác và những thế lực nguy hiểm đang đe dọa chúng trong suốt chuyến phiêu lưu này.",
     "zh": "《星際大戰：骨幹小隊》（英語：Star Wars: Skeleton Crew）是一部2024年美國科幻網路迷你影集，由強·華茲和克里斯多佛·福特共同開創，盧卡斯影業製作。影集定於2024年12月2日上線Disney+。本片是《星際大戰》系列電影的一部分，故事發生在電影《絕地大反攻》（1983）事件之後，與《曼達洛人》系列及其相互關聯的衍生電影處於同一時空。《骨幹小隊》講述了四個孩子的成長故事，他們在自己的母星上有了發現，迷失在銀河系中，為了回家而展開了冒險。"
   },
+  "type": "scripted",
   "first_aired": "2024-12-02",
   "countries": [
     "US"
@@ -102,10 +103,14 @@
   "networks": [
     "Disney+"
   ],
+  "studios": [
+    "Lucasfilm"
+  ],
   "genres": [
     "science_fiction",
     "adventure"
   ],
+  "homepage": "https://www.starwars.com/series/star-wars-skeleton-crew",
   "external_ids": {
     "imdb": "tt20600980",
     "tmdb": "202879",
@@ -726,7 +731,7 @@
     {
       "source": "wikidata",
       "id": "Q113275091",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -880,6 +885,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -961,6 +969,9 @@
     "overview.zh": {
       "source": "wikipedia:zh"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1031,6 +1042,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -13,6 +13,13 @@
     "sv": "Stephen Oyoung",
     "zh": "史蒂芬·奧楊"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "史蒂芬·歐陽"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1985-08-07",
   "birth_place": "Cerritos",
   "biography": {
@@ -27,7 +34,7 @@
     {
       "source": "wikidata",
       "id": "Q26155674",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -52,6 +59,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {
@@ -85,6 +95,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

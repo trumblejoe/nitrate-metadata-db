@@ -131,6 +131,7 @@
     "tr": "The Bridge (İsveççe: Bron İsveççe telaffuz: [bruːn], Danca: Broen Danca telaffuz: [ˈpʁoˀon]), İsveçli yazar Hans Rosenfeldt tarafından geliştirilen ve kaleme alınan İskandinav polisiyesi türünde polisiye televizyon dizisidir. İsveç'in SVT1 ve Danimarka'nın DR1 kanallarının ortak yapımı olan dizi, 100'den fazla ülkede gösterime girmiştir.",
     "uk": "«Міст» (швед. Bron, дан. Broen) — детективний телесеріал, знятий спільно данською корпорацією «Danmarks Radio» і шведським телебаченням «Sveriges Television». Серіал транслювали у більш, ніж ста країнах світу."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2011-09-21",
   "last_aired": "2018-02-18",
@@ -144,10 +145,15 @@
     "DR1",
     "Sveriges Television"
   ],
+  "studios": [
+    "Filmlance International",
+    "Nimbus Film"
+  ],
   "genres": [
     "crime"
   ],
   "runtime_minutes": 60,
+  "homepage": "https://www.dr.dk/nyheder/kultur/film/tema/broen",
   "external_ids": {
     "imdb": "tt1733785",
     "tmdb": "45016",
@@ -306,7 +312,7 @@
     {
       "source": "wikidata",
       "id": "Q1211796",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -440,6 +446,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -515,6 +524,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -585,6 +597,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

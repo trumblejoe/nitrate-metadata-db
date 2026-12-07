@@ -19,6 +19,13 @@
     "ru": "Энтони Белл",
     "sv": "Anthony Bell"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Tony Bell"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1970-09-23",
   "birth_place": "Santa Clarita",
   "biography": {
@@ -33,7 +40,7 @@
     {
       "source": "wikidata",
       "id": "Q2852811",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -58,6 +65,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -109,6 +119,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

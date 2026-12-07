@@ -12,6 +12,13 @@
     "nl": "Jonathan Brown",
     "ru": "Джонатан Браун"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Jonathan W. Brown"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1970-02-17",
   "birth_place": "Philadelphia",
   "biography": {
@@ -26,7 +33,7 @@
     {
       "source": "wikidata",
       "id": "Q1278124",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -51,6 +58,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -81,6 +91,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

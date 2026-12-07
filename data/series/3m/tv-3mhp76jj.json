@@ -61,6 +61,7 @@
     "vi": "MacGyver (tựa tiếng Việt là Siêu đặc vụ MacGyver) là một bộ phim truyền hình hành động, phiêu lưu được phát triển bởi Peter M. Lenkov với sự tham gia của Lucas Till trong vai Angus MacGyver. Đây là tác phẩm khởi động lại của loạt phim truyền hình cùng tên được sáng tạo bởi Lee David Zlotoff phát sóng từ năm 1985 đến 1992 trên kênh ABC. Bộ phim công chiếu vào ngày 23 tháng 9 năm 2016 trên kênh truyền hình CBS.",
     "zh": "《百战天龙》（英語：MacGyver，香港译《玉面飞龙》，台湾译《马盖先》）是一部於CBS頻道播出的美國電視劇，為ABC頻道電視劇《百战天龙》（1985年至1992年）的重拍版。本劇於2016年9月23日首播。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2016-09-23",
   "last_aired": "2021-04-30",
@@ -70,12 +71,16 @@
   "networks": [
     "CBS"
   ],
+  "studios": [
+    "Atomic Monster"
+  ],
   "genres": [
     "action",
     "adventure",
     "drama"
   ],
   "runtime_minutes": 45,
+  "homepage": "http://www.cbs.com/shows/macgyver/",
   "external_ids": {
     "imdb": "tt1399045",
     "tmdb": "67133",
@@ -175,7 +180,7 @@
         "en": "The Rising"
       },
       "overview": {
-        "en": "\"The Rising\" is the first episode of the first season of the 2016 reboot of MacGyver. It aired on September 23, 2016. The story for the episode was written by Peter M. Lenkov and Paul Downs Colaizzo. The teleplay was also written by Peter M. Lenkov. The episode was directed by James Wan."
+        "en": "Angus \"Mac\" MacGyver, with help from Jack Dalton and Nikki Carpenter, infiltrates a party to steal a biological weapon. As Mac and Jack meet up with Nikki, they find her held hostage by John Kendrick. Mac gives up the bio-weapon, but Kendrick shoots both him and Nikki, killing her. Three months later, Mac is on holiday when his boss, Patricia Thornton of the Department of External Services (DXS), calls him and Jack back to help retrieve the bio-weapon. They recruit convicted hacker and Riley Davis, who tracks Kendrick to San Francisco, where they also discover that Nikki is alive and working with him. After capturing them, Mac finds out that Nikki has sold the bio-weapon to someone who plans on making it airborne via an IED. Mac finds the bio-weapon and extracts it from the IED before it explodes. A few days later, Thornton tells the group that Nikki's betrayal caused the DXS to become public, so they have to shut down and relocate under a new name. Mac chooses the name Phoenix, to which the rest of the group agrees. Nikki is arrested by the FBI but disappears during transport, leaving the cuffs behind with a hairpin."
       },
       "aired": "2016-09-23",
       "runtime_minutes": 43,
@@ -229,8 +234,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "The Rising (MacGyver)",
-          "retrieved": "2026-12-06"
+          "id": "MacGyver (2016 TV series) season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -266,6 +271,9 @@
         "de": "Alias",
         "en": "Metal Saw"
       },
+      "overview": {
+        "en": "In the two weeks since Nikki escaped FBI custody, MacGyver has been going to Nikki's apartment trying to find something that will lead him to her. The team gets an assignment to rescue Sarah Adler (Amy Acker), Jack's former partner and ex-girlfriend from the CIA who has been disavowed due to being captured. Sarah's capture comes on the heels of her stealing an arms dealer's ledger. Together, the team retrieves both Sarah and the ledger while also taking down the dealer. Sarah is reunited with her fiancé. At the end of the episode, Mac finds a secret compartment at Nikki's apartment containing a passport for her alias. Meanwhile, Riley meets with her parole officer and has Wilt Bozer portray her boyfriend. In exchange, she agrees to give him one digit of her phone number each week."
+      },
       "aired": "2016-09-30",
       "runtime_minutes": 43,
       "external_ids": {
@@ -283,6 +291,11 @@
           "source": "wikidata",
           "id": "Q110156292",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -297,6 +310,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "runtime_minutes": {
           "source": "wikidata"
@@ -314,6 +330,9 @@
       "title": {
         "de": "Golden Boy",
         "en": "Awl"
+      },
+      "overview": {
+        "en": "A terrorist group known as D-77 is planning an attack. The group's financials are managed by a guy named Ralph Kastrati (Oliver Cooper), who is wanted by the FBI for several accounts of securities fraud and lives in Malaysia. The team goes to secretly collect Ralph, who then gets shot by D-77. MacGyver, using items found in Ralph's SUV (including parts of the SUV itself), saves Ralph's life. Later on, in order to prevent D-77 from killing Ralph, MacGyver lowers Ralph's heart rate until his pulse cannot be felt, giving him the appearance of death. Before D-77 can kill him, however, Mac and Jack rescue Ralph, who willingly testifies about D-77 and will be put in witness protection. At home, Mac acts as the monster for Bozer's movie and Riley helps out with the CGI software. Jack tells Mac to contact his father, as he has not talked to him in a long time. Mac decides to write his father a letter."
       },
       "aired": "2016-10-07",
       "external_ids": {
@@ -335,6 +354,11 @@
           "source": "wikidata",
           "id": "Q110440065",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -350,6 +374,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -363,6 +390,9 @@
       "title": {
         "de": "Kalter Krieg",
         "en": "Wire Cutter"
+      },
+      "overview": {
+        "en": "An agent of the Phoenix Foundation is killed after discovering an old Soviet bomb is being held by Vladimir Sevchenko, a Russian extremist who wants to restart the Cold War. Riley discovers that the bomb uses its own unique operating system. While Thornton goes to find Sevchenko's whereabouts, the team searches for the programmer behind the bomb's code, a man named Alexander Orlov (Elya Baskin), and his handler who knew the passwords to disable it, Victor Levkin (Olek Krupa). Orlov and Levkin share similar qualities to Mac and Jack, respectively. The group goes to Russia to collect an old computer needed to interface with the bomb, but Orlov is kidnapped by Sevchenko's men in the process. The group meets with Thornton to save Orlov, but the computer's keyboard is damaged and Levkin is mortally wounded. Mac improvises a keyboard replacement, the bomb is deactivated and Sevchenko is defeated. Orlov is thanked and returned to his retirement home, where he and Riley connect over The Price Is Right. Meanwhile, Thornton goes to tell the dead agent's family about her death and Mac and Jack discuss how Mac is secretly still searching for Nikki."
       },
       "aired": "2016-10-14",
       "external_ids": {
@@ -384,6 +414,11 @@
           "source": "wikidata",
           "id": "Q110440067",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -399,6 +434,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -412,6 +450,9 @@
       "title": {
         "de": "Der Todeszug",
         "en": "Toothpick"
+      },
+      "overview": {
+        "en": "The Phoenix Foundation gets a tip that Nikki was spotted in Portugal, Mac and Jack stake out her supposed apartment. They find a woman who Nikki sent to give MacGyver a key. Mac and Jack are called to meet Riley in Germany. The trio are tasked with protecting Katarina Wagner (Kasha Kropinski), who discovered her boss was selling weapons to U.S. enemies. Katarina received an email from an Interpol agent to take a train to Frankfurt, but the agent was killed before the email was sent. The trio protect Katarina on the train while Thornton confronts the boss, Eric Wexler (Jarreth J. Merz). Wexler sends a group of men to kill Katarina on the train, but they are thwarted. The men destroy the train's console, as well as the braking and coupling systems, so the train will crash into the station. Mac, using a flare, rust, and magnesium, separates the head of the train from passenger cars, saving everyone. Thornton arrests Wexler. Back at home, Bozer flirts with Riley hoping to get more digits of Riley's phone number. MacGyver tries Nikki's key, but it doesn't fit anywhere. He decides to wear it as a necklace until she is captured."
       },
       "aired": "2016-10-21",
       "external_ids": {
@@ -429,6 +470,11 @@
           "source": "wikidata",
           "id": "Q110440068",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -444,6 +490,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -457,6 +506,9 @@
       "title": {
         "de": "Der Geist",
         "en": "Wrench"
+      },
+      "overview": {
+        "en": "Mac's internal demons get externalized when The Ghost (Niko Nicotera) resurfaces. Five years prior, his bombs killed Mac's old C.O., Alfred Pena (Lobo Sebastian), who was supposed to be on leave to see the birth of his daughter. When Jack finds himself in a similar experience, Mac must overcome his past to defeat his rival and save Jack."
       },
       "aired": "2016-10-28",
       "external_ids": {
@@ -474,6 +526,11 @@
           "source": "wikidata",
           "id": "Q110440069",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -489,6 +546,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -502,6 +562,9 @@
       "title": {
         "de": "Befreiungskünstler",
         "en": "Can Opener"
+      },
+      "overview": {
+        "en": "The leader of a Mexican drug cartel, Joaquin \"El Noche\" Sancola (Raoul Trujillo), is kept in a prison in Texas. However, as a result, other members of the cartel have taken over and have started to cause violence in public. Mac is sent to the prison as a convict and must break El Noche out in order to find the cartel's hideout. However, he must do it with little help, as Jack has been reassigned to guard another part of the prison and Riley cannot hack the prison doors."
       },
       "aired": "2016-11-04",
       "external_ids": {
@@ -519,6 +582,11 @@
           "source": "wikidata",
           "id": "Q110440071",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -534,6 +602,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -547,6 +618,9 @@
       "title": {
         "de": "Codename: S-218",
         "en": "Corkscrew"
+      },
+      "overview": {
+        "en": "When Nikki sends an assassin to take out Mac and the rest of the team, Bozer learns who Mac and the others really are. Mac must outlast the killer who is attempting to kill him in a junkyard and save the others. When the killer is apprehended, he identifies himself as Murdoc (David Dastmalchian). Nikki meets Mac at a diner and warns him that more killers will come. She also tells him he'll soon need to use the Portugal key. Mac returns the favor by threatening to go after her family, demonstrating how Nikki's actions have permanently changed him."
       },
       "aired": "2016-11-11",
       "external_ids": {
@@ -564,6 +638,11 @@
           "source": "wikidata",
           "id": "Q110440072",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -579,6 +658,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -593,6 +675,9 @@
         "de": "Die Hand Gottes",
         "en": "Chisel"
       },
+      "overview": {
+        "en": "Mac and the team head to Latvia to capture Jānis Lapa (Tobias Jelinek), the leader of a terrorist organization. However, Jānis sends an S.O.S out to the other members, who chase Mac, Jānis, and the team to Latvia's U.S. Embassy. The team must protect the embassy from the terrorists for six hours. Meanwhile, Bozer, still upset at MacGyver, is held at the Phoenix Foundation to be assessed by Thornton. After learning about Bozer's prosthetic-making abilities, Thornton allows Mac to give Bozer a job at the Phoenix Foundation, which Bozer accepts."
+      },
       "aired": "2016-11-18",
       "external_ids": {
         "imdb": "tt6167220",
@@ -603,6 +688,11 @@
           "source": "wikidata",
           "id": "Q110440074",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -614,6 +704,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -629,6 +722,9 @@
         "de": "Gespenster der Vergangenheit",
         "en": "Pliers"
       },
+      "overview": {
+        "en": "The team visit MacGyver and Bozer's hometown. They go to MacGyver's old middle school, Mission City Junior High, so MacGyver can give a talk to a class taught by his former science teacher, Arthur Ericson (John Heard). They meet a young genius named Valerie Lawson (Amiah Miller) who has much in common with MacGyver and who MacGyver and the team later need to rescue after she is kidnapped."
+      },
       "aired": "2016-12-09",
       "external_ids": {
         "imdb": "tt6111098",
@@ -639,6 +735,11 @@
           "source": "wikidata",
           "id": "Q110440076",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -650,6 +751,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -664,6 +768,9 @@
       "title": {
         "de": "Schnee in Kalifornien",
         "en": "Scissors"
+      },
+      "overview": {
+        "en": "Christmas is in danger when the NSA is hacked and Riley is the main suspect. After finding out that she did it to save her kidnapped mother Diane (Michael Michele), she confesses to stealing a cyber weapon, able to remotely control vehicles. Riley, MacGyver and Jack head to Shanghai before the weapon can be used and result in World War III. It is later revealed why Riley was sent to prison, as well as the reason of her animosity toward Jack."
       },
       "aired": "2016-12-16",
       "external_ids": {
@@ -681,6 +788,11 @@
           "source": "wikidata",
           "id": "Q110440081",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -696,6 +808,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -709,6 +824,9 @@
       "title": {
         "de": "Chrysalis",
         "en": "Screwdriver"
+      },
+      "overview": {
+        "en": "Sarah Adler returns and has found Nikki, enlisting the team to help bring her in for her crimes. However, Nikki claims she is actually working for the CIA in an effort to bring down the Organization. Mac, Jack, Sarah, and Nikki attempt to set up a sting to draw out a government mole working for the Organization, while Riley and Bozer visit Murdoc for more information. The team is brought back by Thornton, and is led to believe that Nikki lied to them again; however Riley and Bozer find evidence that proves that Nikki was telling the truth. They later discover that the mole is within the Phoenix Foundation, and is Patricia Thornton. MacGyver asks if Nikki is staying but she says she cannot stay, not until the job is finished. Note: This is the final episode to feature Sandrine Holt as a main cast member."
       },
       "aired": "2017-01-06",
       "external_ids": {
@@ -730,6 +848,11 @@
           "source": "wikidata",
           "id": "Q110440082",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -745,6 +868,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -758,6 +884,9 @@
       "title": {
         "de": "Camping in Kasachstan",
         "en": "Large Blade"
+      },
+      "overview": {
+        "en": "When the helicopter carrying Mac and Jack is shot down in Kazakhstan, injuring the pilot and allowing a war criminal to escape, Mac must recapture him before he calls in reinforcements. Also, the team meets Matilda \"Matty\" Webber (Meredith Eaton), the new director of the Phoenix Foundation who happens to be Jack's tough ex-boss whom he monikered \"Matilda The Hun\". Mac builds a lightning rod and uses electricity from a lightning bolt to recharge their emergency phone and engineer their rescue."
       },
       "aired": "2017-01-13",
       "external_ids": {
@@ -775,6 +904,11 @@
           "source": "wikidata",
           "id": "Q110440083",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -790,6 +924,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -803,6 +940,9 @@
       "title": {
         "de": "Auf der Flucht",
         "en": "Fish Scaler"
+      },
+      "overview": {
+        "en": "Mac and Jack track down FBI fugitive Douglas Bishop (Frank Whaley), who claims that he was forced to work for a dirty agent. The two must protect the fugitive while the team figures out who the dirty FBI agent is. Meanwhile, Bozer and Riley must meet with Matty for their first evaluations."
       },
       "aired": "2017-02-03",
       "external_ids": {
@@ -828,6 +968,11 @@
           "source": "wikidata",
           "id": "Q110440084",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -843,6 +988,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -856,6 +1004,9 @@
       "title": {
         "de": "Zodiac-Mörder",
         "en": "Magnifying Glass"
+      },
+      "overview": {
+        "en": "In San Francisco Park, Matty's (Meredith Eaton) Goddaughter named Vanessa Frank, and her boyfriend named Daniel Lee were killed in the middle of the night by Zodiac. Mac & his team investigate the crime about suspect 1960s/1970s Zodiac Killer returned in San Francisco when Mac finds footprint by using electrostatic dust print lifter & WIFI signal radio waves. The killer is later revealed to be working under the tutelage of a Dr. Madison Gray, who has been communicating with him from Oahu. Jack proceeds to give an old friend of his who works on some task force in Hawaii a call about their findings."
       },
       "aired": "2017-02-10",
       "external_ids": {
@@ -873,6 +1024,11 @@
           "source": "wikidata",
           "id": "Q110440086",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -888,6 +1044,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -901,6 +1060,9 @@
       "title": {
         "de": "Wahrheit oder Pflicht",
         "en": "Hook"
+      },
+      "overview": {
+        "en": "Mac and Jack track down a dangerous fugitive who gets captured by the Coltons, a notorious family of bounty hunters (Sheryl Lee Ralph, Javicia Leslie, Lance Gross, & Jermaine Rivers). After the Coltons get the upper hand on Mac and Jack several times, a Foundation team retrieves the fugitive from them, while Mac, Jack, Bozer, and Riley end up saving the Coltons from their homicidal criminal employers. Meanwhile, Bozer & Riley unsuccessfully try to hack Jack's CIA file about his history with Matty."
       },
       "aired": "2017-02-17",
       "external_ids": {
@@ -918,6 +1080,11 @@
           "source": "wikidata",
           "id": "Q110440088",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -933,6 +1100,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -947,6 +1117,9 @@
         "de": "Tickende Bombe",
         "en": "Ruler"
       },
+      "overview": {
+        "en": "The team travels to the Netherlands and becomes disavowed by the Phoenix Foundation after the fallout from a mission designed to entrap them – a contingency activated by Patricia Thornton under her codename: Chrysalis."
+      },
       "aired": "2017-02-24",
       "external_ids": {
         "imdb": "tt6215160",
@@ -957,6 +1130,11 @@
           "source": "wikidata",
           "id": "Q110440090",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -968,6 +1146,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -984,7 +1165,7 @@
         "en": "Flashlight"
       },
       "overview": {
-        "en": "\"Flashlight\" is the eighteenth episode of the first season of MacGyver. It aired on March 10, 2017. The episode was written by Lindsay Allen and directed by Jonathan Brown. The episode was a crossover with Hawaii Five-0. Daniel Dae Kim, Grace Park, and Taylor Wily, crossed over as Chin Ho Kelly, Kono Kalakaua, and Kamekona, respectively."
+        "en": "The team reroutes to Hilo, Hawaii, as volunteers for Earthquake Relief with FEMA. Jack and MacGyver meet Kono (Grace Park) and Chin (Daniel Dae Kim) from the Five-0 Task Force; Jack tells them about knowing Steve McGarrett. They rescue a group of government scientists trapped in a building by using a water jet and a radar gun. A Chinese group uses the chaos as a distraction, aiming to steal a top-secret weapon called \"Project 23\" from the building. Meanwhile, Wilt works with Kamekona (Taylor Wily) to return a lost dog to its owner. This is the first episode to feature Meredith Eaton as a main cast member."
       },
       "aired": "2017-03-10",
       "runtime_minutes": 43,
@@ -1030,8 +1211,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "Flashlight (MacGyver)",
-          "retrieved": "2026-12-06"
+          "id": "MacGyver (2016 TV series) season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1067,6 +1248,9 @@
         "de": "Der Trauerfall",
         "en": "Compass"
       },
+      "overview": {
+        "en": "Mac receives a phone call from Smitty about the passing of a college friend, Frankie (Aly Michalka), and heads to Boston to attend her memorial service. Jack joins him for moral support and they discover suspicious circumstances surrounding her death. While investigating, they learn Frankie faked her death, as someone was coming after her in order to suppress her groundbreaking scientific research."
+      },
       "aired": "2017-03-31",
       "external_ids": {
         "imdb": "tt6676764",
@@ -1083,6 +1267,11 @@
           "source": "wikidata",
           "id": "Q110440098",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1098,6 +1287,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -1111,6 +1303,9 @@
       "title": {
         "de": "Der Architekt",
         "en": "Hole Puncher"
+      },
+      "overview": {
+        "en": "When the team intercepts a terror group's message for Murdoc, instructing him to kill a tech analyst, Mac poses as a psychopath to save the intended victim. However, when Riley looks into the analyst's files, the team discovers that the terror group knew about Murdoc being caught. The team realizes that the terror group is actually the Organization, who has set a trap for Mac. Jack arrives in time to stop the Organization's kill squad from killing Mac and they capture a man named Daniel, who later states that he wanted to be caught. Meanwhile, Bozer and Riley attempt to find evidence that will allow the police to arrest a man for murder on behalf of the victim's parents."
       },
       "aired": "2017-04-07",
       "external_ids": {
@@ -1132,6 +1327,11 @@
           "source": "wikidata",
           "id": "Q110440099",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1147,6 +1347,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -1160,6 +1363,9 @@
       "title": {
         "de": "Der Fluch von Kairo",
         "en": "Cigar Cutter"
+      },
+      "overview": {
+        "en": "Macgyver receives the letter he sent to his father in \"Awl,\" as his father's whereabouts are unknown. Jack tries to distract Mac by celebrating the 3-year anniversary of their surviving the Cairo mission. Their day off is interrupted by Murdoc's hiring a killer to infiltrate the Phoenix Foundation as a lab technician named Dr. Zito (Mark Sheppard). Upon getting inside, Zito wounds Bozer and releases Daniel Holt so that the two can take control of the Phoenix Foundation. The team works to take out Zito and Holt and restore power, while also preventing The Organization from stealing the bio-weapon from \"The Rising.\" After stopping Zito, Holt, and The Organization, MacGyver decides to dispose of the bio-weapon in Siberia. Mac and Jack then go on a road trip to find Mac's father. Murdoc escapes from prison."
       },
       "aired": "2017-04-14",
       "external_ids": {
@@ -1185,6 +1391,11 @@
           "source": "wikidata",
           "id": "Q110440100",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1200,6 +1411,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -1213,6 +1427,9 @@
       "title": {
         "de": "Von den Toten auferstanden",
         "en": "DIY or DIE"
+      },
+      "overview": {
+        "en": "Bozer has recently been released from the hospital due to his injuries from last season and Mac and Jack have recently returned after trying to find both Murdoc and Mac's father, to no avail. Mac does find his father's old watch, though. CIA agent Samantha Cage (Isabel Lucas) requests the Phoenix Foundation's help in an off-the-books mission to recover a SEAL officer who's been kidnapped for the past two years. They rescue the officer but, because of her policy violations, Cage is dishonorably discharged from the CIA. Matty hires Cage for the Phoenix Foundation. After their mission, Mac finds a photo of himself in his father's watch, taken the day his father left."
       },
       "aired": "2017-09-29",
       "external_ids": {
@@ -1238,6 +1455,11 @@
           "source": "wikidata",
           "id": "Q110440101",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1253,6 +1475,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -1266,6 +1491,9 @@
       "title": {
         "de": "Solomission für Artemis",
         "en": "Muscle Car + Paper Clip"
+      },
+      "overview": {
+        "en": "Riley hesitates when she holds someone at gunpoint, causing a thief to escape with a portable EMP device. Jack takes the blame for it, but gets worried when Riley has to go on a solo operation involving a group of hackers known as Bedlam. While Riley tries to slow Bedlam down, Mac and Cage work on saving the US Secretary of Defense, whose pacemaker has been hacked."
       },
       "aired": "2017-10-06",
       "external_ids": {
@@ -1283,6 +1511,11 @@
           "source": "wikidata",
           "id": "Q110440102",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1298,6 +1531,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -1311,6 +1547,9 @@
       "title": {
         "de": "Die rote Faust",
         "en": "Roulette Wheel + Wire"
+      },
+      "overview": {
+        "en": "Mac, Jack, Riley, Bozer and Samantha all head to a casino in Azerbaijan, where a terrorist group is using its vault to hide diamonds which are suspected to be part of a WMD purchase. The team foils the plot and isolates the terrorists, but not before the WMD, a nuclear bomb, is armed. Mac then has 15 minutes to open the locked vault and seal the bomb inside it."
       },
       "aired": "2017-10-13",
       "external_ids": {
@@ -1328,6 +1567,11 @@
           "source": "wikidata",
           "id": "Q110440103",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1343,6 +1587,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -1356,6 +1603,9 @@
       "title": {
         "de": "Väter und Söhne",
         "en": "X-Ray + Penny"
+      },
+      "overview": {
+        "en": "Following a trip to France to investigate a lead on finding his father, Mac returns home and is soon abducted by Murdoc's henchmen and held captive by Murdoc. After beginning to torture a drugged Mac, Murdoc leaves the room briefly, allowing him to escape. Samantha puts Mac through a memory reviving process to get details about the location of Murdoc's torture room, but Murdoc is gone by the time the Phoenix team arrives."
       },
       "aired": "2017-10-20",
       "external_ids": {
@@ -1377,6 +1627,11 @@
           "source": "wikidata",
           "id": "Q110440104",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1392,6 +1647,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -1405,6 +1663,9 @@
       "title": {
         "de": "Geisterinsel",
         "en": "Skull + Electromagnet"
+      },
+      "overview": {
+        "en": "A group of soldiers, including the vice president's son, has their jet go down with a mysterious prisoner on board. Mac correctly deduces that the plane crashed on Goat Island in the Bermuda Triangle, the same site where an entire Navy regiment vanished long ago. The team works to locate the survivors while dealing with the dangerous escaped prisoner, later identified as former CIA agent-turned-traitor Harper Hayes (Jeananne Goossen)."
       },
       "aired": "2017-10-27",
       "external_ids": {
@@ -1422,6 +1683,11 @@
           "source": "wikidata",
           "id": "Q110440105",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1437,6 +1703,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -1450,6 +1719,9 @@
       "title": {
         "de": "Höllenfeuer",
         "en": "Jet Engine + Pickup Truck"
+      },
+      "overview": {
+        "en": "In Nigeria, a group of rebels ignites the wellhead of an oil pipeline, causing a fire. While Riley and Bozer protect a nearby village from burning up, Mac, Jack, and Cage work on evading the rebels and putting out the fire. Although the mission is successful, Riley and Bozer face possible disciplinary action for disobeying Matty's order to evacuate."
       },
       "aired": "2017-11-03",
       "external_ids": {
@@ -1467,6 +1739,11 @@
           "source": "wikidata",
           "id": "Q110440106",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1482,6 +1759,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -1495,6 +1775,9 @@
       "title": {
         "de": "Herz und Helden",
         "en": "Duct Tape + Jack"
+      },
+      "overview": {
+        "en": "In Ecuador, Presidential Candidate Hector León (Joseph Castillo-Midyett) is in dire need of a heart transplant, or else the country will become a police-state under Colonel Zarate (Joseph Melendez). While Riley and Cage work on protecting León and preparing him for the surgery, Mac and Jack work on transporting the heart and surgeon Alejandra Rosa (Daniella Alonso) safely to the hospital and avoiding Zarate's soldiers. Meanwhile, there's a robbery at Jack's apartment. Bozer gets help from Phoenix forensics expert Jill in recovering Jack's things, including Jack's father's dog tags."
       },
       "aired": "2017-11-10",
       "external_ids": {
@@ -1512,6 +1795,11 @@
           "source": "wikidata",
           "id": "Q110440107",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1527,6 +1815,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -1541,6 +1832,9 @@
         "de": "Der Turm der blauen Pferde",
         "en": "Packing Peanuts + Fire"
       },
+      "overview": {
+        "en": "The Phoenix Foundation has gained intel on an art dealer named Lemaire who sells rare stolen pieces to fund terrorist groups. Mac and Jack steal an original Franz Marc painting, The Tower of Blue Horses, in order to gain an audience with him, but are conned out of it when dealing with Lemaire's contact. The team, minus Bozer, is able to recover the painting and arrest Lemaire. Meanwhile, Matty enrolls Bozer in a training program for new government agents which he is required to complete as a Phoenix agent. While at training, he discovers a spy selling information about the agent trainees. Also, Riley's dad, Elwood (William Baldwin), meets with her in order to reconnect. Riley is reluctant to do so and keeps this development from Jack, whom she now considers a father figure."
+      },
       "aired": "2017-11-17",
       "external_ids": {
         "imdb": "tt7477962",
@@ -1551,6 +1845,11 @@
           "source": "wikidata",
           "id": "Q110440108",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1562,6 +1861,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1576,6 +1878,9 @@
       "title": {
         "de": "Die Regeln des Spiels",
         "en": "CD-ROM + Hoagie Foil"
+      },
+      "overview": {
+        "en": "The team infiltrates a terrorist group planning to deploy a canister of nerve gas. Cage is caught by the group and concocts a cover story while trying to convince them that the canister they possess is fake. Thus, Mac is required to create a look-alike canister while he and Jack make plans to recover the original. Elsewhere, Bozer tries to pass an interrogation test at the training center, causing him to confront a painful childhood memory. After Riley tells Jack about her father, Jack watches them from afar and finds out that someone wants to kill Elwood. At the end of the episode, Mac views a videotape he found in his father’s burned house. As the song “Father and Son” plays in the background, he discovers a reflection of Matty watching him as a child with his father. He begins to wonder if she is involved in his disappearance."
       },
       "aired": "2017-12-01",
       "external_ids": {
@@ -1593,6 +1898,11 @@
           "source": "wikidata",
           "id": "Q110440109",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1608,6 +1918,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -1621,6 +1934,9 @@
       "title": {
         "de": "Verloren im Eis",
         "en": "War Room + Ship"
+      },
+      "overview": {
+        "en": "Jack finds out from Elwood that, a year ago, Elwood and his partner stole a baseball signed by Jackie Robinson worth 75 thousand dollars. However, Elwood threw the ball into the Hudson when he decided to reform, forgetting to tell his partner. Jack finds out that the person who wants to kill Elwood is the old partner. With help from Riley, they make a fake baseball to give to the partner. At the same time, a ship with 31 students and a teacher named Zoe Kimura (Amy Okuda) is stuck in the Arctic Ocean. MacGyver helps the teacher save the ship while they wait for the coast guard. Unfortunately, a break in the ship’s hull requires the teacher to sacrifice herself. Meanwhile, Bozer and Leanna wake up handcuffed to each other in a hotel room. They must work together to return to the Operative Training Center and pass their final test, which they do, only to learn they must now go their separate ways and never communicate with each other again."
       },
       "aired": "2017-12-08",
       "external_ids": {
@@ -1638,6 +1954,11 @@
           "source": "wikidata",
           "id": "Q110440110",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1653,6 +1974,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -1666,6 +1990,9 @@
       "title": {
         "de": "Unter Mordverdacht",
         "en": "Bullet + Pen"
+      },
+      "overview": {
+        "en": "At the company Christmas party, Mac is arrested by LAPD's Detective Greer (guest star Bruce McGill, Jack Dalton in the original series) for setting off an improvised bomb at a warehouse. Although Jack swears he cleared the building, the dead body of a maintenance man was found in the rubble. To get Mac out of jail without blowing the cover of the Phoenix Foundation, the team must deconstruct the event and prove the maintenance man was already dead before being discarded in the warehouse at a later time. After Cage returns home, she is met in her apartment by Murdoc, who shoots her and leaves her for dead."
       },
       "aired": "2017-12-15",
       "external_ids": {
@@ -1683,6 +2010,11 @@
           "source": "wikidata",
           "id": "Q110440111",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1698,6 +2030,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -1711,6 +2046,9 @@
       "title": {
         "de": "Wiedersehen mit einem Geist",
         "en": "Mac + Jack"
+      },
+      "overview": {
+        "en": "The group figures out Cage is in danger and they rush her to a hospital, staying the entire night until getting word that she will recover. Upon returning to his house with Jack, Mac finds that the house has been rigged with explosives. Seeing a unique combination of triggering device and explosive material, Mac uses his knowledge of the Ghost's patterns to deduce that the bomb in his house was set to distract authorities from an even larger bomb in downtown Los Angeles. Flashbacks reveal how Mac and Jack met in Afghanistan and how their initial hostility bloomed into true friendship."
       },
       "aired": "2018-01-05",
       "external_ids": {
@@ -1736,6 +2074,11 @@
           "source": "wikidata",
           "id": "Q110440113",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1751,6 +2094,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -1765,6 +2111,9 @@
         "de": "Angriffsziel: Pentagon",
         "en": "CO2 Sensor + Tree Branch"
       },
+      "overview": {
+        "en": "While Jack attends his high school reunion to seek revenge on his rival Jimmy (Eddie McClintock) for beating him out for Homecoming King, Mac and the others compete in a drone vehicle competition designed to help injured soldiers get transported off the battlefield safely. Mac runs into an old flame of his, Allie Winthrop (Ashley Tisdale), who once stole the schematics for his first drone. When Allie's drone, Bruno, is hacked and starts racing toward the Pentagon, Mac, Allie, and Bozer must stop it before F-22 jets destroy the drone with Allie trapped inside. Jack realizes that losing the crown was what inspired him to join the Army, CIA, and Phoenix."
+      },
       "aired": "2018-01-12",
       "external_ids": {
         "imdb": "tt7662972",
@@ -1775,6 +2124,11 @@
           "source": "wikidata",
           "id": "Q110440114",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1786,6 +2140,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1801,6 +2158,9 @@
         "de": "Feuer und Flamme",
         "en": "Mardi Gras Beads + Chair"
       },
+      "overview": {
+        "en": "Matty learns that Duke Jacoby, one of Jack's aliases from his time as a CIA agent, has resurfaced. She and Mac accompany Jack to New Orleans and encounter a woman named Dixie (Amy Smart) who is pretending to be Duke's wife and has stumbled upon 16 other CIA aliases. Meanwhile, Riley discovers that Bozer has been using a secure Phoenix communication channel to converse with Leanna."
+      },
       "aired": "2018-01-19",
       "external_ids": {
         "imdb": "tt7593194",
@@ -1811,6 +2171,11 @@
           "source": "wikidata",
           "id": "Q110440115",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1822,6 +2187,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1836,6 +2204,9 @@
       "title": {
         "de": "Gefährliche zweite Chancen",
         "en": "Murdoc + Handcuffs"
+      },
+      "overview": {
+        "en": "One of Murdoc's hired assassins offers Murdoc to the Phoenix Foundation in exchange for $10 million. However, the team runs into trouble after acquiring Murdoc, learning that his mentor Nicholas Helman (guest star Michael Des Barres, Murdoc in the original series) is hell-bent on revenge and searching for him. After Mac, Jack, and Murdoc successfully fend off Helman, Murdoc is allowed to see his son before being imprisoned again, but he and his son escape."
       },
       "aired": "2018-02-02",
       "external_ids": {
@@ -1853,6 +2224,11 @@
           "source": "wikidata",
           "id": "Q110440116",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1868,6 +2244,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -1882,6 +2261,9 @@
         "de": "Flitterwochen",
         "en": "Hammock + Balcony"
       },
+      "overview": {
+        "en": "The Phoenix Foundation is asked by the CIA and Interpol to capture a Serbian war criminal, but the only way to find him is through his son, who recently married an American woman with a known social media presence. Upon learning of the couple's honeymoon at an exclusive winery resort in France, Matty sets up Bozer and Riley as a fake honeymoon couple, along with Mac and, to Bozer's shock, Leanna. Bozer and Leanna wonder if Matty knows of their secret communications. The initial plan is to interrogate the son to find out his father's location, but plans change when the son admits to killing his brother to become his father's right-hand man. Meanwhile, Jack enlists Riley's father and Jill from the Phoenix Foundation to help him break into Matty's house and steal something from her safe. Jack later talks to Mac about what they found and Mac realizes that Matty did know his father and lied to him."
+      },
       "aired": "2018-03-02",
       "external_ids": {
         "imdb": "tt7820776",
@@ -1892,6 +2274,11 @@
           "source": "wikidata",
           "id": "Q110440117",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1903,6 +2290,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1917,6 +2307,9 @@
       "title": {
         "de": "Atomarer Ausflug",
         "en": "Bear Trap + Mob Boss"
+      },
+      "overview": {
+        "en": "As Mac, Jack, Riley, and Bozer meet to discuss Matty's files and Mac's dad, Matty sends Mac, Jack, and Riley to capture a man who has flipped on his Ukrainian mob boss. The chase leads them to the sealed site of the Chernobyl disaster. They find a group that is smuggling out nuclear waste, which can be sold on the black market and turned into dirty bombs. At home, Matty asks Bozer to investigate who broke into her house. Bozer slows his investigation and tries to cover anything that would lead to his friends, even though he suspects Matty already knows who the culprit is. Throughout the episode, there is tension between Mac and Matty because he knows that she lied to him about not knowing his father. Mac asks the group to put off confronting Matty, believing it isn't the right time yet."
       },
       "aired": "2018-03-09",
       "external_ids": {
@@ -1934,6 +2327,11 @@
           "source": "wikidata",
           "id": "Q110440118",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1949,6 +2347,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -1963,6 +2364,9 @@
         "de": "Angriff in der Luft",
         "en": "Riley + Airplane"
       },
+      "overview": {
+        "en": "Matty sends Mac, Jack, and Riley to track down a traitor named Emil Beck by first locating one of Beck's recent contract associates, Owen Palmer. In doing so, the team reconnects with the Colton family of bounty hunters, who are chasing the huge bounty on Beck's head for other crimes he's committed. After some initial hostilities, the teams agree to work together when Matty assures the Coltons they will get paid. They capture Palmer, who gives up information on Beck and is then transported on a commercial jet back to Los Angeles with Riley and Billy Colton guarding him. Mac and Jack then capture Beck, only to learn that what he stole is electronic coding to bring down any airplane. They arrive too late to stop him from sabotaging one jet as a demonstration for his customers -- the very jet with Riley, Billy, and Palmer on it. It is then up to Riley to hack into the jet's software and save herself and all on board."
+      },
       "aired": "2018-03-30",
       "external_ids": {
         "imdb": "tt7771776",
@@ -1973,6 +2377,11 @@
           "source": "wikidata",
           "id": "Q110440119",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1984,6 +2393,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1998,6 +2410,9 @@
       "title": {
         "de": "Fälschungen und Lügner",
         "en": "Benjamin Franklin + Grey Duffle"
+      },
+      "overview": {
+        "en": "Dawn, a.k.a. Dixie, the con artist whom the team met in New Orleans, visits Jack, claiming that a CIA agent's death was not an accident. She also reveals that someone within the CIA codenamed Echo is making fake passports for people. Jack and Dawn visit one passport recipient while Mac and Bozer visit another. Both are forced into a shootout, but capture the suspects. They discover money hidden in the walls, which is actually counterfeit. Matty visits an old friend, CIA Deputy Director Julian Halsey, to identify Echo. The team tracks clues to Lima, Peru. After some trouble with local authorities, they locate the facility making the fake cash and capture someone trying to clear everything out. At Matty's request, they use the suspect's phone to see who tipped him off and a burner phone on Julian's desk rings. He takes Matty captive in his car, which she crashes, allowing the team to find her alive and arrest Julian. As Matty recovers, the team realizes that they are missing money: a million one-dollar bills that the counterfeiters had not yet turned into hundreds. Dawn leaves the money on the porch of a children's home where she once lived."
       },
       "aired": "2018-04-06",
       "external_ids": {
@@ -2015,6 +2430,11 @@
           "source": "wikidata",
           "id": "Q110440121",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2030,6 +2450,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -2043,6 +2466,9 @@
       "title": {
         "de": "Entführung im Wolkenkratzer",
         "en": "Skyscraper – Power"
+      },
+      "overview": {
+        "en": "The Phoenix Foundation learns that a former Navy SEAL who has organized a criminal empire has targeted billionaire Ralph Jericho (Raphael Sbarge). The chase first leads the team to South Korea, but they are too late to catch the criminals leaving on a jet. Mac and Jack have to hijack a private plane owned by an elderly man named Saul (Ed Asner) to tail the other jet, which takes them to Beijing. Riley and Bozer soon also arrive to help. An outgunned Mac and Jack enter a skyscraper where Jericho owns an entire floor and rescue Jericho's young son from the thugs. Then, they must thwart what they suspect is a robbery. But when they find Jericho's safe untouched, they learn that the criminals' plans are more sinister."
       },
       "aired": "2018-04-13",
       "external_ids": {
@@ -2060,6 +2486,11 @@
           "source": "wikidata",
           "id": "Q110440122",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2075,6 +2506,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -2088,6 +2522,9 @@
       "title": {
         "de": "Ein Freund in Not",
         "en": "Wind + Water"
+      },
+      "overview": {
+        "en": "MacGyver, Jack, Riley, and Bozer are in Puerto Rico helping Carlos (Diogo Morgado), Mac's old friend from basic training, rebuild his family's hurricane-damaged home. As they prepare to leave, the team gets wind of a group planning to steal $2 million in relief aid from the bank Carlos manages. They arrive at the bank too late, as Carlos and several others have already been taken hostage by the armed robbers. Mac and the team want to help, but there's a problem: Matty needs them on a plane to Los Angeles to deal with an urgent terrorist matter. Matty buys them some time by having a plane pick up the team in Puerto Rico. Mac intentionally gets himself taken hostage at the bank so he can deal with the matter from the inside."
       },
       "aired": "2018-04-20",
       "external_ids": {
@@ -2105,6 +2542,11 @@
           "source": "wikidata",
           "id": "Q110440123",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2120,6 +2562,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -2133,6 +2578,9 @@
       "title": {
         "de": "Area 51",
         "en": "UFO + Area 51"
+      },
+      "overview": {
+        "en": "Mac and Riley go to a government research facility in Nevada and meet up with Dr. Isaac Herman (Arye Gross), who is studying a mysterious metallic sphere that landed in the desert. As an armed group, led by Porter (Michael Bisping), heads for the facility, Mac discovers that the sphere was a test to determine if a nuclear bomb could be delivered into the U.S. undetected. When the thugs arrive, Herman is shot and wounded. Mac and Riley manage to escape with Herman and decide the closest facility that will have armed protection and medical staff is Area 51. But, when they arrive, they find only two soldiers manning the facility and have to devise other ways to hold off the attackers. Back at the Phoenix Foundation, Matty grills Jack about the break-in at her house. Later, Riley gives Mac a flash drive with information about his father, which she acquired in Nevada using the upgraded security clearance Matty obtained for them."
       },
       "aired": "2018-04-27",
       "external_ids": {
@@ -2150,6 +2598,11 @@
           "source": "wikidata",
           "id": "Q110440124",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2165,6 +2618,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -2178,6 +2634,9 @@
       "title": {
         "de": "Das Wiedersehen",
         "en": "MacGyver + MacGyver"
+      },
+      "overview": {
+        "en": "Mac confronts Matty and quits, telling her he can't work for someone he doesn't trust. She tells him she does not have the authority to approve dismissals, only \"Oversight\" does. Mac then goes to see Oversight, who turns out to be his father, James. James wants to explain to Mac why he couldn't see him all these years, but first he needs Mac's help in disrupting his former partner's cartel in Mexico, which is trying to create a drug that turns humans into the ultimate soldiers. Jack joins them after he arrives trying to find Mac. Back in Los Angeles, Bozer learns that Leanna will be coming to work for the Phoenix Foundation. While James, Mac, and Jack manage to destroy a lab and get back home, James' old partner escapes and is in the wind. Mac makes his peace with Matty, but then tells his father he's quitting using the same line he gave Matty: \"I can't work for someone I don't trust.\""
       },
       "aired": "2018-05-04",
       "external_ids": {
@@ -2199,6 +2658,11 @@
           "source": "wikidata",
           "id": "Q110440125",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2214,6 +2678,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -2227,6 +2694,9 @@
       "title": {
         "de": "50 Millionen Diamanten",
         "en": "Improvise"
+      },
+      "overview": {
+        "en": "With Mac having happily taken on a new life helping a village in Nigeria, he is met by his father, who tells him Jack is in trouble. Video has surfaced of Jack working with the former leader of Belarus, whom he helped to depose and who is now trying to assemble an army to reclaim his position. With help from Bozer, Leanna, and Riley, Mac and his father are able to locate Jack, only to see him captured by the current leader of Belarus. Following a successful mission, Matty tells James MacGyver that the Phoenix Foundation really needs his son and convinces him to make a greater effort towards reconciliation with his son. Meanwhile, Jill has been heading up an investigation into locating Murdoc and is later killed by him."
       },
       "aired": "2018-09-28",
       "external_ids": {
@@ -2248,6 +2718,11 @@
           "source": "wikidata",
           "id": "Q110440126",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2263,6 +2738,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -2277,6 +2755,9 @@
         "de": "Daltons Helden",
         "en": "Bravo Lead + Loyalty + Friendship"
       },
+      "overview": {
+        "en": "Mac officially rejoins the Phoenix team and asks to head up the attempt to capture Murdoc. He soon finds himself helping Jack and his old Delta Force team rescue a fellow member, who is on the run in Honduras after being falsely accused of terrorism. Elsewhere, Matty assigns Leanna, Riley, and Bozer to pilfer the cell phone from a criminal liaison who is in L.A., knowing that the phone will be loaded with contacts from the criminal underworld."
+      },
       "aired": "2018-10-05",
       "external_ids": {
         "imdb": "tt8722322",
@@ -2287,6 +2768,11 @@
           "source": "wikidata",
           "id": "Q110440127",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2298,6 +2784,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2317,6 +2806,9 @@
         "hu": "Bozer, pia és vissza a padba",
         "it": "La confraternita della fenice"
       },
+      "overview": {
+        "en": "Matty has Mac, Bozer, Riley, and Leanna pose as college transfer students to find out who is recruiting students at Western Tech University to unwittingly assist in terrorist operations using new transparent bomb technology. Meanwhile, Jack takes Riley's place providing backup for Billy Colton as he tries to collar a bail jumper, but things don't go so well."
+      },
       "aired": "2018-10-12",
       "external_ids": {
         "imdb": "tt8917338",
@@ -2333,6 +2825,11 @@
           "source": "wikidata",
           "id": "Q106548659",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2347,6 +2844,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2374,6 +2874,9 @@
         "de": "Atemnot",
         "en": "Guts + Fuel + Hope"
       },
+      "overview": {
+        "en": "While Jack is being debriefed by the CIA for his role in Belarus and Leanna is on another assignment, Mac and Riley are left to help a tankerful of liquid oxygen make it to a children's hospital in the Adjara region of southwest Georgia. Complicating the mission are rebel forces blocking the roads and criminals who want to steal the valuable contents of the tanker. Meanwhile, Riley tries to convince Mac to accept his father's lunch invitation."
+      },
       "aired": "2018-10-19",
       "external_ids": {
         "imdb": "tt9035094",
@@ -2394,6 +2897,11 @@
           "source": "wikidata",
           "id": "Q110440133",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2409,6 +2917,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -2422,6 +2933,9 @@
       "title": {
         "de": "Tag der Toten",
         "en": "Dia de Muertos + Sicarios + Family"
+      },
+      "overview": {
+        "en": "Mac and Jack return to Mexico with James to try and capture cartel kingpin Luis Gomez, with the ultimate goal of getting Gomez to reveal the location of James' rogue former partner, Walsh. After capturing Gomez and making preparations to get him out of the country, a cop whose family member was killed by Gomez shoots and kills him in revenge. Elsewhere, Bozer and Riley pose as a suburban couple who have just moved in across the street from Daniel Kettner, a man who is suspected of selling U.S. secrets to China."
       },
       "aired": "2018-10-26",
       "external_ids": {
@@ -2439,6 +2953,11 @@
           "source": "wikidata",
           "id": "Q110440134",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2454,6 +2973,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -2467,6 +2989,9 @@
       "title": {
         "de": "Murdocs Rosenkrieg",
         "en": "Murdoc + MacGyver + Murdoc"
+      },
+      "overview": {
+        "en": "Murdoc forces Mac to help locate his son, Cassian, while revealing he has kidnapped Mac's girlfriend Nasha and is holding her as collateral. Murdoc states his ex-wife, Amber, has escaped from a Serbian prison and is now trying to get her son back. As they track leads to find Cassian in Colombia, Jack and Bozer work to locate the spot where Nasha is being held. Amber double-crosses Murdoc and escapes with millions of dollars but, by that time, Mac has rescued Cassian and arrested Murdoc. Murdoc agrees to return to federal prison in exchange for The Phoenix placing Cassian in a protected home."
       },
       "aired": "2018-11-02",
       "external_ids": {
@@ -2484,6 +3009,11 @@
           "source": "wikidata",
           "id": "Q110440135",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2499,6 +3029,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -2512,6 +3045,9 @@
       "title": {
         "de": "Mattys Geheimnis",
         "en": "Scavengers + Hard Drive + Dragonfly"
+      },
+      "overview": {
+        "en": "After a prominent Senator gets a ransom request over a compromising photo on his old laptop, he comes to Matty for help, knowing that there is an even more critical file on the computer regarding the top-secret \"Project Dragonfly.\" Matty sends Mac, Jack, Bozer, and Riley on a \"needle in a haystack\" mission in Ghana to locate the computer's hard drive in a massive electronics landfill. There, they encounter a 16-year-old girl who works for a ruthless man in an operation that recovers anything valuable from the landfill's contents. After a successful mission, Matty is shown privately viewing a video file on the recovered hard drive. The video shows her husband, Ethan Reigns, announcing that he's about to begin a deep undercover assignment for the CIA on August 7, 2010."
       },
       "aired": "2018-11-09",
       "external_ids": {
@@ -2529,6 +3065,11 @@
           "source": "wikidata",
           "id": "Q110440136",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2544,6 +3085,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -2557,6 +3101,9 @@
       "title": {
         "de": "Späte Rache",
         "en": "Revenge + Catacombs + Le Fantome"
+      },
+      "overview": {
+        "en": "Matty has intelligence that the Ghost Bomber is back and is plotting a major attack. She tasks Mac, Riley, and Bozer with locating and capturing the elusive criminal and they are later joined by British intelligence officer Eileen Brennan (Holland Roden). Brennan claims to have a personal interest in capturing the Ghost, stating he killed her parents, but Mac later discovers that Brennan is Irish and is the Ghost's daughter."
       },
       "aired": "2018-11-16",
       "external_ids": {
@@ -2574,6 +3121,11 @@
           "source": "wikidata",
           "id": "Q110440137",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2589,6 +3141,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -2603,6 +3158,9 @@
         "de": "Probe 234",
         "en": "Specimen 234 + PAPR + Outbreak"
       },
+      "overview": {
+        "en": "Matty orders Mac, Jack, and Bozer to track the disappearance of a deadly virus from the Centers for Disease Control in Atlanta. The chase leads the team to Romania, where a man named Dr. Luka is planning to use the virus to avenge the death of his brother in a mining accident. Elsewhere, Billy takes Riley on a road trip. After encountering a car thief along the way, the trip ends in a surprise for Riley."
+      },
       "aired": "2018-11-30",
       "external_ids": {
         "imdb": "tt9052128",
@@ -2613,6 +3171,11 @@
           "source": "wikidata",
           "id": "Q110440138",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2624,6 +3187,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2638,6 +3204,9 @@
       "title": {
         "de": "Ein neues Leben",
         "en": "Matty + Ethan + Fidelity"
+      },
+      "overview": {
+        "en": "Matty reveals the shocking secret that her husband has been undercover in a criminal organization for eight years; when his status as a CIA agent comes out, Matty needs MacGyver to find and extract her husband before it's too late. The team travels to Cyprus, where Ethan is working undercover for a terrorist organization called S Company. After a successful mission, the team learns that Ethan has a new wife and a young daughter, which he gained to keep his cover. Matty later tells Ethan to go back to his wife and child, stating that they both need him."
       },
       "aired": "2018-12-07",
       "external_ids": {
@@ -2655,6 +3224,11 @@
           "source": "wikidata",
           "id": "Q110440140",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2670,6 +3244,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -2683,6 +3260,9 @@
       "title": {
         "de": "Einer lebt, einer stirbt",
         "en": "Mac + Fallout + Jack"
+      },
+      "overview": {
+        "en": "Mac and Jack's mini-vacation is cut short when Griggs, from Mac's first mission as a part of DXS, abducts them and locks them in a concrete room as revenge for leaving him and another agent during a mission gone wrong in Jakarta. Mac fakes Jack's death to reveal Griggs' identity and knocks him out. Meanwhile, Matty tasks Riley, Bozer, and Leanna with stealing a diamond encoded with terrorist intelligence from a princess in Milan. Bozer asks Leanna to move into a new apartment with him, marking the next stage in their relationship."
       },
       "aired": "2019-01-04",
       "external_ids": {
@@ -2700,6 +3280,11 @@
           "source": "wikidata",
           "id": "Q110440141",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2715,6 +3300,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -2728,6 +3316,9 @@
       "title": {
         "de": "Die Meisterdiebin",
         "en": "Fence + Suitcase + Americium-241"
+      },
+      "overview": {
+        "en": "Riley is tasked with pretending to be master thief Charlotte Cole to catch \"The Fence,\" an underworld criminal. The Fence has Riley steal a dirty bomb hidden in a brief case from Silverwall in Moscow. Matty threatens the real Charlotte to help them stop the bomb from getting in The Fence's hands, in return for not telling her family about her crimes. Aided by Charlotte, the Phoenix team infiltrates Silverwall and finds the bomb. Mac determines that the bomb is made of Americium 241 and defuses it with Charlotte's help. Charlotte double-crosses Mac, handcuffing him to the table and fleeing with the suitcase. The team finds the plane on which Charlotte will return to Los Angeles to give the case to The Fence. To stop this, Riley intercepts the exchange. But since Riley was initially pretending to be Charlotte, this forces The Fence to hesitate when they are held at gunpoint. The Fence reveals that he has Charlotte's family in captivity to determine the real Charlotte Cole. With Riley about to be shot, Mac saves her with a flaming tire trick."
       },
       "aired": "2019-01-11",
       "external_ids": {
@@ -2745,6 +3336,11 @@
           "source": "wikidata",
           "id": "Q110440143",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2760,6 +3356,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -2774,6 +3373,9 @@
         "de": "Überleben in der Wildnis",
         "en": "Wilderness + Training + Survival"
       },
+      "overview": {
+        "en": "Having taken Bozer and Riley to the Washington state wilderness for a survival training session, Mac is captured by a group of criminals. While Riley and Bozer work to locate Mac without the aid of technology, Mac stays alive by assuring the thieves he can locate their stolen crate of cash that was washed away by a storm. Elsewhere, Matty and Jack receive credible evidence that the people Ethan double-crossed while undercover have located him and his family. The two thwart an attack and help Ethan and his family relocate again but, in the process, Ethan's wife Deena learns about his history with Matty. Matty assures Deena that Ethan's life is with her and their child, saying she will not attempt to win him back."
+      },
       "aired": "2019-01-18",
       "external_ids": {
         "imdb": "tt9316418",
@@ -2784,6 +3386,11 @@
           "source": "wikidata",
           "id": "Q110440144",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2795,6 +3402,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2810,6 +3420,9 @@
         "de": "Die Hochzeitsfeier",
         "en": "Father + Bride + Betrayal"
       },
+      "overview": {
+        "en": "Alonzo Olvera, an international black market arms dealer, offers to turn himself in and provide Matty with details of his operation if she will give him safe entry into the United States to walk his only daughter down the aisle on her wedding day. Matty agrees, but has Mac, Jack, Riley, and Bozer pose as wedding guests to make sure Alonzo doesn't try to escape. Armed thugs, thought to be irate arms customers of Alonzo's, storm the wedding reception. After they are captured, Alonzo is found to have been killed via cyanide injection. Mac deduces that a wedding guest, someone very close to Alonzo, is behind the attack. After a successful capture of the perpetrator, Jack tells the group that he is leaving on an open-ended mission to take down international terrorist Tiberius Kovac, who was thought to be killed in an explosion years ago but is very much alive."
+      },
       "aired": "2019-02-01",
       "external_ids": {
         "imdb": "tt9582916",
@@ -2820,6 +3433,11 @@
           "source": "wikidata",
           "id": "Q110440145",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2831,6 +3449,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2845,6 +3466,9 @@
       "title": {
         "de": "Cody gegen die Schmuggler",
         "en": "K9 + Smugglers + New Recruit"
+      },
+      "overview": {
+        "en": "After a surprising introduction to Phoenix's newest recruit, Desi, MacGyver and team are assigned to protect a gun-sniffing dog who has a bounty on its head. During a confrontation with loud gunfire, the dog runs away. Now, the team must find him before someone collects the bounty. They find the dog, but not before he and his trainer are taken by the men who put out the bounty. Fortunately, the people who put out the bounty don't want to kill the dog, but rather use him and his trainer to find the holes in their operation. This buys time for Mac, Desi, and the team to rescue them."
       },
       "aired": "2019-02-15",
       "external_ids": {
@@ -2866,6 +3490,11 @@
           "source": "wikidata",
           "id": "Q110440146",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2881,6 +3510,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -2894,6 +3526,9 @@
       "title": {
         "de": "Systemausfall",
         "en": "Lidar + Rogues + Duty"
+      },
+      "overview": {
+        "en": "The Phoenix must recover the body of a pilot whose plane crashed while testing an experimental laser mapping system that MacGyver designed. It turns out that the pilot is alive, with minor injuries, turning the mission into a search and rescue. Mac and Desi are able to find the pilot and escape local authorities, then locate and arrest the person who sabotaged the pilot's plane. Back home, Riley tries to identify the hacker who tricked a SWAT team into arresting her and Elwood in Riley's home. Matty and Riley discover that it wasn't just Riley's personal information that was compromised, but everyone's at the Phoenix, with the exception of Desi. Now, they must find out who leaked their files, and why, before it's too late."
       },
       "aired": "2019-02-22",
       "external_ids": {
@@ -2911,6 +3546,11 @@
           "source": "wikidata",
           "id": "Q110440147",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2926,6 +3566,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -2940,6 +3583,9 @@
         "de": "Tod im Tresor",
         "en": "Seeds + Permafrost + Feather"
       },
+      "overview": {
+        "en": "Mac, Riley, and Desi head to Greenland, where a man working in a highly secure international seed vault has vanished without a trace. Upon arrival, the team finds a dead body and one packet of seeds missing from a North Korean crate, the seeds being for a pea pod whose plant can be synthesized into a deadly poison. Suspecting a terror plot, the team ultimately locates the escapee, Arthur, only to learn he has a revenge motive instead. At home, Mac has Bozer and Leanna tail his father, suspecting he is hiding something. Mac later finds his dad in a hospital, receiving cancer treatments."
+      },
       "aired": "2019-03-15",
       "external_ids": {
         "imdb": "tt9690582",
@@ -2950,6 +3596,11 @@
           "source": "wikidata",
           "id": "Q110440149",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2961,6 +3612,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2975,6 +3629,9 @@
       "title": {
         "de": "Der Psychopath und sein Lehrer",
         "en": "Murdoc + Helman + Hit"
+      },
+      "overview": {
+        "en": "Phoenix learns of a hit that is apparently the work of Nicholas Helman, presumed to have been previously killed by Murdoc. After discovering that Helman has been hired to kill members of a Hong Kong cartel that were planning to turn state's evidence, the team goes to the Phoenix black site to seek Murdoc's help in locating his former mentor. The cartel hits are discovered to be a plot conceived by Murdoc himself, who used his son's visits to breach the black site's security system and lure Helman to him. In a scuffle between Murdoc, Bozer, and Helman, both Bozer and Helman are shot while Murdoc escapes. However, Murdoc is later captured by Mac and his father. As additional punishment, Murdoc is forced to share an adjoining cell with Helman, who survived the shooting, as did Bozer."
       },
       "aired": "2019-04-05",
       "external_ids": {
@@ -2992,6 +3649,11 @@
           "source": "wikidata",
           "id": "Q110440150",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3007,6 +3669,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -3021,6 +3686,9 @@
         "de": "Grenzerfahrungen",
         "en": "Friends + Enemies + Border"
       },
+      "overview": {
+        "en": "Out of contact with the Phoenix due to their cell phones being lost in a scuffle in Bosnia, Mac and Desi happen upon a truck that has fallen into a sinkhole, trapping a family and a badly injured border guard. While helping the family get out of danger, Mac learns they are Syrian and the border guard was shot by a rogue group trying to keep Syrians out of the country. Back in Los Angeles, Bozer is thrilled that Mac's father is letting him drive his new company vehicle with all the bells and whistles. But, upon pressing the brake to start the vehicle, Bozer realizes he's triggered a bomb that will go off if he releases the brake. Riley eventually disables the bomb by hacking into the vehicle's CAN bus, but now Phoenix must try to figure out who wants Oversight killed."
+      },
       "aired": "2019-04-12",
       "external_ids": {
         "imdb": "tt9690588",
@@ -3031,6 +3699,11 @@
           "source": "wikidata",
           "id": "Q110440151",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3042,6 +3715,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3056,6 +3732,9 @@
       "title": {
         "de": "Die No-Go-Challenge",
         "en": "No-Go + High-Voltage + Rescue"
+      },
+      "overview": {
+        "en": "Upon learning of the disappearance of a young couple in Bogotá, James sends Mac, Desi, Riley, and Bozer to find them after the state department refuses to help due to the couple's participation in dangerous and illegal 'No-go' challenges. After completing one of the challenges, things take a turn when the team realizes human traffickers have been using the No-go challenges to prey on the participants. Meanwhile, after upgrading Sparky the Robot with emotion analysis software, Bozer and Riley discover Mac and Desi are attracted to one another, making Bozer worry about his best friend."
       },
       "aired": "2019-04-26",
       "external_ids": {
@@ -3073,6 +3752,11 @@
           "source": "wikidata",
           "id": "Q110440152",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3088,6 +3772,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -3101,6 +3788,9 @@
       "title": {
         "de": "Hochverrat",
         "en": "Treason + Heartbreak + Gum"
+      },
+      "overview": {
+        "en": "After Matty's ex-husband, Ethan, reaches out to her to help him save his wife and daughter from his old boss, she goes off the grid to steal a classified list of operatives as a ransom payment, resulting in Ethan kidnapping the director of the CIA. Mac, Desi, and Bozer also go off the grid to help locate Ethan's family before the ransom is made, but they only manage to locate Ethan's wife, not his daughter. They are able to stall for time when James appears and helps them take down the criminal leader responsible, saving Ethan's daughter. However, due to his actions against the CIA, Ethan goes to prison for treason. Meanwhile, Riley travels to Paris to help Billy and Mama Colton capture two international fugitives for their roles in terrorist activities. However, Riley discovers Billy has been cheating on her. While the mission was a success, she breaks up with Billy, as she cannot trust him anymore."
       },
       "aired": "2019-05-03",
       "external_ids": {
@@ -3118,6 +3808,11 @@
           "source": "wikidata",
           "id": "Q110440153",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3133,6 +3828,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -3147,6 +3845,9 @@
         "de": "Auge um Auge",
         "en": "Mason + Cable + Choices"
       },
+      "overview": {
+        "en": "A sophisticated bomb draws in the Phoenix team and a bomb squad, and leads to Mac's old friend Charlie being held in a booby-trapped elevator. The device is found to be the work of Elliot Mason (Peter Weller), a former military special operations officer who has gone rogue. Mac does all he can to disable the booby trap, but Mason has anticipated his moves and offers Mac a choice: save his friend or allow a hundred innocent people to die from another bomb he has set. Charlie sacrifices himself to let Mac off the hook, after which Mason reveals a grudge he holds against James MacGyver for ordering an extraction mission that caused the death of Mason's son. As a result, he says he will continue to torment Angus MacGyver by forcing him to make painful choices. James then admits to his son that he did order the extraction mission, which was done to save Angus himself."
+      },
       "aired": "2019-05-10",
       "external_ids": {
         "imdb": "tt9690596",
@@ -3157,6 +3858,11 @@
           "source": "wikidata",
           "id": "Q110440155",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3168,6 +3874,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3182,6 +3891,9 @@
       "title": {
         "de": "Tödlicher Torpedo",
         "en": "Fire + Ashes + Legacy = Phoenix"
+      },
+      "overview": {
+        "en": "Ex MI6 agent-turned-private military contractor Russ Taylor recruits former Phoenix Foundation members Mac, Riley, Bozer, Matty, and Desi to hunt down a bioweapon that will likely be used for a devastating attack on a major U.S. city. The man in charge of the weapon, Martin Bishop, reveals a mysterious organization that is planning multiple catastrophes to get the attention of world leaders. Bishop then kills himself with a poison pill. After Mac and the team successfully stop the weapon from doing any damage, Taylor proposes rebooting the Phoenix Foundation as a privately funded entity."
       },
       "aired": "2020-02-07",
       "external_ids": {
@@ -3203,6 +3915,11 @@
           "source": "wikidata",
           "id": "Q110440156",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3218,6 +3935,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -3231,6 +3951,9 @@
       "title": {
         "de": "Projekt Quirk",
         "en": "Red Cell + Quantum + Cold + Committed"
+      },
+      "overview": {
+        "en": "Department of Defense General John Acosta recruits MacGyver to steal a highly classified project from a military lab in order to find the flaws in its security. But when it's discovered that the general is planning an attack using the weapon, the team must stop Acosta before the weapon is uploaded while also trying to rescue the general's kidnapped daughter and grandson. When the two are rescued, the kidnapper kills himself after revealing his association with Martin Bishop's group. Meanwhile, Riley expresses concern about Mac and Desi's breakup, citing that the group has this \"Phoenix Curse\" about relationships. In reality, Riley already has another boyfriend that no one knows about except Matty."
       },
       "aired": "2020-02-14",
       "external_ids": {
@@ -3252,6 +3975,11 @@
           "source": "wikidata",
           "id": "Q110440158",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3267,6 +3995,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -3280,6 +4011,9 @@
       "title": {
         "de": "Steuerlos am Himmel",
         "en": "Kid + Plane + Cable + Truck"
+      },
+      "overview": {
+        "en": "While aboard their jet, MacGyver and the team discover a private plane in which the pilot, flying with his young son, has suffered a heart attack. Mac and Desi board the plane mid-flight and discover that the medical emergency was perpetrated. During the rescue, Russ and Matty disagree over who has the ultimate authority to make critical judgment calls during an active operation. Russ later agrees that Matty is more qualified to do so."
       },
       "aired": "2020-02-21",
       "external_ids": {
@@ -3301,6 +4035,11 @@
           "source": "wikidata",
           "id": "Q110440159",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3316,6 +4055,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -3329,6 +4071,9 @@
       "title": {
         "de": "Wettlauf mit der Zeit",
         "en": "Windmill + Acetone + Celluloid + Firing Pin"
+      },
+      "overview": {
+        "en": "When a building explodes in a village in Germany, Mac discovers the cause was a defective time-release bomb from World War II. Mac finds another bomb that hasn't been detonated yet, so he and Riley try to extract it without setting it off. Meanwhile, Desi works to save one of the victims in the rubble while Russ is concerned about Bozer's role on the team. Mac finally finds out that Riley is dating someone. He also hints at his feelings for Riley. They later find out that the mysterious organization was established in the 1940s under the name \"CODEX.\""
       },
       "aired": "2020-02-28",
       "external_ids": {
@@ -3346,6 +4091,11 @@
           "source": "wikidata",
           "id": "Q110440160",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3361,6 +4111,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -3374,6 +4127,9 @@
       "title": {
         "de": "Der Kaufmann",
         "en": "Soccer + Desi + Merchant + Titan"
+      },
+      "overview": {
+        "en": "The team finally plays offense against CODEX by planning to take down their source of income, \"The Merchant,\" who rigs women's soccer games in Milan, Italy. Desi goes undercover as a member of the soccer team and The Merchant takes the bait, asking her to throw the game. The team finds out that The Merchant is going to have a meeting with the leader of CODEX, \"Titan.\" Russ wants to get to Titan, but things go bad when The Merchant plants an electronic chip in Desi that will electrocute her if she fails to intentionally miss a penalty kick. Mac devises a way to save Desi while the rest of the team tries to catch The Merchant and Titan. They save Desi, but The Merchant and Titan escape. In the end, they are shocked to learn that Titan appears to be Matty."
       },
       "aired": "2020-03-06",
       "external_ids": {
@@ -3391,6 +4147,11 @@
           "source": "wikidata",
           "id": "Q110440161",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3406,6 +4167,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -3420,6 +4184,9 @@
         "de": "Deal mit dem Teufel",
         "en": "Right + Wrong + Both + Neither"
       },
+      "overview": {
+        "en": "The team determines that Matty is not \"Titan\" and learns that CODEX hacked their servers to plant the fake evidence. While on a plane, Russ listens to a voicemail from his former love, Emilia, who asks him for help. He learns that Emilia was kidnapped by the same Eastern European rebels he fought during his military contract days. He then takes the Phoenix team to a small, impoverished town just across the Ukrainian border to rescue Emilia and rid the town of the rebels for good. In the end, the team saves Emilia and shuts down the rebels' illegal operation before Russ pays the rebels to leave the town."
+      },
       "aired": "2020-03-13",
       "external_ids": {
         "imdb": "tt10999280",
@@ -3430,6 +4197,11 @@
           "source": "wikidata",
           "id": "Q110440163",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3441,6 +4213,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3456,6 +4231,9 @@
         "de": "Mörderisches Date",
         "en": "Mac + Desi + Riley + Aubrey"
       },
+      "overview": {
+        "en": "Mac and Desi witness the murder of the restaurant owner by Chinese Triad hitmen, while on a double date with Riley and her boyfriend Aubrey. The hitmen kidnap Riley and Aubrey due to a $2 million debt, as Aubrey confesses to Riley that he co-owns the restaurant. After Aubrey sees his accounts have been emptied, Riley says she can use her hacking skills to locate the money. In the end, Aubrey breaks up with Riley over her dishonesty about her job, so she moves in with Mac. Meanwhile, Matty visits James MacGyver in his hospital room to tell him about the CODEX situation. He tells her to look up something called File 47, which he describes as \"the end of the world.\""
+      },
       "aired": "2020-03-27",
       "external_ids": {
         "imdb": "tt11564948",
@@ -3466,6 +4244,11 @@
           "source": "wikidata",
           "id": "Q110440164",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3477,6 +4260,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3491,6 +4277,9 @@
       "title": {
         "de": "Akte 47",
         "en": "Father + Son + Father + Matriarch"
+      },
+      "overview": {
+        "en": "When Mason resurfaces, Mac and his father must put aside their feud and catch him once and for all, but they soon realize it was set up by CODEX, forcing all three to work together to escape. They get caught by CODEX and finally meet \"Titan,\" who turns out to be Mac's aunt, Gwendolyn \"Gwen\" Hayes, a former DXS Agent thought to have been killed. She explains that the state of the world has forced scientists to \"play God\" and wipe out one-quarter of the earth's population to preserve its long-term future. She tries to persuade Mac to join her but fails. Mason and James make a plan to destroy the place after Mac is safe, but James is forced to manually trigger the blast and is presumed dead. Mac survives alongside Mason, who then flees again. Meanwhile, The Phoenix is ambushed by the CIA, who found out Matty was inquiring about File 47. After thwarting the CIA, Matty finally tells the team about File 47, stating that all who worked on it were presumed dead except one: Gwen."
       },
       "aired": "2020-04-03",
       "external_ids": {
@@ -3508,6 +4297,11 @@
           "source": "wikidata",
           "id": "Q110440165",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3523,6 +4317,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -3537,6 +4334,9 @@
         "de": "Kernschmelze",
         "en": "Code + Artemis + Nuclear + N3mesis"
       },
+      "overview": {
+        "en": "When Los Angeles County has a blackout, Riley discovers that \"N3MESIS,\" an old code developed by her and two of her hacker friends, Kai and Peyton, is being used to hack a nuclear power plant. Riley tracks down Peyton to get the master key. Riley is able to reboot the power plant computers but, during the reboot, someone takes over the computers and starts a sequence to trigger a meltdown. While Mac and the team devise a contraption to provide core cooling and buy time, Riley and Desi locate Kai, who was caught on video hacking the county power grid. Kai says she was paid by someone, who turns out to be Peyton, having orchestrated the attack to expose weaknesses in the plant's security. Although they save the city from a meltdown, Mac is forced to sacrifice the power plant supervisor's life while he was trying to close down the nitrogen tubes manually. Riley visits Kai in prison and thanks her for helping take down Peyton. Mac and Russ watch a video that James MacGyver left in case of his death. He gives them a string of numbers, after which the USB drive and laptop self-destruct."
+      },
       "aired": "2020-04-10",
       "external_ids": {
         "imdb": "tt11635198",
@@ -3547,6 +4347,11 @@
           "source": "wikidata",
           "id": "Q110440166",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3558,6 +4363,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3572,6 +4380,9 @@
       "title": {
         "de": "Shiva",
         "en": "Tesla + Bell + Edison + Mac"
+      },
+      "overview": {
+        "en": "The team learns that the secret code James left leads to the address of a remote home where Nikola Tesla himself was building a superweapon. When CODEX ambushes them at the old house, it causes Mac to lose his short-term memory. Mac undergoes a dangerous memory treatment, transporting him back to a house in the 1920s where he encounters an old school bully, the power plant supervisor who was sacrificed (from the previous episode), Thomas Alva Edison, Alexander Graham Bell, his mother Ellen (whom he learns supported File 47), and even his evil self before he meets Tesla to get the answers his memory lost. Meanwhile, Russ, Desi, and Riley work without Mac to find the superweapon before CODEX does. They find it in an abandoned mine and learn that it's a type of electromagnetic ray gun. A recovered Mac gets on the phone with the team and helps them arm and use the weapon, which thwarts all the CODEX soldiers except Scarlett, who escapes. The episode closes with Desi making dinner for Mac in his home, as Mac looks at a window and sees his evil self smiling back at him."
       },
       "aired": "2020-04-17",
       "external_ids": {
@@ -3589,6 +4400,11 @@
           "source": "wikidata",
           "id": "Q110440167",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3604,6 +4420,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -3617,6 +4436,9 @@
       "title": {
         "de": "Der Gesang der Vögel",
         "en": "Psy-Op + Cell + Merchant + Birds"
+      },
+      "overview": {
+        "en": "Having captured The Merchant in China, The Phoenix drugs him and brings him back to L.A., where Russ concocts an elaborate simulation to make The Merchant think he's in a Chinese prison with Mac for a cellmate. Pretending that Aunt Gwen convinced him to join CODEX, Mac tries to get The Merchant to reveal the location of their bunker. However, The Merchant figures out the simulation and gets a coded message out to CODEX, who plans to storm the building. After a bloody battle, The Merchant is taken away in a car, but it's revealed his captors are Russ and Bozer. Russ reveals they intercepted CODEX earlier and the battle The Merchant witnessed was staged. Riley realizes that she likes Mac, which Bozer knows. Mac later visits the imprisoned Merchant and asks how he almost believed in Mac's commitment to join CODEX. The Merchant says Mac sounded truly conflicted about his ideals."
       },
       "aired": "2020-04-24",
       "external_ids": {
@@ -3634,6 +4456,11 @@
           "source": "wikidata",
           "id": "Q110440168",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3649,6 +4476,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -3663,6 +4493,9 @@
         "de": "Staatsfeind",
         "en": "Loyalty + Family + Rogue + Hellfire"
       },
+      "overview": {
+        "en": "Russ questions Mac's loyalties when bio-feedback reveals he wasn't lying in his conversations with The Merchant. Mac insists he was playing a role, but Desi is also suspicious. Russ and Matty visit the White House to enlist military support to stop CODEX for good. Mac vehemently disagrees with a planned missile strike, knowing there are children and innocent people on the CODEX compound after conversations with Gwen. Gwen also revealed that Mac's mother did not die of cancer, but was murdered by the U.S. government. Mac goes rogue, certain that the best way to stop CODEX is to join them and convince them there are other ways to achieve their goals. He takes Scarlett out of custody to help him enter the compound and they are later joined by Riley. The three obtain Tesla's Shiva weapon on the way and use it to thwart the incoming missile. Gwen welcomes Mac and Riley into CODEX."
+      },
       "aired": "2020-05-01",
       "external_ids": {
         "imdb": "tt11435858",
@@ -3673,6 +4506,11 @@
           "source": "wikidata",
           "id": "Q110440169",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3684,6 +4522,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3698,6 +4539,9 @@
       "title": {
         "de": "Apokalypse",
         "en": "Save + The + Dam + World"
+      },
+      "overview": {
+        "en": "At the CODEX underground compound, Mac meets with Gwen's boss Leland. Mac and Riley are then given a transport assignment and, though they are kept in the dark about the group's plans, Mac deduces they have some kind of nuclear device. Along the way, they are confronted by Russ and Desi at gunpoint. Mac is able to convince them he's still on their side, but the meeting is captured by a CODEX camera. Leland shows the footage to Gwen and states that Mac and Riley will be killed when they get to their fake destination, along with members of Gwen's team. Mac is able to convince Gwen to help him save the world. Mac figures out that the nuke will be used to trigger the massive volcano that rests under Yellowstone National Park by blowing up a dam and forcing water down a thousand-mile drilled passage. He concludes that they can't keep the bomb from exploding, but he can disable the nuclear reaction. Unfortunately, his timing device is destroyed in a scuffle, so Gwen volunteers to trigger Mac's device manually, sacrificing herself. Reunited with The Phoenix, Mac arranges a Senate hearing wherein he presents his mother's climate change research."
       },
       "aired": "2020-05-08",
       "external_ids": {
@@ -3719,6 +4563,11 @@
           "source": "wikidata",
           "id": "Q110440170",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3734,6 +4583,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -3748,6 +4600,9 @@
         "de": "Refugium für die Unterwelt",
         "en": "Resort + Desi + Riley + Window Cleaner + Witness"
       },
+      "overview": {
+        "en": "The Phoenix team tries to locate Paula Matos, who worked the legitimate businesses for international arms dealer Gustavo Salazar before he forced her to the criminal side. They learn she is likely being held in the Zurich Grand Hotel, which is really a front international criminals use to hide out. After Mac and Russ convince Vincent Broulee, the son of the hotel's owner, to get them access, Matty sends Desi and Riley to check in under the guise of being cyber criminals. Mac and Russ eventually follow, but Vincent double-crosses them, putting the entire team in danger."
+      },
       "aired": "2020-12-04",
       "external_ids": {
         "imdb": "tt12272192",
@@ -3758,6 +4613,11 @@
           "source": "wikidata",
           "id": "Q110440171",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3769,6 +4629,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3783,6 +4646,9 @@
       "title": {
         "de": "Viro-486",
         "en": "Thief + Painting + Auction + Viro-486 + Justice"
+      },
+      "overview": {
+        "en": "After an MI6 agent Russ mentored is killed when she tries to keep a deadly bioweapon from falling into the hands of terrorists, the entire Phoenix team works on a retrieval plan with one addition: notorious cat burglar Jess Miller. Unable to pull off the heist herself due to having a prosthetic leg from a past injury, Miller is asked to train Desi. Despite the timeline being moved up, cutting her training short, Desi performs flawlessly, but the vial containing the virus has been moved. This forces the team to use one of Miller's other skills while Mac improvises."
       },
       "aired": "2020-12-11",
       "external_ids": {
@@ -3804,6 +4670,11 @@
           "source": "wikidata",
           "id": "Q110440172",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3819,6 +4690,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -3832,6 +4706,9 @@
       "title": {
         "de": "General Ma",
         "en": "Eclipse + USMC-1856707 + Step Potential + Chain Lock + Ma"
+      },
+      "overview": {
+        "en": "After Mac and Riley successfully retrieve the plans for a suitcase nuke thought to be ordered by CODEX leader Leland, Russ is tailed on his drive home and abducted. Russ is forced to make a video and Riley catches a glimpse of CODEX soldier Roman, thought to be dead. Russ says CODEX wants a mercenary named Eric Andrews in exchange for Russ' freedom while, off-camera, Leland gets Russ to reveal the location of a scepter that Mac's Aunt Gwen had before she perished. With the FBI refusing to help, Mac and Desi break Andrews, known in Southeast Asia as \"General Ma\" (demon), out of the prison where he's been since 1985. With Andrews becoming an ally, Mac and Desi rescue Russ. Back home, Russ reveals he told a half-truth about the scepter's location, then reveals it to the team and shows that it contains electronic files of all CODEX's plans."
       },
       "aired": "2020-12-18",
       "external_ids": {
@@ -3849,6 +4726,11 @@
           "source": "wikidata",
           "id": "Q110440175",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3864,6 +4746,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -3877,6 +4762,9 @@
       "title": {
         "de": "Gefährliche Erinnerungen",
         "en": "Banh Bao + Sterno + Drill + Burner + Mason"
+      },
+      "overview": {
+        "en": "After Mac and Desi visit Desi's parents, they discover that Desi's brother, a medical examiner, is being forced to list a murder victim's death as a suicide. The people making the request have threatened to kill his parents if he doesn't cooperate. Although Desi's true profession remains a mystery to her family, she assures her brother that she and Mac can help. Elsewhere, Russ and Matty attend an awards ceremony where they try to recruit a teenage genius. Shortly after, they notice the teen being followed by what the team is later able to identify as FBI agents. To find out what agent may have gone rogue, they reluctantly consult Elliot Mason, who turns out to have a connection to the teen."
       },
       "aired": "2021-01-08",
       "external_ids": {
@@ -3894,6 +4782,11 @@
           "source": "wikidata",
           "id": "Q110440176",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3909,6 +4802,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -3922,6 +4818,9 @@
       "title": {
         "de": "Die Wildnis der Spiegel",
         "en": "Jack + Kinematics + Safe Cracker + MgKNO3 + GTO"
+      },
+      "overview": {
+        "en": "Jack Dalton's body is returned to the US after he is killed in pursuit of international terrorist Tiberius Kovac in Zagreb, Croatia. Kovac is said to have blown up himself and Jack rather than be captured. The team has little time to mourn, as Mac receives a coded postcard that Jack ordered to be sent upon his death. The card is from Jack's alias \"Ozzy Ulrich\" and references the \"wilderness of mirrors,\" which Russ recognizes as code for deception. The team heads to Zagreb, where they are double-crossed by local contact Anya Vitez (Bojana Novakovic), whom Russ knows from the British Consulate in Croatia. They soon learn that Tiberius Kovac never existed and was instead created by Anya to cover her criminal enterprises."
       },
       "aired": "2021-01-15",
       "external_ids": {
@@ -3939,6 +4838,11 @@
           "source": "wikidata",
           "id": "Q110440177",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3954,6 +4858,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -3967,6 +4874,9 @@
       "title": {
         "de": "Quarantäne",
         "en": "Quarantine + N95 + Landline + Telescope + Social Distance"
+      },
+      "overview": {
+        "en": "As Mac, Bozer, and Riley are quarantined at Mac's house, they come across shady business at a neighbor's house. Mac is overtaken by a thug and learns from the neighbors that their son, who runs a cleaning business currently disinfecting a closed shopping mall, has been threatened by the thug's crew. Mac deduces the criminals' plan to impersonate the cleaning crew and rob a jewelry store in the mall. After getting free, he calls in Desi to assist Bozer, Riley, and himself in thwarting the robbery and ending the threat. Meanwhile, a casual fling between Russ and his former colleague Sofia turns into a 28-day quarantine. Sofia discovers research Russ is doing on an old treasure and he later learns that Sofia took photos of the research and fled."
       },
       "aired": "2021-01-22",
       "external_ids": {
@@ -3984,6 +4894,11 @@
           "source": "wikidata",
           "id": "Q110440178",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -3999,6 +4914,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -4012,6 +4930,9 @@
       "title": {
         "de": "Das Gift der Schlange",
         "en": "Golden Lancehead + Venom + Pole Vault + Blood + Baggage"
+      },
+      "overview": {
+        "en": "Mac has been secretly working with his college friend Frankie alongside two other colleagues to develop a cure for cancer using a rare snake venom. Mac gets a call from Desi, who is still having trust issues following the CODEX mission and tailed him, and he goes outside to explain to her. When the two return to the lab, they find it ransacked with the two lab assistants dead and Frankie missing, and soon learn that the snake venom could be used as a bio-weapon. What ensues is a race to beat the clock involving Phoenix, the Department of Defense, and a middleman who betrayed his country to take a higher payment from a criminal element. The rogue agent is later revealed by Matty to have been paid by CODEX."
       },
       "aired": "2021-02-05",
       "external_ids": {
@@ -4029,6 +4950,11 @@
           "source": "wikidata",
           "id": "Q110440179",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -4044,6 +4970,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -4057,6 +4986,9 @@
       "title": {
         "de": "Operation Harpyie",
         "en": "SOS + Hazmat + Ultrasound + Frequency + Malihini"
+      },
+      "overview": {
+        "en": "Phoenix is visited by former Hawaii Five-0 member Jerry Ortega, who once helped Mac and is known for his conspiracy theories. Ortega has discovered some recruitment efforts by CODEX that he thinks may be valuable. However, Mac and Desi are pulled away by Matty for a case of a personal nature. Her friend and former mentor, a cold war hero, has reached out about strange illnesses among his staff. Back home, Ortega learns of a bomb request from CODEX and Russ realizes Jerry is the best person to impersonate a bomb maker. During the meet, Russ and Bozer are able capture four CODEX members, while Ortega grabs a flash drive off one member. Russ learns from the flash drive that the CODEX recruiting efforts are more widespread than anyone thought."
       },
       "aired": "2021-02-12",
       "external_ids": {
@@ -4074,6 +5006,11 @@
           "source": "wikidata",
           "id": "Q110440181",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -4089,6 +5026,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -4102,6 +5042,9 @@
       "title": {
         "de": "Codex 2.0",
         "en": "Rails + Pitons + Pulley + Pipe + Salt"
+      },
+      "overview": {
+        "en": "The Phoenix team learns that two U.S. soldiers transporting a hard drive containing DOD intel through Uzbekistan are in danger. When Mac, Riley, and Desi arrive, they are surprised to see an American leading the group trying to steal the hard drive. Mac makes a highly risky move to keep the intel from being communicated, leading Desi and others to feel like he is trying to prevent any more friends from getting hurt after the tragedies with Jimmy, Gwen, and Jack. Russ and Bozer receive information that CODEX leader Leland may be behind the hard drive theft but, after figuring out where he is, they find his dead, burned body. Russ deduces that the reason they are seeing so many random acts from CODEX recently is because the many members and factions are fighting to fill the leadership void."
       },
       "aired": "2021-02-19",
       "external_ids": {
@@ -4119,6 +5062,11 @@
           "source": "wikidata",
           "id": "Q110440182",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -4134,6 +5082,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -4148,6 +5099,9 @@
         "de": "Alte Bekannte",
         "en": "Diamond + Quake + Carbon + Comms + Tower"
       },
+      "overview": {
+        "en": "Mac's plans to propose to Desi are interrupted when Matty and Russ learn a CODEX-wide communication has originated from Mexico City. When Mac, Desi, and Riley arrive, Mac finds that Murdoc is calling the shots, later discovering that Eric \"General Ma\" Andrews (Ep. 5.3) broke Murdoc out of their dark site. When Desi and Riley are detained and Mac is cornered, the group learns the ultimate plan when a web meeting with all the CODEX cell leaders begins: Andrews plans to assassinate Mac on camera as a means of ensuring his election to replace Leland as CODEX leader. During the caper, Murdoc reveals some big secrets within Phoenix that he learned, such as Riley's feelings for Mac and some tragic news about Leanna that Russ has kept from Bozer."
+      },
       "aired": "2021-03-05",
       "external_ids": {
         "imdb": "tt14071128",
@@ -4158,6 +5112,11 @@
           "source": "wikidata",
           "id": "Q110440183",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -4169,6 +5128,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -4183,6 +5145,9 @@
       "title": {
         "de": "Tödliche Luft",
         "en": "C8H7ClO + Nano-Trackers + Resistance + Maldives + Mind Games"
+      },
+      "overview": {
+        "en": "When the leader of a freedom fighter group in the Republic of Srpska goes missing, Mac and Riley head there to find him, only to learn of a large underground syndicate that uses nanotech to track the protestors. They fight to save the protestors, while Russ works to disable the tracking software that was developed by a former MI6 professor he knows from his past. Working with his new assistant, Parker, and \"acting director\" Bozer (so titled because Matty is busy in D.C.), Russ juggles assisting Mac and Riley while Desi is on a separate mission in the Andes. All of this happens under the watch of the Minister of Defense from the UK, who is here because of an agreement of collaboration between the American DOD and British Ministry. Originally, she declines to work with the Phoenix because she always gets left out by Russ. She changes her mind after witnessing the performance of the whole Phoenix team. Although he and Riley are successful, Mac later finds Chinese serial numbers in the nano tracking devices."
       },
       "aired": "2021-03-26",
       "external_ids": {
@@ -4200,6 +5165,11 @@
           "source": "wikidata",
           "id": "Q110440184",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -4215,6 +5185,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -4228,6 +5201,9 @@
       "title": {
         "de": "Die Hochzeit",
         "en": "Royalty + Marriage + Vivaah Sanskar + Zinc + Henna"
+      },
+      "overview": {
+        "en": "Mac, Desi, and Russ go undercover at a royal Indian wedding to protect a princess whose causes are opposed by multiple groups. However, the real threat appears to be someone much closer. While there, Russ runs into Sofia and presses her about why she left suddenly when they were quarantined. Sofia ultimately admits to having interest in pursuing the Incan treasure that Russ has been researching for decades. Back home, Matty and Parker work to uncover the source of the nano trackers that are still inside Mac and Riley. Also, Bozer becomes suspicious of Riley when he sees evidence that she has reconnected with her old hacking network."
       },
       "aired": "2021-04-02",
       "external_ids": {
@@ -4245,6 +5221,11 @@
           "source": "wikidata",
           "id": "Q110440185",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -4260,6 +5241,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -4274,6 +5258,9 @@
         "de": "350 PS für die Mafia",
         "en": "Barn Find + Engine Oil + La Punzonatura + Lab Rats + Tachometer"
       },
+      "overview": {
+        "en": "When an antique car connected to a former head of the Mafia is found in a barn, Mac & Desi go to Italy to find the car to prove that the head of the Mafia is not dead, but their mission goes sideways when they get accused of murder by the local police and their captain, who has a history with the Mafia. Things get worse when soon they discover that both of Mac's hands are paralyzed from the side effects of the nano tracker inside him and Riley. Mac and Desi meet with Russ and Riley at San Marzano and, with the help of the local mechanic group, hold a car show in the city to flush out the head of the Mafia. At the end of the episode, while Matty is busy looking at the dealer of the nano tracker thanks to Riley hacking the dealer's webcam, she sees the dealer get shot and murdered right before the murderer cuts the transmission directly."
+      },
       "aired": "2021-04-09",
       "external_ids": {
         "imdb": "tt14312002",
@@ -4284,6 +5271,11 @@
           "source": "wikidata",
           "id": "Q110440187",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -4295,6 +5287,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -4310,6 +5305,9 @@
         "de": "Der Tod kommt langsam",
         "en": "H2O + Orthophosphates + Mission City + Corrosion + Origins"
       },
+      "overview": {
+        "en": "Mac, Desi, and Bozer visit the home of Bozer's parents after learning that Bozer's Aunt Pamela passed away when her vehicle ran off the road into a river. Mac discovers that Pamela had ingested an unusual amount of chlorine, indicating she was drowned somewhere else first. Mac and Desi follow up on the possibility that Pamela was about to expose a cover-up involving the municipal water supply. Meanwhile, Bozer tries to protect his mother, Lauretta, after a chase convinces him that she is the next target. Lauretta soon learns that Pamela secretly sent her damning evidence on the culprits. Elsewhere, Riley investigates the company that manufactured the nano trackers, visiting the founder, Dr. Basco Fox, under the guise of looking for employment. She later uses her hacking group to remove evidence from the building, without permission from Matty or Russ. Security footage retrieved shows a dismissed employee stealing materials on his way out."
+      },
       "aired": "2021-04-16",
       "external_ids": {
         "imdb": "tt14312004",
@@ -4320,6 +5318,11 @@
           "source": "wikidata",
           "id": "Q110440188",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -4331,6 +5334,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -4345,6 +5351,9 @@
       "title": {
         "de": "Gedankenkontrolle",
         "en": "Abduction + Memory + Time + Fireworks + Dispersal"
+      },
+      "overview": {
+        "en": "The team learns that Orson Marcato is behind the theft of the nano trackers that are inside Mac and Riley. After disappearing for a day during a preliminary fact-finding excursion, Mac and Riley turn up in a cornfield with no recollection of where they were. Memory exercises (and later video evidence) lead them to realize they were the subjects of experiments to see if the nano trackers could be manipulated to control their physical actions. By questioning Marcato's assistant, they learn that the U.S. government is behind the experiments. Matty confirms this during a meeting in D.C., as the team rushes to prevent nano trackers from being pushed into hundreds of U.S. soldiers and their families at a D.C. rally. After successfully thwarting this threat, Bozer proposes a way to remove the trackers in a hyperbaric chamber, which proves successful. However, Mac announces his resignation, not wanting to work for a government that can conduct experiments without permission. His colleagues follow suit until Russ and Matty announce their plans to make Phoenix a fully private entity, which will refuse any government contracts and only work on cases of their own choosing. This brings everyone back into the fold."
       },
       "aired": "2021-04-30",
       "external_ids": {
@@ -4366,6 +5375,11 @@
           "source": "wikidata",
           "id": "Q110440189",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "MacGyver (2016 TV series) season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -4380,6 +5394,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -4520,7 +5537,7 @@
     {
       "source": "wikidata",
       "id": "Q25397002",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -4669,6 +5686,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -4756,6 +5776,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -4823,6 +5846,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

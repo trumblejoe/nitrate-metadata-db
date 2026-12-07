@@ -20,6 +20,13 @@
     "zh": "赛义德·莱格",
     "zh-Hant": "賽義德·萊格"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "William Legue"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1982-05-04",
   "birth_place": "Gothenburg",
   "biography": {
@@ -34,7 +41,7 @@
     {
       "source": "wikidata",
       "id": "Q5944237",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -59,6 +66,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -113,6 +123,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -6,6 +6,17 @@
     "zh": "彼得·迈金德",
     "zh-Hant": "彼得・米金特"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Mygind"
+    },
+    {
+      "lang": "zh",
+      "name": "彼得·米金特"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1963-08-28",
   "birth_place": "Frederiksberg",
   "biography": {
@@ -20,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q84084",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -47,6 +58,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ko": {
       "source": "wikidata"
     },
@@ -57,6 +71,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

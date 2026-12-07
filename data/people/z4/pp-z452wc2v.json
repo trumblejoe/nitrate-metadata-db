@@ -7,6 +7,13 @@
     "zh": "夏洛特·西林",
     "zh-Hant": "夏綠蒂·席林"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "夏洛特·席林"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1960-07-13",
   "birth_place": "Copenhagen",
   "biography": {
@@ -21,7 +28,7 @@
     {
       "source": "wikidata",
       "id": "Q12305708",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -48,6 +55,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -61,6 +71,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

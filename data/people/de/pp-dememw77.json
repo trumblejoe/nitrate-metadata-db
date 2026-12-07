@@ -4,6 +4,25 @@
     "ja": "オーレ・テストラップ",
     "ru": "Оле Теструп"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Thestrup"
+    },
+    {
+      "lang": "de",
+      "name": "Ole Svane Thestrup"
+    },
+    {
+      "lang": "sv",
+      "name": "Thstrup"
+    },
+    {
+      "lang": "pl",
+      "name": "Ole Swan Thestrup"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1948-03-12",
   "death_date": "2018-02-02",
   "birth_place": "Nibe",
@@ -19,7 +38,7 @@
     {
       "source": "wikidata",
       "id": "Q323563",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -49,10 +68,16 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ja": {
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

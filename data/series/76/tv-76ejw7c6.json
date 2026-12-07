@@ -95,6 +95,7 @@
     "tr": "Borgen (Danca telaffuz: [ˈb̥ɒːˀwən]) bir saatlik politik drama televizyon dizisi. Sürpriz bir şekilde Danimarka'nın ilk kadın başbakanı seçilen Birgitte Nyborg'un hikâyesini anlatır. \"Borgen\" (\"Kale\") kelime anlamı olarak, Danimarka'nın parlamentosunun, başbakanlık ofisinin ve yüksek mahkemesinin bulunduğu Christiansborg Sarayı'nın takma adıdır.",
     "uk": "Уряд (Borgen) (данська вимова: [ˈpɒˀwn̩]) — данський політичний драматичний телесеріал, знятий за сценарієм Адама Прайса, у співавторстві з Єппе Гєрвігом Грамом та Тобіасом Ліндхольмом. Серіал створений Данським радіо (DR) — суспільним мовником, який раніше випускав The Killing. У Данії «Борген» або «Замок» — це неофіційна назва палацу Крістіансборг, де розташовані всі три гілки влади Данії: парламент, канцелярія прем'єр-міністра та Верховний суд, і часто використовується як термін для позначення парламенту Данії (Фолькетинг)."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2010-09-26",
   "last_aired": "2022-04-01",
@@ -104,11 +105,15 @@
   "networks": [
     "DR1"
   ],
+  "studios": [
+    "DR"
+  ],
   "genres": [
     "crime",
     "drama"
   ],
   "runtime_minutes": 60,
+  "homepage": "http://www.dr.dk/dr1/borgen",
   "external_ids": {
     "imdb": "tt1526318",
     "tmdb": "42445",
@@ -2722,7 +2727,7 @@
     {
       "source": "wikidata",
       "id": "Q250111",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -2861,6 +2866,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2939,6 +2947,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -3009,6 +3020,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
