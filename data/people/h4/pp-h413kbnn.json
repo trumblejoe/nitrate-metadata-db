@@ -27,6 +27,13 @@
     "zh-Hans": "休·斯金纳",
     "zh-Hant": "休·斯金納"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Hugh William Skinner"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1985-01-06",
   "birth_place": "London",
   "biography": {
@@ -41,7 +48,7 @@
     {
       "source": "wikidata",
       "id": "Q5932695",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -66,6 +73,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -141,6 +151,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -11,6 +11,13 @@
     "sv": "Marlo Kelly",
     "uk": "Марло Келлі"
   },
+  "other_names": [
+    {
+      "lang": "uk",
+      "name": "Келлі Марло"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1996-11-21",
   "birth_place": "Sydney",
   "biography": {
@@ -25,7 +32,7 @@
     {
       "source": "wikidata",
       "id": "Q80114948",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -50,6 +57,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {
@@ -77,6 +87,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

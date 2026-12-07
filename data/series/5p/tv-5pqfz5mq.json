@@ -203,6 +203,7 @@
     "tr": "Aslan Koruyucular Ford Riley tarafından geliştirilen ve Disney'in 1994 filmi Aslan Kral'a dayanan bir Amerikan animasyon televizyon dizisidir. Dizi ilk olarak 22 Kasım 2015'te Disney Channel'da The Lion Guard: Return of the Roar adlı bir televizyon filmi ile yayınlandı ve 15 Ocak 2016'da Disney Junior'da bir TV dizisi olarak yayınlanmaya başladı. İlki Timon & Pumbaa olan Aslan Kral'a dayanan ikinci televizyon dizisidir.",
     "uk": "«Левина варта» (англ. The Lion Guard) — американський анімаційний серіал режисера Форда Райлі, заснований на фільмах трилогії «Король Лев». Серіал є мідквелом до фільму «Король Лев 2: Гордість Сімби», розповідаючи про життя савани в проміжку між першою зустріччю Кіари з Кову і її першим полюванням."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2015-11-22",
   "last_aired": "2019-11-03",
@@ -212,12 +213,16 @@
   "networks": [
     "Disney Jr."
   ],
+  "studios": [
+    "Disney Television Animation"
+  ],
   "genres": [
     "adventure",
     "comedy",
     "musical"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://movies.disney.com/the-lion-guard",
   "external_ids": {
     "imdb": "tt3793630",
     "tmdb": "64752",
@@ -3421,12 +3426,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-arad8ejm",
+      "title": {
+        "en": "The Lion Guard: Return of the Roar"
+      },
+      "overview": {
+        "en": "Kion, the second-born cub of Simba and Nala, discovers that he can channel the roars of the Great Lions of the Past, giving him fierce power just like his great uncle Scar who had the same power before him, but who misused it for evil and thus lost it forever. At the instructions of Simba and Rafiki, Kion forms a team called the Lion Guard. This team is constructed of the fiercest, strongest, bravest, fastest, and keenest of sight, Kion is the fiercest as well as the leader. As Kion goes against tradition and chooses his non-lion friends Bunga the honey badger (bravest), Ono the egret (keenest of sight), Beshte the hippopotamus (strongest), and Fuli the cheetah (fastest) to populate it, Simba feels that Kion is not taking his new responsibilities seriously and scolds him. When the guard save Kion's sister Kiara from a herd of stampeding gazelle and defeats a hyena clan led by Janja, Simba realizes that Kion has protected the Pride Lands and is indeed ready to lead his new Lion Guard. Songs: \"A Beautiful Day (Ni Siku Nzuri)\" sung by \"The Lion Guard\" chorus, \"Zuka Zama\" sung by Bunga, \"Tonight We Strike\" sung by Janja, Mzingo, and the Hyenas, and \"Kion's Lament\" sung by Kion"
+      },
+      "aired": "2015-11-22",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Lion Guard episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-arad8ejm"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -3516,14 +3559,20 @@
             "ep-15c7k3xq"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-arad8ejm": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        }
+      }
     }
   },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q19363670",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -3552,8 +3601,13 @@
     },
     {
       "source": "wikipedia:en",
+      "id": "List of The Lion Guard episodes",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
       "id": "The Lion Guard",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -3672,6 +3726,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -3679,7 +3736,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -3757,6 +3814,9 @@
       "source": "wikidata"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -3844,6 +3904,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

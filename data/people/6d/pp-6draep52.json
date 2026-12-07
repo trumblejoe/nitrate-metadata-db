@@ -10,6 +10,13 @@
     "ru": "Стивен Джон Уард",
     "sv": "Steven Ward"
   },
+  "other_names": [
+    {
+      "lang": "ko",
+      "name": "스티븐 존 워드"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1990-06-02",
   "birth_place": "Johannesburg",
   "biography": {
@@ -24,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q112320793",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -51,6 +58,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -73,6 +83,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

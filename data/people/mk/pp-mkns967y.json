@@ -24,6 +24,17 @@
     "zh-Hans": "朱珠",
     "zh-Hant": "朱珠"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Zhū Zhū"
+    },
+    {
+      "lang": "en",
+      "name": "JuJu"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1984-07-19",
   "birth_place": "Beijing",
   "biography": {
@@ -38,7 +49,7 @@
     {
       "source": "wikidata",
       "id": "Q8264902",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +74,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +143,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

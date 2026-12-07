@@ -71,6 +71,7 @@
     "tr": "Kara Sevda, Ay Yapım imzalı, 14 Ekim 2015 tarihinde Star TV'de yayımlanmaya başlayan romantik ve dram türündeki Türk televizyon dizisidir. Dizinin başrollerinde Burak Özçivit, Neslihan Atagül ve Kaan Urgancıoğlu yer almaktadır. Yapımcılığını Kerem Çatay'ın üstlendiği dizinin yönetmen koltuğunda Hilal Saral bulunmaktadır. Senarist kadrosunda Anıl Eke, Özlem Yılmaz ve Burcu Görgün'ün bulunduğu dizinin oyuncu kadrosunda ayrıca; Hazal Filiz Küçükköse, Kürşat Alnıaçık, Burak Sergen, Zeyno Eracar, Orhan Güner, Neşe Baykent, Barış Alpaykut ve Melisa Aslı Pamuk yer almaktadır. 2 sezondan oluşan dizi, 21 Haziran 2017 tarihinde yayımlanan 74. bölümü ile final yaparak sona ermiştir.",
     "uk": "«Нескінченне кохання» (в дослівному перекладі «Чорна любов», тур. Kara Sevda) — турецький телесеріал в жанрі гостросюжетної драми. На екранах з 14 жовтня 2015 року. Прем'єра в Україні відбулася 28 серпня 2017 року на каналі 1+1. Телесеріал транслювався в 12 країнах."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2015-10-14",
   "last_aired": "2017-06-21",
@@ -80,10 +81,14 @@
   "networks": [
     "Star TV"
   ],
+  "studios": [
+    "Ay Yapım"
+  ],
   "genres": [
     "romance",
     "drama"
   ],
+  "homepage": "http://karasevda.tv/",
   "external_ids": {
     "imdb": "tt5133998",
     "tmdb": "65555",
@@ -186,7 +191,7 @@
     {
       "source": "wikidata",
       "id": "Q21205134",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -295,6 +300,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -352,6 +360,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -401,6 +412,9 @@
       "source": "wikidata"
     },
     "title.uk": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

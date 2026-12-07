@@ -26,6 +26,17 @@
     "zh-Hans": "约翰·福斯科",
     "zh-Hant": "約翰·福斯科"
   },
+  "other_names": [
+    {
+      "lang": "ko",
+      "name": "존 퍼스코"
+    },
+    {
+      "lang": "zh",
+      "name": "約翰·富斯科"
+    }
+  ],
+  "gender": "male",
   "birth_place": "Waterbury",
   "biography": {
     "en": "John Fusco is an American screenwriter, producer, and television series creator born in Prospect, Connecticut. His screenplays include Crossroads, Young Guns, Young Guns II, Thunderheart, Hidalgo, Spirit: Stallion of the Cimarron and The Highwaymen. He is also the creator of the Netflix series Marco Polo."
@@ -39,7 +50,7 @@
     {
       "source": "wikidata",
       "id": "Q577234",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +72,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -133,6 +147,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

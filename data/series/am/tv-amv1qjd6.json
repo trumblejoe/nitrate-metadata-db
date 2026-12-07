@@ -164,6 +164,7 @@
     "tr": "Emret Bakanım (İngilizce: Yes Minister), BBC Televizyonu ve radyosunda 1980-82, 1984 yıllarında yayınlanan politik hiciv içerikli İngiliz televizyon dizisidir. Emret Başbakanım adlı devam dizisi 1986-1988 yılları arasında yayınlanmıştır. Toplamda 38 bölümden oluşan seride her bölüm 30 dakika uzunluğundadır.",
     "zh": "《是，大臣》（英語：Yes Minister）是英国广播公司第二台（BBC2）於1980年代播出的英國電視處境喜劇。這套劇集走英式幽默的路線，由安东尼·杰伊和乔纳森·林恩創作，于1980－1984年，在BBC上播出三季，每季7集。续集《是，首相》（英語：Yes, Prime Minister），两季，每季8集，于1986－1988年播出。上下两部之外，还另有一部圣诞特别篇。总共有38集。除圣诞特别篇为60分钟外，其余37集为30分钟，其中几集曾被英国广播公司电台改编成广播剧。這套劇集以嘲諷當時英國政壇各種現象為主題，是當時很受歡迎的電視劇集。此系列也曾在2010年衍生出一部舞台剧；2013年，英国黄金台播出了新一季的《是，首相》。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1980-02-25",
   "last_aired": "1988-01-28",
@@ -177,6 +178,7 @@
     "comedy"
   ],
   "runtime_minutes": 30,
+  "homepage": "http://www.bbc.co.uk/comedy/yesminister/",
   "external_ids": {
     "imdb": "tt0080306",
     "tmdb": "4549",
@@ -1447,12 +1449,119 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-ry9jt492",
+      "title": {
+        "en": "Christmas at the Ministry"
+      },
+      "overview": {
+        "en": "Sir Humphrey has a special end-of-year message for the Minister, delivered in, even by his standards, an especially circumlocutory style. His message was later transcribed and printed in The Utterly Utterly Merry Comic Relief Christmas Book."
+      },
+      "aired": "1982-12-27",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Yes Minister and Yes, Prime Minister episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-6026avgt",
+      "title": {
+        "de": "Parteispiele",
+        "en": "Party Games",
+        "hi": "पार्टी गेम्स"
+      },
+      "overview": {
+        "en": "The unexpected resignation of the PM prompts a race for the succession, and, as Party Chairman, Hacker is in a key position—and the Civil Service, now headed by Sir Humphrey, has its own agenda. (Special hour-long episode.)"
+      },
+      "aired": "1984-12-17",
+      "kind": "special",
+      "external_ids": {
+        "imdb": "tt0751812",
+        "wikidata": "Q7140904"
+      },
+      "credits": [
+        {
+          "person": "pp-6hb4k784",
+          "role": "writer"
+        },
+        {
+          "person": "pp-ywxc4n2e",
+          "role": "writer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q7140904",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Yes Minister and Yes, Prime Minister episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.hi": {
+          "source": "wikidata"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-ry9jt492",
+            "ep-6026avgt"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -1489,14 +1598,22 @@
             "ep-j5nhreta"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-6026avgt": {
+          "airs_after_season": 3
+        },
+        "ep-ry9jt492": {
+          "airs_after_season": 3
+        }
+      }
     }
   },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q732383",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -1521,12 +1638,12 @@
     {
       "source": "wikipedia:en",
       "id": "List of Yes Minister and Yes, Prime Minister episodes",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
       "id": "Yes Minister",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -1638,6 +1755,9 @@
       "source": "wikidata"
     },
     "genres": {
+      "source": "wikidata"
+    },
+    "homepage": {
       "source": "wikidata"
     },
     "last_aired": {
@@ -1791,6 +1911,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

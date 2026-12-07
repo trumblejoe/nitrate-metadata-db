@@ -28,6 +28,17 @@
     "zh-Hans": "乔纳森·林恩",
     "zh-Hant": "喬納森·林恩"
   },
+  "other_names": [
+    {
+      "lang": "hu",
+      "name": "Lynn"
+    },
+    {
+      "lang": "ru",
+      "name": "Линн, Джонатан"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1943-04-03",
   "birth_place": "Bath",
   "biography": {
@@ -42,7 +53,7 @@
     {
       "source": "wikidata",
       "id": "Q524711",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -67,6 +78,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -145,6 +159,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

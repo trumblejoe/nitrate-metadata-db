@@ -16,6 +16,21 @@
     "zh-Hans": "渡边佑太朗",
     "zh-Hant": "渡邊佑太朗"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Watanabe Yūtarō"
+    },
+    {
+      "lang": "en",
+      "name": "Watanabe Yutaro"
+    },
+    {
+      "lang": "ru",
+      "name": "Ватанабэ, Ютаро"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1994-03-14",
   "birth_place": "Niigata Prefecture",
   "external_ids": {
@@ -27,7 +42,7 @@
     {
       "source": "wikidata",
       "id": "Q27917820",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -44,6 +59,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {
@@ -86,6 +104,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

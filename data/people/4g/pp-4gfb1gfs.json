@@ -11,6 +11,13 @@
     "pl": "Sydney Lotterby",
     "sv": "Sydney Lotterby"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Sydney Warren Lotterby"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1926-11-30",
   "death_date": "2020-07-28",
   "birth_place": "Paddington",
@@ -26,7 +33,7 @@
     {
       "source": "wikidata",
       "id": "Q7660022",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -56,6 +63,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.cs": {
       "source": "wikidata"
     },
@@ -81,6 +91,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
