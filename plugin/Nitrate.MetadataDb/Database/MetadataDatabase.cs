@@ -13,7 +13,7 @@ namespace Nitrate.MetadataDb.Database;
 public sealed partial class MetadataDatabase
 {
     /// <summary>The schema versions this plugin reads.</summary>
-    public const int SupportedSchemaVersion = 9;
+    public const int SupportedSchemaVersion = 10;
 
     private readonly string _path;
 
@@ -231,7 +231,8 @@ public sealed partial class MetadataDatabase
         string seriesId;
         string? aired;
         int? runtime;
-        using (var command = Command(c, "SELECT series_id, aired, runtime_minutes FROM episodes WHERE id = $id", ("$id", id)))
+        string? kind;
+        using (var command = Command(c, "SELECT series_id, aired, runtime_minutes, kind FROM episodes WHERE id = $id", ("$id", id)))
         using (var r = command.ExecuteReader())
         {
             if (!r.Read())
@@ -242,6 +243,7 @@ public sealed partial class MetadataDatabase
             seriesId = r.GetString(0);
             aired = StringOrNull(r, 1);
             runtime = IntOrNull(r, 2);
+            kind = StringOrNull(r, 3);
         }
 
         int? season = null, number = null;
@@ -265,8 +267,27 @@ public sealed partial class MetadataDatabase
             }
         }
 
-        return new EpisodeRecord(id, seriesId, aired, runtime, Texts(c, id), ExternalIds(c, id), Credits(c, id), season, number, placement, Tags(c, id));
+        var parts = Strings(c, "SELECT part_id FROM episode_parts WHERE episode_id = $id ORDER BY position", id);
+        return new EpisodeRecord(id, seriesId, aired, runtime, Texts(c, id), ExternalIds(c, id), Credits(c, id), season, number, placement, Tags(c, id), kind, parts);
     });
+
+    /// <summary>A series' specials (season 0) in <paramref name="ordering"/>, by number.</summary>
+    public IReadOnlyList<EpisodeRecord> Specials(string seriesId, string ordering)
+    {
+        var ids = Read(c =>
+        {
+            using var command = Command(c, "SELECT episode_id FROM episode_numbers WHERE series_id = $s AND ordering = $o AND season = 0 ORDER BY number", ("$s", seriesId), ("$o", ordering));
+            using var r = command.ExecuteReader();
+            var list = new List<string>();
+            while (r.Read())
+            {
+                list.Add(r.GetString(0));
+            }
+
+            return list;
+        }) ?? [];
+        return ids.Select(id => Episode(id, ordering)).OfType<EpisodeRecord>().ToList();
+    }
 
     /// <summary>Where each of an entry's values came from, by provenance key (<c>title.en</c>, <c>first_aired</c>). Values without one were added by contributors.</summary>
     public IReadOnlyDictionary<string, ProvenanceRecord> Provenance(string id) => Read(c =>

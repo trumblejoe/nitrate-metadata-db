@@ -48,6 +48,25 @@ class BuildTest {
     }
 
     @Test
+    fun `specials keep their kind and a combined special its parts in order`() {
+        val p1 = "ep-000000p1"
+        val p2 = "ep-000000p2"
+        val aired = EXAMPLE_SERIES.orderings.getValue("aired")
+        val series = EXAMPLE_SERIES.copy(
+            episodes = EXAMPLE_SERIES.episodes.map { if (it.id == SPECIAL) it.copy(kind = SpecialKind.SPECIAL, parts = listOf(p1, p2)) else it } +
+                listOf(Episode(p1, title = mapOf("en" to "Part One"), kind = SpecialKind.WEBISODE), Episode(p2, title = mapOf("en" to "Part Two"), kind = SpecialKind.WEBISODE)),
+            orderings = EXAMPLE_SERIES.orderings + ("aired" to aired.copy(seasons = aired.seasons.map { if (it.number == 0) it.copy(episodes = listOf(p1, p2) + it.episodes) else it })),
+        )
+        val result = validate(repo(series = listOf(series)))
+        assertEquals(emptyList(), result.problems)
+        val out = Files.createTempDirectory("nmdb-build")
+        build(result.database, out, sourceCommit = "abc123")
+        assertEquals(listOf("webisode", "webisode", "special"), listOf(p1, p2, SPECIAL).flatMap { strings(out, "SELECT kind FROM episodes WHERE id = ?", it) })
+        assertEquals(listOf(p1, p2), strings(out, "SELECT part_id FROM episode_parts WHERE episode_id = ? ORDER BY position", SPECIAL))
+        assertEquals(listOf(null), strings(out, "SELECT kind FROM episodes WHERE id = ?", E1))
+    }
+
+    @Test
     fun `entries are found by external id and by title`() {
         val (out) = built()
         assertEquals(listOf(SERIES), strings(out, "SELECT entity_id FROM external_ids WHERE source = 'tvdb' AND value = '999001'"))

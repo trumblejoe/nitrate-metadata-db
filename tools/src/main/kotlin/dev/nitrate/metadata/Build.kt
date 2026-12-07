@@ -20,7 +20,7 @@ import kotlinx.serialization.Serializable
 // The build is deterministic: the same data gives the same bytes (rows go in sorted, nothing
 // time- or machine-dependent is stored), so a release is only needed when the hash changes.
 
-const val SCHEMA_VERSION = 9
+const val SCHEMA_VERSION = 10
 const val DATABASE_FILE = "nitrate-metadata.sqlite"
 const val ARCHIVE_FILE = "$DATABASE_FILE.gz"
 const val MANIFEST_FILE = "nitrate-metadata.json"
@@ -150,8 +150,14 @@ private val SCHEMA = """
         entity_id TEXT NOT NULL, position INTEGER NOT NULL, site TEXT NOT NULL, key TEXT NOT NULL,
         PRIMARY KEY (entity_id, position)
     ) WITHOUT ROWID;
+    -- kind, for specials only: special, film, webisode, recap, extended, behind_the_scenes or deleted_scenes.
     CREATE TABLE episodes (
-        id TEXT PRIMARY KEY, series_id TEXT NOT NULL, aired TEXT, runtime_minutes INTEGER
+        id TEXT PRIMARY KEY, series_id TEXT NOT NULL, aired TEXT, runtime_minutes INTEGER, kind TEXT
+    ) WITHOUT ROWID;
+    -- Specials that combine others (a webisode series as one video): its parts, in order.
+    CREATE TABLE episode_parts (
+        episode_id TEXT NOT NULL, position INTEGER NOT NULL, part_id TEXT NOT NULL,
+        PRIMARY KEY (episode_id, position)
     ) WITHOUT ROWID;
     CREATE INDEX episodes_by_air_date ON episodes (series_id, aired);
 
@@ -339,7 +345,8 @@ private class SqliteWriter(private val connection: Connection) {
         common(s.id, s.contentRatings, s.externalIds, s.credits)
 
         s.episodes.sortedBy { it.id }.forEach { e ->
-            insert("episodes", e.id, s.id, e.aired, e.runtimeMinutes)
+            insert("episodes", e.id, s.id, e.aired, e.runtimeMinutes, e.kind?.let { SpecialKind.serializer().descriptor.getElementName(it.ordinal) })
+            e.parts.forEachIndexed { i, part -> insert("episode_parts", e.id, i, part) }
             texts(e.id, "title", e.title)
             texts(e.id, "overview", e.overview)
             tags(e.id, e.tags)

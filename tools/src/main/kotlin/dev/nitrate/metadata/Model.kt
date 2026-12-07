@@ -76,12 +76,37 @@ data class Episode(
     val overview: Localized = emptyMap(),
     val aired: String? = null,
     val runtimeMinutes: Int? = null,
+    /** Specials only (season 0): what kind of special it is, so apps can tell story from bonus material. */
+    val kind: SpecialKind? = null,
+    /**
+     * Specials only: the specials this one combines, in order (a webisode series as one video, its
+     * installments listed apart too), so a file of either kind finds its match.
+     */
+    val parts: List<String> = emptyList(),
     val tags: List<TagRef> = emptyList(),
     val externalIds: SortedMap<String> = emptyMap(),
     val credits: List<Credit> = emptyList(),
     val sources: List<EntrySource> = emptyList(),
     val provenance: SortedMap<Provenance> = emptyMap(),
 )
+
+/** What kind of special an episode in season 0 is. */
+@Serializable
+enum class SpecialKind(val bonus: Boolean) {
+    /** A special episode of the story: a holiday special, a pilot miniseries, a reunion. */
+    @SerialName("special") SPECIAL(false),
+    /** A feature-length film of the series. */
+    @SerialName("film") FILM(false),
+    /** A short made for the web or between seasons (webisodes, minisodes, shorts). */
+    @SerialName("webisode") WEBISODE(false),
+    /** A recap or clip show. */
+    @SerialName("recap") RECAP(true),
+    /** A longer cut of an episode. */
+    @SerialName("extended") EXTENDED(false),
+    /** A making-of, documentary or featurette about the series. */
+    @SerialName("behind_the_scenes") BEHIND_THE_SCENES(true),
+    @SerialName("deleted_scenes") DELETED_SCENES(true),
+}
 
 /**
  * One way of numbering the episodes: they are numbered by their position in each season's list.

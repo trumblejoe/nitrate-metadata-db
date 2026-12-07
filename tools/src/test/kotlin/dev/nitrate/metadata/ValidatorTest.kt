@@ -243,4 +243,19 @@ class ValidatorTest {
             assertEquals("series/${id.substring(3, 5)}/$id.json", pathFor(id))
         }
     }
+
+    private fun problems(series: Series) = problems(repo(series = listOf(series)))
+
+    @Test
+    fun `kinds and parts belong to specials`() {
+        val withKinds = EXAMPLE_SERIES.copy(episodes = EXAMPLE_SERIES.episodes.map { if (it.id == SPECIAL) it.copy(kind = SpecialKind.SPECIAL) else it })
+        assertEquals(emptyList(), problems(withKinds))
+        val onRegular = EXAMPLE_SERIES.copy(episodes = EXAMPLE_SERIES.episodes.map { if (it.id == E1) it.copy(kind = SpecialKind.FILM) else it })
+        assertTrue(problems(onRegular).any { "only specials" in it })
+        val partsOfRegular = EXAMPLE_SERIES.copy(episodes = EXAMPLE_SERIES.episodes.map { if (it.id == SPECIAL) it.copy(parts = listOf(E1, E2)) else it })
+        assertTrue(problems(partsOfRegular).any { "isn't a special" in it })
+        val onePart = EXAMPLE_SERIES.copy(episodes = EXAMPLE_SERIES.episodes.map { if (it.id == SPECIAL) it.copy(parts = listOf(SPECIAL)) else it })
+        assertTrue(problems(onePart).any { "lists itself" in it })
+        assertTrue(problems(onePart).any { "at least two" in it })
+    }
 }

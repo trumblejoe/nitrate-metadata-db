@@ -62,6 +62,15 @@ private val LANGUAGE_TAG = Regex("^[a-z]{2,3}(-[A-Z][a-z]{3})?(-([A-Z]{2}|[0-9]{
 
 /** Wikidata genre labels (in English) to our genres. */
 /** Wikidata genres that are styles in data/tags.json rather than genres: the tag each becomes. */
+/** Wikidata classes of films (television film, film): a special that is one is of kind film. */
+private val FILM_CLASSES = setOf("Q506240", "Q11424")
+
+/** Wikidata classes of specials that aren't episodes (television special). */
+private val SPECIAL_CLASSES = setOf("Q1261214")
+
+/** Installment titles that name nothing but their place ("Webisode 3", "Part 2"). */
+private val GENERIC_PART = Regex("(?i)^(webisode|episode|part|chapter|minisode|installment|short)\\s*\\d+$")
+
 internal val GENRE_TAGS = mapOf("film noir" to "film_noir", "neo-noir" to "film_noir", "silent film" to "silent_film")
 
 private val GENRE_WORDS = listOf(
@@ -158,8 +167,10 @@ class Importer(
             }
         }
         // Specials (season 0) from Wikipedia's list, in the order they aired, each placed among the
-        // regular episodes by its air date. Ids are kept for specials already here: by Wikidata
-        // item, else by title, else by place.
+        // regular episodes by its air date. A webisode series whose own article lists its
+        // installments gets each installment as a special too, its combined row naming them as its
+        // parts. Specials are matched to Wikidata's episodes, films and specials of the series. Ids
+        // are kept for specials already here: by Wikidata item, else by title, else by place.
         val specialPlacements = sortedMapOf<String, SpecialPlacement>()
         if (list != null && list.specials.isNotEmpty() && 0 !in seasonIds && seasonIds.isNotEmpty()) {
             val oldSpecials = old?.orderings?.get("aired")?.seasons?.firstOrNull { it.number == 0 }?.episodes.orEmpty()
@@ -167,16 +178,41 @@ class Importer(
             val oldByTitle = oldSpecials.mapNotNull { id -> oldById[id]?.title?.get("en")?.let { normalize(it) to id } }.toMap()
             val taken = seasonIds.values.flatten().toMutableSet()
             val placed = placedItems.toMutableSet()
-            val specials = inAiredOrder(list.specials) { it.first.aired }.mapIndexed { place, (row, page) ->
-                val epItem = matchRow(row, episodes, placed)
+            val specialItems = episodes + specialEntities(item)
+
+            // Each special with its installments, if its article lists them.
+            val groups = list.specials.map { (row, page) -> Triple(row, page, installments(row, item, name)) }
+            groups.forEach { (_, _, parts) -> parts.firstOrNull()?.let { list.extraPages += it.second } }
+            val singles = inAiredOrder(groups.flatMap { (row, page, parts) -> listOf(row to page) + parts }) { it.first.aired }
+            // A combined special comes right after its last installment.
+            val ordered = singles.filter { s -> groups.none { (row, _, parts) -> parts.isNotEmpty() && row == s.first } }.toMutableList()
+            groups.filter { it.third.isNotEmpty() }.forEach { (row, page, parts) ->
+                ordered.add(ordered.indexOf(parts.last()) + 1, row to page)
+            }
+
+            val idOf = hashMapOf<WpEpisode, String>()
+            val specials = ordered.mapIndexed { place, (row, page) ->
+                val epItem = matchSpecial(row, specialItems, placed)
                 val id = (epItem?.let { oldEpisodeByItem[it] }
                     ?: row.title?.let { oldByTitle[normalize(it)] }
                     ?: oldSpecials.getOrNull(place)?.takeIf { it in withoutItem })
                     ?.takeIf { it !in taken } ?: newId(Kind.EPISODE)
                 taken += id
-                val fromWikidata = epItem?.let { episode(episodes.getValue(it), id, language) }
-                freshEpisodes += withWikipedia(fromWikidata ?: Episode(id), row, page, language)
+                idOf[row] = id
+                val entity = epItem?.let { specialItems.getValue(it) }
+                val fromWikidata = entity?.let { episode(it, id, language) }
+                val kind = if (entity != null && entity.items("P31").any { it in FILM_CLASSES }) SpecialKind.FILM else row.kind ?: SpecialKind.SPECIAL
+                withWikipedia(fromWikidata ?: Episode(id), row, page, language).let { e ->
+                    val source = if (entity != null && kind == SpecialKind.FILM) WIKIDATA else "wikipedia:en"
+                    freshEpisodes += citing(e.copy(kind = kind, provenance = e.provenance + ("kind" to Provenance(source))), source, page)
+                }
                 id
+            }
+            groups.filter { it.third.isNotEmpty() }.forEach { (row, _, parts) ->
+                val combined = idOf.getValue(row)
+                val index = freshEpisodes.indexOfFirst { it.id == combined }
+                val e = freshEpisodes[index]
+                freshEpisodes[index] = citing(e.copy(parts = parts.map { idOf.getValue(it.first) }, provenance = e.provenance + ("parts" to Provenance("wikipedia:en"))), "wikipedia:en", parts.first().second)
             }
             val airedOn = freshEpisodes.associate { it.id to it.aired }
             val regular = seasonIds.mapValues { (_, ids) -> ids.map { airedOn[it] } }
@@ -463,11 +499,14 @@ class Importer(
         /** Set when the specials were used. */
         var usedSpecials = false
 
+        /** Other articles the specials came from (webisode series' own articles). */
+        val extraPages = mutableSetOf<String>()
+
         fun pageFor(season: Int) = seasonPages[season] ?: page
 
         /** Every article the seasons (and the specials, when used) came from. */
         val pages get() = seasonPages.values.toSet().ifEmpty { setOf(page) } +
-            (if (usedSpecials) specials.map { it.second }.toSet() else emptySet())
+            (if (usedSpecials) specials.map { it.second }.toSet() + extraPages else emptySet())
     }
 
     /** One place in a season: the Wikidata episode there, Wikipedia's row for it, or both. */
@@ -597,6 +636,49 @@ class Importer(
             val titles = c.labels.values.map { normalize(it) } + c.values("P1476").filterIsInstance<WdValue.Text>().map { normalize(it.text) }
             (row.aired != null && date == row.aired) &&
                 (listOfNotNull(row.title, row.altTitle, row.nativeTitle).any { normalize(it) in titles } || titles.isEmpty())
+        }
+        match?.let { placed += it.id }
+        return match?.id
+    }
+
+    /**
+     * The installments a webisode series' own article lists, each titled so it stands alone ("The
+     * Resistance: Webisode 3"), with that article; empty for any other special, or when the article
+     * lists fewer than two.
+     */
+    private fun installments(row: WpEpisode, item: String, name: String): List<Pair<WpEpisode, String>> {
+        if (row.kind != SpecialKind.WEBISODE || row.link == null) return emptyList()
+        val text = wikipedia.wikitext("en", row.link) ?: return emptyList()
+        val found = parseInstallments(text)
+        if (found.size < 2) return emptyList()
+        note("$item ($name): ${found.size} installments of \"${row.title}\" read from Wikipedia's \"${row.link}\"")
+        return found.mapIndexed { i, part ->
+            val title = part.title?.takeUnless { GENERIC_PART.matches(it) } ?: "${row.title}: ${part.title ?: "Part ${i + 1}"}"
+            part.copy(title = title) to row.link
+        }
+    }
+
+    /** [e], with a record of [source] ([page] for Wikipedia) in its sources if it has none. */
+    private fun citing(e: Episode, source: String, page: String): Episode =
+        if (e.sources.any { it.source == source }) e
+        else e.copy(sources = (e.sources + EntrySource(source, if (source == WIKIDATA) e.externalIds[WIKIDATA] ?: page else page, today)).sortedWith(compareBy({ it.source }, { it.id })))
+
+    /** Wikidata's films and specials that are part of the series (episodes are fetched apart). */
+    private fun specialEntities(item: String): Map<String, WdEntity> {
+        val ids = wikidata.query("SELECT DISTINCT ?item WHERE { ?item wdt:P179 wd:$item; wdt:P31 ?class . VALUES ?class { ${(FILM_CLASSES + SPECIAL_CLASSES).joinToString(" ") { "wd:$it" }} } }")
+        return wikidata.entities(ids)
+    }
+
+    /**
+     * The Wikidata item a special is, among those not [placed] yet: aired the same day, with the
+     * same title or one ending in it ("Battlestar Galactica: Razor" for "Razor"). Marks it placed.
+     */
+    private fun matchSpecial(row: WpEpisode, items: Map<String, WdEntity>, placed: MutableSet<String>): String? {
+        val wanted = listOfNotNull(row.title, row.altTitle, row.nativeTitle).map { normalize(it) }.filter { it.isNotEmpty() }
+        val match = items.values.filter { it.id !in placed }.singleOrNull { c ->
+            val date = c.times("P577").mapNotNull { it.day() }.minOrNull()
+            val titles = c.labels.values.map { normalize(it) } + c.values("P1476").filterIsInstance<WdValue.Text>().map { normalize(it.text) }
+            row.aired != null && date == row.aired && (titles.isEmpty() || wanted.any { w -> titles.any { it == w || it.endsWith(w) } })
         }
         match?.let { placed += it.id }
         return match?.id

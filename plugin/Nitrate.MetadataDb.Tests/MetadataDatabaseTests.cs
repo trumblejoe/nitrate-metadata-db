@@ -64,6 +64,19 @@ public class MetadataDatabaseTests
     }
 
     [Fact]
+    public void ReadsSpecialsWithTheirKind()
+    {
+        var specials = _db.Specials(Example.Series, "aired");
+        var special = Assert.Single(specials);
+        Assert.Equal(Example.WinterNight, special.Id);
+        Assert.Equal("special", special.Kind);
+        Assert.False(special.IsBonus);
+        Assert.Empty(special.Parts!);
+        Assert.Null(_db.Episode(Example.Return, "aired")!.Kind);
+        Assert.True((special with { Kind = "recap" }).IsBonus);
+    }
+
+    [Fact]
     public void ReadsEditionsBestFirst()
     {
         var movie = _db.Editions(Example.Movie);

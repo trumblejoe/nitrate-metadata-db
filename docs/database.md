@@ -18,7 +18,7 @@ The build is **deterministic**: the same data and tools give byte-identical file
 
 Release downloads need the repository to be public.
 
-## Schema (version 9)
+## Schema (version 10)
 
 Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. Ids are the ones from the data files; an id's prefix (`tv-`, `ep-`, `mv-`, `pp-`) says what it names. Dates are ISO text (`2019-03-08`; people's dates can be `1956` or `1956-03`).
 
@@ -33,7 +33,8 @@ Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. I
 | `collections` | Film series: `id` (Wikidata item), `tmdb` (TMDB collection id, for Jellyfin's box sets); names in `texts` (field `name`) |
 | `people` | `id`, `birth_date`, `death_date`, `birth_place`, `gender` (`female`, `male`, `non_binary`) |
 | `trailers` | `entity_id` (series or movie), `position`, `site` (`youtube`), `key` (the site's video id) |
-| `episodes` | `id`, `series_id`, `aired`, `runtime_minutes` |
+| `episodes` | `id`, `series_id`, `aired`, `runtime_minutes`, `kind` (specials only, null when not said: `special`, `film`, `webisode`, `extended`; bonus material: `recap`, `behind_the_scenes`, `deleted_scenes`) |
+| `episode_parts` | A special that joins others into one viewing (a webisode series): `episode_id`, `position`, `part_id` (an installment, itself a special) |
 | `texts` | Localized text of any entry: `entity_id`, `field` (`title`, `overview`, `tagline`, `name`, `biography`), `lang`, `value` |
 | `aliases` | Other titles of series and movies, and other names of people: `entity_id`, `position`, `lang`, `title` |
 | `entity_values` | Ordered lists: `entity_id`, `kind` (`country`, `genre`, `network`, `studio` for production companies of series and movies), `position`, `value` |

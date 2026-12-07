@@ -143,6 +143,8 @@ public sealed record PersonRecord(
     : Entry(Id, Texts, ExternalIds);
 
 /// <summary>An episode, numbered in one ordering.</summary>
+/// <param name="Kind">For a special: special, film, webisode, recap, extended, behind_the_scenes or deleted_scenes (null when not said).</param>
+/// <param name="Parts">For a special that combines others (a webisode series watched in one go): its installments' ids, in order.</param>
 public sealed record EpisodeRecord(
     string Id,
     string SeriesId,
@@ -154,8 +156,17 @@ public sealed record EpisodeRecord(
     int? Season,
     int? Number,
     SpecialPlacementRecord? Placement,
-    IReadOnlyList<TagRecord> Tags)
-    : Entry(Id, Texts, ExternalIds);
+    IReadOnlyList<TagRecord> Tags,
+    string? Kind = null,
+    IReadOnlyList<string>? Parts = null)
+    : Entry(Id, Texts, ExternalIds)
+{
+    /// <summary>Kinds of special that are bonus material (recaps, featurettes, deleted scenes) rather than something to watch as part of the story.</summary>
+    public static readonly IReadOnlySet<string> BonusKinds = new HashSet<string>(StringComparer.Ordinal) { "recap", "behind_the_scenes", "deleted_scenes" };
+
+    /// <summary>Gets a value indicating whether this is bonus material rather than part of the story.</summary>
+    public bool IsBonus => Kind is not null && BonusKinds.Contains(Kind);
+}
 
 /// <summary>A tag on an entry: what it's about, its mood, setting, era, style, or a content note.</summary>
 /// <param name="Id">The tag's id, e.g. <c>heist</c>.</param>

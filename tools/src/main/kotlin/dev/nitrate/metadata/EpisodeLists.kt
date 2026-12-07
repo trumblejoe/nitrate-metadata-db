@@ -26,6 +26,10 @@ data class WpEpisode(
     /** OriginalAirDate, only when it gives the day: `2017-05-02`. */
     val aired: String?,
     val summary: String?,
+    /** The article the title links to, if any (a film's or a webisode series' own article). */
+    val link: String? = null,
+    /** For specials: what kind, from the heading or table it was under. */
+    val kind: SpecialKind? = null,
 )
 
 /** A season's table: the heading it's under, the season number read from it, and its episodes in order. */
@@ -50,6 +54,7 @@ fun parseEpisodeList(wikitext: String): List<WpSeason> {
             nativeLanguage = params["NativeTitleLangCode"]?.let(::cleanText)?.ifBlank { null },
             aired = params["OriginalAirDate"]?.let(::startDate),
             summary = params["ShortSummary"]?.let(::cleanText)?.ifBlank { null },
+            link = (params["Title"] ?: params["RTitle"])?.let(::firstLink),
         )
         // A row for a multi-part episode numbers each part (EpisodeNumber_1, EpisodeNumber2_1,
         // EpisodeNumber_2…), and may title and date each one (Title_1, OriginalAirDate_2); what a part
@@ -93,22 +98,25 @@ fun checkedSeasons(seasons: List<WpSeason>, problems: MutableList<String>, speci
     val found = mutableListOf<WpEpisode>()
     numbered.forEach { whole ->
         val number = whole.number ?: if (single) 1 else null
+        // A special's kind: from its title where that says ("… recap"), else from its heading.
+        val kind = specialKind(whole.heading)
+        fun asSpecials(rows: List<WpEpisode>) = rows.map { it.copy(kind = it.kind ?: specialKind(it.title.orEmpty(), fallback = null) ?: kind) }
         // Rows numbered 0 in the season, or not numbered at all, inside a numbered season are specials
         // shown among its episodes (a film listed with the season it led into: Razor in season 4).
         val loose = whole.episodes.filter { it.inSeason == 0 || (it.inSeason == null && it.overall == null) }
         val season = if (number != null && number > 0 && loose.isNotEmpty() && loose.size < whole.episodes.size && whole.episodes.any { (it.inSeason ?: 0) > 0 }) {
-            found += loose
+            found += asSpecials(loose)
             whole.copy(episodes = whole.episodes - loose.toSet())
         } else {
             whole
         }
         when {
-            number == 0 -> found += season.episodes
+            number == 0 -> found += asSpecials(season.episodes)
             // A table under a heading that names no season, in a list that has seasons, and whose
             // rows aren't numbered within a season: a pilot miniseries, a film, a special.
             // A whole season under a heading without a number (only series-wide numbers, many rows) isn't.
             number == null && hasSeasons && season.episodes.all { it.inSeason == null } &&
-                (season.episodes.size <= 4 || season.episodes.all { it.overall == null }) -> found += season.episodes
+                (season.episodes.size <= 4 || season.episodes.all { it.overall == null }) -> found += asSpecials(season.episodes)
             number == null -> problems += "\"${season.heading}\": no season number in the heading, ${season.episodes.size} episode(s) not used"
             number in result -> problems += "\"${season.heading}\": season $number appears twice, not used"
             else -> {
@@ -151,6 +159,27 @@ private val SPECIALS_HEADING = Regex(
     "(?i)^(specials?|special episodes|holiday specials?|christmas specials?|webisodes?|web series|web episodes|minisodes?|mini-?episodes|shorts|" +
         "(television|tv|made-for-tv) (films?|movies?|specials?)|films?|movies?|feature films?)\\b",
 )
+
+/**
+ * What kind of special a heading (or a title) says it is: webisodes, films, recaps, behind the
+ * scenes, deleted scenes, extended versions; else [fallback].
+ */
+internal fun specialKind(text: String, fallback: SpecialKind? = SpecialKind.SPECIAL): SpecialKind? {
+    val t = text.lowercase()
+    return when {
+        Regex("webisod|web series|web episod|minisod|mini-?episod|\\bshorts?\\b|online series").containsMatchIn(t) -> SpecialKind.WEBISODE
+        Regex("deleted scenes").containsMatchIn(t) -> SpecialKind.DELETED_SCENES
+        Regex("behind the scenes|making of|\\bdocumentar|featurette").containsMatchIn(t) -> SpecialKind.BEHIND_THE_SCENES
+        Regex("\\brecap|clip show|the story so far").containsMatchIn(t) -> SpecialKind.RECAP
+        Regex("\\bextended\\b|\\buncut\\b|director's cut").containsMatchIn(t) -> SpecialKind.EXTENDED
+        Regex("^(television |tv |made-for-tv |feature )?(films?|movies?)\\b|\\b(television|tv) (film|movie)").containsMatchIn(t) -> SpecialKind.FILM
+        else -> fallback
+    }
+}
+
+/** The target of the first wiki link in raw wikitext (`[[Battlestar Galactica: Razor|Razor]]`), or null. */
+internal fun firstLink(raw: String): String? =
+    Regex("\\[\\[([^|\\]#]+)").find(raw)?.groupValues?.get(1)?.trim()?.replace('_', ' ')?.ifBlank { null }
 
 private fun leadingInt(text: String): Int? = Regex("^\\d+").find(text.trim())?.value?.toIntOrNull()
 
@@ -234,4 +263,74 @@ internal fun cleanText(value: String): String {
     t = t.replace(Regex("'{2,}"), "").replace(Regex("(?s)<[^>]+>"), "")
     t = t.replace("&nbsp;", " ").replace("&amp;", "&").replace("&ndash;", "–").replace("&mdash;", "—")
     return plainText(t.replace(Regex("\\s+"), " ").trim().removeSurrounding("\"").trim()) ?: ""
+}
+
+/**
+ * The installments of a webisode series, from its own article's table of them (a plain wikitable
+ * with a title and a release date column, sometimes a description row under each): Battlestar
+ * Galactica: The Resistance, Razor Flashbacks. Only tables under a heading about webisodes,
+ * episodes, installments or shorts are read; a table without both columns is skipped.
+ */
+fun parseInstallments(wikitext: String): List<WpEpisode> {
+    val text = stripComments(wikitext)
+    val headings = HEADING.findAll(text).map { it.range.first to cleanText(it.groupValues[2]) }.toList()
+    val found = mutableListOf<WpEpisode>()
+    var from = 0
+    while (true) {
+        val start = text.indexOf("{|", from)
+        if (start < 0) break
+        val end = text.indexOf("\n|}", start).takeIf { it >= 0 } ?: break
+        from = end + 3
+        val heading = headings.lastOrNull { it.first < start }?.second.orEmpty()
+        if (!Regex("(?i)webisod|episodes|installments|shorts|minisod|chapters").containsMatchIn(heading)) continue
+        val rows = text.substring(start, end).split(Regex("\n\\|-[^\n]*")).map(::tableCells).filter { it.isNotEmpty() }
+        val header = rows.firstOrNull { row -> row.any { it.header } } ?: continue
+        fun column(pattern: String) = header.indexOfFirst { Regex(pattern, RegexOption.IGNORE_CASE).containsMatchIn(it.text) }.takeIf { it >= 0 }
+        val title = column("title") ?: continue
+        val date = column("date|release|aired|air ") ?: continue
+        val number = column("^(no\\.?|#|episode)$")
+        rows.dropWhile { it !== header }.drop(1).forEach { row ->
+            when {
+                row.size == 1 && found.isNotEmpty() && found.last().summary == null ->
+                    found[found.lastIndex] = found.last().copy(summary = cleanText(row[0].text).ifBlank { null })
+                row.size > maxOf(title, date) -> found += WpEpisode(
+                    overall = null,
+                    inSeason = number?.let { row[it].text }?.let(::cleanText)?.let(::leadingInt),
+                    title = cleanText(row[title].text).ifBlank { null },
+                    altTitle = null, nativeTitle = null, nativeLanguage = null,
+                    aired = installmentDate(row[date].text),
+                    summary = null,
+                    kind = SpecialKind.WEBISODE,
+                )
+            }
+        }
+    }
+    return found
+}
+
+private class Cell(val text: String, val header: Boolean)
+
+/** The cells of one table row: `| a || b`, `! a !! b`, or a cell per line, attributes (`scope="row" |`) dropped. */
+private fun tableCells(row: String): List<Cell> = row.lines().flatMap { line ->
+    when {
+        line.startsWith("!") -> line.substring(1).split("!!").map { Cell(withoutAttributes(it), header = true) }
+        line.startsWith("|") && !line.startsWith("|}") && !line.startsWith("|+") -> line.substring(1).split("||").map { Cell(withoutAttributes(it), header = false) }
+        else -> emptyList()
+    }
+}
+
+private fun withoutAttributes(cell: String): String {
+    val parts = splitTopLevel(cell)
+    return if (parts.size > 1 && Regex("^\\s*[a-z-]+\\s*=").containsMatchIn(parts[0])) parts.drop(1).joinToString("|").trim() else cell.trim()
+}
+
+/** A release date as written in an installment table: `{{Start date|2006|9|5}}`, `September 5, 2006` or `5 September 2006`. */
+internal fun installmentDate(value: String): String? {
+    startDate(value)?.let { return it }
+    val text = cleanText(value)
+    for (pattern in listOf("MMMM d, yyyy", "d MMMM yyyy", "MMM d, yyyy")) {
+        val m = Regex("[A-Za-z]+ \\d{1,2}, \\d{4}|\\d{1,2} [A-Za-z]+ \\d{4}").find(text) ?: return null
+        runCatching { return java.time.LocalDate.parse(m.value, java.time.format.DateTimeFormatter.ofPattern(pattern, java.util.Locale.ENGLISH)).toString() }
+    }
+    return null
 }

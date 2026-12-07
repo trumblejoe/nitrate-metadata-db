@@ -49,6 +49,24 @@ public sealed record EditionInfo(
     IReadOnlyDictionary<string, string> CutDescription);
 
 /// <summary>
+/// One of a series' specials, for Nitrate's season 0 page: <see cref="IsBonus"/> marks bonus
+/// material (recaps, featurettes, deleted scenes) to show apart from the story's specials, and
+/// <see cref="Parts"/> lists the installments a combined special joins together.
+/// </summary>
+public sealed record SpecialInfo(
+    string Id,
+    int? Number,
+    IReadOnlyDictionary<string, string> Title,
+    string? Aired,
+    int? RuntimeMinutes,
+    string? Kind,
+    bool IsBonus,
+    IReadOnlyList<string> Parts,
+    int? AirsBeforeSeason,
+    int? AirsBeforeEpisode,
+    int? AirsAfterSeason);
+
+/// <summary>
 /// The database and the GitHub sign-in, for server admins only (editions excepted): from the
 /// plugin's dashboard page, and from Nitrate's admin tools. The GitHub token itself never leaves the server.
 /// </summary>
@@ -113,6 +131,26 @@ public class MetadataDbController : ControllerBase
         _db.Editions(id).Select(e => new EditionInfo(
             e.Key, e.Rank, e.Format, e.Country, e.Regions, e.Released, e.Resolution, e.Hdr, e.AudioFormat, e.AudioChannels,
             e.Discs, e.RuntimeMinutes, e.Ordering, e.CutName.All, e.CutDescription.All)).ToList();
+
+    /// <summary>
+    /// A series' specials (by its <c>NitrateDb</c> id) in an ordering (its aired one when not given),
+    /// by number, with their kind, their parts and where each falls among the episodes. Open data,
+    /// so any signed-in user may read it.
+    /// </summary>
+    [HttpGet("Series/{id}/Specials")]
+    [ProducesResponseType(StatusCodes.Status200OK)]
+    public ActionResult<IReadOnlyList<SpecialInfo>> Specials([FromRoute] string id, [FromQuery] string? ordering = null)
+    {
+        var key = ordering ?? _db.AiredOrdering(id);
+        if (key is null)
+        {
+            return new List<SpecialInfo>();
+        }
+
+        return _db.Specials(id, key).Select(e => new SpecialInfo(
+            e.Id, e.Number, e.Text("title").All, e.Aired, e.RuntimeMinutes, e.Kind, e.IsBonus, e.Parts ?? [],
+            e.Placement?.AirsBeforeSeason, e.Placement?.AirsBeforeEpisode, e.Placement?.AirsAfterSeason)).ToList();
+    }
 
     /// <summary>Checks for a newer plugin and a newer database now, and installs them (the plugin runs after a restart).</summary>
     [HttpPost("Database/Update")]

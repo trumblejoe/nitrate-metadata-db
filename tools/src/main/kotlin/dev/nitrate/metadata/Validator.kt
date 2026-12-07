@@ -291,6 +291,27 @@ private class Validator(private val root: Path) {
                 fail("episode $it: not in any ordering (every episode needs a place in at least one)")
             }
             editions(s.editions, s.orderings)
+            specials(s)
+        }
+
+        /** Kinds and parts belong to specials: episodes in some ordering's season 0. */
+        private fun specials(s: Series) {
+            val inSeasonZero = s.orderings.values.flatMap { o -> o.seasons.filter { it.number == 0 }.flatMap { it.episodes } }.toSet()
+            val byId = s.episodes.associateBy { it.id }
+            s.episodes.forEach { e ->
+                val at = "episode ${e.id}"
+                if ((e.kind != null || e.parts.isNotEmpty()) && e.id !in inSeasonZero) fail("$at: only specials (season 0) have a kind or parts")
+                e.parts.forEach { part ->
+                    when {
+                        part == e.id -> fail("$at: parts: lists itself")
+                        part !in byId -> fail("$at: parts: no episode $part in this series")
+                        part !in inSeasonZero -> fail("$at: parts: $part isn't a special")
+                        byId.getValue(part).parts.isNotEmpty() -> fail("$at: parts: $part combines others itself")
+                    }
+                }
+                if (e.parts.size == 1) fail("$at: parts: a combined special has at least two")
+                duplicates("$at: parts", e.parts)
+            }
         }
 
         /** Checks an ordering, and returns the episodes it places. */
