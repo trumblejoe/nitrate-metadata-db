@@ -19702,12 +19702,44 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-86p5pr6x",
+      "title": {
+        "en": "24: Redemption"
+      },
+      "aired": "2008-11-23",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of 24 episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-86p5pr6x"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -19940,7 +19972,12 @@
             "ep-4d10acj7"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-86p5pr6x": {
+          "airs_after_season": 6
+        }
+      }
     }
   },
   "sources": [
@@ -19977,7 +20014,12 @@
     {
       "source": "wikipedia:en",
       "id": "24 (TV series)",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of 24 episodes",
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -20126,7 +20168,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
