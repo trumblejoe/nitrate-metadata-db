@@ -3,6 +3,13 @@
   "name": {
     "ru": "Оле Бойсен"
   },
+  "other_names": [
+    {
+      "lang": "da",
+      "name": "Ole Boisen"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1965-09-21",
   "external_ids": {
     "imdb": "nm0092314",
@@ -29,7 +36,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

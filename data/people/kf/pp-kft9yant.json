@@ -19,6 +19,13 @@
     "sv": "Will Smith",
     "zh": "威爾·史密斯"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "William James Smith"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1971-06-08",
   "birth_place": "Jersey",
   "biography": {
@@ -58,6 +65,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -109,6 +119,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

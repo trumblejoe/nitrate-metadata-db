@@ -3,6 +3,13 @@
   "name": {
     "en": "Lise Schrøder"
   },
+  "other_names": [
+    {
+      "lang": "nl",
+      "name": "Lise Schroder"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1946-10-08",
   "external_ids": {
     "imdb": "nm0775731",
@@ -29,7 +36,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

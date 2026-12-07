@@ -69,6 +69,7 @@
     "ru": "«Доктор Куин, женщина-врач» (англ. Dr. Quinn, Medicine Woman) — американский драматический телесериал. Был отмечен множеством наград за игру актёров, высокое качество исторических декораций и костюмов. Звучащий как тавтология российский перевод названия, является искажённым «Доктор Куин, женщина-знахарь (-шаман)», чем подчёркивается симпатия главных героев сериала к североамериканским индейцам (см. Medicine man).",
     "sv": "Doktor Quinn (originaltitel: Dr. Quinn, Medicine Woman) är en amerikansk TV-serie som producerades och sändes från 1993 till 1998 för CBS och handlar om den kvinnliga läkaren Michaela \"Dr. Mike\" Quinn, spelad av Jane Seymour, i vilda västern."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1993-01-01",
   "last_aired": "1998-05-16",
@@ -78,10 +79,14 @@
   "networks": [
     "CBS"
   ],
+  "studios": [
+    "CBS Productions"
+  ],
   "genres": [
     "drama"
   ],
   "runtime_minutes": 46,
+  "homepage": "https://www.drquinnmd.com",
   "external_ids": {
     "imdb": "tt0103405",
     "tmdb": "4324",
@@ -6136,12 +6141,71 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-zmw8zj7a",
+      "title": {
+        "en": "Dr. Quinn, Medicine Woman: The Movie"
+      },
+      "aired": "1999-05-22",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Dr. Quinn, Medicine Woman episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-qmn5aghf",
+      "title": {
+        "en": "Dr. Quinn, Medicine Woman: The Heart Within"
+      },
+      "aired": "2001-05-12",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Dr. Quinn, Medicine Woman episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-zmw8zj7a",
+            "ep-qmn5aghf"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -6322,7 +6386,15 @@
             "ep-3gr08r6t"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-qmn5aghf": {
+          "airs_after_season": 6
+        },
+        "ep-zmw8zj7a": {
+          "airs_after_season": 6
+        }
+      }
     }
   },
   "sources": [
@@ -6349,6 +6421,11 @@
     {
       "source": "wikipedia:en",
       "id": "Dr. Quinn, Medicine Woman",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Dr. Quinn, Medicine Woman episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -6448,6 +6525,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -6455,7 +6535,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -6515,6 +6595,9 @@
       "source": "wikidata"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.cs": {
@@ -6578,6 +6661,9 @@
       "source": "wikidata"
     },
     "title.zh-Hans": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -6,6 +6,13 @@
     "en": "Gordon Kennedy",
     "ru": "Гордон Кеннеди"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Hans Gordon McGregor Kennedy"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1968-03-08",
   "birth_place": "Dunfermline",
   "external_ids": {
@@ -36,6 +43,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -46,6 +56,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
