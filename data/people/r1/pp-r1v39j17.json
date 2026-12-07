@@ -24,6 +24,13 @@
     "tr": "Carmen Mathews",
     "vi": "Carmen Mathews"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Carmen Sylvia Mathews"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1911-05-08",
   "death_date": "1995-08-31",
   "birth_place": "Philadelphia",
@@ -39,7 +46,7 @@
     {
       "source": "wikidata",
       "id": "Q2939613",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -67,6 +74,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -133,6 +143,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

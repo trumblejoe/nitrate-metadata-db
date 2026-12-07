@@ -3,6 +3,7 @@
   "name": {
     "en": "Frank Behrens"
   },
+  "gender": "male",
   "birth_date": "1919-02-15",
   "death_date": "1986-12-15",
   "birth_place": "Sheboygan",
@@ -13,7 +14,7 @@
     {
       "source": "wikidata",
       "id": "Q136531221",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -27,6 +28,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

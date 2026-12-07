@@ -20,6 +20,13 @@
     "ru": "Фрэнк Саттон",
     "sv": "Frank Sutton"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Frank Spencer Sutton"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1923-10-23",
   "death_date": "1974-06-28",
   "birth_place": "Clarksville",
@@ -35,7 +42,7 @@
     {
       "source": "wikidata",
       "id": "Q2388158",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +70,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -117,6 +127,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

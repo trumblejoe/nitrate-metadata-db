@@ -17,6 +17,13 @@
     "sv": "Jill Remez",
     "tr": "Jill Remez"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Jill Beber"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1962-11-13",
   "birth_place": "Los Angeles",
   "biography": {
@@ -31,7 +38,7 @@
     {
       "source": "wikidata",
       "id": "Q3808289",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -56,6 +63,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -101,6 +111,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

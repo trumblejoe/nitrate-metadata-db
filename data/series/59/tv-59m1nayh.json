@@ -138,6 +138,7 @@
     "uk": "«Сутінкова зона» (англ. The Twilight Zone) — американський телевізійний серіал, створений Родом Серлінгом. Кожен епізод є сумішшю фентезі, наукової фантастики, драми або жаху, часто закінчується страшною або несподіваною розв'язкою. Популярний як у глядачів, так і серед критиків, цей серіал відкрив багатьом американцям серйозну наукову фантастику і абстрактні ідеї як через телебачення, так і через велике розмаїття літератури Сутінкової зони.",
     "zh": "《陰陽魔界》（英語：The Twilight Zone），是美國1959年至1964年期間推出的半小時電視影集（期間第四季一度改為每集一小時），為黑白攝製，內容以怪誕、神祕主義為主，每集均為獨立單元小故事，全五季共156集。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1959-10-02",
   "last_aired": "1964-06-19",
@@ -152,6 +153,7 @@
     "science_fiction",
     "horror"
   ],
+  "homepage": "http://www.cbs.com/shows/the_twilight_zone/",
   "external_ids": {
     "imdb": "tt0052520",
     "tmdb": "6357",
@@ -12741,12 +12743,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-96rxky9w",
+      "title": {
+        "en": "The Time Element"
+      },
+      "overview": {
+        "en": "A man (William Bendix) visits a psychoanalyst (Martin Balsam), complaining about a recurring dream in which he imagines waking up in Honolulu just prior to the attack on Pearl Harbor, which takes a major psychological toll."
+      },
+      "aired": "1958-11-24",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Twilight Zone episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-96rxky9w"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -12928,14 +12968,20 @@
             "ep-4295hmyq"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-96rxky9w": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        }
+      }
     }
   },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q742103",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -12954,8 +13000,13 @@
     },
     {
       "source": "wikipedia:en",
+      "id": "List of The Twilight Zone episodes",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
       "id": "The Twilight Zone",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -13074,6 +13125,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -13081,7 +13135,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -13228,6 +13282,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

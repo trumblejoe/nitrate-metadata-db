@@ -12,6 +12,7 @@
     "sv": "Sílvia Quer",
     "tr": "Sílvia Quer"
   },
+  "gender": "female",
   "birth_date": "1962-08-25",
   "birth_place": "Barcelona",
   "external_ids": {
@@ -23,7 +24,7 @@
     {
       "source": "wikidata",
       "id": "Q36692762",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -40,6 +41,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {

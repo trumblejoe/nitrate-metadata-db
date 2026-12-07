@@ -3,6 +3,7 @@
   "name": {
     "en": "Meryl Hathaway"
   },
+  "gender": "female",
   "birth_place": "Rockville",
   "external_ids": {
     "imdb": "nm2744939",
@@ -13,7 +14,7 @@
     {
       "source": "wikidata",
       "id": "Q126871808",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -27,6 +28,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

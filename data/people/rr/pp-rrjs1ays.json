@@ -17,6 +17,17 @@
     "ru": "Гарри Таунс",
     "sv": "Harry Townes"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Harry Rhett Townes"
+    },
+    {
+      "lang": "ja",
+      "name": "ハリー・タウネス"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1914-09-18",
   "death_date": "2001-05-23",
   "birth_place": "Huntsville",
@@ -32,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q5672878",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -60,6 +71,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -105,6 +119,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

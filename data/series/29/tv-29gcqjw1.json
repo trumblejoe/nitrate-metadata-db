@@ -161,6 +161,7 @@
     "uk": "«Кома́нда „А“» (англ. The A-Team) — популярний американський комедійно-пригодницький телевізійний серіал. Уперше був показаний 23 січня 1983 року на каналі NBC.",
     "zh": "《天龍特攻隊》（英語：The A-Team）是美國國家廣播公司自1983年1月23日至1987年3月8日播映的電視影集，全五季，共98集。台灣電視公司（台視）於1984年（民國73年）開始播映，由三芳錄音公司製作中文配音（台視影片組監製），是台灣第一部以中文配音獲得收視成功的外國影集，更開啟了台視長達將近9年的週六晚間8:00的影集時段《台視影集》，引發後來播出的《百戰天龍》、《家有阿福》、《龍虎少年隊》等一系列的風潮。香港版本由亞洲電視購得，於黃金台（今本港台）配音播出。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1983-01-23",
   "last_aired": "1987-03-08",
@@ -170,11 +171,15 @@
   "networks": [
     "NBC"
   ],
+  "studios": [
+    "Universal Television"
+  ],
   "genres": [
     "action",
     "adventure"
   ],
   "runtime_minutes": 45,
+  "homepage": "http://www.cannell.com/tv-show-detail/1/the-a-team.html",
   "external_ids": {
     "imdb": "tt0084967",
     "tmdb": "1516",
@@ -257,6 +262,10 @@
         "fr": "Rio Blanco ou Ville de San Rio Blanco - 1re partie",
         "it": "La città di San Rio Blanco: Parte 1"
       },
+      "overview": {
+        "en": "Newspaper reporter Amy Allen sets out to prove that The A-Team – an elite US Special Forces commando unit from the Vietnam War convicted of a crime they did not commit – really exists and are working on the side of the law as mercenaries. After passing several tests she ends up hiring them to rescue one of her fellow reporters, Al Massey, who has been kidnapped by Mexican bandits led by Malavida Valdez. The A-Team — Colonel John \"Hannibal\" Smith, Lieutenant Templeton \"The Faceman\" Peck (\"Face\"), and Sergeant Bosco Albert \"B.A.\" Baracus — travel to Mexico by plane, piloted by their fearless but clinically insane pilot, Captain H.M. \"Howling Mad\" Murdock. After fighting off the bandits with equipment the Team have scammed and scavenged, they are soon captured by a band of guerrilla soldiers whose leader, Colonel Flores, is working with Valdez. In the final battle they are assisted by the villagers and with their help, the A-Team is able to overthrow both the bandits and guerrillas, save the reporter and make their way home. Once home, Amy Allen blackmails her way onto the team. * Note: Originally shown as a feature-length pilot TV movie, which was later cut into two separate episodes for syndication."
+      },
+      "aired": "1983-01-23",
       "external_ids": {
         "wikidata": "Q48709622"
       },
@@ -265,11 +274,22 @@
           "source": "wikidata",
           "id": "Q48709622",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -293,6 +313,10 @@
         "fr": "Rio Blanco ou Ville de San Rio Blanco - 2e partie",
         "it": "La città di San Rio Blanco: Parte 2"
       },
+      "overview": {
+        "en": "Newspaper reporter Amy Allen sets out to prove that The A-Team – an elite US Special Forces commando unit from the Vietnam War convicted of a crime they did not commit – really exists and are working on the side of the law as mercenaries. After passing several tests she ends up hiring them to rescue one of her fellow reporters, Al Massey, who has been kidnapped by Mexican bandits led by Malavida Valdez. The A-Team — Colonel John \"Hannibal\" Smith, Lieutenant Templeton \"The Faceman\" Peck (\"Face\"), and Sergeant Bosco Albert \"B.A.\" Baracus — travel to Mexico by plane, piloted by their fearless but clinically insane pilot, Captain H.M. \"Howling Mad\" Murdock. After fighting off the bandits with equipment the Team have scammed and scavenged, they are soon captured by a band of guerrilla soldiers whose leader, Colonel Flores, is working with Valdez. In the final battle they are assisted by the villagers and with their help, the A-Team is able to overthrow both the bandits and guerrillas, save the reporter and make their way home. Once home, Amy Allen blackmails her way onto the team. * Note: Originally shown as a feature-length pilot TV movie, which was later cut into two separate episodes for syndication."
+      },
+      "aired": "1983-01-23",
       "external_ids": {
         "wikidata": "Q48709624"
       },
@@ -301,11 +325,22 @@
           "source": "wikidata",
           "id": "Q48709624",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -329,6 +364,10 @@
         "fr": "Les enfants de Jamestown",
         "it": "Figli di Jamestown"
       },
+      "overview": {
+        "en": "The A-Team is hired to rescue a wealthy man's daughter from a religious cult, led by the insane Reverend James. The rescue is successful, but the team is caught by the cult. Murdock has to return to rescue the rest of the team. After escaping, the A-Team hide out at a nearby farm. The military police come to arrest the A-Team and instead arrest the religious cult. Humorously, the only reason Hannibal seems to have for wanting to get back at Reverend James was because he stole his boots (which Hannibal recovers in the final scene of the episode). Special Guest Star: John Saxon as Rev. Martin James"
+      },
+      "aired": "1983-01-30",
       "external_ids": {
         "imdb": "tt0504158",
         "wikidata": "Q48709625"
@@ -338,14 +377,25 @@
           "source": "wikidata",
           "id": "Q48709625",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -369,6 +419,10 @@
         "fr": "Les gladiateurs",
         "it": "Pro e contro"
       },
+      "overview": {
+        "en": "B.A.'s friend Jase is sent to a prison, where he must fight in death matches for the amusement of the warden and several high-profile gamblers. Jase is able to escape but is captured again in front of B.A., who enlists the other members of the A-Team to help out his friend. In the end, they use the camera for the fights to get the warden and everyone else involved on film; the warden is fired and Jase is revealed to have already served his time, since the warden trumped up fake crimes to keep him around. At the beginning and end of the episode, Hannibal (disguised as his own agent) is trying to get another job for himself; when the news about the A-Team's efforts hit the TVs, he humorously almost reveals he was involved. *Guest stars: *Clifton James as Warden Beale *William Smith as Jase Tataro *Red West as Lt. Red Trask *Ken Norton as Jackhammer Jackson Special Guest Star: Meeno Peluce as Joey Tataro"
+      },
+      "aired": "1983-02-08",
       "external_ids": {
         "imdb": "tt0504189",
         "wikidata": "Q48709627"
@@ -378,14 +432,25 @@
           "source": "wikidata",
           "id": "Q48709627",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -409,6 +474,10 @@
         "fr": "Une petite guerre privée",
         "it": "Una piccola guerra mortale"
       },
+      "overview": {
+        "en": "Police Inspector Ed Maloney seeks the A-Team's help in bringing down a renegade LAPD SWAT team that has been committing crimes for money. As pointed out by B.A., \"It's like the A-Team is going up against themselves\"; they bug the SWAT team's uniforms to collect intel, saving a target and aggravating their leader. In the end, the A-Team succeeds in the capture of three members of the SWAT team, while convincing another to snitch on them. Meeting up with Maloney, the A-Team returns the pay he had given them, with their expenses deducted. *Guest stars: *Jack Ging as Capt. Robert Stark *Dean Stockwell as Officer Collins *Norman Alden as Inspector Edward Maloney *Al White as Steve Meadows *Fil Formiloca as Donny Shaeffer *Carol Baxter as Nurse *Ismael Carlo as Delgado *Lew Palter as Desk Sergeant *Connie Downing as Bonnie Webb *Dave Morick as Mickey *Rhonda Shear as Waitress"
+      },
+      "aired": "1983-02-15",
       "external_ids": {
         "imdb": "tt0504146",
         "wikidata": "Q48709629"
@@ -418,14 +487,25 @@
           "source": "wikidata",
           "id": "Q48709629",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -449,6 +529,10 @@
         "fr": "Bagarre à Bad Rock",
         "it": "Giornata infernale a Bad Rock"
       },
+      "overview": {
+        "en": "B.A. Baracus has - under unknown circumstances - received a .50 calibre gunshot wound in the leg, forcing Hannibal and Face to take him to a small-town doctor for help. Due to B.A.'s appearance and rudeness, the doctor assumes that he is a part of a group of bikers that has threatened to return to Bad Rock for their captured leader; she calls the sheriff, who arrests Hannibal and Face. In the meantime, Amy is forced to bring Murdock to Bad Rock to give B.A. blood. Hannibal and Face's prints are taken, alerting Lynch to their location; however, they manage to escape and imprison the sheriff. They convince the doctor to give B.A. a blood transfusion, which has a small effect on his personality. Not wanting to feel responsible for leaving Bad Rock defenseless, the A-Team allies with the sheriff to set up traps to defeat the bikers. The A-Team takes off right as Lynch arrives in pursuit. *Guest Stars: *Sid Haig as Sonny Jenco *Tricia O'Neil as Dr. Maggie Sullivan *Ed Lauter as Sheriff Hank Thompson *John Dennis Johnston as Barbarian biker *Ted Gehring as Deputy Jack Harmson"
+      },
+      "aired": "1983-02-22",
       "external_ids": {
         "imdb": "tt0504151",
         "wikidata": "Q48709631"
@@ -458,14 +542,25 @@
           "source": "wikidata",
           "id": "Q48709631",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -489,6 +584,10 @@
         "fr": "Enlèvement à Las Vegas",
         "it": "L'uomo che sbancò Las Vegas"
       },
+      "overview": {
+        "en": "The A-Team are called to Las Vegas by two college girls to search for their missing professor Bruce Warfel who developed the perfect gambling system. The team rescue him from Gianni Christian, a high-ranking mobster, whose thugs couldn't understand the professor's explanations as to how his method works (though Murdock understands easily). However, their \"ride into the sunset\" moment is cut short when Gianni is thrown to his death and the team becomes the prime suspects because of their scam/rescue. With a bounty out and Hannibal's face captured on camera, the A-Team quickly figure out that Gianni's #2 guy killed him; they arrange for his arrest while escaping before Lynch arrives. *Guest stars: *Richard Romanus as Jackie Martell *Terence McGovern as Prof. Bruce Warfel *Luke Andreas as Jilly *Kitty Mofatt as Darlene *Floyd Levine as Carmine *Charles Cioffi as Gianni Christian *Michelle Avonne as Sue Beth *Richard Reicheg as Mr. DeSapio *Tracy Scoggins as Elly Payne *Christopher Thomas as Hotel Desk Clerk *Michael Laurence as Newscaster *Alma Beltran as Maid *James Dybas as Doorman *Timothy Prager as Florist Messenger"
+      },
+      "aired": "1983-03-01",
       "external_ids": {
         "imdb": "tt0504217",
         "wikidata": "Q48709632"
@@ -498,14 +597,25 @@
           "source": "wikidata",
           "id": "Q48709632",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -529,6 +639,10 @@
         "fr": "Racket",
         "it": "La banda di Charlie"
       },
+      "overview": {
+        "en": "The A-Team is called to New York City by a community of small business owners, who are being abused by a wealthy businessman that's forcing them into a protection racket. The team forgoes payment out of concern for the businesses, deciding to force the brute into paying back all the money he's taken. Hannibal has trash dumped at the club the thugs reside at, calling them in for a final reckoning. At the same time, Face has to trap a rude, ignorant rider in his taxi cab before the fight; humorously, Face told him numerous times that he was off duty to get rid of him. *Guest stars: *Yaphet Kotto as East-Side Charlie *Jack Kruschen as Bernie Shatzman *Robert Tessier as Scully *Priscilla Pointer as Tracy Richter's Mother *Albert Popwell as Digger *J. Jay Saunders as Grocery Store Owner *William Jacoby as Nicky *Wendy Hoffman as Tracy Richter *Martin Garner as Mr. Laskey *Peter Iacangelo as Angry Cab Customer *Joni Demarest as Rita - Eastside Charlie's Girlfriend *Howard Vann as Airport Guard"
+      },
+      "aired": "1983-03-15",
       "external_ids": {
         "imdb": "tt0504216",
         "wikidata": "Q48709634"
@@ -538,14 +652,25 @@
           "source": "wikidata",
           "id": "Q48709634",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -569,6 +694,10 @@
         "fr": "Vacances dans les collines",
         "it": "Vacanza in montagna"
       },
+      "overview": {
+        "en": "The A-Team is coming back to the USA after a job in Guatemala in a Beechcraft C18S airplane \"borrowed\" and piloted by Murdock (with B.A. conveniently sedated) when after an engine failure they are forced to an emergency landing in the backwoods of South Carolina. There, they come across a group of men trying to burn another man at the stake. Saving the man, they must then defend their position by the plane and hope to make their way home. *Guest stars: *Bill McKinney as Clint *Mickey Jones as Redneck *Edward Winter as Mitchell Barnes"
+      },
+      "aired": "1983-03-22",
       "external_ids": {
         "imdb": "tt0504171",
         "wikidata": "Q48709636"
@@ -588,9 +717,17 @@
           "source": "wikidata",
           "id": "Q48709636",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "credits": {
           "source": "wikidata"
         },
@@ -599,6 +736,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -622,6 +762,10 @@
         "fr": "Bataille rangée",
         "it": "All'ultimo secondo"
       },
+      "overview": {
+        "en": "The A-Team are called in to protect a small-time farmer in delivering his produce to the market. Blocking them is the land-hungry Chuck Easterman, who has control of most of the town. They have to fight the clock as the produce slowly starts to rot. In the ensuing battle, Amy loses her brand new car; Face is forced to give up a large percentage of the A-Team's share in the sell of the watermelons to cover it. Special Guest Star: Stuart Whitman as Chuck Easterman."
+      },
+      "aired": "1983-04-05",
       "external_ids": {
         "imdb": "tt0504237",
         "wikidata": "Q48709637"
@@ -631,14 +775,25 @@
           "source": "wikidata",
           "id": "Q48709637",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -662,6 +817,10 @@
         "fr": "Et c'est reparti",
         "it": "Ancora una volta"
       },
+      "overview": {
+        "en": "The Military Police finally capture the A-Team but Lynch doesn't get much of a chance to gloat about it when a high ranking State Department official steps in and coerces the Team into a covert operation to rescue the team's former commanding officer, General Ludlum, who, along with his daughter, has been captured by a power hungry dictator in Borneo. B.A is especially reluctant to go, as the officer court-martialed him in Vietnam, for which B.A broke his nose. Unfortunately, the team is given incorrect information about the enemy compound and are captured; they are believed to be legitimate American agents, no matter how many times Hannibal tries to correct them. *Guest stars: *Edward Grover as Major Briggs *Alan Fudge as Mr. Perry *Nico Mindaros as Rashaad *Warren J. Kemmerling as General Ludlam *Amy Steel as Kathy Ludlam *Danny Wells as Film Director *Barbra Horan as Rhonda *Dean Santoro as Aide *William Lucking as Col. Lynch *Dennis Haysbert as Psych Staff Ward *Casey King as Assistant Director *Patrick Cameron as Guard *Rick Fitts as Burrows *Robb Madrid as Sergeant at Arms *Judd Omen as Guerrilla"
+      },
+      "aired": "1983-04-12",
       "external_ids": {
         "imdb": "tt0504187",
         "wikidata": "Q48709640"
@@ -671,14 +830,25 @@
           "source": "wikidata",
           "id": "Q48709640",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -702,6 +872,10 @@
         "fr": "Pour le meilleur et pour le pire",
         "it": "Finché morte non ci separi"
       },
+      "overview": {
+        "en": "The A-Team must rescue a reluctant bride from the hands of her would-be husband, a sociopath murderer and former business partner of her late father. With the team's arrival on the late side, Face becomes the target for Hannibal's newest plan: to wed the bride. The plan succeeds, and the A-Team retrieve a tape from a recording left by the bride's father that recorded the murder. In an ironic twist, the team escapes via helicopter, but only B.A. comes out a crash-landing unscathed due to being unconscious and therefore not tense during the landing. *Guest Stars: *John Ericson as Calvin Cutter *Noble Willingham as Pete Stockton"
+      },
+      "aired": "1983-04-19",
       "external_ids": {
         "imdb": "tt0504228",
         "wikidata": "Q48709641"
@@ -711,14 +885,25 @@
           "source": "wikidata",
           "id": "Q48709641",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -742,6 +927,10 @@
         "fr": "Détournement",
         "it": "Volo 2-6-7 rispondete"
       },
+      "overview": {
+        "en": "The A-Team are called in to rescue a hijacked Boeing 747. In doing so, B.A. must overcome his fear of flying in order to rescue Hannibal and Face (in disguise), who willingly give themselves up to the hijackers in exchange for the hostages. When Murdock is blinded after a gun goes off close to his face by one of the hijackers, Hannibal must fly a plane for the first time. *Note: When discussing how to land the plane, Murdock mentions the plot to Terror in the Sky, a 1971 TV-Movie remake of Zero Hour!. Near the end of the episode, the plane is seen crashing through a lobby-window at the airport, this scene was the same footage made for the film Airplane!, a 1980 comedy-remake of Zero Hour!. *Guest star: *Andrew J. Robinson as Jackson (leader of the hijackers)"
+      },
+      "aired": "1983-05-03",
       "external_ids": {
         "imdb": "tt0504202",
         "wikidata": "Q48709642"
@@ -751,14 +940,25 @@
           "source": "wikidata",
           "id": "Q48709642",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -782,6 +982,10 @@
         "fr": "Une si jolie petite ville",
         "it": "Funerale a sorpresa"
       },
+      "overview": {
+        "en": "The A-Team find themselves in a small town, paying respects to a fallen comrade from the Vietnam War. While there, they discover that the four Watkins brothers rule the town with intimidation, even so much as to warn the townspeople to stay away from the funeral. The A-Team then seek to avenge his murder and bring his killers to justice. Special Guest Stars: Don Stroud as Deke Watkins *Joanna Kerns as Trish Brenner *Burton Gilliam as Sheriff Jeff Lewis *Ted Markland as Logan Watkins *M. C. Gainey as C.W. Watkins"
+      },
+      "aired": "1983-05-10",
       "external_ids": {
         "imdb": "tt0504145",
         "wikidata": "Q48709645"
@@ -791,14 +995,25 @@
           "source": "wikidata",
           "id": "Q48709645",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 1",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -822,6 +1037,10 @@
         "fr": "Poussière de diamants",
         "it": "Pioggia di diamanti"
       },
+      "overview": {
+        "en": "The A-Team is hired by the daughter of a deceased diamond mine owner; their mission is to get the mine up and running, with half of the first profit going to them. However, they must transport dynamite to do it, and standing in their way are the thugs of a greedy and ruthless businessman."
+      },
+      "aired": "1983-09-20",
       "external_ids": {
         "imdb": "tt0504164",
         "wikidata": "Q48709646"
@@ -831,14 +1050,25 @@
           "source": "wikidata",
           "id": "Q48709646",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -862,6 +1092,10 @@
         "fr": "Le pain quotidien",
         "it": "Ma che strani panini imbottiti"
       },
+      "overview": {
+        "en": "When the A-Team come across an old Vietnamese cook that they recognize as the man that helped them survive captivity in a POW camp during the war, they must help him against the camp's brutal commander who now seeks revenge for their escape. They also discover that a US traitor in the POW camp is now the general's partner in a heroin smuggling operation. Special Guest Star: Mako as Lin Duk Coo; John Fujioka as General Chow; Marjoe Gortner as Lt. Tom Anderson aka Thomas Angel Michael Alldredge as Don"
+      },
+      "aired": "1983-09-27",
       "external_ids": {
         "imdb": "tt0504192",
         "wikidata": "Q48709648"
@@ -871,14 +1105,25 @@
           "source": "wikidata",
           "id": "Q48709648",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -902,6 +1147,10 @@
         "fr": "Otages à l'orphelinat",
         "it": "Il grande amore di Sberla"
       },
+      "overview": {
+        "en": "Face receives his old fraternity pin in the mail, to him a sign that an old girlfriend of his is in trouble. Unable to convince the others to help him, Face must hire the A-Team to track the woman down to Ecuador, where she has become a nun. His fears turn out to be justified when they learn she and the rest of the convent are being held prisoner by a group of wanted bandits. Special Guest Star: Markie Post as Leslie Bektall"
+      },
+      "aired": "1983-10-11",
       "external_ids": {
         "imdb": "tt0504215",
         "wikidata": "Q48709650"
@@ -911,14 +1160,25 @@
           "source": "wikidata",
           "id": "Q48709650",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -942,6 +1202,10 @@
         "fr": "Immigration clandestine",
         "it": "Incidente di confine"
       },
+      "overview": {
+        "en": "A young girl appears at B.A.'s youth center and he discovers that she has escaped from a group of people smugglers who are holding her ill mother and others captive before transporting them into America as slave labor in a clothing sweatshop. The A-Team go to the rescue, but when Hannibal goes undercover and is captured, the others must race to save both him and the girl's mother. Guest Stars: *Jack Ging as Lt. Jack Taggart *Dennis Lipscomb as Prince *Joey Aresco as Presley *David Graf as Cooper *Jeffrey Josephson as Kirk *Maria Heasley as Cherise *Carlos Lacamara as Carlos *Bert Santos as Fernando *Javier Grajeda as Roberto *Edie Marie Rubio as Maria *Scott Nemes as Robert"
+      },
+      "aired": "1983-10-18",
       "external_ids": {
         "imdb": "tt0504148",
         "wikidata": "Q48709651"
@@ -951,14 +1215,25 @@
           "source": "wikidata",
           "id": "Q48709651",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -982,6 +1257,10 @@
         "fr": "Les mustangs 1re partie",
         "it": "Il ritorno del ranger a cavallo: Parte 1"
       },
+      "overview": {
+        "en": "The A-team is hired by a native American from the Midwest to protect a herd of wild mustangs from being slaughtered. Meanwhile, a new Military Police pursuer is introduced in the form of Colonel Roderick Decker, and he will stop at nothing to apprehend the A-Team. Soon the A-Team must try to find of evidence of the mustangs' illegal rustling as quickly as possible before they are captured themselves by Decker and the Military Police. With enemies coming from two sides, it is ultimately up to Murdock to save his friends. Notes: First appearance of Lance LeGault in the role of Colonel Roderick Decker. * Originally shown as a feature-length episode, which was later cut into two separate episodes for syndication. * Because of Decker (who would put her under constant surveillance), Amy begins to lose touch with the A-Team Special Guest Star: Morgan Woodward as Bus Carter"
+      },
+      "aired": "1983-10-25",
       "external_ids": {
         "imdb": "tt0504239",
         "wikidata": "Q48709653"
@@ -991,14 +1270,25 @@
           "source": "wikidata",
           "id": "Q48709653",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1022,6 +1312,10 @@
         "fr": "Les mustangs 2e partie",
         "it": "Il ritorno del ranger a cavallo: Parte 2"
       },
+      "overview": {
+        "en": "The A-team is hired by a native American from the Midwest to protect a herd of wild mustangs from being slaughtered. Meanwhile, a new Military Police pursuer is introduced in the form of Colonel Roderick Decker, and he will stop at nothing to apprehend the A-Team. Soon the A-Team must try to find of evidence of the mustangs' illegal rustling as quickly as possible before they are captured themselves by Decker and the Military Police. With enemies coming from two sides, it is ultimately up to Murdock to save his friends. Notes: First appearance of Lance LeGault in the role of Colonel Roderick Decker. * Originally shown as a feature-length episode, which was later cut into two separate episodes for syndication. * Because of Decker (who would put her under constant surveillance), Amy begins to lose touch with the A-Team Special Guest Star: Morgan Woodward as Bus Carter"
+      },
+      "aired": "1983-10-25",
       "external_ids": {
         "imdb": "tt0504240",
         "wikidata": "Q48709655"
@@ -1031,14 +1325,25 @@
           "source": "wikidata",
           "id": "Q48709655",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1062,6 +1367,10 @@
         "fr": "La guerre des taxis",
         "it": "La guerra dei taxi"
       },
+      "overview": {
+        "en": "The Lone Star cab company is faced with the overzealous Love Cab company, which is trying to force them out of business; worse, the Love Cab meters are rigged and they sell narcotics out of the trunks. The A-Team is hired by the company and become involved with a war between cab companies on the streets of Los Angeles. Will Love Cab win? Not if Murdock's new superhero persona, Captain Cab, has anything to say about it. In the end, Hannibal tricks the owner into attacking Lone Star HQ, catching him in the act of vandalism and murder, leaving him for the police. Special Guest Star: Michael Ironside as Miller Crane, Ernie Hudson as Cal Freeman"
+      },
+      "aired": "1983-11-01",
       "external_ids": {
         "imdb": "tt0504222",
         "wikidata": "Q48709656"
@@ -1071,14 +1380,25 @@
           "source": "wikidata",
           "id": "Q48709656",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1102,6 +1422,10 @@
         "fr": "Agitateurs",
         "it": "Il lavoro mobilita l'uomo"
       },
+      "overview": {
+        "en": "Hannbial uses his usual plan of making Decker think the A-Team left the state, to throw him off their trail; they instead hide out in a small town, only to find that a group of itinerant workers are being exploited by a malignant landowner. Murdock's lunacy for the episode is using a Ouija board. The A-Team step in to help, and encourage the workers to form a union. As usual, the A-Team takes off the moment the military show up. Special Guest Star: John Vernon as Ted Jarrett"
+      },
+      "aired": "1983-11-08",
       "external_ids": {
         "imdb": "tt0504179",
         "wikidata": "Q48709658"
@@ -1111,14 +1435,25 @@
           "source": "wikidata",
           "id": "Q48709658",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1142,6 +1477,10 @@
         "fr": "La pêche miraculeuse",
         "it": "Chi si accontenta gode"
       },
+      "overview": {
+        "en": "Hotly pursued by Decker, the team seek medical help for B.A. in the hospital of a fishing town. While there they meet a family who tell them of a man extorting the fishermen of the town and causing depletion of the lobster beds. The team decide to help the town out, but need to go to great lengths to avoid the clutches of Decker."
+      },
+      "aired": "1983-11-15",
       "external_ids": {
         "imdb": "tt0504227",
         "wikidata": "Q48709660"
@@ -1151,14 +1490,25 @@
           "source": "wikidata",
           "id": "Q48709660",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1182,6 +1532,10 @@
         "fr": "Histoire d'eau",
         "it": "Acqua nel deserto"
       },
+      "overview": {
+        "en": "Three partially disabled Vietnam War veterans (one played by wheelchair athlete Jim Knaub) attempt to establish a hotel in a small desert town. Their property impacts access to a water bore for a wealthy local rancher who tries to run them out of town, by sending in thugs to damage their hotel. The trio tell Murdock of their plight at the VA Hospital, and the A-Team volunteer their services to come to their aid."
+      },
+      "aired": "1983-11-22",
       "external_ids": {
         "imdb": "tt0504236",
         "wikidata": "Q48709662"
@@ -1191,14 +1545,25 @@
           "source": "wikidata",
           "id": "Q48709662",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1222,6 +1587,10 @@
         "fr": "Acier",
         "it": "Acciaio"
       },
+      "overview": {
+        "en": "The A-Team are hired by a construction company who become involved in a turf battle with a larger opposition company over the demolition of an old high-rise building. Things become far more serious when they realise the opposition are backed by a big-time mobster who buried his partner in the foundations years before. * This episode features an in-joke (used in the series opening credits from there on) at Universal Studios where a Cylon centurion walks past Face (Dirk Benedict, who played Lieutenant Starbuck in Battlestar Galactica) Special Guest Star: Norman Alden as Mickey Stern"
+      },
+      "aired": "1983-11-29",
       "external_ids": {
         "imdb": "tt0504199",
         "wikidata": "Q48709663"
@@ -1231,14 +1600,25 @@
           "source": "wikidata",
           "id": "Q48709663",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1262,6 +1642,10 @@
         "fr": "Le candidat",
         "it": "Un candidato scomodo"
       },
+      "overview": {
+        "en": "A journalist friend of Amy tells her of a corrupt sheriff in his small hometown who has threatened him about reporting on the town's problems. The A-Team agree to intervene and Face poses as a returning local war hero in order to run for sheriff in an upcoming election. Things get more complex when Decker sees Face's photograph on the wire and comes in pursuit. Note: Final Appearance of Amy. Special Guest Star: Clifton James as Sheriff Jake Dawson"
+      },
+      "aired": "1983-12-06",
       "external_ids": {
         "imdb": "tt0504225",
         "wikidata": "Q48709666"
@@ -1271,14 +1655,25 @@
           "source": "wikidata",
           "id": "Q48709666",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1302,6 +1697,10 @@
         "fr": "La vache maltaise",
         "it": "Il mistero della mucca maltese"
       },
+      "overview": {
+        "en": "A Chinese tong looking to expand their business in LA try to raise money by running a protection racket on local businesses. One of their targets is a Vietnamese friend of The A-Team, whose restaurant the team part own. The A-Team step into help, but along the way must deal with the tong targeting their friend's family and a brush with the LAPD. Special Guest Star: Keye Luke as Sam Yeng"
+      },
+      "aired": "1983-12-13",
       "external_ids": {
         "imdb": "tt0504214",
         "wikidata": "Q48709667"
@@ -1311,14 +1710,25 @@
           "source": "wikidata",
           "id": "Q48709667",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1342,6 +1752,10 @@
         "fr": "Eclipse",
         "it": "P.E. l'elefantino volante"
       },
+      "overview": {
+        "en": "When a courier pilot crash lands in Venezuela, he is found to be smuggling cocaine, to his surprise, and is imprisoned. Convinced of his innocence, his family hire the A-Team to seek out those behind the operation both in the US and South America. The team must deal with both the Federales and the international drug lord behind the operation in their investigations. Note: B.A. is temporarily hypnotized into falling asleep with a key word, but is released from it by the end of the episode. Lance Henriksen as one of the 'bad guys'"
+      },
+      "aired": "1984-01-03",
       "external_ids": {
         "imdb": "tt0504173",
         "wikidata": "Q48709669"
@@ -1351,14 +1765,25 @@
           "source": "wikidata",
           "id": "Q48709669",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1382,6 +1807,10 @@
         "fr": "Tirez sur le Cheik",
         "it": "La battaglia di Bel-Air"
       },
+      "overview": {
+        "en": "A reporter friend of Amy, Tawnia Baker, moonlights as a clerk in a major security firm and discovers that Decker is about to pounce on The A-Team. She comes to warn them, but in the process some corrupt heads in the company suspect she has stumbled on their plans to murder one of their clients, a major oil-sheikh, and come in pursuit of her. The team inadvertently take on the job of saving both Baker and the sheikh. Kurtwood Smith stars as one of the security firm's evil executives."
+      },
+      "aired": "1984-01-10",
       "external_ids": {
         "imdb": "tt0504201",
         "wikidata": "Q48709671"
@@ -1391,14 +1820,25 @@
           "source": "wikidata",
           "id": "Q48709671",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1422,6 +1862,10 @@
         "fr": "Dites-le avec du plomb",
         "it": "Naturalmente... su tele Murdock"
       },
+      "overview": {
+        "en": "The A-Team are hired by a servicewoman whose brother has been killed by a corrupt officer selling army weapons on the black market. When she double-crosses the team in exchange for Decker's promise to put away the guilty officer, The A-Team are forced to take on both the arms' traders and an entire army base. The team sets up its escape by tricking Decker's team of National Guardsmen into heavily damaging a guest house on an army base (through machine-gun fire) by -- through use of a sound-effects record -- making them think they're being fired upon. Special Guest Star: Monte Markham as Lt. Mason Harnett"
+      },
+      "aired": "1984-01-17",
       "external_ids": {
         "imdb": "tt0504194",
         "wikidata": "Q48709673"
@@ -1431,14 +1875,25 @@
           "source": "wikidata",
           "id": "Q48709673",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1463,6 +1918,9 @@
         "hu": "Patkányméreg",
         "it": "Una bibita micidiale"
       },
+      "overview": {
+        "en": "A small town preacher takes on an illegal moonshine operation which is causing sickness and death amongst the district's population. However, the moonshine operators wound the preacher as a warning. Unable to continue his crusade alone, he hires The A-Team to come in and help shut the operation down. Special Guest Star: Bo Hopkins as Charlie Drew"
+      },
       "aired": "1984-02-07",
       "external_ids": {
         "imdb": "tt0504190",
@@ -1473,6 +1931,11 @@
           "source": "wikidata",
           "id": "Q20439886",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1484,6 +1947,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1511,6 +1977,9 @@
         "hu": "Skorpiók tánca",
         "it": "Il pentito"
       },
+      "overview": {
+        "en": "When some elderly patrons of a small-time casino just over the Nevada border are robbed by bandits known as \"The Scorpions\" as they return to Los Angeles, they hire The A-Team to track the offenders down. The team discover that the bandits intend to murder their imprisoned former leader while en route to LA to testify against them, and intervene to attempt to prevent the hit and capture the bandits. Special Guest Star: Tony Burton as Burke"
+      },
       "aired": "1984-02-14",
       "external_ids": {
         "imdb": "tt0504175",
@@ -1521,6 +1990,11 @@
           "source": "wikidata",
           "id": "Q20439117",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1532,6 +2006,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1559,6 +2036,9 @@
         "hu": "Az autóbontó",
         "it": "Furti d'auto"
       },
+      "overview": {
+        "en": "When an acquaintance of B.A.'s working as a parking valet is accused of being involved in a car theft racket, the A-Team step in to help break it up. However B.A.'s van is inadvertently stolen as part of the operation, so the race is on to get to the bottom of the racket and recover the van before it is cut up for spare parts. Special Guest Star: Dennis Franz as Sam Friendly"
+      },
       "aired": "1984-02-21",
       "external_ids": {
         "imdb": "tt0504159",
@@ -1569,6 +2049,11 @@
           "source": "wikidata",
           "id": "Q20439673",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1580,6 +2065,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1606,6 +2094,10 @@
         "fr": "Pas si facile que ça",
         "it": "Un gioco da ragazzi"
       },
+      "overview": {
+        "en": "The A-Team are hired by a wealthy businessman to rescue his daughter who has been kidnapped by a group of terrorists who are now demanding a large ransom. Hannibal assures the team that the job will be \"a piece of cake\", but things turn out harder than they look when they find that the girl is reluctant to be saved because her boyfriend is one of the kidnappers, and her father only wants her saved to maintain his public appearance. In the end, the A-Team saves the girl, stops a terrorist group and donates the money to the daughter. When Hannibal finds out they've been double-crossed by their client, he tells him \"we're like socks. You can put us through a rough wash once, but you'll never use us again.\""
+      },
+      "aired": "1984-02-21",
       "external_ids": {
         "imdb": "tt0504170",
         "wikidata": "Q48709678"
@@ -1615,14 +2107,25 @@
           "source": "wikidata",
           "id": "Q48709678",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1646,6 +2149,10 @@
         "fr": "Opération finale",
         "it": "Hanno rapito l'A-Team"
       },
+      "overview": {
+        "en": "Concerned that the team's work has been becoming sloppy, Hannibal leads them on a series of training manoeuvres; frustrating Face and B.A., while Murdock is more than willing. Elsewhile, a corrupt group of wealthy individuals have had enough of the A-Team's interference plummeting their profits. As a result, they hire four highly skilled mercenaries to take out the team - sort of a Negative A-Team/Z-Team - when they're off guard. Reappearance of Tricia O'Neil as the doctor from Season 1's \"Black Day at Bad Rock\". Special Guest Star: Ed Lauter as Maj. Douglas Kyle"
+      },
+      "aired": "1984-02-28",
       "external_ids": {
         "imdb": "tt0504163",
         "wikidata": "Q48709679"
@@ -1655,14 +2162,25 @@
           "source": "wikidata",
           "id": "Q48709679",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1686,6 +2204,10 @@
         "fr": "Pression amicale",
         "it": "Con le buone o con le cattive"
       },
+      "overview": {
+        "en": "A pacifist religious community is intimidated by a group of small town bullies who want to run them off their land, an experience they have faced elsewhere. Tired of running, one of the community seeks the help of The A-Team. In contrast to their usual methods, the A-Team must try to deal with the thugs while adhering to the non-violent beliefs of the community. Much to the annoyance of everyone but Hannibal, the pacifists decide to leave and try elsewhere as the A-Team had to use violence. Hannibal tells the preacher that it is okay to believe in non-violence, but to some other people it is quite stupid. Special Guest Star: Geoffrey Lewis as Kale Sykes"
+      },
+      "aired": "1984-05-08",
       "external_ids": {
         "imdb": "tt0504195",
         "wikidata": "Q48709682"
@@ -1695,14 +2217,25 @@
           "source": "wikidata",
           "id": "Q48709682",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1726,6 +2259,10 @@
         "fr": "Souvenirs",
         "it": "Tutti per uno"
       },
+      "overview": {
+        "en": "While finishing up a job in an isolated town, and with Decker in hot pursuit, Murdock is shot by one of the perpetrators. The A-Team must try to treat the ailing Murdock as the army rapidly closes the net on them. This second season finale is a partial clip show episode."
+      },
+      "aired": "1984-05-15",
       "external_ids": {
         "imdb": "tt0504162",
         "wikidata": "Q48709683"
@@ -1735,14 +2272,25 @@
           "source": "wikidata",
           "id": "Q48709683",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 2",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1766,6 +2314,10 @@
         "fr": "Vacances en Floride",
         "it": "Pallottole e bikini"
       },
+      "overview": {
+        "en": "Flying to Miami to help two girls in their hotel business, the A-Team must deal with two problems: B.A.'s fear of flying, and the gangsters that are trying to force the girls to sell the hotel. The method of getting B.A. to fly this time is drugging him in a car and making him think they drove the entire time to get there; even doctoring a newspaper to fake the passage of time. Hannibal takes over as the hotel's owner, while Face plans to reorganize the staff by hiring attractive women in bikinis to bring in more guests. In the end, B.A. discovers the ruse after seeing a real newspaper."
+      },
+      "aired": "1984-09-18",
       "external_ids": {
         "imdb": "tt0504156",
         "wikidata": "Q48709684"
@@ -1775,14 +2327,25 @@
           "source": "wikidata",
           "id": "Q48709684",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1806,6 +2369,10 @@
         "fr": "Au-delà de la rivière - 1re partie",
         "it": "Viaggio misterioso: Parte 1"
       },
+      "overview": {
+        "en": "Tawnia Baker, the A-Team's support member for the last half season calls in the help of her friends to find an archaeologist (secretly her fiancé) that has gone missing during an Amazon expedition. Traveling to the Amazon, the A-Team must deal with the local pirate king, \"El Cajon\" (The Coffin). The A-Team have to find a way to locate the pirates, bringing them into unknown territory. Locating the pirates, they come across a plot that is far greater than any of them could have expected: Third Reich remnants building a nuclear station. As Murdock puts it \"the Fuhrer the better.\" The A-Team must ally themselves with the shady El Cajon's forces to defeat the threat. This is the last appearance of Tawnia Baker, who weds her fiancé at the end of the episode. * Note: Originally shown as a feature-length episode, which was later cut into two separate episodes for syndication. * Special Guest Star: Barry Van Dyke as Brian Lefcourt"
+      },
+      "aired": "1984-09-25",
       "external_ids": {
         "imdb": "tt0504204",
         "wikidata": "Q48709687"
@@ -1815,14 +2382,25 @@
           "source": "wikidata",
           "id": "Q48709687",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1846,6 +2424,10 @@
         "fr": "Au-delà de la rivière - 2e partie",
         "it": "Viaggio misterioso: Parte 2"
       },
+      "overview": {
+        "en": "Tawnia Baker, the A-Team's support member for the last half season calls in the help of her friends to find an archaeologist (secretly her fiancé) that has gone missing during an Amazon expedition. Traveling to the Amazon, the A-Team must deal with the local pirate king, \"El Cajon\" (The Coffin). The A-Team have to find a way to locate the pirates, bringing them into unknown territory. Locating the pirates, they come across a plot that is far greater than any of them could have expected: Third Reich remnants building a nuclear station. As Murdock puts it \"the Fuhrer the better.\" The A-Team must ally themselves with the shady El Cajon's forces to defeat the threat. This is the last appearance of Tawnia Baker, who weds her fiancé at the end of the episode. * Note: Originally shown as a feature-length episode, which was later cut into two separate episodes for syndication. * Special Guest Star: Barry Van Dyke as Brian Lefcourt"
+      },
+      "aired": "1984-09-25",
       "external_ids": {
         "imdb": "tt0504205",
         "wikidata": "Q48709688"
@@ -1855,14 +2437,25 @@
           "source": "wikidata",
           "id": "Q48709688",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1887,6 +2480,9 @@
         "hu": "Tűz van",
         "it": "Al fuoco! al fuoco!"
       },
+      "overview": {
+        "en": "A fire chief calls in the help of the A-Team to help defend her department from a competing fire fighting department. Meanwhile, Colonel Decker is temporally replaced by a Colonel named Briggs, who opens his hunt on the A-Team, only to be unsuccessful in his first and only attempt. * Note: Colonel Decker would makes his reappearance later in the series with no explanation as to the disappearance of Briggs. Although the most likely reason is that unlike Lynch or Decker, Briggs lacked the willpower to continue his pursuit of the A-Team after his first failed attempt. Trivia: The alert tones in the first minute of the show, as well as the siren used by the fire truck, come from another NBC show, Emergency! (1972) Special Guest Star: Stepfanie Kramer as Fire Chief Annie Sanders."
+      },
       "aired": "1984-10-02",
       "external_ids": {
         "imdb": "tt0504168",
@@ -1897,6 +2493,11 @@
           "source": "wikidata",
           "id": "Q20439737",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1908,6 +2509,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1934,6 +2538,10 @@
         "fr": "Promenade dans les bois",
         "it": "Occhio! taglialegna taglieggiati"
       },
+      "overview": {
+        "en": "A brother and sister hire the A-Team to help them stay in the logging business. Murdock obsesses over a magazine contest to photograph Bigfoot, an impressive defense is mounted whilst cornered in a lumberyard, with no firearms at hand the A-team improvises one of their best creations yet; the armored forklift cannon, with ammunition that's sure to stump the enemy."
+      },
+      "aired": "1984-10-16",
       "external_ids": {
         "imdb": "tt0504229",
         "wikidata": "Q48709692"
@@ -1943,14 +2551,25 @@
           "source": "wikidata",
           "id": "Q48709692",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -1974,6 +2593,10 @@
         "fr": "Double foyer",
         "it": "Un inviato tutto speciale"
       },
+      "overview": {
+        "en": "The A-Team is hired to find the kidnapped daughter of a man who has to testify against the biggest mobster in the city, and they find out the abduction is part of a burgeoning war between two rival syndicates. Special Guest Stars:Dana Elcar as George Olson. Burke Byrnes as Federal Marshal. Steven Williams as Eddie Devane."
+      },
+      "aired": "1984-10-23",
       "external_ids": {
         "imdb": "tt0504166",
         "wikidata": "Q48709693"
@@ -1983,14 +2606,25 @@
           "source": "wikidata",
           "id": "Q48709693",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2014,6 +2648,10 @@
         "fr": "Voie de garage",
         "it": "Terrore in fabbrica"
       },
+      "overview": {
+        "en": "The A-Team is called in to thwart a stolen auto-parts scam operated by a violent group of criminals. Special Guest Star: Joe Santos as Rudy Garcia."
+      },
+      "aired": "1984-10-30",
       "external_ids": {
         "imdb": "tt0504232",
         "wikidata": "Q48709696"
@@ -2023,14 +2661,25 @@
           "source": "wikidata",
           "id": "Q48709696",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2054,6 +2703,10 @@
         "fr": "Echec aux affreux",
         "it": "L'isola"
       },
+      "overview": {
+        "en": "A young boy from a remote tropical island asks the A-Team to help his people who are being terrorized by a group of fiendish drug smugglers. Among the islanders is the A-Team's old Vietnam-era medic, Dr. Fallone. This is also the first time someone guesses Hannibal is in disguise, but it isn't him. Trivia: The stock airplane footage that was used when The A-Team travel to the island are clips of the Cutter's Goose from Tales of the Gold Monkey, which was a Universal-produced TV show that aired during the 1982-83 season."
+      },
+      "aired": "1984-11-13",
       "external_ids": {
         "imdb": "tt0504212",
         "wikidata": "Q48709697"
@@ -2063,14 +2716,25 @@
           "source": "wikidata",
           "id": "Q48709697",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2094,6 +2758,10 @@
         "fr": "La dernière séance",
         "it": "Aquila pazza non avrai il mio scalpo"
       },
+      "overview": {
+        "en": "Several unsavory hoodlums are hired by the sleazy rock promoter Kyle Mason to impersonate the A-Team and tries to force Captain Winnetka's Wild West Show out of business. The real A-Team arrives to help the Captain and his feisty daughter Carrie, and to clear their names. The A-Team must save the Wild West Show while trying to evade their old nemesis Colonel Lynch, who has been given one final chance to capture the A-Team and is determined to succeed at all costs. At the same time Murdock is upset because the phoney A-Team doesn't have an imposter of himself; however, Hannibal calms him by explaining Murdock is a \"known unknown\". Special Guest Star: Morgan Woodward as Captain Winnetka."
+      },
+      "aired": "1984-11-20",
       "external_ids": {
         "imdb": "tt0504197",
         "wikidata": "Q48709700"
@@ -2103,14 +2771,25 @@
           "source": "wikidata",
           "id": "Q48709700",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2134,6 +2813,10 @@
         "fr": "Le nouveau shérif",
         "it": "Gli sceriffi di Rivertown"
       },
+      "overview": {
+        "en": "A group of businessmen have banded together to solve a very serious law and order problem, and conclude it is just the kind of job for the A-Team."
+      },
+      "aired": "1984-11-27",
       "external_ids": {
         "imdb": "tt0504196",
         "wikidata": "Q48709702"
@@ -2143,14 +2826,25 @@
           "source": "wikidata",
           "id": "Q48709702",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2174,6 +2868,10 @@
         "fr": "Les cloches de Sainte-Marie",
         "it": "Una brutta sconfitta"
       },
+      "overview": {
+        "en": "The A-Team are caught between a greedy record company owner, a top singing group (the Bells) and a school's top football player. Serving as a makeshift witness protection group, while resisting their own attraction to the girls, the team successfully keep them safe until the charity concert. Special Guest Star: Joseph Wiseman as Zeke Westerland."
+      },
+      "aired": "1984-12-04",
       "external_ids": {
         "imdb": "tt0504203",
         "wikidata": "Q48709704"
@@ -2183,14 +2881,25 @@
           "source": "wikidata",
           "id": "Q48709704",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2214,6 +2923,10 @@
         "fr": "Collection",
         "it": "Alta moda... di fuoco"
       },
+      "overview": {
+        "en": "Just when Templeton 'Face' Peck is getting smitten with the Hollywood model Rina Turian, she is snatched before his nose by Chicago based mobster Johnny Turian. Note: B.A. is only seen at the end. Special Guest Stars: Richard Lynch as Johnny Turian and Markie Post as Rina Turian."
+      },
+      "aired": "1984-12-11",
       "external_ids": {
         "imdb": "tt0504172",
         "wikidata": "Q48709706"
@@ -2223,14 +2936,25 @@
           "source": "wikidata",
           "id": "Q48709706",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2254,6 +2978,10 @@
         "fr": "Belle évasion",
         "it": "Evasione!"
       },
+      "overview": {
+        "en": "While B.A. drives to Hollywood, where Face is having a ball, Murdock's rabbit's foot doesn't prevent himself from being kidnapped and the black van from getting hijacked by bank-robber Deke Logan and his partner Malcolm. Note: Face is only briefly seen at the beginning."
+      },
+      "aired": "1984-12-18",
       "external_ids": {
         "imdb": "tt0504155",
         "wikidata": "Q48709708"
@@ -2263,14 +2991,25 @@
           "source": "wikidata",
           "id": "Q48709708",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2294,6 +3033,10 @@
         "fr": "Nouvelle cuisine",
         "it": "Una ricetta esplosiva"
       },
+      "overview": {
+        "en": "When the Ruthless business magnate Cactus Jack Slater (John Ashton) threatens a defenseless family for their diner, the A-team are called to not only put him in his place, but for Murdock to show off his cooking skills as well."
+      },
+      "aired": "1985-01-08",
       "external_ids": {
         "imdb": "tt0504161",
         "wikidata": "Q48709710"
@@ -2303,14 +3046,25 @@
           "source": "wikidata",
           "id": "Q48709710",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2334,6 +3088,10 @@
         "fr": "Extorsions",
         "it": "Come soleva dire il mio prozio buonanima"
       },
+      "overview": {
+        "en": "When loan shark Jack 'the Ripper' Lane, who is too violent even for his mob extortion boss Nathan Vincent's taste, breaks Italian restaurant owner Gino Giani's fingers, he and his daughter Gina hire the A-Team."
+      },
+      "aired": "1985-01-15",
       "external_ids": {
         "imdb": "tt0504206",
         "wikidata": "Q48709711"
@@ -2343,14 +3101,25 @@
           "source": "wikidata",
           "id": "Q48709711",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2374,6 +3143,10 @@
         "fr": "Le champion",
         "it": "Il campione"
       },
+      "overview": {
+        "en": "Face decides to invest some of the team's funds in 60% of a boxer, Billy Marquette. Special Guest Star: Alex Rocco as Sonny Monroe."
+      },
+      "aired": "1985-01-22",
       "external_ids": {
         "imdb": "tt0504157",
         "wikidata": "Q48709712"
@@ -2383,14 +3156,25 @@
           "source": "wikidata",
           "id": "Q48709712",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2414,6 +3198,10 @@
         "fr": "Les braconniers",
         "it": "Zanne!"
       },
+      "overview": {
+        "en": "The A-Team travels to Kenya to help a game warden fight an organized unit illegally hunting elephants for skins and ivory tusks as well as the slaying of her brother."
+      },
+      "aired": "1985-01-29",
       "external_ids": {
         "imdb": "tt0504198",
         "wikidata": "Q48709715"
@@ -2423,14 +3211,25 @@
           "source": "wikidata",
           "id": "Q48709715",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2454,6 +3253,10 @@
         "fr": "Jeu de piste",
         "it": "Gioco d'azzardo"
       },
+      "overview": {
+        "en": "When the otherwise decent manager of a foster home is forced to take a run on account of his personal debts in illegal gambling, the A-Team is hired to put the criminals out of business, and must even trick Colonel Decker into providing help."
+      },
+      "aired": "1985-02-05",
       "external_ids": {
         "imdb": "tt0504193",
         "wikidata": "Q48709716"
@@ -2463,14 +3266,25 @@
           "source": "wikidata",
           "id": "Q48709716",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2494,6 +3308,10 @@
         "fr": "Aux frais de la princesse",
         "it": "Bersagli mobili"
       },
+      "overview": {
+        "en": "The A-Team is hired to test the security in the royal palace of a Northwest African country. Trivia: When moving inside the ship, the word \"BILLETTKONTOR\" is written on one of the curved walls, suggesting that the ship is Norwegian. Special Guest Star: John Saxon as Kalem."
+      },
+      "aired": "1985-02-12",
       "external_ids": {
         "imdb": "tt0504186",
         "wikidata": "Q48709718"
@@ -2503,14 +3321,25 @@
           "source": "wikidata",
           "id": "Q48709718",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2534,6 +3363,10 @@
         "fr": "Les Chevaliers de la route",
         "it": "I cavalieri dell'asfalto"
       },
+      "overview": {
+        "en": "Mr. Corson and his daughter Jenny run a small towing truck company in an Arizonan town. When another company resorts to violence against their trucks and even threaten them physically to force them out of business, the A-Team is recruited."
+      },
+      "aired": "1985-02-26",
       "external_ids": {
         "imdb": "tt0504178",
         "wikidata": "Q48709719"
@@ -2543,14 +3376,25 @@
           "source": "wikidata",
           "id": "Q48709719",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2574,6 +3418,10 @@
         "fr": "Effacez-les",
         "it": "Spazzateli via"
       },
+      "overview": {
+        "en": "Former military helicopter pilot A.J. runs a delivery service, Speedy Express, with his blind sister Lisa Perry. Garbage collection company manager Ike Hagen wants them to sell to him, and pulls all the stops to force them, including threats and violence against both vehicles and staff, so they hire the A-Team. Special guest star: Mitchell Ryan as Ike Hagan"
+      },
+      "aired": "1985-03-05",
       "external_ids": {
         "imdb": "tt0504235",
         "wikidata": "Q48709722"
@@ -2583,14 +3431,25 @@
           "source": "wikidata",
           "id": "Q48709722",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2614,6 +3473,10 @@
         "fr": "Chasseurs de primes",
         "it": "La taglia"
       },
+      "overview": {
+        "en": "Romance blossoms between Murdock and Kelly Stevens, a veterinarian, after she rescues the pilot from savage bounty hunters. NOTE: Dwight Schultz's real-life wife Wendy Fulton plays Kelly, and the episode plays off their real-life marriage."
+      },
+      "aired": "1985-04-02",
       "external_ids": {
         "imdb": "tt0504154",
         "wikidata": "Q48709723"
@@ -2623,14 +3486,25 @@
           "source": "wikidata",
           "id": "Q48709723",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2654,6 +3528,10 @@
         "fr": "Mystère à Beverly Hills",
         "it": "L'assalto a Beverly Hills"
       },
+      "overview": {
+        "en": "A young artist seeks the help of the A-Team to search for the men who brutally assaulted her boyfriend. Also, Murdock takes up painting and Face becomes a critic to bust a party of art thieves in Beverly Hills. Special Guest Star: Lloyd Bochner as Steffan Shawn."
+      },
+      "aired": "1985-04-09",
       "external_ids": {
         "imdb": "tt0504150",
         "wikidata": "Q48709725"
@@ -2663,14 +3541,25 @@
           "source": "wikidata",
           "id": "Q48709725",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2695,6 +3584,9 @@
         "hu": "Bajkeresők",
         "it": "A tutta birra"
       },
+      "overview": {
+        "en": "Two sisters who own a soda factory are victimized by a competitor and seek help from the A-Team."
+      },
       "aired": "1985-05-07",
       "external_ids": {
         "imdb": "tt0504231",
@@ -2705,6 +3597,11 @@
           "source": "wikidata",
           "id": "Q20439735",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -2716,6 +3613,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2742,6 +3642,10 @@
         "fr": "Vacances au bord du lac",
         "it": "Una vacanza movimentata"
       },
+      "overview": {
+        "en": "The A-Team take a vacation at Crystal Lake after Colonel Decker gets too close for comfort. However, their holiday is ruined when four fleeing robbers take Crystal Lake's ranger and his daughter hostage."
+      },
+      "aired": "1985-05-14",
       "external_ids": {
         "imdb": "tt0504174",
         "wikidata": "Q48709728"
@@ -2751,14 +3655,25 @@
           "source": "wikidata",
           "id": "Q48709728",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 3",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2782,6 +3697,10 @@
         "fr": "Le jugement dernier - 1re partie",
         "it": "Il giorno del giudizio: Parte 1"
       },
+      "overview": {
+        "en": "Travelling to Italy to rescue a judge's daughter from a group of mobsters, the A-Team runs into trouble when they find that the mobsters are quite well prepared on their own territory. Meanwhile, Col. Decker is once again hot on the trail of the team. After The A-Team complete their mission they are followed by the criminals who they rescued the judge's daughter from. They must hold them off till they reach the shores of America, and keep the boat intact while doing so. * Note: Originally shown as a feature-length episode, which was later cut into two separate episodes for syndication. * Special Guest Star: June Chadwick as Carla Singer."
+      },
+      "aired": "1985-09-24",
       "external_ids": {
         "imdb": "tt0504176",
         "wikidata": "Q48709729"
@@ -2791,14 +3710,25 @@
           "source": "wikidata",
           "id": "Q48709729",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2822,6 +3752,10 @@
         "fr": "Le jugement dernier - 2e partie",
         "it": "Il giorno del giudizio: Parte 2"
       },
+      "overview": {
+        "en": "Travelling to Italy to rescue a judge's daughter from a group of mobsters, the A-Team runs into trouble when they find that the mobsters are quite well prepared on their own territory. Meanwhile, Col. Decker is once again hot on the trail of the team. After The A-Team complete their mission they are followed by the criminals who they rescued the judge's daughter from. They must hold them off till they reach the shores of America, and keep the boat intact while doing so. * Note: Originally shown as a feature-length episode, which was later cut into two separate episodes for syndication. * Special Guest Star: June Chadwick as Carla Singer."
+      },
+      "aired": "1985-09-24",
       "external_ids": {
         "imdb": "tt0504177",
         "wikidata": "Q48709732"
@@ -2831,14 +3765,25 @@
           "source": "wikidata",
           "id": "Q48709732",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2862,6 +3807,10 @@
         "fr": "Le monstre du lac",
         "it": "Dov'è il mostro?"
       },
+      "overview": {
+        "en": "When Smith's acting career brings the A-Team to a small Mexican town, they find their movie plans blocked by the Argentinian war criminal Major Ramon DeJarro wanted by ten governments hiding out from international authorities. Allowing themselves to be captured, they rely on Murdock's nuttiness to concoct a plan of escape and leave the criminals for the authorities. The A-Team attends the premiere of Hannibal's new movie at the end."
+      },
+      "aired": "1985-10-01",
       "external_ids": {
         "imdb": "tt0504241",
         "wikidata": "Q48709733"
@@ -2871,14 +3820,25 @@
           "source": "wikidata",
           "id": "Q48709733",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2901,6 +3861,10 @@
         "fr": "Grand prix",
         "it": "Sangue, sudore e applausi"
       },
+      "overview": {
+        "en": "Chicago building plans are put on hold as the A-Team defends B.A.'s mother against the new building management. It turns out a developer had been purchasing buildings in the names of people in retirement homes, and had been hiring rude and ignorant thugs to drive the people out with their antics. The A-Team turn the tables on the developer by bringing an elderly man whose name was used to buy the apartment building Mrs. Baracus lives, and exposing him as a crook. At the end, Murdock has accumulated numerous facts and stories about B.A. from his mother, which he has completely memorised to use in future situations. Special Guest Star: Della Reese as Mrs. Baracus. Ray Wise as Phillip Chadway."
+      },
+      "aired": "1985-10-22",
       "external_ids": {
         "imdb": "tt0504180",
         "wikidata": "Q48709736"
@@ -2910,14 +3874,25 @@
           "source": "wikidata",
           "id": "Q48709736",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.en": {
           "source": "wikidata"
@@ -2938,6 +3913,10 @@
         "fr": "Un quartier tranquille",
         "it": "Affitto con clausola mortale"
       },
+      "overview": {
+        "en": "While avoiding a Decker trap, the A-Team stumble upon an illegal operation that includes knocking off skid-row winos. Hannibal, impersonating a wino calling himself Jim Beam, is abducted. He manages to escape and rejoin the team. Together they set out to expose the secret group by setting up a mission of their own, and run them out of business. What they will find is an operation bigger than they previously imagined. The team needs more help than they realized."
+      },
+      "aired": "1985-10-29",
       "external_ids": {
         "imdb": "tt0504218",
         "wikidata": "Q48709738"
@@ -2947,14 +3926,25 @@
           "source": "wikidata",
           "id": "Q48709738",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -2978,6 +3968,10 @@
         "fr": "La route de l'espoir",
         "it": "La strada della speranza"
       },
+      "overview": {
+        "en": "Rick James asks the A-Team to help old rock-and-roll legend C.J. Mack whose life in prison has suddenly become very dangerous. Special Guest Star: Isaac Hayes as C.J. Mack."
+      },
+      "aired": "1985-11-05",
       "external_ids": {
         "imdb": "tt0504211",
         "wikidata": "Q48709739"
@@ -2987,14 +3981,25 @@
           "source": "wikidata",
           "id": "Q48709739",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3018,6 +4023,10 @@
         "fr": "Rock N' Roll",
         "it": "Il cuore del rock & roll"
       },
+      "overview": {
+        "en": "Hulk Hogan asks his old friend B.A. for the A-Team's help against a mobster who is out to close down the youth center he's financing for no apparent reason. As it turns out, the mobster's father had robbed a gold truck in 1958 and the gold was buried under the ground the youth center is built on. Ironically, the gold is in the last place they would expect to find it - the chimney. Special Guest Star: Hulk Hogan as himself."
+      },
+      "aired": "1985-11-12",
       "external_ids": {
         "imdb": "tt0504153",
         "wikidata": "Q48709740"
@@ -3027,14 +4036,25 @@
           "source": "wikidata",
           "id": "Q48709740",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3058,6 +4078,10 @@
         "fr": "Rien que du muscle",
         "it": "Corpo a corpo"
       },
+      "overview": {
+        "en": "The A-Team is called upon to help a family friend survive his dream of automobile racing. However, in high school, his father and Hannibal were rivals over the family friend's mother. Note: Last appearance of Colonel Decker until the A-Team's trial in the next season. Special Guest Stars: Wings Hauser as Kyle Ludwig and Benedict's future wife Toni Hudson."
+      },
+      "aired": "1985-11-19",
       "external_ids": {
         "imdb": "tt0504152",
         "wikidata": "Q48709742"
@@ -3067,14 +4091,25 @@
           "source": "wikidata",
           "id": "Q48709742",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3098,6 +4133,10 @@
         "fr": "Qui est qui ?",
         "it": "L'esca"
       },
+      "overview": {
+        "en": "Face gets an unexpected presidential pardon and leaves the team. However, Hannibal, B.A. and Murdock (now posing as replacement con artist for Face, Hunker) all believe that the pardon is illegitimate. Soon turns out that Face was used as a bait by a rogue CIA agent (David Hedison) and his team to capture a North Vietnamese general whose daughter Face had once seduced during the Vietnam War."
+      },
+      "aired": "1985-11-26",
       "external_ids": {
         "imdb": "tt0504184",
         "wikidata": "Q48709744"
@@ -3107,14 +4146,25 @@
           "source": "wikidata",
           "id": "Q48709744",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3138,6 +4188,10 @@
         "fr": "Un quartier anglais",
         "it": "Arrivano i vicini di casa"
       },
+      "overview": {
+        "en": "The A-Team rents a home in a quiet suburban neighborhood while protecting a famous rock starlet. They ruffle the feathers of the local neighborhood watch block captain, an international drug syndicate, and show business moguls. In the end, the A-Team is able to rally the neighborhood watch into helping them with having the moguls and syndicate fight each other; they leave the crooks tied up for the authorities. Guest Stars: *Walter Oklewicz as Joe Skrylow *John Aprea as Woody Stone *Valerie Stevenson as Stevie Faith *Victor Campos as Juarez *Julius Carry as Mussaf *Robert Pastorelli as Dixon *Steve Eastin as Taylor *Richard McGonagle as Pete Peterson' *Peggy Walton-Walker as Estate Agent *Scott St. James as Newscaster *Jennifer Roach as Penny Peterson *Shawn Casey-O'Brien as Engineer In keeping with the increase in guest stars this season, the rock singer was planned to be played by Cyndi Lauper (Valerie Stevenson played the role)."
+      },
+      "aired": "1985-12-03",
       "external_ids": {
         "imdb": "tt0504226",
         "wikidata": "Q48709745"
@@ -3147,14 +4201,25 @@
           "source": "wikidata",
           "id": "Q48709745",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3178,6 +4243,10 @@
         "fr": "Le docteur est sorti",
         "it": "Una fantastica bugiarda"
       },
+      "overview": {
+        "en": "H. M. Murdock's psychiatrist (Richard Anderson) is on the verge of getting him to confess to being a member of the A-Team, when he is kidnapped. Murdock gets the A-Team to follow him to South America to bring him back home. At the same time, a woman is also traveling with the A-team, and it seems she's suffering from an identity crisis with a twist."
+      },
+      "aired": "1985-12-10",
       "external_ids": {
         "imdb": "tt0504208",
         "wikidata": "Q48709747"
@@ -3187,14 +4256,25 @@
           "source": "wikidata",
           "id": "Q48709747",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3218,6 +4298,10 @@
         "fr": "Prudence les enfants",
         "it": "Lo zio amico"
       },
+      "overview": {
+        "en": "Hannibal auditions for the role of Ruff the Bear in the show The Uncle Buckle Up Show. There he finds out that Uncle Buckle is in trouble, since someone is using his toys to smuggle heroin. Hannibal later gives the role back to original actor, thinking he has lived his dream of being on TV. Featuring Arte Johnson as Sydney/Uncle Buckle-Up."
+      },
+      "aired": "1985-12-17",
       "external_ids": {
         "imdb": "tt0504233",
         "wikidata": "Q48709749"
@@ -3227,14 +4311,25 @@
           "source": "wikidata",
           "id": "Q48709749",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3258,6 +4353,10 @@
         "fr": "La roue de la fortune",
         "it": "La ruota della fortuna"
       },
+      "overview": {
+        "en": "Murdock's fortunes rise and fall as he uses Face's system to win big on Wheel of Fortune. He wins a trip to Hawaii, but then is kidnapped by impostor agents who claim to be CIA, but turn out to be criminals who know about Murdock's past involvement with the CIA. Hannibal is on holiday in Rio whilst Face and B.A. search for Murdock. Guest starring Pat Sajak, Vanna White, and Jack Clark as themselves."
+      },
+      "aired": "1986-01-14",
       "external_ids": {
         "imdb": "tt0504238",
         "wikidata": "Q48709750"
@@ -3267,14 +4366,25 @@
           "source": "wikidata",
           "id": "Q48709750",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3298,6 +4408,10 @@
         "fr": "Opération Abraxis",
         "it": "Arrivano i nostri!"
       },
+      "overview": {
+        "en": "The A-Team works with an old Russian friend to prevent World War III when a rogue Soviet general, known as \"Ivan the Terrible\" for atrocities he committed in Vietnam, attempts to steal a top-secret satellite system."
+      },
+      "aired": "1986-01-21",
       "external_ids": {
         "imdb": "tt0504200",
         "wikidata": "Q48709752"
@@ -3307,14 +4421,25 @@
           "source": "wikidata",
           "id": "Q48709752",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3338,6 +4463,10 @@
         "fr": "Club privé",
         "it": "Strettamente riservato ai soci"
       },
+      "overview": {
+        "en": "Face joins a trendy country club (The Beverly Bay), only to find there is a counterfeit money operation on the premises. Special Guest Stars: Carole Cook as Mrs. Prescott, Shecky Greene as himself, Kevin McCarthy as Bob McKeever and Jack Ging as General Harlan \"Bull\" Fullbright."
+      },
+      "aired": "1986-01-28",
       "external_ids": {
         "imdb": "tt0504181",
         "wikidata": "Q48709753"
@@ -3347,14 +4476,25 @@
           "source": "wikidata",
           "id": "Q48709753",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3376,6 +4516,10 @@
         "de": "George, der Cowboy",
         "en": "Cowboy George"
       },
+      "overview": {
+        "en": "Face books Boy George instead of Cowboy George, to sing at a country and western bar near an oil pipeline; to keep the locals happy, Hannibal pretends to be Cowboy George. Boy George assists the team. Guest Stars: *LQ Jones as Chuck Danford *Taylor Lacher as Miller *Ben Slack as Herm *Jim Boeke as Butch *Johnny Lee as Cagen Special Guest Star: Boy George as himself. (Amusingly, the end credits - accompanied by \"Karma Chameleon\" rather than the series' theme music - list each individual member of Culture Club as playing \"Culture Club,\" e.g. \"Jon Moss as Culture Club.\")"
+      },
+      "aired": "1986-02-11",
       "external_ids": {
         "imdb": "tt0504160",
         "wikidata": "Q48709754"
@@ -3385,14 +4529,25 @@
           "source": "wikidata",
           "id": "Q48709754",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3410,6 +4565,10 @@
         "fr": "Un monde de fou",
         "it": "Un ragazzo che promette bene"
       },
+      "overview": {
+        "en": "Through a mix-up, the A-Team learns a homesteader who was a war hero in Vietnam (and knew the A-Team) is being run off his property. The A-Team must fight Insane Wayne and the other mercenaries to help protect the homesteader's young son who is in love with the boss villain daughter. Special Guest Star: Barry Corbin as Kincaid."
+      },
+      "aired": "1986-02-18",
       "external_ids": {
         "imdb": "tt0504234",
         "wikidata": "Q48709757"
@@ -3419,14 +4578,25 @@
           "source": "wikidata",
           "id": "Q48709757",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3450,6 +4620,10 @@
         "fr": "Une vraie mine d'or",
         "it": "Che fine ha fatto Jason Duke?"
       },
+      "overview": {
+        "en": "B.A.'s old high-school flame calls the A-Team to help find her husband, a commodities expert; finding him requires going up against a corrupt sheriff, bankers, and very impolite 'miners'."
+      },
+      "aired": "1986-02-25",
       "external_ids": {
         "imdb": "tt0504209",
         "wikidata": "Q48709758"
@@ -3459,14 +4633,25 @@
           "source": "wikidata",
           "id": "Q48709758",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3490,6 +4675,10 @@
         "fr": "Le trésor sous la mer",
         "it": "Sotto la superficie"
       },
+      "overview": {
+        "en": "Face returns to his orphanage for a reunion and meets an old friend's sister, who is worried about her brother's disappearance, and an old girlfriend, who is in cahoots with Fulbright to trap Face for the reward. While running away from the army, they have to find the missing brother. Filming dates: January 22–30, 1986 Production Code: #1416"
+      },
+      "aired": "1986-03-04",
       "external_ids": {
         "imdb": "tt0504149",
         "wikidata": "Q48709759"
@@ -3499,14 +4688,25 @@
           "source": "wikidata",
           "id": "Q48709759",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3530,6 +4730,10 @@
         "fr": "La mission de la paix",
         "it": "L'esploratore cavalca ancora"
       },
+      "overview": {
+        "en": "Senior citizens hire the A-Team to protect their historic Texas mission home and tourist attraction from land developers who want to destroy everything and run them off their land. Face later discovers that one of the seniors, played by veteran actor David White of Bewitched fame, is his con artist role model, who \"sold the Brooklyn bridge to Brooklyn\"; he lied about the historic importance of the land to give the other elderly a place to live, and kept denying the others' petitions to find historical value in the land to keep it a secret. Face later uses a con of his own to find true historical importance for the land."
+      },
+      "aired": "1986-03-11",
       "external_ids": {
         "imdb": "tt0504185",
         "wikidata": "Q48709762"
@@ -3539,14 +4743,25 @@
           "source": "wikidata",
           "id": "Q48709762",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3570,6 +4785,10 @@
         "fr": "Harry a des ennuis",
         "it": "L'appuntamento"
       },
+      "overview": {
+        "en": "A washed-up boxer, Harry Sullivan, goes up against old enemies. The A-Team helps his son Jeffery, a regular at B.A.'s youth center, fight off two different troublemakers, Crazy Richie Ifker and fats Styles. Face and Murdock wish they hadn't answered their phone. Special Guest Stars: Hulk Hogan and William Perry as themselves."
+      },
+      "aired": "1986-03-25",
       "external_ids": {
         "imdb": "tt0504224",
         "wikidata": "Q48709763"
@@ -3579,14 +4798,25 @@
           "source": "wikidata",
           "id": "Q48709763",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3610,6 +4840,10 @@
         "fr": "Services en tous genres",
         "it": "Un pieno... pieno di guai"
       },
+      "overview": {
+        "en": "A mafia don, Samuel Marlini, knocks over gasoline stations in a bucolic highway town to keep busy in his old age; the A-Team helps the sheriff lock up half the nation's organized crime bosses."
+      },
+      "aired": "1986-05-06",
       "external_ids": {
         "imdb": "tt0504213",
         "wikidata": "Q48709765"
@@ -3619,14 +4853,25 @@
           "source": "wikidata",
           "id": "Q48709765",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3650,6 +4895,10 @@
         "fr": "Les orages du souvenir",
         "it": "Il rumore del tuono"
       },
+      "overview": {
+        "en": "General Fulbright—who has been chasing the team—comes to them for help. He wants the team to find and free a group of Vietnam POWs, that supposedly includes the only officer that can clear their names. During the job Fulbright finds out that Murdock is part of the A-Team, but during their narrow escape under fire Fulbright is killed by Vietnamese troops before telling anyone else about his next move. The team also suffer from Vietnam flashbacks from their time in the military. The episode guest-stars Tia Carrere as Fulbright's heretofore unknown half-Vietnamese daughter. Filming dates: March 4–12, 1986 Production Code: #1427"
+      },
+      "aired": "1986-05-13",
       "external_ids": {
         "imdb": "tt0504220",
         "wikidata": "Q48709767"
@@ -3659,14 +4908,25 @@
           "source": "wikidata",
           "id": "Q48709767",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 4",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3690,6 +4950,10 @@
         "fr": "Un témoin capital 1re partie",
         "it": "Processo per alto tradimento - Parte 1"
       },
+      "overview": {
+        "en": "After being sent to the hospital for a mishap on the movie set, Hannibal is kidnapped by retired General Hunt Stockwell, who offers the colonel the choice between going to jail or the A-Team performing a mission for him. They are to rescue a group of hostages from a hijacked flight in Spain. As an extra incentive, Stockwell reveals that former ally Captain Josh Curtis is on the plane, and he might have information that could clear the A-Team's names. Instead, after being freed, Curtis betrays the team and falsely tells Stockwell he saw the A-Team murder Colonel Morrison and burn their headquarters to cover the crime. After ten years of being fugitives, the A-Team has finally been captured. Filming dates: July 17–25, 1986 Production Code: #1506"
+      },
+      "aired": "1986-09-26",
       "external_ids": {
         "imdb": "tt0504165",
         "wikidata": "Q48709769"
@@ -3699,14 +4963,25 @@
           "source": "wikidata",
           "id": "Q48709769",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3730,6 +5005,10 @@
         "fr": "Condamnation 2e partie",
         "it": "Processo per alto tradimento - Parte 2"
       },
+      "overview": {
+        "en": "The court martial of the A-Team is under way, featuring witnesses (among them Col. Roderick Decker) and a recounting of the team's \"crime they didn't commit.\" Curtis is exposed of giving false information, but before the truth comes out fully, he is killed by his gunrunner partners. Fearful that Murdock, who is not part of the court martial, will be suspected, the rest of the A-Team is convicted at the hearing. Meanwhile, Frankie Santana, a colleague of Hannibal's in his stunt work, and Murdock seek evidence to prove the innocence of Hannibal, Face, and BA. Note: Murdock locates a former North Vietnamese officer [who named Colonel Morrison in a list at the court-martial who had been bribed by the North Vietnamese for information] who tells the truth to Murdock about why the A Team were sent on a suicide mission to rob the Hanoi National Bank - it was a set up by Colonel Morrison to try to get the team killed as Morrison was actually a traitor who was working with the Viet Cong; when the A-Team actually succeeded in their Impossible Mission, Morrison was executed for his failure to get them killed! Similar to Curtis, the Vietnamese lies about the A-Team at the court Martial... and the team is found guilty of the charges!"
+      },
+      "aired": "1986-10-03",
       "external_ids": {
         "imdb": "tt0504230",
         "wikidata": "Q48709770"
@@ -3739,14 +5018,25 @@
           "source": "wikidata",
           "id": "Q48709770",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3770,6 +5060,10 @@
         "fr": "Exécution 3e partie",
         "it": "Processo per alto tradimento - Parte 3"
       },
+      "overview": {
+        "en": "Time is running out for the team as their execution is impending. In jail, each A-Team member reacts in his thoughts according to their nature: Hannibal tries to think up an escape plan; Face last wish is for a beautiful girl to serve him champagne (but sees Hannibal in his Aquamonster costume tell him he'll see him in the swamp); B.A. is rescued by Murdock, but Murdock makes so many crazy demands B.A would rather face the firing squad! Murdock and Frankie desperately seek Stockwell's help in helping the team escape, but are rebuffed. Stockwell meets the A Team and says that while he won't help them escape, he does say that if they do escape on their own, he'll shelter and protect them with the offer of a presidential pardon but at a price of doing \"suicide missions\"! Eventually, through Murdock and Frankie's and Stockwell's clever manipulations, the team escapes their execution and are coerced into joining Stockwell's agency, whereupon they will perform covert high-risk \"Suicide missions\" for him in exchange for a presidential pardon. Their first job is to capture Curtiss gunrunner partners--Hannibal remarks \"We're back\"! Because of his collaboration in saving the A-Team, Frankie is forced by Stockwell to join them. On the bright side, Stockwell has Frankie's hospitalized relative taken care of. The team is moved to a home in Virginia, where the four now live. Murdock is also revealed to have been declared sane, likely through Stockwell's connections, and now has his first job a dozen dog walker."
+      },
+      "aired": "1986-10-10",
       "external_ids": {
         "imdb": "tt0504169",
         "wikidata": "Q48709771"
@@ -3779,14 +5073,25 @@
           "source": "wikidata",
           "id": "Q48709771",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3810,6 +5115,10 @@
         "fr": "Match au sommet",
         "it": "Nella tana del lupo"
       },
+      "overview": {
+        "en": "Stockwell's latest mission has the A-Team travel to East Germany to sneak out a chemical warfare scientist who's had second thoughts about his invention. While Hannibal poses as the owner of a football team to keep the scientist's boss busy, the rest of the A-Team to secure the scientist's wife. However, \"Project Victory\" may prove to bring out explosive consequences. Murdock's job: Inspector No. Six of the garment industry. He later gets promoted to No. 1's assistant after finding a flaw in a trench coat inspected by No. 1. Game footage of the 1983 USFL season opener between the New Jersey Generals and Los Angeles Express is used. Special Guest Stars: Joe Namath as T.J. Bryant, John Matuszak as Davey Miller and Jim Brown as Steamroller."
+      },
+      "aired": "1986-10-17",
       "external_ids": {
         "imdb": "tt0504191",
         "wikidata": "Q48709774"
@@ -3819,14 +5128,25 @@
           "source": "wikidata",
           "id": "Q48709774",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3850,6 +5170,10 @@
         "fr": "Théorie de la révolution",
         "it": "La teoria della rivoluzione"
       },
+      "overview": {
+        "en": "General Stockwell sends his team to the tiny island of San Marcos, where they try to free two American intelligence agents who have been taken prisoner by a ruthless dictator. Frankie falls in love with Juanita, a local, and takes the matter personally. It turns out that the ship the agents were taken on is more valuable than them. They escape to an awaiting sub while the A-Team show the dictator and his Russian ally not to mess with them. Murdock's job: Bison scout leader-he gives Face a \"Baying wolf\" scout badge; both the teaser and the epilogue show that while B.A still hates flying-he loves to fly model airplanes!"
+      },
+      "aired": "1986-10-24",
       "external_ids": {
         "imdb": "tt0504223",
         "wikidata": "Q48709775"
@@ -3859,14 +5183,25 @@
           "source": "wikidata",
           "id": "Q48709775",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3890,6 +5225,10 @@
         "fr": "Une vieille amitié",
         "it": "Nome in codice: Volpe rossa"
       },
+      "overview": {
+        "en": "In the teaser the A-Team sneaks into Siberia and steals a secret USSR Fighter jet. The A-Team must deal with Stockwell's former partner-turned-adversary Ivan Trigorin aka \"Brown Fox\" [now working for Mainland China] when he kidnaps Stockwell \"Aka Black wolf\" to find the jet. Years before Under imprisonment in Cuba Trigorin had been \"broken\" and betrayed Stockwell. If they cannot find and free Stockwell to speak a code within 36 hours, they lose any hope of securing their pardon. Through Hannibal and Murdock's usual craziness, they manage to locate Stockwell; Stockwell and Ivan have a face to face confrontation in which Ivan is killed in a truck crash on a Hollywood Movie set. With less than 10 minutes left, Stockwell speaks the code, securing the A-Team for another half-day. In a twist ending Hannibal reveals to Stockwell the real jets hiding place. Murdock's job: Frank Sinatra impersonator. also poses as a Chinese Food Delivery boy at the Chinese embassy Special Guest Star: David McCallum as Ivan Trigorin. Note: David McCallum and Robert Vaughn were the stars of The Man from U.N.C.L.E., to which this episode's title is a reference. Date given on Hollywood movie slate is 11-4-1986 Nov 4, 1986"
+      },
+      "aired": "1986-10-31",
       "external_ids": {
         "imdb": "tt0504219",
         "wikidata": "Q48709777"
@@ -3899,14 +5238,25 @@
           "source": "wikidata",
           "id": "Q48709777",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3930,6 +5280,10 @@
         "fr": "Mort sur ordonnance",
         "it": "Una reporter molto vivace"
       },
+      "overview": {
+        "en": "Face plans to leave the A-Team during the upcoming mission involving organized crime vs labor unions, no longer believing that they can secure a pardon (though a nightmare about Stockwell is what actually causes it, and even makes Frankie think that Stockwell might be able to infiltrate their dreams). Though Face makes the A-Team start thinking that Stockwell may be lying to them about a pardon just to keep using them, he is ignored. Face finds himself returning to the team in order to help a reporter after trying to run away numerous times. Note: Stockwell keeps a \"Thank You\" from the reporter off the air to keep the fact he faked the A-Team's deaths at the start of the season a secret."
+      },
+      "aired": "1986-11-07",
       "external_ids": {
         "imdb": "tt0504147",
         "wikidata": "Q48709778"
@@ -3939,14 +5293,25 @@
           "source": "wikidata",
           "id": "Q48709778",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -3970,6 +5335,10 @@
         "fr": "Réunion de famille",
         "it": "Il giorno del ringraziamento"
       },
+      "overview": {
+        "en": "In a special episode of which the ending was voted on by viewers, the A-Team must help a former political advisor, A.J. Bancroft (played by Jeff Corey), to reunite with his lost daughter, Ellen Bancroft (played by Clare Kirkconnell), in exchange for a diary with large political ramifications. Unbeknownst to Face, the advisor claims to be his father, a fact Murdock learns of during the course of the episode, causing a dilemma for Murdock on whether or not he should tell his friend. He blackmails Stockwell to investigate into the matter, threatening to withhold the advisor's intel. In the end, the advisor dies of natural causes and Murdock reveals the truth, infuriating Face. While mourning, Face receives the call from Stockwell, confirming that the man really was his father; Face comforts his half-sister. Murdock's job: Turkey farmer Note: First mention of Murdock's girlfriend, Erica."
+      },
+      "aired": "1986-11-14",
       "external_ids": {
         "imdb": "tt0504167",
         "wikidata": "Q48709780"
@@ -3979,14 +5348,25 @@
           "source": "wikidata",
           "id": "Q48709780",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -4010,6 +5390,10 @@
         "fr": "Le crâne de cristal",
         "it": "Il teschio di cristallo"
       },
+      "overview": {
+        "en": "The A-Team travels to Hong Kong after Hannibal goes missing in action during a solo mission to locate a nuclear core; adding to the problem is that if not stored properly, it will slowly poison anyone within its vicinity. With the assistance of Stockwell, they hope to A) complete Hannibal's mission in time and B) find and save Hannibal himself. The mission is successful, and Stockwell gives the A-Team 12 hours of vacation time as a reward for doing things his way (since Hannibal was not around to challenge him for once). Guest stars: Soon Tek-Oh, Nancy Kwan, Rosalind Chao and Dustin Nguyen. Note: First time the A-Team is led by Stockwell. This episode aired on Tuesday at 9:00 PM (after Matlock)."
+      },
+      "aired": "1986-11-18",
       "external_ids": {
         "imdb": "tt0504188",
         "wikidata": "Q48709781"
@@ -4019,14 +5403,25 @@
           "source": "wikidata",
           "id": "Q48709781",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -4050,6 +5445,10 @@
         "fr": "Lame de fond",
         "it": "L'agente segreto Logan Ross"
       },
+      "overview": {
+        "en": "The A-Team become mixed up in a fight between two warring tribes concerning a religious artifact they secured for Stockwell. With the artifact in Murdock's hands, the tribe mistake him for a god. At the same time, scammers attempt to take advantage of the tribe's mistake. In the end, Stockwell believes the A-Team was wasting time (unaware of what was really keeping them) and revokes the reward he promised them."
+      },
+      "aired": "1986-11-28",
       "external_ids": {
         "imdb": "tt0504207",
         "wikidata": "Q48709783"
@@ -4059,14 +5458,25 @@
           "source": "wikidata",
           "id": "Q48709783",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -4090,6 +5500,10 @@
         "fr": "Le point de non-retour",
         "it": "Un maledetto imbroglio cinese"
       },
+      "overview": {
+        "en": "Murdock must assume the guise of a James Bond-type secret agent named Logan Ross in order to stop a professional assassin known as the Jaguar from completing his next mission."
+      },
+      "aired": "1986-12-12",
       "external_ids": {
         "imdb": "tt0504221",
         "wikidata": "Q48709785"
@@ -4099,14 +5513,25 @@
           "source": "wikidata",
           "id": "Q48709785",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -4130,6 +5555,10 @@
         "fr": "La guerre des étoiles",
         "it": "La terza età"
       },
+      "overview": {
+        "en": "A government agent is to give fake documents on the \"Star Wars\" project to a Russian in a sting operation; however, his daughter overhears him and thinks he's actually betraying America, so she steals them and hides out with her elderly friend. The A-Team is called in to get the files back so the sting operation can go off without a hitch. Hannibal has Murdock pose as a doctor with knowledge of the process to lure the Russians. Meanwhile, Frankie, B.A. and Face are forced to deal with Federal agents sent by the government to find the girl, and a retirement home's worth of elderly people mistaking them for enemies. Eventually, Hannibal's insane plan allows the team to lure in their enemies and trap them. Fed up with Stockwell and knowing he can't risk a scandal by having them arrested, Hannibal has the A-Team quit and go back to freelance. Murdock wonders what the future holds without a presidential pardon; Hannibal assures him that they'll have many more years of their zany adventures. Note: This episode aired on its popular Tuesday night slot at 8:00 PM. While this episode was the penultimate episode to air, it is, in fact, the final episode produced for the series."
+      },
+      "aired": "1986-12-30",
       "external_ids": {
         "imdb": "tt0504210",
         "wikidata": "Q48709786"
@@ -4139,14 +5568,25 @@
           "source": "wikidata",
           "id": "Q48709786",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -4170,6 +5610,10 @@
         "fr": "Soirée de détente",
         "it": "La morte ha riservato un tavolo"
       },
+      "overview": {
+        "en": "When dining at a restaurant where Murdock is employed, Face and Frankie try to prevent three mobsters from being able to assassinate an important customer coming in later. However, a hitman shoots Face, leaving him badly wounded and nearing death. Murdock and Frankie are left helpless as they are also taken hostage. Murdock's lunacy manages to concoct a way to get a message out; he writes \"HELP\" on a pizza that B.A. picks up, allowing him and Hannibal to try to rescue the group; however a corrupt cop takes a hostage to permit the A Team to be captured and the \"hit\" to go on. Hannibal however manages to concoct a plan that turns the tables on the three hitmen being knocked out cold by the A Team; preventing the killing from taking place and allowing Hannibal, B.A. and Frankie to get Face to a hospital in time. Guest Stars: Mills Watson and Marc Alaimo Note: Although this was the last episode of the series to be broadcast, it is, in fact, the penultimate episode. It was aired out of order more than two months after \"The Grey Team\", for reasons that remain unclear. A visual clue of the order of the episodes is that in \"The Grey Team\", Murdock is seen wearing a shirt that says \"Fini\", the French word for \"Finished\", whilst in this episode he is seen wearing a shirt that reads \"Almost Fini\"."
+      },
+      "aired": "1987-03-08",
       "external_ids": {
         "imdb": "tt0504242",
         "wikidata": "Q48709788"
@@ -4179,14 +5623,25 @@
           "source": "wikidata",
           "id": "Q48709788",
           "retrieved": "2026-12-06"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "The A-Team season 5",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
         },
         "title.de": {
           "source": "wikidata"
@@ -4337,7 +5792,7 @@
     {
       "source": "wikidata",
       "id": "Q464123",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -4486,6 +5941,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -4573,6 +6031,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -4652,6 +6113,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

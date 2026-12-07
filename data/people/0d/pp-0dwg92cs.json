@@ -3,6 +3,7 @@
   "name": {
     "en": "Gary Pillai"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0997747",
     "tmdb": "81483",
@@ -12,7 +13,7 @@
     {
       "source": "wikidata",
       "id": "Q139591505",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -23,6 +24,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

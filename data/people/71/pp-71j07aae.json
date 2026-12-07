@@ -8,6 +8,7 @@
     "nl": "Payman Benz",
     "ru": "Пэймэн Бенц"
   },
+  "gender": "male",
   "birth_date": "1978-01-31",
   "birth_place": "Iran",
   "external_ids": {
@@ -19,7 +20,7 @@
     {
       "source": "wikidata",
       "id": "Q60041814",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -36,6 +37,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

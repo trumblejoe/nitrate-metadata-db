@@ -22,6 +22,17 @@
     "tr": "Jeanne Bates",
     "uk": "Джинн Бейтс"
   },
+  "other_names": [
+    {
+      "lang": "cs",
+      "name": "Jean Bates"
+    },
+    {
+      "lang": "ja",
+      "name": "ジーン・ベイツ"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1918-05-21",
   "death_date": "2007-11-28",
   "birth_place": "Berkeley",
@@ -37,7 +48,7 @@
     {
       "source": "wikidata",
       "id": "Q1605965",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -65,6 +76,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -125,6 +139,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

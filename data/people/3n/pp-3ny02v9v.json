@@ -8,6 +8,7 @@
     "nl": "Jamila Webb",
     "ru": "Джамила Уэбб"
   },
+  "gender": "female",
   "birth_date": "1987-06-15",
   "birth_place": "St. Louis",
   "external_ids": {
@@ -19,7 +20,7 @@
     {
       "source": "wikidata",
       "id": "Q59704484",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -36,6 +37,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

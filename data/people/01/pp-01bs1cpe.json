@@ -31,6 +31,21 @@
     "zh-Hans": "汤姆·派福瑞",
     "zh-Hant": "湯姆·派福瑞"
   },
+  "other_names": [
+    {
+      "lang": "it",
+      "name": "Thomas J. Pelphrey"
+    },
+    {
+      "lang": "ru",
+      "name": "Пельфри, Том"
+    },
+    {
+      "lang": "ko",
+      "name": "톰 펠프레이"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1982-07-28",
   "birth_place": "Howell",
   "biography": {
@@ -45,7 +60,7 @@
     {
       "source": "wikidata",
       "id": "Q3992514",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -70,6 +85,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -157,6 +175,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

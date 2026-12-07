@@ -9,6 +9,17 @@
     "nl": "Peter Von Berg",
     "ru": "Питер фон Берг"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Piter fon Berg"
+    },
+    {
+      "lang": "en",
+      "name": "Peter VonBerg"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0901952",
     "tmdb": "55437",
@@ -18,7 +29,7 @@
     {
       "source": "wikidata",
       "id": "Q22678144",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -29,6 +40,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -50,6 +64,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

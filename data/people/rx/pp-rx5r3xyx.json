@@ -14,6 +14,13 @@
     "ru": "Джон Николелла",
     "sv": "John Nicolella"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John Joseph Nicolella"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1945-05-28",
   "death_date": "1998-02-21",
   "biography": {
@@ -28,7 +35,7 @@
     {
       "source": "wikidata",
       "id": "Q6250473",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -53,6 +60,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -89,6 +99,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -8,6 +8,13 @@
     "ja": "アレン・H・マイナー",
     "nl": "Allen H. Miner"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Allen Harris Miner"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1917-10-18",
   "death_date": "2004-01-04",
   "birth_place": "Philadelphia",
@@ -23,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q106270873",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -53,6 +60,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -69,6 +79,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

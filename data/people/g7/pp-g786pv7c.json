@@ -6,6 +6,13 @@
     "ja": "ヒラリー・べティス",
     "nl": "Hilary Bettis"
   },
+  "other_names": [
+    {
+      "lang": "ja",
+      "name": "ヒラリー・ベティス"
+    }
+  ],
+  "gender": "female",
   "birth_place": "South Carolina",
   "biography": {
     "en": "Hilary Bettis is a playwright, producer, and screenwriter."
@@ -17,7 +24,7 @@
     {
       "source": "wikidata",
       "id": "Q22276867",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -35,6 +42,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -45,6 +55,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

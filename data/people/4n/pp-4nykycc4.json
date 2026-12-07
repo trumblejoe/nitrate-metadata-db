@@ -20,6 +20,13 @@
     "sv": "Ben Foster",
     "zh": "本·福斯特"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "本·福斯特 (演奏家)"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1977-05",
   "biography": {
     "en": "Ben Foster (born 1977) is a BAFTA award-winning British composer, best known for his work on the BBC series Torchwood and as orchestrator for Murray Gold on Doctor Who and for Marc Streitenfeld on Prometheus and The Grey. He is also known for his work as the conductor for Peter Gabriel's Scratch my Back world tour and albums, and for the BBC Proms Doctor Who events."
@@ -33,7 +40,7 @@
     {
       "source": "wikidata",
       "id": "Q2895425",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -55,6 +62,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -109,6 +119,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

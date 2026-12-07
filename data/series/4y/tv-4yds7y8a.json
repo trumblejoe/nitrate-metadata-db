@@ -109,6 +109,7 @@
     "vi": "Torchwood là một chương trình truyền hình viễn tưởng của Anh được tạo ra bởi Russel T Davies, một chương trình ăn theo của show truyền hình Doctor Who (2005), được lên sóng trong 4 mùa từ 2006 đến 2011. Bộ phim được chuyển kênh phát sóng theo từng mùa để phản ánh sự phát triển của khán giả chuyển từ kênh BBC Three sang BBC Two sang BBC One và cuối cùng nhận được hỗ trợ tài chính từ Hoa Kỳ cho mùa thứ tư khi nó trở thành một sản phẩm hợp tác giữa đài BBC One và Starz. Torchwood nhắm đến đối tượng là người trưởng thành và thanh thiếu niên, khác với đối tượng khán giả hướng đến của Doctor Who là cả người lớn và trẻ em. Ngoài khoa học viễn tưởng, bộ phim còn khai thác nhiều chủ đề khác như chủ nghĩa hiện sinh, đồng tính, lưỡng tính và sự tha hóa của con người.",
     "zh": "《火炬木小组》（英語：Torchwood，香港译《超疑特工》，台湾译《火炬木》）是一部科幻电视剧，由拉塞尔·T·戴维斯创作，由约翰·巴洛曼与Eve Myles主演。主要讲述了虚构的火炬木研究院第三分部（位于卡迪夫）的故事。火炬木研究院主要工作是研究超自然现象和事物。 英国广播公司制作了第一季共13集，作为英国长寿科幻电视剧《神秘博士》的衍生剧。两部电视剧之间有着密切的联系。2006年12月12日，英国广播公司宣布，他们正在制作第二季的《火炬木小组》。这部科幻剧由英国广播公司威尔士分公司制作，其电视剧组组长Julie Gardner同戴维斯一起，作为该剧执行制片人。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2006-10-22",
   "last_aired": "2011-09-09",
@@ -122,12 +123,16 @@
     "BBC One",
     "Starz"
   ],
+  "studios": [
+    "BBC Cymru Wales"
+  ],
   "genres": [
     "thriller",
     "drama",
     "science_fiction"
   ],
   "runtime_minutes": 50,
+  "homepage": "https://www.bbc.co.uk/programmes/b006m8ln",
   "external_ids": {
     "imdb": "tt0485301",
     "tmdb": "424",
@@ -4690,7 +4695,7 @@
     {
       "source": "wikidata",
       "id": "Q390120",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:cs",
@@ -4839,6 +4844,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -4926,6 +4934,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -5005,6 +5016,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

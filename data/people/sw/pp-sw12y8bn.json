@@ -3,6 +3,13 @@
   "name": {
     "en": "Perry Lafferty"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Perry Francis Lafferty"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1917-10-03",
   "death_date": "2005-08-25",
   "biography": {
@@ -17,7 +24,7 @@
     {
       "source": "wikidata",
       "id": "Q7169823",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -44,7 +51,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

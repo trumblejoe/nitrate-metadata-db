@@ -13,6 +13,13 @@
     "ru": "Уильям Кин",
     "sv": "William Keene"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "William Joseph Keene"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1915-08-04",
   "death_date": "1992-05-23",
   "birth_place": "Pennsylvania",
@@ -28,7 +35,7 @@
     {
       "source": "wikidata",
       "id": "Q8013881",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -56,6 +63,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -89,6 +99,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

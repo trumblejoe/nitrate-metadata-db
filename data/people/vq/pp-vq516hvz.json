@@ -22,6 +22,17 @@
     "tr": "John Collier",
     "uk": "Джон Кольєр (письменник)"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John Henry Noyes Collier"
+    },
+    {
+      "lang": "ru",
+      "name": "Кольер, Джон"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1901-05-03",
   "death_date": "1980-04-06",
   "birth_place": "London",
@@ -37,7 +48,7 @@
     {
       "source": "wikidata",
       "id": "Q2305122",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -65,6 +76,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -125,6 +139,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

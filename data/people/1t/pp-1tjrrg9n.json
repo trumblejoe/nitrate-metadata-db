@@ -31,6 +31,37 @@
     "zh-Hans": "约瑟夫·希尔德克劳特",
     "zh-Hant": "約瑟夫·希爾德克勞特"
   },
+  "other_names": [
+    {
+      "lang": "fr",
+      "name": "Josef Schildkraut"
+    },
+    {
+      "lang": "sv",
+      "name": "Schildkraut"
+    },
+    {
+      "lang": "ru",
+      "name": "Шильдкраут, Джозеф"
+    },
+    {
+      "lang": "he",
+      "name": "ג'וזף שילדקרוט"
+    },
+    {
+      "lang": "ja",
+      "name": "ジョゼフ・シルドクラウト"
+    },
+    {
+      "lang": "ja",
+      "name": "ジョーゼフ・シルドクラウト"
+    },
+    {
+      "lang": "ja",
+      "name": "ジョーセフ・シルドクラウト"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1896-03-22",
   "death_date": "1964-01-21",
   "birth_place": "Vienna",
@@ -46,7 +77,7 @@
     {
       "source": "wikidata",
       "id": "Q93632",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -74,6 +105,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -161,6 +195,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

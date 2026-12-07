@@ -11,6 +11,13 @@
     "ru": "Аллен Райснер",
     "tr": "Allen Reisner"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Abraham Isaac Reisner"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1924-02-12",
   "death_date": "2004-04-08",
   "birth_place": "New York City",
@@ -23,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q60668138",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -43,6 +50,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -70,6 +80,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -19,6 +19,13 @@
     "uk": "Стейсі Рока",
     "zh": "史泰西·羅卡"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "史黛西·羅卡"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1978-09-12",
   "birth_place": "England",
   "biography": {
@@ -33,7 +40,7 @@
     {
       "source": "wikidata",
       "id": "Q7595865",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -58,6 +65,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -109,6 +119,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -9,6 +9,25 @@
     "nl": "E. Jack Neuman",
     "ru": "Э. Джек Ньюман"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Ernest Jack Neuman"
+    },
+    {
+      "lang": "en",
+      "name": "Ernest Neuman"
+    },
+    {
+      "lang": "en",
+      "name": "Jack Dawson"
+    },
+    {
+      "lang": "en",
+      "name": "John Dawson"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1921-02-27",
   "death_date": "1998-01-15",
   "birth_place": "Toledo",
@@ -24,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q61749615",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -54,6 +73,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -73,6 +95,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

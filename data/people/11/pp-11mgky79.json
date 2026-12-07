@@ -23,6 +23,13 @@
     "tr": "Jack Grinnage",
     "vi": "Jack Grinnage"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Jack Eugene Grinnage"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1931-01-20",
   "birth_place": "Los Angeles",
   "biography": {
@@ -37,7 +44,7 @@
     {
       "source": "wikidata",
       "id": "Q28147564",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -62,6 +69,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -125,6 +135,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

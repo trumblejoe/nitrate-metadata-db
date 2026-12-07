@@ -20,6 +20,13 @@
     "sv": "Robert Emhardt",
     "zh": "羅伯特·伊哈特"
   },
+  "other_names": [
+    {
+      "lang": "ja",
+      "name": "ロバート・エムハード"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1914-07-24",
   "death_date": "1994-12-26",
   "birth_place": "Indianapolis",
@@ -35,7 +42,7 @@
     {
       "source": "wikidata",
       "id": "Q933312",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +70,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -117,6 +127,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

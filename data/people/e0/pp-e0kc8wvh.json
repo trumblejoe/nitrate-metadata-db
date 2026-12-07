@@ -19,6 +19,17 @@
     "sv": "Robert Sampson",
     "tr": "Robert Sampson"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Robert Leroy Sampson"
+    },
+    {
+      "lang": "en",
+      "name": "Bob Sampson"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1933-05-10",
   "death_date": "2020-01-18",
   "birth_place": "Los Angeles",
@@ -34,7 +45,7 @@
     {
       "source": "wikidata",
       "id": "Q3436228",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -62,6 +73,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -113,6 +127,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

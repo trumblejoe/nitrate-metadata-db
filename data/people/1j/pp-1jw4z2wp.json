@@ -11,6 +11,13 @@
     "ru": "Патриция Донахью",
     "tr": "Patricia Donahue"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Patricia Mahar"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1925-03-06",
   "death_date": "2012-06-11",
   "birth_place": "Brooklyn",
@@ -26,7 +33,7 @@
     {
       "source": "wikidata",
       "id": "Q75196478",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -56,6 +63,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -81,6 +91,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
