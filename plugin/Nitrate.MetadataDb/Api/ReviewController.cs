@@ -52,6 +52,52 @@ public class ReviewController : ControllerBase
         _config = config;
     }
 
+    /// <summary>The most results <see cref="Search"/> gives for each kind of entry.</summary>
+    public const int SearchLimit = 20;
+
+    /// <summary>
+    /// Finds series, movies and people by title or name in any language (every word must match),
+    /// or by an outside id (a Wikidata item <c>Q…</c>, an IMDb id <c>tt…</c> or <c>nm…</c>), to get
+    /// their <c>NitrateDb</c> id. <paramref name="kind"/> is <c>tv</c>, <c>mv</c> or <c>pp</c> (all when
+    /// not given); <paramref name="year"/> puts entries from that year first. Open data, so any
+    /// signed-in user may search.
+    /// </summary>
+    [HttpGet("Search")]
+    [ProducesResponseType(typeof(IReadOnlyList<EntryMatch>), StatusCodes.Status200OK)]
+    [ProducesResponseType(StatusCodes.Status403Forbidden)]
+    public ActionResult Search([FromQuery] string? q, [FromQuery] string? kind = null, [FromQuery] int? year = null) =>
+        CurrentUser() is null ? Forbid() : Ok(Find(_db, q ?? string.Empty, kind, year));
+
+    internal static List<EntryMatch> Find(MetadataDatabase db, string query, string? kind, int? year)
+    {
+        string[] kinds = kind switch
+        {
+            "tv" or "mv" or "pp" => [kind],
+            null or "" or "all" => ["tv", "mv", "pp"],
+            _ => [],
+        };
+        query = query.Trim();
+        if (query.Length == 0 || query.Length > 200)
+        {
+            return [];
+        }
+
+        // An outside id finds the entry that stores it.
+        var source = System.Text.RegularExpressions.Regex.IsMatch(query, "^[Qq][0-9]+$") ? "wikidata"
+            : System.Text.RegularExpressions.Regex.IsMatch(query, "^(tt|nm)[0-9]+$") ? "imdb"
+            : null;
+        IEnumerable<SearchHit> hits = source is not null
+            ? kinds.Select(k => db.FindByExternalId(k, source, source == "wikidata" ? query.ToUpperInvariant() : query)).OfType<string>().Select(db.Describe).OfType<SearchHit>()
+            : kinds.SelectMany(k => db.Search(k, query, year, SearchLimit)).OrderByDescending(h => h.ExactTitle);
+        return hits.Select(h => new EntryMatch(
+            h.Id,
+            h.Id[..2] switch { "tv" => "series", "mv" => "movie", _ => "person" },
+            h.Titles.Text("en", null) ?? h.Id,
+            h.Titles.All,
+            h.Year,
+            h.ExactTitle)).ToList();
+    }
+
     /// <summary>Whether the signed-in user is a server admin and a metadata editor, so apps know whether to offer the review screens.</summary>
     [HttpGet("Me")]
     [ProducesResponseType(typeof(MeInfo), StatusCodes.Status200OK)]

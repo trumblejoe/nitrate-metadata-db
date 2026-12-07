@@ -40,6 +40,7 @@ All routes need a signed-in user: the review routes a metadata editor or server 
 | Route | |
 | --- | --- |
 | `GET /NitrateMetadataDb/Me` | `{ isAdmin, isEditor }` for the signed-in user, so apps know whether to offer the review screens. |
+| `GET /NitrateMetadataDb/Search?q=&kind=&year=` | Finds series, movies and people by title or name in any language (every word must match; exact titles first, then the closest `year`), or by an outside id (Wikidata `Q…`, IMDb `tt…`/`nm…`), up to 20 of each kind; `kind` is `tv`, `mv` or `pp` (all when not given). Each result has its `NitrateDb` id, what it is, its title (English when it has one), every title by language and its year. Any signed-in user; the plugin's page offers it as **Find an entry**, with buttons to copy the id or review the entry. |
 | `GET /NitrateMetadataDb/Entries/{id}/Review` | One series, movie or person (by its `NitrateDb` id) for review: every value with its source (`contributor` when a person added it) and whether an AI wrote it, its records in sources with links, its lock, what it's missing, coverage counts and a 0–100 score; for a series also the episodes missing a title, overview, air date or aired number (up to 500). 400 for a malformed or episode id, 404 when there's no such entry. |
 | `GET /NitrateMetadataDb/Coverage?limit=100` | The series and movies in this server's libraries that have a `NitrateDb` id, least complete first (score and top gaps; at most 1000). |
 | `GET /NitrateMetadataDb/Status` | The database in use, the last update, and the GitHub sign-in. |

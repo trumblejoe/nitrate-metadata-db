@@ -64,19 +64,7 @@ public sealed partial class MetadataDatabase
                 }
             }
 
-            var hits = ids.Select((id, position) =>
-            {
-                var titles = Localized(c, id, kind == "pp" ? "name" : "title");
-                var aliases = Strings(c, "SELECT title FROM aliases WHERE entity_id = $id", id);
-                var exact = titles.All.Values.Concat(aliases).Any(t => Normalize(t) == wanted);
-                int? hitYear = kind switch
-                {
-                    "tv" => IntOrNull(Scalar(c, "SELECT year FROM series WHERE id = $id", ("$id", id))),
-                    "mv" => IntOrNull(Scalar(c, "SELECT year FROM movies WHERE id = $id", ("$id", id))),
-                    _ => null,
-                };
-                return (Hit: new SearchHit(id, titles, hitYear, exact), Position: position);
-            });
+            var hits = ids.Select((id, position) => (Hit: Hit(c, id, kind, wanted), Position: position));
 
             return hits
                 .OrderByDescending(h => h.Hit.ExactTitle)
@@ -86,6 +74,27 @@ public sealed partial class MetadataDatabase
                 .Select(h => h.Hit)
                 .ToList();
         }) ?? [];
+    }
+
+    /// <summary>An entry as a search result (its titles or names and year), or null if there's no such entry.</summary>
+    public SearchHit? Describe(string id)
+    {
+        var kind = id.Length > 3 ? id[..2] : string.Empty;
+        return Contains(id) ? Read(c => Hit(c, id, kind, null)) : null;
+    }
+
+    private static SearchHit Hit(SqliteConnection c, string id, string kind, string? wanted)
+    {
+        var titles = Localized(c, id, kind == "pp" ? "name" : "title");
+        var aliases = Strings(c, "SELECT title FROM aliases WHERE entity_id = $id", id);
+        var exact = wanted is not null && titles.All.Values.Concat(aliases).Any(t => Normalize(t) == wanted);
+        int? year = kind switch
+        {
+            "tv" => IntOrNull(Scalar(c, "SELECT year FROM series WHERE id = $id", ("$id", id))),
+            "mv" => IntOrNull(Scalar(c, "SELECT year FROM movies WHERE id = $id", ("$id", id))),
+            _ => null,
+        };
+        return new SearchHit(id, titles, year, exact);
     }
 
     /// <summary>A series, or null.</summary>

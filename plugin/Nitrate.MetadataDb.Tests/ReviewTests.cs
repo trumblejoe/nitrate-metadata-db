@@ -43,6 +43,28 @@ public sealed class ReviewTests : IDisposable
     }
 
     [Fact]
+    public void AnySignedInUserFindsEntriesByTitleOrOutsideId()
+    {
+        var found = Value<List<EntryMatch>>(Controller(_viewer).Search("The Lighthouse Keepers"));
+        Assert.Equal([Example.Movie, Example.Series], found.Select(r => r.Id).Order());
+        var series = found.Single(r => r.Id == Example.Series);
+        Assert.Equal(("series", "The Lighthouse Keepers", 2019, true), (series.Kind, series.Title, series.Year, series.ExactTitle));
+        Assert.Equal("Les Gardiens du phare", series.Titles["fr"]);
+        Assert.Equal(Example.Series, found[0].Id);
+
+        Assert.Equal([Example.Movie], Value<List<EntryMatch>>(Controller(_viewer).Search("lighthouse", "mv")).Select(r => r.Id));
+        Assert.Equal([Example.Bruno], Value<List<EntryMatch>>(Controller(_viewer).Search("bruno")).Select(r => r.Id));
+        Assert.Equal([Example.Series], Value<List<EntryMatch>>(Controller(_viewer).Search("tt9990001")).Select(r => r.Id));
+        Assert.Equal([Example.Bruno], Value<List<EntryMatch>>(Controller(_viewer).Search("nm9990001")).Select(r => r.Id));
+        Execute(_folder, "INSERT INTO external_ids VALUES ($s, 'wikidata', 'Q999000002')", ("$s", Example.Movie));
+        Assert.Equal([Example.Movie], Value<List<EntryMatch>>(Controller(_viewer).Search("q999000002")).Select(r => r.Id));
+        Assert.Empty(Value<List<EntryMatch>>(Controller(_viewer).Search("  ")));
+        Assert.Empty(Value<List<EntryMatch>>(Controller(_viewer).Search("lighthouse", "episodes")));
+        Assert.Empty(Value<List<EntryMatch>>(Controller(_viewer).Search("tt0000001")));
+        Assert.IsType<ForbidResult>(Controller(null).Search("lighthouse"));
+    }
+
+    [Fact]
     public void EditorsMayBeListedWithOrWithoutHyphens()
     {
         Assert.True(ReviewController.IsEditor(_viewer, new PluginConfiguration { MetadataEditors = [_viewer.Id.ToString("D")] }));

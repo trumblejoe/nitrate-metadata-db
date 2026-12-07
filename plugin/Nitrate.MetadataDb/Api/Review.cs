@@ -7,6 +7,13 @@ namespace Nitrate.MetadataDb.Api;
 /// <summary>Whether the signed-in user may see the review screens.</summary>
 public sealed record MeInfo(bool IsAdmin, bool IsEditor);
 
+/// <summary>
+/// An entry found by <c>Search</c>: its NitrateDb id, what it is (series, movie or person), its title
+/// or name (English when it has one), every title it has by language, its year, and whether the
+/// search matched a title exactly.
+/// </summary>
+public sealed record EntryMatch(string Id, string Kind, string Title, IReadOnlyDictionary<string, string> Titles, int? Year, bool ExactTitle);
+
 /// <summary>Everything a metadata editor needs to review one series, movie or person.</summary>
 /// <param name="Id">The entry's <c>NitrateDb</c> id.</param>
 /// <param name="Kind"><c>series</c>, <c>movie</c> or <c>person</c>.</param>

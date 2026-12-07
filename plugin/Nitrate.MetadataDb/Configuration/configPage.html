@@ -5,7 +5,7 @@
     <title>Nitrate Metadata DB</title>
 </head>
 <body>
-<div id="NitrateMetadataDbConfigPage" data-role="page" class="page type-interior pluginConfigurationPage" data-require="emby-input,emby-button">
+<div id="NitrateMetadataDbConfigPage" data-role="page" class="page type-interior pluginConfigurationPage" data-require="emby-input,emby-button,emby-select">
     <div data-role="content">
         <div class="content-primary">
             <form id="NitrateMetadataDbConfigForm">
@@ -60,6 +60,24 @@
                 <div class="fieldDescription">Jellyfin has no permission for editing metadata, so choose here who may review entries, on this page and in apps such as Nitrate. Administrators always may.</div>
                 <div id="MetadataEditors"></div>
                 <button is="emby-button" type="submit" class="raised button-submit block emby-button"><span>Save</span></button>
+            </form>
+
+            <form id="NitrateMetadataDbFindForm">
+                <h3>Find an entry</h3>
+                <div class="inputContainer">
+                    <input is="emby-input" type="text" id="FindQuery" label="Title, name, or an outside id" placeholder="Shadow and Bone" autocomplete="off" spellcheck="false" />
+                    <div class="fieldDescription">Finds series, movies and people in the database by title or name in any language, or by a Wikidata item (Q85800564) or IMDb id (tt…, nm…), and gives their NitrateDb id. To use an id on an item, enter it under External IDs in the item's metadata editor and refresh its metadata.</div>
+                </div>
+                <div class="selectContainer">
+                    <select is="emby-select" id="FindKind" label="Look in">
+                        <option value="">Series, movies and people</option>
+                        <option value="tv">Series</option>
+                        <option value="mv">Movies</option>
+                        <option value="pp">People</option>
+                    </select>
+                </div>
+                <button is="emby-button" type="submit" class="raised emby-button"><span>Find</span></button>
+                <div id="FindResult" style="margin-top:1em;"></div>
             </form>
 
             <form id="NitrateMetadataDbReviewForm">
@@ -261,6 +279,57 @@
                     })));
                 }
             }
+
+            function copyButton(id) {
+                var b = el('button', 'Copy');
+                b.type = 'button';
+                b.className = 'raised emby-button';
+                b.style.cssText = 'margin:0 .5em 0 0;padding:.2em .8em;font-size:.9em;';
+                b.addEventListener('click', function () {
+                    var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1500); };
+                    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(id).then(done);
+                    else { var t = el('textarea', id); document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); done(); }
+                });
+                return b;
+            }
+
+            function reviewButton(id) {
+                var b = el('button', 'Review');
+                b.type = 'button';
+                b.className = 'raised emby-button';
+                b.style.cssText = 'margin:0;padding:.2em .8em;font-size:.9em;';
+                b.addEventListener('click', function () {
+                    q('ReviewId').value = id;
+                    q('NitrateMetadataDbReviewForm').requestSubmit();
+                    q('NitrateMetadataDbReviewForm').scrollIntoView({ behavior: 'smooth' });
+                });
+                return b;
+            }
+
+            q('NitrateMetadataDbFindForm').addEventListener('submit', function (e) {
+                e.preventDefault();
+                var query = q('FindQuery').value.trim();
+                var out = q('FindResult');
+                if (!query) { out.textContent = 'Enter a title, a name or an id.'; return false; }
+                out.textContent = 'Searching…';
+                var kind = q('FindKind').value;
+                api('GET', 'Search?q=' + encodeURIComponent(query) + (kind ? '&kind=' + kind : '')).then(function (found) {
+                    out.textContent = '';
+                    if (!found.length) { out.textContent = 'Nothing in the database in use matches. It may not be imported yet.'; return; }
+                    out.appendChild(table(['Title', 'What', 'Year', 'NitrateDb id', ''], found.map(function (r) {
+                        var other = Object.keys(r.titles || {}).map(function (lang) { return r.titles[lang]; }).filter(function (t) { return t !== r.title; });
+                        var title = el('span', r.title);
+                        if (other.length) title.title = 'Also: ' + other.join(' · ');
+                        var id = el('code', r.id);
+                        id.style.cssText = 'user-select:all;';
+                        var actions = el('span');
+                        actions.appendChild(copyButton(r.id));
+                        actions.appendChild(reviewButton(r.id));
+                        return [title, r.kind, r.year, id, actions];
+                    })));
+                }, function () { out.textContent = 'The search could not be done.'; });
+                return false;
+            });
 
             q('NitrateMetadataDbReviewForm').addEventListener('submit', function (e) {
                 e.preventDefault();
