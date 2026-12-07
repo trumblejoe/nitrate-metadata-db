@@ -193,6 +193,7 @@
     "uk": "Щоденне шоу (англ. The Daily Show) — американська телепередача — вечірнє ток-шоу і новинна сатира. Іде з понеділка по четвер на телеканалі Comedy Central. Телепередача називає себе «фейковим випуском новин», а гумор і сатиру бере з поточних подій, політичних фігур, медіаорганізацій, а також часто використовує самовідносний гумор.",
     "zh": "《每日秀》（英語：The Daily Show）是一部美國的深夜新聞諷刺類電視節目，每逢星期一至四東岸時間晚間11時在喜劇中心頻道（Comedy Central）播映。"
   },
+  "type": "talk_show",
   "first_aired": "1996-07-22",
   "countries": [
     "US"
@@ -204,6 +205,7 @@
     "talk_show"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://www.thedailyshow.com/",
   "external_ids": {
     "imdb": "tt0115147",
     "tmdb": "2224",
@@ -350,7 +352,7 @@
     {
       "source": "wikidata",
       "id": "Q824192",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -487,6 +489,9 @@
       "source": "wikidata"
     },
     "genres": {
+      "source": "wikidata"
+    },
+    "homepage": {
       "source": "wikidata"
     },
     "networks": {
@@ -634,6 +639,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

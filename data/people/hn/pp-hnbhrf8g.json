@@ -8,6 +8,7 @@
     "ru": "Ивэн Уиттен",
     "uk": "Еван Віттен"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm9060911",
     "tmdb": "2207391",
@@ -17,7 +18,7 @@
     {
       "source": "wikidata",
       "id": "Q107717796",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -28,6 +29,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {

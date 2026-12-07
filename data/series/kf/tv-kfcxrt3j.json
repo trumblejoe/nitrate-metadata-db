@@ -64,6 +64,7 @@
     "uk": "«Молодий Папа» (англ. «The Young Pope») — англомовний італо-іспано-французький телесеріал 2016 року режисера Паоло Соррентіно. Головні ролі виконали Джуд Лоу та Даян Кітон.",
     "zh": "《年輕教宗》（英語：The Young Pope）是一套以英語對白的義大利剧集，由保羅·索倫提諾導演，Sky Atlantic、HBO、Canal+以及來自Wildside的羅倫索·米耶利、馬里奧·賈納尼、法士度·布里茲等聯合出品，裘德·洛和黛安·基頓主演。"
   },
+  "type": "miniseries",
   "status": "ended",
   "first_aired": "2016-10-21",
   "last_aired": "2016-11-18",
@@ -79,10 +80,16 @@
     "HBO",
     "Canal+"
   ],
+  "studios": [
+    "Mediapro",
+    "Sky Italia",
+    "Canal+"
+  ],
   "genres": [
     "drama"
   ],
   "runtime_minutes": 60,
+  "homepage": "http://www.hbo.com/the-young-pope",
   "external_ids": {
     "imdb": "tt3655448",
     "tmdb": "62699",
@@ -452,7 +459,7 @@
     {
       "source": "wikidata",
       "id": "Q22026371",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -586,6 +593,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -664,6 +674,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -725,6 +738,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

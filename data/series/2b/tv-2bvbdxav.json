@@ -88,6 +88,7 @@
     "uk": "«Гордість і упередження» (англ. Pride and Prejudice) — шестисерійний драматичний мінісеріал за однойменним романом англійської письменниці Джейн Остін, опублікованим 1813 року, який вийшов на екрани 1995 року на каналі Бі-бі-сі. Цей серіал — сьома екранізація роману. Попередні вийшли 1938, 1940, 1952, 1958, 1967 і 1980 року. Восьмою екранізацією став фільм 2005 року.",
     "zh": "《傲慢與偏見》（英語：Pride and Prejudice）是一部1995年的英國六集電視劇，改編自珍·奧斯汀出版于1813年的同名小说。本剧由英国广播公司（BBC）制作，美国A&E电视台联合出资。制片人为苏·伯特维瑟（Sue Birtwistle），编剧为安德鲁·戴维斯，导演为西蒙·朗顿（Simon Langton）。詹妮弗·艾莉出演女主角伊丽莎白·班内特，科林·费尔斯出演費茨威廉·達西。本剧于1995年9月24日至10月29日在BBC一台首播，A&E电视台于1996年1月14日起以每天播放两集、连续播放三晚的形式播出。"
   },
+  "type": "miniseries",
   "status": "ended",
   "first_aired": "1995-09-24",
   "last_aired": "1995-10-29",
@@ -97,11 +98,15 @@
   "networks": [
     "BBC One"
   ],
+  "studios": [
+    "BBC"
+  ],
   "genres": [
     "drama",
     "romance"
   ],
   "runtime_minutes": 55,
+  "homepage": "http://www.bbc.co.uk/drama/prideandprejudice/",
   "external_ids": {
     "imdb": "tt0112130",
     "tmdb": "1457",
@@ -235,7 +240,7 @@
     {
       "source": "wikidata",
       "id": "Q855673",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -379,6 +384,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -460,6 +468,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -527,6 +538,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

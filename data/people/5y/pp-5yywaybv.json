@@ -32,6 +32,33 @@
     "zh-Hans": "玛丽·伊莉莎白·文斯蒂德",
     "zh-Hant": "瑪麗·伊莉莎白·文斯蒂德"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Mary Winstead"
+    },
+    {
+      "lang": "sv",
+      "name": "Winstead, Mary Elizabeth"
+    },
+    {
+      "lang": "ru",
+      "name": "Уинстэд, Мэри Элизабет"
+    },
+    {
+      "lang": "uk",
+      "name": "Вінстед Мері Елізабет"
+    },
+    {
+      "lang": "he",
+      "name": "מרי אליזבת וינסטד"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "瑪麗·伊麗莎白·文斯蒂德"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1984-11-28",
   "birth_place": "Rocky Mount",
   "biography": {
@@ -46,7 +73,7 @@
     {
       "source": "wikidata",
       "id": "Q207873",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -71,6 +98,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -161,6 +191,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

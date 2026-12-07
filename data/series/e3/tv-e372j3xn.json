@@ -60,6 +60,7 @@
     "uk": "Приватна практика (англ. Private Practice) — американський телесеріал, спін-оф «Анатомії Грей». 21 лютого 2007 року The Wall Street Journal повідомив, що канал ABC знімає серіал, центром подій якого стане героїня «Анатомії Грей» Еддісон Монтгомері (її роль виконує Кейт Волш). Незабаром ця інформація підтвердилась. Стало відомо, що двогодинна серія «Анатомії Грей», що вийшла в ефір 3 травня 2007 року, буде пілотною для серіалу. У цій серії Монтгомері звільняється з лікарні Грейс Госпітал у Сіетлі, щоб переїхати до Лос-Анджелеса та перейти на нове місце роботи, у приватну клініку «Оушнсайд Веллнесс Сентер». Згідно з журналом Variety, режисером цього двогодинного епізоду, який одночасно був 22 та 23 серіями сезону (з очікуваних 25-ти), став Майкл Гроссман. Крістін Вейтч та Майкл Озієлло, дописувачі колонки світської хроніки, повідомили, що події серіалу відбуватимуться у Лос-Анджелесі.",
     "zh": "《私人诊所》（英語：Private Practice）是由美国广播公司（ABC）于2007年9月26日首映的医疗类电视剧。该剧是《實習醫生》的衍生剧，剧情围绕艾蒂森·蒙哥马利医生（Dr. Addison Montgomery，凱特·沃許饰演）离开西雅图格雷斯医院（Seattle Grace Hospital），加入洛杉矶的一家私人诊所展开。该剧由桑德·莱姆斯创作并担任执行制片。此外，由于莱姆斯还要兼顾《实习医生格蕾》，由马蒂·诺克森、贝西·比尔、马克·戈登、马克·廷克、乔恩·科安、罗伯特·瑞文勒负责节目监制。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2007-09-26",
   "last_aired": "2013-01-22",
@@ -68,6 +69,11 @@
   ],
   "networks": [
     "American Broadcasting Company"
+  ],
+  "studios": [
+    "ShondaLand",
+    "Mark Gordon",
+    "ABC Signature"
   ],
   "genres": [
     "drama"
@@ -6907,12 +6913,80 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-wmvaa3es",
+      "aired": "2013-01-15",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Private Practice episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-svvxwphq",
+      "aired": "2013-01-16",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Private Practice episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-8zwg9t25",
+      "aired": "2013-01-17",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Private Practice episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-wmvaa3es",
+            "ep-svvxwphq",
+            "ep-8zwg9t25"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -7054,14 +7128,28 @@
             "ep-bpgqer3z"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-8zwg9t25": {
+          "airs_before_season": 6,
+          "airs_before_episode": 13
+        },
+        "ep-svvxwphq": {
+          "airs_before_season": 6,
+          "airs_before_episode": 13
+        },
+        "ep-wmvaa3es": {
+          "airs_before_season": 6,
+          "airs_before_episode": 13
+        }
+      }
     }
   },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q283393",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:cs",
@@ -7085,8 +7173,13 @@
     },
     {
       "source": "wikipedia:en",
+      "id": "List of Private Practice episodes",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
       "id": "Private Practice (TV series)",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -7212,7 +7305,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -7289,6 +7382,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -7356,6 +7452,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

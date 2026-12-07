@@ -25,6 +25,17 @@
     "zh-Hans": "卡尔·戴维斯",
     "zh-Hant": "卡爾·戴維斯"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Carl Davis, C.B.E."
+    },
+    {
+      "lang": "ru",
+      "name": "Дэвис, Карл"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1936-10-28",
   "death_date": "2023-08-03",
   "birth_place": "Brooklyn",
@@ -40,7 +51,7 @@
     {
       "source": "wikidata",
       "id": "Q584221",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -68,6 +79,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -137,6 +151,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

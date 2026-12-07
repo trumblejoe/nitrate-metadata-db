@@ -21,6 +21,17 @@
     "sv": "Joe Bob Briggs",
     "zh": "喬·巴布·布里格斯"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John Bloom"
+    },
+    {
+      "lang": "en",
+      "name": "John Irving loom"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1953-01-27",
   "birth_place": "Dallas",
   "biography": {
@@ -35,7 +46,7 @@
     {
       "source": "wikidata",
       "id": "Q9294355",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -60,6 +71,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -117,6 +131,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

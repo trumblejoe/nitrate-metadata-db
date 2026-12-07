@@ -73,6 +73,7 @@
     "tr": "Farscape, Rockne S. O'Bannon tarafından tasarlanan, The Jim Henson Company ve Hallmark Entertainment tarafından üretilen bir Avustralya-Amerikan bilimkurgu televizyon dizisidir.",
     "uk": "«На краю Всесвіту» (англ. Farscape) — австралійсько-американський фантастичний телесеріал. Телесеріал знімався в Австралії за участю компанії Джима Хенсона та Hallmark Entertainment на замовлення телеканалу Sci Fi Channel. Пілотна серія вийшла на екрани 19 березня 1999 року. Належить до м'якої наукової фантастики через ігнорування безлічі фізичних законів."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1999-03-14",
   "last_aired": "2003-03-21",
@@ -88,6 +89,7 @@
     "adventure"
   ],
   "runtime_minutes": 45,
+  "homepage": "http://farscape.com/",
   "external_ids": {
     "imdb": "tt0187636",
     "tmdb": "4271",
@@ -4317,12 +4319,75 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-vb98qgss",
+      "title": {
+        "en": "The Peacekeeper Wars: Part 1"
+      },
+      "overview": {
+        "en": "Crichton and Aeryn anticipate the birth of their child, only to get caught in the middle of an intergalactic war that puts millions of lives at risk."
+      },
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Farscape episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-h7m0f3be",
+      "title": {
+        "en": "The Peacekeeper Wars: Part 2"
+      },
+      "overview": {
+        "en": "Not wanting his child to be born into a world at war, Crichton puts himself at the center of the conflict."
+      },
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Farscape episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-vb98qgss",
+            "ep-h7m0f3be"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -4438,7 +4503,7 @@
     {
       "source": "wikidata",
       "id": "Q456666",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:cs",
@@ -4453,7 +4518,12 @@
     {
       "source": "wikipedia:en",
       "id": "Farscape",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Farscape episodes",
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -4567,6 +4637,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -4574,7 +4647,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -4709,6 +4782,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

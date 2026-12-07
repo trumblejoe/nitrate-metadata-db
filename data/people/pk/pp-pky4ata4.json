@@ -25,6 +25,17 @@
     "zh-Hans": "琪琪·爱德丽",
     "zh-Hant": "琪琪·愛德麗"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Эджли, Джиджи"
+    },
+    {
+      "lang": "ja",
+      "name": "ジジ・エッグリー"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1977-11-16",
   "birth_place": "Perth",
   "biography": {
@@ -39,7 +50,7 @@
     {
       "source": "wikidata",
       "id": "Q275394",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +75,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -133,6 +147,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

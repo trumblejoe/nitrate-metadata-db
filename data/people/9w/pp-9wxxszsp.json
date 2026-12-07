@@ -21,6 +21,17 @@
     "tr": "Lani Tupu",
     "vi": "Lani Tupu"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Larney Tupu"
+    },
+    {
+      "lang": "en",
+      "name": "John Tupu"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1955-11-04",
   "birth_place": "Auckland",
   "biography": {
@@ -35,7 +46,7 @@
     {
       "source": "wikidata",
       "id": "Q6487046",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -60,6 +71,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -117,6 +131,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

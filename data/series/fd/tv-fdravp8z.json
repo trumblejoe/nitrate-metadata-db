@@ -79,12 +79,16 @@
     "uk": "«Асока» (англ. Ahsoka), також «Зоряні війни: Асока» (англ. Star Wars: Ahsoka) — американський телевізійний вебсеріал Дейва Філоні та Джона Фавро, створений для потокового сервісу Disney+, за участю однойменного персонажа «Зоряних воєн». Серіал є спінофом серіалу «Мандалорець», дія якого відбувається в той самий період, що й цей серіал та інші його взаємопов'язані спінофи після подій «Повернення Джедая» (1983), а також слугує продовженням анімаційного серіалу «Зоряні війни: Повстанці». Серіал розповідає про те, як Асока Тано досліджує загрозу, що виникла для галактики після падіння Імперії.",
     "zh": "《亞蘇卡》（英語：Ahsoka）是一部美國科幻網路影集，由強·法夫洛和戴夫·費羅尼開創，改編自《星際大戰》系列中的同名角色，與星際大戰系列電影處於同一架空世界和共同世界。與《波巴·費特之書》相同，《亞蘇卡》是影集《曼達洛人》的衍生作品之一，同時由於其主要角色大多首次出現於動畫影集《星際大戰：反抗軍起義》中，而被粉絲視為後者的精神續集。影集由盧卡斯影業製作，強·法夫洛和戴夫·費羅尼擔當節目統籌。"
   },
+  "type": "scripted",
   "first_aired": "2023-08-22",
   "countries": [
     "US"
   ],
   "networks": [
     "Disney+"
+  ],
+  "studios": [
+    "Lucasfilm"
   ],
   "genres": [
     "science_fiction",
@@ -206,11 +210,42 @@
       "role": "producer"
     }
   ],
+  "episodes": [
+    {
+      "id": "ep-c7ze6g05",
+      "aired": "2027-01-20",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Star Wars: Ahsoka season 2",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        }
+      }
+    }
+  ],
+  "orderings": {
+    "aired": {
+      "type": "aired",
+      "seasons": [
+        {
+          "number": 2,
+          "episodes": [
+            "ep-c7ze6g05"
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q104153367",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -240,7 +275,12 @@
     {
       "source": "wikipedia:en",
       "id": "Star Wars: Ahsoka",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Star Wars: Ahsoka season 2",
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -367,6 +407,9 @@
     "networks": {
       "source": "wikidata"
     },
+    "orderings.aired": {
+      "source": "wikipedia:en"
+    },
     "original_language": {
       "source": "wikidata"
     },
@@ -442,6 +485,9 @@
     "overview.zh": {
       "source": "wikipedia:zh"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -512,6 +558,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

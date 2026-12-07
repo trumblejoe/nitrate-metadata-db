@@ -138,6 +138,7 @@
     "vi": "Kidō Senshi Gundam (Nhật: 機動戦士ガンダム, Hepburn: Kidō Senshi Gandamu, cũng được biết đến như là Gundam đầu tiên, Gundam 0079 hoặc Gundam '79) là phim bộ truyền hình anime do Sunrise sản xuất.",
     "zh": "《機動戰士GUNDAM》（日語：機動戦士ガンダム，英語：MOBILE SUIT GUNDAM）是日本機器人動畫，以及開創後世「寫實機器人」動畫潮流的著名日本動畫作品。最初於1979年4月7日至1980年1月26日之間，由朝日電視網所屬的名古屋電視台播映，全43集。本片在香港則曾由TVB（無線電視）以《太空戰士》譯名首播粵語配音版，台灣則是直到2000年之後，才在有線電視動畫頻道「Animax」播出本片（日語原音播出）。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1979-04-07",
   "last_aired": "1980-01-26",
@@ -147,9 +148,13 @@
   "networks": [
     "Nagoya Broadcasting Network"
   ],
+  "studios": [
+    "Sunrise"
+  ],
   "genres": [
     "science_fiction"
   ],
+  "homepage": "http://www.gundamofficial.com/www_uc/",
   "external_ids": {
     "anidb": "715",
     "imdb": "tt0159172",
@@ -1621,7 +1626,7 @@
     {
       "source": "wikidata",
       "id": "Q1134906",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -1773,6 +1778,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1854,6 +1862,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1927,6 +1938,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
