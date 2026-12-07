@@ -9,6 +9,13 @@
     "nl": "Aliye Uzunatağan",
     "tr": "Aliye Uzunatağan"
   },
+  "other_names": [
+    {
+      "lang": "nl",
+      "name": "Aliye Uzunatagan"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1951-12-24",
   "birth_place": "Çanakkale",
   "external_ids": {
@@ -35,6 +42,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -54,6 +64,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

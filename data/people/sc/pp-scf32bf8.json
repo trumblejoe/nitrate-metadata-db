@@ -3,6 +3,13 @@
   "name": {
     "en": "Dana Landsberg"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Dana Lansberg"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1964-10-21",
   "death_date": "2009-12-30",
   "external_ids": {
@@ -33,7 +40,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -8,6 +8,13 @@
     "nb": "Tony Craig",
     "nl": "Tony Craig"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Anthony Ellis Craig"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1970-12-26",
   "birth_place": "Los Alamos County",
   "external_ids": {
@@ -34,6 +41,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -50,6 +60,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -6,6 +6,13 @@
     "es": "John Wray",
     "fr": "John Wray"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John A. Wray"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm1537769",
     "wikidata": "Q116171260"
@@ -24,6 +31,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -34,6 +44,9 @@
       "source": "wikidata"
     },
     "name.fr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -94,6 +94,7 @@
     "vi": "Bay cao ước mơ (tiếng Anh: Dream High) là một bộ phim truyền hình Hàn Quốc được phát sóng trên đài KBS vào đầu năm 2011. Dàn diễn viên của phim, bao gồm nhiều ca sĩ nổi tiếng, bao gồm Kim Soo Hyun, Suzy, Taecyeon, IU, Wooyoung và Ham Eun Jung.",
     "zh": "《夢想起飛Dream High》（韓語：드림하이，英語：Dream High，新加坡译《Dream High》，香港译《星梦高飞》，台湾译《梦想起飞Dream High》）為韓國KBS自2011年1月3日起播出的月火迷你連續劇。由《名家》的李應福導演與《泡菜奶酪微笑》、《愛情殺手吳水晶》的朴惠蓮作家合作打造。此劇講述因為有夢想而很幸福的年輕人的故事。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2011-01-03",
   "last_aired": "2011-02-28",
@@ -103,11 +104,15 @@
   "networks": [
     "KBS 2TV"
   ],
+  "studios": [
+    "JYP Entertainment"
+  ],
   "genres": [
     "romance",
     "comedy"
   ],
   "runtime_minutes": 60,
+  "homepage": "http://www.kbs.co.kr/drama/dreamhigh",
   "external_ids": {
     "imdb": "tt1996607",
     "tmdb": "37722",
@@ -314,6 +319,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -386,6 +394,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -456,6 +467,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

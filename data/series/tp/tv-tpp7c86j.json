@@ -86,6 +86,7 @@
     "tr": "Lilo ve Stiç (Özgün adı: Lilo & Stitch: The Series), Disney Channel'da yayınlanan çizgi dizi. Lilo adlı küçük bir kız ve onun uzaylı dostu Stiç'in kuzenlerini arama maceralarını anlatan animasyon 2002 yılında yayınlanmaya başladı.",
     "uk": "«Ліло і Стіч» (англ. Lilo & Stitch: The Series) — американський анімаційний серіал, створений компанією Disney Television Animation. Прем'єра першого сезону відбулася 20 вересня 2003 року на телеканалі ABC. Другий і останній сезон закінчився 29 липня 2006 року."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2003-09-20",
   "last_aired": "2006-07-29",
@@ -3829,12 +3830,83 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-x6drr6ph",
+      "title": {
+        "en": "Stitch! The Movie"
+      },
+      "overview": {
+        "en": "Dr. Jumba Jookiba is kidnapped by Gantu on behalf of his former partner, Dr. Jacques von Hämsterviel, who desires the remaining 625 experiments which he helped finance. Lilo and Stitch discover the dehydrated pods containing the experiments, and after freeing one of them, they must search around the island to reclaim it to rescue Jumba. *Experiments mentioned (except those only seen as experiment pods): Jam (202), Sparky (221), Slimy (390), Mary (455), Huggo (489), Digger (529), Reuben (625), and 627"
+      },
+      "aired": "2003-08-26",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Lilo & Stitch: The Series episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-yezq53w1",
+      "title": {
+        "en": "Leroy & Stitch"
+      },
+      "overview": {
+        "en": "Lilo, Stitch, Jumba, and Pleakley have finally caught all of Jumba's genetic experiments and found the one true place where each of them belongs. Stitch, Jumba, and Pleakley are offered positions in the Galactic Alliance, turning them down so that they can stay on Earth with Lilo. However, Lilo realizes that her alien friends have places where they belong, and it is finally time to say \"aloha\". Meanwhile, Gantu has left Earth and broken Dr. Jacques von Hämsterviel out of prison, who is planning to create and clone a new experiment named \"Leroy\", one that will allow him to take over the galaxy. *Experiments mentioned: Shrink (001) through 627, and Leroy (629)"
+      },
+      "aired": "2006-06-23",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Lilo & Stitch: The Series episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-x6drr6ph",
+            "ep-yezq53w1"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -3910,7 +3982,17 @@
             "ep-1p1xhcpv"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-x6drr6ph": {
+          "airs_before_season": 1,
+          "airs_before_episode": 1
+        },
+        "ep-yezq53w1": {
+          "airs_before_season": 2,
+          "airs_before_episode": 26
+        }
+      }
     }
   },
   "sources": [
@@ -3937,6 +4019,11 @@
     {
       "source": "wikipedia:en",
       "id": "Lilo & Stitch: The Series",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Lilo & Stitch: The Series episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -4058,7 +4145,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -4196,6 +4283,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

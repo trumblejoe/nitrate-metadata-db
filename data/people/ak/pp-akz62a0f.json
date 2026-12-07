@@ -4,6 +4,17 @@
     "en": "Thomas Hart",
     "ru": "Томас Харт"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Thomas D. Hart"
+    },
+    {
+      "lang": "en",
+      "name": "Thomas D Hart"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0366554",
     "tmdb": "200014",
@@ -26,10 +37,16 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

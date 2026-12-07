@@ -4,6 +4,13 @@
     "en": "Mark Drop",
     "es": "Mark Drop"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Mark James Drop"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0238277",
     "wikidata": "Q117319273"
@@ -22,10 +29,16 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
     "name.es": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

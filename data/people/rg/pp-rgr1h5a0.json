@@ -6,6 +6,21 @@
     "fr": "Rob Humphrey",
     "ru": "Роб Хамфри"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Robert Humphrey"
+    },
+    {
+      "lang": "en",
+      "name": "The Trio"
+    },
+    {
+      "lang": "en",
+      "name": "Robert Dale Humphrey"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1963-07-29",
   "birth_place": "Minooka",
   "external_ids": {
@@ -36,6 +51,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -46,6 +64,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

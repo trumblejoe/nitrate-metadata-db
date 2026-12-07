@@ -97,6 +97,7 @@
     "uk": "Буває й гірше (англ. The Middle, досл. «середина») — американський телевізійний ситком, який транслювався на телеканалі ABC з 30 вересня 2009 року до 22 травня 2018 року. Події серіалу відбуваються у вигаданому містечку Орсон, що в штаті Індіана, й зосереджені на житті родини із нижчого середнього класу, яка щодня постає перед труднощами повсякденного життя, роботи та виховання дітей.",
     "zh": "《左右不逢源》（英語：The Middle）是一部由 Eileen Heisler 和 DeAnn Heline 创造的美国情景喜剧，本片于2009年9月30日起在美国广播公司播出。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2009-09-30",
   "last_aired": "2018-05-22",
@@ -106,10 +107,14 @@
   "networks": [
     "American Broadcasting Company"
   ],
+  "studios": [
+    "Warner Bros. Television Studios"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 20,
+  "homepage": "https://abc.com/shows/the-middle",
   "external_ids": {
     "imdb": "tt1442464",
     "tmdb": "1422",
@@ -15135,6 +15140,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -15210,6 +15218,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -15277,6 +15288,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

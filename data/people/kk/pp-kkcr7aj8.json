@@ -3,6 +3,13 @@
   "name": {
     "en": "Ken Koonce"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Kenneth Koonce"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0465576",
     "tmdb": "1219091",
@@ -25,7 +32,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

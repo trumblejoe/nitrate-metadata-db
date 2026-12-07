@@ -3,6 +3,13 @@
   "name": {
     "en": "Catherine Lieuwen"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Cate Lieuwen"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm0509769",
     "wikidata": "Q116170806"
@@ -21,7 +28,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

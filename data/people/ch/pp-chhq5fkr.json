@@ -9,6 +9,13 @@
     "ru": "Кимья Гёкче Айтач",
     "tr": "Kimya Gökçe Aytaç"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Айтач, Кимья Гёкче"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1990-01-25",
   "birth_place": "Istanbul",
   "external_ids": {
@@ -39,6 +46,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -58,6 +68,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

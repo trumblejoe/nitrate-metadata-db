@@ -3,6 +3,13 @@
   "name": {
     "en": "Amy Debartlomeis"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Amy DeBartolomeis"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm2850129",
     "wikidata": "Q117229636"
@@ -21,7 +28,13 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

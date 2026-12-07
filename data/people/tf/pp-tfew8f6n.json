@@ -4,6 +4,17 @@
     "en": "Kevin Campbell",
     "ru": "Кевин Кэмпбелл"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Kevin D. Campbell"
+    },
+    {
+      "lang": "en",
+      "name": "Kevin D Campbell"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0132644",
     "tmdb": "1219089",
@@ -26,10 +37,16 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

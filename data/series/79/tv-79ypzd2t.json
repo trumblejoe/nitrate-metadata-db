@@ -74,6 +74,7 @@
     "uk": "«Лікар Плюшева» (англ. Doc McStuffins) — дитячий телевізійний серіал, створений студією Brown Bag Films. Прем'єра відбулася 23 березня 2012 року на телеканалах Disney Channel і Disney Junior.",
     "zh": "小醫師大玩偶（Doc McStuffins）是一部由克里斯·尼 (Chris Nee)創作，Brown Bag Films製作的動畫兒童電視劇。該劇於2012年3月23日至2020年4月18日在Disney Junior播出。故事圍繞一位能修理玩具的小女孩展開，她與她的四個玩具朋友一起幫助修理各種玩具。該劇中的歌曲由凱·漢利 (Kay Hanley)和米歇爾·路易斯 (Michelle Lewis)創作和編曲。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2012-03-23",
   "last_aired": "2020-04-18",
@@ -83,12 +84,17 @@
   "networks": [
     "Disney Jr."
   ],
+  "studios": [
+    "Brown Bag Films",
+    "Disney Jr."
+  ],
   "genres": [
     "comedy",
     "animation",
     "children"
   ],
   "runtime_minutes": 24,
+  "homepage": "http://disneyjunior.com/doc-mcstuffins",
   "external_ids": {
     "imdb": "tt1710295",
     "tmdb": "46262",
@@ -4105,12 +4111,44 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-3gfbd678",
+      "title": {
+        "en": "The Doc is 10!"
+      },
+      "aired": "2022-08-26",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Doc McStuffins episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-3gfbd678"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -4272,7 +4310,12 @@
             "ep-kf185fwe"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-3gfbd678": {
+          "airs_after_season": 5
+        }
+      }
     }
   },
   "sources": [
@@ -4304,6 +4347,11 @@
     {
       "source": "wikipedia:en",
       "id": "Doc McStuffins",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Doc McStuffins episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -4413,6 +4461,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -4420,7 +4471,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -4491,6 +4542,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -4558,6 +4612,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

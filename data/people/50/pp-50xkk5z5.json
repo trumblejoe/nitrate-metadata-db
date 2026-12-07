@@ -12,6 +12,13 @@
     "sv": "Russ Woody",
     "zh": "拉斯·伍迪"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "洛斯·伍迪"
+    }
+  ],
+  "gender": "male",
   "biography": {
     "en": "Russ Woody is an American author, television producer and writer."
   },
@@ -45,6 +52,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -73,6 +83,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
