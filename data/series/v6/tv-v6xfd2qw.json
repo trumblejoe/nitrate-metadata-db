@@ -80,6 +80,7 @@
     "tr": "Angels in America, Tony Kushner'in aynı adlı Pulitzer ödüllü oyunundan uyarlanan 2003 HBO yapımı televizyon dizisi. Uyarlama senaryosu oyunun yazarı Kushner tarafından bizzat yazılan dizi 6 bölümden oluşur. Mike Nichols'ın yönettiği dizi, 2003'te kablolu yayın için çekilen filmlerin en çok izleneni oldu. İyi eleştiriler almasının yanında, birden fazla Altın Küre ve Emmy adaylığı elde etti. 2006'da Seattle Times'ın AIDS'in 25. yılı nedeniyle yaptığı \"Filme çekilmiş en iyi AIDS tasvirleri\" listesinde yer aldı.",
     "zh": "《美國天使》（英語：Angels in America）是一部2003年的HBO連續短劇，由米克·尼高斯导演，內容根據東尼·庫許納的普立茲獎得主同名舞台劇改編，劇本更由庫許納親自執筆。"
   },
+  "type": "miniseries",
   "status": "ended",
   "first_aired": "2003-12-07",
   "last_aired": "2003-12-14",
@@ -89,11 +90,15 @@
   "networks": [
     "HBO"
   ],
+  "studios": [
+    "HBO"
+  ],
   "genres": [
     "drama",
     "fantasy"
   ],
   "runtime_minutes": 60,
+  "homepage": "http://www.hbo.com/films/angelsinamerica/",
   "external_ids": {
     "imdb": "tt0318997",
     "tmdb": "11245",
@@ -439,6 +444,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -511,6 +519,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -578,6 +589,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

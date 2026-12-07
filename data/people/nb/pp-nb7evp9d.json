@@ -13,6 +13,13 @@
     "ru": "Томми Буш",
     "sv": "Tommy Bush"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Thomas Curtis Bush"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1928-02-06",
   "death_date": "2003-02-04",
   "birth_place": "Orange County",
@@ -58,6 +65,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -89,6 +99,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

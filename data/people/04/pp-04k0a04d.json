@@ -30,6 +30,21 @@
     "zh-Hans": "乔·西佛",
     "zh-Hant": "喬·西佛"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "Silver"
+    },
+    {
+      "lang": "ru",
+      "name": "Сильвер, Джоэл"
+    },
+    {
+      "lang": "ja",
+      "name": "ジョエル・シルヴァー"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1952-07-14",
   "birth_place": "South Orange",
   "biography": {
@@ -44,7 +59,7 @@
     {
       "source": "wikidata",
       "id": "Q539718",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -69,6 +84,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -153,6 +171,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

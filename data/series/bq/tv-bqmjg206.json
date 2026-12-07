@@ -57,6 +57,7 @@
     "tr": "Superman: The Animated Series, ABD yapımı çizgi film serisi. Superman efsanesinin bir devamı olarak yapılmıştır. Amerikan televizyon yapımlarına verilen Emmy Ödülü için aday gösterilmiştir.",
     "zh": "《超人：动画系列》（英語：Superman: The Animated Series），是一部美国的电视动画，由DC漫画公司旗舰角色超人主演。一共出了4个季度54集，系列由华纳动画公司制作并由华纳动画天地从1996年9月6日到2000年2月12日播放。华纳兄弟应用相同的“更现代、更严肃的”动画风格处理DC漫画的旗舰角色，相同的方法已经成功制作出《蝙蝠侠：动画系列》（英语：Batman: The Animated Series）。如同第一季的《蝙蝠侠：动画系列》，主要开放“标题”序列的超人没有实际的标题。在哥伦比亚电视台有轻微或中等的编辑，并于随后在图恩迪斯尼和迪斯尼XD重播。故事背景與蝙蝠俠：動畫系列共同處於Earth-12"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1996-09-06",
   "last_aired": "2000-02-12",
@@ -67,10 +68,14 @@
     "The WB",
     "Kids' WB"
   ],
+  "studios": [
+    "Warner Bros. Animation"
+  ],
   "genres": [
     "science_fiction"
   ],
   "runtime_minutes": 25,
+  "homepage": "http://www.batman-superman.com/superman/cmp/index.html",
   "external_ids": {
     "imdb": "tt0115378",
     "tmdb": "4303",
@@ -2630,6 +2635,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2705,6 +2713,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2760,6 +2771,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

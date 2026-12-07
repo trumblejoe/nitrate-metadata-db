@@ -9,6 +9,13 @@
     "nl": "Dan Foliart",
     "ru": "Дэн Фолиарт"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Danford Wilson Foliart"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0284262",
     "tmdb": "1542994",
@@ -18,7 +25,7 @@
     {
       "source": "wikidata",
       "id": "Q3013063",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -29,6 +36,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -50,6 +60,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

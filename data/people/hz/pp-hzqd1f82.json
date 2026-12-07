@@ -15,6 +15,13 @@
     "ru": "Велтон Рэй Банч",
     "sv": "Velton Ray Bunch"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Ray Bunch"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1948-01-22",
   "birth_place": "Goldsboro",
   "biography": {
@@ -56,6 +63,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -93,6 +103,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

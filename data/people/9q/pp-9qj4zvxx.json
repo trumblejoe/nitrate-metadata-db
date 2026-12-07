@@ -9,6 +9,13 @@
     "ru": "Джеймс Ингерсолл",
     "tr": "James Ingersoll"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jim Ingersoll"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1948-01-08",
   "birth_place": "Boston",
   "external_ids": {
@@ -20,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q23932052",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -37,6 +44,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {
@@ -58,6 +68,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -87,6 +87,7 @@
     "uk": "«The Transformers», також знаний як «Transformers: Generation 1» — перший мультсеріал про трансформерів у однойменній франшизі, що вийшов 1984 року. Він був створений на основі серії іграшок «Трансформери» та задумувався в тому числі для їх реклами. Мультсеріал тривав чотири сезони і мав один повнометражний мультфільм 1986 року. Після здобуття всесвітньої популярності, отримав численні продовження і перезапуски.",
     "zh": "《變形金剛》（英語：The Transformers）是一部機器人超級英雄電視動畫，最初於1984年9月17日至1987年11月11日播放。該作為美國玩具製造商孩之寶與日本玩具製造商特佳麗合作的同名玩具的首部電視動畫作品，故事主要描述轉變為車輛和其他物體的機器人間的爭鬥。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1984-09-17",
   "last_aired": "1987-11-11",
@@ -96,11 +97,16 @@
   "networks": [
     "broadcast syndication"
   ],
+  "studios": [
+    "Hasbro",
+    "Toei Animation"
+  ],
   "genres": [
     "science_fiction",
     "comedy"
   ],
   "runtime_minutes": 25,
+  "homepage": "http://www.transformers.com/",
   "external_ids": {
     "imdb": "tt0086817",
     "tmdb": "4269",
@@ -2498,12 +2504,50 @@
           "source": "wikipedia:en"
         }
       }
+    },
+    {
+      "id": "ep-p5xjzdjq",
+      "title": {
+        "en": "The Transformers: The Movie"
+      },
+      "overview": {
+        "en": "The story takes place in 2005, twenty years after the events of the TV series' second season and serves as a bridge to the third season. Decepticon villains are more menacing, killing Ironhide, Ratchet, Prowl, Brawn, Windcharger and Wheeljack without hesitation. Optimus Prime dies following a battle with Megatron. Later, Megatron died only to be reformed into Galvatron by Unicron, while Skywarp, Thundercracker, Shrapnel, Kickback and Bombshell are reformed as Cyclonus, Scourge and the Sweeps. Starscream is destroyed by Galvatron. Blaster gets four cassettes known as Ramhorn, Steeljaw, Eject and Rewind; Soundwave gets a new cassette called Ratbat. At the end of the film, Hot Rod becomes Rodimus Prime and uses the Matrix of leadership to destroy Unicron. He then becomes the new leader of the Autobots."
+      },
+      "aired": "1986-08-08",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Transformers episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-p5xjzdjq"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -2609,7 +2653,12 @@
             "ep-pw2k293s"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-p5xjzdjq": {
+          "airs_after_season": 2
+        }
+      }
     }
   },
   "sources": [
@@ -2760,6 +2809,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2841,6 +2893,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -2908,6 +2963,9 @@
       "source": "wikidata"
     },
     "title.zh-Hans": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
