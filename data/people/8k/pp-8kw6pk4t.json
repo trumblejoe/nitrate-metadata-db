@@ -5,6 +5,13 @@
     "es": "Mike Gasaway",
     "nl": "Mike Gasaway"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Michael Brett Gasaway"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1970-08-17",
   "birth_place": "Cleveland",
   "external_ids": {
@@ -35,6 +42,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -42,6 +52,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

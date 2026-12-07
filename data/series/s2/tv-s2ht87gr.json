@@ -183,6 +183,7 @@
     "vi": "My Little Pony: Friendship Is Magic là một loạt phim hoạt hình truyền hình dựa trên thương hiệu \"My Little Pony\" của Hasbro. Loạt phim kể về một chú ngựa chăm chỉ tên là Twilight Sparkle (Tara Strong), trợ lý rồng của cô là Spike (Cathy Weseluck) và những người bạn của cô, Applejack (Ashleigh Ball), Rarity (Tabitha St. Germain), Fluttershy (Andrea Libman), Rainbow Dash (Ball) và Pinkie Pie (Libman). Sáu người bạn ngựa này gọi chung là \"Mane Six\", cùng nhau tham gia các cuộc phiêu lưu và giúp đỡ mọi người xung quanh Equestria, giải quyết vấn đề bằng tình bạn của họ.",
     "zh": "《小马宝莉：友谊就是魔法》（英語：My Little Pony: Friendship is Magic，香港译《小马宝莉: 友情就是魔法》，台湾译《彩虹小马：友情就是魔法》）是一部基於孩之寶彩虹小馬系列玩具與動畫作品、由蘿倫·福斯特為孩之寶開發的兒童奇幻動畫影集，常被稱之為彩虹小馬第四代（「G4」）產品，由美國有線電視頻道The Hub（Discovery Family的前身）於2010年10月10日首播。該劇起初由蘿倫·福斯特擔任創意總監與執行製作，她尋求突破彩虹小馬系列早已存在的「女孩」本質，並依循著孩之寶對於「教育與資訊」內涵與玩具系列市場的建議，創造出更深刻的角色與更大膽的設定。福斯特已於第二季中引退，由監製導演傑森·提森接手第二季之後的執行製作。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2010-10-10",
   "last_aired": "2019-10-12",
@@ -194,6 +195,11 @@
     "Hub Network",
     "Discovery Family"
   ],
+  "studios": [
+    "Allspark",
+    "WildBrain",
+    "Panini Group"
+  ],
   "genres": [
     "children",
     "fantasy",
@@ -201,6 +207,7 @@
     "adventure"
   ],
   "runtime_minutes": 22,
+  "homepage": "https://mylittlepony.hasbro.com/",
   "external_ids": {
     "imdb": "tt1751105",
     "tmdb": "33765",
@@ -14225,12 +14232,110 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-12k7hzwq",
+      "title": {
+        "en": "My Little Pony: The Movie"
+      },
+      "aired": "2017-09-24",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of My Little Pony: Friendship Is Magic episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-fnka8dh3",
+      "title": {
+        "en": "My Little Pony: Best Gift Ever"
+      },
+      "overview": {
+        "en": "The Mane Six and Spike try to find each other the best gift ever for Hearth's Warming."
+      },
+      "aired": "2018-10-27",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of My Little Pony: Friendship Is Magic episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-1hedf3ar",
+      "title": {
+        "en": "My Little Pony: Rainbow Roadtrip"
+      },
+      "overview": {
+        "en": "Rainbow Dash has been invited to a festival at Hope Hollow as a guest of honor."
+      },
+      "aired": "2019-06-29",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of My Little Pony: Friendship Is Magic episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-12k7hzwq",
+            "ep-fnka8dh3",
+            "ep-1hedf3ar"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -14497,7 +14602,20 @@
             "ep-x8t3hfkq"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-12k7hzwq": {
+          "airs_before_season": 7,
+          "airs_before_episode": 21
+        },
+        "ep-1hedf3ar": {
+          "airs_before_season": 9,
+          "airs_before_episode": 14
+        },
+        "ep-fnka8dh3": {
+          "airs_after_season": 8
+        }
+      }
     }
   },
   "sources": [
@@ -14678,6 +14796,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -14777,6 +14898,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -14862,6 +14986,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

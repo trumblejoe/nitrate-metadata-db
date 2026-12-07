@@ -69,6 +69,7 @@
     "vi": "Gravity Falls là một chương trình hoạt hình truyền hình dài tập của Mỹ được sáng lập bởi Alex Hirsch, cựu biên kịch cho The Marvelous Misadventures of Flapjack và Fish Hooks. Tập đầu tiên được phát sóng thử nghiệm vào ngày 15 tháng 6 năm 2012 và sê-ri đã chính thức xuất hiện lần đầu vào 29 tháng 6 năm 2012. Bộ phim này được xếp loại TV-Y7.",
     "zh": "《神秘小鎮大冒險》（英語：Gravity Falls）是一部美國動畫影集，由阿歷克斯·赫希為迪士尼頻道製作，於2012年6月15日首播。影集主要講述迪普（Dipper）和他的雙胞胎姐姐梅寶（Mabel）的故事，兩人在12歲暑假時被送到他們叔公史坦（Grunkle Stan）所經營的「神秘屋」居住。神秘屋是個專門詐騙觀光客的商店；它所在的小鎮充斥著超自然事物，因此姊弟兩人一方面幫史坦經營神秘屋，一方面探索當地的神祕謎團。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2012-06-15",
   "last_aired": "2016-02-15",
@@ -79,6 +80,9 @@
     "Disney Channel",
     "Disney XD"
   ],
+  "studios": [
+    "Disney Television Animation"
+  ],
   "genres": [
     "fantasy",
     "comedy",
@@ -86,6 +90,7 @@
     "children"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://disneyxd.disney.com/gravity-falls",
   "external_ids": {
     "imdb": "tt1865718",
     "tmdb": "40075",
@@ -3248,12 +3253,139 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-scrjf881",
+      "title": {
+        "en": "Between the Pines"
+      },
+      "overview": {
+        "en": "In this special episode, hosted by Time Baby and series creator Alex Hirsch, exclusive facts, secrets and information regarding the series are revealed."
+      },
+      "aired": "2016-02-08",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Gravity Falls episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-y020wg63",
+      "title": {
+        "en": "One Crazy Summer: A Look Back at Gravity Falls"
+      },
+      "overview": {
+        "en": "This 105-minute-long documentary goes into a deeper dive into how Gravity Falls was made."
+      },
+      "aired": "2018-07-24",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Gravity Falls episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-s8efm0dp",
+      "title": {
+        "en": "The Hirsch Twins"
+      },
+      "overview": {
+        "en": "Alex & Ariel Hirsch remember their own summers growing up."
+      },
+      "aired": "2018-07-24",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Gravity Falls episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-jy1akq6e",
+      "title": {
+        "en": "Pilot"
+      },
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Gravity Falls episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-scrjf881",
+            "ep-y020wg63",
+            "ep-s8efm0dp",
+            "ep-jy1akq6e"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -3304,7 +3436,19 @@
             "ep-m5f6ty20"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-s8efm0dp": {
+          "airs_after_season": 2
+        },
+        "ep-scrjf881": {
+          "airs_before_season": 2,
+          "airs_before_episode": 20
+        },
+        "ep-y020wg63": {
+          "airs_after_season": 2
+        }
+      }
     }
   },
   "sources": [
@@ -3341,6 +3485,11 @@
     {
       "source": "wikipedia:en",
       "id": "Gravity Falls",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Gravity Falls episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -3475,6 +3624,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -3482,7 +3634,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -3571,6 +3723,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -3653,6 +3808,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

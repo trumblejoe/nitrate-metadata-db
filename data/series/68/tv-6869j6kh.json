@@ -232,6 +232,7 @@
     "vi": "The Flintstones (tạm dịch: Gia đình Flintstones) là sê-ri sitcom hoạt hình Mỹ do Hanna-Barbera Productions. Phim ban đầu được phát sóng trên kênh ABC từ ngày 30 tháng 9 năm 1960 đến ngày 1 tháng 4 năm 1966. Đây là loạt phim hoạt hình đầu tiên được phát trong khung giờ vàng trên truyền hình, đồng thời cũng là phim hoạt hình hài tình huống đầu tiên trong lịch sử.",
     "zh": "《摩登原始人》，又称聪明笨伯、火石卡通、新石器时代、石头族乐园（英語：The Flintstones，原意为“打火石家族”）是由汉纳-巴伯拉制片公司所創作的美國動畫電視劇集。由1960年至1966年，它在美國廣播公司是其中一個最成功的動畫電視劇集。它的故事在某程度上參照了電視劇《蜜月期》。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1960-09-30",
   "last_aired": "1966-04-01",
@@ -240,6 +241,9 @@
   ],
   "networks": [
     "American Broadcasting Company"
+  ],
+  "studios": [
+    "Hanna-Barbera"
   ],
   "genres": [
     "comedy",
@@ -8883,12 +8887,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-x45v5qa6",
+      "title": {
+        "en": "The Flagstones"
+      },
+      "overview": {
+        "en": "First released on The Flintstones: The Collector's Edition on VHS in 1994, it made its television debut on Cartoon Network on May 7, 1994, and aired again on Boomerang in November 2006. It was released on DVD in 2001 and again in 2004. Notes: This was the original pilot episode for The Flintstones, but was never shown with the original series. It was actually a 90-second \"demo reel\" (with grease pencil marks still visible on the film), designed to sell the series to potential advertisers in the winter of 1959, depicting a scene from what would eventually become the episode \"The Swimming Pool\". Daws Butler provided the voices of Fred and Barney (he later reprised the role of Barney in season 2 episodes 1, 2, 5, 6 and 9 when Mel Blanc was unavailable to provide the voice after a car accident at that time), June Foray was Betty (her appearance was somewhat redesigned for the actual series), and Jean Vander Pyl was Wilma (the only actor from the pilot to regularly reprise their role for the actual series). The pilot was re-voiced for the Cartoon Crack-Ups DVD release for unknown reasons with Henry Corden as Fred, Frank Welker as Barney, Tress MacNeille as Wilma, and Betty Jean Ward as Betty. All other releases of the pilot use the original voice track."
+      },
+      "aired": "1994-05-07",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Flintstones episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-x45v5qa6"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -9085,7 +9127,12 @@
             "ep-05r5ssw2"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-x45v5qa6": {
+          "airs_after_season": 6
+        }
+      }
     }
   },
   "sources": [
@@ -9117,6 +9164,11 @@
     {
       "source": "wikipedia:el",
       "id": "The Flintstones",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of The Flintstones episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -9268,7 +9320,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -9360,6 +9412,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -9448,6 +9503,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

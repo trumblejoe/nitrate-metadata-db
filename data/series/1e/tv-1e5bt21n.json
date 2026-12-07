@@ -177,6 +177,7 @@
     "vi": "Sex and the City (loạt chương trình) là một bộ phim truyền hình hài kịch tình huống Mỹ được chắp bút bởi Darren Star và sản xuất bởi HBO, chuyển thể từ cuốn sách cùng tên năm 1997 của Candace Bushnell. Phát sóng từ những năm 1998 đến 2004, phim đã phát sóng được tổng cộng 94 tập. Bộ phim được công chiếu lần đầu tiên tại Hoa Kỳ vào ngày 6 tháng 6 năm 1998 và kết thúc vào ngày 22 tháng 2 năm 2004, với 94 tập được phát sóng trong sáu mùa. Tại Việt Nam, phim đã phát sóng từ ngày 10 tháng 11 trên kênh VTV2 vào khung giờ 23h hàng ngày. Trong suốt quá trình phát triển, loạt phim đã nhận được sự đóng góp của nhiều nhà sản xuất, biên kịch và đạo diễn, trong đó chủ yếu là Michael Patrick King.",
     "zh": "《欲望都市》（英語：Sex and the City，香港译《色欲都市》，新加坡、台湾译《欲望城市》）是美國HBO有綫電視網播放的喜劇類電視劇，本劇改編自坎蒂絲·布希奈兒的1997年同名書籍，於1998年6月6日首播，2004年2月22日結束，共六季94集。此影集獲得許多艾美獎和金球獎的獎項。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1998-06-06",
   "last_aired": "2004-02-22",
@@ -186,11 +187,15 @@
   "networks": [
     "HBO"
   ],
+  "studios": [
+    "HBO Entertainment"
+  ],
   "genres": [
     "comedy",
     "romance"
   ],
   "runtime_minutes": 30,
+  "homepage": "https://www.hbo.com/sex-and-the-city",
   "external_ids": {
     "imdb": "tt0159206",
     "tmdb": "105",
@@ -5878,12 +5883,83 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-zp29rvk4",
+      "title": {
+        "en": "Sex and the City"
+      },
+      "overview": {
+        "en": "Four years after the events of the Paris finale, Carrie, Samantha, Charlotte and Miranda continue to balance their careers, relationships and motherhood. When Carrie is unexpectedly stood up by Big at their wedding, the girls rally to support their friend. Samantha has relocated to Los Angeles with Smith (Jason Lewis) and is forced to admit that she is lonely and misses her single lifestyle. Charlotte is overjoyed when she falls pregnant. Miranda is heartbroken when she finds out that Steve (David Eigenberg) has cheated on her."
+      },
+      "aired": "2008-05-30",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sex and the City episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-dhkn38m9",
+      "title": {
+        "en": "Sex and the City 2"
+      },
+      "overview": {
+        "en": "Two years after the events of the previous film, Carrie, Samantha, Charlotte and Miranda go on a trip to Abu Dhabi. While there, Carrie runs into her former boyfriend Aidan (John Corbett)."
+      },
+      "aired": "2010-05-27",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Sex and the City episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-zp29rvk4",
+            "ep-dhkn38m9"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -6008,7 +6084,15 @@
             "ep-rsnxyf7z"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-dhkn38m9": {
+          "airs_after_season": 6
+        },
+        "ep-zp29rvk4": {
+          "airs_after_season": 6
+        }
+      }
     }
   },
   "sources": [
@@ -6040,6 +6124,11 @@
     {
       "source": "wikipedia:el",
       "id": "Sex and the City",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Sex and the City episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -6179,6 +6268,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -6186,7 +6278,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -6275,6 +6367,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -6357,6 +6452,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -168,6 +168,7 @@
     "vi": "Những chú chim cánh cụt đến từ Madagascar (tiếng Anh: The Penguins of Madagascar) là một chương trình hoạt hình của Hoa Kỳ được tạo bởi Mark McCorkle và Bob Schooley cho Nickelodeon vào ngày 28 tháng 11 năm 2008. Phim được sản xuất bởi DreamWorks Animation và Nickelodeon Animation Studio.",
     "zh": "《馬達加斯加的企鵝》（英語：The Penguins of Madagascar），是夢工廠動畫在2009年推出的卡通，劇中角色來自2005年電影《馬達加斯加》。場景為中央公園動物園，其名稱為馬達加斯加。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2008-11-29",
   "last_aired": "2015-12-19",
@@ -177,6 +178,10 @@
   "networks": [
     "Nickelodeon"
   ],
+  "studios": [
+    "DreamWorks Animation",
+    "Nickelodeon Animation Studio"
+  ],
   "genres": [
     "children",
     "comedy",
@@ -184,6 +189,7 @@
     "adventure"
   ],
   "runtime_minutes": 11,
+  "homepage": "http://www.nick.com/shows/penguins-of-madagascar",
   "external_ids": {
     "imdb": "tt0892700",
     "tmdb": "7869",
@@ -7110,6 +7116,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -7209,6 +7218,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -7297,6 +7309,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

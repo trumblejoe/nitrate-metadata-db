@@ -76,6 +76,7 @@
     "vi": "Gia đình hiện đại (tiếng Anh: Modern Family) là một loạt phim hài kịch tình huống theo phong cách giả tài liệu về chủ đề gia đình của Mỹ, được sáng tạo bởi Christopher Lloyd và Steven Levitan cho American Broadcasting Company. Phim kéo dài 11 mùa, từ ngày 23 tháng 9 năm 2009, đến ngày 8 tháng 4 năm 2020. Phim kể về cuộc sống của ba gia đình khác biệt liên hệ với nhau qua Jay Pritchett ở vùng ngoại ô Los Angeles.",
     "zh": "《摩登家庭》（英語：Modern Family）是一部美國的情景喜劇電視劇，由克里斯托弗·劳埃德（Christopher Lloyd）和史蒂文·萊維坦（Steven Levitan）擔任製作人，於2009年9月23日在美國廣播公司頻道首播。這部喜劇以偽紀錄片（Mockumentary）形式敘述故事，劇中的虛構角色會直接向攝影機自白。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2009-09-23",
   "last_aired": "2020-04-08",
@@ -85,9 +86,14 @@
   "networks": [
     "American Broadcasting Company"
   ],
+  "studios": [
+    "20th Century Studios",
+    "20th Television"
+  ],
   "genres": [
     "comedy"
   ],
+  "homepage": "https://abc.com/shows/modern-family",
   "external_ids": {
     "imdb": "tt1442437",
     "tmdb": "1421",
@@ -16105,12 +16111,44 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-x9cn0r2n",
+      "title": {
+        "en": "A Modern Farewell"
+      },
+      "aired": "2020-04-08",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Modern Family episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-x9cn0r2n"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -16416,7 +16454,12 @@
             "ep-0q5c9f6v"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-x9cn0r2n": {
+          "airs_after_season": 11
+        }
+      }
     }
   },
   "sources": [
@@ -16592,6 +16635,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -16685,6 +16731,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -16764,6 +16813,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

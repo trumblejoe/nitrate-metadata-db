@@ -7,6 +7,13 @@
     "nl": "Brad Abrell",
     "ru": "Брэд Абрелл"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Bradley Hugh Abrell"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1965-06-01",
   "birth_place": "Miami",
   "external_ids": {
@@ -37,6 +44,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -50,6 +60,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
