@@ -73,11 +73,15 @@ Then, in Jellyfin: **Dashboard → Plugins → Nitrate Metadata DB**, enter the 
 
 ## Installing (while the repository is private)
 
-Jellyfin can't install from a private repository's catalog, so install by hand:
+Jellyfin can't install from a private repository's catalog, so the first install is by hand:
 
-1. Download the `nitrate-metadata-db-plugin` artifact from the latest successful **Build** run on GitHub (Actions tab).
+1. Download `nitrate-metadata-db-plugin.zip` from the repository's **Plugin (latest build)** release on GitHub (or the `nitrate-metadata-db-plugin` artifact of the latest successful **Build** run).
 2. Unzip it into a folder named `Nitrate Metadata DB` in the server's `plugins` folder (for example `/var/lib/jellyfin/plugins/Nitrate Metadata DB/`), and restart Jellyfin.
 3. Set up GitHub sign-in (above), then **Check for an update now** on the plugin's page.
 4. In each library's settings, tick **Nitrate Metadata DB** under the metadata downloaders and move it to the top to prefer it.
+
+## Updates
+
+After that the plugin updates itself, since Jellyfin's catalogs can't reach a private repository. Every push to main that changes the plugin and passes the Build workflow puts the new build in the repository's `plugin` release (`nitrate-metadata-db-plugin.zip` and `plugin.json`, with its version, size, SHA-256 and the Jellyfin version it needs). The plugin's update task (when the server starts and every 12 hours) and **Check for an update now** read that release through the GitHub sign-in, before updating the database. A newer build is downloaded, checked against `plugin.json` (size, SHA-256, that it is this plugin and that version), and unpacked into a new folder beside the running one (`Nitrate Metadata DB_<version>`), as Jellyfin's own installer does. Jellyfin loads the newest version at the next restart; the dashboard shows that a restart is needed. A build that needs a newer Jellyfin is left alone. Switching off automatic updates on the plugin's page under My Plugins stops the automatic checks; **Check for an update now** still installs. Code: `Updates/PluginUpdater.cs`.
 
 Once the repository is public, the plugin will also be offered through a plugin catalog, and signing in will only be needed for contributing.

@@ -85,6 +85,10 @@ What TV metadata commonly gets wrong, and where this project stands:
 
 Series and movies have a small `editions` section, filled in by contributors: format, region, release date, resolution, HDR formats, best audio, disc count, running time, which cut it holds (name and description) and, for series, which ordering its discs follow. Nothing is imported or copied from Blu-ray.com (its terms forbid it). Reviews, scores, prices, cover art, packaging and barcodes stay out, and so does streaming quality. The best available version isn't stored: the build ranks each entry's editions (resolution, then HDR, then audio), and the plugin serves them best first to the apps. Schema 9 added a running time per edition, since cuts differ in length.
 
+## Decided: the plugin updates itself (2026-12)
+
+Jellyfin installs and updates plugins only from public catalogs, and the repository is private, so the plugin updates itself through its own GitHub sign-in: the Build workflow publishes each changed, tested build to a fixed `plugin` release, and the plugin checks it with every database update, verifies the download and unpacks it beside the running copy for the next restart. Publishing the plugin through the Nitrate Companion's public catalog was the alternative, but would make the plugin downloadable by anyone while the repository is private. Once the repository is public, a catalog can take over.
+
 ## Open questions
 
 1. **Artwork:** images are too big for git and GitHub Releases. Options: link to freely licensed images where they already live (Wikimedia Commons), or host them later. Uploaded artwork also needs its own license terms.

@@ -18,6 +18,11 @@
                 <button is="emby-button" type="button" id="DatabaseUpdate" class="raised emby-button"><span>Check for an update now</span></button>
                 <div class="fieldDescription">The plugin checks for a newer database when the server starts and every 12 hours (change this under Scheduled Tasks). Data: Nitrate Metadata DB contributors, CC BY-SA 4.0.</div>
 
+                <h3>Plugin</h3>
+                <div id="PluginVersion" class="fieldDescription"></div>
+                <div id="PluginLastCheck" class="fieldDescription"></div>
+                <div class="fieldDescription">While the repository is private, Jellyfin's plugin catalogs can't offer this plugin, so it updates itself through the GitHub sign-in, together with the database. A new version starts after the server restarts. To stop automatic updates, switch them off on this plugin's page under My Plugins; "Check for an update now" still installs one.</div>
+
                 <h3>GitHub</h3>
                 <div id="GitHubState" class="fieldDescription"></div>
                 <div id="GitHubCode" style="display:none;margin:.8em 0;padding:.8em 1em;border-radius:.3em;background:rgba(0,164,220,.15);">
@@ -91,6 +96,15 @@
                     : d.LastCheckedAt ? 'Last checked ' + new Date(d.LastCheckedAt).toLocaleString() + ': ' + d.LastCheck.Message : 'Not checked since the server started.';
             }
 
+            function showPlugin(p) {
+                if (!p) return;
+                q('PluginVersion').textContent = 'Running version ' + p.Running + '.'
+                    + (p.Waiting ? ' Version ' + p.Waiting + ' is installed and starts after the server restarts.' : '');
+                q('PluginLastCheck').textContent = p.LastCheckedAt
+                    ? 'Last checked ' + new Date(p.LastCheckedAt).toLocaleString() + ': ' + p.LastCheck.Message
+                    : 'Not checked since the server started.';
+            }
+
             function showGitHub(g) {
                 var waiting = g.State === 'Waiting';
                 q('GitHubCode').style.display = waiting ? 'block' : 'none';
@@ -116,7 +130,7 @@
             }
 
             function load() {
-                return api('GET', 'Status').then(function (s) { showDatabase(s.Database); showGitHub(s.GitHub); }, function () {});
+                return api('GET', 'Status').then(function (s) { showDatabase(s.Database); showPlugin(s.Plugin); showGitHub(s.GitHub); }, function () {});
             }
 
             q('DatabaseUpdate').addEventListener('click', function () {

@@ -1,4 +1,5 @@
 using MediaBrowser.Common.Configuration;
+using MediaBrowser.Common.Plugins;
 using MediaBrowser.Controller;
 using MediaBrowser.Controller.Plugins;
 using Microsoft.Extensions.DependencyInjection;
@@ -6,6 +7,7 @@ using Microsoft.Extensions.Logging;
 using Nitrate.MetadataDb.Configuration;
 using Nitrate.MetadataDb.Database;
 using Nitrate.MetadataDb.GitHub;
+using Nitrate.MetadataDb.Updates;
 
 namespace Nitrate.MetadataDb;
 
@@ -33,6 +35,18 @@ public class ServiceRegistrator : IPluginServiceRegistrator
             sp.GetRequiredService<GitHubAuth>(),
             () => Plugin.Instance?.Configuration ?? new PluginConfiguration(),
             sp.GetRequiredService<ILogger<DatabaseUpdater>>(),
+            TimeProvider.System));
+        serviceCollection.AddSingleton(sp => new PluginUpdater(
+            sp.GetRequiredService<IHttpClientFactory>(),
+            sp.GetRequiredService<GitHubAuth>(),
+            () => Plugin.Instance?.Configuration ?? new PluginConfiguration(),
+            new PluginHost(
+                sp.GetRequiredService<IApplicationPaths>().PluginsPath,
+                typeof(Plugin).Assembly.GetName().Version ?? new Version(0, 0),
+                applicationHost.ApplicationVersion,
+                () => sp.GetRequiredService<IPluginManager>().GetPlugin(Plugin.PluginId)?.Manifest.AutoUpdate ?? true,
+                applicationHost.NotifyPendingRestart),
+            sp.GetRequiredService<ILogger<PluginUpdater>>(),
             TimeProvider.System));
     }
 }

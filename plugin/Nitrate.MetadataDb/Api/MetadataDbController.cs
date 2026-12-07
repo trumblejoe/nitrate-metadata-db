@@ -7,11 +7,12 @@ using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Nitrate.MetadataDb.Database;
 using Nitrate.MetadataDb.GitHub;
+using Nitrate.MetadataDb.Updates;
 
 namespace Nitrate.MetadataDb.Api;
 
 /// <summary>Where the plugin stands, for the dashboard page and the Nitrate apps.</summary>
-public sealed record PluginStatus(DatabaseStatus Database, GitHubStatus GitHub);
+public sealed record PluginStatus(DatabaseStatus Database, GitHubStatus GitHub, PluginUpdateStatus Plugin);
 
 /// <summary>One of a series' orderings, for choosing one in Nitrate.</summary>
 public sealed record OrderingInfo(
@@ -63,10 +64,12 @@ public class MetadataDbController : ControllerBase
     private readonly DatabaseUpdater _updater;
     private readonly GitHubAuth _gitHub;
     private readonly MetadataDatabase _db;
+    private readonly PluginUpdater _plugin;
 
     /// <summary>Initializes a new instance of the <see cref="MetadataDbController"/> class.</summary>
-    public MetadataDbController(IUserManager users, DatabaseUpdater updater, GitHubAuth gitHub, MetadataDatabase db)
+    public MetadataDbController(IUserManager users, DatabaseUpdater updater, GitHubAuth gitHub, MetadataDatabase db, PluginUpdater plugin)
     {
+        _plugin = plugin;
         _users = users;
         _updater = updater;
         _gitHub = gitHub;
@@ -78,7 +81,7 @@ public class MetadataDbController : ControllerBase
     [ProducesResponseType(StatusCodes.Status200OK)]
     [ProducesResponseType(StatusCodes.Status403Forbidden)]
     public ActionResult<PluginStatus> Status() =>
-        IsAdmin() ? new PluginStatus(_updater.Status(), _gitHub.Status()) : Forbid();
+        IsAdmin() ? new PluginStatus(_updater.Status(), _gitHub.Status(), _plugin.Status()) : Forbid();
 
     /// <summary>
     /// A series' orderings (by its <c>NitrateDb</c> id): what each is, who made it, and whether it is
@@ -111,12 +114,21 @@ public class MetadataDbController : ControllerBase
             e.Key, e.Rank, e.Format, e.Country, e.Regions, e.Released, e.Resolution, e.Hdr, e.AudioFormat, e.AudioChannels,
             e.Discs, e.RuntimeMinutes, e.Ordering, e.CutName.All, e.CutDescription.All)).ToList();
 
-    /// <summary>Checks for a newer database now, and installs it.</summary>
+    /// <summary>Checks for a newer plugin and a newer database now, and installs them (the plugin runs after a restart).</summary>
     [HttpPost("Database/Update")]
     [ProducesResponseType(StatusCodes.Status200OK)]
     [ProducesResponseType(StatusCodes.Status403Forbidden)]
-    public async Task<ActionResult<UpdateResult>> Update(CancellationToken cancellationToken) =>
-        IsAdmin() ? await _updater.UpdateAsync(null, cancellationToken).ConfigureAwait(false) : Forbid();
+    public async Task<ActionResult<UpdateResult>> Update(CancellationToken cancellationToken)
+    {
+        if (!IsAdmin())
+        {
+            return Forbid();
+        }
+
+        // The plugin first, so a database that needs a newer plugin finds one waiting.
+        await _plugin.UpdateAsync(asked: true, cancellationToken).ConfigureAwait(false);
+        return await _updater.UpdateAsync(null, cancellationToken).ConfigureAwait(false);
+    }
 
     /// <summary>Starts signing in to GitHub: returns the code to enter at the address given.</summary>
     [HttpPost("GitHub/SignIn")]

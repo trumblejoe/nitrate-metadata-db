@@ -4,7 +4,9 @@ name: Build
 #  - "validate": the tools' tests, the whole of data/ (format, ids, references, episode
 #    orderings; problems show up as annotations on the files), and that the plugin's test
 #    database is what the tools build from examples/ today;
-#  - "plugin": the Jellyfin plugin's tests, and the plugin itself as a downloadable artifact.
+#  - "plugin": the Jellyfin plugin's tests, and the plugin itself as a downloadable artifact;
+#  - "publish-plugin" (pushes to main only): puts a changed plugin build in the "plugin" release,
+#    where installed plugins look for updates (plugin/Nitrate.MetadataDb/Updates/PluginUpdater.cs).
 
 on:
   push:
@@ -86,3 +88,52 @@ jobs:
         with:
           name: nitrate-metadata-db-plugin
           path: package/
+
+  publish-plugin:
+    # Only after both checks pass, and never for pull requests: this is the only job that can write.
+    needs: [validate, plugin]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    concurrency:
+      group: publish-plugin
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: nitrate-metadata-db-plugin
+          path: package
+      - name: Publish the plugin when it changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # The plugin's source (and this workflow's packaging) as git sees it: unchanged means
+          # nothing to publish, so installed plugins aren't asked to update for nothing.
+          source_hash="$(git rev-parse HEAD:plugin/Nitrate.MetadataDb)-$(git rev-parse HEAD:.github/workflows/build.yml)"
+          if ! gh release view plugin --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            # A pre-release, so it is never the "latest" release the database is read from.
+            gh release create plugin --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false \
+              --title "Plugin (latest build)" \
+              --notes "The latest build of the Nitrate Metadata DB plugin. Installed plugins update themselves from here; to install by hand, unzip nitrate-metadata-db-plugin.zip into a folder in Jellyfin's plugins folder and restart."
+          fi
+          if gh release download plugin --repo "$GITHUB_REPOSITORY" --pattern plugin.json --dir current 2>/dev/null \
+            && [ "$(jq -r .source_hash current/plugin.json)" = "$source_hash" ]; then
+            echo "The plugin is unchanged since the published build."
+            exit 0
+          fi
+          (cd package && zip -q -X -r ../nitrate-metadata-db-plugin.zip .)
+          jq -n \
+            --arg version "$(jq -r .version package/meta.json)" \
+            --arg target_abi "$(jq -r .targetAbi package/meta.json)" \
+            --arg sha256 "$(sha256sum nitrate-metadata-db-plugin.zip | cut -d' ' -f1)" \
+            --argjson size "$(stat -c %s nitrate-metadata-db-plugin.zip)" \
+            --arg source_hash "$source_hash" \
+            --arg commit "$GITHUB_SHA" \
+            '{version: $version, file: "nitrate-metadata-db-plugin.zip", size: $size, sha256: $sha256, target_abi: $target_abi, source_hash: $source_hash, commit: $commit}' > plugin.json
+          # The package first: a plugin reading plugin.json in between finds a mismatch and tries again later.
+          gh release upload plugin --repo "$GITHUB_REPOSITORY" --clobber nitrate-metadata-db-plugin.zip
+          gh release upload plugin --repo "$GITHUB_REPOSITORY" --clobber plugin.json
+          echo "Published plugin version $(jq -r .version plugin.json)."

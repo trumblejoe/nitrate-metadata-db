@@ -1,6 +1,5 @@
 using System.IO.Compression;
 using System.Net;
-using System.Net.Http.Headers;
 using System.Net.Http.Json;
 using System.Security.Cryptography;
 using System.Text.Json;
@@ -227,20 +226,8 @@ public sealed class DatabaseUpdater : IDisposable
     private static string Describe(Manifest manifest) =>
         $"It has {manifest.Counts.Series} series ({manifest.Counts.Episodes} episodes), {manifest.Counts.Movies} movies and {manifest.Counts.People} people.";
 
-    private async Task<HttpResponseMessage> Send(string url, string? token, string accept, CancellationToken cancellationToken)
-    {
-        using var request = new HttpRequestMessage(HttpMethod.Get, url);
-        request.Headers.Accept.Add(new MediaTypeWithQualityHeaderValue(accept));
-        request.Headers.UserAgent.Add(GitHubApi.UserAgent);
-        request.Headers.Add("X-GitHub-Api-Version", GitHubApi.ApiVersion);
-        if (token is not null)
-        {
-            // HttpClient drops this header when GitHub redirects the download to its file storage.
-            request.Headers.Authorization = new AuthenticationHeaderValue("Bearer", token);
-        }
-
-        return await _http.CreateClient(GitHubApi.HttpClientName).SendAsync(request, HttpCompletionOption.ResponseHeadersRead, cancellationToken).ConfigureAwait(false);
-    }
+    private Task<HttpResponseMessage> Send(string url, string? token, string accept, CancellationToken cancellationToken) =>
+        GitHubApi.SendAsync(_http, url, token, accept, cancellationToken);
 
     private static async Task<string> Sha256(string path, CancellationToken cancellationToken)
     {
