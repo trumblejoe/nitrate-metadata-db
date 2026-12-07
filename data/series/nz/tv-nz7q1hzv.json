@@ -100,12 +100,17 @@
     "vi": "Wednesday là một bộ phim truyền hình thể loại kinh dị, hài và siêu nhiên dành cho tuổi mới lớn của Mỹ dựa trên nhân vật Wednesday của Gia đình Addams. Bộ phim do Alfred Gough và Miles Millar đồng sáng tạo, với sự tham gia diễn xuất của Jenna Ortega trong vai nhân vật chính Wednesday, cùng các nhân vật phụ bao gồm Catherine Zeta-Jones, Luis Guzmán, Isaac Ordonez, Gwendoline Christie, Riki Lindhome, Jamie McShane, Fred Armisen và Christina Ricci. Tim Burton đảm nhiệm vai trò đạo diễn trong bốn trên tổng số tám tập phim, và đồng thời còn làm giám đốc sản xuất cho loạt phim. Wednesday là câu chuyện xoay quanh nhân vật cùng tên và quá trình đi tìm lời giải cho bí ẩn về con quái vật ở học viện Nevermore, nơi cô đang theo học.",
     "zh": "《星期三》（英語：Wednesday）是一部2020年代美国超自然悬疑喜剧影集，剧情改编自查尔斯·亚当斯笔下的角色星期三·阿達，由阿尔弗雷德·高夫和迈尔斯·米拉尔联合創作，珍娜·奥尔特加饰演主角，路易斯·古兹曼和凯瑟琳·泽塔-琼斯在剧中分别饰演她的父母。每季有四集由蒂姆·伯顿执导，他同时担任该剧的执行制片人。第一季讲述了转学至奈落學院后，星期三·亚当斯破解一桩谋杀谜案的故事。"
   },
+  "type": "scripted",
   "first_aired": "2022-11-23",
   "countries": [
     "US"
   ],
   "networks": [
     "Netflix"
+  ],
+  "studios": [
+    "MGM Television",
+    "Netflix, Inc."
   ],
   "genres": [
     "fantasy",
@@ -1375,7 +1380,7 @@
     {
       "source": "wikidata",
       "id": "Q105553568",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -1637,6 +1642,9 @@
     "runtime_minutes": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1725,6 +1733,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

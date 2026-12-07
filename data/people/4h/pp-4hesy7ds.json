@@ -30,10 +30,53 @@
     "zh-Hans": "罗丝·麦高恩",
     "zh-Hant": "羅絲·麥高恩"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Rósa Arianna McGowan"
+    },
+    {
+      "lang": "es",
+      "name": "Rose Arianna McGowan"
+    },
+    {
+      "lang": "sv",
+      "name": "McGowan"
+    },
+    {
+      "lang": "nb",
+      "name": "Rose Jane McGowan"
+    },
+    {
+      "lang": "cs",
+      "name": "Rose McGowanová"
+    },
+    {
+      "lang": "el",
+      "name": "Ρόουζ Μακ Γκόουαν"
+    },
+    {
+      "lang": "el",
+      "name": "Ρόουζ ΜακΓκόουαν"
+    },
+    {
+      "lang": "ru",
+      "name": "МакГоуэн Роуз"
+    },
+    {
+      "lang": "ru",
+      "name": "Роуз МакГоуэн"
+    },
+    {
+      "lang": "ru",
+      "name": "Макгоуэн Р."
+    }
+  ],
+  "gender": "non_binary",
   "birth_date": "1973-09-05",
   "birth_place": "Florence",
   "biography": {
-    "en": "Rósa Arianna McGowan (born September 5, 1973) is an American actress and activist. After her film debut in a brief role in the comedy Encino Man (1992), she achieved recognition for her performance in the dark comedy The Doom Generation (1995), receiving an Independent Spirit Award nomination."
+    "en": "Rósa Arianna \"Rose\" McGowan (born September 5, 1973) is an American actress and activist. After her film debut in a brief role in the comedy Encino Man (1992), she achieved recognition for her performance in the dark comedy The Doom Generation (1995), receiving an Independent Spirit Award nomination."
   },
   "external_ids": {
     "imdb": "nm0000535",
@@ -44,12 +87,12 @@
     {
       "source": "wikidata",
       "id": "Q211040",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
       "id": "Rose McGowan",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -69,6 +112,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -153,6 +199,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -90,6 +90,7 @@
     "vi": "Bóng ma Anh Quốc (tựa gốc tiếng Anh: Peaky Blinders) là một bộ phim chính kịch truyền hình tội phạm của Anh, được sản xuất vào năm 2013 bởi đạo diễn Steven Knight. Loạt phim lấy bối cảnh tại thành phố Birmingham, kể về sự khai thác của Gia đình tội phạm Shelby trong hậu quả trực tiếp của Thế chiến thứ nhất. Sự hư cấu gia đình dựa trên câu chuyện có thật cùng tên Peaky Blinders, nhóm băng đảng hoạt động trong thành phố nước Anh từ những năm 1890 đến những năm đầu thế kỷ 20.",
     "zh": "《浴血黑帮》（英語：Peaky Blinders）是由史蒂文·奈特創作的英國歷史時代犯罪電視劇。故事背景设定在1919年第一次世界大战結束后不久的伯明翰地區，講述了一个虛構的剃刀黨（Peaky Blinders）犯罪集團的種種事蹟。劇中虛構的團體原型是活動於1880年代至1920年代伯明翰的一個城市青年幫派。故事中，剃刀黨将刀片缝进帽舌，在野心勃勃的汤米·谢尔比带领下不拘各种手段扩张势力。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2013-09-12",
   "last_aired": "2022-04-03",
@@ -99,12 +100,17 @@
   "networks": [
     "BBC Two"
   ],
+  "studios": [
+    "Banijay UK",
+    "Tiger Aspect Productions"
+  ],
   "genres": [
     "drama",
     "history",
     "crime"
   ],
   "runtime_minutes": 60,
+  "homepage": "http://www.bbc.co.uk/programmes/b045fz8r",
   "external_ids": {
     "imdb": "tt2442560",
     "tmdb": "60574",
@@ -2230,7 +2236,7 @@
     {
       "source": "wikidata",
       "id": "Q14944179",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -2394,6 +2400,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2490,6 +2499,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2575,6 +2587,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

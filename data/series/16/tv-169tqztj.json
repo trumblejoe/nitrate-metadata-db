@@ -79,6 +79,7 @@
     "vi": "Giáo dục giới tính (tên gốc tiếng Anh: Sex Education) là một bộ phim truyền hình phát hành trên mạng thể loại hài-drama, sáng tạo bởi Laurie Nunn, được phát sóng lần đầu tiên vào ngày 11 tháng 1 năm 2019, trên Netflix. Bộ phim có sự góp mặt của Gillian Anderson, Asa Butterfield, Emma Mackey, Ncuti Gatwa, Connor Swindells, và Kedar Williams-Stirling.",
     "zh": "《性愛自修室》（英語：Sex Education）是一部英國青少年喜劇網路影集，由羅莉·努恩開創。第一季於2019年1月11日在線上串流媒體平台Netflix首播，共8集。2019年2月1日，Netflix宣佈續訂第二季，於2020年1月17日上線。2020年2月11日，Netflix宣佈預訂影集第三季，於2021年9月17日上線。第四季兼最終季於2023年9月21日上線。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2019-01-11",
   "last_aired": "2023-09-21",
@@ -86,6 +87,9 @@
     "GB"
   ],
   "networks": [
+    "Netflix"
+  ],
+  "studios": [
     "Netflix"
   ],
   "genres": [
@@ -1845,7 +1849,7 @@
     {
       "source": "wikidata",
       "id": "Q55632932",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -2102,6 +2106,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2178,6 +2185,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

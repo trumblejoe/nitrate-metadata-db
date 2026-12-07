@@ -10,6 +10,7 @@
     "sv": "Anthony Byrne",
     "uk": "Ентоні Бірн"
   },
+  "gender": "male",
   "birth_date": "1975-09-09",
   "birth_place": "Dublin",
   "external_ids": {
@@ -21,7 +22,7 @@
     {
       "source": "wikidata",
       "id": "Q95246331",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -38,6 +39,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

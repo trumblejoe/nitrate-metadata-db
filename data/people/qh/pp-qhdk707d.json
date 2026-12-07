@@ -6,6 +6,7 @@
     "nl": "Jon Jennings",
     "ru": "Джон Дженнингс"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0421184",
     "tmdb": "2490303",
@@ -15,7 +16,7 @@
     {
       "source": "wikidata",
       "id": "Q61780272",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -26,6 +27,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

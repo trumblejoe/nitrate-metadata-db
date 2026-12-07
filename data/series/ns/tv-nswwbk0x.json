@@ -78,6 +78,7 @@
     "vi": "Cuộc chiến thượng lưu là bộ phim truyền hình Hàn Quốc. Lấy bối cảnh xa hoa trong thế giới của những người giàu có, Cuộc Chiến Thượng Lưu có nội dung xoay quanh cuộc sống của ba người phụ nữ là Shim Soo Ryeon, Cheon Seo Jin và Oh Yoon Hee cùng gia đình họ. Ba người, ba hoàn cảnh, ba cách sống khác nhau nhưng lại có chung một mục đích là hướng đến sự giàu có, danh vọng và quyền lực.",
     "zh": "《Penthouse》（韓語：펜트하우스，副標題：War in Life），為韓國SBS於2020年10月26日起至2021年1月5日每週一、週二播出的月火連續劇，由《皇后的品格》的朱東民導演與金順玉編劇再度攜手製作。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2020-10-26",
   "last_aired": "2021-09-10",
@@ -87,6 +88,10 @@
   "networks": [
     "SBS TV"
   ],
+  "studios": [
+    "Studio S",
+    "Chorokbaem Media"
+  ],
   "genres": [
     "crime",
     "thriller",
@@ -95,6 +100,7 @@
     "comedy"
   ],
   "runtime_minutes": 87,
+  "homepage": "https://programs.sbs.co.kr/drama/penthouse/main",
   "external_ids": {
     "imdb": "tt13067118",
     "tmdb": "99489",
@@ -144,7 +150,7 @@
     {
       "source": "wikidata",
       "id": "Q85987403",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -293,6 +299,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -377,6 +386,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -447,6 +459,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -3,6 +3,7 @@
   "name": {
     "en": "Paul Whittington"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm1168446",
     "tmdb": "128131",
@@ -12,7 +13,7 @@
     {
       "source": "wikidata",
       "id": "Q116467240",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -23,6 +24,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {
