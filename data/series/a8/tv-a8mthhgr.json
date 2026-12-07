@@ -125,6 +125,7 @@
     "vi": "The Apprentice (Nhân viên Tập sự) là một trò chơi truyền hình thực tế Mỹ đánh giá khả năng kinh doanh của một nhóm thí sinh. Chương trình gắn liền với ông trùm bất động sản, doanh nhân và ngôi sao truyền hình Donald Trump, MC của chương trình trong suốt 14 mùa từ ngày đầu phát sóng vào tháng 1 năm 2004 cho tới năm 2015. Chương trình được phát trên đài NBC, là sản phẩm của nhà sản xuất truyền hình người Mỹ gốc Anh Mark Burnett. Được ví như \"Cuộc phỏng vấn xin việc khó khăn nhất\", chương trình gồm 16 đến 18 người có kiến thức về kinh doanh thi tài với nhau trong suốt một mùa. Mỗi tập thường có một ứng viên bị loại. Giải thưởng cho sáu mùa đầu tiên là một năm điều hành một trong các công ty của Trump, với mức lương khởi điểm 250.000 USD/năm. Cuối mỗi tập Trump thường loại một ứng viên với câu nói \"You're fired\" (Bạn đã bị sa thải), mà về sau trở thành thương hiệu của cả Trump và chương trình.",
     "zh": "《学徒》（英語：The Apprentice，香港译《飞黄腾达》，台湾译《谁是接班人》）是美國一个真人秀節目，于2004年初於NBC頻道播放。该節目是由Mark Burnett Productions及Trump Productions LLC共同製作。電視製作人馬克·伯内特與紐約地產大亨、日後成為美國總統的唐納德·特朗普是這個節目的監製，而特朗普亦曾是這個節目的主持人。"
   },
+  "type": "reality",
   "status": "ended",
   "first_aired": "2004-01-08",
   "last_aired": "2017-02-13",
@@ -134,9 +135,13 @@
   "networks": [
     "NBC"
   ],
+  "studios": [
+    "Fremantle"
+  ],
   "genres": [
     "reality"
   ],
+  "homepage": "http://www.nbc.com/the-apprentice/",
   "external_ids": {
     "imdb": "tt0364782",
     "tmdb": "3531",
@@ -908,6 +913,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -980,6 +988,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1047,6 +1058,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

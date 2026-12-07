@@ -47,6 +47,7 @@
     "pt": "Big Brother ou Big Brother USA é a versão americana do Big Brother, reality show baseado na série de televisão holandesa de mesmo nome, criado em 1997 por John de Mol. O espetáculo é baseado em um grupo de anônimos, conhecidos como HouseGuests, vivendo juntos vinte e quatro horas por dia em uma casa isolada do mundo exterior, mas sob vigilância constante, sem privacidade por três meses. Em doze temporadas do espetáculo, 143 pessoas diferentes entraram na casa do Big Brother até o momento.",
     "zh": "《老大哥》（英語：Big Brother）是一檔美國真人秀節目，改編自製作人小約翰·第摩爾於1997年創造的荷蘭同名電視節目。"
   },
+  "type": "reality",
   "first_aired": "2000-07-05",
   "countries": [
     "US"
@@ -54,10 +55,15 @@
   "networks": [
     "CBS"
   ],
+  "studios": [
+    "Endemol",
+    "Endemol Shine North America"
+  ],
   "genres": [
     "reality",
     "game_show"
   ],
+  "homepage": "http://www.cbs.com/bigbrother",
   "external_ids": {
     "imdb": "tt0251497",
     "tmdb": "10160",
@@ -19832,6 +19838,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -19861,6 +19870,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "studios": {
+      "source": "wikidata"
     },
     "title.de": {
       "source": "wikidata"
@@ -19899,6 +19911,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -51,6 +51,7 @@
     "vi": "The Amazing Race là một chương trình gameshow ở Mỹ gồm những đội hai người đi vòng quanh thế giới. Các đội cố gắng về đích sớm nhất ở mỗi chặng để tránh khả năng bị loại. Các đội sẽ lần lượt bị loại đến khi chỉ còn lại 3 đội cuối cùng; lúc đó, đội về nhất ở chặng chung kết sẽ giành giải thưởng bằng tiền mặt trị giá 1 triệu đô la Mỹ.",
     "zh": "《极速前进》（英語：The Amazing Race）是极速前进系列节目的最早版本，由美国CBS电视台从2001年开始按季播出，节目记录多对选手在一个月中进行的环球竞赛。"
   },
+  "type": "reality",
   "first_aired": "2001-09-05",
   "countries": [
     "US"
@@ -58,11 +59,18 @@
   "networks": [
     "CBS"
   ],
+  "studios": [
+    "CBS Studios",
+    "20th Television",
+    "ABC Signature",
+    "Jerry Bruckheimer Television"
+  ],
   "genres": [
     "game_show",
     "reality"
   ],
   "runtime_minutes": 43,
+  "homepage": "https://www.cbs.com/shows/amazing_race/",
   "external_ids": {
     "imdb": "tt0285335",
     "tmdb": "30957",
@@ -2221,6 +2229,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -2272,6 +2283,9 @@
     "runtime_minutes": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2315,6 +2329,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

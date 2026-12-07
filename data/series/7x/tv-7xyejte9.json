@@ -127,6 +127,7 @@
     "vi": "WWE NXT, còn được gọi đơn giản là NXT, là một chương trình truyền hình đấu vật chuyên nghiệp của Hoa Kỳ. Chương trình được sản xuất bởi công ty đấu vật chuyên nghiệp WWE, có sự góp mặt của các đô vật từ bộ phận thương hiệu NXT của công ty. Chương trình hiện đang phát sóng trực tiếp vào các ngày thứ Ba lúc 8 giờ tối theo giờ miền Đông (ET) trên kênh The CW tại Hoa Kỳ và tại hầu hết các thị trường quốc tế trên Netflix.",
     "zh": "WWE NXT是美國世界摔角娛樂（WWE）公司所制作的重頭節目之一，播出內容以其旗下發展聯盟NXT Wrestling為主，全世界多個國家都有轉播。NXT意指\"Next Generation\"，意指下一個世代，這也代表了世界摔角娛樂對這一個節目的期待與展望。WWE NXT是世界摔角娛樂總裁文斯·麥馬漢於美國時間2010年3月2日時正式宣布將旗下的ECW品牌取消而改成現在的WWE NXT。WWE NXT目前是一個小時的直播節目。"
   },
+  "type": "reality",
   "first_aired": "2010-02-23",
   "countries": [
     "US"
@@ -143,10 +144,14 @@
     "Action",
     "The CW"
   ],
+  "studios": [
+    "WWE"
+  ],
   "genres": [
     "reality"
   ],
   "runtime_minutes": 120,
+  "homepage": "http://www.wwe.com/shows/wwenxt",
   "external_ids": {
     "imdb": "tt1601141",
     "tmdb": "31991",
@@ -313,6 +318,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -377,6 +385,9 @@
       "source": "wikipedia:zh"
     },
     "runtime_minutes": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -452,6 +463,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

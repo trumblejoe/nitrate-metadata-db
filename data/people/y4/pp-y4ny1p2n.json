@@ -12,6 +12,21 @@
     "sv": "Carolyn Kepcher",
     "zh": "凱洛琳‧凱普謝"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Carolyn ketcher"
+    },
+    {
+      "lang": "zh",
+      "name": "卡罗琳·凯普彻"
+    },
+    {
+      "lang": "zh",
+      "name": "凱洛琳·凱普謝"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1969-01-30",
   "birth_place": "Westchester County",
   "biography": {
@@ -53,6 +68,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -81,6 +99,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
