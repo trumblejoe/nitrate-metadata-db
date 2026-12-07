@@ -72,6 +72,7 @@
     "tr": "Kratt Kardeşler (okunuşu: Wild Kratts), Kanada kökenli bir Amerikan televizyon dizisidir. Kratt Brothers ve 9 Story Media Group (eskiden 9 Story Entertainment) tarafından üretildi.",
     "zh": "《克拉特的動物世界》（英語：Wild Kratts，法語：Les Frères Kratt）是一部加拿大兒童教育電視影集，以真人與動畫結合的拍攝手法。本劇由動物學家克拉特兄弟創作，由克拉特兄弟公司和9 Story Media Group共同製作，在加拿大由TVOKids頻道播出，在美國由PBS兒童台播放。"
   },
+  "type": "scripted",
   "first_aired": "2011-01-03",
   "countries": [
     "CA",
@@ -80,6 +81,15 @@
   "networks": [
     "PBS Kids",
     "TVOKids"
+  ],
+  "studios": [
+    "Shaw Fonds Rocket",
+    "PBS Kids Go!",
+    "Corporation for Public Broadcasting",
+    "TVOKids",
+    "Knowledge Kids",
+    "Télé-Québec",
+    "9 Story Media Group"
   ],
   "genres": [
     "science_fiction",
@@ -91,6 +101,7 @@
     "fantasy"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://pbskids.org/wildkratts/",
   "external_ids": {
     "imdb": "tt1807859",
     "tmdb": "35094",
@@ -6684,6 +6695,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -6733,6 +6747,9 @@
       "source": "wikipedia:zh"
     },
     "runtime_minutes": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -6805,6 +6822,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

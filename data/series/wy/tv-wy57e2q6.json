@@ -63,6 +63,7 @@
     "sv": "Rorri Racerbil (Roary the Racing Car på engelska) (2007–2010) är ett barnprogram som bland annat sänds av SVT och Nickelodeon. Serien handlar om en ung racerbil på äventyr. Rorri är en kvick, röd, tuff och energisk racerbil. Handlingen äger rum på och omkring Silverringen (Silver Hatch) och historien berättar om Rorris vänskap med racerbilsvännerna och mekanikern Store Kris, som älskar karaoke.",
     "tr": "Roary Yarış Arabası (Orijinal adı: Roary the Racing Car), David Jenkins tarafından yaratılan ve Chapman Entertainment ve Cosgrove Hall Films tarafından üretilen 2007 İngiliz stop-motion çocuk televizyon dizisidir. Dizi, Roary ve yarış arabası arkadaşlarının Silver Hatch yarış pistindeki maceralarını konu alıyor."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2007-05-07",
   "last_aired": "2010-09-29",
@@ -74,10 +75,15 @@
     "Channel 5",
     "Nick Jr."
   ],
+  "studios": [
+    "Chapman Entertainment",
+    "Cosgrove Hall Films"
+  ],
   "genres": [
     "children",
     "fantasy"
   ],
+  "homepage": "http://www.roarytheracingcar.com",
   "external_ids": {
     "imdb": "tt1027544",
     "tmdb": "12612",
@@ -228,6 +234,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -295,6 +304,9 @@
       "source": "wikipedia:tr"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -370,6 +382,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

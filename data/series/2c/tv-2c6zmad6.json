@@ -79,6 +79,7 @@
     "tr": "Kate & Mim-Mim, Julie Stewart tarafından yapılmış Amerikan-ingiliz-Kanadalı çizgi dizisi. İlk gösterimini USA'de 20 Aralık 2014'te, Türkiye'de ise 15 Aralık 2018'da Disney Junior'te yapmıştır.",
     "uk": "Кейт і Мім-Мім (англ. Kate and Mim-Mim) — канадський мультиплікаційний серіал. Орієнтований на загальну аудиторію. Транслювався в Україні на каналі «Піксель TV»."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2014-09-01",
   "last_aired": "2018-03-23",
@@ -91,12 +92,16 @@
     "BBC Kids",
     "CBeebies"
   ],
+  "studios": [
+    "Nerd Corps Entertainment"
+  ],
   "genres": [
     "children",
     "adventure",
     "fantasy"
   ],
   "runtime_minutes": 21,
+  "homepage": "http://www.dhxmedia.com/shows/kate-mim-mim/",
   "external_ids": {
     "imdb": "tt3062788",
     "tmdb": "73038",
@@ -3040,6 +3045,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -3107,6 +3115,9 @@
       "source": "wikidata"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -3188,6 +3199,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -3,6 +3,7 @@
   "name": {
     "en": "Chris Roy"
   },
+  "gender": "male",
   "external_ids": {
     "wikidata": "Q134983948"
   },
@@ -15,6 +16,9 @@
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {
