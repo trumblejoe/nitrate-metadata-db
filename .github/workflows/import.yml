@@ -8,6 +8,8 @@ name: Import
 #
 # Start it from the Actions tab (Run workflow), or by changing imports/queue.txt on main: its first
 # line that isn't a comment says what to import ("imports/scripted-focus.txt 100" for the first 100).
+# Add "update" ("imports/reality-major.txt 0 update") to import entries already here again, to pick
+# up what the sources added since; contributors' values and locked entries are left alone as always.
 
 on:
   workflow_dispatch:
@@ -20,6 +22,10 @@ on:
         description: Only the first this many lines of the list (0 for all)
         required: true
         default: "100"
+      update:
+        description: Import entries already here again
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: [imports/queue.txt]
@@ -47,12 +53,15 @@ jobs:
         env:
           INPUT_LIST: ${{ inputs.list }}
           INPUT_FIRST: ${{ inputs.first }}
+          INPUT_UPDATE: ${{ inputs.update }}
         run: |
           if [ "$GITHUB_EVENT_NAME" = push ]; then
-            read -r list first < <(sed 's/#.*//' imports/queue.txt | grep -v '^[[:space:]]*$' | head -n 1) || true
+            read -r list first mode < <(sed 's/#.*//' imports/queue.txt | grep -v '^[[:space:]]*$' | head -n 1) || true
           else
-            list="$INPUT_LIST"; first="$INPUT_FIRST"
+            list="$INPUT_LIST"; first="$INPUT_FIRST"; mode=""
+            [ "$INPUT_UPDATE" = true ] && mode=update
           fi
+          case "${mode:-}" in "") skip=--skip-existing ;; update) skip="" ;; *) echo "::error::Unknown option: '$mode' (only update)"; exit 1 ;; esac
           first="${first:-0}"
           if [ -z "$list" ]; then echo "Nothing queued."; echo "list=" >> "$GITHUB_OUTPUT"; exit 0; fi
           case "$list" in imports/*.txt) ;; *) echo "::error::Not an import list: '$list'"; exit 1 ;; esac
@@ -60,6 +69,7 @@ jobs:
           [ -f "$list" ] || { echo "::error::No such list: $list"; exit 1; }
           echo "list=$list" >> "$GITHUB_OUTPUT"
           echo "first=$first" >> "$GITHUB_OUTPUT"
+          echo "skip=$skip" >> "$GITHUB_OUTPUT"
       - name: Fetch Wikipedia's episode lists
         if: steps.what.outputs.list != ''
         env:
@@ -74,6 +84,7 @@ jobs:
         env:
           LIST: ${{ steps.what.outputs.list }}
           FIRST: ${{ steps.what.outputs.first }}
+          SKIP: ${{ steps.what.outputs.skip }}
           NMDB_USER_AGENT: ${{ vars.NMDB_USER_AGENT || secrets.NMDB_USER_AGENT }}
         run: |
           set -o pipefail
@@ -88,7 +99,7 @@ jobs:
           ok=0; failed=0
           for batch in "$RUNNER_TEMP"/batches/b*; do
             echo "::group::$(tr '\n' ' ' < "$batch")"
-            if ./gradlew -q :tools:run --args="import list $batch --skip-existing" 2>&1 | tee "$RUNNER_TEMP/out.txt"; then
+            if ./gradlew -q :tools:run --args="import list $batch $SKIP" 2>&1 | tee "$RUNNER_TEMP/out.txt"; then
               grep '^  - ' "$RUNNER_TEMP/out.txt" >> "$RUNNER_TEMP/notes.txt" || true
               git add data
               if git commit -q -m "Import from $LIST: $(grep -o 'Q[0-9]*' "$batch" | tr '\n' ' ')"; then

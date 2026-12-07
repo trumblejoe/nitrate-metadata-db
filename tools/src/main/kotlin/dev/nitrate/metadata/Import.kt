@@ -147,13 +147,13 @@ class Importer(
                     ?: oldByPlace[number to i + 1]?.takeIf { slot.item == null && it in withoutItem }
                     ?: newId(Kind.EPISODE)
                 val fromWikidata = slot.item?.let { episode(episodes.getValue(it), id, language) }
-                freshEpisodes += withWikipedia(fromWikidata ?: Episode(id), slot.row, list?.page, language)
+                freshEpisodes += withWikipedia(fromWikidata ?: Episode(id), slot.row, list?.pageFor(number), language)
                 id
             }
         }
         val orderings = if (seasonIds.isEmpty()) emptyMap() else {
             if (list != null && list.usedForNumbering) {
-                p.record("wikipedia:en", list.page)
+                list.pages.forEach { p.record("wikipedia:en", it) }
                 p.wp("en", "orderings.aired")
             } else {
                 p.wd("orderings.aired")
@@ -369,10 +369,18 @@ class Importer(
         return seasons
     }
 
-    /** An episode list read from English Wikipedia: its article, and its checked seasons. */
-    private class EpisodeList(val page: String, val seasons: Map<Int, List<WpEpisode>>) {
+    /**
+     * An episode list read from English Wikipedia: its article (or, for series with an article per
+     * season, each season's article in [seasonPages]), and its checked seasons.
+     */
+    private class EpisodeList(val page: String, val seasons: Map<Int, List<WpEpisode>>, val seasonPages: Map<Int, String> = emptyMap()) {
         /** Set when a season's numbering came from the list rather than Wikidata. */
         var usedForNumbering = false
+
+        fun pageFor(season: Int) = seasonPages[season] ?: page
+
+        /** Every article the seasons came from. */
+        val pages get() = seasonPages.values.toSet().ifEmpty { setOf(page) }
     }
 
     /** One place in a season: the Wikidata episode there, Wikipedia's row for it, or both. */
@@ -406,7 +414,37 @@ class Importer(
             problems.forEach { note("$item ($name): Wikipedia's \"$page\": $it") }
             if (checked.isNotEmpty()) return EpisodeList(page, checked)
         }
-        return null
+        return seasonArticles(name, item)
+    }
+
+    /**
+     * For series whose episodes are in one article per season rather than a list (Survivor: "Survivor:
+     * Borneo", "Survivor: The Australian Outback"…): the seasons Wikidata has for the series, numbered
+     * as Wikidata numbers them, each read from its English Wikipedia article.
+     */
+    private fun seasonArticles(name: String, item: String): EpisodeList? {
+        val seasonItems = wikidata.query("SELECT ?item WHERE { ?item wdt:P179 wd:$item; wdt:P31/wdt:P279* wd:Q3464665 }")
+        if (seasonItems.isEmpty()) return null
+        val found = mutableListOf<WpSeason>()
+        val pages = sortedMapOf<Int, String>()
+        wikidata.entities(seasonItems).values.forEach { season ->
+            val number = season.statements("P179").firstOrNull { (it.value as? WdValue.Item)?.id == item }
+                ?.qualifier("P1545")?.let { (it as? WdValue.Str)?.value?.toIntOrNull() } ?: return@forEach
+            val page = season.sitelinks["enwiki"] ?: return@forEach
+            val text = wikipedia.wikitext("en", page) ?: return@forEach
+            // A season article's tables: its episodes, and sometimes specials or a reunion apart.
+            val rows = parseEpisodeList(text).filter { seasonNumber(it.heading) != 0 }.flatMap { it.episodes }
+            if (rows.isEmpty() || number in pages) return@forEach
+            found += WpSeason(page, number, rows)
+            pages[number] = page
+        }
+        if (found.isEmpty()) return null
+        val problems = mutableListOf<String>()
+        val checked = checkedSeasons(found.sortedBy { it.number }, problems)
+        problems.forEach { note("$item ($name): Wikipedia's season articles: $it") }
+        if (checked.isEmpty()) return null
+        note("$item ($name): ${checked.size} season(s) read from their own Wikipedia articles")
+        return EpisodeList(pages.getValue(checked.keys.first()), checked, pages.filterKeys { it in checked })
     }
 
     /**
