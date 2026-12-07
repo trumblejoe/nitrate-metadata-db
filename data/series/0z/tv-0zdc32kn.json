@@ -120,6 +120,7 @@
     "vi": "Dae Jang-geum (tiếng Hàn: 대장금; Hanja: 大長今; Romaja: Dae Jang-geum; MR: Tae Chang-gǔm; Hán Việt: Đại Trường Kim) là một bộ phim dã sử được sản xuất năm 2003 của truyền hình Hàn Quốc dưới sự chỉ đạo của đạo diễn Lee Byung Hoon và nhà sản xuất là đài MBC.",
     "zh": "《大長今》（韓語：대장금／大長今，羅馬化：Dae Janggeum），為韓國MBC於2003年9月15日至2004年3月30日間播出的創社42週年月火連續劇，由李丙勳導演執導、金榮昡編劇執筆，女主角長今由李英愛飾演。此劇在亞洲各地播放时掀起「長今熱」，随带引发韓劇观剧熱潮，全球超過90個國家播出此劇，在世界各地傳播韓國傳統文化並掀起了韓流。此劇的製作費約70億韓元，韓國國內廣告和海外出口獲得了380億韓元的收益，電視劇生產誘導效果高達1119億韓元，拍攝地及大長今公園也成为東亞旅客遊韓熱點。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2003-10-15",
   "last_aired": "2004-03-23",
@@ -129,9 +130,13 @@
   "networks": [
     "Munhwa Broadcasting Corporation"
   ],
+  "studios": [
+    "Munhwa Broadcasting Corporation"
+  ],
   "genres": [
     "history"
   ],
+  "homepage": "http://www.imbc.com/broad/tv/drama/daejanggum/",
   "external_ids": {
     "imdb": "tt0409546",
     "tmdb": "333",
@@ -175,7 +180,7 @@
     {
       "source": "wikidata",
       "id": "Q133898",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -299,6 +304,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -363,6 +371,9 @@
       "source": "wikipedia:zh"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -432,6 +443,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

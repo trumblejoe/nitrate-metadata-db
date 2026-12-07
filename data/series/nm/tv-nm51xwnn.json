@@ -65,6 +65,7 @@
     "vi": "Obi-Wan Kenobi là một sê-ri phim truyền hình ngắn tập Hoa Kỳ, được sáng tạo cho dịch vụ phát trực tuyến Disney+, xoay quanh nhân vật chính cùng tên trong Chiến tranh giữa các vì sao. Lấy bối cảnh mười năm sau sự kiện của Chiến tranh giữa các vì sao: Tập III – Sự báo thù của người Sith (2005), sê-ri được đạo diễn bởi Deborah Chow, với nhà sản xuất chính Joby Harold.",
     "zh": "《歐比王·肯諾比》（英語：Obi-Wan Kenobi）是一部美國科幻網路迷你影集，改編自《星際大戰》系列中的同名角色，與星際大戰系列電影處於同一架空世界和共同世界，時間背景設定於2005年上映的電影《星際大戰三部曲：西斯大帝的復仇》中事件的10年後。影集由盧卡斯影業製作，喬比·哈諾德擔當節目統籌，黛博拉·周擔當導演。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2022-05-27",
   "last_aired": "2022-06-22",
@@ -74,6 +75,9 @@
   "networks": [
     "Disney+"
   ],
+  "studios": [
+    "Lucasfilm"
+  ],
   "genres": [
     "science_fiction",
     "adventure",
@@ -81,6 +85,7 @@
     "action"
   ],
   "runtime_minutes": 44,
+  "homepage": "https://www.disneyplus.com/en/series/obi-wan-kenobi/2JYKcHv9fRJb",
   "external_ids": {
     "imdb": "tt8466564",
     "tmdb": "92830",
@@ -374,7 +379,7 @@
     {
       "source": "wikidata",
       "id": "Q104154217",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -533,6 +538,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -626,6 +634,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -699,6 +710,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

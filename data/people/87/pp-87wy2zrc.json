@@ -30,6 +30,21 @@
     "zh-Hans": "约翰·兰迪斯",
     "zh-Hant": "約翰·蘭迪斯"
   },
+  "other_names": [
+    {
+      "lang": "es",
+      "name": "John David Landis"
+    },
+    {
+      "lang": "ru",
+      "name": "Лэндис, Джон"
+    },
+    {
+      "lang": "zh",
+      "name": "小銀幕大電影"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1950-08-03",
   "birth_place": "Chicago",
   "biography": {
@@ -44,7 +59,7 @@
     {
       "source": "wikidata",
       "id": "Q51564",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -69,6 +84,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -153,6 +171,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

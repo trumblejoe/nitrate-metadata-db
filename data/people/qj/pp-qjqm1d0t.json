@@ -21,6 +21,25 @@
     "zh": "马利-玛格丽特·胡姆斯",
     "zh-Hant": "瑪麗-瑪格麗特·休姆斯"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Mary Margaret Humes"
+    },
+    {
+      "lang": "sv",
+      "name": "Humes"
+    },
+    {
+      "lang": "ru",
+      "name": "Хьюмс, Мэри-Маргарет"
+    },
+    {
+      "lang": "ko",
+      "name": "메리 마가렛 흄즈"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1954-04-04",
   "birth_place": "Watertown",
   "biography": {
@@ -35,7 +54,7 @@
     {
       "source": "wikidata",
       "id": "Q271624",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -60,6 +79,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -117,6 +139,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

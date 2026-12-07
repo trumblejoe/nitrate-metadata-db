@@ -7,6 +7,17 @@
     "nl": "Ted R Miller",
     "sv": "Ted R. Miller"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Ted Miller"
+    },
+    {
+      "lang": "en",
+      "name": "TR Miller"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "wikidata": "Q37377547"
   },
@@ -14,11 +25,14 @@
     {
       "source": "wikidata",
       "id": "Q37377547",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {
@@ -34,6 +48,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
