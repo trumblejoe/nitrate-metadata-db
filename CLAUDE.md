@@ -2,7 +2,7 @@
 
 Open metadata database for TV and movies, feeding Jellyfin servers through a Jellyfin metadata provider plugin. Sister project of Nitrate (github.com/trumblejoe/nitrate), the Jellyfin client.
 
-- Design and open questions: `docs/design.md`. Keep it up to date when decisions are made.
+- Design and open questions: `docs/design.md`. Keep it up to date when decisions are made. Open work: `docs/backlog.md` (one item per entry, removed when done).
 - Never copy data from TheTVDB, TMDB, IMDb or other sources whose terms forbid it; store their ids only for matching, and take those ids from Wikidata or TVmaze, never from their APIs.
 - Never call TheTVDB, TMDB or IMDb from any code or workflow, not even to check, compare or validate our data. TMDB's terms forbid derivatives and commercial use, TVDB's forbid redistribution and derivatives, and anything learned from them could taint the open data.
 - The plugin talks to Jellyfin's provider interfaces; keep everything Jellyfin-specific there, so the service stays usable by other media servers.
