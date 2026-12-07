@@ -6,6 +6,7 @@
     "es": "Mike Schaub",
     "nl": "Mike Schaub"
   },
+  "gender": "male",
   "external_ids": {
     "wikidata": "Q59177672"
   },
@@ -13,11 +14,14 @@
     {
       "source": "wikidata",
       "id": "Q59177672",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

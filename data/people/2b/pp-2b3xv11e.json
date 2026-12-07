@@ -4,6 +4,7 @@
     "en": "Geoffrey Bateman",
     "ru": "Джеффри Бэйтмэн"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0060799",
     "tmdb": "185391",
@@ -13,7 +14,7 @@
     {
       "source": "wikidata",
       "id": "Q111218318",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -24,6 +25,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

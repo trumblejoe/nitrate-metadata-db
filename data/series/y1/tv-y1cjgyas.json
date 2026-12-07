@@ -61,6 +61,7 @@
     "uk": "«Чак» (англ. Chuck) — американський телесеріал у жанрі комедійних пригод. Прем'єра відбулася на американському телеканалі NBC 24 вересня 2007. Одночасно серіал транслювався канадським каналом CityTV. 27 січня 2012 року вийшла остання серія, яка тривала дві години.",
     "zh": "《超市特工》（英語：Chuck），是美國國家廣播公司（NBC）的一部以動作喜劇為主的電視劇。在2007年9月24日首播，第一季在2008年1月24日播放完畢。2008年2月13日，NBC宣佈超市特工將會有第二季。NBC已經預訂了一整季共22集，並於該年9月29日首播。儘管收視率並不理想，經過劇迷們為時兩個月的「拯救查克」（Save Chuck）行動，以及製播公司NBC獲得大型潛水艇堡餐廳Subway的贊助，以節省新一季影集的開銷，《超市特工》終於獲得第三季13集的合約，並且在後來拓展為19集的合約。NBC在2009年11月19日宣布，第三季將在2010年1月10日周日，播出長達兩小時的第一集，然後將在其週一的原時段繼續播出。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2007-09-24",
   "last_aired": "2012-01-27",
@@ -70,12 +71,16 @@
   "networks": [
     "NBC"
   ],
+  "studios": [
+    "Warner Bros. Entertainment"
+  ],
   "genres": [
     "action",
     "comedy",
     "drama"
   ],
   "runtime_minutes": 42,
+  "homepage": "http://www.nbc.com/Chuck",
   "external_ids": {
     "imdb": "tt0934814",
     "tmdb": "1404",
@@ -6341,12 +6346,133 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-zx7t0n42",
+      "title": {
+        "en": "Make a Movie End a Lot Quicker, Ep. 1"
+      },
+      "overview": {
+        "en": "Chuck's guide to breaking up on camera."
+      },
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Chuck episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-5d0m6h7f",
+      "title": {
+        "en": "Make a Movie End a Lot Quicker, Ep. 2"
+      },
+      "overview": {
+        "en": "Notting Hill in ten seconds or less."
+      },
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Chuck episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-mfergsw6",
+      "title": {
+        "en": "Make a Movie End a Lot Quicker, Ep. 3"
+      },
+      "overview": {
+        "en": "And now time for Smoking Aces, like it or not."
+      },
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Chuck episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-37tv374n",
+      "title": {
+        "en": "Movie Villains"
+      },
+      "overview": {
+        "en": "A new and disturbing trend in movie villains."
+      },
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Chuck episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-zx7t0n42",
+            "ep-5d0m6h7f",
+            "ep-mfergsw6",
+            "ep-37tv374n"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -6470,7 +6596,7 @@
     {
       "source": "wikidata",
       "id": "Q2293",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -6495,7 +6621,12 @@
     {
       "source": "wikipedia:en",
       "id": "Chuck (TV series)",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Chuck episodes",
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -6624,6 +6755,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -6631,7 +6765,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -6714,6 +6848,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -6790,6 +6927,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

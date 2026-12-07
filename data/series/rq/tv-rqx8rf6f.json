@@ -109,6 +109,7 @@
     "vi": "Skam (phát âm tiếng Na Uy: [skɑm]; tiếng Anh: Shame) là một bộ phim truyền hình thiếu niên Na Uy nói về cuộc sống hàng ngày của thanh thiếu niên tại trường Hartvig Nissen ở Oslo, Na Uy. Đây là trường trung học đầu tiên ở Na Uy tuyển sinh nữ sinh. Nó được sản xuất bởi đài truyền hình NRK P3, một phần của NRK do chính phủ Na Uy sở hữu.",
     "zh": "《羞恥》（原文名：Skam）是一部由挪威廣播公司旗下的NRK P3推出的青少年影集。該系列最初只有在NRK網站上播放，於2015年9月22日公布了第一個片段，並於同年9月25日正式推出該劇。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2015-09-25",
   "last_aired": "2017-06-24",
@@ -121,6 +122,7 @@
   "genres": [
     "drama"
   ],
+  "homepage": "http://skam.p3.no/",
   "external_ids": {
     "imdb": "tt5288312",
     "tmdb": "65320",
@@ -1188,7 +1190,7 @@
     {
       "source": "wikidata",
       "id": "Q23770993",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -1330,6 +1332,9 @@
       "source": "wikidata"
     },
     "genres": {
+      "source": "wikidata"
+    },
+    "homepage": {
       "source": "wikidata"
     },
     "last_aired": {
@@ -1483,6 +1488,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

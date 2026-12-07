@@ -73,6 +73,7 @@
     "vi": "Moon Knight (tạm dịch tiếng Việt: Hiệp sĩ ánh trăng) là là bộ phim truyền hình ngắn tập Mỹ do Jeremy Slater tạo ra cho dịch vụ phát trực tuyến Disney+, dựa trên nhân vật cùng tên của Marvel Comics. Đây là loạt phim truyền hình thứ sáu trong Vũ trụ Điện ảnh Marvel (MCU) do Marvel Studios sản xuất, chia sẻ tính liên tục với các phim của loạt phim này. Slater đảm nhận vai trò biên kịch chính cùng với Mohamed Diab dẫn đầu nhóm chỉ đạo.",
     "zh": "《月光騎士》（英語：Moon Knight）是一部美國劇情超級英雄類型的網路影集，改編自漫威漫畫的同名角色。影集是漫威影業開發製作的漫威電影宇宙的第6部電視劇作品，與漫威電影宇宙系列電影處於同一架空世界和共同世界，於線上串流媒體平台Disney+首播。影集由傑瑞米·史列特擔當首席編劇，穆罕默德·迪亞布、賈斯汀·班森和亞倫·穆赫德執導影集。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2022-03-30",
   "last_aired": "2022-05-04",
@@ -82,12 +83,17 @@
   "networks": [
     "Disney+"
   ],
+  "studios": [
+    "Marvel Studios",
+    "Disney Platform Distribution"
+  ],
   "genres": [
     "action",
     "adventure",
     "horror"
   ],
   "runtime_minutes": 45,
+  "homepage": "https://www.marvel.com/tv-shows/moon-knight/1",
   "external_ids": {
     "imdb": "tt10234724",
     "tmdb": "92749",
@@ -724,7 +730,7 @@
     {
       "source": "wikidata",
       "id": "Q84712802",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -883,6 +889,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -976,6 +985,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1049,6 +1061,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

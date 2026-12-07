@@ -11,6 +11,13 @@
     "ru": "Ноа Нельсон",
     "sv": "Noah Nelson"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Noah Robert Nelson"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1975-10-11",
   "birth_place": "Santa Clara",
   "external_ids": {
@@ -22,7 +29,7 @@
     {
       "source": "wikidata",
       "id": "Q28032571",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -39,6 +46,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -66,6 +76,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

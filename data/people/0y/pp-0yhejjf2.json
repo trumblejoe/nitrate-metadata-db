@@ -11,6 +11,7 @@
     "ru": "Мишель Бил",
     "sv": "Michel Biel"
   },
+  "gender": "male",
   "birth_date": "1993-01-27",
   "external_ids": {
     "imdb": "nm7754761",
@@ -21,7 +22,7 @@
     {
       "source": "wikidata",
       "id": "Q99460828",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -35,6 +36,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {

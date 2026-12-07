@@ -9,6 +9,7 @@
     "it": "Joe Halpin",
     "ru": "Джо Хэлпин"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm1546172",
     "tmdb": "60400",
@@ -18,7 +19,7 @@
     {
       "source": "wikidata",
       "id": "Q11866504",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -29,6 +30,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

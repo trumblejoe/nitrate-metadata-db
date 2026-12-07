@@ -25,6 +25,13 @@
     "tr": "Sheila Allen",
     "vi": "Sheila Allen"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Аллен, Шейла"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1932-10-22",
   "death_date": "2011-10-13",
   "birth_place": "Chard",
@@ -40,7 +47,7 @@
     {
       "source": "wikidata",
       "id": "Q512005",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -68,6 +75,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -137,6 +147,9 @@
       "source": "wikidata"
     },
     "name.vi": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

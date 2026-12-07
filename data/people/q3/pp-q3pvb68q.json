@@ -17,6 +17,7 @@
     "ru": "Джон Фиоре",
     "sv": "John Fiore"
   },
+  "gender": "male",
   "birth_date": "1961-05-23",
   "birth_place": "Somerville",
   "external_ids": {
@@ -28,7 +29,7 @@
     {
       "source": "wikidata",
       "id": "Q2443357",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -45,6 +46,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

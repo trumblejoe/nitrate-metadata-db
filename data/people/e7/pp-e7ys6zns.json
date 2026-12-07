@@ -18,6 +18,13 @@
     "ru": "Патрик Джордан",
     "sv": "Patrick Jordan"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Albert Patrick Jordan"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1923-10-20",
   "death_date": "2020-01-10",
   "birth_place": "Harrow",
@@ -33,7 +40,7 @@
     {
       "source": "wikidata",
       "id": "Q7146860",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +68,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -109,6 +119,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

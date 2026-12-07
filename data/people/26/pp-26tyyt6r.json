@@ -19,6 +19,13 @@
     "sv": "Emma Amos",
     "uk": "Емма Амос"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "Amos"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1964-08-18",
   "birth_place": "Newcastle-under-Lyme",
   "biography": {
@@ -33,7 +40,7 @@
     {
       "source": "wikidata",
       "id": "Q530486",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -58,6 +65,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -109,6 +119,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

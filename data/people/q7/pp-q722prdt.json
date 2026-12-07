@@ -5,6 +5,7 @@
     "de": "Katie Vernon",
     "en": "Katie Vernon"
   },
+  "gender": "female",
   "external_ids": {
     "wikidata": "Q124645032"
   },
@@ -12,11 +13,14 @@
     {
       "source": "wikidata",
       "id": "Q124645032",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
