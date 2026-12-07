@@ -15,6 +15,13 @@
     "ru": "Джон Дрисколл",
     "sv": "John Driscoll"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John Edmund Driscoll"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1981-06-27",
   "birth_place": "Fort Belvoir",
   "biography": {
@@ -56,6 +63,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -93,6 +103,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

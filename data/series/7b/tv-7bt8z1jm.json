@@ -121,6 +121,7 @@
     "sv": "Cuidado con el ángel (svenska: Var försiktig med ängeln) är en mexikansk telenovela från 2008, med Maite Perroni och William Levy i huvudrollerna.",
     "uk": "«Обережно з ангелом» (ісп. Cuidado con el ángel) — мексиканський телесеріал 2008 року виробництва телекомпанії Televisa‎. У головних ролях Майте Пероні та Вільям Леві. Прем'єра відбулася 9 червня 2008 — 6 березня 2009 року на телеканалі Las Estrellas."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2008-06-09",
   "last_aired": "2009-03-06",
@@ -130,6 +131,10 @@
   "networks": [
     "Las Estrellas"
   ],
+  "studios": [
+    "Grupo Televisa"
+  ],
+  "homepage": "http://www2.esmas.com/cuidado-con-el-angel/",
   "external_ids": {
     "imdb": "tt1245565",
     "tmdb": "5459",
@@ -314,6 +319,9 @@
     "first_aired": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -372,6 +380,9 @@
       "source": "wikipedia:uk"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -438,6 +449,9 @@
       "source": "wikidata"
     },
     "title.uk": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

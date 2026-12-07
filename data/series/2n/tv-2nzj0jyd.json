@@ -66,6 +66,7 @@
     "sv": "Här är ditt liv, Riley (originaltitel: Girl Meets World) är en amerikansk TV-serie från 2014 och en uppföljare av Här är ditt liv, Cory (Boy Meets World). Serien kretsar runt Topanga (Danielle Fishel) och Cory Matthews (Ben Savage) tolvåriga dotter Riley Matthews och hennes vänner Maya Hart, Lucas Friar och Farkle Minkus som kämpar för att ta sig igenom högstadiet tillsammans.",
     "zh": "《蕾蕾看世界》（英語：Girl Meets World）是一部於2014年6月27日在迪士尼頻道首播的情境喜劇。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2014-06-27",
   "last_aired": "2017-01-20",
@@ -75,10 +76,15 @@
   "networks": [
     "Disney Channel"
   ],
+  "studios": [
+    "Michael Jacobs Productions",
+    "It's a Laugh Productions"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://disneychannel.disney.com/girl-meets-world",
   "external_ids": {
     "imdb": "tt2543796",
     "tmdb": "46028",
@@ -3255,12 +3261,70 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-r38a03nd",
+      "title": {
+        "en": "Girl Meets Demolition"
+      },
+      "overview": {
+        "en": "Riley and Maya want money to buy clothes, so they go to Demolition, an accessory store, to buy new outfits. The cashier, Aubrey, manipulates the two girls into giving away all their clothes. Riley sees a pretty dress and becomes obsessed over it, so she decides to use a $500 emergency credit card Topanga gave her to buy it, despite Maya's urging not to. The girls tell Cory what happened and demands to speak to Aubrey, but when he does, she brainwashes him into thinking he looks like Justin Timberlake and he ends up being scammed into buying an expensive outfit. Topanga gets irritated from the circumstance; Cory then tells Topanga they all spent $1,200 worth of clothes. Enraged, Topanga goes down to Demolition to tell the owners that Aubrey scammed her daughter and husband into buying extravagant items. The owners turn out to be Aubrey's parents, who are delighted that she scammed someone into giving her money. Later, Aubrey gets a phone call from Evelyn Rand saying she wants the dress Aubrey sold to Riley back for $2,500, but Aubrey insists on $4,000. Evelyn arrives and teaches Aubrey a valuable life lesson, causing Aubrey to turn over a new leaf. At the end of the episode, Aubrey goes up to the Matthews apartment, asking Riley and Maya to teach her how to be a better person. Special guest star: Debby Ryan as Aubrey Guest stars: Jackée as Evelyn Rand, Stephanie Erb as Hillary, David Starzyk as Ron Absent: Peyton Meyer as Lucas Friar, Corey Fogelmanis as Farkle Minkus Note: This episode is not considered a part of the first or second season, but instead a special episode that was a part of Disney Channel's \"What the What Weekend\". Additionally, Disney Channel calls the episode \"Girl Meets What the What\" to tie into the programming event, but the series' writers and other sources refer to it as \"Girl Meets Demolition\"."
+      },
+      "aired": "2015-04-17",
+      "kind": "special",
+      "external_ids": {
+        "wikidata": "Q25405111"
+      },
+      "credits": [
+        {
+          "person": "pp-grkmy944",
+          "role": "director"
+        }
+      ],
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q25405111",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of Girl Meets World episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikidata"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-r38a03nd"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -3347,7 +3411,12 @@
             "ep-s1gfm669"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-r38a03nd": {
+          "airs_after_season": 1
+        }
+      }
     }
   },
   "sources": [
@@ -3369,6 +3438,11 @@
     {
       "source": "wikipedia:en",
       "id": "Girl Meets World",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Girl Meets World episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -3483,6 +3557,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -3490,7 +3567,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -3558,6 +3635,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -3616,6 +3696,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
