@@ -14,6 +14,7 @@
     "pt-BR": "Fred Henderson",
     "ru": "Фред Хендерсон"
   },
+  "gender": "male",
   "birth_place": "Canada",
   "external_ids": {
     "imdb": "nm0376436",
@@ -24,7 +25,7 @@
     {
       "source": "wikidata",
       "id": "Q5495429",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -38,6 +39,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

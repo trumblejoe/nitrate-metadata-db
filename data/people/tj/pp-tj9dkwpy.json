@@ -28,6 +28,25 @@
     "zh-Hans": "爱麗絲·古斯利",
     "zh-Hant": "愛麗絲·古斯利"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Alice Margaret Ghostley"
+    },
+    {
+      "lang": "de",
+      "name": "Ghostley"
+    },
+    {
+      "lang": "ru",
+      "name": "Гостли, Элис"
+    },
+    {
+      "lang": "ko",
+      "name": "앨리스 마거릿 고스틀리"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1923-08-14",
   "death_date": "2007-09-21",
   "birth_place": "Eve",
@@ -43,7 +62,7 @@
     {
       "source": "wikidata",
       "id": "Q272719",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -71,6 +90,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -149,6 +171,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

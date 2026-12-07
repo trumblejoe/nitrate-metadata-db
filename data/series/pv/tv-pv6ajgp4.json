@@ -58,6 +58,7 @@
     "tr": "Avenida Brasil, 2012 yılında Rede Globo tarafından yayınlanan Brezilya pembe dizisi.",
     "uk": "«Проспект Бразилія» (порт. Avenida Brasil) — бразилійська багатосерійна стрічка, що отримала назву найдовшої автомагістралі міста Ріо де Жанейру. Під гаслом \"На що ви здатні заради справедливості?\" відбулася рекламна кампанія перед прем'єрним показом телесеріалу."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2012-03-26",
   "last_aired": "2012-10-19",
@@ -67,11 +68,15 @@
   "networks": [
     "TV Globo"
   ],
+  "studios": [
+    "Estúdios Globo"
+  ],
   "genres": [
     "drama",
     "thriller",
     "crime"
   ],
+  "homepage": "http://gshow.globo.com/novelas/avenida-brasil/index.html",
   "external_ids": {
     "imdb": "tt2303077",
     "tmdb": "45815",
@@ -153,7 +158,7 @@
     {
       "source": "wikidata",
       "id": "Q790457",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -272,6 +277,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -333,6 +341,9 @@
       "source": "wikipedia:uk"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -399,6 +410,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

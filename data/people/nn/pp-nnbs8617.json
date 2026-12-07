@@ -13,6 +13,29 @@
     "zh-Hans": "艾达·卢皮诺",
     "zh-Hant": "艾達·盧皮諾"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Lupino"
+    },
+    {
+      "lang": "cs",
+      "name": "Little Scout"
+    },
+    {
+      "lang": "ru",
+      "name": "Лупино, Айда"
+    },
+    {
+      "lang": "ru",
+      "name": "Лупино, Ида"
+    },
+    {
+      "lang": "ru",
+      "name": "Ида Лупино"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1918-02-04",
   "death_date": "1995-08-03",
   "birth_place": "London",
@@ -28,7 +51,7 @@
     {
       "source": "wikidata",
       "id": "Q148669",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -56,6 +79,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -89,6 +115,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

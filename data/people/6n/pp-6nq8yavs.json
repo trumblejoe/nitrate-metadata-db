@@ -8,6 +8,7 @@
     "ru": "Дэвид ДеСантос",
     "sv": "David DeSantos"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0996735",
     "tmdb": "1411632",
@@ -17,7 +18,7 @@
     {
       "source": "wikidata",
       "id": "Q106466212",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -28,6 +29,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

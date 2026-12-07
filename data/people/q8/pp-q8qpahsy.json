@@ -24,6 +24,13 @@
     "zh-Hans": "大卫·怀特",
     "zh-Hant": "大衛·懷特"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Уайт, Дэвид"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1916-04-04",
   "death_date": "1990-11-27",
   "birth_place": "Denver",
@@ -39,7 +46,7 @@
     {
       "source": "wikidata",
       "id": "Q535967",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -67,6 +74,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -133,6 +143,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -7,6 +7,13 @@
     "tr": "Rıdvan Aybars Düzey",
     "uk": "Ридван Айбарс Дюзей"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Ridvan Aybars Duzey"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1986-11-19",
   "birth_place": "İzmir",
   "external_ids": {
@@ -17,7 +24,7 @@
     {
       "source": "wikidata",
       "id": "Q65212930",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -33,6 +40,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -46,6 +56,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -21,6 +21,17 @@
     "zh-Hans": "纳撒尼尔·阿坎德",
     "zh-Hant": "納撒尼爾·阿坎德"
   },
+  "other_names": [
+    {
+      "lang": "ja",
+      "name": "ナサニエル・アルカン"
+    },
+    {
+      "lang": "zh",
+      "name": "纳森尼尔·阿坎德"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1971-11-13",
   "birth_place": "Edmonton",
   "biography": {
@@ -35,7 +46,7 @@
     {
       "source": "wikidata",
       "id": "Q269212",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -60,6 +71,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -117,6 +131,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

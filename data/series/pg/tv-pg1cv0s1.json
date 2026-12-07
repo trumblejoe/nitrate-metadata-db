@@ -93,6 +93,7 @@
     "tr": "The Borgias, İrlanda-Kanada ortak yapımı olan 2011-2013 yılları arasında yayınlanan tarihi-drama televizyon dizisidir.",
     "uk": "Борджіа (англ. The Borgias) — канадсько-угорсько-ірландський історичний телесеріал, що оповідає про знамениту італійську родину Борджіа. Дата прем'єри в США — 17 квітня 2011 року. Прем'єра другого сезону 8 квітня 2012 року. Третій сезон, що почався 14 квітня і закінчився 16 червня 2013 року, був останнім."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2011-04-03",
   "last_aired": "2013-06-16",
@@ -102,11 +103,17 @@
   "networks": [
     "Showtime"
   ],
+  "studios": [
+    "Amblin Entertainment",
+    "ImageMovers",
+    "Bell Media"
+  ],
   "genres": [
     "history",
     "thriller"
   ],
   "runtime_minutes": 50,
+  "homepage": "https://www.sho.com/the-borgias",
   "external_ids": {
     "imdb": "tt1582457",
     "tmdb": "33025",
@@ -236,7 +243,7 @@
         "en": "The Poisoned Chalice"
       },
       "overview": {
-        "en": "\"The Poisoned Chalice\" is the pilot episode of the Showtime-Bravo! series The Borgias. It was written and directed by series creator Neil Jordan and originally aired on April 3, 2011, as the first half of a 2 hour premiere."
+        "en": "After the death of Pope Innocent VIII, Cardinal Rodrigo Borgia, with the help of his sons, bribes and cajoles other cardinals to vote for him in the conclave to elect the new pontiff. He succeeds, and assumes the papal throne as Alexander VI. Two other ambitious cardinals, Orsini and Della Rovere, immediately begin plotting against him. When Orsini hosts a dinner for the pope and the cardinals, Rodrigo's son Cesare catches a servant, Micheletto, in the kitchen preparing to poison the Borgias' wine. Offering the assassin better pay if he works for his family, Cesare has Orsini poisoned instead."
       },
       "aired": "2011-04-03",
       "external_ids": {
@@ -257,8 +264,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "The Poisoned Chalice",
-          "retrieved": "2026-12-06"
+          "id": "List of The Borgias episodes",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -292,7 +299,7 @@
         "en": "The Assassin"
       },
       "overview": {
-        "en": "\"The Assassin\" is the second episode of the Showtime-Bravo! series The Borgias. It was written and directed by series creator Neil Jordan and originally aired on April 3, 2011, as the second half of a 2-hour premiere."
+        "en": "Cesare enlists Micheletto to spy on Cardinal della Rovere, who seeks to find a legal way to depose Rodrigo as pope. He is advised by scholar Johannes Burchard that a pope who engages in \"public and notorious lechery\" could be deposed. Rodrigo begins an affair with Giulia Farnese, provoking the outrage of his former mistress, Vannozza dei Cattanei, and threatening to provide della Rovere with just the evidence he needs. On Micheletto's information, the pope corners Burchard and demands his support in expanding the College of Cardinals to shore up his position. Cesare sets Micheletto to work preventing della Rovere and a witness from presenting evidence against the pope."
       },
       "aired": "2011-04-03",
       "external_ids": {
@@ -313,8 +320,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "The Assassin (The Borgias)",
-          "retrieved": "2026-12-06"
+          "id": "List of The Borgias episodes",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -348,7 +355,7 @@
         "en": "The Moor"
       },
       "overview": {
-        "en": "\"The Moor\" is the third episode of the Showtime-Bravo! series The Borgias. It was written by series creator Neil Jordan and directed by Simon Cellan Jones. It originally aired on April 10, 2011."
+        "en": "Djem, brother and potential threat to the new Sultan Bayezid II of the Ottoman Empire, arrives in Rome. The Sultan is paying the Holy See handsomely to keep Djem there as a \"guest\", but he will pay a lot more if Djem somehow dies. Cesare declines his brothers' request of using Micheletto. The pope tries to decide who is to marry his daughter. Djem is murdered, and the grateful Sultan's gold is used as Lucrezia Borgia's dowry."
       },
       "aired": "2011-04-10",
       "external_ids": {
@@ -373,8 +380,8 @@
         },
         {
           "source": "wikipedia:en",
-          "id": "The Moor (The Borgias)",
-          "retrieved": "2026-12-06"
+          "id": "List of The Borgias episodes",
+          "retrieved": "2026-12-07"
         }
       ],
       "provenance": {
@@ -1047,7 +1054,7 @@
     {
       "source": "wikidata",
       "id": "Q834868",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -1186,6 +1193,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1264,6 +1274,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1328,6 +1341,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

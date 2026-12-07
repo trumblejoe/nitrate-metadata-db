@@ -6,6 +6,7 @@
     "nl": "Natalie Callaghan",
     "ru": "Натали Кэллэгэн"
   },
+  "gender": "female",
   "external_ids": {
     "imdb": "nm8005470",
     "tmdb": "2273305",
@@ -15,7 +16,7 @@
     {
       "source": "wikidata",
       "id": "Q106465430",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -26,6 +27,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

@@ -18,6 +18,13 @@
     "ru": "Сандра Гулд",
     "sv": "Sandra Gould"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Гулд, Сандра"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1916-07-23",
   "death_date": "1999-07-20",
   "birth_place": "Brooklyn",
@@ -33,7 +40,7 @@
     {
       "source": "wikidata",
       "id": "Q2668776",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +68,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -109,6 +119,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

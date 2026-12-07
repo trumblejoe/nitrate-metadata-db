@@ -14,6 +14,7 @@
     "sv": "Paul Jarrett",
     "uk": "Пол Джаретт"
   },
+  "gender": "male",
   "birth_date": "1979-01-05",
   "birth_place": "Halifax",
   "external_ids": {
@@ -25,7 +26,7 @@
     {
       "source": "wikidata",
       "id": "Q15699458",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -42,6 +43,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

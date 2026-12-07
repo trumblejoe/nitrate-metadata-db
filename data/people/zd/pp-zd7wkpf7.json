@@ -15,6 +15,13 @@
     "ru": "Уоррен Баркер",
     "sv": "Warren Barker"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Warren Elbert Barker"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1923-04-16",
   "death_date": "2006-08-03",
   "birth_place": "Oakland",
@@ -29,7 +36,7 @@
     {
       "source": "wikidata",
       "id": "Q322482",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -54,6 +61,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -93,6 +103,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

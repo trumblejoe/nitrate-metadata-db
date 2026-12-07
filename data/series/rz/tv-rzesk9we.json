@@ -85,6 +85,7 @@
     "uk": "«Новобранець» (англ. The Rookie) — американський детективний телесеріал, створений Алексі Хоулі для телеканалу «ABC». Заявлено, що серіал заснований на реальних подіях. Деякі сцени зняті у псевдодокументальному стилі мок'юментарі начебто за допомогою нагрудних камер патрульних поліції.",
     "zh": "《菜鳥警察大叔》（The Rookie）是由艾利克斯·霍利（Alexi Hawley）為美國廣播公司（ABC）創作的美國警匪劇。本劇由奈森·菲利安（Nathan Fillion）、艾麗莎·迪亞茲（Alyssa Diaz）、理查德·T·瓊斯（Richard T. Jones）、小泰特斯·馬金（Titus Makin Jr.）、梅賽德斯·梅森（Mercedes Mason）、梅麗莎·奧尼爾（Melissa O'Neil）、埃里克·溫弗頓（Eric Winter）、愛芙特·威廉姆森 (Afton Williamson） 麥姬雅·考克斯 (Mekia Cox）、尚恩·艾希摩（Shawn Ashmore）、珍娜·戴溫（Jenna Dewan）、特魯·瓦倫蒂諾（Tru Valentino）和莉塞斯·查韋斯（Lisseth Chavez）主演。故事講述了40多歲的約翰諾蘭（John Nolan）成為洛杉磯警察局（LAPD）年齡最大的新警員。該劇改編自洛杉磯警察局警官威廉·諾克羅斯（William Norcross）的真實經歷，他於2015年搬到洛杉磯，並在40多歲時加入警局。"
   },
+  "type": "scripted",
   "first_aired": "2018-10-16",
   "countries": [
     "US"
@@ -92,12 +93,17 @@
   "networks": [
     "American Broadcasting Company"
   ],
+  "studios": [
+    "Lionsgate Canada",
+    "ABC Signature"
+  ],
   "genres": [
     "drama",
     "crime",
     "action"
   ],
   "runtime_minutes": 43,
+  "homepage": "https://abc.com/shows/the-rookie/",
   "external_ids": {
     "imdb": "tt7587890",
     "tmdb": "79744",
@@ -9328,7 +9334,7 @@
     {
       "source": "wikidata",
       "id": "Q48744320",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -9472,6 +9478,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -9550,6 +9559,9 @@
     "runtime_minutes": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -9620,6 +9632,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

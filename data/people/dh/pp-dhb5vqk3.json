@@ -30,6 +30,17 @@
     "zh-Hans": "尼尔·乔丹",
     "zh-Hant": "尼爾·喬丹"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Neil Patrick Jordan"
+    },
+    {
+      "lang": "ru",
+      "name": "Джордан, Нил"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1950-02-25",
   "birth_place": "Sligo",
   "biography": {
@@ -44,7 +55,7 @@
     {
       "source": "wikidata",
       "id": "Q55428",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -69,6 +80,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -153,6 +167,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

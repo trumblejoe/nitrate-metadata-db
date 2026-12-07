@@ -25,6 +25,25 @@
     "zh-Hans": "马里恩·洛恩",
     "zh-Hant": "馬里恩·洛恩"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Marion Lorne MacDougall"
+    },
+    {
+      "lang": "en",
+      "name": "Marion Lorne MacDougal"
+    },
+    {
+      "lang": "es",
+      "name": "Marion Lorne McDougall"
+    },
+    {
+      "lang": "ru",
+      "name": "Лорн, Мэрион"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1883-08-12",
   "death_date": "1968-05-09",
   "birth_place": "West Pittston",
@@ -40,7 +59,7 @@
     {
       "source": "wikidata",
       "id": "Q271879",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -68,6 +87,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -137,6 +159,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

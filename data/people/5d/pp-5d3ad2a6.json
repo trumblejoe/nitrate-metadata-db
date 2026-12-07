@@ -13,6 +13,13 @@
     "zh": "约瑟琳·皮卡德",
     "zh-Hant": "約瑟琳·皮卡德"
   },
+  "other_names": [
+    {
+      "lang": "zh-Hant",
+      "name": "喬瑟琳·畢凱"
+    }
+  ],
+  "gender": "female",
   "birth_place": "Barcelona",
   "external_ids": {
     "imdb": "nm11272802",
@@ -23,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q106572083",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -37,6 +44,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -70,6 +80,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
