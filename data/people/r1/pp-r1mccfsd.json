@@ -8,6 +8,7 @@
     "ru": "Алекс Ковач",
     "uk": "Алекс Ковач"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm2075042",
     "tmdb": "1557045",
@@ -17,7 +18,7 @@
     {
       "source": "wikidata",
       "id": "Q21281973",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -28,6 +29,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

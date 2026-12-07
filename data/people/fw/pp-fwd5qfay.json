@@ -12,6 +12,13 @@
     "pt-BR": "Elizabeth Craft",
     "ru": "Elizabeth Craft"
   },
+  "other_names": [
+    {
+      "lang": "cs",
+      "name": "Liz Craft"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm1175237",
     "tmdb": "1246853",
@@ -21,7 +28,7 @@
     {
       "source": "wikidata",
       "id": "Q18536325",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -32,6 +39,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -62,6 +72,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

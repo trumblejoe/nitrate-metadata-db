@@ -18,6 +18,13 @@
     "zh-Hans": "吉尔·提德",
     "zh-Hant": "吉爾·提德"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "吉爾·泰德"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1964-04-09",
   "birth_place": "Canada",
   "biography": {
@@ -32,7 +39,7 @@
     {
       "source": "wikidata",
       "id": "Q6193077",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -57,6 +64,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -105,6 +115,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

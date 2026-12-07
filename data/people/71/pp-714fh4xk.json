@@ -6,6 +6,13 @@
     "es": "Cameron Squires",
     "nl": "Cameron Squires"
   },
+  "other_names": [
+    {
+      "lang": "es",
+      "name": "Cam Squires"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm9676919",
     "tmdb": "2983557",
@@ -15,7 +22,7 @@
     {
       "source": "wikidata",
       "id": "Q106486256",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -28,6 +35,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -38,6 +48,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -4,6 +4,7 @@
     "en": "Diana Valentine",
     "es": "Diana Valentine"
   },
+  "gender": "female",
   "external_ids": {
     "imdb": "nm0884218",
     "tmdb": "1371115",
@@ -13,7 +14,7 @@
     {
       "source": "wikidata",
       "id": "Q117860358",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -24,6 +25,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

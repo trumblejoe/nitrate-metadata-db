@@ -15,6 +15,17 @@
     "pt-BR": "Patrick Currie",
     "sv": "Patrick Currie"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "G. Patrick Currie"
+    },
+    {
+      "lang": "hu",
+      "name": "Gerry Currie"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0192959",
     "tmdb": "1678985",
@@ -24,7 +35,7 @@
     {
       "source": "wikidata",
       "id": "Q369545",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -35,6 +46,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -74,6 +88,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

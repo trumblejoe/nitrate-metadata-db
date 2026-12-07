@@ -22,6 +22,29 @@
     "ru": "Престон Смит",
     "sv": "Preston Smith"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Preston Earnest Smith"
+    },
+    {
+      "lang": "sv",
+      "name": "Smith"
+    },
+    {
+      "lang": "ru",
+      "name": "Смит, Престон"
+    },
+    {
+      "lang": "ru",
+      "name": "Престон Эрнест Смит"
+    },
+    {
+      "lang": "ko",
+      "name": "프레스턴 어니스트 스미스"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1912-03-08",
   "death_date": "2003-10-18",
   "birth_place": "Williamson County",
@@ -35,7 +58,7 @@
     {
       "source": "wikidata",
       "id": "Q880822",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -57,6 +80,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -117,6 +143,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

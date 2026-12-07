@@ -9,6 +9,7 @@
     "it": "Sarah Fain",
     "ru": "Sarah Fain"
   },
+  "gender": "female",
   "external_ids": {
     "imdb": "nm1175413",
     "tmdb": "1224044",
@@ -18,7 +19,7 @@
     {
       "source": "wikidata",
       "id": "Q18536326",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -29,6 +30,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

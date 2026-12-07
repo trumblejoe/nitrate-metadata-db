@@ -17,6 +17,17 @@
     "sv": "Alan McCullough",
     "tr": "Alan McCullough"
   },
+  "other_names": [
+    {
+      "lang": "tr",
+      "name": "Alan mccullough"
+    },
+    {
+      "lang": "tr",
+      "name": "Alan Mccullough"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1972-11-29",
   "birth_place": "Red Deer",
   "external_ids": {
@@ -28,7 +39,7 @@
     {
       "source": "wikidata",
       "id": "Q575387",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -45,6 +56,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -90,6 +104,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

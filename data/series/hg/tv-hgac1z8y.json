@@ -73,6 +73,7 @@
     "vi": "WandaVision là một bộ phim truyền hình ngắn tập Mỹ do Jac Schaeffer sáng lập và được phát sóng trên nền tảng phát trực tuyến Disney+. Bộ phim dựa vào các nhân vật đến từ truyện tranh Marvel Comics gồm Wanda Maximoff / Phù thủy đỏ và Vision. WandaVision là bộ phim truyền hình đầu tiên của loạt Vũ trụ Điện ảnh Marvel (MCU) do Marvel Studios phụ trách sản xuất. Phim tiếp nối phần diễn biến sau những loạt phim cùng thương hiệu và lấy bối cảnh sau sự kiện Avengers: Hồi kết (2019). Đây còn là bộ phim đầu tiên thuộc Giai đoạn Bốn của MCU. Nội dung chính của WandaVision kể về một đôi vợ chồng mới cưới là Wanda Maximoff và Vision chuyển đến vùng ngoại ô Westview, New Jersey và sinh sống một cuộc đời bình dị ở nơi đó. Các tập phim đều lồng ghép những tình huống hài kịch và hàm ý và sau mỗi tập phim, bối cảnh thực tại thay đổi theo từng thập niên và những sự việc kỳ lạ diễn ra xung quanh cặp vợ chồng Wanda và Vision dần dần được giải thích. Schaeffer là nhà biên kịch chính cho WandaVision, còn Matt Shakman thì phụ trách đạo diễn bộ phim.",
     "zh": "《旺达幻视》（英語：WandaVision，香港译《温黛与幻视》，台湾译《汪达幻视》）是一部美國超級英雄類型的網路劇集，改編自漫威漫畫的角色「緋紅女巫」汪達·麥西莫夫和幻視，由潔克·薛佛主創並擔當首席編劇，麥特·夏克曼執導影集。該電視劇是漫威影業開發製作的漫威電影宇宙的首部電視劇作品，與漫威電影宇宙系列電影處於同一架空世界和共同世界，於線上串流媒體平台Disney+首播。"
   },
+  "type": "miniseries",
   "status": "ended",
   "first_aired": "2021-01-15",
   "last_aired": "2021-03-05",
@@ -82,6 +83,10 @@
   "networks": [
     "Disney+"
   ],
+  "studios": [
+    "Marvel Studios",
+    "Disney Platform Distribution"
+  ],
   "genres": [
     "fantasy",
     "adventure",
@@ -90,6 +95,7 @@
     "romance"
   ],
   "runtime_minutes": 40,
+  "homepage": "https://www.marvel.com/tv-shows/wandavision/1",
   "external_ids": {
     "imdb": "tt9140560",
     "tmdb": "85271",
@@ -1413,7 +1419,7 @@
     {
       "source": "wikidata",
       "id": "Q65980217",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -1582,6 +1588,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1678,6 +1687,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1760,6 +1772,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

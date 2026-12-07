@@ -30,6 +30,25 @@
     "zh-Hans": "兰道尔·朴",
     "zh-Hant": "藍道爾·朴"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Парк, Рэндалл"
+    },
+    {
+      "lang": "ru",
+      "name": "Парк Рэндалл"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "蘭道爾·朴"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "朴藍道"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1974-03-23",
   "birth_place": "Los Angeles",
   "biography": {
@@ -44,7 +63,7 @@
     {
       "source": "wikidata",
       "id": "Q7291588",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -69,6 +88,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -153,6 +175,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -21,6 +21,13 @@
     "zh-Hans": "布莱恩·约克",
     "zh-Hant": "布萊恩·約克"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Yorkey"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1970-10-23",
   "birth_place": "Omaha",
   "biography": {
@@ -35,7 +42,7 @@
     {
       "source": "wikidata",
       "id": "Q913276",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -60,6 +67,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -117,6 +127,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

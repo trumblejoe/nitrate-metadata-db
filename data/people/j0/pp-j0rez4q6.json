@@ -20,6 +20,17 @@
     "zh-Hans": "本杰明·艾尔斯",
     "zh-Hant": "本傑明·艾爾斯"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Ben Ayres"
+    },
+    {
+      "lang": "en",
+      "name": "Benjamin James Ayres"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1977-01-19",
   "birth_place": "Kamloops",
   "biography": {
@@ -34,7 +45,7 @@
     {
       "source": "wikidata",
       "id": "Q817386",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -59,6 +70,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -113,6 +127,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

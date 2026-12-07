@@ -85,6 +85,7 @@
     "vi": "The 100 (100 người sống sót) là bộ phim Mỹ lấy bối cành hậu tận thế, được phát sóng lần đầu trên kênh CW vào ngày 19/3/2014. Bộ phim được đạo diễn bởi Jason Rothenberg, dựa trên bộ truyện cùng tên của Kass Morgan.",
     "zh": "《地球百子》（英語：The 100）是一部哥倫比亞華納廣播公司於2014年開播的電視影集，由賈森·羅森堡（Jason Rothenberg）根據卡斯·摩根（Kass Morgan）原著的同名小說為藍本創作而成。此劇被評為《蒼蠅王》的未來版。整部電視劇前後共計100集。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2014-03-19",
   "last_aired": "2020-09-30",
@@ -94,10 +95,14 @@
   "networks": [
     "The CW"
   ],
+  "studios": [
+    "Warner Bros. Television Studios"
+  ],
   "genres": [
     "science_fiction"
   ],
   "runtime_minutes": 42,
+  "homepage": "https://www.cwtv.com/shows/the-100/",
   "external_ids": {
     "imdb": "tt2661044",
     "tmdb": "48866",
@@ -7301,7 +7306,7 @@
     {
       "source": "wikidata",
       "id": "Q13098946",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -7460,6 +7465,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -7550,6 +7558,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -7614,6 +7625,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
