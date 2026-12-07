@@ -18,6 +18,13 @@
     "sv": "Mette Heeno",
     "zh": "梅特·赫諾"
   },
+  "other_names": [
+    {
+      "lang": "da",
+      "name": "Mette Britt Heeno"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1976-06-29",
   "birth_place": "Ishøj",
   "external_ids": {
@@ -29,7 +36,7 @@
     {
       "source": "wikidata",
       "id": "Q175510",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -46,6 +53,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -94,6 +104,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

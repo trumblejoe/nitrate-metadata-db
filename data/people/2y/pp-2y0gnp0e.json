@@ -25,6 +25,17 @@
     "zh-Hans": "汤姆·丰塔纳",
     "zh-Hant": "湯姆・豐塔納"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Фонтана, Том"
+    },
+    {
+      "lang": "zh",
+      "name": "湯姆·豐塔納"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1951-09-12",
   "birth_place": "Buffalo",
   "biography": {
@@ -39,7 +50,7 @@
     {
       "source": "wikidata",
       "id": "Q2116124",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +75,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -133,6 +147,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -23,6 +23,13 @@
     "zh": "雅各布·奥古斯特·奥滕斯滕",
     "zh-Hant": "雅各布·奧古斯特·奧滕斯滕"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Якоб Август Оттенстен"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1998-08-12",
   "external_ids": {
     "imdb": "nm2032223",
@@ -33,7 +40,7 @@
     {
       "source": "wikidata",
       "id": "Q37491203",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -47,6 +54,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -110,6 +120,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

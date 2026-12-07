@@ -91,6 +91,7 @@
     "uk": "«Колесо часу» (англ. The Wheel of Time) — телесеріал за мотивами циклу «Колесо часу» Роберта Джордана. Прем'єра відбулася 19 листопада 2021 року на стрімінговій платформі Amazon Prime Video.",
     "zh": "《時光之輪》（英語：The Wheel of Time）是一部奇幻類型的美國網路影集，改編自羅伯特·喬丹創作的同名小說系列。羅莎蒙·派克領銜出演女主角沐瑞·達歐崔。影集由索尼影視電視和亞馬遜工作室聯合製作，拉夫·朱德金斯擔當節目統籌。第一季於2021年11月19日在亞馬遜影片首播，共8集，2021年12月24日完結。2021年5月，在影集首播之前，亞馬遜預訂第二季。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2021-11-19",
   "last_aired": "2025-04-17",
@@ -99,6 +100,11 @@
   ],
   "networks": [
     "Amazon Prime Video"
+  ],
+  "studios": [
+    "Sony Pictures Television",
+    "Amazon MGM Studios",
+    "Radar Pictures"
   ],
   "genres": [
     "fantasy"
@@ -951,7 +957,7 @@
     {
       "source": "wikidata",
       "id": "Q60746841",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -1168,6 +1174,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1235,6 +1244,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

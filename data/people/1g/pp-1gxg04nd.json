@@ -9,6 +9,13 @@
     "pt-BR": "Josefine Kirkeskov Nielsen",
     "ru": "Йозефина Киркесков"
   },
+  "other_names": [
+    {
+      "lang": "da",
+      "name": "Josefine Kirkeskov"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm7396298",
     "wikidata": "Q32932727"
@@ -17,7 +24,7 @@
     {
       "source": "wikidata",
       "id": "Q32932727",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -25,6 +32,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -46,6 +56,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

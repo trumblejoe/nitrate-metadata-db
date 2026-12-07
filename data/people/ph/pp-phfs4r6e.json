@@ -3,6 +3,7 @@
   "name": {
     "ru": "Андерс Хейнриксен"
   },
+  "gender": "male",
   "birth_date": "1980-02-17",
   "birth_place": "Nivå",
   "external_ids": {
@@ -14,7 +15,7 @@
     {
       "source": "wikidata",
       "id": "Q4753806",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -31,6 +32,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ru": {

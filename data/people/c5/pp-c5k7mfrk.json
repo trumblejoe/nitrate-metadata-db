@@ -5,6 +5,13 @@
     "nl": "Miloš Königsmark",
     "ru": "Милош Кёнигсмарк"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Кёнигсмарк, Милош"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1974-01-29",
   "birth_place": "Prague",
   "external_ids": {
@@ -14,7 +21,7 @@
     {
       "source": "wikidata",
       "id": "Q102903864",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -27,6 +34,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.cs": {
       "source": "wikidata"
     },
@@ -34,6 +44,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

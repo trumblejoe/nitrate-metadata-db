@@ -86,6 +86,7 @@
     "tr": "Gene Roddenberry'nin Andromeda eseri Kanada / Amerika ortak yapımı bir bilimkurgu televizyon dizisidir. Uzay Yolu dizisinde kullanılmayan malzemeler kullanılarak Robert Hewitt Wolfe tarafından geliştirilmiş ve yapımcılığını Roddenberry'nin dul eşi Majel Roddenberry üstlenmiştir.",
     "uk": "«Андромеда» (англ. Andromeda) — канадсько-американський науково-фантастичний телесеріал, заснований на невикористаному матеріалі для «Зоряного шляху» Джина Родденберрі. Створений Робертом Г'юіттом Вулфом і вдовою Родденберрі, Меджі Баррет Родденберрі. Прем'єра серіалу відбулася 2 жовтня 2000 року, тривав він до 13 травня 2005-го."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2000-10-02",
   "last_aired": "2005-05-13",
@@ -97,10 +98,15 @@
     "Global Television Network",
     "Syfy"
   ],
+  "studios": [
+    "Tribune Entertainment",
+    "Fireworks Entertainment"
+  ],
   "genres": [
     "science_fiction"
   ],
   "runtime_minutes": 40,
+  "homepage": "http://andromedatv.com/",
   "external_ids": {
     "imdb": "tt0213327",
     "tmdb": "2985",
@@ -5043,7 +5049,7 @@
     {
       "source": "wikidata",
       "id": "Q512977",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:cs",
@@ -5167,6 +5173,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -5239,6 +5248,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.cs": {
       "source": "wikidata"
     },
@@ -5300,6 +5312,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -14,6 +14,13 @@
     "ru": "Олаф Ходгард",
     "sv": "Olaf Højgaard"
   },
+  "other_names": [
+    {
+      "lang": "nl",
+      "name": "Olaf Hojgaard"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1972-01-25",
   "external_ids": {
     "imdb": "nm1687835",
@@ -24,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q12329978",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -38,6 +45,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -74,6 +84,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

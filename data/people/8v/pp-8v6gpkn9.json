@@ -8,6 +8,13 @@
     "zh": "安娜·比耶尔克鲁德",
     "zh-Hant": "安娜·比耶爾克魯德"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Anna Carina Lovisa Bjelkerud"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1959-07-18",
   "birth_place": "Malmö",
   "external_ids": {
@@ -19,7 +26,7 @@
     {
       "source": "wikidata",
       "id": "Q4939170",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -38,6 +45,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.el": {
       "source": "wikidata"
     },
@@ -54,6 +64,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

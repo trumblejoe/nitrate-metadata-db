@@ -19,6 +19,13 @@
     "ru": "Кит Хэмилтон Кобб",
     "sv": "Keith Hamilton Cobb"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "Cobb, Keith Hamilton"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1962-01-28",
   "birth_place": "Sleepy Hollow",
   "biography": {
@@ -33,7 +40,7 @@
     {
       "source": "wikidata",
       "id": "Q1384909",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -58,6 +65,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -109,6 +119,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

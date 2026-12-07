@@ -4,6 +4,13 @@
     "en": "Kasper Gaardsøe",
     "ru": "Каспер Горсё"
   },
+  "other_names": [
+    {
+      "lang": "da",
+      "name": "Kasper Gaardsøe Olesen"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1974-06-08",
   "external_ids": {
     "imdb": "nm0299910",
@@ -13,7 +20,7 @@
     {
       "source": "wikidata",
       "id": "Q35980101",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -26,10 +33,16 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
