@@ -18,6 +18,21 @@
     "ru": "Пит Карпентер",
     "sv": "Pete Carpenter"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Clarence E. Carpenter"
+    },
+    {
+      "lang": "cs",
+      "name": "Peter Clarence Carpenter"
+    },
+    {
+      "lang": "ko",
+      "name": "클래런스 E. 카펜터"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1914-04-01",
   "death_date": "1987-10-15",
   "birth_place": "Honolulu",
@@ -33,7 +48,7 @@
     {
       "source": "wikidata",
       "id": "Q788503",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +76,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -109,6 +127,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

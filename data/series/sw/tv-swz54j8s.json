@@ -68,6 +68,7 @@
     "tr": "11.22.63, Stephen King'in 22/11/63 kitabından esinlenmiş, sekiz bölümden oluşan Amerikalı bilimkurgu ve gerilim televizyon mini dizisidir. Dizi, J. J. Abrams, Bridget Carpenter ve Bryan Burk tarafından yönetici olarak üretilmiş ilk olarak 15 Şubat 2016'da Hulu üzerinden yayınlanmıştır.",
     "uk": "«22.11.63» — американський науково-фантастичний мінісеріал, створений за мотивами науково-фантастичного роману Стівена Кінга «11/22/63» (буквально \"22 листопада 1963 року\"). Прем'єра відбулася 15 лютого 2016 року. Виконавчими продюсерами виступили Джей Джей Абрамс, Стівен Кінг, Бриджет Карпентер, Браян Бьорк."
   },
+  "type": "miniseries",
   "status": "ended",
   "first_aired": "2016-02-15",
   "last_aired": "2016-04-04",
@@ -77,12 +78,17 @@
   "networks": [
     "Hulu"
   ],
+  "studios": [
+    "Bad Robot Productions",
+    "Warner Bros. Television Studios"
+  ],
   "genres": [
     "science_fiction",
     "thriller",
     "drama",
     "history"
   ],
+  "homepage": "http://www.hulu.com/112263",
   "external_ids": {
     "imdb": "tt2879552",
     "tmdb": "64464",
@@ -757,7 +763,7 @@
     {
       "source": "wikidata",
       "id": "Q21528692",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -891,6 +897,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -963,6 +972,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1027,6 +1039,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

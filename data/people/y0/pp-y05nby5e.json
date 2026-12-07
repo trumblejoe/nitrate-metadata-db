@@ -9,6 +9,7 @@
     "nl": "Claire Welland",
     "ru": "Клер Уэлланд"
   },
+  "gender": "female",
   "external_ids": {
     "wikidata": "Q20987519"
   },
@@ -16,11 +17,14 @@
     {
       "source": "wikidata",
       "id": "Q20987519",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

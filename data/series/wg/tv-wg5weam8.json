@@ -60,6 +60,7 @@
     "uk": "«Щит» (англ. The Shield) — американський кримінальний драматичний телесеріал з Майклом Чиклісом у головній ролі, прем'єра якого в США відбулася на FX 12 березня 2002 — 25 листопада 2008 року (сім сезонів). Створений Шоном Раяном і The Barn Productions для Fox Television Studios і Sony Pictures Television. Серіал, відомий своїм зображенням корумпованих поліціянтів, спочатку рекламувався як «Рампарт» у зв'язку з реальним корупційним скандалом у підрозділі поліції «Рампарт», на якому приблизно базувалося зображення «Ударної команди» в серіалі.",
     "zh": "《盾牌》（英語：The Shield）是一部美國犯罪電視劇，2002年3月12日在FX頻道播出，2008年11月25日完結，總共7季。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2002-03-12",
   "last_aired": "2008-11-25",
@@ -69,11 +70,15 @@
   "networks": [
     "FX"
   ],
+  "studios": [
+    "FX"
+  ],
   "genres": [
     "crime",
     "drama"
   ],
   "runtime_minutes": 42,
+  "homepage": "https://www.fxnetworks.com/shows/the-shield",
   "external_ids": {
     "imdb": "tt0286486",
     "tmdb": "1414",
@@ -5524,7 +5529,7 @@
     {
       "source": "wikidata",
       "id": "Q265152",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -5658,6 +5663,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -5736,6 +5744,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -5797,6 +5808,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

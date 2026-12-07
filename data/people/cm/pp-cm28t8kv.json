@@ -29,6 +29,13 @@
     "zh-Hans": "加里·福莱德",
     "zh-Hant": "加里·福萊德"
   },
+  "other_names": [
+    {
+      "lang": "fr",
+      "name": "Fleder, Gary"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1965-12-19",
   "birth_place": "Norfolk",
   "biography": {
@@ -43,7 +50,7 @@
     {
       "source": "wikidata",
       "id": "Q1494859",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -68,6 +75,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -149,6 +159,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

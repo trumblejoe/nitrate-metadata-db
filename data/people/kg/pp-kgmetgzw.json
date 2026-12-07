@@ -24,6 +24,13 @@
     "zh-Hans": "戴安妮·休斯顿",
     "zh-Hant": "戴安妮·休斯頓"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "黛安妮·休斯頓"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1954-07-22",
   "birth_place": "Washington, D.C.",
   "biography": {
@@ -38,7 +45,7 @@
     {
       "source": "wikidata",
       "id": "Q5271686",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +70,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +139,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

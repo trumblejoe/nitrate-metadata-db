@@ -9,6 +9,13 @@
     "ru": "Мюррей Миллер",
     "zh": "莫里·米勒"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Murray Selig Miller"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1976-12-02",
   "birth_place": "California",
   "biography": {
@@ -23,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q30002246",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -50,6 +57,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -69,6 +79,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

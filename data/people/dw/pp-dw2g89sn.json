@@ -26,6 +26,25 @@
     "zh-Hans": "喬戈瑞·霍比特",
     "zh-Hant": "喬戈瑞·霍比特"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Gregory King Hoblit"
+    },
+    {
+      "lang": "ru",
+      "name": "Хоблит, Грегори"
+    },
+    {
+      "lang": "zh",
+      "name": "格利高里·赫里特"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "格利高裏·赫裏特"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1944-11-27",
   "birth_place": "Abilene",
   "biography": {
@@ -40,7 +59,7 @@
     {
       "source": "wikidata",
       "id": "Q267524",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -65,6 +84,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -137,6 +159,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

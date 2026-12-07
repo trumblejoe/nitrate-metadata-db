@@ -25,6 +25,17 @@
     "sv": "John Hillerman",
     "tr": "John Hillerman"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "Hillerman"
+    },
+    {
+      "lang": "cs",
+      "name": "John Benedict Hillerman"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1932-12-20",
   "death_date": "2017-11-09",
   "birth_place": "Denison",
@@ -40,7 +51,7 @@
     {
       "source": "wikidata",
       "id": "Q726283",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -68,6 +79,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -137,6 +151,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
