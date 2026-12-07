@@ -6,6 +6,7 @@
     "nl": "Mario DiLeo",
     "ru": "Марио ДиЛео"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0226748",
     "tmdb": "1096354",
@@ -15,7 +16,7 @@
     {
       "source": "wikidata",
       "id": "Q113572939",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -26,6 +27,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

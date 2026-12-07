@@ -5,6 +5,13 @@
     "he": "אריקה ליפולדט",
     "it": "Erika Lippoldt"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Erika K. Lippoldt"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm7703735",
     "tmdb": "2159428",
@@ -14,7 +21,7 @@
     {
       "source": "wikidata",
       "id": "Q106948868",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -27,6 +34,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
@@ -34,6 +44,9 @@
       "source": "wikidata"
     },
     "name.it": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

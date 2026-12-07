@@ -25,10 +25,33 @@
     "uk": "Кен Дженкінс",
     "zh": "肯·詹金斯"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "Jenkins"
+    },
+    {
+      "lang": "ru",
+      "name": "Дженкинс, Кен"
+    },
+    {
+      "lang": "ko",
+      "name": "켄 젠킨스"
+    },
+    {
+      "lang": "zh",
+      "name": "根·詹金斯"
+    },
+    {
+      "lang": "zh",
+      "name": "肯·傑金斯"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1940-08-28",
   "birth_place": "Dayton",
   "biography": {
-    "en": "Ken Jenkins (born August 28, 1940) is an American actor, best known for his role as Dr. Bob Kelso, the chief of medicine on the American comedy series Scrubs (2001–2010). He has also had notable appearances in many popular TV shows."
+    "en": "Ken Jenkins (born August 28, 1940) is an American retired actor, best known for his role as Dr. Bob Kelso, the chief of medicine on the American comedy series Scrubs (2001–2010). He has also had notable appearances in many popular TV shows."
   },
   "external_ids": {
     "imdb": "nm0420898",
@@ -39,12 +62,12 @@
     {
       "source": "wikidata",
       "id": "Q471921",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
       "id": "Ken Jenkins",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -64,6 +87,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -133,6 +159,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

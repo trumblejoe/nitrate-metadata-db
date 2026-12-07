@@ -5,6 +5,7 @@
     "nl": "Jon Dudkowski",
     "ru": "Джон Дудковски"
   },
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0240094",
     "tmdb": "1520345",
@@ -14,7 +15,7 @@
     {
       "source": "wikidata",
       "id": "Q102429890",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -25,6 +26,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

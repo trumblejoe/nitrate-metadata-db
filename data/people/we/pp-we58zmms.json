@@ -9,6 +9,29 @@
     "ru": "Джон Флинн III",
     "tr": "III. John Flinn"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John C. Flinn III"
+    },
+    {
+      "lang": "en",
+      "name": "John Cunningham Flinn III"
+    },
+    {
+      "lang": "en",
+      "name": "John C. Flinn"
+    },
+    {
+      "lang": "en",
+      "name": "John Flinn"
+    },
+    {
+      "lang": "en",
+      "name": "John Cunningham Flinn"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1944-12-28",
   "birth_place": "Los Angeles",
   "external_ids": {
@@ -20,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q13107520",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -37,6 +60,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -58,6 +84,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

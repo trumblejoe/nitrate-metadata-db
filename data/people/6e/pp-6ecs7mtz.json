@@ -15,6 +15,13 @@
     "pt-BR": "John Copeland",
     "sv": "John Copeland"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "John H. Copeland"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1950-10-13",
   "birth_place": "San Diego",
   "external_ids": {
@@ -26,7 +33,7 @@
     {
       "source": "wikidata",
       "id": "Q1699661",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -43,6 +50,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -82,6 +92,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -20,6 +20,7 @@
     "sv": "Peter Hajek",
     "tr": "Peter Hajek"
   },
+  "gender": "male",
   "birth_date": "1941-07-19",
   "death_date": "2026-11-27",
   "birth_place": "Vienna",
@@ -32,7 +33,7 @@
     {
       "source": "wikidata",
       "id": "Q2075425",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -52,6 +53,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {

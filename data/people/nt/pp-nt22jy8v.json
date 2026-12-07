@@ -8,6 +8,21 @@
     "nl": "Kevin James Dobson",
     "ru": "Кевин Джеймс Добсон"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Kevin Dobson"
+    },
+    {
+      "lang": "en",
+      "name": "Kevin J Dobson"
+    },
+    {
+      "lang": "en",
+      "name": "Kevin J. Dobson"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1952",
   "death_date": "2026-02-21",
   "birth_place": "Manchester",
@@ -23,7 +38,7 @@
     {
       "source": "wikidata",
       "id": "Q13435404",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -53,6 +68,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -69,6 +87,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

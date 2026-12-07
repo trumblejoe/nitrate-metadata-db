@@ -25,6 +25,13 @@
     "zh": "朱莉安·格罗斯曼",
     "zh-Hant": "茱莉安妮·格羅斯曼"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Grossman, Julianne"
+    }
+  ],
+  "gender": "female",
   "birth_place": "Los Angeles",
   "external_ids": {
     "imdb": "nm0343672",
@@ -35,7 +42,7 @@
     {
       "source": "wikidata",
       "id": "Q57002079",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -49,6 +56,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -118,6 +128,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

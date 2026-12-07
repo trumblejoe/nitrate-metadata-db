@@ -5,6 +5,17 @@
     "en": "Kevin Cremin",
     "es": "Kevin Cremin"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Kevin G. Cremin"
+    },
+    {
+      "lang": "en",
+      "name": "Kevin Gerard Cremin"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1954-08-17",
   "birth_place": "Chatham",
   "external_ids": {
@@ -16,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q12232306",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -35,6 +46,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -42,6 +56,9 @@
       "source": "wikidata"
     },
     "name.es": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

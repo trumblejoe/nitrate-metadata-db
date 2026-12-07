@@ -9,6 +9,7 @@
     "it": "Mark Schneider",
     "ru": "Марк Шнайдер"
   },
+  "gender": "male",
   "birth_place": "Jersey City",
   "external_ids": {
     "imdb": "nm0773937",
@@ -19,7 +20,7 @@
     {
       "source": "wikidata",
       "id": "Q13550812",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -33,6 +34,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {

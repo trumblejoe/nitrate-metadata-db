@@ -7,6 +7,7 @@
     "nl": "Sean Cochran",
     "ru": "Шон Кокрэн"
   },
+  "gender": "male",
   "birth_date": "1986-08-02",
   "external_ids": {
     "imdb": "nm3278619",
@@ -16,7 +17,7 @@
     {
       "source": "wikidata",
       "id": "Q101570035",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -27,6 +28,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

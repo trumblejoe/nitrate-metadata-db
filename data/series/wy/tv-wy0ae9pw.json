@@ -77,6 +77,7 @@
     "uk": "«Елементарно» (англ. Elementary) — американський детективний телесеріал, заснований на пригодах персонажів книг сера Артура Конан Дойла про Шерлока Холмса, у якому дія відбувається в наші дні. Головні ролі Шерлока Холмса і доктора Джоан Ватсон виконують Джонні Лі Міллер і Люсі Лью. Прем'єра відбулася на телеканалі CBS 27 вересня 2012 року. На 2019 рік вийшов сьомий і останній сезон серіалу.",
     "zh": "《基本演绎法》（英語：Elementary，又译：美版现代福尔摩斯、美版福尔摩斯、福尔摩斯与华生），是一部美国电视剧，于2012年9月27日起在CBS周四晚10点播出，是亚瑟·柯南·道尔的夏洛克·福爾摩斯系列侦探小说的现代化改編。约翰·李·米勒饰演夏洛克·福爾摩斯、劉玉玲饰演琼安·华生。於5月29日台灣由公視頻道首播。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2012-09-27",
   "last_aired": "2019-08-15",
@@ -86,11 +87,15 @@
   "networks": [
     "CBS"
   ],
+  "studios": [
+    "CBS Studios"
+  ],
   "genres": [
     "crime",
     "drama"
   ],
   "runtime_minutes": 42,
+  "homepage": "http://www.cbs.com/shows/elementary",
   "external_ids": {
     "imdb": "tt2191671",
     "tmdb": "1415",
@@ -8615,7 +8620,7 @@
     {
       "source": "wikidata",
       "id": "Q247643",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -8764,6 +8769,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -8851,6 +8859,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -8930,6 +8941,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

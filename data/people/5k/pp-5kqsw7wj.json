@@ -11,6 +11,17 @@
     "zh-Hans": "杰夫·梅尔沃因",
     "zh-Hant": "傑夫·梅爾沃因"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "杰夫梅尔沃因"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "傑夫梅爾沃因"
+    }
+  ],
+  "gender": "male",
   "birth_place": "Boston",
   "biography": {
     "en": "Jeff Melvoin is an American television writer, producer, and educator. He has written dozens and produced hundreds of one-hour episodes on over a dozen television series."
@@ -24,7 +35,7 @@
     {
       "source": "wikidata",
       "id": "Q25712696",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -46,6 +57,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -73,6 +87,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

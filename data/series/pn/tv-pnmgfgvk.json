@@ -103,6 +103,7 @@
     "uk": "«Тюдори» (англ. The Tudors) — телесеріал про династію Тюдорів у період правління короля Англії Генріха VIII.",
     "zh": "《都鐸王朝》（英語：The Tudors）是一套在2007年首播的英國歷史電視劇，由米高·赫斯原創，在美國有線頻道Showtime播出，共四季。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2007-04-01",
   "last_aired": "2010-06-20",
@@ -112,6 +113,13 @@
     "GB"
   ],
   "networks": [
+    "Showtime"
+  ],
+  "studios": [
+    "Working Title Films",
+    "Endemol Shine North America",
+    "Canadian Broadcasting Corporation",
+    "Peace Arch Entertainment",
     "Showtime"
   ],
   "genres": [
@@ -2570,7 +2578,7 @@
     {
       "source": "wikidata",
       "id": "Q326731",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -2798,6 +2806,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -2874,6 +2885,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

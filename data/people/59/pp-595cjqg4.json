@@ -18,6 +18,17 @@
     "ru": "Уэйн Александер",
     "sv": "Wayne Alexander"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Александер Уэйн"
+    },
+    {
+      "lang": "ru",
+      "name": "Александер, Уэйн"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1943",
   "biography": {
     "en": "Wayne Alexander (born 1943) is an American actor who grew up in the San Joaquin Valley in California."
@@ -31,7 +42,7 @@
     {
       "source": "wikidata",
       "id": "Q4060847",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -53,6 +64,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -101,6 +115,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -24,6 +24,21 @@
     "zh": "萨拉·米蒂奇",
     "zh-Hant": "莎拉・米提奇"
   },
+  "other_names": [
+    {
+      "lang": "fr",
+      "name": "Mitich, Sara"
+    },
+    {
+      "lang": "cs",
+      "name": "Sara Mitichová"
+    },
+    {
+      "lang": "he",
+      "name": "שרה מיטיש"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1990-11-26",
   "birth_place": "Hamilton",
   "external_ids": {
@@ -35,7 +50,7 @@
     {
       "source": "wikidata",
       "id": "Q62077689",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -52,6 +67,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -118,6 +136,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

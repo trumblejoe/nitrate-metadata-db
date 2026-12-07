@@ -21,6 +21,13 @@
     "zh": "妮可·迪金森",
     "zh-Hant": "妮可·狄金森"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Dickinson, Nicole"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm7423288",
     "tmdb": "1894516",
@@ -30,7 +37,7 @@
     {
       "source": "wikidata",
       "id": "Q69527493",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -41,6 +48,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -98,6 +108,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
