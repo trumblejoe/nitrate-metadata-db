@@ -15,6 +15,7 @@
     "ru": "Стефан Крепон",
     "sv": "Stefan Crepon"
   },
+  "gender": "male",
   "birth_date": "1996-07-21",
   "birth_place": "France",
   "external_ids": {
@@ -26,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q108292761",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -43,6 +44,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

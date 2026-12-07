@@ -8,6 +8,17 @@
     "nl": "Felicia Truedsson",
     "sv": "Felicia Truedsson"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Felicia Inez Maxime Truedsson"
+    },
+    {
+      "lang": "sv",
+      "name": "Felicia Maxime"
+    }
+  ],
+  "gender": "female",
   "birth_date": "2000-04-05",
   "birth_place": "Uppsala",
   "external_ids": {
@@ -19,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q115955070",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -38,6 +49,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -54,6 +68,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

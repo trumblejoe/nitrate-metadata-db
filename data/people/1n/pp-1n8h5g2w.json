@@ -13,6 +13,13 @@
     "zh": "冈崎稔",
     "zh-Hant": "岡崎稔"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Окадзаки, Минору"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1942-09-27",
   "birth_place": "Osaka",
   "external_ids": {
@@ -24,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q11472973",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -41,6 +48,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {
@@ -74,6 +84,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

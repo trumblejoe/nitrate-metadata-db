@@ -23,6 +23,21 @@
     "zh-Hans": "丹·罗梅尔",
     "zh-Hant": "丹·羅梅爾"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Ромер, Дэн"
+    },
+    {
+      "lang": "ja",
+      "name": "ダン・ロマー"
+    },
+    {
+      "lang": "ja",
+      "name": "ダン・レーマー"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1983-05-19",
   "birth_place": "New York",
   "biography": {
@@ -37,7 +52,7 @@
     {
       "source": "wikidata",
       "id": "Q5214306",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -62,6 +77,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -125,6 +143,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

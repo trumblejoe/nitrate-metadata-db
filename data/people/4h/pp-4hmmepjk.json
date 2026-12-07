@@ -11,6 +11,7 @@
     "nl": "Lisa Berggren Eyre",
     "sv": "Lisa Berggren Eyre"
   },
+  "gender": "female",
   "external_ids": {
     "imdb": "nm0074516",
     "wikidata": "Q107642473"
@@ -19,7 +20,7 @@
     {
       "source": "wikidata",
       "id": "Q107642473",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -27,6 +28,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

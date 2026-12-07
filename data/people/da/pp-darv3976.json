@@ -11,6 +11,7 @@
     "nl": "Tove Forsman",
     "sv": "Tove Forsman"
   },
+  "gender": "female",
   "external_ids": {
     "imdb": "nm12587245",
     "wikidata": "Q107642465"
@@ -19,7 +20,7 @@
     {
       "source": "wikidata",
       "id": "Q107642465",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -27,6 +28,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

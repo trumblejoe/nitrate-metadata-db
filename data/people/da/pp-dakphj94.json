@@ -4,6 +4,7 @@
     "en": "Kyler Spears",
     "es": "Kyler Spears"
   },
+  "gender": "male",
   "birth_date": "1992-07-05",
   "birth_place": "California",
   "external_ids": {
@@ -15,7 +16,7 @@
     {
       "source": "wikidata",
       "id": "Q130688902",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -32,6 +33,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

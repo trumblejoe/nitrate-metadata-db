@@ -80,6 +80,7 @@
     "uk": "Dragon Ball (яп. ドラゴンボール, Doragon Bōru) — аніме-серіал студії Toei Animation, адаптація перших 194 з 519 глав манґи Акіри Торіями Dragon Ball. Серіал вперше транслювався з лютого 1986 по квітень 1989 року на телеканалі Fuji TV, а згодом був показаний у 81 країні по всьому світу.",
     "zh": "《七龍珠》（日語：ドラゴンボール，英語：Dragon Ball），改編自日本漫畫作家鳥山明在集英社刊載的同名漫畫《七龍珠》第 001 話至第 194 話的內容的電視動畫節目，被這個系列的影迷通稱「無印」或「初代」。於 1986 年 2 月 26 日至 1989 年 4 月 19 日每週三晚間 19:00 – 19:30 於富士電視台系列首播，全 153 話，作為一部電視節目在 153 話播映結束，故事則由《七龍珠Z》接續下去。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1986-02-26",
   "last_aired": "1989-04-12",
@@ -89,12 +90,16 @@
   "networks": [
     "Fuji Television"
   ],
+  "studios": [
+    "Toei Animation"
+  ],
   "genres": [
     "adventure",
     "anime",
     "science_fiction",
     "fantasy"
   ],
+  "homepage": "http://www.toei-anim.co.jp/tv/dragon/",
   "external_ids": {
     "anidb": "231",
     "imdb": "tt0088509",
@@ -3694,7 +3699,7 @@
     {
       "source": "wikidata",
       "id": "Q239506",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:da",
@@ -3826,6 +3831,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -3895,6 +3903,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -3962,6 +3973,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

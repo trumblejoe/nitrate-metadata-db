@@ -57,6 +57,7 @@
     "vi": "Lựa chọn của thái tử (tựa gốc tiếng Anh: Young Royals) là một loạt phim truyền hình dài tập của Thụy Điển thể loại teen drama, do Lisa Ambjörn, Lars Beckung và Camilla Holter sáng tạo và được phát hành trên Netflix. Lấy bối cảnh ngôi trường nội trú hư cấu Hillerska danh giá, bộ phim xoay quanh Hoàng tử Wilhelm trẻ tuổi của Thụy Điển (do Edvin Ryding thủ vai) và chuyện tình lãng mạn của cậu. Mùa thứ nhất với sáu tập phim đã công chiếu vào ngày 1 tháng 7 năm 2021.",
     "zh": "《王儲的抉擇》（英語：Young Royals）是Netflix原創瑞典青少年浪漫影集，由麗莎·安布約恩、拉斯·貝克貢（Lars Beckung）與卡米拉·霍爾特（Camilla Holter）開創，埃德文·雷丁與歐瑪·魯德伯格主演。首季於2021年7月1日在Netflix播出。同年9月22日，Netflix宣布續訂第二季，並於2022年11月1日上映。第三季也是最終季分為兩部分上映，第一部分於2024年3月11日播出，第二部分於同年3月18日播出。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2021-07-01",
   "last_aired": "2024-03-18",
@@ -66,8 +67,17 @@
   "networks": [
     "Netflix"
   ],
+  "studios": [
+    "Nexiko"
+  ],
   "genres": [
     "drama"
+  ],
+  "trailers": [
+    {
+      "site": "youtube",
+      "key": "rHmw87EpGIM"
+    }
   ],
   "external_ids": {
     "imdb": "tt14664414",
@@ -600,7 +610,7 @@
     {
       "source": "wikidata",
       "id": "Q107300488",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -809,6 +819,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -873,6 +886,12 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "trailers": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

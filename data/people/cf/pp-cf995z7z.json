@@ -10,6 +10,13 @@
     "ru": "Хлоя Ван Ландшут",
     "sv": "Chloe Van Landschoot"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Ван Ландшут, Хлоя"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1997-09-09",
   "birth_place": "Grimsby",
   "biography": {
@@ -24,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q131417227",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -51,6 +58,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -73,6 +83,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

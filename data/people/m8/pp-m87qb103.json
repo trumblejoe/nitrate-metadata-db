@@ -13,6 +13,13 @@
     "ru": "Софи Форсман",
     "sv": "Sofie Forsman"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "Sofie Forssman"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm5448205",
     "wikidata": "Q107642447"
@@ -21,7 +28,7 @@
     {
       "source": "wikidata",
       "id": "Q107642447",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -29,6 +36,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -62,6 +72,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

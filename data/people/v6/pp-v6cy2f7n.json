@@ -18,6 +18,17 @@
     "ru": "Уэнди Брон",
     "sv": "Wendy Braun"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Wendy Allison Braun"
+    },
+    {
+      "lang": "ru",
+      "name": "Брон, Уэнди"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1970-04-05",
   "birth_place": "Northbrook",
   "external_ids": {
@@ -29,7 +40,7 @@
     {
       "source": "wikidata",
       "id": "Q7982611",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -46,6 +57,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -94,6 +108,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
