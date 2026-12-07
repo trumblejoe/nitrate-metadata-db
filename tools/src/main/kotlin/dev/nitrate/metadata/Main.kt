@@ -75,6 +75,7 @@ fun main(args: Array<String>) {
         "compare" -> exitProcess(runCompare(args.toList().drop(1)))
         "coverage" -> exitProcess(runCoverage(args.toList().drop(1)))
         "suggest-series" -> exitProcess(runSuggest(args.drop(1)))
+        "queue" -> exitProcess(runQueue(args.drop(1)))
         "remove-source" -> exitProcess(runRemoveSource(args.getOrNull(1), Path(args.getOrNull(2) ?: ".")))
         else -> {
             print(USAGE)
@@ -236,6 +237,51 @@ private fun runCoverage(args: List<String>): Int {
     option(args, "csv")?.let { Path(it).writeText(coverageCsv(report)) }
     option(args, "json")?.let { Path(it).writeText(DataJson.encodeToString(kotlinx.serialization.builtins.ListSerializer(EntryCoverage.serializer()), report)) }
     print(coverageMarkdown(report, option(args, "limit")?.toIntOrNull() ?: 50))
+    return 0
+}
+
+/**
+ * `queue series|movie --titles="A; B; Q123"` or `--genre=fantasy [--limit=100] [--min-wikipedias=5]`,
+ * with `--list=imports/<file>.txt` to choose the list: adds what isn't in the database or on a list
+ * yet and queues it for the Import workflow.
+ */
+private fun runQueue(args: List<String>): Int {
+    val kind = QueueKind.entries.firstOrNull { it.word == args.firstOrNull() } ?: run {
+        println("queue series|movie --titles=\"A; B; Q123\" | --genre=fantasy [--limit=100] [--min-wikipedias=5] [--list=imports/x.txt]")
+        return 2
+    }
+    fun opt(name: String) = args.firstOrNull { it.startsWith("--$name=") }?.substringAfter('=')
+    val root = Path(".")
+    val known = whereKnown(root).toMutableMap()
+    val http = Http()
+    val wikidata = Wikidata(http, listOf("en"))
+    val titles = opt("titles")?.split(';', '\n')?.map { it.trim() }?.filter { it.isNotEmpty() }
+    val genre = opt("genre")
+    val (items, list, header) = when {
+        titles != null -> {
+            val found = titles.mapNotNull { title ->
+                val item = findByTitle(http, wikidata, kind, title)
+                when {
+                    item == null -> { println("not found as a ${kind.word} on Wikidata: $title"); null }
+                    item.item in known -> { println("$title (${item.item}, ${item.name}): ${known[item.item]}"); null }
+                    else -> { known[item.item] = "asked for twice"; item }
+                }
+            }
+            Triple(found, opt("list") ?: "imports/requested.txt", "Shows and films asked for by name.")
+        }
+        genre != null -> {
+            val word = safeGenre(genre) ?: run { println("a genre is a word or two, like fantasy or science fiction"); return 2 }
+            val limit = opt("limit")?.toIntOrNull()?.coerceIn(1, 2000) ?: 100
+            val min = opt("min-wikipedias")?.toIntOrNull()?.coerceIn(1, 300) ?: 5
+            val slug = word.replace(Regex("[^a-z]+"), "-").trim('-')
+            Triple(suggestByGenre(wikidata, kind, word, limit, min, known.keys), opt("list") ?: "imports/$slug-${kind.word}.txt",
+                "${word.replaceFirstChar { it.uppercase() }} ${if (kind == QueueKind.SERIES) "series" else "films"} on Wikidata, best known first (on at least $min Wikipedias).")
+        }
+        else -> { println("queue needs --titles or --genre"); return 2 }
+    }
+    if (!Regex("^imports/[A-Za-z0-9._-]+\\.txt$").matches(list) || list == "imports/queue.txt") { println("not an import list: $list"); return 2 }
+    addToList(root.resolve(list), root.resolve("imports/queue.txt"), items, header).forEach { println("queued: ${it.item} ${it.name} (${it.editions} Wikipedias)") }
+    println("${items.size} added to $list")
     return 0
 }
 

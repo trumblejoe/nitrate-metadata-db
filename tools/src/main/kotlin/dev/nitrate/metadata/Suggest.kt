@@ -65,6 +65,9 @@ internal fun seriesType(instanceOf: Collection<String>, genres: Collection<Strin
     else -> null
 }
 
+/** TV series on Wikidata (instance of): series, miniseries, animated and anime series. */
+internal val SERIES_CLASSES = listOf("Q5398426", "Q1259759", "Q581714", "Q63952888", "Q117467246", "Q526877")
+
 /** A series worth importing: its item, name, genres and number of Wikipedia editions. */
 class Candidate(val item: String, val name: String, val genres: List<String>, val editions: Int, val group: SeriesGroup)
 
@@ -79,7 +82,7 @@ fun suggestSeries(root: Path, limit: Int, http: Http = Http()): List<Candidate> 
     // Wikipedia editions only, from each item).
     val sparql = """
         SELECT DISTINCT ?item ?links WHERE {
-          VALUES ?class { wd:Q5398426 wd:Q1259759 wd:Q581714 wd:Q63952888 wd:Q117467246 wd:Q526877 }
+          VALUES ?class { ${SERIES_CLASSES.joinToString(" ") { "wd:$it" }} }
           ?item wdt:P31 ?class ; wikibase:sitelinks ?links .
           FILTER(?links >= 15)
           ?en schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> .

@@ -7,8 +7,9 @@
 # short, the workflow starts itself again for what's left (NEXT_RUN=1 in $GITHUB_OUTPUT).
 # One-off mode (LIST set, from Run workflow): imports that list's lines and leaves the queue alone.
 #
-# A queue line: "<list> <how many> [update]": how many is 0 for all, N for the first N, or a range
-# of lines A-B; update imports entries already here again (else they're skipped).
+# A queue line: "<list> <how many> [update]": how many is 0 for all, N for the first N, a range of
+# lines A-B, or A- for line A to the end (entries added to the list later are taken too); update
+# imports entries already here again (else they're skipped).
 set -uo pipefail
 
 QUEUE=imports/queue.txt
@@ -91,7 +92,7 @@ else
         if [ -z "$n" ]; then summary="The queue is done."; break; fi
         read -r list range mode _ < <(sed -n "${n}p" "$QUEUE" | sed 's/#.*//') || true
         range="${range:-0}"
-        if ! [[ "$list" =~ ^imports/[A-Za-z0-9._-]+\.txt$ ]] || [ ! -f "$list" ] || ! [[ "$range" =~ ^[0-9]+(-[0-9]+)?$ ]] || ! [[ "${mode:-}" =~ ^(update)?$ ]]; then
+        if ! [[ "$list" =~ ^imports/[A-Za-z0-9._-]+\.txt$ ]] || [ ! -f "$list" ] || ! [[ "$range" =~ ^[0-9]+(-[0-9]*)?$ ]] || ! [[ "${mode:-}" =~ ^(update)?$ ]]; then
             echo "::error::Dropped a queue line that isn't '<list> <how many> [update]' for an existing imports/*.txt: $(sed -n "${n}p" "$QUEUE")"
             drop_line "$n" "Import queue: drop a line that can't be read" || break
             continue
@@ -99,9 +100,11 @@ else
         skip=--skip-existing; [ "${mode:-}" = update ] && skip=""
         entries "$list" > "$TMP/all.txt"
         total=$(wc -l < "$TMP/all.txt")
+        open=""
         case "$range" in
+            *-) start=${range%-}; end=$total; open=1 ;;
             *-*) start=${range%-*}; end=${range#*-} ;;
-            0) start=1; end=$total ;;
+            0) start=1; end=$total; open=1 ;;
             *) start=1; end=$range ;;
         esac
         [ "$end" -gt "$total" ] && end=$total
@@ -116,7 +119,8 @@ else
         if [ "$stop" -ge "$end" ]; then
             sed -i "${n}d" "$QUEUE"
         else
-            sed -i "${n}s|.*|$list $((stop + 1))-$end${mode:+ $mode}|" "$QUEUE"
+            to=$end; [ -n "$open" ] && to=""
+            sed -i "${n}s|.*|$list $((stop + 1))-$to${mode:+ $mode}|" "$QUEUE"
         fi
         message="Import from $list, lines $start-$stop: $(grep -o 'Q[0-9]*' "$TMP/batch.txt" | tr '\n' ' ')"
         [ "$batch_ok" = 1 ] || message="Import queue: $list lines $start-$stop failed and were left out (see the run's log)"

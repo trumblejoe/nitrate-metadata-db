@@ -1,0 +1,111 @@
+package dev.nitrate.metadata
+
+import java.net.URLEncoder
+import java.nio.file.Path
+import kotlin.io.path.appendText
+import kotlin.io.path.exists
+import kotlin.io.path.listDirectoryEntries
+import kotlin.io.path.name
+import kotlin.io.path.readText
+import kotlin.io.path.writeText
+import kotlinx.serialization.json.jsonArray
+import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.jsonPrimitive
+
+// Filling the import queue without naming every show by hand: by title (Wikidata's search), or by
+// genre (Wikidata's best-known series or films of a genre). Either way an item already in data/ or
+// already on an import list is left out, so nothing is queued twice, and the list gets a line in
+// imports/queue.txt from its first new entry, which the Import workflow then works through.
+
+/** Films on Wikidata (instance of): films, animated films, animated feature films. */
+internal val FILM_CLASSES_FOR_QUEUE = listOf("Q11424", "Q202866", "Q29168811")
+
+internal enum class QueueKind(val word: String, val classes: List<String>) {
+    SERIES("series", SERIES_CLASSES),
+    MOVIE("movie", FILM_CLASSES_FOR_QUEUE),
+}
+
+/** An item to queue: its kind, Wikidata item, name and number of Wikipedia editions. */
+internal data class QueueItem(val kind: QueueKind, val item: String, val name: String, val editions: Int, val note: String = "")
+
+/** The Wikidata items on any import list in [imports] (queue.txt aside), from lines like `series Q123`. */
+internal fun listedItems(imports: Path): Set<String> =
+    if (!imports.exists()) emptySet() else imports.listDirectoryEntries("*.txt").filter { it.name != "queue.txt" }.flatMap { listItems(it.readText()) }.toSet()
+
+internal fun listItems(text: String): List<String> =
+    text.lines().mapNotNull { Regex("^\\s*(series|movie)\\s+(Q[0-9]+)").find(it.substringBefore('#'))?.groupValues?.get(2) }
+
+/** How many entries a list has: the line number its next appended entry will have in the Import workflow's count. */
+internal fun entryCount(text: String): Int = listItems(text).size
+
+/** A genre word safe to put into a query: lower-case letters, spaces, hyphens and apostrophes. */
+internal fun safeGenre(word: String): String? = word.trim().lowercase().takeIf { Regex("^[a-z][a-z '-]{1,40}$").matches(it) }?.replace("'", "\\'")
+
+internal fun genreQuery(kind: QueueKind, genre: String, minWikipedias: Int, limit: Int) = """
+    SELECT DISTINCT ?item ?links WHERE {
+      VALUES ?class { ${kind.classes.joinToString(" ") { "wd:$it" }} }
+      ?item wdt:P31 ?class ; wikibase:sitelinks ?links ; wdt:P136 ?g .
+      FILTER(?links >= $minWikipedias)
+      ?g rdfs:label ?gl . FILTER(LANG(?gl) = "en" && CONTAINS(LCASE(?gl), "$genre"))
+      ?en schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> .
+    } ORDER BY DESC(?links) LIMIT $limit
+""".trimIndent()
+
+private fun editions(e: WdEntity) = e.sitelinks.keys.count { it.endsWith("wiki") && it != "commonswiki" && it != "specieswiki" }
+
+/** The best-known [kind]s of a genre (its English label contains [genre]), by Wikipedia editions, leaving out [known]. */
+internal fun suggestByGenre(wikidata: Wikidata, kind: QueueKind, genre: String, limit: Int, minWikipedias: Int, known: Set<String>): List<QueueItem> {
+    val word = safeGenre(genre) ?: error("a genre is a word or two, like fantasy or science fiction")
+    val found = wikidata.query(genreQuery(kind, word, minWikipedias, limit * 2 + known.size)).filter { it !in known }
+    val entities = wikidata.entities(found)
+    return found.mapNotNull { item -> entities[item]?.let { QueueItem(kind, item, it.label() ?: item, editions(it), "$genre") } }
+        .sortedByDescending { it.editions }.take(limit)
+}
+
+/**
+ * What a title names: a Wikidata item (`Q123` as given), or the best-known [kind] Wikidata's
+ * search finds for it. Null when nothing of that kind matches.
+ */
+internal fun findByTitle(http: Http, wikidata: Wikidata, kind: QueueKind, title: String): QueueItem? {
+    val ids = if (Regex("^Q[0-9]+$").matches(title.trim())) listOf(title.trim()) else {
+        val url = "https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=en&type=item&limit=15&search=" +
+            URLEncoder.encode(title.trim(), Charsets.UTF_8)
+        val body = http.get(url) ?: return null
+        DataJson.parseToJsonElement(body).jsonObject["search"]?.jsonArray.orEmpty().mapNotNull { it.jsonObject["id"]?.jsonPrimitive?.content }
+    }
+    val entities = wikidata.entities(ids)
+    return ids.mapNotNull { id -> entities[id]?.takeIf { e -> e.items("P31").any { it in kind.classes } }?.let { id to it } }
+        .maxByOrNull { editions(it.second) }
+        ?.let { (id, e) -> QueueItem(kind, id, e.label() ?: id, editions(e), "asked for as \"${title.trim()}\"") }
+}
+
+/**
+ * Appends [items] to the import list [list] (made if missing) and queues the new entries: a line
+ * `<list> <first new line>-` in [queue] unless the queue already has a line for that list.
+ * Returns the items written.
+ */
+internal fun addToList(list: Path, queue: Path, items: List<QueueItem>, header: String): List<QueueItem> {
+    if (items.isEmpty()) return items
+    if (!list.exists()) list.writeText("# $header\n# Made by `nmdb queue`; the Import workflow works through it from imports/queue.txt.\n")
+    val first = entryCount(list.readText()) + 1
+    list.appendText(items.joinToString("") { "${it.kind.word} ${it.item.padEnd(11)} # ${it.name.replace('\n', ' ')} (${it.editions} Wikipedias${if (it.note.isEmpty()) "" else "; ${it.note}"})\n" })
+    val relative = "imports/${list.name}"
+    // A line already working through to the list's end ("0", or an open range "12-") takes the new entries too.
+    val queued = queue.exists() && queue.readText().lines().map { it.substringBefore('#').trim().split(Regex("\\s+")) }
+        .any { it.firstOrNull() == relative && (it.getOrNull(1) ?: "0").let { n -> n == "0" || n.endsWith("-") } }
+    if (!queued) {
+        val text = if (queue.exists()) queue.readText() else ""
+        queue.writeText(text + (if (text.isEmpty() || text.endsWith("\n")) "" else "\n") + "$relative $first-\n")
+    }
+    return items
+}
+
+/** Where an item already is: in data/ or on an import list, by Wikidata item. */
+internal fun whereKnown(root: Path): Map<String, String> {
+    val db = validate(root).database
+    val inData = (db.series.values.mapNotNull { it.externalIds[WIKIDATA] } + db.movies.values.mapNotNull { it.externalIds[WIKIDATA] }).associateWith { "already in the database" }
+    val imports = root.resolve("imports")
+    val listed = if (!imports.exists()) emptyMap() else imports.listDirectoryEntries("*.txt").filter { it.name != "queue.txt" }
+        .flatMap { f -> listItems(f.readText()).map { it to "already on imports/${f.name}" } }.toMap()
+    return listed + inData
+}
