@@ -12823,12 +12823,83 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-dhrkks0y",
+      "title": {
+        "en": "Lost Treasure of Atlantis"
+      },
+      "overview": {
+        "en": "MacGyver and his former college archeology professor (Brian Blessed) search for the Lost Treasure of Atlantis while at the same time shake off unwanted competition."
+      },
+      "aired": "1994-05-14",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of MacGyver (1985 TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-bzw6rzpt",
+      "title": {
+        "en": "Trail to Doomsday"
+      },
+      "overview": {
+        "en": "After the death of his close friend, MacGyver investigates, and discovers a nuclear processing plant in Great Britain and a plan to sell nuclear weapons. Will MacGyver be able to expose and stop the conspiracy before they carry out the deed?"
+      },
+      "aired": "1994-11-24",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of MacGyver (1985 TV series) episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-dhrkks0y",
+            "ep-bzw6rzpt"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -13003,7 +13074,15 @@
             "ep-c75hf44y"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-bzw6rzpt": {
+          "airs_after_season": 7
+        },
+        "ep-dhrkks0y": {
+          "airs_after_season": 7
+        }
+      }
     }
   },
   "sources": [
@@ -13039,8 +13118,13 @@
     },
     {
       "source": "wikipedia:en",
+      "id": "List of MacGyver (1985 TV series) episodes",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
       "id": "MacGyver (1985 TV series)",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -13179,7 +13263,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"

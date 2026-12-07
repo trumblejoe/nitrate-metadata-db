@@ -20,6 +20,7 @@
     "zh": "凱特琳·帕瑞席"
   },
   "gender": "female",
+  "birth_place": "Atlantic Beach",
   "biography": {
     "en": "Caitlin Parrish is an American playwright, television writer, and filmmaker and, along with Erica Weiss, the co-creator of The Red Line on CBS. Her work in television also includes Supergirl, Under The Dome, and Emily Owens MD. Plays include A Twist of Water, The Downpour, and The Burials, which were all created with her frequent collaborator, Erica Weiss. The View from Tall was her first feature film, which she also co-directed with Weiss."
   },
@@ -43,6 +44,9 @@
   "provenance": {
     "biography.en": {
       "source": "wikipedia:en"
+    },
+    "birth_place": {
+      "source": "wikidata"
     },
     "external_ids.imdb": {
       "source": "wikidata"
