@@ -200,6 +200,8 @@ data class Edition(
     /** Its best audio track. */
     val audio: EditionAudio? = null,
     val discs: Int? = null,
+    /** How long the feature is on these discs (a movie's cut; a series' episodes in all), when it differs from the entry's own. */
+    val runtimeMinutes: Int? = null,
     /** Which cut it holds ("Director's Cut", "Extended Edition"); not set for the cut first released. */
     val cutName: Localized = emptyMap(),
     /** What differs in that cut. */

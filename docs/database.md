@@ -18,7 +18,7 @@ The build is **deterministic**: the same data and tools give byte-identical file
 
 Release downloads need the repository to be public.
 
-## Schema (version 8)
+## Schema (version 9)
 
 Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. Ids are the ones from the data files; an id's prefix (`tv-`, `ep-`, `mv-`, `pp-`) says what it names. Dates are ISO text (`2019-03-08`; people's dates can be `1956` or `1956-03`).
 
@@ -53,7 +53,7 @@ Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. I
 | `season_texts` | `series_id`, `ordering`, `number`, `field` (`name`, `overview`), `lang`, `value` |
 | `episode_numbers` | `series_id`, `ordering`, `season`, `number`, `episode_id`, `type` (aired ordering only: `series_premiere`, `season_premiere`, `mid_season_finale`, `season_finale`, `series_finale`; worked out from where the episode falls and its air date, `EpisodeTypes.kt`. A running series' latest season has no finale until the series ends.) |
 | `special_placements` | `series_id`, `ordering`, `episode_id`, `airs_before_season`, `airs_before_episode`, `airs_after_season` |
-| `editions` | Home-video releases of series and movies: `entity_id`, `edition` (its key), `format`, `country`, `regions` (comma-separated: `A,B`, `2`, `free`), `released`, `resolution`, `hdr` (comma-separated, best first: `dolby_vision,hdr10`), `audio_format`, `audio_channels`, `discs`, `ordering` (series only), `rank` (the entry's editions best first, 1 being the best there is: by resolution, then the best HDR format, then audio, then format; ties by key) |
+| `editions` | Home-video releases of series and movies: `entity_id`, `edition` (its key), `format`, `country`, `regions` (comma-separated: `A,B`, `2`, `free`), `released`, `resolution`, `hdr` (comma-separated, best first: `dolby_vision,hdr10`), `audio_format`, `audio_channels`, `discs`, `runtime_minutes` (the running time on these discs), `ordering` (series only), `rank` (the entry's editions best first, 1 being the best there is: by resolution, then the best HDR format, then audio, then format; ties by key) |
 | `edition_texts` | `entity_id`, `edition`, `field` (`cut_name`, `cut_description`), `lang`, `value` |
 | `search` | FTS5 over titles, aliases and people's names in every language: `entity_id`, `lang`, `text`. Accents are ignored. |
 

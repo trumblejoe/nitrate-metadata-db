@@ -195,6 +195,7 @@ public sealed record EditionRecord(
     string? AudioFormat,
     string? AudioChannels,
     int? Discs,
+    int? RuntimeMinutes,
     string? Ordering,
     int Rank,
     Localized CutName,

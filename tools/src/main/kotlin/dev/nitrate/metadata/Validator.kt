@@ -48,6 +48,8 @@ private val YEAR_OR_MONTH = Regex("^[0-9]{4}(-[0-9]{2})?$")
 private const val MAX_RUNTIME = 1000
 internal const val MAX_URL = 500
 private const val MAX_DISCS = 200
+/** A whole series on disc can run for days: up to 30 days' worth. */
+private const val MAX_EDITION_RUNTIME = 43_200
 private val CHANNELS = Regex("^[1-9][0-9]?\\.[0-9](\\.[0-9]{1,2})?$")
 internal val HOMEPAGE = Regex("^https?://[A-Za-z0-9.-]+(:[0-9]{1,5})?(/[^\\s\"<>]*)?$")
 internal val YOUTUBE_ID = Regex("^[A-Za-z0-9_-]{11}$")
@@ -414,6 +416,7 @@ private class Validator(private val root: Path) {
                 duplicates("$at: hdr", e.hdr.map { it.name })
                 e.audio?.channels?.let { if (!CHANNELS.matches(it)) fail("$at: audio: channels: not a layout like 2.0, 5.1 or 7.1.4") }
                 e.discs?.let { if (it !in 1..MAX_DISCS) fail("$at: discs: $it discs?") }
+                e.runtimeMinutes?.let { if (it !in 1..MAX_EDITION_RUNTIME) fail("$at: runtime_minutes: $it minutes?") }
                 localized("$at: cut_name", e.cutName)
                 localized("$at: cut_description", e.cutDescription)
                 if (e.cutDescription.isNotEmpty() && e.cutName.isEmpty()) fail("$at: cut_description needs a cut_name")

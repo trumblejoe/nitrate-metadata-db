@@ -13,7 +13,7 @@ namespace Nitrate.MetadataDb.Database;
 public sealed partial class MetadataDatabase
 {
     /// <summary>The schema versions this plugin reads.</summary>
-    public const int SupportedSchemaVersion = 8;
+    public const int SupportedSchemaVersion = 9;
 
     private readonly string _path;
 
@@ -191,14 +191,14 @@ public sealed partial class MetadataDatabase
     public IReadOnlyList<EditionRecord> Editions(string entityId) => Read(c =>
     {
         var editions = new List<EditionRecord>();
-        using (var command = Command(c, "SELECT edition, format, country, regions, released, resolution, hdr, audio_format, audio_channels, discs, ordering, rank FROM editions WHERE entity_id = $e ORDER BY rank", ("$e", entityId)))
+        using (var command = Command(c, "SELECT edition, format, country, regions, released, resolution, hdr, audio_format, audio_channels, discs, runtime_minutes, ordering, rank FROM editions WHERE entity_id = $e ORDER BY rank", ("$e", entityId)))
         using (var r = command.ExecuteReader())
         {
             while (r.Read())
             {
                 editions.Add(new EditionRecord(
                     r.GetString(0), r.GetString(1), StringOrNull(r, 2), List(StringOrNull(r, 3)), StringOrNull(r, 4), StringOrNull(r, 5),
-                    List(StringOrNull(r, 6)), StringOrNull(r, 7), StringOrNull(r, 8), IntOrNull(r, 9), StringOrNull(r, 10), r.GetInt32(11),
+                    List(StringOrNull(r, 6)), StringOrNull(r, 7), StringOrNull(r, 8), IntOrNull(r, 9), IntOrNull(r, 10), StringOrNull(r, 11), r.GetInt32(12),
                     Database.Localized.Empty, Database.Localized.Empty));
             }
         }

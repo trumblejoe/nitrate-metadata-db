@@ -42,6 +42,7 @@ public sealed record EditionInfo(
     string? AudioFormat,
     string? AudioChannels,
     int? Discs,
+    int? RuntimeMinutes,
     string? Ordering,
     IReadOnlyDictionary<string, string> CutName,
     IReadOnlyDictionary<string, string> CutDescription);
@@ -108,7 +109,7 @@ public class MetadataDbController : ControllerBase
     public ActionResult<IReadOnlyList<EditionInfo>> Editions([FromRoute] string id) =>
         _db.Editions(id).Select(e => new EditionInfo(
             e.Key, e.Rank, e.Format, e.Country, e.Regions, e.Released, e.Resolution, e.Hdr, e.AudioFormat, e.AudioChannels,
-            e.Discs, e.Ordering, e.CutName.All, e.CutDescription.All)).ToList();
+            e.Discs, e.RuntimeMinutes, e.Ordering, e.CutName.All, e.CutDescription.All)).ToList();
 
     /// <summary>Checks for a newer database now, and installs it.</summary>
     [HttpPost("Database/Update")]

@@ -72,6 +72,8 @@ public class MetadataDatabaseTests
         Assert.Equal((1, "uhd_bluray", "2160p", "dolby_atmos", "7.1.4", 2), (best.Rank, best.Format, best.Resolution, best.AudioFormat, best.AudioChannels, best.Discs));
         Assert.Equal(["dolby_vision", "hdr10"], best.Hdr);
         Assert.Equal(["free"], best.Regions);
+        Assert.Equal(116, best.RuntimeMinutes);
+        Assert.Null(movie[1].RuntimeMinutes);
         Assert.Equal("Extended Edition", best.CutName.Text("en", null));
         Assert.Empty(movie[1].Hdr);
         Assert.Equal(Localized.Empty.All, movie[1].CutName.All);

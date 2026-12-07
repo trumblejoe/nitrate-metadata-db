@@ -20,7 +20,7 @@ import kotlinx.serialization.Serializable
 // The build is deterministic: the same data gives the same bytes (rows go in sorted, nothing
 // time- or machine-dependent is stored), so a release is only needed when the hash changes.
 
-const val SCHEMA_VERSION = 8
+const val SCHEMA_VERSION = 9
 const val DATABASE_FILE = "nitrate-metadata.sqlite"
 const val ARCHIVE_FILE = "$DATABASE_FILE.gz"
 const val MANIFEST_FILE = "nitrate-metadata.json"
@@ -257,12 +257,13 @@ private val SCHEMA = """
 
     -- Home-video releases of series and movies, from contributors. format is uhd_bluray, bluray,
     -- bluray_3d, hd_dvd or dvd. regions and hdr are comma-separated lists (A,B or free, and
-    -- dolby_vision,hdr10). ordering is the series ordering the discs follow. rank orders an entry's
+    -- dolby_vision,hdr10). runtime_minutes is the running time on these discs (a movie's cut, or a
+    -- series' episodes in all). ordering is the series ordering the discs follow. rank orders an entry's
     -- editions best first (1 is the best there is) by resolution, then HDR, then audio, then format.
     CREATE TABLE editions (
         entity_id TEXT NOT NULL, edition TEXT NOT NULL, format TEXT NOT NULL, country TEXT, regions TEXT,
         released TEXT, resolution TEXT, hdr TEXT, audio_format TEXT, audio_channels TEXT, discs INTEGER,
-        ordering TEXT, rank INTEGER NOT NULL,
+        runtime_minutes INTEGER, ordering TEXT, rank INTEGER NOT NULL,
         PRIMARY KEY (entity_id, edition)
     ) WITHOUT ROWID;
     -- Which cut each edition holds: field is cut_name or cut_description.
@@ -423,7 +424,7 @@ private class SqliteWriter(private val connection: Connection) {
                 e.regions.joinToString(",").ifEmpty { null }, e.released,
                 e.resolution?.let { wire(Resolution.serializer().descriptor, it.ordinal) },
                 e.hdr.sorted().joinToString(",") { wire(HdrFormat.serializer().descriptor, it.ordinal) }.ifEmpty { null },
-                e.audio?.let { wire(AudioFormat.serializer().descriptor, it.format.ordinal) }, e.audio?.channels, e.discs, e.ordering, ranks.getValue(key),
+                e.audio?.let { wire(AudioFormat.serializer().descriptor, it.format.ordinal) }, e.audio?.channels, e.discs, e.runtimeMinutes, e.ordering, ranks.getValue(key),
             )
             e.cutName.toSortedMap().forEach { (lang, text) -> insert("edition_texts", id, key, "cut_name", lang, text) }
             e.cutDescription.toSortedMap().forEach { (lang, text) -> insert("edition_texts", id, key, "cut_description", lang, text) }

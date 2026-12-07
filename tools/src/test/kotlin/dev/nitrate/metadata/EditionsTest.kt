@@ -18,7 +18,7 @@ class EditionsTest {
     private val uhd = Edition(
         format = DiscFormat.UHD_BLURAY, country = "US", regions = listOf("free"), released = "2021-11",
         resolution = Resolution.P2160, hdr = listOf(HdrFormat.DOLBY_VISION, HdrFormat.HDR10),
-        audio = EditionAudio(AudioFormat.DOLBY_ATMOS, "7.1.4"), discs = 3,
+        audio = EditionAudio(AudioFormat.DOLBY_ATMOS, "7.1.4"), discs = 3, runtimeMinutes = 228,
         cutName = mapOf("en" to "Extended Edition"), cutDescription = mapOf("en" to "Twenty minutes of added scenes."),
         ordering = "aired",
     )
@@ -61,6 +61,8 @@ class EditionsTest {
     fun `audio channels, disc counts, dates and countries are checked`() {
         assertProblem(dvd.copy(audio = EditionAudio(AudioFormat.DTS, "surround")), "not a layout")
         assertProblem(dvd.copy(discs = 0), "discs")
+        assertProblem(dvd.copy(runtimeMinutes = 0), "runtime_minutes")
+        assertProblem(dvd.copy(runtimeMinutes = 50_000), "runtime_minutes")
         assertProblem(dvd.copy(released = "2021-13"), "no month")
         assertProblem(dvd.copy(country = "UK1"), "not a country code")
     }

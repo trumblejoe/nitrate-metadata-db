@@ -452,6 +452,7 @@ Series and movies can list their home-video releases (Blu-ray, DVD), so people c
     "hdr": ["dolby_vision", "hdr10"],
     "audio": {"format": "dolby_atmos", "channels": "7.1.4"},
     "discs": 2,
+    "runtime_minutes": 213,
     "cut_name": {"en": "Extended Edition"},
     "cut_description": {"en": "Adds twelve minutes of scenes cut from the cinema release."}
   }
@@ -468,6 +469,7 @@ Series and movies can list their home-video releases (Blu-ray, DVD), so people c
 | `hdr` | Ultra HD Blu-ray only: `dolby_vision`, `hdr10_plus`, `hdr10`, `hlg`, as many as it carries. |
 | `audio` | Its best audio track: `format` (`dolby_atmos`, `dts_x`, `dolby_truehd`, `dts_hd_ma`, `lpcm`, `dolby_digital_plus`, `dts`, `dolby_digital`, `mpeg`) and `channels` (`2.0`, `5.1`, `7.1`, or with height speakers `7.1.4`). |
 | `discs` | How many discs. |
+| `runtime_minutes` | How long it runs on these discs: a movie's cut, or a series' episodes in all. Worth giving when a cut is longer or shorter than the entry's own `runtime_minutes`. |
 | `cut_name`, `cut_description` | Which cut it holds and what differs in it, per language. Leave both out for the cut first released; a description needs a name. |
 | `ordering` | Series only: the key of the ordering its discs follow (`dvd`, `aired`). |
 

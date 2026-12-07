@@ -81,9 +81,9 @@ What TV metadata commonly gets wrong, and where this project stands:
 | **Which episodes of one cut match another** (to carry watched state across cuts) | Not yet. |
 | **Choosing the cut automatically** from the files a library has | Not yet: the admin picks an episode order type in Jellyfin, or an ordering's key in the metadata editor. The plugin could later suggest one by comparing episode counts and runtimes. |
 
-## Decided: home-video editions (schema 8, 2026-12)
+## Decided: home-video editions (schemas 8 and 9, 2026-12)
 
-Series and movies have a small `editions` section, filled in by contributors: format, region, release date, resolution, HDR formats, best audio, disc count, which cut it holds (name and description) and, for series, which ordering its discs follow. Nothing is imported or copied from Blu-ray.com (its terms forbid it). Reviews, scores, prices, cover art, packaging and barcodes stay out, and so does streaming quality. The best available version isn't stored: the build ranks each entry's editions (resolution, then HDR, then audio), and the plugin serves them best first to the apps. Possible later: a runtime per edition, since cuts differ in length.
+Series and movies have a small `editions` section, filled in by contributors: format, region, release date, resolution, HDR formats, best audio, disc count, running time, which cut it holds (name and description) and, for series, which ordering its discs follow. Nothing is imported or copied from Blu-ray.com (its terms forbid it). Reviews, scores, prices, cover art, packaging and barcodes stay out, and so does streaming quality. The best available version isn't stored: the build ranks each entry's editions (resolution, then HDR, then audio), and the plugin serves them best first to the apps. Schema 9 added a running time per edition, since cuts differ in length.
 
 ## Open questions
 
