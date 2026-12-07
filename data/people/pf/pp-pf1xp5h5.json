@@ -17,6 +17,13 @@
     "sv": "Aurora Clavel",
     "uk": "Аврора Клавель"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Aurora Clavel Gallardo"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1934-10-29",
   "death_date": "2025-05-19",
   "birth_place": "Santiago Pinotepa Nacional",
@@ -62,6 +69,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -105,6 +115,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -15,6 +15,17 @@
     "ru": "Марилу Элисага",
     "sv": "Marilú Elízaga"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "María Luisa Pérez-Caballero Moltó"
+    },
+    {
+      "lang": "ru",
+      "name": "Элисага, Марилу"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1923",
   "death_date": "1995-05-27",
   "birth_place": "Spain",
@@ -60,6 +71,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -97,6 +111,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

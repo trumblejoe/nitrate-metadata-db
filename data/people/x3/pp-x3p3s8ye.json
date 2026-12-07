@@ -9,6 +9,17 @@
     "nl": "Flor Procuna",
     "ru": "Флор Прокуна"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Flor Procuna Chamorro"
+    },
+    {
+      "lang": "ru",
+      "name": "Прокуна, Флор"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1952-05-20",
   "death_date": "2025-03-01",
   "birth_place": "Mexico City",
@@ -54,6 +65,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -73,6 +87,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

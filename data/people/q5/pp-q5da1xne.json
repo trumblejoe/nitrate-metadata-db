@@ -15,6 +15,21 @@
     "ru": "Карлос Камара",
     "sv": "Carlos Cámara"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Carlos Camara"
+    },
+    {
+      "lang": "ru",
+      "name": "Камара, Карлос"
+    },
+    {
+      "lang": "es",
+      "name": "Carlos Francisco Cámara Lázaro"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1934-01-09",
   "death_date": "2016-02-24",
   "birth_place": "Santo Domingo",
@@ -60,6 +75,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -97,6 +115,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

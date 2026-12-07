@@ -15,6 +15,13 @@
     "ru": "Леонардо Даниэль",
     "sv": "Leonardo Daniel"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Даниэль, Леонардо"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1954-06-26",
   "birth_place": "Mexico City",
   "biography": {
@@ -56,6 +63,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.ar": {
       "source": "wikidata"
     },
@@ -93,6 +103,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
