@@ -31,6 +31,21 @@
     "zh-Hans": "汤姆·霍伯",
     "zh-Hant": "湯姆·霍伯"
   },
+  "other_names": [
+    {
+      "lang": "nb",
+      "name": "Thomas George Hooper"
+    },
+    {
+      "lang": "ru",
+      "name": "Хупер, Том"
+    },
+    {
+      "lang": "zh",
+      "name": "汤姆·霍珀尔"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1972-10-05",
   "birth_place": "London",
   "biography": {
@@ -45,7 +60,7 @@
     {
       "source": "wikidata",
       "id": "Q295912",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -70,6 +85,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -157,6 +175,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

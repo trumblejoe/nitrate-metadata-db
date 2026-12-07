@@ -8,6 +8,17 @@
     "nl": "Robert David Port",
     "ru": "Роберт Дэвид Порт"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Robert Port"
+    },
+    {
+      "lang": "en",
+      "name": "Robert D. Port"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "imdb": "nm0691888",
     "tmdb": "1359897",
@@ -17,7 +28,7 @@
     {
       "source": "wikidata",
       "id": "Q22115033",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -28,6 +39,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -46,6 +60,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

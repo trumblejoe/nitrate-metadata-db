@@ -58,6 +58,7 @@
     "tr": "Medcezir, Ay Yapım'ın yapımını üstlendiği, Ece Yörenç ve Melek Gençoğlu tarafından geliştirilen, gençlik ve drama türündeki Türk televizyon dizisidir. Josh Schwartz tarafından yaratılmış Amerikan yapımı The O.C. dizisinden uyarlanmıştır. Dizinin baş rolünde İstanbul'un kenar mahallelerinden birinde büyüyen Yaman Koper karakterini canlandıran Çağatay Ulusoy ve zengin bir ailenin kızı olan Mira Beylice'yi canlandıran Serenay Sarıkaya yer aldı.",
     "zh": "Medcezir是土耳其的一部電視連續劇，該電視劇於2013年在Star TV上首播。第二季于2014年9月12日首播。該電視劇的第二季的收视率不如第一季。該電視劇講述的是窮男孩和富女孩之間的故事。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2013-09-13",
   "last_aired": "2015-06-12",
@@ -67,10 +68,16 @@
   "networks": [
     "Star TV"
   ],
+  "studios": [
+    "Ay Yapım",
+    "Warner Bros. International Television Production",
+    "Warner Bros. Television Studios"
+  ],
   "genres": [
     "drama",
     "soap"
   ],
+  "homepage": "https://www.ayyapim.com/tr-TR/medcezir",
   "external_ids": {
     "imdb": "tt3150586",
     "tmdb": "61867",
@@ -104,7 +111,7 @@
     {
       "source": "wikidata",
       "id": "Q15220426",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -218,6 +225,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -278,6 +288,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -333,6 +346,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

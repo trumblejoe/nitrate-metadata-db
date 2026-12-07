@@ -24,6 +24,21 @@
     "zh-Hans": "米克·杰克逊",
     "zh-Hant": "米克·傑克遜"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "Jackson"
+    },
+    {
+      "lang": "ru",
+      "name": "Джексон, Мик"
+    },
+    {
+      "lang": "ru",
+      "name": "Джексон Мик"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1943-10-04",
   "birth_place": "Grays",
   "biography": {
@@ -38,7 +53,7 @@
     {
       "source": "wikidata",
       "id": "Q703492",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +78,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +147,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

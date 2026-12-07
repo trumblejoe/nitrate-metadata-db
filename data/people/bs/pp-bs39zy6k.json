@@ -6,6 +6,17 @@
     "es": "Andrew Dettmann",
     "nl": "Andrew Dettmann"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Andy Dettmann"
+    },
+    {
+      "lang": "en",
+      "name": "Andrew Dettman"
+    }
+  ],
+  "gender": "male",
   "external_ids": {
     "wikidata": "Q59208764"
   },
@@ -13,11 +24,14 @@
     {
       "source": "wikidata",
       "id": "Q59208764",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
@@ -30,6 +44,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

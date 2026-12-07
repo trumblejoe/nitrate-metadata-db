@@ -16,6 +16,7 @@
     "ru": "Оливер Бокельберг",
     "sv": "Oliver Bokelberg"
   },
+  "gender": "male",
   "birth_date": "1964-12-21",
   "birth_place": "Hamburg",
   "external_ids": {
@@ -27,7 +28,7 @@
     {
       "source": "wikidata",
       "id": "Q2020093",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -44,6 +45,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {

@@ -15,6 +15,7 @@
     "ru": "Лиэнн Уэлэм",
     "sv": "Leanne Welham"
   },
+  "gender": "female",
   "external_ids": {
     "imdb": "nm2801121",
     "tmdb": "1264800",
@@ -24,7 +25,7 @@
     {
       "source": "wikidata",
       "id": "Q98960465",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -35,6 +36,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {

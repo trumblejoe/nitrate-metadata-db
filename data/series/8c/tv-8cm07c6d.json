@@ -78,6 +78,7 @@
     "vi": "Elena xứ Avalor (Tiếng Anh: Elena of Avalor) là một bộ phim truyền hình của Mỹ được bắt đầu phát sóng trên Disney Channel vào ngày 22 tháng 7 năm 2016. Bộ phim kể về một công chúa Latina và gia đình của cô ấy, phim lấy bối cảnh giống như Sofia the First của Disney Junior.",
     "zh": "《艾蓮娜公主》（英語：Elena of Avalor）是美國的電腦動畫電視卡通，因為加拿大的需求，在2016年6月20日開始播放，在7月1日在網路上播放，在稍早的同年6月22日曾在美國的迪士尼頻道播放過電視首映。此一系列的主題是拉丁裔的公主艾蓮娜以及她的家庭，故事延續著Disney Junior的卡通《小公主蘇菲亞》。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2016-07-22",
   "last_aired": "2020-08-23",
@@ -87,12 +88,16 @@
   "networks": [
     "Disney Channel"
   ],
+  "studios": [
+    "Disney Television Animation"
+  ],
   "genres": [
     "comedy",
     "fantasy",
     "adventure",
     "musical"
   ],
+  "homepage": "http://lol.disney.com/characters/elena-of-avalor",
   "external_ids": {
     "imdb": "tt4549142",
     "tmdb": "67175",
@@ -3538,7 +3543,7 @@
     {
       "source": "wikidata",
       "id": "Q24574641",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -3677,6 +3682,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -3755,6 +3763,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -3831,6 +3842,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

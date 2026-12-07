@@ -5,6 +5,7 @@
     "es": "Dorothea Ellerby",
     "nl": "Dorothea Ellerby"
   },
+  "gender": "female",
   "external_ids": {
     "imdb": "nm3725205",
     "wikidata": "Q26197563"
@@ -13,7 +14,7 @@
     {
       "source": "wikidata",
       "id": "Q26197563",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -21,6 +22,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.en": {

@@ -76,6 +76,7 @@
     "uk": "Скандал (англ. Scandal) — американський політичний трилер-телесеріал телемережі ABC. Концепція телесеріалу належить відомій сценаристці Шонді Раймс, яка є співпродюсером серіалу разом з Бетсі Бірс (англ. Betsy Beers). Прем'єра серіалу у США відбулась 5 квітня 2012 на телеканалі ABC. Головною героїнею є Олівія Поуп, чию роль виконує Керрі Вашингтон. Основою для створення цієї постаті стала колишня прес-помічниця в адміністрації Джорджа Буша Джуді Сміт, яка заснувала свою компанію кризового менеджменту і одночасно є піар-менеджером, телепродюсером, зокрема даного серіалу. Жодна історія чи дійова особа серіалу не має нічого спільного з реальним життям Джуді Сміт.",
     "zh": "《丑闻》（英語：Scandal）是一部由珊達·萊梅斯创造的美国电视剧。由2012年4月5日（第一季）起在美国广播公司播出，至2018年4月19日（第七季）終結。奧利維亞·卡洛琳·波普的經歷是根據時任美國總統喬治·赫伯特·華克·布希政府擔任副白宮新聞秘書的茱蒂·史密斯部份個人經歷改編而成。茱迪亦是本劇製作人。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2012-04-05",
   "last_aired": "2018-04-19",
@@ -85,11 +86,15 @@
   "networks": [
     "American Broadcasting Company"
   ],
+  "studios": [
+    "ShondaLand"
+  ],
   "genres": [
     "drama",
     "thriller"
   ],
   "runtime_minutes": 42,
+  "homepage": "https://abc.go.com/shows/scandal",
   "external_ids": {
     "imdb": "tt1837576",
     "tmdb": "39269",
@@ -6852,12 +6857,44 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-3wq9tp14",
+      "title": {
+        "en": "The Secret is Out"
+      },
+      "aired": "2013-10-03",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Scandal episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-3wq9tp14"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -7017,14 +7054,20 @@
             "ep-nddxbxvc"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-3wq9tp14": {
+          "airs_before_season": 3,
+          "airs_before_episode": 2
+        }
+      }
     }
   },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q1525645",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -7048,8 +7091,13 @@
     },
     {
       "source": "wikipedia:en",
+      "id": "List of Scandal episodes",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
       "id": "Scandal (TV series)",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -7178,6 +7226,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -7185,7 +7236,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -7266,6 +7317,9 @@
       "source": "wikidata"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -7353,6 +7407,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

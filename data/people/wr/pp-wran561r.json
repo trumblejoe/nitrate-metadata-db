@@ -20,6 +20,13 @@
     "ru": "Ларри Кларк",
     "sv": "Larry Clarke"
   },
+  "other_names": [
+    {
+      "lang": "cs",
+      "name": "Lawrence Joseph Clarke"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1964-02-08",
   "birth_place": "Baltimore",
   "external_ids": {
@@ -31,7 +38,7 @@
     {
       "source": "wikidata",
       "id": "Q2146011",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     }
   ],
   "provenance": {
@@ -48,6 +55,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -102,6 +112,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

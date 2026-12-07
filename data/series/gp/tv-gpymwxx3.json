@@ -56,6 +56,7 @@
     "uk": "«Темні матерії» (також «Його темні матеріали», «Темні початки», «Піраньї тьми» англ. His Dark Materials) — фентезійний телесеріал за мотивами однойменної трилогії Філіпа Пулмана. Серіал розроблено компаніями BBC Studios, New Line Cinema і Bad Wolf на замовлення BBC One і HBO, HBO також займається його міжнародним розповсюдженням.",
     "zh": "《黑暗元素》（英語：His Dark Materials）是一部英國奇幻冒險電視劇，改編自菲力普·普曼的同名系列小說。本劇由新線影業和Bad Wolf公司製作，於BBC One首播。HBO負責劇集在美國播放和國際發行。第一季共8集，於2019年11月3日在BBC首播，次日在HBO首播。在劇集首播前，BBC續訂第二季，共7集。第二季於2020年11月8日在英國的BBC One首播，2020年11月16日在美國的HBO和HBO Max首播。2020年12月，續訂第三季，共8集。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2019-11-03",
   "last_aired": "2022-12-18",
@@ -67,11 +68,18 @@
     "BBC One",
     "HBO"
   ],
+  "studios": [
+    "BBC",
+    "New Line Cinema",
+    "BBC Studios",
+    "Bad Wolf"
+  ],
   "genres": [
     "fantasy",
     "family",
     "adventure"
   ],
+  "homepage": "https://www.bbc.co.uk/programmes/m000b1v2",
   "external_ids": {
     "imdb": "tt5607976",
     "tmdb": "68507",
@@ -1318,7 +1326,7 @@
     {
       "source": "wikidata",
       "id": "Q56195117",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:ar",
@@ -1442,6 +1450,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1511,6 +1522,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -1566,6 +1580,9 @@
       "source": "wikidata"
     },
     "title.zh": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }
