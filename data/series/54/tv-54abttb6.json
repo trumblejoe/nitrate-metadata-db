@@ -8595,12 +8595,116 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-rk78g679",
+      "title": {
+        "en": "Behind the Walls"
+      },
+      "overview": {
+        "en": "The first special episode recaps the first seven episodes of the first season. It also includes making-of footage, cast interviews and background information on the show and the main characters. In the United States and United Kingdom, this episode was shown after the seventh episode, \"Riots, Drills and the Devil (Part 2)\", while in Australia, a slightly edited version of this special aired on April 12, 2006 in between episodes 10 and 11. This episode was released on an exclusive DVD that could only be received at Target with the purchase of the Season 1 DVD in the United States."
+      },
+      "aired": "2005-10-11",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Prison Break episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-sn304ed3",
+      "title": {
+        "en": "The Road to Freedom"
+      },
+      "overview": {
+        "en": "Aired prior to the fourteenth episode, the second special episode previews the remaining episodes of the season. It also features interviews with cast members Wentworth Miller, Dominic Purcell, Sarah Wayne Callies, William Fichtner, Wade Williams, Paul Adelstein, Robert Knepper and Silas Weir Mitchell."
+      },
+      "aired": "2007-01-08",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Prison Break episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-h52jz10p",
+      "title": {
+        "en": "Access All Areas"
+      },
+      "overview": {
+        "en": "The third special episode was aired only on Sky1 in the United Kingdom. Like the other two special episodes, it focuses on the beginning of its season. It includes making-of footage and interviews with the cast, and also provides additional background information on the show and the new main characters."
+      },
+      "aired": "2007-09-23",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Prison Break episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-rk78g679",
+            "ep-sn304ed3",
+            "ep-h52jz10p"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -8716,7 +8820,21 @@
             "ep-9q68hahc"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-h52jz10p": {
+          "airs_before_season": 3,
+          "airs_before_episode": 2
+        },
+        "ep-rk78g679": {
+          "airs_before_season": 1,
+          "airs_before_episode": 8
+        },
+        "ep-sn304ed3": {
+          "airs_before_season": 2,
+          "airs_before_episode": 14
+        }
+      }
     }
   },
   "sources": [
@@ -8752,8 +8870,13 @@
     },
     {
       "source": "wikipedia:en",
+      "id": "List of Prison Break episodes",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
       "id": "Prison Break",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -8899,7 +9022,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"

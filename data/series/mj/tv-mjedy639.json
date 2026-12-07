@@ -12509,12 +12509,83 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-mjzkyka9",
+      "title": {
+        "en": "Game of Thrones: A Day in the Life"
+      },
+      "overview": {
+        "en": "A half-hour documentary that covered one day of production of season 5 on three sets in Belfast, Dubrovnik and Osuna from the viewpoint of key crew members."
+      },
+      "aired": "2015-02-08",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Game of Thrones episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-terz6ytt",
+      "title": {
+        "en": "Game of Thrones: The Last Watch"
+      },
+      "overview": {
+        "en": "A two-hour documentary which documents the making of season eight."
+      },
+      "aired": "2019-05-26",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Game of Thrones episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-mjzkyka9",
+            "ep-terz6ytt"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -12628,7 +12699,15 @@
             "ep-bm1zdsxd"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-mjzkyka9": {
+          "airs_after_season": 4
+        },
+        "ep-terz6ytt": {
+          "airs_after_season": 8
+        }
+      }
     }
   },
   "sources": [
@@ -12665,7 +12744,12 @@
     {
       "source": "wikipedia:en",
       "id": "Game of Thrones",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Game of Thrones episodes",
+      "retrieved": "2026-12-07"
     },
     {
       "source": "wikipedia:es",
@@ -12814,7 +12898,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
