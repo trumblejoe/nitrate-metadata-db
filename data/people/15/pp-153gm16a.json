@@ -9,6 +9,37 @@
     "zh": "伊利亚·波波夫",
     "zh-Hant": "伊利亞·波波夫"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Ilja Popow"
+    },
+    {
+      "lang": "ru",
+      "name": "Илья Попов"
+    },
+    {
+      "lang": "ru",
+      "name": "Попов, Илья Александрович"
+    },
+    {
+      "lang": "ru",
+      "name": "Попов, Илья"
+    },
+    {
+      "lang": "uk",
+      "name": "Ілля Попов"
+    },
+    {
+      "lang": "uk",
+      "name": "Попов, Ілля Олександрович"
+    },
+    {
+      "lang": "uk",
+      "name": "Попов, Ілля"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1978-02-08",
   "birth_place": "Saint Petersburg",
   "external_ids": {
@@ -39,6 +70,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -58,6 +92,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

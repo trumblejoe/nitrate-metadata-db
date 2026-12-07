@@ -6,6 +6,17 @@
     "es": "Aleksey Lebedev",
     "ru": "Лебедев, Алексей Владимирович"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Aleksey Vladimirovich Lebedev"
+    },
+    {
+      "lang": "de",
+      "name": "Alexei Lebedew"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1973-05-29",
   "birth_place": "Murmansk",
   "biography": {
@@ -43,6 +54,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -53,6 +67,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

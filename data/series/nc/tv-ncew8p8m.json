@@ -63,6 +63,7 @@
     "vi": "BoJack Horseman là một bộ phim truyền hình trực tuyến hài-chính kịch đen hoạt hình dành cho người lớn của Hoa Kỳ được sáng tạo bởi Raphael Bob-Waksberg. Phim có sự tham gia lồng tiếng của dàn diễn viên thực lực bao gồm Will Arnett, Amy Sedaris, Alison Brie, Paul F. Tompkins và Aaron Paul. Lấy bối cảnh chủ yếu ở Hollywood, loạt phim kể về câu chuyện của một chú ngựa được 'nhân hóa' có tên là BoJack Horseman (Arnett), cựu siêu sao hết thời của các chương trình hài kịch tình huống những năm 1990, hắn đang lên kế hoạch cho sự trở lại lần nữa để tìm kiếm ánh hào quang một thời lẫy lừng trong quá khứ. Hành trình của BoJack được kể lại trong cuốn tự truyện của nữ nhà văn Diane Nguyen (Brie). Xuyên suốt quá trình đó, hắn phải tranh chấp với người đại diện là Công Chúa Carolyn (Sedaris), bạn cùng phòng Todd Chavez (Paul) và đối thủ cũ Peanutbutter (Tompkins) cũng như cuộc tranh đấu nội tâm với chứng bệnh trầm cảm và nghiện ngập. Series được thiết kế bởi họa sĩ hoạt hình Lisa Hanawalt, bạn thân từ thời trung học của đạo diễn Bob-Waksberg và trước đó họ cũng đã từng cộng tác trong dự án truyện tranh trực tuyến Tip Me Over, Pour Me Out.",
     "zh": "《马男波杰克》（英語：BoJack Horseman）是由拉斐爾·鮑伯-華克斯伯格创作，于2014年8月22日在Netflix開播的成人喜劇動畫。剧中的人物形象由曾與鮑伯-華克斯伯格合作過網路漫畫的麗莎·海納華茲创作。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2014-08-22",
   "last_aired": "2020-01-31",
@@ -71,6 +72,10 @@
   ],
   "networks": [
     "Netflix"
+  ],
+  "studios": [
+    "ShadowMachine",
+    "The Tornante Company"
   ],
   "genres": [
     "animation",
@@ -4202,12 +4207,81 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-6x5ft8f9",
+      "title": {
+        "de": "Sabrinas Weihnachtswunsch",
+        "en": "Sabrina's Christmas Wish",
+        "es": "BoJack Horseman Christmas Special: Sabrina's Christmas Wish",
+        "hu": "Sabrina karácsonyi kívánsága",
+        "ja": "ボージャック・ホースマン 〜サブリナのクリスマスの願い"
+      },
+      "overview": {
+        "en": "BoJack and Todd watch a Christmas episode of Horsin' Around titled \"Sabrina's Christmas Wish\". In the episode, BoJack's youngest adopted daughter, Sabrina, upon discovering Santa's existence, decides to wish for her parents to be alive again. When the ending brings much confusion to Todd, an initially skeptical BoJack suggests they watch the series' eight other Christmas specials."
+      },
+      "aired": "2014-12-19",
+      "kind": "special",
+      "external_ids": {
+        "imdb": "tt4294938",
+        "wikidata": "Q51455692"
+      },
+      "sources": [
+        {
+          "source": "wikidata",
+          "id": "Q51455692",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "source": "wikipedia:en",
+          "id": "List of BoJack Horseman episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikidata"
+        },
+        "external_ids.imdb": {
+          "source": "wikidata"
+        },
+        "external_ids.wikidata": {
+          "source": "wikidata"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.de": {
+          "source": "wikidata"
+        },
+        "title.en": {
+          "source": "wikidata"
+        },
+        "title.es": {
+          "source": "wikidata"
+        },
+        "title.hu": {
+          "source": "wikidata"
+        },
+        "title.ja": {
+          "source": "wikidata"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-6x5ft8f9"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -4314,7 +4388,12 @@
             "ep-8ykyjx3r"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-6x5ft8f9": {
+          "airs_after_season": 1
+        }
+      }
     }
   },
   "sources": [
@@ -4351,6 +4430,11 @@
     {
       "source": "wikipedia:en",
       "id": "BoJack Horseman",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of BoJack Horseman episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -4487,7 +4571,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -4573,6 +4657,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -4652,6 +4739,9 @@
       "source": "wikidata"
     },
     "title.zh-Hans": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

@@ -115,6 +115,7 @@
     "vi": "Danny Phantom là bộ phim hoạt hình 53 tập về Danny Fenton - một cậu bé 14 tuổi nửa người, nửa ma. Phần lớn các tập phim diễn ra ở Amity Park. Bộ phim được chiếu lần đầu trên đài Nickelodeon; tác giả là Butch Hartman.",
     "zh": "《幻影丹尼》（英語：Danny Phantom and the Real Ghostbreakers）是美國動畫動作冒險的電視節目，由尼克兒童頻道的布奇·哈特曼製作。該系列影集講述了一個十幾歲的男孩，他在一次意外事故之後，在人類界與幽靈界之間建立了不可預測的門戶，成為了人與幽靈的混合體，並承擔著拯救他的城鎮的任務。從後來使用不斷發展的各種超自然力量進行的幽靈攻擊。他的兩個最好的朋友山姆和塔克幫助他完成了自己的追求，後來，他的姐姐賈絲在整個系列的大部分活動中都是唯一了解他雙重人生的人 。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2004-04-03",
   "last_aired": "2007-08-24",
@@ -126,6 +127,10 @@
     "Nickelodeon",
     "Nicktoons"
   ],
+  "studios": [
+    "Nickelodeon Animation Studio",
+    "Billionfold Inc."
+  ],
   "genres": [
     "fantasy",
     "adventure",
@@ -135,6 +140,7 @@
     "children"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://www.nick.com/danny-phantom/",
   "external_ids": {
     "imdb": "tt0366005",
     "tmdb": "2309",
@@ -2423,12 +2429,44 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-0v0exscr",
+      "title": {
+        "en": "The Fairly Odd Phantom"
+      },
+      "aired": "2017-02-21",
+      "kind": "webisode",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Danny Phantom episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-0v0exscr"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -2497,7 +2535,12 @@
             "ep-2yxfpnen"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-0v0exscr": {
+          "airs_after_season": 3
+        }
+      }
     }
   },
   "sources": [
@@ -2529,6 +2572,11 @@
     {
       "source": "wikipedia:en",
       "id": "Danny Phantom",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of Danny Phantom episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -2658,6 +2706,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2665,7 +2716,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -2746,6 +2797,9 @@
       "source": "wikidata"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -2830,6 +2884,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

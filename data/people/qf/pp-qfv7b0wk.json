@@ -4,6 +4,21 @@
     "en": "Dmitri Yakovenko",
     "ru": "Дмитрий Петрович Яковенко"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Яковенко, Дмитрий"
+    },
+    {
+      "lang": "ru",
+      "name": "Яковенко, Дмитрий Петрович"
+    },
+    {
+      "lang": "ru",
+      "name": "Дмитрий Яковенко"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1981-05-16",
   "birth_place": "Oral",
   "external_ids": {
@@ -30,10 +45,16 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.en": {
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

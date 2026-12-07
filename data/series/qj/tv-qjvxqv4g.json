@@ -61,6 +61,7 @@
     "vi": "Smeshariki (tiếng Nga: Смешарики, Xmê-xa-ri-ki, viết tắt của смешные шарики / Những trái bóng vui nhộn) là serie phim hoạt hình vui nhộn dành cho trẻ em và các bậc phụ huynh của Truyền hình Nga. Bộ phim là một phần trong dự án văn hóa - giáo dục \"Một thế giới không bạo lực\" (Мир без насилия) nằm dưới sự hỗ trợ của Bộ Văn hóa Liên bang Nga.",
     "zh": "《开心球》（俄語：Смешарики）是俄罗斯电视动画，主要针对3至8岁的儿童，每集6分钟30秒。内容讲述了一群球形拟人化生物的冒险故事。动画中的角色会陷入儿童在生活中可能遇到的各种情境。该系列由萨拉瓦特·沙伊赫努罗夫、伊利亚·波波夫、阿纳托利·普罗霍罗夫、安娜·马尔吉诺娃和伊戈尔·舍夫丘克共同创作。《开心球》共七季，自 2004 年 5 月 17 日起播出。前四季一直播至 2012 年，随后停播。"
   },
+  "type": "scripted",
   "first_aired": "2004-05-17",
   "countries": [
     "RU"
@@ -86,6 +87,10 @@
     "K2",
     "Pixel TV"
   ],
+  "studios": [
+    "Petersburg Animation Studio",
+    "Master-film"
+  ],
   "genres": [
     "children",
     "comedy",
@@ -93,6 +98,7 @@
     "family"
   ],
   "runtime_minutes": 6,
+  "homepage": "http://www.smeshariki.ru/",
   "external_ids": {
     "imdb": "tt0853174",
     "tmdb": "6589",
@@ -10314,12 +10320,168 @@
           "source": "wikipedia:en"
         }
       }
+    },
+    {
+      "id": "ep-54x6759n",
+      "title": {
+        "en": "KikoRiki: Team Invincible",
+        "ru": "Смешарики. Начало"
+      },
+      "aired": "2011-12-22",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of KikoRiki episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        },
+        "title.ru": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-mf4g458f",
+      "title": {
+        "en": "KikoRiki: Legend of the Golden Dragon",
+        "ru": "Смешарики. Легенда о золотом драконе"
+      },
+      "aired": "2016-03-17",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of KikoRiki episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        },
+        "title.ru": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-tbmhsent",
+      "title": {
+        "en": "KikoRiki: Déjà Vu",
+        "ru": "Смешарики. Дежавю"
+      },
+      "aired": "2018-04-26",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of KikoRiki episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        },
+        "title.ru": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-7fqyxnr7",
+      "title": {
+        "en": "KikoRiki through the Universes",
+        "ru": "Смешарики сквозь вселенные"
+      },
+      "aired": "2026-08-06",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of KikoRiki episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        },
+        "title.ru": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-r35x8602",
+      "title": {
+        "en": "KikoRiki through the Universes 2",
+        "ru": "Смешарики сквозь вселенные 2"
+      },
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of KikoRiki episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        },
+        "title.ru": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-54x6759n",
+            "ep-mf4g458f",
+            "ep-tbmhsent",
+            "ep-7fqyxnr7",
+            "ep-r35x8602"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -10739,7 +10901,24 @@
             "ep-gzyvbzn8"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-54x6759n": {
+          "airs_before_season": 2,
+          "airs_before_episode": 104
+        },
+        "ep-7fqyxnr7": {
+          "airs_after_season": 4
+        },
+        "ep-mf4g458f": {
+          "airs_before_season": 3,
+          "airs_before_episode": 66
+        },
+        "ep-tbmhsent": {
+          "airs_before_season": 3,
+          "airs_before_episode": 70
+        }
+      }
     }
   },
   "sources": [
@@ -10855,6 +11034,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -10907,6 +11089,9 @@
       "source": "wikipedia:zh"
     },
     "runtime_minutes": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.de": {
@@ -10967,6 +11152,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

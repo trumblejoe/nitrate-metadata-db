@@ -6,6 +6,21 @@
     "nl": "Igor Michaylovitsj Sjevtsjoek",
     "ru": "Шевчук, Игорь Михайлович"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Igor Mikhaylovich Shevchuk"
+    },
+    {
+      "lang": "de",
+      "name": "Igor Schewtschuk"
+    },
+    {
+      "lang": "nl",
+      "name": "Игорь Михайлович Шевчук"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1960-08-17",
   "birth_place": "Saint Petersburg",
   "external_ids": {
@@ -28,6 +43,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -38,6 +56,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

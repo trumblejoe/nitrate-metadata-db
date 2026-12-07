@@ -7,6 +7,25 @@
     "fr": "Roman Sokolov",
     "ru": "Соколов, Роман Вячеславович"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Roman Vyacheslavovich Sokolov"
+    },
+    {
+      "lang": "ru",
+      "name": "Соколов, Роман"
+    },
+    {
+      "lang": "ru",
+      "name": "Рома́н Вячесла́вович Со́колов"
+    },
+    {
+      "lang": "ru",
+      "name": "Рома́н Со́колов"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1976-03-29",
   "birth_place": "Obninsk",
   "external_ids": {
@@ -37,6 +56,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -50,6 +72,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

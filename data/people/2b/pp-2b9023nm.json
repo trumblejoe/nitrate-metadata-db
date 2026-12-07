@@ -17,6 +17,13 @@
     "sv": "Jim Storm",
     "zh": "吉姆·斯托姆"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "James Storm"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1943-08-12",
   "birth_place": "Highland Park",
   "biography": {
@@ -56,6 +63,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -101,6 +111,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

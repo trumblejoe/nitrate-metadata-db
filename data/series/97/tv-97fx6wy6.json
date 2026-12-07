@@ -75,6 +75,7 @@
     "vi": "The Suite Life on Deck (tạm dịch: Cuộc sống thượng hạng trên tàu) là một phụ bản của bộ phim truyền hình nhiều tập Mỹ The Suite Life of Zack & Cody được phát sóng trên kênh Disney Channel. Lần này, cặp sinh đôi nghịch ngợm Zack & Cody Martin cùng nữ thừa kế khách sạn Tipton - London Tipton chuyển đến một ngôi nhà mới: con tàu S.S. Tipton, nơi họ tham gia các lớp học của trường Seven Seas, gặp Bailey Pickett. Ngài Moseby trở thành quản lý tàu. Con tàu đi khắp thế giới đến những quốc gia như Ý, Hà Lan, Ấn Độ, Anh,... nơi các nhân vật tiếp xúc với các nền văn hóa mới, có những trải nghiệm mới, và tiếp tục vướng vào những rắc rối dở khóc dở cười.",
     "zh": "《小查與寇弟的頂級遊輪生活》（英語：The Suite Life on Deck）為美國情境喜劇，也是迪士尼原創影集《小查與寇弟的頂級生活》（The Suite Life of Zack And Cody）的續作及姊妹作，從2008年9月26號在迪士尼頻道開播，播至2011年5月6號完結，共計三季。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2008-09-19",
   "last_aired": "2011-05-06",
@@ -85,10 +86,17 @@
     "Disney Channel",
     "American Broadcasting Company"
   ],
+  "studios": [
+    "It's a Laugh Productions",
+    "ABC Studios",
+    "ABC Signature",
+    "American Broadcasting Company"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 22,
+  "homepage": "http://movies.disney.com/the-suite-life-on-deck",
   "external_ids": {
     "imdb": "tt1181917",
     "tmdb": "15079",
@@ -3320,12 +3328,50 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-msjx0pjy",
+      "title": {
+        "en": "The Suite Life Movie"
+      },
+      "overview": {
+        "en": "Cody plans to intern at a Marine Biology Lab in order to earn a scholarship to Yale, but the plans go off the rails when Zack causes a billion dollar wreck of two submarines. After Cody denounces his brother, both twins get an opportunity to participate in the Gemini Project, where twins are studied in order to create an emotional bond between people with the hopes of putting an end to evil in the world. Throughout the project, the twins develop connections, which allows them to understand each other better. Little did they know, the project has an evil intention. Note: The events of the movie take place before the \"Graduation on Deck\" episode."
+      },
+      "aired": "2011-03-25",
+      "kind": "film",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of The Suite Life on Deck episodes",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
       "seasons": [
+        {
+          "number": 0,
+          "episodes": [
+            "ep-msjx0pjy"
+          ]
+        },
         {
           "number": 1,
           "episodes": [
@@ -3412,7 +3458,13 @@
             "ep-246xwsdw"
           ]
         }
-      ]
+      ],
+      "specials": {
+        "ep-msjx0pjy": {
+          "airs_before_season": 3,
+          "airs_before_episode": 22
+        }
+      }
     }
   },
   "sources": [
@@ -3444,6 +3496,11 @@
     {
       "source": "wikipedia:el",
       "id": "Ζακ και Κόντι, εν πλω",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "List of The Suite Life on Deck episodes",
       "retrieved": "2026-12-07"
     },
     {
@@ -3578,6 +3635,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -3585,7 +3645,7 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "wikidata"
+      "source": "wikipedia:en"
     },
     "original_language": {
       "source": "wikidata"
@@ -3671,6 +3731,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -3750,6 +3813,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

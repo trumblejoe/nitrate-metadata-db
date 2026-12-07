@@ -61,6 +61,7 @@
     "uk": "«Hero Elementary» — канадсько-американський анімаційний телесеріал, створений Twin Cities PBS і Portfolio Entertainment.",
     "vi": "Hero Elementary là một bộ phim truyền hình hoạt hình giáo dục của Mỹ được tạo ra bởi PBS Kids. Hero Elementary đã trở thành một bộ phim thường xuyên vào năm 2020. Chương trình được thực hiện trên mạng truyền hình cáp PBS Kids có liên quan."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2020-06-01",
   "last_aired": "2022-01-04",
@@ -71,10 +72,15 @@
   "networks": [
     "PBS Kids"
   ],
+  "studios": [
+    "Minnesota PBS",
+    "Portfolio Entertainment"
+  ],
   "genres": [
     "children",
     "fantasy"
   ],
+  "homepage": "https://pbskids.org/heroelementary",
   "external_ids": {
     "imdb": "tt11452860",
     "tmdb": "104752",
@@ -1191,6 +1197,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -1267,6 +1276,9 @@
       "source": "wikipedia:vi"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -1354,6 +1366,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

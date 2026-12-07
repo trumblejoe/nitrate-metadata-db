@@ -170,6 +170,7 @@
     "uk": "«Маппет-шоу» (англ. The Muppet Show) — англо-американська телевізійна гумористична програма, створена Джимом Хенсоном. Виходила в 1976—1981 роках. Основними дійовими особами були ляльки-маппети.",
     "zh": "《大青蛙布偶秀》（英語：The Muppet Show）是一個由吉姆·亨森（Jim Henson）和他的小組製作的布偶（Muppet）所演出的電視節目，播出時間為1976年到1981年。雖然這個具有創意的節目帶有美國風格，吉姆·亨森卻沒有辦法讓這個節目在美國本土製作，而是說服了英國聯合電視網（Associated Television Network）的路·葛瑞德（Lew Grade）讓他在英國製作這個節目。在美國這個節目採用聯賣（syndication）方式播出，在英國則是由獨立電視網（ITV）播出。台灣的中華電視公司曾在約1980年代於每週日上午播出。"
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "1976-09-05",
   "last_aired": "1981-05-23",
@@ -180,10 +181,18 @@
   "networks": [
     "ITV"
   ],
+  "studios": [
+    "ATV",
+    "France Régions 3",
+    "RTVE",
+    "The Jim Henson Company",
+    "CBS Television Stations"
+  ],
   "genres": [
     "comedy"
   ],
   "runtime_minutes": 30,
+  "homepage": "http://muppets.go.com/main.html",
   "external_ids": {
     "imdb": "tt0074028",
     "tmdb": "4459",
@@ -437,6 +446,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "homepage": {
+      "source": "wikidata"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -524,6 +536,9 @@
     "status": {
       "source": "wikidata"
     },
+    "studios": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -603,6 +618,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

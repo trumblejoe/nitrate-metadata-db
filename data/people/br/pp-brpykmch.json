@@ -10,6 +10,25 @@
     "zh": "玛丽娜·兰达",
     "zh-Hant": "瑪琳娜·蘭達"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Marina Anatolyevna Landa"
+    },
+    {
+      "lang": "ru",
+      "name": "Марина Ланда"
+    },
+    {
+      "lang": "ru",
+      "name": "Ланда, Марина Анатольевна"
+    },
+    {
+      "lang": "uk",
+      "name": "Ланда, Марина Анатоліївна"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1960-07-11",
   "birth_place": "Saint Petersburg",
   "external_ids": {
@@ -40,6 +59,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -62,6 +84,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

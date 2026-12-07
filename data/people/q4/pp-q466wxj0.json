@@ -13,6 +13,13 @@
     "sv": "Eugena Washington",
     "zh": "尤珍娜·華盛頓"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Вашингтон, Юджина"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1984-10-08",
   "birth_place": "Palmdale",
   "biography": {
@@ -54,6 +61,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.da": {
       "source": "wikidata"
     },
@@ -85,6 +95,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

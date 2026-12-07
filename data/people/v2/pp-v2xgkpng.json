@@ -8,6 +8,25 @@
     "ru": "Васильев, Сергей Александрович",
     "uk": "Васильєв, Сергій Олександрович"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Sergey Aleksandrovich Vasiliev"
+    },
+    {
+      "lang": "ru",
+      "name": "Александр Пара"
+    },
+    {
+      "lang": "uk",
+      "name": "Сергій Васильєв"
+    },
+    {
+      "lang": "ru",
+      "name": "Сергей Александрович Васильев"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1974-10-21",
   "birth_place": "Saint Petersburg",
   "external_ids": {
@@ -38,6 +57,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -54,6 +76,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
