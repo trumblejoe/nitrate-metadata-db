@@ -1,0 +1,36 @@
+{
+  "id": "pp-h3krjhvh",
+  "name": {
+    "nl": "Rafael Silva"
+  },
+  "gender": "male",
+  "external_ids": {
+    "imdb": "nm9770180",
+    "tmdb": "2503394",
+    "wikidata": "Q141970131"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q141970131",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.nl": {
+      "source": "wikidata"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "pp-t5xbxdmg",
+  "name": {
+    "en": "Megan Northam",
+    "fr": "Megan Northam"
+  },
+  "gender": "female",
+  "birth_date": "1995",
+  "birth_place": "Nantes",
+  "biography": {
+    "en": "Megan Northam is a French actress. She was nominated for the 2025 César Award for Best Female Revelation for her role in the film Rabia (2024)."
+  },
+  "external_ids": {
+    "imdb": "nm5159790",
+    "tmdb": "1367720",
+    "wikidata": "Q123741726"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q123741726",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Megan Northam",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.fr": {
+      "source": "wikidata"
+    }
+  }
+}
