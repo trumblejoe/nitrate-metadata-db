@@ -17,6 +17,8 @@ private val USAGE = """Nitrate Metadata DB tools
   nmdb format [repo]         rewrite every data file in its canonical form
   nmdb build [repo] [out]    validate, then build the SQLite database, its .gz and manifest
                              into out (default build/release)
+  nmdb patch <previous> <out>  the update file from the previous release's database to the
+                             one build wrote into out, named in its manifest
   nmdb new-id tv|mv|pp|ep    print a new id, and where its file goes
   nmdb import series|movie <Wikidata item>...
                              import or update entries from Wikidata and Wikipedia, with the
@@ -68,6 +70,7 @@ fun main(args: Array<String>) {
     when (args.firstOrNull()) {
         "validate" -> exitProcess(runValidate(root))
         "format" -> exitProcess(runFormat(root))
+        "patch" -> exitProcess(runPatch(args.getOrNull(1), args.getOrNull(2)))
         "build" -> exitProcess(runBuild(root, args.getOrNull(2)?.let { Path(it) } ?: root.resolve("build/release")))
         "new-id" -> exitProcess(runNewId(args.getOrNull(1)))
         "import" -> exitProcess(runImport(args.drop(1)))
@@ -382,6 +385,17 @@ private fun runImport(all: List<String>): Int {
     }
     println("Checking the result:")
     return runValidate(root)
+}
+
+private fun runPatch(previous: String?, out: String?): Int {
+    if (previous == null || out == null || !Path(previous).exists()) {
+        println("patch needs the previous release's database and the folder build wrote: patch previous/nitrate-metadata.sqlite build/release")
+        return 2
+    }
+    return when (val outcome = writePatch(Path(previous), Path(out))) {
+        is PatchOutcome.Written -> { println("Wrote ${outcome.patch.file} (${outcome.patch.size} bytes), from ${outcome.patch.from}"); 0 }
+        is PatchOutcome.Skipped -> { println("No update file: ${outcome.reason}. Servers download the whole database."); 0 }
+    }
 }
 
 private fun runRemoveSource(source: String?, root: Path): Int {

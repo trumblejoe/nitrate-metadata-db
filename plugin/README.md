@@ -16,7 +16,7 @@ dotnet test plugin/Nitrate.MetadataDb.Tests
 | Metadata providers for series, seasons, episodes, movies and people (no images, community or critic ratings, or air days and times: the database has none) | `Providers/` |
 | The `NitrateDb` id in Jellyfin's metadata editor, and a link to the entry's file | `Providers/ExternalIds.cs` |
 | Reading the database | `Database/MetadataDatabase.cs` |
-| Updating it from the latest release (checked against the manifest's hashes before it replaces the copy in use) | `Database/DatabaseUpdater.cs`, the scheduled task *Update the Nitrate Metadata DB* |
+| Updating it from the latest release: with the update files since the copy in use where it can, else the whole database (checked against the manifest's hashes before it replaces the copy in use; [update files](../docs/database.md#update-files)) | `Database/DatabaseUpdater.cs`, `Database/DatabasePatch.cs`, the scheduled task *Update the Nitrate Metadata DB* |
 | Signing in to GitHub (device flow), kept on the server in its own owner-only file | `GitHub/` |
 | The dashboard page and the admin API (`/NitrateMetadataDb/...`) for Nitrate | `Configuration/configPage.html`, `Api/` |
 | Reviewing entries: values and their sources, gaps, coverage of the libraries | `Api/ReviewController.cs`, `Api/Review.cs` |

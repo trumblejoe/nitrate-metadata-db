@@ -40,6 +40,8 @@ data class Manifest(
     val sha256: String,
     val databaseSize: Long,
     val databaseSha256: String,
+    /** A hash of the rows (see [contentSha256]): the same for a fresh download and a patched copy. */
+    val contentSha256: String,
     val sourceCommit: String?,
     val counts: Counts,
     // No defaults: the canonical JSON leaves defaults out, and these must always be written.
@@ -48,6 +50,8 @@ data class Manifest(
     val tdmReservation: String,
     /** The sources the data includes, each with the credit it needs. */
     val sources: List<ManifestSource> = emptyList(),
+    /** The update file from the previous release, when there is one ([writePatch]). */
+    val patch: ManifestPatch? = null,
 )
 
 @Serializable
@@ -82,6 +86,7 @@ fun build(db: Database, out: Path, sourceCommit: String?): Manifest {
         connection.autoCommit = true
         connection.createStatement().use { it.execute("VACUUM") }
     }
+    val content = contentSha256(database)
 
     val archive = out.resolve(ARCHIVE_FILE)
     // No file name or time in the gzip header, so the archive is as reproducible as the database.
@@ -94,6 +99,7 @@ fun build(db: Database, out: Path, sourceCommit: String?): Manifest {
         sha256 = sha256(archive),
         databaseSize = database.fileSize(),
         databaseSha256 = sha256(database),
+        contentSha256 = content,
         sourceCommit = sourceCommit,
         counts = Counts(db.series.size, db.series.values.sumOf { it.episodes.size }, db.movies.size, db.people.size),
         license = LICENSE_ID,

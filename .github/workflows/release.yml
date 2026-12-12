@@ -4,6 +4,10 @@ name: Release
 # Release, but only when the database changed: the build is deterministic, so an unchanged
 # hash means unchanged data. The Jellyfin plugin reads the latest release's manifest from
 #   https://github.com/<owner>/<repo>/releases/latest/download/nitrate-metadata.json
+#
+# Each release also carries an update file (nitrate-metadata.patch.json.gz) with what changed since
+# the release before it, so a server that has that one downloads only the change; its manifest
+# names it (docs/database.md, "Update files"). Without one, servers download the whole database.
 
 # It runs after the Audit workflow (which every push and every import goes through, and which puts
 # back blocked changes) and after the Merge workflow, so what's published has been checked.
@@ -58,12 +62,27 @@ jobs:
             fi
           fi
           echo "publish=true" >> "$GITHUB_OUTPUT"
+      - name: Make the update file
+        if: steps.decide.outputs.publish == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release download --repo "$GITHUB_REPOSITORY" --pattern nitrate-metadata.sqlite.gz --dir previous --clobber 2>/dev/null; then
+            gunzip -f previous/nitrate-metadata.sqlite.gz
+            ./gradlew :tools:run --args="patch previous/nitrate-metadata.sqlite build/release"
+          else
+            echo "No earlier release: no update file."
+          fi
       - name: Publish
         if: steps.decide.outputs.publish == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           manifest=build/release/nitrate-metadata.json
+          files=(build/release/nitrate-metadata.sqlite.gz "$manifest")
+          if [ -f build/release/nitrate-metadata.patch.json.gz ]; then
+            files+=(build/release/nitrate-metadata.patch.json.gz)
+          fi
           tag="data-$(date -u +%Y.%m.%d)-${GITHUB_SHA::7}"
           {
             echo "Database built from ${GITHUB_SHA}."
@@ -77,4 +96,4 @@ jobs:
           } > notes.md
           gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
             --title "Data $(date -u +%Y-%m-%d)" --notes-file notes.md --latest \
-            build/release/nitrate-metadata.sqlite.gz "$manifest"
+            "${files[@]}"

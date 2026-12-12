@@ -4,6 +4,7 @@ using System.Net.Http.Json;
 using System.Security.Cryptography;
 using System.Text.Json;
 using System.Text.Json.Serialization;
+using Microsoft.Data.Sqlite;
 using Microsoft.Extensions.Logging;
 using Nitrate.MetadataDb.Configuration;
 using Nitrate.MetadataDb.GitHub;
@@ -41,6 +42,9 @@ public sealed record DatabaseStatus(Manifest? Installed, DateTimeOffset? LastChe
 public sealed class DatabaseUpdater : IDisposable
 {
     private const string ManifestAsset = "nitrate-metadata.json";
+
+    /// <summary>At most this many update files in a row; a server further behind downloads the whole database.</summary>
+    private const int MaxPatches = 40;
 
     private readonly IHttpClientFactory _http;
     private readonly PluginFiles _files;
@@ -161,6 +165,24 @@ public sealed class DatabaseUpdater : IDisposable
             return new UpdateResult(UpdateOutcome.UpToDate, "The database is up to date. " + Describe(manifest));
         }
 
+        // A patched database has the release's rows but not its bytes: compare the contents. A
+        // manifest from before contents hashes is worked out from the file once.
+        var installedContent = installed is null ? null : installed.ContentSha256 ?? ContentOf(_files.DatabasePath);
+        if (installed is not null && installed.SchemaVersion == manifest.SchemaVersion && installedContent is not null && manifest.ContentSha256 is not null)
+        {
+            if (installedContent == manifest.ContentSha256)
+            {
+                await File.WriteAllTextAsync(_files.ManifestPath, manifestJson, cancellationToken).ConfigureAwait(false);
+                return new UpdateResult(UpdateOutcome.UpToDate, "The database is up to date. " + Describe(manifest));
+            }
+
+            if (await PatchAsync(repository, token, release!, manifest, installedContent, progress, cancellationToken).ConfigureAwait(false) is { } applied)
+            {
+                await File.WriteAllTextAsync(_files.ManifestPath, manifestJson, cancellationToken).ConfigureAwait(false);
+                return new UpdateResult(UpdateOutcome.Updated, $"Updated the database with {applied} update file(s), without downloading it whole. " + Describe(manifest));
+            }
+        }
+
         var archiveAsset = release!.Assets.FirstOrDefault(a => a.Name == manifest.File);
         if (archiveAsset is null)
         {
@@ -223,6 +245,139 @@ public sealed class DatabaseUpdater : IDisposable
         }
     }
 
+    /// <summary>
+    /// Brings the database in use up to <paramref name="manifest"/> with update files, following
+    /// each release's back to the one whose contents the server has. Returns how many were applied,
+    /// or null if that isn't possible or doesn't work out (then the whole database is downloaded).
+    /// The database in use is only replaced once the patched copy's contents match the release's.
+    /// </summary>
+    private async Task<int?> PatchAsync(string repository, string? token, Release latest, Manifest manifest, string installedContent, IProgress<double>? progress, CancellationToken cancellationToken)
+    {
+        var chain = new List<(ManifestPatch Patch, Asset Asset)>();
+        var current = manifest;
+        var currentRelease = latest;
+        List<Release>? releases = null;
+        long total = 0;
+        while (true)
+        {
+            if (current.Patch is not { } patch || currentRelease.Assets.FirstOrDefault(a => a.Name == patch.File) is not { } asset || chain.Count >= MaxPatches)
+            {
+                return null;
+            }
+
+            chain.Add((patch, asset));
+            total += patch.Size;
+            if (total > manifest.Size / 2)
+            {
+                return null;
+            }
+
+            if (patch.From == installedContent)
+            {
+                break;
+            }
+
+            if (releases is null)
+            {
+                using var response = await Send(_auth.ApiBase + "/repos/" + repository + "/releases?per_page=100", token, "application/vnd.github+json", cancellationToken).ConfigureAwait(false);
+                if (!response.IsSuccessStatusCode)
+                {
+                    return null;
+                }
+
+                releases = await response.Content.ReadFromJsonAsync<List<Release>>(cancellationToken).ConfigureAwait(false) ?? [];
+            }
+
+            var at = releases.FindIndex(r => r.Id == currentRelease.Id);
+            if (at < 0 || at + 1 >= releases.Count || releases[at + 1].Assets.FirstOrDefault(a => a.Name == ManifestAsset) is not { } manifestAsset)
+            {
+                return null;
+            }
+
+            using (var response = await Send(manifestAsset.Url, token, "application/octet-stream", cancellationToken).ConfigureAwait(false))
+            {
+                if (!response.IsSuccessStatusCode
+                    || Manifest.Parse(await response.Content.ReadAsStringAsync(cancellationToken).ConfigureAwait(false)) is not { } previous
+                    || previous.ContentSha256 != patch.From)
+                {
+                    return null;
+                }
+
+                current = previous;
+            }
+
+            currentRelease = releases[at + 1];
+        }
+
+        progress?.Report(20);
+        Directory.CreateDirectory(_files.Folder);
+        var work = Path.Combine(_files.Folder, "patching.sqlite");
+        try
+        {
+            File.Copy(_files.DatabasePath, work, overwrite: true);
+            using (var connection = DatabasePatch.OpenForWriting(work))
+            {
+                chain.Reverse();
+                foreach (var (patch, asset) in chain)
+                {
+                    using var response = await Send(asset.Url, token, "application/octet-stream", cancellationToken).ConfigureAwait(false);
+                    response.EnsureSuccessStatusCode();
+                    var bytes = await response.Content.ReadAsByteArrayAsync(cancellationToken).ConfigureAwait(false);
+                    if (bytes.LongLength != patch.Size || Convert.ToHexStringLower(SHA256.HashData(bytes)) != patch.Sha256)
+                    {
+                        _log.LogWarning("An update file didn't match its manifest; downloading the whole database instead");
+                        return null;
+                    }
+
+                    using var stream = new MemoryStream(bytes);
+                    DatabasePatch.Apply(connection, stream, manifest.SchemaVersion);
+                }
+
+                progress?.Report(70);
+                if (DatabasePatch.ContentSha256(connection) != manifest.ContentSha256)
+                {
+                    _log.LogWarning("The patched database didn't match the release; downloading the whole database instead");
+                    return null;
+                }
+
+                // Deleted rows leave free pages behind: rewrite the file compactly, as a fresh build is.
+                using var vacuum = connection.CreateCommand();
+                vacuum.CommandText = "VACUUM";
+                vacuum.ExecuteNonQuery();
+            }
+
+            if (MetadataDatabase.SchemaVersionOf(work) != manifest.SchemaVersion)
+            {
+                return null;
+            }
+
+            File.Move(work, _files.DatabasePath, overwrite: true);
+            return chain.Count;
+        }
+        catch (Exception e) when (e is PatchException or SqliteException or HttpRequestException or IOException)
+        {
+            _log.LogWarning(e, "The update files could not be applied; downloading the whole database instead");
+            return null;
+        }
+        finally
+        {
+            File.Delete(work);
+        }
+    }
+
+    private string? ContentOf(string path)
+    {
+        try
+        {
+            return File.Exists(path) ? DatabasePatch.ContentSha256(path) : null;
+        }
+        catch (Exception e) when (e is SqliteException or PatchException or IOException)
+        {
+            _log.LogWarning(e, "The database in use could not be read to compare it with the release");
+            return null;
+        }
+    }
+
     private static string Describe(Manifest manifest) =>
         $"It has {manifest.Counts.Series} series ({manifest.Counts.Episodes} episodes), {manifest.Counts.Movies} movies and {manifest.Counts.People} people.";
 
@@ -238,7 +393,9 @@ public sealed class DatabaseUpdater : IDisposable
         }
     }
 
-    private sealed record Release([property: JsonPropertyName("assets")] IReadOnlyList<Asset> Assets);
+    private sealed record Release(
+        [property: JsonPropertyName("id")] long Id,
+        [property: JsonPropertyName("assets")] IReadOnlyList<Asset> Assets);
 
     private sealed record Asset(
         [property: JsonPropertyName("name")] string Name,

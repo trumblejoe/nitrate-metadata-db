@@ -6,15 +6,40 @@
 | --- | --- |
 | `nitrate-metadata.sqlite` | The database. |
 | `nitrate-metadata.sqlite.gz` | The same, compressed: this is what releases publish. |
-| `nitrate-metadata.json` | The manifest: schema version, sizes and SHA-256 of both files, counts, the commit it was built from, license, credit, the text and data mining reservation, and the sources the data includes, each with its license and the credit it needs. |
+| `nitrate-metadata.patch.json.gz` | The update file: what changed since the release before (see [Update files](#update-files)). Not in the first release, nor when the schema changed or the change is large. |
+| `nitrate-metadata.json` | The manifest: schema version, sizes and SHA-256 of both files, the contents hash (`content_sha256`), the update file (`patch`: its file, size, SHA-256 and the contents hash it updates `from`), counts, the commit it was built from, license, credit, the text and data mining reservation, and the sources the data includes, each with its license and the credit it needs. |
 
 The build is **deterministic**: the same data and tools give byte-identical files. The release workflow (`.github/workflows/release.yml`) relies on that: on each push to `main` it builds, compares the database hash with the latest release's manifest, and publishes a new release only when the data changed. Releases are tagged `data-YYYY.MM.DD-<commit>`.
 
 ## How the plugin gets updates
 
 1. Fetch `https://github.com/trumblejoe/nitrate-metadata-db/releases/latest/download/nitrate-metadata.json`.
-2. If `database_sha256` differs from the local copy's and the plugin supports `schema_version`, download `file` from the same release, check its `sha256`, unpack it, check `database_sha256`, and swap it in.
-3. If the plugin doesn't support the new `schema_version`, keep the database it has and tell the admin to update the plugin.
+2. If the plugin doesn't support the new `schema_version`, keep the database it has and tell the admin to update the plugin.
+3. If the local copy's contents hash equals `content_sha256`, it's up to date.
+4. Otherwise follow the update files back: this release's `patch.from`, then the release before's (whose `content_sha256` must equal it), and so on until one starts from the local copy's contents (at most 40, and together at most half the size of the whole database). Download them, check each one's size and SHA-256, apply them oldest first to a copy, and swap the copy in only if its contents hash is `content_sha256`.
+5. If that isn't possible or fails, download `file`, check its `sha256`, unpack it, check `database_sha256`, and swap it in.
+
+## Update files
+
+The database changes a little with nearly every release, several times a day, so servers download what changed rather than the whole database (`tools/.../Patch.kt` writes them, the plugin's `Database/DatabasePatch.cs` applies them).
+
+**Contents hash.** A patched copy holds the same rows as a fresh build but not the same bytes, so the two are compared by `content_sha256`: SHA-256 over every table (ordinary and virtual, without a virtual table's own storage tables such as `search_data`), by table name, each table's rows ordered by all their columns, each value written as `N` (null), `I<number>;` (a whole number) or `S<byte length>:<UTF-8 bytes>` (text), with `T<table name>\n` before a table and `\n` after each row. Only whole numbers, text and nulls are stored.
+
+**The file** is gzipped JSON, data rather than SQL: the plugin checks every table and column name against the database's own schema and binds every value.
+
+```json
+{
+  "schema_version": 11, "from": "<contents hash before>", "to": "<contents hash after>",
+  "tables": [
+    { "name": "texts", "columns": ["entity_id", "field", "lang", "value"], "key": ["entity_id", "field", "lang"],
+      "delete": [["tv-…", "overview", "en"]], "insert": [["tv-…", "overview", "en", "…"]] },
+    { "name": "search", "columns": ["entity_id", "lang", "text"], "replace_by": "entity_id",
+      "replace": ["tv-…"], "insert": [["tv-…", "en", "…"]] }
+  ]
+}
+```
+
+Only tables with changes are listed. An ordinary table's rows are deleted by primary key (a changed row is deleted and inserted again); the title search has no key, so every row of each changed entry is replaced. Deletes and replacements come before inserts, and each file is applied in one transaction. An update file is made only when the schema is unchanged, and published only while it's at most half the size of the whole download.
 
 Release downloads need the repository to be public.
 
