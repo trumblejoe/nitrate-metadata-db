@@ -25,6 +25,7 @@
   ],
   "gender": "male",
   "birth_date": "1972-05-23",
+  "birth_place": "San Diego",
   "biography": {
     "en": "Daniel Seth Dworkin (born May 23, 1972) is an American screenwriter and television producer. He and writing partner Jay Beattie are best known for co-creating Matador alongside Roberto Orci for Robert Rodriguez's El Rey Network in 2014. The series starred Gabriel Luna, Alfred Molina, Nicky Whelan, Neil Hopkins, and Elizabeth Peña."
   },
@@ -37,7 +38,7 @@
     {
       "source": "wikidata",
       "id": "Q20707506",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -50,6 +51,9 @@
       "source": "wikipedia:en"
     },
     "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
       "source": "wikidata"
     },
     "external_ids.imdb": {
