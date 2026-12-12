@@ -51,6 +51,11 @@ private val USAGE = """Nitrate Metadata DB tools
                              rank the best-known TV series not imported yet (by number of
                              Wikipedia editions, from Wikidata) and write them into
                              imports/, one list per kind (scripted-focus.txt, ...)
+  nmdb discover series|movie [--days=60] [--new=200] [--min-wikipedias=2] [--backfill=50]
+                             queue what isn't here yet: what came out in the last days, then
+                             the best-known titles of any year (imports/discovered-<kind>.txt)
+  nmdb discover airing       queue the series here that are still running to be imported again
+                             (imports/airing.txt, with update), unless the last refresh is queued
   nmdb remove-source <source> [repo]
                              take out everything that came from a source (wikidata,
                              wikipedia, wikipedia:en, ...), keeping what contributors added
@@ -76,6 +81,7 @@ fun main(args: Array<String>) {
         "coverage" -> exitProcess(runCoverage(args.toList().drop(1)))
         "suggest-series" -> exitProcess(runSuggest(args.drop(1)))
         "queue" -> exitProcess(runQueue(args.drop(1)))
+        "discover" -> exitProcess(runDiscover(args.drop(1)))
         "remove-source" -> exitProcess(runRemoveSource(args.getOrNull(1), Path(args.getOrNull(2) ?: ".")))
         else -> {
             print(USAGE)
@@ -282,6 +288,37 @@ private fun runQueue(args: List<String>): Int {
     if (!Regex("^imports/[A-Za-z0-9._-]+\\.txt$").matches(list) || list == "imports/queue.txt") { println("not an import list: $list"); return 2 }
     addToList(root.resolve(list), root.resolve("imports/queue.txt"), items, header).forEach { println("queued: ${it.item} ${it.name} (${it.editions} Wikipedias)") }
     println("${items.size} added to $list")
+    return 0
+}
+
+/**
+ * `discover series|movie [--days=60] [--new=200] [--min-wikipedias=2] [--backfill=50]` or
+ * `discover airing`: what the Discover workflow queues each day (Discover.kt).
+ */
+private fun runDiscover(args: List<String>): Int {
+    fun opt(name: String, default: Int, range: IntRange) = (args.firstOrNull { it.startsWith("--$name=") }?.substringAfter('=')?.toIntOrNull() ?: default).coerceIn(range)
+    val root = Path(".")
+    val today = java.time.LocalDate.now(java.time.ZoneOffset.UTC)
+    val queue = root.resolve("imports/queue.txt")
+    if (args.firstOrNull() == "airing") {
+        val airing = airingSeries(validate(root).database, today)
+        val queued = queueAiring(root.resolve("imports/airing.txt"), queue, airing)
+        println(if (queued) "${airing.size} running series queued to be imported again" else "airing: nothing queued (the last refresh is still queued, or nothing is running)")
+        return 0
+    }
+    val kind = QueueKind.entries.firstOrNull { it.word == args.firstOrNull() } ?: run {
+        println("discover series|movie [--days=60] [--new=200] [--min-wikipedias=2] [--backfill=50] | discover airing")
+        return 2
+    }
+    val known = whereKnown(root).keys
+    val wikidata = Wikidata(Http(), listOf("en"))
+    val recent = discoverRecent(wikidata, kind, today, opt("days", 60, 1..730), opt("min-wikipedias", 2, 1..300), opt("new", 200, 0..2000), known)
+    val backfill = discoverBackfill(wikidata, kind, opt("backfill", 50, 0..2000), known + recent.map { it.item })
+    val noun = if (kind == QueueKind.SERIES) "Series" else "Films"
+    addToList(root.resolve("imports/discovered-${kind.word}.txt"), queue, recent + backfill,
+        "$noun found by the Discover workflow: new ones first, then the best known of any year not here yet.")
+        .forEach { println("queued (${it.note}): ${it.item} ${it.name} (${it.editions} Wikipedias)") }
+    println("${recent.size} new and ${backfill.size} older ${kind.word} entries added to imports/discovered-${kind.word}.txt")
     return 0
 }
 
