@@ -15,6 +15,8 @@
     "sv": "Joe Brumm",
     "uk": "Джо Брамм"
   },
+  "gender": "male",
+  "birth_place": "Winton",
   "biography": {
     "en": "Joseph Brumm is an Australian animator, director, writer, and voice actor. After working on multiple British animated children's shows, he created, pitched, and executively produced the Peabody Award-winning Australian animated television series Bluey at Ludo Studio."
   },
@@ -27,7 +29,7 @@
     {
       "source": "wikidata",
       "id": "Q111726587",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -39,6 +41,9 @@
     "biography.en": {
       "source": "wikipedia:en"
     },
+    "birth_place": {
+      "source": "wikidata"
+    },
     "external_ids.imdb": {
       "source": "wikidata"
     },
@@ -46,6 +51,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {

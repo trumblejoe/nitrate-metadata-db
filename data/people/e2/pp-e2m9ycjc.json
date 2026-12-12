@@ -14,6 +14,7 @@
   },
   "gender": "male",
   "birth_date": "1978",
+  "birth_place": "London",
   "biography": {
     "en": "Ed Hime (born 1978), is a British screenwriter and playwright, best known for his work with the BBC science fiction television series Doctor Who."
   },
@@ -25,7 +26,7 @@
     {
       "source": "wikidata",
       "id": "Q106515737",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -38,6 +39,9 @@
       "source": "wikipedia:en"
     },
     "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
       "source": "wikidata"
     },
     "external_ids.imdb": {

@@ -19,6 +19,7 @@
   "gender": "male",
   "birth_date": "1926-06-10",
   "death_date": "1983-04-30",
+  "birth_place": "Budapest",
   "biography": {
     "en": "Gábor Baraker (10 June 1926 – 30 April 1983) was a Hungarian actor who performed in his home country, Australia and the United Kingdom."
   },
@@ -31,7 +32,7 @@
     {
       "source": "wikidata",
       "id": "Q105085547",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -44,6 +45,9 @@
       "source": "wikipedia:en"
     },
     "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
       "source": "wikidata"
     },
     "death_date": {

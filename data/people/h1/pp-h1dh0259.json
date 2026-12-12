@@ -19,6 +19,7 @@
   },
   "gender": "female",
   "birth_date": "1985-11-26",
+  "birth_place": "Hammersmith",
   "biography": {
     "en": "Francesca Fowler (born 1985, Hammersmith, London) is a British actress and screenwriter. She appeared in the 2007 thriller film Straightheads alongside Gillian Anderson and Danny Dyer, and has also appeared in Rome HBO, and various BBC TV series. In 2019 she won BAFTA Rocliffe TV Comedy."
   },
@@ -31,7 +32,7 @@
     {
       "source": "wikidata",
       "id": "Q5479098",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -44,6 +45,9 @@
       "source": "wikipedia:en"
     },
     "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
       "source": "wikidata"
     },
     "external_ids.imdb": {
