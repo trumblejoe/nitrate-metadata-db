@@ -1,0 +1,67 @@
+{
+  "id": "pp-bwb8knas",
+  "name": {
+    "en": "Ella Newton",
+    "fr": "Ella Newton",
+    "nl": "Ella Newton",
+    "ru": "Элла Ньютон"
+  },
+  "gender": "female",
+  "birth_date": "2000-12-07",
+  "birth_place": "Melbourne",
+  "biography": {
+    "en": "Ella Newton is an Australian actress. She is best known for playing Fern Harrow in Harrow (2018–2021) and Amy in Girl at the Window (2022)."
+  },
+  "external_ids": {
+    "imdb": "nm8773157",
+    "tmdb": "1813177",
+    "wikidata": "Q87861754"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q87861754",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Ella Newton",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.fr": {
+      "source": "wikidata"
+    },
+    "name.nl": {
+      "source": "wikidata"
+    },
+    "name.ru": {
+      "source": "wikidata"
+    }
+  }
+}
