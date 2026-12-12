@@ -73,7 +73,7 @@ Jellyfin has no permission for editing metadata, so the plugin's page has a **Me
 
 ## Setting up GitHub sign-in
 
-While the repository is private, the plugin needs a GitHub sign-in to download releases. It signs in through a GitHub App, which you create once:
+The repository is public, so the plugin downloads releases without signing in. A GitHub sign-in is for sending contributions, and lifts GitHub's limit on requests without one (60 an hour from each address). It signs in through a GitHub App, which you create once:
 
 1. On GitHub: **Settings → Developer settings → GitHub Apps → New GitHub App**.
 2. Name it (e.g. *Nitrate Metadata DB*), set the homepage to the repository, and clear **Webhook → Active**.
@@ -83,11 +83,11 @@ While the repository is private, the plugin needs a GitHub sign-in to download r
 6. On the app's page, under **Optional features**, opt out of **User-to-server token expiration**, so servers stay signed in (refreshing an expiring token needs the app's secret, which servers don't have).
 7. Note the app's **Client ID**, then **Install App** on the `nitrate-metadata-db` repository only.
 
-Then, in Jellyfin: **Dashboard → Plugins → Nitrate Metadata DB**, enter the client id, save, choose **Sign in with GitHub**, and enter the code shown at github.com/login/device. Each server's admin signs in with their own GitHub account, which must be a collaborator on the repository while it is private.
+Then, in Jellyfin: **Dashboard → Plugins → Nitrate Metadata DB**, enter the client id, save, choose **Sign in with GitHub**, and enter the code shown at github.com/login/device. Each server's admin signs in with their own GitHub account.
 
-## Installing (while the repository is private)
+## Installing
 
-Jellyfin can't install from a private repository's catalog, so the first install is by hand:
+There is no Jellyfin catalog for the plugin yet, so the first install is by hand:
 
 1. Download `nitrate-metadata-db-plugin.zip` from the repository's **Plugin (latest build)** release on GitHub (or the `nitrate-metadata-db-plugin` artifact of the latest successful **Build** run).
 2. Unzip it into a folder named `Nitrate Metadata DB` in the server's `plugins` folder (for example `/var/lib/jellyfin/plugins/Nitrate Metadata DB/`), and restart Jellyfin.
@@ -96,6 +96,6 @@ Jellyfin can't install from a private repository's catalog, so the first install
 
 ## Updates
 
-After that the plugin updates itself, since Jellyfin's catalogs can't reach a private repository. Every push to main that changes the plugin and passes the Build workflow puts the new build in the repository's `plugin` release (`nitrate-metadata-db-plugin.zip` and `plugin.json`, with its version, size, SHA-256 and the Jellyfin version it needs). The plugin's update task (when the server starts and every 12 hours) and **Check for an update now** read that release through the GitHub sign-in, before updating the database. A newer build is downloaded, checked against `plugin.json` (size, SHA-256, that it is this plugin and that version), and unpacked into a new folder beside the running one (`Nitrate Metadata DB_<version>`), as Jellyfin's own installer does. Jellyfin loads the newest version at the next restart; the dashboard shows that a restart is needed. A build that needs a newer Jellyfin is left alone. Switching off automatic updates on the plugin's page under My Plugins stops the automatic checks; **Check for an update now** still installs. Code: `Updates/PluginUpdater.cs`.
+After that the plugin updates itself. Every push to main that changes the plugin and passes the Build workflow puts the new build in the repository's `plugin` release (`nitrate-metadata-db-plugin.zip` and `plugin.json`, with its version, size, SHA-256 and the Jellyfin version it needs). The plugin's update task (when the server starts and every 12 hours) and **Check for an update now** read that release (through the GitHub sign-in, when there is one), before updating the database. A newer build is downloaded, checked against `plugin.json` (size, SHA-256, that it is this plugin and that version), and unpacked into a new folder beside the running one (`Nitrate Metadata DB_<version>`), as Jellyfin's own installer does. Jellyfin loads the newest version at the next restart; the dashboard shows that a restart is needed. A build that needs a newer Jellyfin is left alone. Switching off automatic updates on the plugin's page under My Plugins stops the automatic checks; **Check for an update now** still installs. Code: `Updates/PluginUpdater.cs`.
 
 Once the repository is public, the plugin will also be offered through a plugin catalog, and signing in will only be needed for contributing.

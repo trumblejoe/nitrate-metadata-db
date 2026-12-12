@@ -7,7 +7,9 @@ name: Merge
 #  - it changes only data/;
 #  - the data validates (format, references, plain text);
 #  - `nmdb review` finds nothing blocked and nothing to look at, for its author and for whoever
-#    last pushed to it.
+#    last pushed to it;
+#  - its author is the owner or a collaborator on the repository. The repository is public, so
+#    anyone can open a pull request; a newcomer's waits for a person, however clean it is.
 # Then it's squash-merged, logged in audit/, and the Release workflow publishes it. A pull request
 # with warnings waits, labelled "needs-review", for the owner or a trusted person to merge; one with
 # problems is labelled "blocked" and told why.
@@ -52,7 +54,9 @@ jobs:
           number=$(gh api --paginate "repos/$GITHUB_REPOSITORY/pulls?state=open&per_page=100" --jq ".[] | select(.head.sha == \"$HEAD_SHA\") | .number" | head -n 1)
           if [ -z "$number" ]; then echo "No open pull request at $HEAD_SHA (closed, or pushed to since)."; exit 0; fi
           author=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$number" --jq .user.login)
+          association=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$number" --jq .author_association)
           echo "number=$number" >> "$GITHUB_OUTPUT"
+          echo "association=$association" >> "$GITHUB_OUTPUT"
           echo "author=$author" >> "$GITHUB_OUTPUT"
           echo "triggered_by=$TRIGGERED_BY" >> "$GITHUB_OUTPUT"
       - name: Check it again with main's tools
@@ -62,6 +66,7 @@ jobs:
           NUMBER: ${{ steps.pr.outputs.number }}
           AUTHOR: ${{ steps.pr.outputs.author }}
           TRIGGERED_BY: ${{ steps.pr.outputs.triggered_by }}
+          ASSOCIATION: ${{ steps.pr.outputs.association }}
           HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
         run: |
           git fetch --no-tags origin "+refs/pull/${NUMBER}/head:refs/remotes/pr/head"
@@ -85,6 +90,11 @@ jobs:
           if grep -q blocked "$verdicts"; then verdict=blocked
           elif grep -q warn "$verdicts" || [ -n "$others" ]; then verdict=warn
           else verdict=clean; fi
+          case "$ASSOCIATION" in
+            OWNER|MEMBER|COLLABORATOR) ;;
+            *) if [ "$verdict" = clean ]; then verdict=warn; fi
+               { echo; echo "Pull requests from people who aren't collaborators are merged by the owner or a trusted person."; } >> "$report" ;;
+          esac
           if [ -n "$others" ] && [ "$verdict" != blocked ]; then
             { echo; echo "Changes outside data/ are merged by the owner or a trusted person:"; echo "$others" | head -n 30 | sed 's/^/- `/; s/$/`/'; } >> "$report"
           fi
