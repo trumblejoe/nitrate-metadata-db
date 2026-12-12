@@ -1,0 +1,44 @@
+{
+  "id": "pp-6yec77g9",
+  "name": {
+    "en": "Tom Goris",
+    "nl": "Tom Goris"
+  },
+  "gender": "male",
+  "birth_date": "1976-04-15",
+  "birth_place": "Grobbendonk",
+  "external_ids": {
+    "imdb": "nm1096940",
+    "wikidata": "Q130385327"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q130385327",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "provenance": {
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.nl": {
+      "source": "wikidata"
+    }
+  }
+}
