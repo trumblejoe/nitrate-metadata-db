@@ -23,6 +23,7 @@
     "zh-Hant": "強納森·葛拉斯納"
   },
   "gender": "male",
+  "birth_date": "1961-04-11",
   "birth_place": "Roanoke",
   "biography": {
     "en": "Jonathan Glassner is an American television writer, director, and producer. He is known for his involvement with Stargate SG-1, where he was executive producer for the first three seasons, and The Outer Limits. Glassner was initially noticed as a writer for his work on Alfred Hitchcock Presents. After writing for several television series, including 21 Jump Street, Glassner moved on to The Outer Limits, which naturally segued into his involvement with Stargate SG-1 as a staff writer and executive producer. His most recent work is as a writer and director for CSI: Miami, CSI: NY, and other shows. He was also a co-executive producer on the NBC show Heist and the Fox show Standoff, as well as for Sci-Fi Channel's The Invisible Man."
@@ -36,7 +37,7 @@
     {
       "source": "wikidata",
       "id": "Q8570",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -47,6 +48,9 @@
   "provenance": {
     "biography.en": {
       "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
     },
     "birth_place": {
       "source": "wikidata"
