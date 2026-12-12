@@ -1,0 +1,52 @@
+{
+  "id": "pp-b3b3dhwx",
+  "name": {
+    "en": "Jon Arias",
+    "es": "Jon Arias",
+    "nl": "Jon Arias"
+  },
+  "gender": "male",
+  "birth_date": "1987",
+  "birth_place": "Madrid",
+  "external_ids": {
+    "imdb": "nm2721631",
+    "tmdb": "1380713",
+    "wikidata": "Q37275475"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q37275475",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "provenance": {
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.es": {
+      "source": "wikidata"
+    },
+    "name.nl": {
+      "source": "wikidata"
+    }
+  }
+}
