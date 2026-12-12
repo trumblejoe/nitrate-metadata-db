@@ -29,7 +29,7 @@ public class SeriesProvider : IRemoteMetadataProvider<Series, SeriesInfo>
         var ids = Lookup.Candidates(_db, "tv", searchInfo);
         var results = ids.Select(_db.Series).OfType<SeriesRecord>().Select(s =>
         {
-            var result = Lookup.Result(s.Id, s.Text("title"), s.OriginalLanguage, s.Year, Lookup.Overview(s, lang, s.OriginalLanguage), s.ExternalIds, lang);
+            var result = Lookup.Result(s.Id, s.Text("title"), s.OriginalLanguage, s.Year, Lookup.Description(s, lang, s.OriginalLanguage), s.ExternalIds, lang);
             result.PremiereDate = Lookup.Date(s.FirstAired);
             return result;
         });

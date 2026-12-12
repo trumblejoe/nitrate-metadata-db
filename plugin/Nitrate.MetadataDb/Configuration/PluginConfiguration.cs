@@ -15,10 +15,9 @@ public class PluginConfiguration : BasePluginConfiguration
     public string GitHubClientId { get; set; } = string.Empty;
 
     /// <summary>
-    /// Gets or sets which description series and movies get as their overview: <c>Premise</c> (the
-    /// story's setup, as a details page introduces it; the encyclopedic overview where there is no
-    /// premise in the reader's language), <c>Encyclopedic</c> (who made it, who stars, what it's
-    /// about), or <c>Both</c> (the premise, then the encyclopedic overview).
+    /// Gets or sets what series and movies get as their overview: <c>Premise</c> (the entry's
+    /// premise, the story's setup; none where the entry has none, so the next provider fills it) or
+    /// <c>None</c> (always left to the next provider). The encyclopedic overview is never used.
     /// </summary>
     public string OverviewText { get; set; } = OverviewTexts.Premise;
 
@@ -42,12 +41,9 @@ public class PluginConfiguration : BasePluginConfiguration
 /// <summary>The choices for <see cref="PluginConfiguration.OverviewText"/>, as the configuration stores them.</summary>
 public static class OverviewTexts
 {
-    /// <summary>The premise, else the encyclopedic overview.</summary>
+    /// <summary>The entry's premise.</summary>
     public const string Premise = "Premise";
 
-    /// <summary>Only the encyclopedic overview.</summary>
-    public const string Encyclopedic = "Encyclopedic";
-
-    /// <summary>The premise, then the encyclopedic overview.</summary>
-    public const string Both = "Both";
+    /// <summary>No overview: the library's next provider gives it.</summary>
+    public const string None = "None";
 }

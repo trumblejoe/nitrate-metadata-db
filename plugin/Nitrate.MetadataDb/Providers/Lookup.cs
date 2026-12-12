@@ -35,35 +35,19 @@ internal static class Lookup
 
     /// <summary>
     /// The overview to give a series or movie, following the plugin's Overview text setting
-    /// (<paramref name="config"/>, or the current configuration): its premise, its encyclopedic
-    /// overview, or both. A premise only in another language gives way to an overview in the
-    /// reader's (<paramref name="lang"/>), as Jellyfin prefers text in the library's language.
+    /// (<paramref name="config"/>, or the current configuration): its premise in the reader's
+    /// language (<paramref name="lang"/>) or the nearest one, or nothing, so that the library's next
+    /// provider fills it. The encyclopedic overview is never the overview.
     /// </summary>
     internal static string? Overview(Entry entry, string? lang, string? original, PluginConfiguration? config = null)
     {
         config ??= Plugin.Instance?.Configuration ?? new PluginConfiguration();
-        var overview = entry.Text("overview").Pick(lang, original);
-        var premise = entry.Text("premise").Pick(lang, original);
-        if (config.OverviewText == OverviewTexts.Encyclopedic || premise is not { } p)
-        {
-            return overview?.Text;
-        }
-
-        if (overview is not { } o)
-        {
-            return p.Text;
-        }
-
-        var wanted = Languages.BaseOf(lang);
-        if (wanted is not null && Languages.BaseOf(p.Language) != wanted && Languages.BaseOf(o.Language) == wanted)
-        {
-            return o.Text;
-        }
-
-        return config.OverviewText == OverviewTexts.Both && Languages.BaseOf(p.Language) == Languages.BaseOf(o.Language)
-            ? p.Text + "\n\n" + o.Text
-            : p.Text;
+        return config.OverviewText == OverviewTexts.None ? null : entry.Text("premise").Text(lang, original);
     }
+
+    /// <summary>What an Identify result says about a title: its premise, else its encyclopedic overview, whatever the setting.</summary>
+    internal static string? Description(Entry entry, string? lang, string? original) =>
+        entry.Text("premise").Text(lang, original) ?? entry.Text("overview").Text(lang, original);
 
     /// <summary>
     /// Text safe to hand to Jellyfin (<see cref="TextSafety"/>). Localized text is cleaned as it is

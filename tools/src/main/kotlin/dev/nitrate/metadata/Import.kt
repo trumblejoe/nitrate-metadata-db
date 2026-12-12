@@ -1006,7 +1006,10 @@ internal class ImportMerger(
         val freshProvenance = fresh["provenance"].orEmptyObject()
         val provenance = oldProvenance.toMutableMap()
         val importedSources = fresh["sources"].orEmptyArray().mapNotNull { it.jsonObject["source"]?.string() }.toSet()
-        fun ours(key: String) = oldProvenance[key]?.jsonObject?.get("source")?.string()?.let { s ->
+        // AI-written text cites the source it was condensed from, but no import wrote it: an import
+        // never removes it, and replaces it only with that source's own text.
+        fun aiWritten(key: String) = oldProvenance[key]?.jsonObject?.get("ai_generated")?.string() == "true"
+        fun ours(key: String) = !aiWritten(key) && oldProvenance[key]?.jsonObject?.get("source")?.string()?.let { s ->
             sourceMatches(s, WIKIDATA) || sourceMatches(s, "wikipedia")
         } == true
         val changedSources = hashSetOf<String>()
@@ -1022,7 +1025,7 @@ internal class ImportMerger(
         freshKeys.forEach { key ->
             val source = freshProvenance[key]?.jsonObject?.get("source")?.string() ?: return@forEach
             when {
-                key !in oldKeys || ours(key) -> {
+                key !in oldKeys || ours(key) || aiWritten(key) -> {
                     if (get(old, key) != get(fresh, key) || oldProvenance[key] != freshProvenance[key]) changedSources += source
                     set(result, key, get(fresh, key)!!)
                     provenance[key] = freshProvenance.getValue(key)

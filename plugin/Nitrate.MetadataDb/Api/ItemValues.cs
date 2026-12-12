@@ -133,11 +133,9 @@ public sealed record ItemValues(
         Add("name", v.Name is not null, Text(titleField, v.Name));
         Add("originalTitle", v.OriginalTitle is not null, Text("title", v.OriginalTitle));
         Add("originalLanguage", v.OriginalLanguage is not null, "original_language");
-        // A series' or movie's overview may be its premise, its encyclopedic overview, or both (premise first).
-        var premiseKey = kind is "tv" or "mv" && v.Overview is { } shown
-            ? entry.Text("premise").All.FirstOrDefault(t => shown == t.Value || shown.StartsWith(t.Value + "\n\n", StringComparison.Ordinal)).Key
-            : null;
-        Add("overview", v.Overview is not null, premiseKey is not null ? "premise." + premiseKey : Text(kind == "pp" ? "biography" : "overview", v.Overview));
+        // A series' or movie's overview is its premise; a person's is the biography.
+        var overviewField = kind switch { "pp" => "biography", "tv" or "mv" => "premise", _ => "overview" };
+        Add("overview", v.Overview is not null, Text(overviewField, v.Overview));
         Add("tagline", v.Tagline is not null, Text("tagline", v.Tagline));
         var start = kind switch { "tv" => "first_aired", "mv" => "release_dates", "ep" => "aired", _ => "birth_date" };
         Add("premiereDate", v.PremiereDate is not null, start);

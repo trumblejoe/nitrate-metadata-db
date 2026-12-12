@@ -15,25 +15,26 @@ public class ProviderTests
     private const string Premise = "When the supply boat fails to return, two keepers must decide whether to keep the light burning.";
 
     [Fact]
-    public void TheOverviewIsThePremiseTheEncyclopedicTextOrBothAsChosen()
+    public void TheOverviewIsThePremiseOrLeftToTheNextProvider()
     {
         var series = Example.Database().Series(Example.Series)!;
         string? Overview(string choice, string lang) => Lookup.Overview(series, lang, series.OriginalLanguage, new PluginConfiguration { OverviewText = choice });
 
-        Assert.Equal(Premise, Overview(OverviewTexts.Premise, "en"));
-        Assert.Equal("Two keepers on a remote island.", Overview(OverviewTexts.Encyclopedic, "en"));
-        Assert.Equal(Premise + "\n\nTwo keepers on a remote island.", Overview(OverviewTexts.Both, "eng"));
-        // Neither in French: the premise in the fallback language, as for any text.
-        Assert.Equal(Premise, Overview(OverviewTexts.Premise, "fr"));
+        Assert.Equal(Premise, Overview(OverviewTexts.Premise, "eng"));
+        Assert.Equal(Premise, Overview(OverviewTexts.Premise, "fr")); // the nearest language: Jellyfin prefers a later provider's French
+        Assert.Null(Overview(OverviewTexts.None, "en"));
         Assert.Equal(OverviewTexts.Premise, new PluginConfiguration().OverviewText);
+        // Identify still describes the title.
+        Assert.Equal(Premise, Lookup.Description(series, "en", "en"));
     }
 
     [Fact]
-    public void AMovieWithOnlyAPremiseGetsIt()
+    public void ATitleWithoutAPremiseGetsNoOverviewButIdentifyStillDescribesIt()
     {
-        var movie = Example.Database().Movie("mv-8f2h4j6k")!;
-        Assert.Equal("The keepers face one last winter on the island.", Lookup.Overview(movie, "en", "en", new PluginConfiguration { OverviewText = OverviewTexts.Premise }));
-        Assert.Null(Lookup.Overview(movie, "en", "en", new PluginConfiguration { OverviewText = OverviewTexts.Encyclopedic }));
+        var movie = Example.Database().Movie("mv-yfj8k60k")!;
+        Assert.Null(Lookup.Overview(movie, "en", "en", new PluginConfiguration()));
+        var withPremise = Example.Database().Movie("mv-8f2h4j6k")!;
+        Assert.Equal("The keepers face one last winter on the island.", Lookup.Overview(withPremise, "en", "en", new PluginConfiguration()));
     }
 
     [Fact]

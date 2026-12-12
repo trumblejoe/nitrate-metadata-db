@@ -17,6 +17,9 @@ private val USAGE = """Nitrate Metadata DB tools
   nmdb format [repo]         rewrite every data file in its canonical form
   nmdb build [repo] [out]    validate, then build the SQLite database, its .gz and manifest
                              into out (default build/release)
+  nmdb fill-premises [--wikipedia=en,es]
+                             add Wikipedia's premise sections to entries that have none,
+                             without importing them again
   nmdb patch <previous> <out>  the update file from the previous release's database to the
                              one build wrote into out, named in its manifest
   nmdb new-id tv|mv|pp|ep    print a new id, and where its file goes
@@ -70,6 +73,7 @@ fun main(args: Array<String>) {
     when (args.firstOrNull()) {
         "validate" -> exitProcess(runValidate(root))
         "format" -> exitProcess(runFormat(root))
+        "fill-premises" -> exitProcess(runFillPremises(args.drop(1)))
         "patch" -> exitProcess(runPatch(args.getOrNull(1), args.getOrNull(2)))
         "build" -> exitProcess(runBuild(root, args.getOrNull(2)?.let { Path(it) } ?: root.resolve("build/release")))
         "new-id" -> exitProcess(runNewId(args.getOrNull(1)))
@@ -385,6 +389,20 @@ private fun runImport(all: List<String>): Int {
     }
     println("Checking the result:")
     return runValidate(root)
+}
+
+private fun runFillPremises(args: List<String>): Int {
+    val editions = args.firstOrNull { it.startsWith("--wikipedia=") }?.substringAfter('=')?.split(',')?.map { it.trim() }?.filter { it.isNotEmpty() }
+        ?: PREMISE_HEADINGS.keys.toList()
+    val unknown = editions.filter { it !in PREMISE_HEADINGS }
+    if (unknown.isNotEmpty()) {
+        println("no premise headings for Wikipedia edition(s): ${unknown.joinToString()} (known: ${PREMISE_HEADINGS.keys.joinToString()})")
+        return 2
+    }
+    val report = fillPremises(Path("."), editions)
+    println("Premises added to ${report.filled} entries (${report.checked} articles checked).")
+    println("Checking the result:")
+    return runValidate(Path("."))
 }
 
 private fun runPatch(previous: String?, out: String?): Int {

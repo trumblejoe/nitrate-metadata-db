@@ -128,6 +128,25 @@ class ProvenanceTest {
     private fun series(json: JsonObject): Series = DataJson.decodeFromJsonElement(Series.serializer(), json)
 
     @Test
+    fun `an AI-written premise survives importing again, until the source has its own`() {
+        val withAi = sourced.copy(
+            premise = mapOf("en" to "Two keepers wait for a boat."),
+            provenance = sourced.provenance + ("premise.en" to Provenance("wikipedia:en", aiGenerated = true)),
+        )
+        val kept = series(ImportMerger(note = { }).merge(json(withAi), json(sourced), isSeries = true, what = "test"))
+        assertEquals(withAi.premise, kept.premise)
+        assertEquals(true, kept.provenance["premise.en"]?.aiGenerated)
+
+        val fromWikipedia = sourced.copy(
+            premise = mapOf("en" to "The boat is late."),
+            provenance = sourced.provenance + ("premise.en" to Provenance("wikipedia:en")),
+        )
+        val replaced = series(ImportMerger(note = { }).merge(json(withAi), json(fromWikipedia), isSeries = true, what = "test"))
+        assertEquals(mapOf("en" to "The boat is late."), replaced.premise)
+        assertEquals(false, replaced.provenance["premise.en"]?.aiGenerated)
+    }
+
+    @Test
     fun `importing again updates only values from the same source`() {
         val notes = mutableListOf<String>()
         val merger = ImportMerger(note = { notes += it })

@@ -110,11 +110,10 @@
                 <form id="NitrateMetadataDbConfigForm">
                     <div class="selectContainer">
                         <select is="emby-select" id="OverviewText" label="Overview text">
-                            <option value="Premise">Premise</option>
-                            <option value="Encyclopedic">Encyclopedic</option>
-                            <option value="Both">Premise, then encyclopedic</option>
+                            <option value="Premise">Nitrate Metadata DB</option>
+                            <option value="None">None</option>
                         </select>
-                        <div class="fieldDescription">What series and movies get as their overview. <b>Premise</b>: the story's setup, as a details page introduces it; titles without a premise in the library's language get the encyclopedic text. <b>Encyclopedic</b>: who made it, who stars, what it's based on and what it's about. Refresh metadata to apply a change to items already in the library.</div>
+                        <div class="fieldDescription"><b>Nitrate Metadata DB</b>: series and movies get their premise, the story's setup as a details page introduces it (from Wikipedia, or written by an AI from Wikipedia's summary, or by a contributor). A title without one gets its overview from the library's next metadata provider. <b>None</b>: overviews always come from the next provider. Refresh metadata to apply a change to items already in the library.</div>
                     </div>
                     <div class="checkboxContainer checkboxContainer-withDescription">
                         <label><input is="emby-checkbox" type="checkbox" id="AddTags" /><span>Add tags</span></label>
