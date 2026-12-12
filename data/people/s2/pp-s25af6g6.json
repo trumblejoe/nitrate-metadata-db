@@ -37,6 +37,7 @@
   ],
   "gender": "female",
   "birth_date": "1991-08-14",
+  "birth_place": "Leeds",
   "biography": {
     "en": "Aruhan Galieva (born August 1991) is a British-Kazakh actress, musician, comedian, and environmentalist."
   },
@@ -49,7 +50,7 @@
     {
       "source": "wikidata",
       "id": "Q4802028",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -62,6 +63,9 @@
       "source": "wikipedia:en"
     },
     "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
       "source": "wikidata"
     },
     "external_ids.imdb": {

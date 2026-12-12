@@ -4,6 +4,7 @@
     "en": "Haolu Wang"
   },
   "gender": "female",
+  "birth_place": "Xuzhou",
   "biography": {
     "en": "Haolu Wang (Chinese: 王昊鹭; pinyin: Wáng Hàolù) is a Chinese director and screenwriter. She has created several short films and one feature film, and directed episodes for television shows including Black Mirror and Doctor Who."
   },
@@ -16,7 +17,7 @@
     {
       "source": "wikidata",
       "id": "Q138788726",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -27,6 +28,9 @@
   "provenance": {
     "biography.en": {
       "source": "wikipedia:en"
+    },
+    "birth_place": {
+      "source": "wikidata"
     },
     "external_ids.imdb": {
       "source": "wikidata"
