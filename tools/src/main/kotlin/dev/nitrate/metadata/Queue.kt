@@ -17,16 +17,58 @@ import kotlinx.serialization.json.jsonPrimitive
 // already on an import list is left out, so nothing is queued twice, and the list gets a line in
 // imports/queue.txt from its first new entry, which the Import workflow then works through.
 
-/** Films on Wikidata (instance of): films, animated films, animated feature films, anime films. */
-internal val FILM_CLASSES_FOR_QUEUE = listOf("Q11424", "Q202866", "Q29168811", ANIME_FILM)
+/** Films on Wikidata (instance of): films, animated films, animated feature films, anime films, television films. */
+internal val FILM_CLASSES_FOR_QUEUE = listOf("Q11424", "Q202866", "Q29168811", ANIME_FILM, TELEVISION_FILM)
+
+internal const val TELEVISION_FILM = "Q506240"
+
+/**
+ * Wikidata's "television program": talk, variety and reality shows it doesn't call series. It also
+ * covers award ceremonies and song contests, so a programme counts only with a number of seasons
+ * or episodes (P2437, P1113) and none of [EVENT_CLASSES].
+ */
+internal const val TELEVISION_PROGRAM = "Q15416"
+
+/** Events Wikidata also calls television programmes: ceremonies, contests, festivals, recurring events. */
+internal val EVENT_CLASSES = listOf(
+    "Q1656682", "Q15275719", "Q11483816", "Q2627975", "Q4504495", "Q132241", "Q868557",
+    "Q1955280", "Q106594041", "Q60723717", "Q62584801", "Q16510064", "Q18608583",
+)
 
 /** Anime on Wikidata (instance of): anime television series, anime films. */
 internal const val ANIME_SERIES = "Q63952888"
 internal const val ANIME_FILM = "Q20650540"
 
 internal enum class QueueKind(val word: String, val classes: List<String>) {
-    SERIES("series", SERIES_CLASSES),
+    SERIES("series", SERIES_CLASSES + TELEVISION_PROGRAM),
     MOVIE("movie", FILM_CLASSES_FOR_QUEUE),
+}
+
+/**
+ * Whether a title Wikidata's class matched is one to import, checked on the item itself rather than
+ * in the query (which would come too near Wikidata's time limit): a television programme needs a
+ * number of seasons or episodes and none of [EVENT_CLASSES]; a television film that is part of a
+ * series is imported with the series, as a special, not as a movie.
+ */
+internal fun QueueKind.accepts(e: WdEntity, wikidata: Wikidata): Boolean {
+    val classes = e.items("P31")
+    if (classes.any { it in EVENT_CLASSES }) return false
+    return when (this) {
+        QueueKind.SERIES -> classes.any { it in SERIES_CLASSES } || e.statements("P2437").isNotEmpty() || e.statements("P1113").isNotEmpty()
+        QueueKind.MOVIE -> classes.any { it != TELEVISION_FILM && it in FILM_CLASSES_FOR_QUEUE } ||
+            e.items("P179").let { parts -> parts.isEmpty() || wikidata.entities(parts).values.none { p -> p.items("P31").any { it in SERIES_CLASSES } } }
+    }
+}
+
+/** The items among [found] that [kind] accepts, in order, at most [limit]. */
+internal fun accepted(wikidata: Wikidata, kind: QueueKind, found: List<String>, limit: Int = Int.MAX_VALUE): List<Pair<String, WdEntity>> {
+    val out = mutableListOf<Pair<String, WdEntity>>()
+    for (chunk in found.chunked(100)) {
+        val entities = wikidata.entities(chunk)
+        chunk.forEach { id -> entities[id]?.takeIf { kind.accepts(it, wikidata) }?.let { if (out.size < limit) out += id to it } }
+        if (out.size >= limit) break
+    }
+    return out
 }
 
 /** An item to queue: its kind, Wikidata item, name and number of Wikipedia editions. */
@@ -78,8 +120,7 @@ internal fun suggestAnime(wikidata: Wikidata, kind: QueueKind, limit: Int, minWi
 internal fun suggestByGenre(wikidata: Wikidata, kind: QueueKind, genre: String, limit: Int, minWikipedias: Int, known: Set<String>): List<QueueItem> {
     val word = safeGenre(genre) ?: error("a genre is a word or two, like fantasy or science fiction")
     val found = wikidata.query(genreQuery(kind, word, minWikipedias, limit * 2 + known.size)).filter { it !in known }
-    val entities = wikidata.entities(found)
-    return found.mapNotNull { item -> entities[item]?.let { QueueItem(kind, item, it.label() ?: item, editions(it), "$genre") } }
+    return accepted(wikidata, kind, found).map { (item, e) -> QueueItem(kind, item, e.label() ?: item, editions(e), "$genre") }
         .sortedByDescending { it.editions }.take(limit)
 }
 

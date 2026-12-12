@@ -26,7 +26,7 @@ on:
       movie_backfill:
         description: Older films to add
         required: true
-        default: "100"
+        default: "300"
       airing:
         description: Refresh the series still running
         type: boolean
@@ -55,7 +55,7 @@ jobs:
         env:
           NEW: ${{ inputs.new || '200' }}
           SERIES_BACKFILL: ${{ inputs.series_backfill || '40' }}
-          MOVIE_BACKFILL: ${{ inputs.movie_backfill || '100' }}
+          MOVIE_BACKFILL: ${{ inputs.movie_backfill || '300' }}
           AIRING: ${{ inputs.airing && 'true' || 'false' }}
           NMDB_USER_AGENT: ${{ vars.NMDB_USER_AGENT || secrets.NMDB_USER_AGENT }}
           GH_TOKEN: ${{ github.token }}

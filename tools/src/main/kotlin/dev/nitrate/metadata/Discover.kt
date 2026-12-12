@@ -45,25 +45,24 @@ internal fun bestKnownQuery(kind: QueueKind, minWikipedias: Int, limit: Int) = "
  */
 internal val BACKFILL_STEPS = listOf(60, 40, 25, 15, 10, 6, 4, 3)
 
-private fun toItems(wikidata: Wikidata, kind: QueueKind, found: List<String>, note: String): List<QueueItem> {
-    val entities = wikidata.entities(found)
-    return found.mapNotNull { item -> entities[item]?.let { QueueItem(kind, item, it.label() ?: item, it.sitelinks.keys.count { k -> k.endsWith("wiki") && k != "commonswiki" && k != "specieswiki" }, note) } }
-}
+private fun toItems(found: List<Pair<String, WdEntity>>, kind: QueueKind, note: String): List<QueueItem> =
+    found.map { (item, e) -> QueueItem(kind, item, e.label() ?: item, e.sitelinks.keys.count { k -> k.endsWith("wiki") && k != "commonswiki" && k != "specieswiki" }, note) }
 
 /** [kind]s out in the [days] up to [today], not in [known], best known first, at most [limit]. */
 internal fun discoverRecent(wikidata: Wikidata, kind: QueueKind, today: LocalDate, days: Int, minWikipedias: Int, limit: Int, known: Set<String>): List<QueueItem> {
-    val found = wikidata.query(recentQuery(kind, today.minusDays(days.toLong()), today, minWikipedias, limit * 2 + 50)).filter { it !in known }.take(limit)
-    return toItems(wikidata, kind, found, "new").sortedByDescending { it.editions }
+    val found = wikidata.query(recentQuery(kind, today.minusDays(days.toLong()), today, minWikipedias, limit * 2 + 50)).filter { it !in known }
+    return toItems(accepted(wikidata, kind, found, limit), kind, "new").sortedByDescending { it.editions }
 }
 
 /** The best-known [kind]s of any year not in [known], at most [limit], lowering the bar ([BACKFILL_STEPS]) only as needed. */
 internal fun discoverBackfill(wikidata: Wikidata, kind: QueueKind, limit: Int, known: Set<String>): List<QueueItem> {
-    val taken = linkedSetOf<String>()
+    val taken = linkedMapOf<String, WdEntity>()
     for (step in BACKFILL_STEPS) {
         if (taken.size >= limit) break
-        wikidata.query(bestKnownQuery(kind, step, known.size + limit * 2 + 100)).filter { it !in known && it !in taken }.take(limit - taken.size).forEach { taken += it }
+        val fresh = wikidata.query(bestKnownQuery(kind, step, known.size + limit * 2 + 100)).filter { it !in known && it !in taken }
+        accepted(wikidata, kind, fresh, limit - taken.size).forEach { (id, e) -> taken[id] = e }
     }
-    return toItems(wikidata, kind, taken.toList(), "backfill").sortedByDescending { it.editions }
+    return toItems(taken.toList(), kind, "backfill").sortedByDescending { it.editions }
 }
 
 /**
