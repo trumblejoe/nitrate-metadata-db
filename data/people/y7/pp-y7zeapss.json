@@ -1,0 +1,43 @@
+{
+  "id": "pp-y7zeapss",
+  "name": {
+    "en": "Anjum Sharma"
+  },
+  "gender": "male",
+  "biography": {
+    "en": "Anjum Sharma, also known as Anjumm Shharma, is an Indian actor. He is best known for his role as Sharad Shukla in Mirzapur."
+  },
+  "external_ids": {
+    "imdb": "nm2776317",
+    "wikidata": "Q126897193"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q126897193",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Anjum Sharma",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
