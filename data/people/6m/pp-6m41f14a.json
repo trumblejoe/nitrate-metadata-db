@@ -1,0 +1,59 @@
+{
+  "id": "pp-6m41f14a",
+  "name": {
+    "en": "Hugo Welzel",
+    "es": "Hugo Welzel",
+    "it": "Hugo Welzel"
+  },
+  "gender": "male",
+  "birth_date": "2004-08-26",
+  "birth_place": "Seville",
+  "biography": {
+    "en": "Hugo Welzel (born 2004) is a Spanish actor."
+  },
+  "external_ids": {
+    "imdb": "nm13846550",
+    "wikidata": "Q135633396"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q135633396",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Hugo Welzel",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.es": {
+      "source": "wikidata"
+    },
+    "name.it": {
+      "source": "wikidata"
+    }
+  }
+}
