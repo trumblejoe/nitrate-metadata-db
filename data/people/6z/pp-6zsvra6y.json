@@ -34,6 +34,7 @@
   ],
   "gender": "male",
   "birth_date": "1965-03-11",
+  "birth_place": "Los Angeles County",
   "biography": {
     "en": "Marvin Andrew Sturmer (born March 11, 1965) is an American musician, singer, songwriter, and composer who co-founded the rock band Jellyfish in 1989. He was the group's lead vocalist, drummer, and primary songwriter. Following their break-up in 1994, Sturmer became involved with Tamio Okuda, as writer and producer for the Japanese pop duo Puffy AmiYumi. Although Sturmer maintains a low public profile, he continues working as a songwriter for cartoons produced by Disney and Cartoon Network."
   },
@@ -45,7 +46,7 @@
     {
       "source": "wikidata",
       "id": "Q4761369",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -58,6 +59,9 @@
       "source": "wikipedia:en"
     },
     "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
       "source": "wikidata"
     },
     "external_ids.imdb": {
