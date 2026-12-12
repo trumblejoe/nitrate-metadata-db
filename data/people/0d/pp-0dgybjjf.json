@@ -10,6 +10,7 @@
     "pt": "Helen Leigh",
     "pt-BR": "Helen Leigh"
   },
+  "gender": "female",
   "external_ids": {
     "wikidata": "Q98960359"
   },
@@ -17,11 +18,14 @@
     {
       "source": "wikidata",
       "id": "Q98960359",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.de": {
