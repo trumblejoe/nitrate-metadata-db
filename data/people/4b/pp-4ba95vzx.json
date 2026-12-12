@@ -1,0 +1,51 @@
+{
+  "id": "pp-4ba95vzx",
+  "name": {
+    "ar": "أليكس كوكو",
+    "de": "Alex Coco"
+  },
+  "gender": "male",
+  "biography": {
+    "en": "Alex Coco is an American film producer. He won an Academy Award in the category Best Picture for the film Anora. He is also the co-recipient of the Critics’ Choice Award for Best Picture and the Producers Guild of America Award Best Theatrical Motion Picture."
+  },
+  "external_ids": {
+    "imdb": "nm7866544",
+    "tmdb": "2325919",
+    "wikidata": "Q131905779"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q131905779",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Alex Coco",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.ar": {
+      "source": "wikidata"
+    },
+    "name.de": {
+      "source": "wikidata"
+    }
+  }
+}
