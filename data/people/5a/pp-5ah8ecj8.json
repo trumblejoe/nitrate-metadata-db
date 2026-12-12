@@ -1,8 +1,15 @@
 {
   "id": "pp-5ah8ecj8",
   "name": {
+    "en": "Ivan Pshonkin",
     "ru": "Пшонкин, Иван Иванович"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Ivan Ivanovich Pshonkin"
+    }
+  ],
   "gender": "male",
   "birth_date": "1980",
   "birth_place": "Moscow",
@@ -14,7 +21,7 @@
     {
       "source": "wikidata",
       "id": "Q97315530",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -33,7 +40,13 @@
     "gender": {
       "source": "wikidata"
     },
+    "name.en": {
+      "source": "wikidata"
+    },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
