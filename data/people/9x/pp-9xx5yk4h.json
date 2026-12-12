@@ -28,6 +28,7 @@
   ],
   "gender": "female",
   "birth_date": "1969-10-02",
+  "birth_place": "Wooster",
   "biography": {
     "en": "Stephanie Gillis is an American television writer. She writes for The Simpsons and has written 11 episodes."
   },
@@ -40,7 +41,7 @@
     {
       "source": "wikidata",
       "id": "Q3498457",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -53,6 +54,9 @@
       "source": "wikipedia:en"
     },
     "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
       "source": "wikidata"
     },
     "external_ids.imdb": {
