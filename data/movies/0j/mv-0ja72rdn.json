@@ -1,0 +1,837 @@
+{
+  "id": "mv-0ja72rdn",
+  "title": {
+    "ar": "حرب النجوم الجزء الأول: تهديد الشبح",
+    "cs": "Star Wars: Epizoda I – Skrytá hrozba",
+    "da": "Star Wars Episode I: Den usynlige fjende",
+    "de": "Star Wars: Episode I – Die dunkle Bedrohung",
+    "el": "Star Wars: Επεισόδιο I - Η Αόρατη Απειλή",
+    "en": "Star Wars: Episode I – The Phantom Menace",
+    "es": "Star Wars: Episodio I - La amenaza fantasma",
+    "fi": "Tähtien sota: Episodi I – Pimeä uhka",
+    "fr": "Star Wars, épisode I : La Menace fantôme",
+    "he": "מלחמת הכוכבים - פרק 1: אימת הפנטום",
+    "hi": "स्टार वॉर्स एपिसोड I: द फैंटम मेनेस",
+    "hu": "Star Wars I. rész – Baljós árnyak",
+    "id": "Star Wars Episode I: The Phantom Menace",
+    "it": "Star Wars - Episodio I - La minaccia fantasma",
+    "ja": "スター・ウォーズ エピソード1／ファントム・メナス",
+    "ko": "스타워즈 에피소드 1: 보이지 않는 위험",
+    "nb": "Star Wars Episode I: Den skjulte trussel",
+    "nl": "Star Wars: Episode I: The Phantom Menace",
+    "pl": "Gwiezdne wojny: część I – Mroczne widmo",
+    "pt": "Star Wars: Episódio I – A Ameaça Fantasma",
+    "pt-BR": "Star Wars: Episódio I – A Ameaça Fantasma",
+    "ru": "Звёздные войны. Эпизод I: Скрытая угроза",
+    "sv": "Star Wars: Episod I – Det mörka hotet",
+    "th": "สตาร์ วอร์ส เอพพิโซด 1 ภัยซ่อนเร้น",
+    "tr": "Yıldız Savaşları: Bölüm I - Gizli Tehlike",
+    "uk": "Зоряні війни: Епізод I — Прихована загроза",
+    "vi": "Chiến tranh giữa các vì sao: Tập I – Hiểm họa bóng ma",
+    "zh": "星際大戰首部曲：威脅潛伏",
+    "zh-Hans": "星球大战I：幽灵的威胁",
+    "zh-Hant": "星際大戰首部曲：威脅潛伏"
+  },
+  "original_language": "en",
+  "aliases": [
+    {
+      "lang": "en",
+      "title": "Star Wars Episode I - The Phantom Menace"
+    },
+    {
+      "lang": "en",
+      "title": "Star Wars: Episode I -- The Phantom Menace"
+    },
+    {
+      "lang": "en",
+      "title": "Star Wars Episode I"
+    },
+    {
+      "lang": "es",
+      "title": "Star Wars episodio I La amenaza fantasma"
+    },
+    {
+      "lang": "es",
+      "title": "La amenaza fantasma"
+    },
+    {
+      "lang": "es",
+      "title": "Star Wars Episode I The Phantom Menace"
+    },
+    {
+      "lang": "fr",
+      "title": "La Guerre des étoiles I"
+    },
+    {
+      "lang": "fr",
+      "title": "Star Wars épisode 1"
+    },
+    {
+      "lang": "fr",
+      "title": "Star Wars episode I - The Phantom Menace"
+    },
+    {
+      "lang": "de",
+      "title": "Star Wars Episode I"
+    },
+    {
+      "lang": "de",
+      "title": "Star Wars: Episode I - Die dunkle Bedrohung"
+    },
+    {
+      "lang": "de",
+      "title": "Star Wars: Episode I – The Phantom Menace"
+    },
+    {
+      "lang": "it",
+      "title": "La minaccia fantasma"
+    },
+    {
+      "lang": "it",
+      "title": "Episodio I - La minaccia fantasma"
+    },
+    {
+      "lang": "it",
+      "title": "Guerre stellari - Episodio I - La minaccia fantasma"
+    },
+    {
+      "lang": "pt",
+      "title": "Star Wars: Episódio 1 - A Ameaça-Fantasma"
+    },
+    {
+      "lang": "pt",
+      "title": "A Ameaça Fantasma"
+    },
+    {
+      "lang": "pt",
+      "title": "Guerra nas Estrelas: A Ameaça Fantasma"
+    },
+    {
+      "lang": "pt-BR",
+      "title": "Star Wars: Episode I – The Phantom Menace"
+    },
+    {
+      "lang": "nl",
+      "title": "Star Wars: Episode I The Phantom Menace"
+    },
+    {
+      "lang": "sv",
+      "title": "Star Wars: Episod I - Det mörka hotet"
+    },
+    {
+      "lang": "sv",
+      "title": "Det mörka hotet"
+    },
+    {
+      "lang": "sv",
+      "title": "Star wars - det mörka hotet"
+    },
+    {
+      "lang": "da",
+      "title": "Star Wars: Episode I"
+    },
+    {
+      "lang": "nb",
+      "title": "Star Wars Episode I: Den skulte trussel"
+    },
+    {
+      "lang": "nb",
+      "title": "Den Skjulte Trussel"
+    },
+    {
+      "lang": "fi",
+      "title": "Tähtien sota: Episodi I"
+    },
+    {
+      "lang": "fi",
+      "title": "Star Wars 1"
+    },
+    {
+      "lang": "fi",
+      "title": "Episodi I - Pimeä uhka"
+    },
+    {
+      "lang": "pl",
+      "title": "Mroczne widmo"
+    },
+    {
+      "lang": "cs",
+      "title": "Skrytá hrozba"
+    },
+    {
+      "lang": "hu",
+      "title": "Baljós árnyak"
+    },
+    {
+      "lang": "hu",
+      "title": "Csillagok háborúja I.: Baljós árnyak"
+    },
+    {
+      "lang": "ru",
+      "title": "Битва на Набу"
+    },
+    {
+      "lang": "ru",
+      "title": "Звёздные войны. Эпизод I: Призрачная угроза"
+    },
+    {
+      "lang": "ru",
+      "title": "Звёздные войны: Эпизод 1 - Скрытая угроза"
+    },
+    {
+      "lang": "uk",
+      "title": "Зоряні війни. Епізод I: Прихована загроза"
+    },
+    {
+      "lang": "uk",
+      "title": "Зоряні війни. Епізод 1: Прихована загроза"
+    },
+    {
+      "lang": "uk",
+      "title": "Зоряні війни: Епізод 1 — Прихована загроза"
+    },
+    {
+      "lang": "ar",
+      "title": "حرب النجوم 1"
+    },
+    {
+      "lang": "ar",
+      "title": "حرب النجوم الجزء الاول: تهديد الشبح"
+    },
+    {
+      "lang": "ar",
+      "title": "حرب النجوم الحلقة الاولى: تهديد الشبح"
+    },
+    {
+      "lang": "he",
+      "title": "מלחמת הכוכבים - פרק 1: אימת הפאנטום"
+    },
+    {
+      "lang": "he",
+      "title": "מלחמת הכוכבים: אימת הפנטום"
+    },
+    {
+      "lang": "th",
+      "title": "ภัยซ่อนเร้น"
+    },
+    {
+      "lang": "th",
+      "title": "Star Wars Episode I"
+    },
+    {
+      "lang": "th",
+      "title": "สตาร์ วอร์ส เอพพิโซด 1"
+    },
+    {
+      "lang": "vi",
+      "title": "Chiến Tranh Giữa Các Vì Sao Phần 1"
+    },
+    {
+      "lang": "ja",
+      "title": "ファントム・メナス"
+    },
+    {
+      "lang": "ja",
+      "title": "スターウォーズ1"
+    },
+    {
+      "lang": "ja",
+      "title": "スター・ウォーズ エピソード1"
+    },
+    {
+      "lang": "ko",
+      "title": "스타워즈 에피소드 I: 보이지 않는 위험"
+    },
+    {
+      "lang": "ko",
+      "title": "스타 워즈 에피소드 I: 보이지 않는 위험"
+    },
+    {
+      "lang": "zh",
+      "title": "星際大戰首部曲:威脅潛伏"
+    },
+    {
+      "lang": "zh",
+      "title": "星球大戰首部曲：鬼魅危機"
+    },
+    {
+      "lang": "zh",
+      "title": "星球大战I：魅影危机"
+    }
+  ],
+  "overview": {
+    "ar": "حرب النجوم الجزء الأول: تهديد الشبح (الإنجليزية: Star Wars Episode I: The Phantom Menace) هو فيلم ملحي وفضاء أوبرا أمريكي صدر عام 1999. كتبه واخرجه جورج لوكاس. وهو الفيلم الرابع الذي يصدر في سلسلة حرب النجوم والأول من الثلاثية التي تمهد للثلاثية الأصلية التي ظهرت في السبعينات والثمانينات، كما أنه الأول حيث التسلسل الزمني للقصة. الفيلم كان أول مشروع يخرجه جورج لوكاس منذ أكثر من 22 سنة عندما أخرج الفيلم الأول في السلسلة في 1977.",
+    "cs": "Star Wars: Epizoda I – Skrytá hrozba (v anglickém originále Star Wars: Episode I – Phantom Menace) je americký sci-fi film z roku 1999, v pořadí čtvrtý celovečerní snímek ze série Star Wars amerického producenta George Lucase a jeho společnosti Lucasfilm. Speciální efekty a animace vytvořila její dceřiná společnost Industrial Light and Magic. Film je prequelem, tedy dějově předchází všem snímkům, které byly natočeny dříve.",
+    "da": "Star Wars Episode I: Den usynlige fjende (originaltitel: Star Wars Episode I: The Phantom Menace) er en amerikansk science fiction-film fra 1999, skrevet og instrueret af George Lucas. Det er den første episode i Star Wars-sagaen, men er den fjerde film i serien, med premiere 22 år efter Star Wars Episode IV: Et nyt håb der udkom i 1977.",
+    "de": "Star Wars: Episode I – Die dunkle Bedrohung (Originaltitel Star Wars: Episode I – The Phantom Menace) ist ein US-amerikanischer Science-Fiction-Film aus dem Jahr 1999 und der erste Teil der Prequel-Trilogie, welche die Vorgeschichte der Star-Wars-Filme (1977–1983) erzählt. Die weiteren Filme sind Star Wars: Episode II – Angriff der Klonkrieger (2002) und Star Wars: Episode III – Die Rache der Sith (2005). Der Film startete am 19. August 1999 in den deutschen Kinos. Im Jahr 2012 erschien er in 3D konvertiert erneut weltweit in den Kinos.",
+    "el": "To Star Wars: Επεισόδιο I - Η Αόρατη Απειλή (πρωτότυπος τίτλος: Star Wars Episode I: The Phantom Menace) είναι αμερικανική ταινία επιστημονικής φαντασίας, του 1999 σε σκηνοθεσία Τζορτζ Λούκας. Είναι η τέταρτη ταινία της σειράς Ο Πόλεμος των Άστρων, ενώ χρονολογικά ως προς την υπόθεση, είναι η πρώτη.",
+    "en": "Star Wars: Episode I – The Phantom Menace is a 1999 American epic space opera film written and directed by George Lucas in his first directorial effort since the original Star Wars, released in 1977. Produced by Lucasfilm Ltd. and distributed by 20th Century Fox, it is the fourth film in the Star Wars film series, the first film of the prequel trilogy and the first chronological chapter of the \"Skywalker Saga.\" The film stars Liam Neeson, Ewan McGregor, Natalie Portman, Jake Lloyd, Ahmed Best, Ian McDiarmid, Anthony Daniels, Kenny Baker, Pernilla August, and Frank Oz. It is set 32 years before the original trilogy, during the era of the Galactic Republic.",
+    "es": "Star Wars: Episodio I - La amenaza fantasma (título original en inglés: Star Wars: Episode I - The Phantom Menace; también conocida en español como La guerra de las galaxias: Episodio I - La amenaza fantasma) es una película de space opera de 1999, escrita y dirigida por el director de cine estadounidense George Lucas. Es la cuarta entrega de la saga Star Wars y la primera en el orden cronológico de la misma, después de un paréntesis de veintidós años del lanzamiento de Una nueva esperanza.",
+    "fi": "Star Wars: Episodi I – Pimeä uhka (engl. Star Wars: Episode I – The Phantom Menace) on vuonna 1999 ensi-iltansa saanut yhdysvaltalainen eeppinen avaruusoopperaelokuva, jonka on ohjannut ja käsikirjoittanut George Lucas. Se on Tähtien sota -elokuvasarjan esiosatrilogian ensimmäinen osa ja julkaisujärjestyksessään elokuvasarjan neljäs osa. Elokuvan pääosissa esiintyvät Liam Neeson, Ewan McGregor, Natalie Portman, Jake Lloyd, Ian McDiarmid, Ahmed Best, Anthony Daniels, Kenny Baker, Pernilla August ja Frank Oz.",
+    "fr": "Star Wars, épisode I : La Menace fantôme (Star Wars: Episode I – The Phantom Menace) est un film américain de science-fiction de type space opera écrit et réalisé par George Lucas, sorti en 1999.",
+    "he": "מלחמת הכוכבים – פרק 1: אימת הפנטום (באנגלית: Star Wars Episode I: The Phantom Menace, קרי \"איום רפאים\" או \"איום נסתר\") הוא סרט אפי בסאגת מלחמת הכוכבים שיצא בשנת 1999. הסרט הוא החלק הראשון בטרילוגיה השנייה בסאגה, שכרונולוגית מתרחשת לפני הטרילוגיה הראשונה.",
+    "hi": "स्टार वाॅर्स एपिसोड I: द फैंटम मेनेस (अंग्रेज़ी: Star Wars Episode I: The Phantom Menace / हिंदी: स्टार वाॅर्स: पहला भाग - अनदेखा खतरा) १९९९ में रिलिज़ कि गई एक अमरिकी विज्ञान पर आधारित फ़िल्म है। यह स्टार वॉर्स श्रंखला कि चौथी फ़िल्म है व क्रमानुसार पहली है।",
+    "hu": "A Star Wars I. rész – Baljós árnyak (eredeti cím: Star Wars Episode I: The Phantom Menace) 1999-ben bemutatott amerikai film, amely George Lucas űroperájának, a Csillagok háborúja című mozifilm-sorozatnak negyedikként megjelent epizódja, a cselekmény alapján az első.",
+    "id": "Star Wars Episode I: The Phantom Menace adalah sebuah film opera antariksa tahun 1999 yang disutradarai oleh George Lucas. Film ini adalah film keempat yang dirilis dalam saga Star Wars, sebagai film pertama dari 3 film trilogi prekuel, dan juga sebagai film pertama dalam saga Star Wars pada kronologi cerita.",
+    "it": "Star Wars - Episodio I - La minaccia fantasma (Star Wars: Episode I - The Phantom Menace) è un film del 1999 scritto e diretto da George Lucas, che ne è stato anche produttore esecutivo.",
+    "ja": "『スター・ウォーズ エピソード1/ ファントム・メナス』（原題：Star Wars: Episode I – The Phantom Menace）は、1999年のアメリカのスペースオペラ映画。ジョージ・ルーカスが監督・脚本、ルーカスフィルムが製作、20世紀フォックス映画が配給し、リーアム・ニーソン、ユアン・マクレガー、ナタリー・ポートマン、ジェイク・ロイド、イアン・マクダーミドらが出演した。「スター・ウォーズ」の新三部作（プリクエル・トリロジー）の第1作であり、「スカイウォーカー・サーガ」の始まりとなる作品で、製作は4作目となる。",
+    "ko": "《스타 워즈 에피소드 1: 보이지 않는 위험》(영어: Star Wars Episode I: The Phantom Menace)은 1999년 미국에서 제작된 공상 과학 판타지 서사 영화이다. 조지 루커스가 감독, 각본, 기획 제작을 맡았다. 1983년에 클래식 3부작이 마무리 된지 16년 만에 나온 속편이지만, 《스타 워즈 에피소드 4: 새로운 희망》보다 32년 전을 배경으로 하고 있어 《스타 워즈》 세계관에 따른 연대기적 배열로는 첫 번째 에피소드에 해당한다.",
+    "nb": "Star Wars Episode I: Den skjulte trussel (originaltittel: Star Wars: Episode I – The Phantom Menace) er en amerikansk science fiction og eventyrfilm fra 1999 regissert av George Lucas. The Phantom Menace er den fjerde filmen i original rekkefølge. Filmen skildrer tiden da Anakin Skywalker («den utvalgte») er barn. Tilfeldighetene gjør at noen jediriddere velger han ut til å bli en jedi. Anakin viser seg å ha unike egenskaper og spås derfor til å bli en av de største jediridderne i galaksen. Men det er flere som vil bruke hans evner. De ledende rollene spilles av Liam Neeson, Ewan McGregor, Natalie Portman og Jake Lloyd.",
+    "nl": "Star Wars: Episode I: The Phantom Menace is een Amerikaanse film van George Lucas uit 1999. De film vormt het eerste deel uit de Star Wars-saga, hoewel deze film pas als vierde gemaakt werd. Net zoals de drie vorige, werd het scenario van deze film geschreven door George Lucas en net als Star Wars: Episode IV: A New Hope regisseerde George Lucas zelf.",
+    "pl": "Gwiezdne wojny, część I: Mroczne widmo (ang. Star Wars: Episode I – The Phantom Menace) – chronologicznie pierwsza część sagi Gwiezdne wojny, powstała w 1999 roku jako czwarty z kolei film. Jej reżyserem jest George Lucas. Film opowiada o dzieciństwie Anakina Skywalkera. 10 lutego 2012 do polskich kin trafiła wersja w 3D.",
+    "pt": "Star Wars: Episode I – The Phantom Menace (Brasil/Portugal/PALOP: Star Wars: Episódio I – A Ameaça Fantasma) é um filme épico de ação–aventura e ficção científica norte-americano, lançado em 1999, dirigido e escrito por George Lucas. Pertencente a franquia de filmes Star Wars. É o primeiro filme da trilogia prequela e o quarto da série rodado, embora o primeiro em ordem cronológica. Foi estrelado por Liam Neeson, Ewan McGregor, Natalie Portman, Jake Lloyd, Ian McDiarmid, Anthony Daniels, Kenny Baker, Pernilla August e Frank Oz.",
+    "ru": "«Звёздные во́йны. Эпизо́д I: Скры́тая угро́за» (англ. Star Wars. Episode I: The Phantom Menace) — американская эпическая космическая опера 1999 года, четвёртый полнометражный фильм, снятый и написанный Джорджем Лукасом, выпущенный им после 22-летнего перерыва в режиссуре, со времён работы над своим предыдущим фильмом «Звёздные войны. Эпизод IV: Новая надежда» (1977). В фильме снимались Лиам Нисон, Юэн Макгрегор, Натали Портман, Джейк Ллойд, Ахмед Бест, Иан Макдермид, Энтони Дэниелс, Кенни Бейкер, Пернилла Аугуст и Фрэнк Оз. Это четвёртый фильм, в серии фильмов «Звёздные войны», первый фильм трилогии приквелов «Звёздных войн» и первая хронологическая глава «Саги Скайуокеров».",
+    "sv": "Star Wars: Episod I – Det mörka hotet (engelska: Star Wars: Episode I – The Phantom Menace) är en amerikansk science fiction-film som hade biopremiär i USA 1999, skriven och regisserad av George Lucas. Det är den fjärde filmen att släppas i Star Wars-sagan, som efterföljare till originaltrilogin, samt den första filmen i sagan i kronologisk ordning. Det var även Lucas första produkt som filmregissör på 22 år, och endast hans andra totalt sett vad gäller Star Wars-filmerna.",
+    "th": "สตาร์ วอร์ส เอพพิโซด 1 ภัยซ่อนเร้น (อังกฤษ: Star Wars: Episode I – The Phantom Menace) เป็นภาพยนตร์อเมริกันแนวมหากาพย์บันเทิงคดีอวกาศ ฉายเมื่อปี ค.ศ. 1999 กำกับและเขียนบทโดย จอร์จ ลูคัส สร้างโดย ลูคัสฟิล์ม จัดจำหน่ายโดย ทเวนตีท์เซนจูรีฟอกซ์ แสดงนำโดย เลียม นีสัน, ยวน แม็คเกรเกอร์, นาตาลี พอร์ตแมน, เจค ลอยด์, เอียน แมกเดอร์มิด, แอนโทนี แดเนียลส์, เคนนี เบเกอร์, เพอร์นิลลา ออกัสต์และแฟรงค์ ออซ ภัยซ่อนเร้น เป็นภาพยนตร์เรื่องที่สี่ในภาพยนตร์ชุด สตาร์ วอร์ส และเป็นตอนที่หนึ่งของ \"มหากาพย์สกายวอร์คเกอร์\" ภาพยนตร์ดำเนินเรื่อง 32 ปีก่อน ไตรภาคเดิม ในยุคสาธารณรัฐกาแลกติก เล่าเรื่องราวของอาจารย์เจได ไควกอน จินน์ และศิษย์ของเขา โอบีวัน เคโนบี ขณะที่พวกเขาพยายามปกป้อง ราชินี แพดเม่ อมิดาลา แห่ง นาบู โดยหวังว่าจะยุติข้อพิพาททางการค้าระหว่างดวงดาวได้โดยสันติ ต่อมาทั้งสองคนได้พบกับ อนาคิน สกายวอล์คเกอร์ ทาสเด็กที่มีสัมผัสแรงกล้าในพลัง พวกเขาต่อสู้ไปพร้อม ๆ กันกับการกลับมาอย่างลึกลับของซิธ",
+    "tr": "Yıldız Savaşları: Bölüm I - Gizli Tehlike, George Lucas tarafından yazılan ve yönetilen, 1999 yapımı bir Amerikan epik uzay operası filmidir. Yıldız Savaşları film serisinin dördüncü filmi, prequel üçlemesinin ilk filmi ve “Skywalker Saga”nın ilk kronolojik bölümüdür. Orijinal üçlemeden 32 yıl önce, Galaktik Cumhuriyet döneminde geçen film, Jedi Ustası Qui-Gon Jinn ve çırağı Obi-Wan Kenobi'nin gezegenler arası bir ticaret anlaşmazlığına barışçıl bir son verme umuduyla Naboo'lu Padmé Amidala'yı korumaya çalışmalarını konu almaktadır. Alışılmadık derecede güce sahip, genç bir köle olan Anakin Skywalker'ın da katılımıyla aynı anda Sith'lerin gizemli dönüşüyle mücadele ederler. Filmde Liam Neeson, Ewan McGregor, Natalie Portman, Jake Lloyd, Ahmed Best, Ian McDiarmid, Anthony Daniels, Kenny Baker, Pernilla August ve Frank Oz rol almaktadır. Film, Lucasfilm tarafından üretildi ve 20th Century Fox tarafından dağıtıldı.",
+    "uk": "«Зоряні війни. Епізод І. Прихована загроза» (англ. Star Wars Episode І: The Phantom Menace) — науково-фантастичний фільм, знятий Джорджом Лукасом, четвертий за роком випуску, але хронологічно перший фільм кіносаги «Зоряні війни».",
+    "vi": "Chiến tranh giữa các vì sao: Tập I – Hiểm họa bóng ma (tên gốc tiếng Anh: Star Wars: Episode I – The Phantom Menace) là một bộ phim sử thi không gian của Mỹ năm 1999 được biên kịch và đạo diễn bởi George Lucas, sản xuất bởi Lucasfilm và phân phối bởi 20th Century Fox. Tuy là phần thứ nhất nhưng nó được quay sau ba phần khác của bộ phim. Lý do chính là do đạo diễn nghĩ rằng kỹ thuật lúc bấy giờ chưa cho phép ông quay phim theo ý ông muốn.",
+    "zh": "《星球大战I：魅影危机》（英語：Star Wars: Episode I – The Phantom Menace）是1999年上映的科幻电影，由乔治·卢卡斯所編導，為《星球大战》的第四部電影（按劇情順序為第一部），《星際大戰前傳三部曲》的第一部，同時也是《天行者傳奇》的第一章。2012年2月10日（香港為2月9日）以3D版重新上映。"
+  },
+  "release_dates": [
+    {
+      "country": "US",
+      "date": "1999-05-19",
+      "type": "premiere"
+    },
+    {
+      "country": "JP",
+      "date": "1999-07-10",
+      "type": "theatrical"
+    },
+    {
+      "country": "SE",
+      "date": "1999-08-19",
+      "type": "theatrical"
+    },
+    {
+      "country": "PL",
+      "date": "1999-09-17",
+      "type": "theatrical"
+    },
+    {
+      "country": "FR",
+      "date": "1999-10-13",
+      "type": "theatrical"
+    },
+    {
+      "country": "US",
+      "date": "2000-04-04",
+      "type": "theatrical"
+    },
+    {
+      "country": "US",
+      "date": "2001-10-16",
+      "type": "theatrical"
+    }
+  ],
+  "runtime_minutes": 133,
+  "countries": [
+    "US"
+  ],
+  "studios": [
+    "Lucasfilm"
+  ],
+  "genres": [
+    "science_fiction",
+    "action",
+    "adventure",
+    "fantasy"
+  ],
+  "collection": {
+    "name": {
+      "ar": "حرب النجوم",
+      "cs": "Star Wars",
+      "da": "Star Wars",
+      "de": "Star Wars",
+      "en": "Star Wars",
+      "es": "Star Wars",
+      "fi": "Star Wars",
+      "fr": "Star Wars",
+      "he": "מלחמת הכוכבים",
+      "hi": "स्टार वॉर्स",
+      "hu": "Csillagok háborúja",
+      "id": "Star Wars",
+      "ja": "スター・ウォーズ",
+      "nb": "Star Wars",
+      "nl": "Star Wars",
+      "ru": "Звёздные войны",
+      "sv": "Star Wars",
+      "tr": "Yıldız Savaşları",
+      "uk": "Зоряні війни"
+    },
+    "external_ids": {
+      "tmdb": "10",
+      "wikidata": "Q22092344"
+    }
+  },
+  "external_ids": {
+    "imdb": "tt0120915",
+    "tmdb": "1893",
+    "wikidata": "Q165713"
+  },
+  "credits": [
+    {
+      "person": "pp-cfc8yhkk",
+      "role": "actor",
+      "character": "Qui-Gon Jinn"
+    },
+    {
+      "person": "pp-45vjq7z4",
+      "role": "actor",
+      "character": "Obi-Wan Kenobi"
+    },
+    {
+      "person": "pp-h3wkp1dj",
+      "role": "actor",
+      "character": "Padmé Amidala"
+    },
+    {
+      "person": "pp-t9f31w1z",
+      "role": "actor",
+      "character": "Anakin Skywalker"
+    },
+    {
+      "person": "pp-wcab4my3",
+      "role": "actor",
+      "character": "Palpatine"
+    },
+    {
+      "person": "pp-jpjh7qna",
+      "role": "actor",
+      "character": "Jar Jar Binks"
+    },
+    {
+      "person": "pp-s5mfzrm0",
+      "role": "actor",
+      "character": "R2-D2"
+    },
+    {
+      "person": "pp-f5kcqgbw",
+      "role": "actor",
+      "character": "Shmi Skywalker"
+    },
+    {
+      "person": "pp-fmg476wx",
+      "role": "actor",
+      "character": "Yoda"
+    },
+    {
+      "person": "pp-ajc24fky",
+      "role": "actor",
+      "character": "Mace Windu"
+    },
+    {
+      "person": "pp-xp3jyd4g",
+      "role": "actor",
+      "character": "Darth Maul"
+    },
+    {
+      "person": "pp-dxrek3qk",
+      "role": "actor",
+      "character": "Nute Gunray"
+    },
+    {
+      "person": "pp-hzy56g25",
+      "role": "actor",
+      "character": "Finis Valorum"
+    },
+    {
+      "person": "pp-ntnpcfzb",
+      "role": "actor",
+      "character": "Sabé"
+    },
+    {
+      "person": "pp-gbnvdqr9",
+      "role": "actor"
+    },
+    {
+      "person": "pp-cqzrewfc",
+      "role": "actor"
+    },
+    {
+      "person": "pp-vcq3zsw2",
+      "role": "actor",
+      "character": "Boss Nass"
+    },
+    {
+      "person": "pp-6ryefjyh",
+      "role": "actor"
+    },
+    {
+      "person": "pp-476xmcmn",
+      "role": "actor"
+    },
+    {
+      "person": "pp-k3gttv2c",
+      "role": "actor"
+    },
+    {
+      "person": "pp-zwdme5eq",
+      "role": "director"
+    },
+    {
+      "person": "pp-zwdme5eq",
+      "role": "writer"
+    },
+    {
+      "person": "pp-hhrkhghf",
+      "role": "composer"
+    },
+    {
+      "person": "pp-b5y4rk01",
+      "role": "producer"
+    }
+  ],
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q165713",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:ar",
+      "id": "حرب النجوم الجزء الأول: تهديد الشبح",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:cs",
+      "id": "Star Wars: Epizoda I – Skrytá hrozba",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:da",
+      "id": "Star Wars Episode I: Den usynlige fjende",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:de",
+      "id": "Star Wars: Episode I – Die dunkle Bedrohung",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:el",
+      "id": "Star Wars: Επεισόδιο I - Η Αόρατη Απειλή",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Star Wars: Episode I – The Phantom Menace",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:es",
+      "id": "Star Wars: Episodio I - La amenaza fantasma",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:fi",
+      "id": "Star Wars: Episodi I – Pimeä uhka",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:fr",
+      "id": "Star Wars, épisode I : La Menace fantôme",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:he",
+      "id": "מלחמת הכוכבים – פרק 1: אימת הפנטום",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:hi",
+      "id": "स्टार वॉर्स एपिसोड I: द फैंटम मेनेस",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:hu",
+      "id": "Star Wars I. rész – Baljós árnyak",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:id",
+      "id": "Star Wars Episode I: The Phantom Menace",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:it",
+      "id": "Star Wars - Episodio I - La minaccia fantasma",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:ja",
+      "id": "スター・ウォーズ エピソード1/ファントム・メナス",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:ko",
+      "id": "스타워즈 에피소드 1: 보이지 않는 위험",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:nl",
+      "id": "Star Wars: Episode I: The Phantom Menace",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:no",
+      "id": "Star Wars Episode I: Den skjulte trussel",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:pl",
+      "id": "Gwiezdne wojny: część I – Mroczne widmo",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:pt",
+      "id": "Star Wars: Episódio I – A Ameaça Fantasma",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:ru",
+      "id": "Звёздные войны. Эпизод I: Скрытая угроза",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:sv",
+      "id": "Star Wars: Episod I – Det mörka hotet",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:th",
+      "id": "สตาร์ วอร์ส เอพพิโซด 1 ภัยซ่อนเร้น",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:tr",
+      "id": "Yıldız Savaşları: Bölüm I - Gizli Tehlike",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:uk",
+      "id": "Зоряні війни: Прихована загроза",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:vi",
+      "id": "Chiến tranh giữa các vì sao: Tập I – Hiểm họa bóng ma",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:zh",
+      "id": "星際大戰首部曲：威脅潛伏",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "provenance": {
+    "aliases": {
+      "source": "wikidata"
+    },
+    "collection": {
+      "source": "wikidata"
+    },
+    "countries": {
+      "source": "wikidata"
+    },
+    "credits": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "genres": {
+      "source": "wikidata"
+    },
+    "original_language": {
+      "source": "wikidata"
+    },
+    "overview.ar": {
+      "source": "wikipedia:ar"
+    },
+    "overview.cs": {
+      "source": "wikipedia:cs"
+    },
+    "overview.da": {
+      "source": "wikipedia:da"
+    },
+    "overview.de": {
+      "source": "wikipedia:de"
+    },
+    "overview.el": {
+      "source": "wikipedia:el"
+    },
+    "overview.en": {
+      "source": "wikipedia:en"
+    },
+    "overview.es": {
+      "source": "wikipedia:es"
+    },
+    "overview.fi": {
+      "source": "wikipedia:fi"
+    },
+    "overview.fr": {
+      "source": "wikipedia:fr"
+    },
+    "overview.he": {
+      "source": "wikipedia:he"
+    },
+    "overview.hi": {
+      "source": "wikipedia:hi"
+    },
+    "overview.hu": {
+      "source": "wikipedia:hu"
+    },
+    "overview.id": {
+      "source": "wikipedia:id"
+    },
+    "overview.it": {
+      "source": "wikipedia:it"
+    },
+    "overview.ja": {
+      "source": "wikipedia:ja"
+    },
+    "overview.ko": {
+      "source": "wikipedia:ko"
+    },
+    "overview.nb": {
+      "source": "wikipedia:no"
+    },
+    "overview.nl": {
+      "source": "wikipedia:nl"
+    },
+    "overview.pl": {
+      "source": "wikipedia:pl"
+    },
+    "overview.pt": {
+      "source": "wikipedia:pt"
+    },
+    "overview.ru": {
+      "source": "wikipedia:ru"
+    },
+    "overview.sv": {
+      "source": "wikipedia:sv"
+    },
+    "overview.th": {
+      "source": "wikipedia:th"
+    },
+    "overview.tr": {
+      "source": "wikipedia:tr"
+    },
+    "overview.uk": {
+      "source": "wikipedia:uk"
+    },
+    "overview.vi": {
+      "source": "wikipedia:vi"
+    },
+    "overview.zh": {
+      "source": "wikipedia:zh"
+    },
+    "release_dates": {
+      "source": "wikidata"
+    },
+    "runtime_minutes": {
+      "source": "wikidata"
+    },
+    "studios": {
+      "source": "wikidata"
+    },
+    "title.ar": {
+      "source": "wikidata"
+    },
+    "title.cs": {
+      "source": "wikidata"
+    },
+    "title.da": {
+      "source": "wikidata"
+    },
+    "title.de": {
+      "source": "wikidata"
+    },
+    "title.el": {
+      "source": "wikidata"
+    },
+    "title.en": {
+      "source": "wikidata"
+    },
+    "title.es": {
+      "source": "wikidata"
+    },
+    "title.fi": {
+      "source": "wikidata"
+    },
+    "title.fr": {
+      "source": "wikidata"
+    },
+    "title.he": {
+      "source": "wikidata"
+    },
+    "title.hi": {
+      "source": "wikidata"
+    },
+    "title.hu": {
+      "source": "wikidata"
+    },
+    "title.id": {
+      "source": "wikidata"
+    },
+    "title.it": {
+      "source": "wikidata"
+    },
+    "title.ja": {
+      "source": "wikidata"
+    },
+    "title.ko": {
+      "source": "wikidata"
+    },
+    "title.nb": {
+      "source": "wikidata"
+    },
+    "title.nl": {
+      "source": "wikidata"
+    },
+    "title.pl": {
+      "source": "wikidata"
+    },
+    "title.pt": {
+      "source": "wikidata"
+    },
+    "title.pt-BR": {
+      "source": "wikidata"
+    },
+    "title.ru": {
+      "source": "wikidata"
+    },
+    "title.sv": {
+      "source": "wikidata"
+    },
+    "title.th": {
+      "source": "wikidata"
+    },
+    "title.tr": {
+      "source": "wikidata"
+    },
+    "title.uk": {
+      "source": "wikidata"
+    },
+    "title.vi": {
+      "source": "wikidata"
+    },
+    "title.zh": {
+      "source": "wikidata"
+    },
+    "title.zh-Hans": {
+      "source": "wikidata"
+    },
+    "title.zh-Hant": {
+      "source": "wikidata"
+    }
+  }
+}
