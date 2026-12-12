@@ -54,6 +54,15 @@ private val CHANNELS = Regex("^[1-9][0-9]?\\.[0-9](\\.[0-9]{1,2})?$")
 internal val HOMEPAGE = Regex("^https?://[A-Za-z0-9.-]+(:[0-9]{1,5})?(/[^\\s\"<>]*)?$")
 internal val YOUTUBE_ID = Regex("^[A-Za-z0-9_-]{11}$")
 
+/** A Commons file name: no namespace, path or link, and a picture's extension. */
+internal val COMMONS_FILE = Regex("""^(?!File:)[^/\#<>\[\]{}|:]{1,240}\.(?i:jpe?g|png|svg|gif|tiff?|webp)$""")
+
+/** The licenses Commons states that a CC BY-SA 4.0 database may link to and credit: CC0, public domain, CC BY and CC BY-SA. */
+internal val ALLOWED_IMAGE_LICENSES: Set<String> = buildSet {
+    add("CC0"); add("Public domain")
+    listOf("1.0", "2.0", "2.5", "3.0", "4.0").forEach { v -> add("CC BY $v"); add("CC BY-SA $v") }
+}
+
 /** Which external ids each kind of entry may carry, and what each looks like. */
 internal val EXTERNAL_IDS: Map<Kind, Map<String, Regex>> = run {
     val number = Regex("^[1-9][0-9]*$")
@@ -253,6 +262,7 @@ private class Validator(private val root: Path) {
             names("studios", s.studios)
             s.homepage?.let { homepage("homepage", it) }
             trailers(s.trailers)
+            images(s.images, setOf(ImageKind.POSTER, ImageKind.LOGO))
             genres("genres", s.genres)
             tags("tags", s.tags)
             s.runtimeMinutes?.let { runtime("runtime_minutes", it) }
@@ -407,6 +417,7 @@ private class Validator(private val root: Path) {
             names("studios", m.studios)
             m.homepage?.let { homepage("homepage", it) }
             trailers(m.trailers)
+            images(m.images, setOf(ImageKind.POSTER, ImageKind.LOGO))
             m.collection?.let { collection(it) }
             genres("genres", m.genres)
             tags("tags", m.tags)
@@ -477,6 +488,7 @@ private class Validator(private val root: Path) {
             if (p.birthDate != null && p.deathDate != null && p.deathDate < p.birthDate) fail("death_date: before birth_date")
             p.birthPlace?.let { text("birth_place", it) }
             localized("biography", p.biography)
+            images(p.images, setOf(ImageKind.PHOTO))
             externalIds("external_ids", Kind.PERSON, p.externalIds)
             provenance("", Person.serializer(), p, p.sources, p.provenance)
         }
@@ -575,6 +587,19 @@ private class Validator(private val root: Path) {
                 if (t.site == VideoSite.YOUTUBE && !YOUTUBE_ID.matches(t.key)) fail("trailers ${t.key}: not a YouTube video id (11 letters, digits, - and _)")
             }
             duplicates("trailers", trailers.map { "${t(it.site)}:${it.key}" })
+        }
+
+        /** Pictures on Commons: a plain file name, a free license, and only the kinds [kinds] the entry may have. */
+        private fun images(images: List<Image>, kinds: Set<ImageKind>) {
+            images.forEach { i ->
+                val at = "images ${i.file}"
+                if (i.kind !in kinds) fail("$at: a ${ImageKind.serializer().descriptor.getElementName(i.kind.ordinal)} doesn't belong here")
+                if (!COMMONS_FILE.matches(i.file)) fail("$at: not a Wikimedia Commons file name (no File:, slashes or links)")
+                if (i.license !in ALLOWED_IMAGE_LICENSES) fail("$at: license \"${i.license}\" isn't one a CC BY-SA database may link to")
+                i.author?.let { text("$at author", it) }
+                if (i.width != null && i.width <= 0 || i.height != null && i.height <= 0) fail("$at: width and height are positive")
+            }
+            duplicates("images", images.map { it.file })
         }
 
         private fun t(site: VideoSite) = VideoSite.serializer().descriptor.getElementName(site.ordinal)

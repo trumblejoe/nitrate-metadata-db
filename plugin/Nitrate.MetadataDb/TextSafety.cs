@@ -64,6 +64,21 @@ public static partial class TextSafety
     public static string? YouTubeUrl(string? key) =>
         key is not null && YouTubeId().IsMatch(key) ? "https://www.youtube.com/watch?v=" + key : null;
 
+    /// <summary>
+    /// The address of a Wikimedia Commons file (a picture's name there, without <c>File:</c>), scaled to
+    /// <paramref name="width"/> pixels when given, or null if the name isn't a plain picture file name.
+    /// </summary>
+    /// <param name="file">The file name.</param>
+    /// <param name="width">The width to scale to, or null for the original.</param>
+    /// <returns>The address, or null.</returns>
+    public static string? CommonsUrl(string? file, int? width) =>
+        file is not null && CommonsFile().IsMatch(file)
+            ? "https://commons.wikimedia.org/wiki/Special:FilePath/" + Uri.EscapeDataString(file.Replace(' ', '_')) + (width is { } w ? "?width=" + w.ToString(System.Globalization.CultureInfo.InvariantCulture) : string.Empty)
+            : null;
+
+    [GeneratedRegex(@"^(?!File:)[^/\#<>\[\]{}|:\p{Cc}]{1,240}\.(?i:jpe?g|png|svg|gif|tiff?|webp)$")]
+    private static partial Regex CommonsFile();
+
     [GeneratedRegex(@"^https?://[A-Za-z0-9.-]+(:[0-9]{1,5})?(/[^\s""<>]*)?$")]
     private static partial Regex WebAddress();
 

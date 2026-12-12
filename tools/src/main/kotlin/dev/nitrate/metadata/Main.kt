@@ -17,6 +17,8 @@ private val USAGE = """Nitrate Metadata DB tools
   nmdb format [repo]         rewrite every data file in its canonical form
   nmdb build [repo] [out]    validate, then build the SQLite database, its .gz and manifest
                              into out (default build/release)
+  nmdb fill-images            add the posters, logos and photos Wikidata names on Wikimedia Commons
+                             to entries that have none, without importing them again
   nmdb fill-premises [--wikipedia=en,es]
                              add Wikipedia's premise sections to entries that have none,
                              without importing them again
@@ -74,6 +76,7 @@ fun main(args: Array<String>) {
         "validate" -> exitProcess(runValidate(root))
         "format" -> exitProcess(runFormat(root))
         "fill-premises" -> exitProcess(runFillPremises(args.drop(1)))
+        "fill-images" -> exitProcess(runFillImages())
         "patch" -> exitProcess(runPatch(args.getOrNull(1), args.getOrNull(2)))
         "build" -> exitProcess(runBuild(root, args.getOrNull(2)?.let { Path(it) } ?: root.resolve("build/release")))
         "new-id" -> exitProcess(runNewId(args.getOrNull(1)))
@@ -260,7 +263,7 @@ private fun runCoverage(args: List<String>): Int {
  */
 private fun runQueue(args: List<String>): Int {
     val kind = QueueKind.entries.firstOrNull { it.word == args.firstOrNull() } ?: run {
-        println("queue series|movie --titles=\"A; B; Q123\" | --genre=fantasy [--limit=100] [--min-wikipedias=5] [--list=imports/x.txt]")
+        println("queue series|movie --titles=\"A; B; Q123\" | --genre=fantasy | --anime [--limit=100] [--min-wikipedias=5] [--list=imports/x.txt]")
         return 2
     }
     fun opt(name: String) = args.firstOrNull { it.startsWith("--$name=") }?.substringAfter('=')
@@ -290,7 +293,13 @@ private fun runQueue(args: List<String>): Int {
             Triple(suggestByGenre(wikidata, kind, word, limit, min, known.keys), opt("list") ?: "imports/$slug-${kind.word}.txt",
                 "${word.replaceFirstChar { it.uppercase() }} ${if (kind == QueueKind.SERIES) "series" else "films"} on Wikidata, best known first (on at least $min Wikipedias).")
         }
-        else -> { println("queue needs --titles or --genre"); return 2 }
+        "--anime" in args -> {
+            val limit = opt("limit")?.toIntOrNull()?.coerceIn(1, 5000) ?: 2000
+            val min = opt("min-wikipedias")?.toIntOrNull()?.coerceIn(1, 300) ?: 1
+            Triple(suggestAnime(wikidata, kind, limit, min, known.keys), opt("list") ?: "imports/anime-${kind.word}.txt",
+                "Anime ${if (kind == QueueKind.SERIES) "series" else "films"} on Wikidata with an English Wikipedia article, best known first.")
+        }
+        else -> { println("queue needs --titles, --genre or --anime"); return 2 }
     }
     if (!Regex("^imports/[A-Za-z0-9._-]+\\.txt$").matches(list) || list == "imports/queue.txt") { println("not an import list: $list"); return 2 }
     addToList(root.resolve(list), root.resolve("imports/queue.txt"), items, header).forEach { println("queued: ${it.item} ${it.name} (${it.editions} Wikipedias)") }
@@ -389,6 +398,13 @@ private fun runImport(all: List<String>): Int {
     }
     println("Checking the result:")
     return runValidate(root)
+}
+
+private fun runFillImages(): Int {
+    val report = fillImages(Path("."))
+    println("Pictures from Wikimedia Commons added to ${report.filled} entries (${report.pictures} pictures).")
+    println("Checking the result:")
+    return runValidate(Path("."))
 }
 
 private fun runFillPremises(args: List<String>): Int {

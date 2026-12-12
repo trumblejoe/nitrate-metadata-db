@@ -17,8 +17,12 @@ import kotlinx.serialization.json.jsonPrimitive
 // already on an import list is left out, so nothing is queued twice, and the list gets a line in
 // imports/queue.txt from its first new entry, which the Import workflow then works through.
 
-/** Films on Wikidata (instance of): films, animated films, animated feature films. */
-internal val FILM_CLASSES_FOR_QUEUE = listOf("Q11424", "Q202866", "Q29168811")
+/** Films on Wikidata (instance of): films, animated films, animated feature films, anime films. */
+internal val FILM_CLASSES_FOR_QUEUE = listOf("Q11424", "Q202866", "Q29168811", ANIME_FILM)
+
+/** Anime on Wikidata (instance of): anime television series, anime films. */
+internal const val ANIME_SERIES = "Q63952888"
+internal const val ANIME_FILM = "Q20650540"
 
 internal enum class QueueKind(val word: String, val classes: List<String>) {
     SERIES("series", SERIES_CLASSES),
@@ -52,6 +56,23 @@ internal fun genreQuery(kind: QueueKind, genre: String, minWikipedias: Int, limi
 """.trimIndent()
 
 private fun editions(e: WdEntity) = e.sitelinks.keys.count { it.endsWith("wiki") && it != "commonswiki" && it != "specieswiki" }
+
+/** Every anime series or film (by Wikidata class) with an English Wikipedia article, best known first. */
+internal fun animeQuery(kind: QueueKind, minWikipedias: Int, limit: Int) = """
+    SELECT DISTINCT ?item ?links WHERE {
+      ?item wdt:P31 wd:${if (kind == QueueKind.SERIES) ANIME_SERIES else ANIME_FILM} ; wikibase:sitelinks ?links .
+      FILTER(?links >= $minWikipedias)
+      ?en schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> .
+    } ORDER BY DESC(?links) LIMIT $limit
+""".trimIndent()
+
+/** The best-known anime [kind]s not in [known], by Wikipedia editions. */
+internal fun suggestAnime(wikidata: Wikidata, kind: QueueKind, limit: Int, minWikipedias: Int, known: Set<String>): List<QueueItem> {
+    val found = wikidata.query(animeQuery(kind, minWikipedias, limit + known.size)).filter { it !in known }
+    val entities = wikidata.entities(found)
+    return found.mapNotNull { item -> entities[item]?.let { QueueItem(kind, item, it.label() ?: item, editions(it), "anime") } }
+        .sortedByDescending { it.editions }.take(limit)
+}
 
 /** The best-known [kind]s of a genre (its English label contains [genre]), by Wikipedia editions, leaving out [known]. */
 internal fun suggestByGenre(wikidata: Wikidata, kind: QueueKind, genre: String, limit: Int, minWikipedias: Int, known: Set<String>): List<QueueItem> {

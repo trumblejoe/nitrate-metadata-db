@@ -40,6 +40,8 @@ data class Series(
     /** The official website: an http(s) address, the only kind of link entries may hold. */
     val homepage: String? = null,
     val trailers: List<Trailer> = emptyList(),
+    /** Freely licensed pictures on Wikimedia Commons (poster, logo): linked, never copied. */
+    val images: List<Image> = emptyList(),
     /** Rating per country (ISO 3166-1 alpha-2), e.g. `US` → `TV-MA`. */
     val contentRatings: SortedMap<String> = emptyMap(),
     val externalIds: SortedMap<String> = emptyMap(),
@@ -207,6 +209,8 @@ data class Movie(
     val tags: List<TagRef> = emptyList(),
     val homepage: String? = null,
     val trailers: List<Trailer> = emptyList(),
+    /** Freely licensed pictures on Wikimedia Commons (poster, logo): linked, never copied. */
+    val images: List<Image> = emptyList(),
     /** The film series it belongs to (Star Wars, Harry Potter), from which media servers make box sets. */
     val collection: MovieCollection? = null,
     val contentRatings: SortedMap<String> = emptyMap(),
@@ -310,6 +314,30 @@ enum class VideoSite {
     @SerialName("youtube") YOUTUBE,
 }
 
+/**
+ * A picture on Wikimedia Commons, by its file name there (without `File:`). The database links to
+ * it and never holds the picture; [license] and [author] are what its Commons page states, so
+ * whoever shows it can credit it as the license asks.
+ */
+@Serializable
+data class Image(
+    val kind: ImageKind,
+    val file: String,
+    /** As Commons names it, from [ALLOWED_IMAGE_LICENSES]: `CC BY-SA 4.0`, `CC0`, `Public domain`. */
+    val license: String,
+    /** Whom to credit, in plain text; left out when Commons names nobody (public domain). */
+    val author: String? = null,
+    val width: Int? = null,
+    val height: Int? = null,
+)
+
+@Serializable
+enum class ImageKind {
+    @SerialName("poster") POSTER,
+    @SerialName("logo") LOGO,
+    @SerialName("photo") PHOTO,
+}
+
 /** A film series, named in each movie of it; movies of one series all give the same. */
 @Serializable
 data class MovieCollection(
@@ -346,6 +374,8 @@ data class Person(
     val deathDate: String? = null,
     val birthPlace: String? = null,
     val biography: Localized = emptyMap(),
+    /** Freely licensed photos on Wikimedia Commons: linked, never copied. */
+    val images: List<Image> = emptyList(),
     val externalIds: SortedMap<String> = emptyMap(),
     val sources: List<EntrySource> = emptyList(),
     val provenance: SortedMap<Provenance> = emptyMap(),

@@ -27,6 +27,14 @@ class QueueTest {
     }
 
     @Test
+    fun `anime is found by its Wikidata class, and anime films count as films`() {
+        assertTrue("wd:$ANIME_SERIES" in animeQuery(QueueKind.SERIES, 1, 50))
+        assertTrue("wd:$ANIME_FILM" in animeQuery(QueueKind.MOVIE, 1, 50))
+        assertTrue(ANIME_FILM in QueueKind.MOVIE.classes)
+        assertTrue(ANIME_SERIES in QueueKind.SERIES.classes)
+    }
+
+    @Test
     fun `new entries are appended and queued from the first new line, once`() {
         val dir = Files.createTempDirectory("nmdb-queue")
         val list = dir.resolve("requested.txt")

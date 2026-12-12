@@ -20,7 +20,7 @@ import kotlinx.serialization.Serializable
 // The build is deterministic: the same data gives the same bytes (rows go in sorted, nothing
 // time- or machine-dependent is stored), so a release is only needed when the hash changes.
 
-const val SCHEMA_VERSION = 11
+const val SCHEMA_VERSION = 12
 const val DATABASE_FILE = "nitrate-metadata.sqlite"
 const val ARCHIVE_FILE = "$DATABASE_FILE.gz"
 const val MANIFEST_FILE = "nitrate-metadata.json"
@@ -154,6 +154,14 @@ private val SCHEMA = """
     -- Trailers on series and movies: site is youtube, key the site's id for the video.
     CREATE TABLE trailers (
         entity_id TEXT NOT NULL, position INTEGER NOT NULL, site TEXT NOT NULL, key TEXT NOT NULL,
+        PRIMARY KEY (entity_id, position)
+    ) WITHOUT ROWID;
+    -- Pictures on Wikimedia Commons, linked and never copied: kind is poster or logo (series and
+    -- movies) or photo (people), file the Commons file name without "File:", license as Commons
+    -- names it (CC0, Public domain, CC BY 4.0, CC BY-SA 3.0...), and author whom to credit, if anyone.
+    CREATE TABLE images (
+        entity_id TEXT NOT NULL, position INTEGER NOT NULL, kind TEXT NOT NULL, file TEXT NOT NULL,
+        license TEXT NOT NULL, author TEXT, width INTEGER, height INTEGER,
         PRIMARY KEY (entity_id, position)
     ) WITHOUT ROWID;
     -- kind, for specials only: special, film, webisode, recap, extended, behind_the_scenes or deleted_scenes.
@@ -348,6 +356,7 @@ private class SqliteWriter(private val connection: Connection) {
         values(s.id, "network", s.networks)
         values(s.id, "studio", s.studios)
         trailers(s.id, s.trailers)
+        images(s.id, s.images)
         editions(s.id, s.editions)
         tags(s.id, s.tags)
         provenance(s.id, s.sources, s.provenance)
@@ -397,6 +406,7 @@ private class SqliteWriter(private val connection: Connection) {
         values(m.id, "genre", m.genres)
         values(m.id, "studio", m.studios)
         trailers(m.id, m.trailers)
+        images(m.id, m.images)
         editions(m.id, m.editions)
         tags(m.id, m.tags)
         provenance(m.id, m.sources, m.provenance)
@@ -408,6 +418,7 @@ private class SqliteWriter(private val connection: Connection) {
         insert("people", p.id, p.birthDate, p.deathDate, p.birthPlace, p.gender?.let { Gender.serializer().descriptor.getElementName(it.ordinal) })
         texts(p.id, "name", p.name)
         texts(p.id, "biography", p.biography)
+        images(p.id, p.images)
         val otherNames = p.otherNames.map { Alias(it.lang, it.name) }
         searchable(p.id, p.name, otherNames)
         aliases(p.id, otherNames)
@@ -431,6 +442,12 @@ private class SqliteWriter(private val connection: Connection) {
 
     private fun trailers(id: String, trailers: List<Trailer>) {
         trailers.forEachIndexed { i, t -> insert("trailers", id, i, VideoSite.serializer().descriptor.getElementName(t.site.ordinal), t.key) }
+    }
+
+    private fun images(id: String, images: List<Image>) {
+        images.forEachIndexed { i, img ->
+            insert("images", id, i, ImageKind.serializer().descriptor.getElementName(img.kind.ordinal), img.file, img.license, img.author, img.width, img.height)
+        }
     }
 
     private fun editions(id: String, editions: Map<String, Edition>) {

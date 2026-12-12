@@ -105,6 +105,7 @@ class Importer(
 
     private val wikidata = Wikidata(http, LABEL_LANGUAGES.keys)
     private val wikipedia = Wikipedia(http, episodeLists)
+    private val commons = Commons(http)
     private val today = LocalDate.now(ZoneOffset.UTC).toString()
     private val data = root.resolve("data")
     private val existing = validate(root).database
@@ -257,6 +258,7 @@ class Importer(
             studios = e.items("P272").mapNotNull { wikidata.entity(it)?.label() }.distinct().also { if (it.isNotEmpty()) p.wd("studios") },
             homepage = homepage(e, p),
             trailers = trailers(e, p),
+            images = images(e, p, TITLE_IMAGES),
             genres = genres(e, item).also { if (it.isNotEmpty()) p.wd("genres") },
             tags = genreTags(e),
             runtimeMinutes = runtime(e)?.also { p.wd("runtime_minutes") },
@@ -317,6 +319,7 @@ class Importer(
             tags = genreTags(e),
             homepage = homepage(e, p),
             trailers = trailers(e, p),
+            images = images(e, p, TITLE_IMAGES),
             collection = collection(e, p),
             externalIds = externalIds(e, Kind.MOVIE, mapOf("tmdb" to "P4947", "imdb" to "P345"), p),
             credits = credits(e, p, cast = true, guests = false, "P57" to Role.DIRECTOR, "P58" to Role.WRITER, "P86" to Role.COMPOSER, "P162" to Role.PRODUCER),
@@ -368,6 +371,7 @@ class Importer(
                 deathDate = death?.takeIf { birth == null || it >= birth },
                 birthPlace = e.items("P19").firstNotNullOfOrNull { wikidata.entity(it)?.label() }?.also { p.wd("birth_place") },
                 biography = biography,
+                images = images(e, p, PERSON_IMAGES),
                 externalIds = externalIds(e, Kind.PERSON, mapOf("imdb" to "P345", "tmdb" to "P4985"), p),
             ).let { it.copy(sources = p.records, provenance = p.provenance) }.let { person ->
                 // Wikidata sometimes has one person twice: the second keeps no outside ids, so the two can't be confused.
@@ -761,6 +765,13 @@ class Importer(
             .firstOrNull { it.length <= MAX_URL && HOMEPAGE.matches(it) && unsafeText(it, linksAllowed = true) == null }
             ?.also { p.wd("homepage") }
 
+    /** Pictures Wikidata names, with their license and author from Commons. */
+    private fun images(e: WdEntity, p: Recorder, kinds: Map<String, ImageKind>): List<Image> =
+        imagesOf(e, commons, kinds).also { found ->
+            found.forEach { p.record(COMMONS, "File:${it.file}") }
+            if (found.isNotEmpty()) p.from(COMMONS, "images")
+        }
+
     /** YouTube videos Wikidata marks as trailers (P3831 "object has role" = trailer), never other videos, which can be the whole film. */
     private fun trailers(e: WdEntity, p: Recorder): List<Trailer> =
         e.statements("P1651").filter { (it.qualifier("P3831") as? WdValue.Item)?.id == "Q622550" }
@@ -911,7 +922,7 @@ class Importer(
     private fun <T> encode(serializer: KSerializer<T>, value: T): JsonObject = DataJson.encodeToJsonElement(serializer, value).jsonObject
 
     private val merger = ImportMerger(::note) { source ->
-        source == WIKIDATA || (source.startsWith("wikipedia:") && source.substringAfter(':') in editions)
+        source == WIKIDATA || source == COMMONS || (source.startsWith("wikipedia:") && source.substringAfter(':') in editions)
     }
 
     private fun merge(old: JsonObject?, fresh: JsonObject, isSeries: Boolean, what: String) = merger.merge(old, fresh, isSeries, what)
@@ -945,6 +956,10 @@ private class Recorder(private val today: String) {
 
     fun wd(key: String) {
         provenance[key] = Provenance(WIKIDATA)
+    }
+
+    fun from(source: String, key: String) {
+        provenance[key] = Provenance(source)
     }
 
     fun wp(edition: String, key: String) {

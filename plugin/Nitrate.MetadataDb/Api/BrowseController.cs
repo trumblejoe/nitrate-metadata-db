@@ -257,6 +257,9 @@ public class BrowseController : ControllerBase
                 return null;
         }
 
+        // Each picture with its license and author, as the license asks.
+        Plain("images", string.Join("; ", db.Images(id).Select(i => i.Kind + ": " + i.File + " (" + i.License + (i.Author is { } a ? ", " + a : string.Empty) + ")")));
+
         var title = entry.Text(kind == "person" ? "name" : "title").Text(language, original) ?? id;
         return new EntryView(id, kind, title, language, LanguagesOf([entry]), original, fields, entry.ExternalIds, library, orderings);
     }

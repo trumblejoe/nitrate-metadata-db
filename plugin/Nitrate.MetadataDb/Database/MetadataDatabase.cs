@@ -13,7 +13,7 @@ namespace Nitrate.MetadataDb.Database;
 public sealed partial class MetadataDatabase
 {
     /// <summary>The schema versions this plugin reads.</summary>
-    public const int SupportedSchemaVersion = 11;
+    public const int SupportedSchemaVersion = 12;
 
     private readonly string _path;
 
@@ -150,6 +150,22 @@ public sealed partial class MetadataDatabase
             ? new PersonRecord(id, StringOrNull(r, 0), StringOrNull(r, 1), StringOrNull(r, 2), Texts(c, id), ExternalIds(c, id))
             : null;
     });
+
+    /// <summary>The pictures of a series, movie or person on Wikimedia Commons, best first.</summary>
+    /// <param name="id">The entry's id.</param>
+    /// <returns>Its pictures, perhaps none.</returns>
+    public IReadOnlyList<ImageRecord> Images(string id) => Read(c =>
+    {
+        using var command = Command(c, "SELECT kind, file, license, author, width, height FROM images WHERE entity_id = $id ORDER BY position", ("$id", id));
+        using var r = command.ExecuteReader();
+        var list = new List<ImageRecord>();
+        while (r.Read())
+        {
+            list.Add(new ImageRecord(r.GetString(0), r.GetString(1), r.GetString(2), StringOrNull(r, 3), IntOrNull(r, 4), IntOrNull(r, 5)));
+        }
+
+        return (IReadOnlyList<ImageRecord>)list;
+    }) ?? [];
 
     /// <summary>A season of a series in an ordering, or null.</summary>
     public SeasonRecord? Season(string seriesId, string ordering, int number) => Read(c =>

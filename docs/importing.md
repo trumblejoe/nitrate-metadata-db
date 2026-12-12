@@ -4,7 +4,7 @@
 
 | Source | License | What it gives |
 | --- | --- | --- |
-| [Wikidata](https://www.wikidata.org) | CC0 | Titles in many languages, original language, dates, countries, networks and production companies, genres, runtimes, official websites, trailers (YouTube videos marked as trailers), film series, ids in other databases, cast and crew (with their other names and gender), episode lists with seasons |
+| [Wikidata](https://www.wikidata.org) | CC0 | Titles in many languages, original language, dates, countries, networks and production companies, genres, runtimes, official websites, trailers (YouTube videos marked as trailers), posters, logos and people's photos on Wikimedia Commons (the file names; see below), film series, ids in other databases, cast and crew (with their other names and gender), episode lists with seasons |
 | [Wikipedia](https://www.wikipedia.org) | CC BY-SA 4.0 | Summaries: the first paragraph of each article, as overviews (and English biographies for people). Premises: the premise section of series and film articles (Premise or Synopsis in English, the same headings in Spanish, French, Portuguese, Italian, German and Dutch), or for an English series without one, the first paragraph of its Overview or Plot section; never a film's Plot, which retells the whole story. English episode lists ("List of … episodes", or for series without one, the article of each season Wikidata lists, as for The Amazing Race): episode summaries, titles and air dates, and the numbering of seasons Wikidata has incomplete |
 
 ```bash
@@ -92,6 +92,25 @@ While that store is there, imports read English episode lists from it instead of
 
 The download isn't used for Wikidata: its entries are spread across a far larger file (184 GB), so fetching them one by one from the download is slower than Wikidata's API, which returns 50 at a time.
 
+## Pictures from Wikimedia Commons
+
+Imports take the poster (P3383) and logo (P154) Wikidata names for a series or movie, and the image (P18) it names for a person, and ask [Wikimedia Commons](https://commons.wikimedia.org) for each file's license and author (50 files a request). Only files under CC0, public domain, CC BY or CC BY-SA are kept, with whom to credit; others are left out. The pictures stay on Commons: the database holds their names, and the plugin fetches them from there.
+
+```bash
+./gradlew :tools:run --args="fill-images"
+```
+
+adds pictures to entries already in `data/` that have none, without importing them again (locked entries are left alone), then validates.
+
+## Anime
+
+```bash
+./gradlew :tools:run --args="queue series --anime"        # imports/anime-series.txt
+./gradlew :tools:run --args="queue movie --anime"         # imports/anime-movie.txt
+```
+
+lists anime series (Wikidata class Q63952888) and anime films (Q20650540) with an English Wikipedia article that aren't imported yet, best known first (`--limit=2000`, `--min-wikipedias=1`). Anime films are films for every queue, so they are found by the ordinary movie queues too.
+
 ## Being polite to Wikimedia
 
 The importer makes one request at a time, pauses between them, and waits as long as Wikimedia asks when it is told to slow down. Wikimedia limits clients that don't identify themselves more strictly, so a large import can take a while. Their [User-Agent policy](https://meta.wikimedia.org/wiki/User-Agent_policy) asks for a way to contact whoever runs it: set `NMDB_USER_AGENT`, for example `NMDB_USER_AGENT="nmdb-import/0.1 (you@example.org)"`.
@@ -101,4 +120,5 @@ The importer makes one request at a time, pauses between them, and waits as long
 - **TVmaze** (CC BY-SA 4.0), which would fill episode lists Wikidata lacks, such as reality and panel shows. Not added yet; see `docs/design.md`.
 - Episode lists in other Wikipedia editions.
 - Wikidata from its download (see above).
-- Artwork, content ratings, and tags other than the two styles above.
+- Artwork other than Commons' (see above), content ratings, and tags other than the two styles above.
+- The Japan Media Arts Database (free reuse): Japanese episode titles, air dates and staff for anime, matched by Wikidata's Media Arts Database ids (P7886). Planned; see `docs/backlog.md`.

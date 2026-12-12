@@ -29,7 +29,7 @@ The database changes a little with nearly every release, several times a day, so
 
 ```json
 {
-  "schema_version": 11, "from": "<contents hash before>", "to": "<contents hash after>",
+  "schema_version": 12, "from": "<contents hash before>", "to": "<contents hash after>",
   "tables": [
     { "name": "texts", "columns": ["entity_id", "field", "lang", "value"], "key": ["entity_id", "field", "lang"],
       "delete": [["tv-…", "overview", "en"]], "insert": [["tv-…", "overview", "en", "…"]] },
@@ -43,7 +43,7 @@ Only tables with changes are listed. An ordinary table's rows are deleted by pri
 
 Release downloads need the repository to be public.
 
-## Schema (version 11)
+## Schema (version 12)
 
 Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. Ids are the ones from the data files; an id's prefix (`tv-`, `ep-`, `mv-`, `pp-`) says what it names. Dates are ISO text (`2019-03-08`; people's dates can be `1956` or `1956-03`).
 
@@ -58,6 +58,7 @@ Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. I
 | `collections` | Film series: `id` (Wikidata item), `tmdb` (TMDB collection id, for Jellyfin's box sets); names in `texts` (field `name`) |
 | `people` | `id`, `birth_date`, `death_date`, `birth_place`, `gender` (`female`, `male`, `non_binary`) |
 | `trailers` | `entity_id` (series or movie), `position`, `site` (`youtube`), `key` (the site's video id) |
+| `images` | Pictures on Wikimedia Commons, linked and never copied: `entity_id` (series, movie or person), `position` (best first), `kind` (`poster`, `logo`, `photo`), `file` (the Commons file name without `File:`), `license` (`CC0`, `Public domain`, `CC BY 4.0`, `CC BY-SA 3.0`…), `author` (whom to credit; null for some CC0 and public-domain files), `width`, `height`. The plugin fetches them from `https://commons.wikimedia.org/wiki/Special:FilePath/<file>`. |
 | `episodes` | `id`, `series_id`, `aired`, `runtime_minutes`, `kind` (specials only, null when not said: `special`, `film`, `webisode`, `extended`; bonus material: `recap`, `behind_the_scenes`, `deleted_scenes`), `cut_of` (specials only: the episode this is an extended or other cut of; indexed) |
 | `episode_parts` | A special that joins others into one viewing (a webisode series): `episode_id`, `position`, `part_id` (an installment, itself a special) |
 | `texts` | Localized text of any entry: `entity_id`, `field` (`title`, `overview`, `premise`, `tagline`, `name`, `biography`), `lang`, `value` |

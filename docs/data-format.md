@@ -112,12 +112,13 @@ Three different things vary between versions of a show, and only the first two a
 
 So a Spanish Blu-ray with an English dub is the broadcast cut (same episodes, same ordering) with an extra audio track, and needs no ordering of its own unless its discs number the episodes differently (then it is `dvd`). The streaming version is a `digital` ordering (say `netflix`, made by Netflix), whether watched in Spanish with subtitles or dubbed in English; a library set to English shows its English titles, one set to Spanish its Spanish ones.
 
-Series fields, in order: `id`, `title` (must include the `original_language`), `original_language`, `aliases` (`[{"lang": "en", "title": "…"}]`), `overview`, `premise`, `type`, `status` (`continuing`, `ended`, `upcoming`), `first_aired`, `last_aired`, `countries`, `networks`, `studios` (production companies), `genres`, `tags`, `runtime_minutes`, `homepage`, `trailers`, `content_ratings`, `external_ids`, `credits`, `episodes`, `orderings`, `editions` (see [Editions](#editions)).
+Series fields, in order: `id`, `title` (must include the `original_language`), `original_language`, `aliases` (`[{"lang": "en", "title": "…"}]`), `overview`, `premise`, `type`, `status` (`continuing`, `ended`, `upcoming`), `first_aired`, `last_aired`, `countries`, `networks`, `studios` (production companies), `genres`, `tags`, `runtime_minutes`, `homepage`, `trailers`, `images`, `content_ratings`, `external_ids`, `credits`, `episodes`, `orderings`, `editions` (see [Editions](#editions)).
 
 - `overview` and `premise` are two kinds of description. `overview` is about the title, as an encyclopedia gives it: who made it, who stars, what it's based on and what it's about. `premise` is the story's setup, as a details page introduces it: who, where and what's at stake, with no cast or production and nothing past the setup. Jellyfin's overview is the premise (or nothing, when the plugin's Overview text is None, so the next provider gives it); the encyclopedic `overview` is never Jellyfin's overview. A premise may be AI-written: condensed from the entry's own Wikipedia summary, marked `ai_generated` with that source, never from an AI's memory. Imports keep an AI-written premise and replace it only with Wikipedia's own. Movies have both too.
 - `type`: `scripted`, `miniseries`, `reality`, `documentary`, `talk_show`, `news` or `game_show`. Imports take it from Wikidata's classes (miniseries) and genres; left out when they don't say.
 - `homepage`: the official website, a plain `http://` or `https://` address of at most 500 characters with no user name or password in it. It's the only link an entry may hold; a contributor's change to it is held for a look.
 - `trailers`: `[{"site": "youtube", "key": "dQw4w9WgXcQ"}]`, the site and its id for the video, never a link (the plugin makes the address). Only videos Wikidata marks as trailers are imported, never other videos of a title, which can be the whole film.
+- `images`: pictures on [Wikimedia Commons](https://commons.wikimedia.org), linked and never copied: `[{"kind": "poster", "file": "Example poster.jpg", "license": "CC BY-SA 4.0", "author": "Jane Photographer", "width": 3000, "height": 4500}]`. `kind` is `poster` or `logo` (series and movies) or `photo` (people); `file` is the Commons file name without `File:`; `license` is what the file's Commons page states, one of `CC0`, `Public domain`, `CC BY 1.0` to `4.0` or `CC BY-SA 1.0` to `4.0` (never a non-commercial or no-derivatives license, never fair use); `author` is whom to credit, in plain text, and may be left out only for CC0 and public-domain files; `width` and `height` are the original's, when known. Best first. Imports and `fill-images` take them from Wikidata (P3383 poster, P154 logo, P18 a person's image) and Commons, and record each file as a `wikimedia-commons` source.
 
 Example (a made-up series):
 
@@ -320,7 +321,7 @@ Example (a made-up series):
 
 ## Movie
 
-Fields, in order: `id`, `title`, `original_language`, `aliases`, `overview`, `premise`, `tagline`, `release_dates`, `runtime_minutes`, `countries`, `studios`, `genres`, `tags`, `homepage`, `trailers`, `collection`, `content_ratings`, `external_ids`, `credits`, `editions` (see [Editions](#editions)), `sources`, `provenance`. A release date has a `country`, a `date` and a `type`: `premiere`, `theatrical`, `digital`, `physical` or `tv`. `homepage` and `trailers` are as for series.
+Fields, in order: `id`, `title`, `original_language`, `aliases`, `overview`, `premise`, `tagline`, `release_dates`, `runtime_minutes`, `countries`, `studios`, `genres`, `tags`, `homepage`, `trailers`, `images`, `collection`, `content_ratings`, `external_ids`, `credits`, `editions` (see [Editions](#editions)), `sources`, `provenance`. A release date has a `country`, a `date` and a `type`: `premiere`, `theatrical`, `digital`, `physical` or `tv`. `homepage`, `trailers` and `images` are as for series.
 
 `collection` is the film series the movie belongs to, from which media servers make box sets: `{"name": {"en": "Star Wars"}, "external_ids": {"wikidata": "Q22092344", "tmdb": "10"}}`. The Wikidata item is required, so every movie of a series names the same one, and every movie naming it must give it the same name (imports reuse the name already in the data). `tmdb` is the TMDB collection id, taken from Wikidata, for Jellyfin's automatic box sets.
 
@@ -369,7 +370,7 @@ Fields, in order: `id`, `title`, `original_language`, `aliases`, `overview`, `pr
 
 ## Person
 
-Fields, in order: `id`, `name` (as written in each language or script), `other_names`, `gender`, `birth_date`, `death_date`, `birth_place`, `biography`, `external_ids`, `sources`, `provenance`.
+Fields, in order: `id`, `name` (as written in each language or script), `other_names`, `gender`, `birth_date`, `death_date`, `birth_place`, `biography`, `images` (photos only, as for series), `external_ids`, `sources`, `provenance`.
 
 - `other_names`: `[{"lang": "en", "name": "…"}]`, names the person is also known by (birth names, stage names, other spellings), never one that is already their `name` in that language.
 - `gender`: `female`, `male` or `non_binary`, as the person identifies (trans women are `female`, trans men `male`). Left out when unknown or anything else.

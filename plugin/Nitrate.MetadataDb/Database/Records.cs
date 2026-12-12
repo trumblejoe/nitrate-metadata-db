@@ -124,6 +124,25 @@ public sealed record MovieRecord(
 /// <summary>The film series a movie belongs to: its names, Wikidata item and TMDB collection id.</summary>
 public sealed record CollectionRecord(string Id, Localized Name, string? Tmdb);
 
+/// <summary>
+/// A picture on Wikimedia Commons, linked and never copied: a series' or movie's poster or logo, a
+/// person's photo. <paramref name="License"/> and <paramref name="Author"/> are what its Commons page
+/// states, for crediting it.
+/// </summary>
+/// <param name="Kind">poster, logo or photo.</param>
+/// <param name="File">The Commons file name, without <c>File:</c>.</param>
+/// <param name="License">CC0, Public domain, or a CC BY or CC BY-SA version.</param>
+/// <param name="Author">Whom to credit, or null when nobody is named (public domain).</param>
+/// <param name="Width">The original's width in pixels, when known.</param>
+/// <param name="Height">The original's height in pixels, when known.</param>
+public sealed record ImageRecord(string Kind, string File, string License, string? Author, int? Width, int? Height)
+{
+    /// <summary>The address of the picture on Commons, at most <paramref name="maxWidth"/> pixels wide, or null if the file name isn't safe.</summary>
+    /// <param name="maxWidth">The widest it should be; Commons scales larger pictures and drawings (SVG) down to this.</param>
+    /// <returns>A Commons address, or null.</returns>
+    public string? Url(int maxWidth) => TextSafety.CommonsUrl(File, Width is { } w && w <= maxWidth && !File.EndsWith(".svg", StringComparison.OrdinalIgnoreCase) ? null : maxWidth);
+}
+
 /// <summary>A release of a movie.</summary>
 public sealed record ReleaseRecord(string Country, string Date, string Type);
 
