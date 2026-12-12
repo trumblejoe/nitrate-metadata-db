@@ -11,6 +11,7 @@
   },
   "gender": "male",
   "birth_date": "1989",
+  "birth_place": "Perth",
   "biography": {
     "en": "Daniel Monks is an Australian actor and screenwriter."
   },
@@ -22,7 +23,7 @@
     {
       "source": "wikidata",
       "id": "Q66459229",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -35,6 +36,9 @@
       "source": "wikipedia:en"
     },
     "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
       "source": "wikidata"
     },
     "external_ids.imdb": {
