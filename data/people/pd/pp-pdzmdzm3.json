@@ -1,0 +1,40 @@
+{
+  "id": "pp-pdzmdzm3",
+  "name": {
+    "en": "Maria Vertiz"
+  },
+  "gender": "female",
+  "birth_date": "1996-04-20",
+  "birth_place": "Mexico City",
+  "external_ids": {
+    "imdb": "nm6487864",
+    "wikidata": "Q140764030"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q140764030",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "provenance": {
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
