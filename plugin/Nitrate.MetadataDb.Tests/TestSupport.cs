@@ -127,4 +127,12 @@ internal sealed class FakeLibraryItems : Nitrate.MetadataDb.Api.LibraryItems
     public override MediaBrowser.Controller.Entities.BaseItem? ItemById(Jellyfin.Database.Implementations.Entities.User user, Guid id) => _items.FirstOrDefault(i => i.Id == id);
 
     public override string? LanguageOf(MediaBrowser.Controller.Entities.BaseItem item) => Libraries.GetValueOrDefault(item.Id) ?? Server;
+
+    // Built by hand: the real GetLookupInfo asks the server for the library's settings.
+    public override MediaBrowser.Controller.Providers.ItemLookupInfo? LookupOf(MediaBrowser.Controller.Entities.BaseItem item) => item switch
+    {
+        MediaBrowser.Controller.Entities.TV.Series => new MediaBrowser.Controller.Providers.SeriesInfo { Name = item.Name, Year = item.ProductionYear, ProviderIds = new(item.ProviderIds), MetadataLanguage = LanguageOf(item) },
+        MediaBrowser.Controller.Entities.Movies.Movie => new MediaBrowser.Controller.Providers.MovieInfo { Name = item.Name, Year = item.ProductionYear, ProviderIds = new(item.ProviderIds), MetadataLanguage = LanguageOf(item) },
+        _ => null,
+    };
 }

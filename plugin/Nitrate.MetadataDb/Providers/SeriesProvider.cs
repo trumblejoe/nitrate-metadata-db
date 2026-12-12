@@ -51,6 +51,7 @@ public class SeriesProvider : IRemoteMetadataProvider<Series, SeriesInfo>
         {
             Name = title?.Text,
             OriginalTitle = s.Text("title").All.GetValueOrDefault(s.OriginalLanguage),
+            OriginalLanguage = s.OriginalLanguage,
             Overview = s.Text("overview").Text(lang, s.OriginalLanguage),
             PremiereDate = Lookup.Date(s.FirstAired),
             EndDate = Lookup.Date(s.LastAired),

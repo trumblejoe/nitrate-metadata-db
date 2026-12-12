@@ -69,6 +69,9 @@ public class EpisodeProvider : IRemoteMetadataProvider<Episode, EpisodeInfo>
             Name = episodes.Count == 1
                 ? title?.Text
                 : string.Join(" / ", episodes.Select(e => e.Text("title").Text(lang, original)).OfType<string>()),
+            // The title in the series' original language (episodes take their original language from the series).
+            OriginalTitle = original is null ? null
+                : string.Join(" / ", episodes.Select(e => e.Text("title").All.GetValueOrDefault(original)).OfType<string>()) is { Length: > 0 } originalTitle ? originalTitle : null,
             Overview = string.Join("\n\n", episodes.Select(e => e.Text("overview").Text(lang, original)).OfType<string>()) is { Length: > 0 } o ? o : null,
             PremiereDate = Lookup.Date(first.Aired),
             ProductionYear = Lookup.Date(first.Aired)?.Year,

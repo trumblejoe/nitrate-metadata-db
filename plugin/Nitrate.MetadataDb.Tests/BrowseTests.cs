@@ -168,6 +168,61 @@ public class BrowseTests
         Assert.Equal("aired", Episodes("no such ordering", null, 1, 25, "en").Ordering);
     }
 
+    [Fact]
+    public async Task OriginalLanguageAndEpisodeOriginalTitlesAreFilled()
+    {
+        var ids = new Dictionary<string, string> { ["NitrateDb"] = Example.Series };
+        var series = await new Nitrate.MetadataDb.Providers.SeriesProvider(_db).GetMetadata(new MediaBrowser.Controller.Providers.SeriesInfo { ProviderIds = ids, MetadataLanguage = "fr" }, default);
+        Assert.Equal(("en", "The Lighthouse Keepers", "Les Gardiens du phare"), (series.Item.OriginalLanguage, series.Item.OriginalTitle, series.Item.Name));
+
+        var movie = await new Nitrate.MetadataDb.Providers.MovieProvider(_db).GetMetadata(new MediaBrowser.Controller.Providers.MovieInfo { ProviderIds = new() { ["NitrateDb"] = Example.Movie } }, default);
+        Assert.Equal("en", movie.Item.OriginalLanguage);
+
+        var episode = await new Nitrate.MetadataDb.Providers.EpisodeProvider(_db).GetMetadata(
+            new MediaBrowser.Controller.Providers.EpisodeInfo { SeriesProviderIds = ids, ParentIndexNumber = 1, IndexNumber = 1, IndexNumberEnd = 2, MetadataLanguage = "fr" }, default);
+        Assert.Equal(("Arrival / Fog", "Arrival / Fog"), (episode.Item.Name, episode.Item.OriginalTitle));
+    }
+
+    [Fact]
+    public async Task ItemValuesAreWhatARefreshWouldFillAndWhereEachCameFrom()
+    {
+        using var folder = new TempFolder();
+        var path = Path.Combine(folder.Path, "nitrate-metadata.sqlite");
+        File.Copy(Example.Fixture("nitrate-metadata.sqlite"), path);
+        using (var connection = new Microsoft.Data.Sqlite.SqliteConnection(new Microsoft.Data.Sqlite.SqliteConnectionStringBuilder { DataSource = path, Pooling = false }.ToString()))
+        {
+            connection.Open();
+            using var command = connection.CreateCommand();
+            command.CommandText = "INSERT INTO provenance VALUES ($s, 'title.fr', 'wikidata', 0), ($s, 'overview.en', 'wikipedia:en', 1), ($s, 'first_aired', 'wikidata', 0), ($s, 'content_ratings.us', 'wikidata', 0)";
+            command.Parameters.AddWithValue("$s", Example.Series);
+            command.ExecuteNonQuery();
+        }
+
+        var db = new MetadataDatabase(path);
+        var item = new Series { Id = Guid.NewGuid(), Name = "Gardiens" };
+        item.ProviderIds["NitrateDb"] = Example.Series;
+        var items = new FakeLibraryItems(item) { Server = "fra" };
+        var controller = new BrowseController(FakeUsers.Of(_user), db, items)
+        {
+            ControllerContext = new ControllerContext { HttpContext = new DefaultHttpContext { User = new ClaimsPrincipal(new ClaimsIdentity([new Claim("Jellyfin-UserId", _user.Id.ToString())], "Test")) } },
+        };
+
+        var ok = Assert.IsType<ObjectResult>(await controller.Values(item.Id));
+        var v = Assert.IsType<ItemValues>(ok.Value);
+        Assert.Equal((Example.Series, "fr", "Les Gardiens du phare", "The Lighthouse Keepers", "en"), (v.EntryId, v.Language, v.Name, v.OriginalTitle, v.OriginalLanguage));
+        Assert.Equal(new FieldSource("wikidata", false), v.Sources["name"]);
+        Assert.Equal(new FieldSource("wikipedia:en", true), v.Sources["overview"]); // no French overview: the English one
+        Assert.Equal("wikidata", v.Sources["premiereDate"].Source);
+        Assert.Equal(Review.Contributor, v.Sources["originalTitle"].Source);
+        Assert.False(v.Sources.ContainsKey("tagline"));
+
+        // An item no entry matches, and one the user can't see.
+        var stranger = new Movie { Id = Guid.NewGuid(), Name = "Nothing Like It", ProductionYear = 1950 };
+        controller = Controller(new FakeLibraryItems(stranger));
+        Assert.Null(Assert.IsType<ItemValues>(Assert.IsType<ObjectResult>(await controller.Values(stranger.Id)).Value).EntryId);
+        Assert.Equal(StatusCodes.Status404NotFound, Status(await controller.Values(Guid.NewGuid())));
+    }
+
     private List<EntryMatch> Search(FakeLibraryItems items, string query, int limit = ReviewController.SearchLimit, string? kind = null)
     {
         var found = ReviewController.Find(_db, query, kind, null, limit);

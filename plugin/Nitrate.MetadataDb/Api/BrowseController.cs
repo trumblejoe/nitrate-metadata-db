@@ -117,6 +117,31 @@ public class BrowseController : ControllerBase
     }
 
     /// <summary>
+    /// What Nitrate Metadata DB would fill for a library item on a refresh, and where each value came
+    /// from, so an app can mark the item's values that are the database's. Its <c>entryId</c> is null
+    /// when the item matches no entry. 404 when the user can't see the item.
+    /// </summary>
+    [HttpGet("Items/{itemId}/Values")]
+    [ProducesResponseType(typeof(ItemValues), StatusCodes.Status200OK)]
+    [ProducesResponseType(StatusCodes.Status403Forbidden)]
+    [ProducesResponseType(StatusCodes.Status404NotFound)]
+    public async Task<ActionResult> Values([FromRoute] Guid itemId, CancellationToken cancellationToken = default)
+    {
+        if (CurrentUser() is not { } user)
+        {
+            return Forbid();
+        }
+
+        if (_items.ItemById(user, itemId) is not { } item)
+        {
+            return NotFoundResult();
+        }
+
+        var values = _items.LookupOf(item) is { } info ? await ItemValues.For(_db, info, cancellationToken).ConfigureAwait(false) : ItemValues.None;
+        return Ok(values);
+    }
+
+    /// <summary>
     /// One page of a series' episodes: <paramref name="season"/> (the first regular season when not
     /// given) of <paramref name="ordering"/> (the aired one when not given), <paramref name="pageSize"/>
     /// at a time (25 by default, at most <see cref="MaxPageSize"/>), in <paramref name="lang"/> as for

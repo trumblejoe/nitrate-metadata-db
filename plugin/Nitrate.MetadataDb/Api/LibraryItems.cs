@@ -63,6 +63,17 @@ public class LibraryItems
     public virtual BaseItem? ItemById(User user, Guid id) =>
         _library?.GetItemById(id) is { } item && item.IsVisible(user) ? item : null;
 
+    /// <summary>What a refresh would hand the providers for an item (its name, year, ids, library language), or null for kinds the plugin doesn't fill.</summary>
+    public virtual MediaBrowser.Controller.Providers.ItemLookupInfo? LookupOf(BaseItem item) => item switch
+    {
+        MediaBrowser.Controller.Entities.TV.Series s => s.GetLookupInfo(),
+        MediaBrowser.Controller.Entities.TV.Season s => s.GetLookupInfo(),
+        MediaBrowser.Controller.Entities.TV.Episode e => e.GetLookupInfo(),
+        MediaBrowser.Controller.Entities.Movies.Movie m => m.GetLookupInfo(),
+        Person p => p.GetLookupInfo(),
+        _ => null,
+    };
+
     /// <summary>The metadata language of the library an item is in (else the server's).</summary>
     public virtual string? LanguageOf(BaseItem item) => item.GetPreferredMetadataLanguage();
 

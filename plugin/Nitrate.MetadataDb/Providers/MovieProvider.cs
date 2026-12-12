@@ -53,6 +53,7 @@ public class MovieProvider : IRemoteMetadataProvider<Movie, MovieInfo>
         {
             Name = title?.Text,
             OriginalTitle = m.Text("title").All.GetValueOrDefault(m.OriginalLanguage),
+            OriginalLanguage = m.OriginalLanguage,
             Overview = m.Text("overview").Text(lang, m.OriginalLanguage),
             Tagline = m.Text("tagline").Text(lang, m.OriginalLanguage),
             PremiereDate = Lookup.Date(Release(m, info.MetadataCountryCode)),
