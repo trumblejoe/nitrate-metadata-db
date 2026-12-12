@@ -1,0 +1,51 @@
+{
+  "id": "pp-9cftgba0",
+  "name": {
+    "en": "Julian Works",
+    "it": "Julian Works"
+  },
+  "gender": "male",
+  "biography": {
+    "en": "Julian Works is an American actor best known for his roles as Mateo Chavez in the TV series 9-1-1: Lone Star and a role in the 2023 film The Long Game."
+  },
+  "external_ids": {
+    "imdb": "nm3860979",
+    "tmdb": "1353826",
+    "wikidata": "Q127446683"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q127446683",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Julian Works",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.it": {
+      "source": "wikidata"
+    }
+  }
+}
