@@ -8,6 +8,10 @@ name: Release
 # Each release also carries an update file (nitrate-metadata.patch.json.gz) with what changed since
 # the release before it, so a server that has that one downloads only the change; its manifest
 # names it (docs/database.md, "Update files"). Without one, servers download the whole database.
+#
+# Data releases older than 30 days are removed (with their tags), always keeping the latest 50
+# whatever their age, so servers behind by a few dozen releases can still follow the update files.
+# Only data-* releases: the plugin and wikipedia-cache releases are never touched.
 
 # It runs after the Audit workflow (which every push and every import goes through, and which puts
 # back blocked changes) and after the Merge workflow, so what's published has been checked.
@@ -97,3 +101,18 @@ jobs:
           gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
             --title "Data $(date -u +%Y-%m-%d)" --notes-file notes.md --latest \
             "${files[@]}"
+      - name: Remove data releases older than 30 days
+        if: steps.decide.outputs.publish == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cutoff=$(date -u -d '30 days ago' +%Y-%m-%dT%H:%M:%SZ)
+          gh release list --repo "$GITHUB_REPOSITORY" --limit 1000 --json tagName,createdAt,isLatest \
+            | jq -r --arg cutoff "$cutoff" '
+                [.[] | select(.tagName | startswith("data-"))]
+                | sort_by(.createdAt) | reverse | .[50:]
+                | .[] | select(.createdAt < $cutoff and (.isLatest | not)) | .tagName' \
+            | while read -r tag; do
+                echo "Removing $tag"
+                gh release delete "$tag" --repo "$GITHUB_REPOSITORY" --yes --cleanup-tag
+              done
