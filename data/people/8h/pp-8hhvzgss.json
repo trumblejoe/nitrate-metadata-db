@@ -32,10 +32,53 @@
     "zh-Hans": "阿方索·卡隆",
     "zh-Hant": "艾方索·柯朗"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Alfonso Cuaron Orozco"
+    },
+    {
+      "lang": "es",
+      "name": "Alfonso Tiberio Cuarón Orozco"
+    },
+    {
+      "lang": "fr",
+      "name": "Alphonso Cuarón"
+    },
+    {
+      "lang": "de",
+      "name": "Cuarón"
+    },
+    {
+      "lang": "it",
+      "name": "Alfonso Cuaròn"
+    },
+    {
+      "lang": "sv",
+      "name": "Cuaron"
+    },
+    {
+      "lang": "ru",
+      "name": "Куарон А."
+    },
+    {
+      "lang": "ru",
+      "name": "Куарон"
+    },
+    {
+      "lang": "ru",
+      "name": "Куарон Альфонсо"
+    },
+    {
+      "lang": "ru",
+      "name": "Куарон, Альфонсо"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1961-11-28",
   "birth_place": "Mexico City",
   "biography": {
-    "en": "Alfonso Cuarón Orozco (US:  kwar-OHN; Spanish: [alˈfonso kwaˈɾon] ; born 28 November 1961) is a Mexican filmmaker. His accolades include four Academy Awards, three Golden Globe Awards, seven BAFTA Awards and one Golden Lion as well as a nomination for a Grammy Award."
+    "en": "Alfonso Cuarón Orozco (US: kwar-OHN; Spanish: [alˈfonso kwaˈɾon] ; born 28 November 1961) is a Mexican filmmaker. His accolades include four Academy Awards, three Golden Globe Awards, seven BAFTA Awards and one Golden Lion as well as a nomination for a Grammy Award."
   },
   "external_ids": {
     "imdb": "nm0190859",
@@ -46,12 +89,12 @@
     {
       "source": "wikidata",
       "id": "Q28028",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
       "id": "Alfonso Cuarón",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -71,6 +114,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -161,6 +207,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
