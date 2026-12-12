@@ -11,6 +11,7 @@
     "zh": "曾靖"
   },
   "gender": "female",
+  "birth_place": "Tamsui District",
   "biography": {
     "en": "Zine Tseng (Chinese: 曾靖; born 1993/1994) is a Taiwanese actress. She has starred as Ye Wenjie in the Netflix sci-fi series 3 Body Problem and as Princess Gulun Shou'an in the Amazon Prime Video series Young Sherlock."
   },
@@ -23,7 +24,7 @@
     {
       "source": "wikidata",
       "id": "Q124311479",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -34,6 +35,9 @@
   "provenance": {
     "biography.en": {
       "source": "wikipedia:en"
+    },
+    "birth_place": {
+      "source": "wikidata"
     },
     "external_ids.imdb": {
       "source": "wikidata"
