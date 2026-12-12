@@ -1,0 +1,44 @@
+{
+  "id": "pp-gg69t9s1",
+  "name": {
+    "en": "Madeline Delp",
+    "nl": "Madeline Delp"
+  },
+  "gender": "female",
+  "birth_date": "1994",
+  "external_ids": {
+    "imdb": "nm13112285",
+    "tmdb": "5554500",
+    "wikidata": "Q141448959"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q141448959",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "provenance": {
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.nl": {
+      "source": "wikidata"
+    }
+  }
+}
