@@ -60,4 +60,15 @@ class PremiseTest {
         assertTrue(bad.any { "premise.english" in it && "language tag" in it }, "$bad")
         assertTrue(bad.any { "markup" in it }, "$bad")
     }
+
+    @Test
+    fun `filling premises reads the series' own article, not its episode list`() {
+        val sources = listOf(
+            EntrySource("wikidata", "Q8539", "2026-12-07"),
+            EntrySource("wikipedia:en", "List of The Big Bang Theory episodes", "2026-12-07"),
+            EntrySource("wikipedia:en", "The Big Bang Theory", "2026-12-07"),
+        )
+        assertEquals("The Big Bang Theory", mainArticle(sources, "en"))
+        assertNull(mainArticle(sources.take(2), "en"))
+    }
 }

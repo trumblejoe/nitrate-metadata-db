@@ -109,6 +109,9 @@
     "th": "ขวัญใจสายลับ เป็นชื่อไทยของภาพยนตร์ชุดทางทีวีของอังกฤษ \"ดิ อเว็นเจอร์ส\" (The Avengers) ที่มีชื่อเสียงทั่วโลก (1965-1967) แนวสืบสวนคดีพิศดารหรือที่เรียกว่า SpyFi ซึ่งเป็นคำที่สร้างขึ้นจากคำว่า spy(สายลับ) บวกกับ sci-fi (ย่อมาจาก science fiction หรือ นืยายวิทยาศาสตร์) ของสองสายลับมาดเท่ อารมณ์ดี เอ็มม่า พีล (ไดอาน่า ริกก์) กับ จอห์น สตีด (แพทริค แมคนี)",
     "zh": "《復仇者》（英語：The Avengers）是英國自1961年至1969年（自1966年為止均為黑白攝製，1967年起改以彩色製播）期間，由獨立電視台成員聯合英國公司（Associated British Corporation）製播的電視影集，全6季共161集。台灣曾於1970年代，由中視播出第五季起的內容。"
   },
+  "premise": {
+    "en": "In this British espionage series, John Steed first aids David Keel and later takes the lead himself, with a succession of partners, among them Cathy Gale, Emma Peel and Tara King."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "1961-01-07",
@@ -5882,6 +5885,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

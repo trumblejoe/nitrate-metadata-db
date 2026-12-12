@@ -94,6 +94,9 @@
     "uk": "«The Colbert Report» (Репортаж Кольбера) — американське вечірнє ток-шоу та новинно-сатирична телевізійна передача, яку вів Стівен Кольбер та яка випускалась в ефір чотири дні на тиждень на каналі Comedy Central з 17 жовтня 2005 по 18 грудня 2014 року (всього 1 447 випусків). Фокусом шоу був вигаданий персонаж Стівен Кольбер, якого грав реальний Стівен Кольбер. Кольбер описував цього персонажа як «погано інформований, високостатусний ідіот з добрими намірами», і він був карикатурою на телевізійних політичних коментаторів. Більш того, шоу було сатирою на консервативні політичні ток-шоу з відомими ведучими, в першу чергу на програму Fox News Channel «The O'Reilly Factor». «The Colbert Report» був спін-оф іншої програми Comedy Central — «The Daily Show», де Стівен Кольбер був кореспондентом декілька років та відпрацьовував персонажа.",
     "zh": "《科拜尔报告》（英語：The Colbert Report，發音： /koʊlˈbɛər rəˈpɔːr/）是美国深夜档政治讽刺类节目，每周一至周四在喜剧中心频道播出。该节目主要是由政治喜剧演员史提芬·荷伯对时事进行点评。该节目是《每日秀》的衍生节目，并安排在《每日秀》之后播出。"
   },
+  "premise": {
+    "en": "A late-night news satire built around a fictional anchorman named Stephen Colbert, a well-intentioned, poorly informed, high-status caricature of televised political pundits. Each show lampoons current events and American politics with an opening monologue and a guest interview in which he tries to deconstruct his guest's argument."
+  },
   "type": "talk_show",
   "status": "ended",
   "first_aired": "2005-10-17",
@@ -19427,6 +19430,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"
