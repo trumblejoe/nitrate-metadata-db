@@ -16,6 +16,13 @@
     "ru": "Карлотта фон Фалькенхайн",
     "zh": "卡洛塔·冯·法尔肯海因"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Фалькенхайн, Карлотта фон"
+    }
+  ],
+  "gender": "female",
   "birth_date": "2007-12-03",
   "birth_place": "Berlin",
   "external_ids": {
@@ -27,7 +34,7 @@
     {
       "source": "wikidata",
       "id": "Q46965137",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -44,6 +51,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -86,6 +96,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
