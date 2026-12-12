@@ -15,11 +15,54 @@
     "zh-Hans": "迈克尔·凯恩",
     "zh-Hant": "米高·肯恩"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Майкл Кэйн"
+    },
+    {
+      "lang": "ru",
+      "name": "Сэр Майкл Кейн"
+    },
+    {
+      "lang": "ru",
+      "name": "Сэр Майкл Кэйн"
+    },
+    {
+      "lang": "ru",
+      "name": "Морис Джозеф Миклвайт-младший"
+    },
+    {
+      "lang": "ru",
+      "name": "Морис Джозеф Миклвайт (младший)"
+    },
+    {
+      "lang": "uk",
+      "name": "Кейн Майкл"
+    },
+    {
+      "lang": "ar",
+      "name": "موريس جوزيف مايكلوايت الابن"
+    },
+    {
+      "lang": "zh",
+      "name": "麥克·肯恩"
+    },
+    {
+      "lang": "zh",
+      "name": "小莫里斯·約瑟夫·米克尔怀特"
+    },
+    {
+      "lang": "zh",
+      "name": "邁克爾·肯恩"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1933-03-14",
   "death_date": "2026-12-01",
   "birth_place": "Rotherhithe",
   "biography": {
-    "en": "Sir Michael Caine (born Maurice Joseph Micklewhite Jr.; 14 March 1933 – 1 December 2026) was an English actor. Known for his distinctive leading man roles, he acted in more than 130 films over a career that spanned nine decades and was a major figure in British culture. His accolades include two Academy Awards, an Actor Award, two BAFTA Awards and three Golden Globe Awards as well as nominations for three Emmy Awards. Caine was honoured with the BFI Fellowship in 1996 and the BAFTA Fellowship, and was knighted by Queen Elizabeth II in 2000."
+    "en": "Sir Michael Caine (born Maurice Joseph Micklewhite Jr.; 14 March 1933 – 1 December 2026) was an English actor. Known for his distinctive leading man roles and Cockney accent, he acted in more than 130 films over a career that spanned nine decades and was a major figure in British culture. His accolades include two Academy Awards, an Actor Award, two BAFTA Awards and three Golden Globe Awards. Caine was honoured with the BFI Fellowship in 1996 and the BAFTA Fellowship, and was knighted by Elizabeth II in 2000."
   },
   "external_ids": {
     "imdb": "nm0000323",
@@ -30,12 +73,12 @@
     {
       "source": "wikidata",
       "id": "Q123351",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
       "id": "Michael Caine",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -58,6 +101,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -97,6 +143,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

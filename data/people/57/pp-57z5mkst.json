@@ -30,10 +30,45 @@
     "zh-Hans": "艾玛·汤玛斯",
     "zh-Hant": "艾瑪·湯瑪斯"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Emma Thomas Nolan"
+    },
+    {
+      "lang": "en",
+      "name": "Dame Emma Thomas"
+    },
+    {
+      "lang": "en",
+      "name": "Dame Emma Thomas Nolan"
+    },
+    {
+      "lang": "en",
+      "name": "Dame Emma Thomas, Lady Nolan"
+    },
+    {
+      "lang": "en",
+      "name": "Lady Nolan"
+    },
+    {
+      "lang": "ru",
+      "name": "Томас, Эмма"
+    },
+    {
+      "lang": "vi",
+      "name": "Dame Emma Thomas, Quý bà Nolan"
+    },
+    {
+      "lang": "vi",
+      "name": "Quý bà Nolan"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1971-12-09",
   "birth_place": "London",
   "biography": {
-    "en": "Dame Emma Thomas (born 9 December 1971) is a British film producer. She has produced all of the feature films directed by her husband Christopher Nolan, which have grossed more than $7 billion worldwide and are regarded as some of the greatest films of their respective decades."
+    "en": "Dame Emma Thomas (born 9 December 1971) is a British film producer. She has produced all of the feature films directed by her husband Christopher Nolan, which have grossed more than $8 billion worldwide and are regarded as some of the greatest films of their respective decades."
   },
   "external_ids": {
     "imdb": "nm0858799",
@@ -44,12 +79,12 @@
     {
       "source": "wikidata",
       "id": "Q242951",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
       "id": "Emma Thomas",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -69,6 +104,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -153,6 +191,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
