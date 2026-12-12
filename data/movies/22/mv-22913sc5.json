@@ -1,0 +1,725 @@
+{
+  "id": "mv-22913sc5",
+  "title": {
+    "ar": "سارقو التابوت الضائع",
+    "cs": "Dobyvatelé ztracené archy",
+    "da": "Jagten på den forsvundne skat",
+    "de": "Jäger des verlorenen Schatzes",
+    "el": "Ο Ιντιάνα Τζόουνς και Οι Κυνηγοί της Χαμένης Κιβωτού",
+    "en": "Raiders of the Lost Ark",
+    "fi": "Kadonneen aarteen metsästäjät",
+    "fr": "Les Aventuriers de l'arche perdue",
+    "he": "שודדי התיבה האבודה",
+    "hi": "रेडर्स ऑफ़ द लॉस्ट आर्क",
+    "hu": "Az elveszett frigyláda fosztogatói",
+    "it": "I predatori dell'arca perduta",
+    "ja": "レイダース/失われたアーク《聖櫃》",
+    "ko": "레이더스",
+    "nb": "Jakten på den forsvunne skatten",
+    "pl": "Poszukiwacze zaginionej Arki",
+    "pt": "Os Salteadores da Arca Perdida",
+    "pt-BR": "Indiana Jones e Os Caçadores da Arca Perdida",
+    "ru": "Индиана Джонс: В поисках утраченного ковчега",
+    "sv": "Jakten på den försvunna skatten",
+    "th": "ขุมทรัพย์สุดขอบฟ้า",
+    "tr": "Kutsal Hazine Avcıları",
+    "uk": "Індіана Джонс: У пошуках втраченого ковчега",
+    "vi": "Indiana Jones và chiếc rương thánh tích",
+    "zh": "法櫃奇兵",
+    "zh-Hans": "夺宝奇兵",
+    "zh-Hant": "法櫃奇兵"
+  },
+  "original_language": "en",
+  "aliases": [
+    {
+      "lang": "es",
+      "title": "En busca del arca perdida"
+    },
+    {
+      "lang": "es",
+      "title": "Cazadores del Arca Perdida"
+    },
+    {
+      "lang": "es",
+      "title": "Indiana Jones en busca del arca perdida"
+    },
+    {
+      "lang": "fr",
+      "title": "Indiana Jones et les Aventuriers de l'Arche Perdue"
+    },
+    {
+      "lang": "fr",
+      "title": "Raiders Of The Lost Ark"
+    },
+    {
+      "lang": "fr",
+      "title": "Indiana Jones : Les Aventuriers de l'arche perdue"
+    },
+    {
+      "lang": "de",
+      "title": "Indiana Jones - Jäger des verlorenen Schatzes"
+    },
+    {
+      "lang": "de",
+      "title": "Indiana Jones"
+    },
+    {
+      "lang": "de",
+      "title": "Indiana Jones – Jäger des verlorenen Schatzes"
+    },
+    {
+      "lang": "it",
+      "title": "Indiana Jones e i predatori dell'arca perduta"
+    },
+    {
+      "lang": "it",
+      "title": "Indiana Jones 1"
+    },
+    {
+      "lang": "it",
+      "title": "Indiana Jones e i predatori del'arca perduta"
+    },
+    {
+      "lang": "pt",
+      "title": "Indiana Jones e os Salteadores da Arca Perdida"
+    },
+    {
+      "lang": "pt-BR",
+      "title": "Os Caçadores da Arca Perdida"
+    },
+    {
+      "lang": "pt-BR",
+      "title": "Indiana Jones e os Caçadores da Arca Perdida"
+    },
+    {
+      "lang": "pt-BR",
+      "title": "Caçadores da Arca Perdida"
+    },
+    {
+      "lang": "sv",
+      "title": "Indiana Jones och jakten på den försvunna skatten"
+    },
+    {
+      "lang": "nb",
+      "title": "Jakten på den forsvunnede skatten"
+    },
+    {
+      "lang": "fi",
+      "title": "Indiana Jones ja kadonneen aarteen metsästäjät"
+    },
+    {
+      "lang": "pl",
+      "title": "Indiana Jones: Poszukiwacze zaginionej Arki"
+    },
+    {
+      "lang": "pl",
+      "title": "Indiana Jones i poszukiwacze zaginionej Arki"
+    },
+    {
+      "lang": "cs",
+      "title": "Indiana Jones a Dobyvatelé ztracené archy"
+    },
+    {
+      "lang": "hu",
+      "title": "Indiana Jones és az elveszett frigyládafosztogatói"
+    },
+    {
+      "lang": "el",
+      "title": "Οι κυνηγοί της χαμένης κιβωτού"
+    },
+    {
+      "lang": "el",
+      "title": "Ιντιάνα Τζόουνς και Οι Κυνηγοί της Χαμένης Κιβωτού"
+    },
+    {
+      "lang": "ru",
+      "title": "Индиана Джонс и искатели утраченного ковчега"
+    },
+    {
+      "lang": "ru",
+      "title": "Индиана Джонс и похитители Затерянного Ковчега"
+    },
+    {
+      "lang": "ru",
+      "title": "Искатели потерянного ковчега"
+    },
+    {
+      "lang": "uk",
+      "title": "Рейдери загубленого ковчега"
+    },
+    {
+      "lang": "uk",
+      "title": "Шукачі втраченого ковчега"
+    },
+    {
+      "lang": "tr",
+      "title": "Indiana Jones: Kutsal Hazine Avcıları"
+    },
+    {
+      "lang": "ar",
+      "title": "مغيرو السفينة المفقودة"
+    },
+    {
+      "lang": "ja",
+      "title": "レイダース 失われた聖櫃"
+    },
+    {
+      "lang": "ja",
+      "title": "レイダース"
+    },
+    {
+      "lang": "ja",
+      "title": "デートリッヒ大佐"
+    },
+    {
+      "lang": "ko",
+      "title": "인디아나 존스: 레이더스"
+    }
+  ],
+  "overview": {
+    "ar": "سارقو التابوت الضائع (الإنجليزية: Raiders of the Lost Ark) وتنطق (رايدرز أوف ذا لاست أرك)، هو فيلم إثارة ومغامرة أمريكي وهو من أوائل أفلام سلسلة إنديانا جونز، أنتج عام 1981م، من بطولة الممثل الأمريكي هاريسون فورد والممثلة كارين ألين.",
+    "cs": "Dobyvatelé ztracené archy (anglicky Raiders of the Lost Ark), pro videoprodukci přejmenováno na Indiana Jones a dobyvatelé ztracené archy (1981) je americký dobrodružný film z roku 1981 režírovaný Stevenem Spielbergem. Je to první ze série filmů s postavou archeologa a dobrodruha Indiana Jonese ztvárněného hercem Harrisonem Fordem. Ten ve filmu soupeří s německými nacisty o nalezení a získání Archy úmluvy, která má posloužit jako mocná zbraň.",
+    "da": "Jagten på den forsvundne skat (eng.: Raiders of the Lost Ark) er en amerikansk film fra 1981 med instruktion af Steven Spielberg efter en historie af George Lucas og Philip Kaufman.",
+    "de": "Jäger des verlorenen Schatzes (englisch Raiders of the Lost Ark ‚Plünderer der verlorenen Bundeslade‘) ist ein Abenteuerfilm von Steven Spielberg und George Lucas aus dem Jahr 1981. Der mit fünf Oscars ausgezeichnete Film ist der erste Teil der Indiana-Jones-Reihe. Der Film spielte bei Kosten von 18 Millionen US-Dollar weltweit knapp 390 Millionen Dollar ein. Er lief ab dem 29. Oktober 1981 in den bundesdeutschen Kinos.",
+    "el": "Οι Κυνηγοί της Χαμένης Κιβωτού (αγγλικά: Raiders of the Lost Ark ή Indiana Jones and the Raiders of the Lost Ark) είναι αμερικανική περιπέτεια παραγωγής 1981 σε σκηνοθεσία Στίβεν Σπίλμπεργκ και παραγωγή Τζορτζ Λούκας με πρωταγωνιστή τον Χάρισον Φορντ. Αποτελεί την πρώτη προσθήκη στη σειρά ταινιών Ιντιάνα Τζόουνς (Indiana Jones) και αφηγείται την προσπάθεια των Ναζί να βρουν την Κιβωτό της Διαθήκης για να κάνουν το στρατό τους πανίσχυρο και τον Ιντιάνα Τζόουνς να προσπαθεί να τους σταματήσει. Στην ταινία συμμετέχουν οι Κάρεν Άλεν, Πολ Φρίμαν, Τζον Ρις-Ντέιβις και Ντένολμ Έλιοτ.",
+    "en": "Raiders of the Lost Ark is a 1981 American action-adventure film directed by Steven Spielberg and written by Lawrence Kasdan, based on a story by George Lucas and Philip Kaufman. Set in 1936, the film stars Harrison Ford as Indiana Jones, a globetrotting archaeologist vying with Nazi German forces to recover the long-lost Ark of the Covenant which is said to make an army invincible. Teaming up with his tough former romantic interest Marion Ravenwood (Karen Allen), Jones races to stop a rival archaeologist, René Belloq (Paul Freeman), from guiding the Nazis to the Ark and its power.",
+    "es": "Raiders of the Lost Ark (titulada En busca del arca perdida en España e Indiana Jones y los cazadores del arca perdida en Hispanoamérica) es una película dirigida por Steven Spielberg y producida por George Lucas, y estrenada en 1981. Se trata de la primera película estrenada de la serie Indiana Jones, aunque es la segunda en la cronología del personaje. La trama describe la búsqueda del Arca de la Alianza por los nazis y los esfuerzos del arqueólogo Indiana Jones para evitarlo.",
+    "fi": "Kadonneen aarteen metsästäjät (tunnetaan myös nimellä Indiana Jones ja kadonneen aarteen metsästäjät, engl. Raiders of the Lost Ark tai Indiana Jones and the Raiders of the Lost Ark) on vuonna 1981 ensi-iltansa saanut yhdysvaltalainen seikkailuelokuva, jonka on ohjannut Steven Spielberg ja tuottanut George Lucas. Se on Indiana Jones -elokuvasarjan ensimmäinen osa. Elokuvasta tuli nopeasti valtavan suosittu, ja se voitti vuoden 1982 Oscar-gaalassa neljä palkintoa.",
+    "fr": "Les Aventuriers de l'arche perdue (Raiders of the Lost Ark) est un film d'aventures et d'action américain réalisé par Steven Spielberg, coproduit et coécrit par George Lucas, sorti en 1981.",
+    "he": "שודדי התיבה האבודה (באנגלית: Raiders of the Lost Ark) הוא סרט הרפתקאות ופנטזיה משנת 1981 בבימויו של סטיבן ספילברג, בהפקתו של ג'ורג' לוקאס ובכיכובו של האריסון פורד. הסרט הראשון בסדרת סרטי אינדיאנה ג'ונס, אם כי הוא שני מבחינה כרונולוגית.",
+    "hi": "खोये हुए आर्क के हमलावरों (अंग्रेज़ी: Raiders of the Lost Ark) १९८१ में बनी अमरीकी रोमांचकारी फ़िल्म है जिसका निर्देशन स्टीवन स्पीलबर्ग द्वारा किया गया है। यह इंडियाना जोन्स फ़िल्म श्रंखला की पहली फ़िल्म है। इंडियाना जोन्स, एक विश्व-घूमने वाले पुरातत्वविद्, १९३६ में नाजी जर्मन सेना के साथ लंबे समय से खोए हुए वाचा के सन्दूक को पुनर्प्राप्त करने के लिए, एक अवशेष ने एक सेना को अजेय बनाने के लिए कहा। अपने सख्त पूर्व प्रेमी मैरियन रेवेनवुड के साथ मिलकर, जोन्स प्रतिद्वंद्वी पुरातत्वविद् डॉ रेने बेल्लोक को नाजियों को सन्दूक और उसकी शक्ति का मार्गदर्शन करने से रोकने के लिए दौड़ लगाते हैं।",
+    "hu": "Az elveszett frigyláda fosztogatói (Raiders of the Lost Ark), ismert még Indiana Jones és az elveszett frigyláda fosztogatói címmel is, 1981-ben bemutatott amerikai kalandfilm Steven Spielberg rendezésében, George Lucas produceri közreműködésével és Harrison Ford főszereplésével. Az Indiana Jones-franchise első filmjében Indiana Jones a nácikkal száll szembe, akik a szövetség ládáját kutatják, seregeik legyőzhetetlenné tételéért. A lelőhelyét mutató medalion Indy egykori szerelme, Marion Ravenwood (Karen Allen) birtokában van. A film további szereplői Paul Freeman mint Indiana ellensége, a francia régész, Rene Belloq, John Rhys-Davies mint Indiana segítője, Sallah és Denholm Elliott Indy kollégája, Marcus Brody megformálójaként.",
+    "id": "Raiders of the Lost Ark adalah film laga petualangan Amerika 1981 yang disutradarai oleh Steven Spielberg dan ditulis oleh Lawrence Kasdan berdasarkan naskah oleh George Lucas dan Philip Kaufman. Film ini dibintangi Harrison Ford, Karen Allen, Paul Freeman, Ronald Lacey, John Rhys-Davies, dan Denholm Elliott. Harrison memerankan Indiana Jones, seorang arkeolog yang berkeliling dunia yang bersaing dengan pasukan Nazi Jerman pada tahun 1936 demi menemukan Ark of the Covenant, sebuah peninggalan yang dikatakan membuat tentara tak terkalahkan, yang telah lama hilang. Bekerja sama dengan mantan kekasihnya yang tangguh Marion Ravenwood (Allen), Jones berlomba untuk menghentikan arkeolog saingannya Dr. René Belloq (Freeman) dari membimbing Nazi ke Ark dan kekuatannya.",
+    "it": "I predatori dell'arca perduta (Raiders of the Lost Ark), successivamente rinominato Indiana Jones e i predatori dell'arca perduta (Indiana Jones and the Raiders of the Lost Ark) è un film del 1981 diretto da Steven Spielberg.",
+    "ja": "『レイダース／失われたアーク《聖櫃》』（レイダース/うしなわれたアーク、英: Raiders of the Lost Ark）は、1981年に公開されたアメリカ合衆国の映画。ジョージ・ルーカスとフィリップ・カウフマンの原案をもとに、スティーヴン・スピルバーグが監督を務めた。出演はハリソン・フォード、カレン・アレン、ポール・フリーマンなど。第二次世界大戦前の1936年を舞台に、フォード演じる考古学者のインディアナ・ジョーンズが、神秘の力を宿すと伝わる「聖櫃」を巡りナチス・ドイツとの争奪戦を繰り広げる冒険活劇で、後に続く「インディ・ジョーンズ」シリーズの1作目である。",
+    "ko": "《레이더스》는 《인디아나 존스》의 첫 번째 본편 영화로 조지 루커스가 제작하고 스티븐 스필버그가 감독했으며 1981년 개봉하였다. 원제목은 《잃어버린 성궤의 약탈자들》(영어: Raiders of the Lost Ark)이다.",
+    "nb": "Jakten på den forsvunne skatten (originaltittel: Raiders of the Lost Ark) er en amerikansk action- og eventyrfilm fra 1981 regissert av Steven Spielberg, produsert av Frank Marshall og manus av Lawrence Kasdan (basert på en story skrevet av George Lucas og Philip Kaufman). Hovedrollen som Indiana Jones spilles av Harrison Ford, mens sentrale biroller spilles av Karen Allen, John Rhys-Davies og Paul Freeman.",
+    "nl": "Raiders of the Lost Ark is een Amerikaanse avonturenfilm van Paramount Pictures uit 1981. Het was de eerste film over de avonturen van de fictieve archeoloog Indiana Jones, gespeeld door Harrison Ford. De film werd geregisseerd door Steven Spielberg.",
+    "pl": "Poszukiwacze zaginionej Arki (ang. Raiders of the Lost Ark) – amerykański film przygodowy z 1981 r. w reżyserii Stevena Spielberga, wyprodukowany przez George’a Lucasa.",
+    "pt": "Raiders of the Lost Ark (no Brasil, Indiana Jones e Os Caçadores da Arca Perdida; em Portugal, nos PALOP e em Macau, Os Salteadores da Arca Perdida) é um filme de aventura americano, dirigido por Steven Spielberg, que estreou em 1981. Foi produzido por Frank Marshall e Howard Kazanjian, com produção executiva de George Lucas, roteiro de Lawrence Kasdan, baseado em um tratamento de George Lucas e Philip Kaufman. É o primeiro filme da saga Indiana Jones e o segundo da cronologia da série. Ele coloca Indiana Jones contra um grupo de nazistas que estão procurando a Arca da Aliança, que Adolf Hitler acredita que possa tornar o seu exército invencível. O filme é estrelado por Harrison Ford, Karen Allen, Paul Freeman, John Rhys-Davies, Ronald Lacey e Denholm Elliott.",
+    "ru": "«В поисках утраченного ковчега» (англ. Raiders of the Lost Ark — «Похитители утраченного ковчега»), также известный, как «Индиана Джонс: В поисках утраченного ковчега» (англ. Indiana Jones and the Raiders of the Lost Ark) — американский приключенческий боевик, снятый в 1981 году режиссёром Стивеном Спилбергом по сюжету, написанному исполнительным продюсером Джорджем Лукасом. Первый фильм франшизы о приключениях археолога и искателя приключений Индианы Джонса в исполнении Харрисона Форда. Пятый полнометражный фильм, выпущенный компанией Lucasfilm. Занимает 10-ю строчку в списке 100 самых остросюжетных американских фильмов за 100 лет по версии AFI.",
+    "sv": "Jakten på den försvunna skatten (engelska: Raiders of the Lost Ark) är en amerikansk action-äventyrsfilm från 1981 i regi av Steven Spielberg och producerad av George Lucas. I huvudrollen ses Harrison Ford. Det är den första i Indiana Jones-serien, och handlar om Indiana Jones (spelad av Ford) mot nazisterna i jakten på Förbundsarken, som nazisterna vill åt för att bygga en egen odödlig armé. I övriga roller märks Karen Allen som Indianas tidigare älskarinna Marion Ravenwood, Paul Freeman som Indianas nemesis arkeologen René Belloq, John Rhys-Davies som Sallah och Denholm Elliott som Marcus Brody.",
+    "th": "ขุมทรัพย์สุดขอบฟ้า (อังกฤษ: Raiders of the Lost Ark) เป็นภาพยนตร์อเมริกันแนวโลดโผนผจญภัย ฉายเมื่อ ค.ศ. 1981 กำกับโดย สตีเวน สปีลเบิร์ก และเขียนบทโดย ลอว์เรนซ์ แคสแดน จากเนื้อเรื่องโดย จอร์จ ลูคัสและฟิลิป คอฟแมน ภาพยนตร์ดำเนินเรื่องใน ค.ศ. 1936 แสดงนำโดย แฮร์ริสัน ฟอร์ด เป็น อินเดียนา โจนส์ นักโบราณคดีท่องโลกกว้างต้องแข่งขันกับกองกำลังนาซีเยอรมันเพื่อกู้หีบแห่งพันธสัญญาที่สูญหายไปนาน ซึ่งกล่าวกันว่าทำให้กองทัพอยู่ยงคงกระพัน โจนส์ร่วมมือกับ แมเรียน เรเวนวูด (คาเรน อัลเลน) อดีตคนรักของเขา เพื่อหยุดยั้งนักโบราณคดีคู่แข่ง ดร. เรอเน เบลลอก (พอล ฟรีแมน) จากการนำทางพวกนาซีไปยังหีบและพลังของมัน",
+    "tr": "Kutsal Hazine Avcıları (ayrıca Indiana Jones ve Kutsal Hazine Avcıları olarak da bilinir) George Lucas'ın yapımcılığında Steven Spielberg tarafından yönetilen 1981 yapımı macera ve aksiyon filmidir. Başrolde Harrison Ford yer almıştır. Indiana Jones serisi'nin ilk filmidir. Hikâyede, arkeolog Indiana Jones'un Nazilerin ordularını sonsuz bir güce kavuşturabilmek için aradıkları sandığın peşine düşmesi anlatılır. Karen Allen, Indiana Jones'un eski sevgilisi Marion Ravenwood rolüyle, Paul Freeman, Indiana'nın düşmanı Fransız arkeolog René Belloq rolüyle, John Rhys-Davies, Indiana'nın yardımcısı Sallah rolüyle ve Denholm Elliott, Indiana'nın meslektaşı Marcus Brody rolüyle filmin yardımcı rollerine yer almışlardır.",
+    "uk": "«Індіана Джонс: У пошуках втраченого ковчега» (англ. Indiana Jones and the Raiders of the Lost Ark), також відомий як «Шукачі втраченого ковчега» (англ. Raiders of the Lost Ark — Викрадачі втраченого ковчега) — пригодницький кінофільм, знятий у 1981 році режисером Стівеном Спілбергом. Є першою серією пригодницької кінопенталогії про археолога і шукача пригод Індіану Джонса. Дітям рекомендується перегляд спільно з батьками. Цей фільм досить часто визнавався відомими кінокритиками найкращим пригодницьким фільмом.",
+    "vi": "Indiana Jones và chiếc rương thánh tích, rút gọn thành Chiếc rương thánh tích (tiếng Anh: Raiders of the Lost Ark hoặc Indiana Jones and the Raiders of the Lost Ark) là một bộ phim điện ảnh đề tài phim hành động và phiêu lưu của Mỹ năm 1981 do Steven Spielberg đạo diễn, với phần kịch bản do Lawrence Kasdan chắp bút từ đầu truyện của George Lucas và Philip Kaufman. Bộ phim được Frank Marshall sản xuất cho Lucasfilm Ltd., với Lucas và Howard Kazanjian nắm giữ vai trò chỉ đạo sản xuất. Bộ phim bắt nguồn từ một mong muốn của Lucas khi ông muốn tạo ra một phiên bản hiện đại của những loạt phim điện ảnh dài tập trong thập niên 1930 và 1940.",
+    "zh": "《夺宝奇兵》（英語：Raiders of the Lost Ark）是斯蒂芬·斯皮尔伯格执导、劳伦斯·卡斯丹编剧的1981年美国动作冒险片，根据乔治·卢卡斯与菲力普·考夫曼的构想改编。故事发生在1936年，哈里森·福特领衔主演主人翁、周游世界的考古学家印第安纳·琼斯，与納粹德國势力争夺遗失多年的約櫃，江湖传言这是天神遗物，可令军队所向披靡。琼斯与脾气火爆的旧情人玛丽昂·瑞文伍德合作，想方设法阻止考古学对手雷内·贝洛克把约柜的位置告诉纳粹。影片其他主要演员包括凯伦·阿兰、保罗·弗里曼、罗纳德·莱西、约翰·里斯-戴维斯、丹霍姆·艾略特。"
+  },
+  "release_dates": [
+    {
+      "country": "US",
+      "date": "1981-06-12",
+      "type": "premiere"
+    }
+  ],
+  "runtime_minutes": 115,
+  "countries": [
+    "US"
+  ],
+  "studios": [
+    "Lucasfilm"
+  ],
+  "genres": [
+    "action"
+  ],
+  "homepage": "https://www.lucasfilm.com/productions/raiders-of-the-lost-ark/",
+  "collection": {
+    "name": {
+      "ar": "إنديانا جونز",
+      "de": "Indiana Jones",
+      "en": "Indiana Jones",
+      "fr": "Indiana Jones",
+      "hi": "इंडियाना जोन्स",
+      "ja": "インディアナ・ジョーンズ",
+      "nb": "Indiana Jones",
+      "pl": "Indiana Jones",
+      "ru": "Индиана Джонс",
+      "zh": "夺宝奇兵电影系列",
+      "zh-Hant": "印第安納瓊斯電影系列"
+    },
+    "external_ids": {
+      "tmdb": "84",
+      "wikidata": "Q98018448"
+    }
+  },
+  "external_ids": {
+    "imdb": "tt0082971",
+    "tmdb": "85",
+    "wikidata": "Q174284"
+  },
+  "credits": [
+    {
+      "person": "pp-jv4b2cys",
+      "role": "actor",
+      "character": "Sallah"
+    },
+    {
+      "person": "pp-c56mn1w1",
+      "role": "actor",
+      "character": "Indiana Jones"
+    },
+    {
+      "person": "pp-hvgdhjy9",
+      "role": "actor",
+      "character": "Marion Ravenwood"
+    },
+    {
+      "person": "pp-zps19q3x",
+      "role": "actor",
+      "character": "Marcus Brody"
+    },
+    {
+      "person": "pp-cpdgd1eb",
+      "role": "actor",
+      "character": "René Belloq"
+    },
+    {
+      "person": "pp-cy1dhag5",
+      "role": "actor",
+      "character": "Major Arnold Toht"
+    },
+    {
+      "person": "pp-sr6h4ykc",
+      "role": "actor",
+      "character": "Major Eaton"
+    },
+    {
+      "person": "pp-8kpq365y",
+      "role": "actor",
+      "character": "Satipo"
+    },
+    {
+      "person": "pp-4endrn4p",
+      "role": "actor"
+    },
+    {
+      "person": "pp-qavf1vmh",
+      "role": "actor",
+      "character": "Simon Katanga"
+    },
+    {
+      "person": "pp-jzjrj91f",
+      "role": "actor",
+      "character": "Nazi officer Colonel Dietrich"
+    },
+    {
+      "person": "pp-va9b56m0",
+      "role": "actor",
+      "character": "Major Gobler"
+    },
+    {
+      "person": "pp-e32b3pc8",
+      "role": "actor",
+      "character": "Barranca"
+    },
+    {
+      "person": "pp-3pdh0qrv",
+      "role": "actor",
+      "character": "Colonel Musgrove"
+    },
+    {
+      "person": "pp-keewvwwa",
+      "role": "actor",
+      "character": "the Flying Wing pilot"
+    },
+    {
+      "person": "pp-7h8d2jn4",
+      "role": "actor"
+    },
+    {
+      "person": "pp-ey06kgnk",
+      "role": "actor",
+      "character": "Nazi"
+    },
+    {
+      "person": "pp-yw7ks21x",
+      "role": "actor"
+    },
+    {
+      "person": "pp-k48mzwmh",
+      "role": "actor"
+    },
+    {
+      "person": "pp-arjm6h6c",
+      "role": "actor",
+      "character": "Cairo swordsman"
+    },
+    {
+      "person": "pp-c8c8f8q2",
+      "role": "director"
+    },
+    {
+      "person": "pp-mbsaq3fw",
+      "role": "writer"
+    },
+    {
+      "person": "pp-zwdme5eq",
+      "role": "writer"
+    },
+    {
+      "person": "pp-2edkg6vk",
+      "role": "writer"
+    },
+    {
+      "person": "pp-hhrkhghf",
+      "role": "composer"
+    },
+    {
+      "person": "pp-zwdme5eq",
+      "role": "producer"
+    },
+    {
+      "person": "pp-keewvwwa",
+      "role": "producer"
+    },
+    {
+      "person": "pp-zbw57gkc",
+      "role": "producer"
+    }
+  ],
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q174284",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:ar",
+      "id": "سارقو التابوت الضائع (فلم)",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:cs",
+      "id": "Dobyvatelé ztracené archy",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:da",
+      "id": "Jagten på den forsvundne skat",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:de",
+      "id": "Jäger des verlorenen Schatzes",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:el",
+      "id": "Ο Ιντιάνα Τζόουνς και οι κυνηγοί της Χαμένης Κιβωτού",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Raiders of the Lost Ark",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:es",
+      "id": "Raiders of the Lost Ark",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:fi",
+      "id": "Kadonneen aarteen metsästäjät",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:fr",
+      "id": "Les Aventuriers de l'arche perdue",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:he",
+      "id": "שודדי התיבה האבודה",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:hi",
+      "id": "खोये हुए आर्क के हमलावरों",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:hu",
+      "id": "Az elveszett frigyláda fosztogatói",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:id",
+      "id": "Raiders of the Lost Ark",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:it",
+      "id": "I predatori dell'arca perduta",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:ja",
+      "id": "レイダース/失われたアーク《聖櫃》",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:ko",
+      "id": "레이더스 (영화)",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:nl",
+      "id": "Raiders of the Lost Ark",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:no",
+      "id": "Jakten på den forsvunne skatten",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:pl",
+      "id": "Poszukiwacze zaginionej Arki",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:pt",
+      "id": "Raiders of the Lost Ark",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:ru",
+      "id": "Индиана Джонс: В поисках утраченного ковчега",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:sv",
+      "id": "Jakten på den försvunna skatten",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:th",
+      "id": "ขุมทรัพย์สุดขอบฟ้า",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:tr",
+      "id": "Kutsal Hazine Avcıları",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:uk",
+      "id": "Індіана Джонс: У пошуках втраченого ковчега",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:vi",
+      "id": "Indiana Jones và chiếc rương thánh tích",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:zh",
+      "id": "法櫃奇兵",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "provenance": {
+    "aliases": {
+      "source": "wikidata"
+    },
+    "collection": {
+      "source": "wikidata"
+    },
+    "countries": {
+      "source": "wikidata"
+    },
+    "credits": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "genres": {
+      "source": "wikidata"
+    },
+    "homepage": {
+      "source": "wikidata"
+    },
+    "original_language": {
+      "source": "wikidata"
+    },
+    "overview.ar": {
+      "source": "wikipedia:ar"
+    },
+    "overview.cs": {
+      "source": "wikipedia:cs"
+    },
+    "overview.da": {
+      "source": "wikipedia:da"
+    },
+    "overview.de": {
+      "source": "wikipedia:de"
+    },
+    "overview.el": {
+      "source": "wikipedia:el"
+    },
+    "overview.en": {
+      "source": "wikipedia:en"
+    },
+    "overview.es": {
+      "source": "wikipedia:es"
+    },
+    "overview.fi": {
+      "source": "wikipedia:fi"
+    },
+    "overview.fr": {
+      "source": "wikipedia:fr"
+    },
+    "overview.he": {
+      "source": "wikipedia:he"
+    },
+    "overview.hi": {
+      "source": "wikipedia:hi"
+    },
+    "overview.hu": {
+      "source": "wikipedia:hu"
+    },
+    "overview.id": {
+      "source": "wikipedia:id"
+    },
+    "overview.it": {
+      "source": "wikipedia:it"
+    },
+    "overview.ja": {
+      "source": "wikipedia:ja"
+    },
+    "overview.ko": {
+      "source": "wikipedia:ko"
+    },
+    "overview.nb": {
+      "source": "wikipedia:no"
+    },
+    "overview.nl": {
+      "source": "wikipedia:nl"
+    },
+    "overview.pl": {
+      "source": "wikipedia:pl"
+    },
+    "overview.pt": {
+      "source": "wikipedia:pt"
+    },
+    "overview.ru": {
+      "source": "wikipedia:ru"
+    },
+    "overview.sv": {
+      "source": "wikipedia:sv"
+    },
+    "overview.th": {
+      "source": "wikipedia:th"
+    },
+    "overview.tr": {
+      "source": "wikipedia:tr"
+    },
+    "overview.uk": {
+      "source": "wikipedia:uk"
+    },
+    "overview.vi": {
+      "source": "wikipedia:vi"
+    },
+    "overview.zh": {
+      "source": "wikipedia:zh"
+    },
+    "release_dates": {
+      "source": "wikidata"
+    },
+    "runtime_minutes": {
+      "source": "wikidata"
+    },
+    "studios": {
+      "source": "wikidata"
+    },
+    "title.ar": {
+      "source": "wikidata"
+    },
+    "title.cs": {
+      "source": "wikidata"
+    },
+    "title.da": {
+      "source": "wikidata"
+    },
+    "title.de": {
+      "source": "wikidata"
+    },
+    "title.el": {
+      "source": "wikidata"
+    },
+    "title.en": {
+      "source": "wikidata"
+    },
+    "title.fi": {
+      "source": "wikidata"
+    },
+    "title.fr": {
+      "source": "wikidata"
+    },
+    "title.he": {
+      "source": "wikidata"
+    },
+    "title.hi": {
+      "source": "wikidata"
+    },
+    "title.hu": {
+      "source": "wikidata"
+    },
+    "title.it": {
+      "source": "wikidata"
+    },
+    "title.ja": {
+      "source": "wikidata"
+    },
+    "title.ko": {
+      "source": "wikidata"
+    },
+    "title.nb": {
+      "source": "wikidata"
+    },
+    "title.pl": {
+      "source": "wikidata"
+    },
+    "title.pt": {
+      "source": "wikidata"
+    },
+    "title.pt-BR": {
+      "source": "wikidata"
+    },
+    "title.ru": {
+      "source": "wikidata"
+    },
+    "title.sv": {
+      "source": "wikidata"
+    },
+    "title.th": {
+      "source": "wikidata"
+    },
+    "title.tr": {
+      "source": "wikidata"
+    },
+    "title.uk": {
+      "source": "wikidata"
+    },
+    "title.vi": {
+      "source": "wikidata"
+    },
+    "title.zh": {
+      "source": "wikidata"
+    },
+    "title.zh-Hans": {
+      "source": "wikidata"
+    },
+    "title.zh-Hant": {
+      "source": "wikidata"
+    }
+  }
+}
