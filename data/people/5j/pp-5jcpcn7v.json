@@ -1,0 +1,51 @@
+{
+  "id": "pp-5jcpcn7v",
+  "name": {
+    "en": "Orlando Norman"
+  },
+  "gender": "male",
+  "birth_place": "Adelaide",
+  "biography": {
+    "en": "Orlando Norman is an Australian actor and filmmaker."
+  },
+  "external_ids": {
+    "imdb": "nm11269081",
+    "tmdb": "3039213",
+    "wikidata": "Q141760261"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q141760261",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Orlando Norman",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
