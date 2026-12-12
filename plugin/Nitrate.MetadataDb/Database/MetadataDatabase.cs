@@ -281,6 +281,42 @@ public sealed partial class MetadataDatabase
         return new EpisodeRecord(id, seriesId, aired, runtime, Texts(c, id), ExternalIds(c, id), Credits(c, id), season, number, placement, Tags(c, id), kind, parts, cutOf);
     });
 
+    /// <summary>An entry's outside ids by source (<c>imdb</c>, <c>tvdb</c>…), empty if it has none or doesn't exist.</summary>
+    public IReadOnlyDictionary<string, string> ExternalIdsOf(string id) => Read(c => ExternalIds(c, id)) ?? new Dictionary<string, string>();
+
+    /// <summary>The seasons an ordering of a series numbers, in order, with how many episodes each has.</summary>
+    public IReadOnlyList<(int Season, int Episodes)> Seasons(string seriesId, string ordering) => Read(c =>
+    {
+        using var command = Command(c, "SELECT season, count(*) FROM episode_numbers WHERE series_id = $s AND ordering = $o GROUP BY season ORDER BY season", ("$s", seriesId), ("$o", ordering));
+        using var r = command.ExecuteReader();
+        var list = new List<(int, int)>();
+        while (r.Read())
+        {
+            list.Add((r.GetInt32(0), r.GetInt32(1)));
+        }
+
+        return list;
+    }) ?? [];
+
+    /// <summary>One page of a season's episodes in an ordering, by number: <paramref name="limit"/> of them after the first <paramref name="offset"/>.</summary>
+    public IReadOnlyList<EpisodeRecord> EpisodesInSeason(string seriesId, string ordering, int season, int offset, int limit)
+    {
+        var ids = Read(c =>
+        {
+            using var command = Command(c, "SELECT episode_id FROM episode_numbers WHERE series_id = $s AND ordering = $o AND season = $season ORDER BY number LIMIT $limit OFFSET $offset",
+                ("$s", seriesId), ("$o", ordering), ("$season", season), ("$limit", limit), ("$offset", offset));
+            using var r = command.ExecuteReader();
+            var list = new List<string>();
+            while (r.Read())
+            {
+                list.Add(r.GetString(0));
+            }
+
+            return list;
+        }) ?? [];
+        return ids.Select(id => Episode(id, ordering)).OfType<EpisodeRecord>().ToList();
+    }
+
     /// <summary>A series' specials (season 0) in <paramref name="ordering"/>, by number.</summary>
     public IReadOnlyList<EpisodeRecord> Specials(string seriesId, string ordering)
     {

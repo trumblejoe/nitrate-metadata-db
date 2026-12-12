@@ -5,13 +5,44 @@
     <title>Nitrate Metadata DB</title>
 </head>
 <body>
-<div id="NitrateMetadataDbConfigPage" data-role="page" class="page type-interior pluginConfigurationPage" data-require="emby-input,emby-button,emby-select">
+<div id="NitrateMetadataDbConfigPage" data-role="page" class="page type-interior pluginConfigurationPage" data-require="emby-input,emby-button,emby-select,emby-checkbox">
+    <style>
+        #NitrateMetadataDbConfigPage .nmdb-tabs { display: flex; flex-wrap: wrap; gap: .3em; margin: 1em 0 1.5em; border-bottom: 1px solid rgba(255,255,255,.15); }
+        #NitrateMetadataDbConfigPage .nmdb-tab { background: none; border: none; border-bottom: 3px solid transparent; color: inherit; font: inherit; padding: .6em 1em; cursor: pointer; opacity: .75; }
+        #NitrateMetadataDbConfigPage .nmdb-tab:hover, #NitrateMetadataDbConfigPage .nmdb-tab:focus-visible { opacity: 1; }
+        #NitrateMetadataDbConfigPage .nmdb-tab[aria-selected="true"] { border-bottom-color: #00a4dc; opacity: 1; font-weight: 600; }
+        #NitrateMetadataDbConfigPage .nmdb-panel[hidden] { display: none; }
+        #NitrateMetadataDbConfigPage .nmdb-find { position: relative; }
+        #NitrateMetadataDbConfigPage .nmdb-suggestions { position: absolute; left: 0; right: 0; top: 100%; z-index: 10; margin: 0; padding: .3em 0; list-style: none; background: #202020; border: 1px solid rgba(255,255,255,.2); border-radius: .3em; box-shadow: 0 .4em 1em rgba(0,0,0,.5); max-height: 24em; overflow-y: auto; }
+        #NitrateMetadataDbConfigPage .nmdb-suggestions[hidden] { display: none; }
+        #NitrateMetadataDbConfigPage .nmdb-suggestions li { padding: .45em .8em; cursor: pointer; display: flex; justify-content: space-between; gap: 1em; }
+        #NitrateMetadataDbConfigPage .nmdb-suggestions li[aria-selected="true"], #NitrateMetadataDbConfigPage .nmdb-suggestions li:hover { background: rgba(0,164,220,.25); }
+        #NitrateMetadataDbConfigPage .nmdb-muted { opacity: .7; font-size: .9em; }
+        #NitrateMetadataDbConfigPage .nmdb-mark { display: inline-block; padding: .1em .5em; border-radius: .8em; font-size: .85em; margin: 0 .3em .2em 0; border: 1px solid rgba(255,255,255,.25); white-space: nowrap; }
+        #NitrateMetadataDbConfigPage .nmdb-mark.good { border-color: #4caf50; color: #8bd48e; }
+        #NitrateMetadataDbConfigPage .nmdb-mark.warn { border-color: #e0a030; color: #f0c060; }
+        #NitrateMetadataDbConfigPage .nmdb-mark.none { opacity: .7; }
+        #NitrateMetadataDbConfigPage .nmdb-row { display: flex; flex-wrap: wrap; gap: 1em; align-items: flex-end; margin: .5em 0; }
+        #NitrateMetadataDbConfigPage .nmdb-row .selectContainer { margin: 0; min-width: 12em; }
+        #NitrateMetadataDbConfigPage .nmdb-small { margin: 0 .5em 0 0; padding: .2em .8em; font-size: .9em; }
+        #NitrateMetadataDbConfigPage .nmdb-pager { display: flex; align-items: center; gap: 1em; margin: .5em 0 1.5em; }
+        #NitrateMetadataDbConfigPage .nmdb-panel a { color: #00a4dc; }
+        #NitrateMetadataDbConfigPage .nmdb-lang { opacity: .7; font-size: .8em; margin-left: .4em; text-transform: uppercase; }
+    </style>
     <div data-role="content">
         <div class="content-primary">
-            <form id="NitrateMetadataDbConfigForm">
-                <h2>Nitrate Metadata DB</h2>
-                <p class="fieldDescription">Series, episode, movie and person metadata from the open Nitrate Metadata DB. To use it, choose "Nitrate Metadata DB" under Metadata downloaders in a library's settings.</p>
+            <h2>Nitrate Metadata DB</h2>
+            <p class="fieldDescription">Series, episode, movie and person metadata from the open Nitrate Metadata DB. To use it, choose "Nitrate Metadata DB" under Metadata downloaders in a library's settings.</p>
 
+            <div class="nmdb-tabs" role="tablist" aria-label="Plugin sections">
+                <button type="button" class="nmdb-tab" role="tab" id="TabStatus" data-tab="Status" aria-controls="PanelStatus">Status</button>
+                <button type="button" class="nmdb-tab" role="tab" id="TabSearch" data-tab="Search" aria-controls="PanelSearch">Search</button>
+                <button type="button" class="nmdb-tab" role="tab" id="TabReview" data-tab="Review" aria-controls="PanelReview">Review</button>
+                <button type="button" class="nmdb-tab" role="tab" id="TabProblems" data-tab="Problems" aria-controls="PanelProblems">Provider ID problems</button>
+                <button type="button" class="nmdb-tab" role="tab" id="TabSettings" data-tab="Settings" aria-controls="PanelSettings">Settings</button>
+            </div>
+
+            <section class="nmdb-panel" role="tabpanel" id="PanelStatus" aria-labelledby="TabStatus" hidden>
                 <h3>Database</h3>
                 <div id="DatabaseInstalled" class="fieldDescription"></div>
                 <div id="DatabaseLastCheck" class="fieldDescription"></div>
@@ -33,70 +64,77 @@
                 <button is="emby-button" type="button" id="GitHubSignIn" class="raised emby-button" style="display:none;"><span>Sign in with GitHub</span></button>
                 <button is="emby-button" type="button" id="GitHubSignOut" class="raised emby-button" style="display:none;"><span>Sign out</span></button>
                 <div class="fieldDescription">Signing in lets this server download the database while its repository is private, and will later let the Nitrate apps send corrections through this server. The sign-in stays on the server; the apps never receive it.</div>
+            </section>
 
-                <h3>Settings</h3>
-                <div class="checkboxContainer checkboxContainer-withDescription">
-                    <label><input is="emby-checkbox" type="checkbox" id="AddTags" /><span>Add tags</span></label>
-                    <div class="fieldDescription checkboxFieldDescription">Tag series, episodes and movies with what they're about, their mood, setting, era and style, such as "Heist" or "Small town".</div>
-                </div>
-                <div class="checkboxContainer checkboxContainer-withDescription">
-                    <label><input is="emby-checkbox" type="checkbox" id="AddContentNotes" /><span>Include content notes</span></label>
-                    <div class="fieldDescription checkboxFieldDescription">Also add tags like "Flashing lights" or "Graphic violence" that viewers may want to know about beforehand.</div>
-                </div>
-                <div class="checkboxContainer checkboxContainer-withDescription">
-                    <label><input is="emby-checkbox" type="checkbox" id="AddAiTags" /><span>Include AI-suggested tags</span></label>
-                    <div class="fieldDescription checkboxFieldDescription">Some tags were suggested by an AI from openly licensed sources rather than chosen by a person. Turn this off to use only tags people chose.</div>
-                </div>
-                <div class="inputContainer">
-                    <input is="emby-input" type="text" id="Repository" label="Repository (owner/name)" />
-                    <div class="fieldDescription">Where the database is released. Change it only for a copy of the repository.</div>
-                </div>
-                <div class="inputContainer">
-                    <input is="emby-input" type="text" id="GitHubClientId" label="GitHub App client id" />
-                    <div class="fieldDescription">The client id of the GitHub App used for signing in, with device flow turned on. It is not a secret.</div>
-                </div>
+            <section class="nmdb-panel" role="tabpanel" id="PanelSearch" aria-labelledby="TabSearch" hidden>
+                <form id="NitrateMetadataDbFindForm" autocomplete="off">
+                    <div class="inputContainer nmdb-find">
+                        <input is="emby-input" type="text" id="FindQuery" label="Title, name, or an outside ID" placeholder="Shadow and Bone" autocomplete="off" spellcheck="false"
+                               role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="FindSuggestions" />
+                        <ul id="FindSuggestions" class="nmdb-suggestions" role="listbox" aria-label="Suggestions" hidden></ul>
+                        <div class="fieldDescription">Searches the database and your libraries by title or name in any language, or by a Wikidata item (Q85800564) or IMDb ID (tt…, nm…). Suggestions appear as you type. Each result says whether it is in the database, whether it is in your libraries, and whether those items are matched (carry its NitrateDb ID).</div>
+                    </div>
+                    <div class="selectContainer">
+                        <select is="emby-select" id="FindKind" label="Look in">
+                            <option value="">Series, movies and people</option>
+                            <option value="tv">Series</option>
+                            <option value="mv">Movies</option>
+                            <option value="pp">People</option>
+                        </select>
+                    </div>
+                    <button is="emby-button" type="submit" class="raised emby-button"><span>Search</span></button>
+                </form>
+                <div id="FindResult" style="margin-top:1em;" aria-live="polite"></div>
+                <div id="EntryView" style="margin-top:1em;"></div>
+            </section>
 
-                <h3>Metadata editors</h3>
-                <div class="fieldDescription">Jellyfin has no permission for editing metadata, so choose here who may review entries, on this page and in apps such as Nitrate. Administrators always may.</div>
-                <div id="MetadataEditors"></div>
-                <button is="emby-button" type="submit" class="raised button-submit block emby-button"><span>Save</span></button>
-            </form>
-
-            <form id="NitrateMetadataDbFindForm">
-                <h3>Find an entry</h3>
-                <div class="inputContainer">
-                    <input is="emby-input" type="text" id="FindQuery" label="Title, name, or an outside id" placeholder="Shadow and Bone" autocomplete="off" spellcheck="false" />
-                    <div class="fieldDescription">Finds series, movies and people in the database by title or name in any language, or by a Wikidata item (Q85800564) or IMDb id (tt…, nm…), and gives their NitrateDb id. To use an id on an item, enter it under External IDs in the item's metadata editor and refresh its metadata.</div>
-                </div>
-                <div class="selectContainer">
-                    <select is="emby-select" id="FindKind" label="Look in">
-                        <option value="">Series, movies and people</option>
-                        <option value="tv">Series</option>
-                        <option value="mv">Movies</option>
-                        <option value="pp">People</option>
-                    </select>
-                </div>
-                <button is="emby-button" type="submit" class="raised emby-button"><span>Find</span></button>
-                <div id="FindResult" style="margin-top:1em;"></div>
-            </form>
-
-            <form id="NitrateMetadataDbReviewForm">
-                <h3>Review an entry</h3>
-                <div class="inputContainer">
-                    <input is="emby-input" type="text" id="ReviewId" label="NitrateDb id (series, movie or person)" placeholder="tv-3k9x2m7q" autocomplete="off" spellcheck="false" />
-                    <div class="fieldDescription">Every value the entry has and where it came from ("contributor": added by a person), its records in sources, and what it's missing. The id is in the metadata editor of a series, movie or person, under External IDs.</div>
-                </div>
-                <button is="emby-button" type="submit" class="raised emby-button"><span>Review</span></button>
+            <section class="nmdb-panel" role="tabpanel" id="PanelReview" aria-labelledby="TabReview" hidden>
+                <form id="NitrateMetadataDbReviewForm">
+                    <div class="inputContainer">
+                        <input is="emby-input" type="text" id="ReviewId" label="NitrateDb ID (series, movie or person)" placeholder="tv-3k9x2m7q" autocomplete="off" spellcheck="false" />
+                        <div class="fieldDescription">Every value the entry has and where it came from ("contributor": added by a person), its records in sources, and what it is missing. The ID is in the metadata editor of a series, movie or person, under External IDs, and on the Search tab.</div>
+                    </div>
+                    <button is="emby-button" type="submit" class="raised emby-button"><span>Review</span></button>
+                </form>
                 <div id="ReviewResult" style="margin-top:1em;"></div>
-            </form>
+            </section>
 
-            <div>
-                <h3>Provider ID problems</h3>
+            <section class="nmdb-panel" role="tabpanel" id="PanelProblems" aria-labelledby="TabProblems" hidden>
                 <div class="fieldDescription">Items whose IDs from other providers (TheTVDB, TMDB, IMDb and others) disagree. <b>Conflicting IDs</b>: the item's IDs point to different entries, so it was not matched; choose the right one with Identify, which lists each. <b>Different IDs</b>: the item was matched, but already had IDs that the database has differently; those were left as they were. If the item's ID is wrong, remove it in the metadata editor and refresh the metadata; if the database's is wrong, correct the entry. Each refresh notes again whatever is still wrong.</div>
                 <div id="IdNotes" style="margin-top:1em;"></div>
                 <button is="emby-button" type="button" id="IdNotesRefresh" class="raised emby-button"><span>Refresh</span></button>
                 <button is="emby-button" type="button" id="IdNotesClear" class="raised emby-button"><span>Clear the list</span></button>
-            </div>
+            </section>
+
+            <section class="nmdb-panel" role="tabpanel" id="PanelSettings" aria-labelledby="TabSettings" hidden>
+                <form id="NitrateMetadataDbConfigForm">
+                    <div class="checkboxContainer checkboxContainer-withDescription">
+                        <label><input is="emby-checkbox" type="checkbox" id="AddTags" /><span>Add tags</span></label>
+                        <div class="fieldDescription checkboxFieldDescription">Tag series, episodes and movies with what they're about, their mood, setting, era and style, such as "Heist" or "Small town".</div>
+                    </div>
+                    <div class="checkboxContainer checkboxContainer-withDescription">
+                        <label><input is="emby-checkbox" type="checkbox" id="AddContentNotes" /><span>Include content notes</span></label>
+                        <div class="fieldDescription checkboxFieldDescription">Also add tags like "Flashing lights" or "Graphic violence" that viewers may want to know about beforehand.</div>
+                    </div>
+                    <div class="checkboxContainer checkboxContainer-withDescription">
+                        <label><input is="emby-checkbox" type="checkbox" id="AddAiTags" /><span>Include AI-suggested tags</span></label>
+                        <div class="fieldDescription checkboxFieldDescription">Some tags were suggested by an AI from openly licensed sources rather than chosen by a person. Turn this off to use only tags people chose.</div>
+                    </div>
+                    <div class="inputContainer">
+                        <input is="emby-input" type="text" id="Repository" label="Repository (owner/name)" />
+                        <div class="fieldDescription">Where the database is released. Change it only for a copy of the repository.</div>
+                    </div>
+                    <div class="inputContainer">
+                        <input is="emby-input" type="text" id="GitHubClientId" label="GitHub App client ID" />
+                        <div class="fieldDescription">The client ID of the GitHub App used for signing in, with device flow turned on. It is not a secret.</div>
+                    </div>
+
+                    <h3>Metadata editors</h3>
+                    <div class="fieldDescription">Jellyfin has no permission for editing metadata, so choose here who may review entries, on this page and in apps such as Nitrate. Administrators always may.</div>
+                    <div id="MetadataEditors"></div>
+                    <button is="emby-button" type="submit" class="raised button-submit block emby-button"><span>Save</span></button>
+                </form>
+            </section>
         </div>
     </div>
     <script type="text/javascript">
@@ -107,9 +145,64 @@
             var page = document.querySelector('#NitrateMetadataDbConfigPage');
             var timer = null;
             var editorsLoaded = false;
+            var tabKey = 'nitrate-metadata-db-tab';
 
             function q(id) { return page.querySelector('#' + id); }
             function api(type, path) { return ApiClient.ajax({ type: type, url: ApiClient.getUrl('NitrateMetadataDb/' + path), dataType: 'json' }); }
+
+            // Everything below builds the page with createElement and textContent only: the data
+            // shown comes from the database and the server, and is never treated as HTML.
+            function el(tag, text) {
+                var node = document.createElement(tag);
+                if (text !== undefined && text !== null) node.textContent = String(text);
+                return node;
+            }
+
+            function button(text, onClick) {
+                var b = el('button', text);
+                b.type = 'button';
+                b.className = 'raised emby-button nmdb-small';
+                b.addEventListener('click', onClick);
+                return b;
+            }
+
+            function mark(text, tone) {
+                var m = el('span', text);
+                m.className = 'nmdb-mark ' + (tone || '');
+                return m;
+            }
+
+            // ---- Tabs ----
+
+            var tabs = Array.prototype.slice.call(page.querySelectorAll('.nmdb-tab'));
+
+            function showTab(name, focus) {
+                tabs.forEach(function (tab) {
+                    var on = tab.getAttribute('data-tab') === name;
+                    tab.setAttribute('aria-selected', on ? 'true' : 'false');
+                    tab.tabIndex = on ? 0 : -1;
+                    q('Panel' + tab.getAttribute('data-tab')).hidden = !on;
+                    if (on && focus) tab.focus();
+                });
+                try { localStorage.setItem(tabKey, name); } catch (e) { /* private mode: not remembered */ }
+                if (name === 'Problems') loadIdNotes();
+            }
+
+            tabs.forEach(function (tab, i) {
+                tab.addEventListener('click', function () { showTab(tab.getAttribute('data-tab')); });
+                tab.addEventListener('keydown', function (e) {
+                    var next = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : e.key === 'Home' ? 0 : e.key === 'End' ? tabs.length - 1 : null;
+                    if (next === null) return;
+                    e.preventDefault();
+                    showTab(tabs[(next + tabs.length) % tabs.length].getAttribute('data-tab'), true);
+                });
+            });
+
+            function remembered() {
+                try { return localStorage.getItem(tabKey); } catch (e) { return null; }
+            }
+
+            // ---- Status ----
 
             function showDatabase(d) {
                 var m = d.Installed;
@@ -138,7 +231,7 @@
                 q('GitHubSignOut').style.display = g.State === 'SignedIn' || waiting ? 'inline-block' : 'none';
                 q('GitHubSignOut').querySelector('span').textContent = waiting ? 'Cancel' : 'Sign out';
                 var state = {
-                    NotConfigured: 'Signing in needs a GitHub App client id (below).',
+                    NotConfigured: 'Signing in needs a GitHub App client ID (on the Settings tab).',
                     SignedOut: 'Not signed in.',
                     Waiting: 'Waiting for the code to be entered at GitHub…',
                     SignedIn: 'Signed in as ' + g.Login + '.'
@@ -160,12 +253,12 @@
             }
 
             q('DatabaseUpdate').addEventListener('click', function () {
-                var button = this;
-                button.disabled = true;
+                var b = this;
+                b.disabled = true;
                 q('DatabaseLastCheck').textContent = 'Checking for an update…';
                 api('POST', 'Database/Update').then(load, function () {
                     q('DatabaseLastCheck').textContent = 'The check could not be started.';
-                }).then(function () { button.disabled = false; });
+                }).then(function () { b.disabled = false; });
             });
             q('GitHubSignIn').addEventListener('click', function () {
                 api('POST', 'GitHub/SignIn').then(showGitHub, function () { Dashboard.alert({ message: 'Signing in could not be started.' }); });
@@ -175,7 +268,7 @@
             });
 
             page.addEventListener('pageshow', function () {
-                loadIdNotes();
+                showTab(remembered() && q('Panel' + remembered()) ? remembered() : 'Status');
                 load();
                 ApiClient.getPluginConfiguration(pluginId).then(function (config) {
                     texts.forEach(function (k) { q(k).value = config[k] || ''; });
@@ -186,13 +279,7 @@
                 });
             });
 
-            // Everything below builds the page with createElement and textContent only: the data
-            // shown comes from the database and the server, and is never treated as HTML.
-            function el(tag, text) {
-                var node = document.createElement(tag);
-                if (text !== undefined && text !== null) node.textContent = String(text);
-                return node;
-            }
+            // ---- Settings ----
 
             function sameId(a, b) { return String(a).replace(/-/g, '').toLowerCase() === String(b).replace(/-/g, '').toLowerCase(); }
 
@@ -217,12 +304,34 @@
                 editorsLoaded = true;
             }
 
+            q('NitrateMetadataDbConfigForm').addEventListener('submit', function (e) {
+                Dashboard.showLoadingMsg();
+                ApiClient.getPluginConfiguration(pluginId).then(function (config) {
+                    texts.forEach(function (k) { config[k] = q(k).value.trim(); });
+                    checks.forEach(function (k) { config[k] = q(k).checked; });
+                    if (editorsLoaded) {
+                        config.MetadataEditors = Array.prototype.map.call(
+                            q('MetadataEditors').querySelectorAll('input[data-user-id]:checked:not(:disabled)'),
+                            function (box) { return box.getAttribute('data-user-id'); });
+                    }
+                    return ApiClient.updatePluginConfiguration(pluginId, config);
+                }).then(function (result) {
+                    Dashboard.processPluginConfigurationUpdateResult(result);
+                    load();
+                });
+                e.preventDefault();
+                return false;
+            });
+
+            // ---- Shared pieces ----
+
             function table(headings, rows) {
                 var t = el('table');
                 t.style.cssText = 'width:100%;border-collapse:collapse;margin:.5em 0 1.5em;';
                 var head = el('tr');
                 headings.forEach(function (h) {
                     var th = el('th', h);
+                    th.scope = 'col';
                     th.style.cssText = 'text-align:left;padding:.3em .6em;border-bottom:1px solid rgba(255,255,255,.2);';
                     head.appendChild(th);
                 });
@@ -249,6 +358,390 @@
                 a.rel = 'noopener noreferrer';
                 return a;
             }
+
+            // A link to an item's page in this server's web client (the id is a GUID the server gave).
+            function itemLink(l) {
+                var a = el('a', l.name + (l.year ? ' (' + l.year + ')' : ''));
+                if (/^[0-9a-f-]{32,36}$/i.test(String(l.itemId))) {
+                    a.href = '#/details?id=' + String(l.itemId).replace(/-/g, '') + '&serverId=' + encodeURIComponent(ApiClient.serverId());
+                }
+                return a;
+            }
+
+            function copyButton(id) {
+                var b = button('Copy ID', function () {
+                    var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy ID'; }, 1500); };
+                    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(id).then(done);
+                    else { var t = el('textarea', id); document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); done(); }
+                });
+                return b;
+            }
+
+            function reviewButton(id) {
+                return button('Review', function () {
+                    q('ReviewId').value = id;
+                    showTab('Review');
+                    q('NitrateMetadataDbReviewForm').requestSubmit();
+                });
+            }
+
+            function kindName(kind) {
+                return { tv: 'Series', mv: 'Movie', pp: 'Person', ep: 'Episode', series: 'Series', movie: 'Movie', person: 'Person' }[kind] || kind;
+            }
+
+            // Language names in the reader's own language; codes may be two- or three-letter.
+            var displayNames = null;
+            try { displayNames = new Intl.DisplayNames([navigator.language || 'en', 'en'], { type: 'language' }); } catch (e) { /* older browsers: codes only */ }
+
+            function languageName(code) {
+                if (!code) return '';
+                var name = null;
+                try { name = displayNames ? displayNames.of(code) : null; } catch (e) { name = null; }
+                return name && name.toLowerCase() !== String(code).toLowerCase() ? name + ' (' + code + ')' : String(code);
+            }
+
+            function sameLanguage(a, b) {
+                return String(a || '').toLowerCase() === String(b || '').toLowerCase();
+            }
+
+            // ---- Search: suggestions as one types ----
+
+            var suggestTimer = null;
+            var suggestSeq = 0;
+            var suggestions = [];
+            var active = -1;
+
+            function hideSuggestions() {
+                // Also drops any suggestions still on their way, so they can't open the list again.
+                clearTimeout(suggestTimer);
+                suggestSeq++;
+                var list = q('FindSuggestions');
+                list.hidden = true;
+                list.textContent = '';
+                q('FindQuery').setAttribute('aria-expanded', 'false');
+                q('FindQuery').removeAttribute('aria-activedescendant');
+                suggestions = [];
+                active = -1;
+            }
+
+            function setActive(i) {
+                var items = q('FindSuggestions').children;
+                if (!items.length) return;
+                active = (i + items.length) % items.length;
+                Array.prototype.forEach.call(items, function (item, n) { item.setAttribute('aria-selected', n === active ? 'true' : 'false'); });
+                q('FindQuery').setAttribute('aria-activedescendant', items[active].id);
+                items[active].scrollIntoView({ block: 'nearest' });
+            }
+
+            function choose(r) {
+                hideSuggestions();
+                q('FindQuery').value = r.title;
+                showResults([r]);
+                if (r.id) openEntry(r.id, null);
+                else q('EntryView').textContent = '';
+            }
+
+            function showSuggestions(found) {
+                var list = q('FindSuggestions');
+                list.textContent = '';
+                suggestions = found;
+                active = -1;
+                if (!found.length) { hideSuggestions(); return; }
+                found.forEach(function (r, i) {
+                    var item = el('li');
+                    item.id = 'FindSuggestion' + i;
+                    item.setAttribute('role', 'option');
+                    item.setAttribute('aria-selected', 'false');
+                    item.appendChild(el('span', r.title + (r.year ? ' (' + r.year + ')' : '')));
+                    var where = el('span', kindName(r.kind) + ' · ' + statusWords(r));
+                    where.className = 'nmdb-muted';
+                    item.appendChild(where);
+                    // mousedown, not click, so the input doesn't lose the list before the choice lands.
+                    item.addEventListener('mousedown', function (e) { e.preventDefault(); choose(r); });
+                    list.appendChild(item);
+                });
+                list.hidden = false;
+                q('FindQuery').setAttribute('aria-expanded', 'true');
+            }
+
+            q('FindQuery').addEventListener('input', function () {
+                var text = this.value.trim();
+                clearTimeout(suggestTimer);
+                if (text.length < 2) { hideSuggestions(); return; }
+                suggestTimer = setTimeout(function () {
+                    var seq = ++suggestSeq;
+                    var kind = q('FindKind').value;
+                    api('GET', 'Search?limit=6&q=' + encodeURIComponent(text) + (kind ? '&kind=' + kind : '')).then(function (found) {
+                        // Only the answer to what's typed now: earlier, slower answers are dropped.
+                        if (seq === suggestSeq && document.activeElement === q('FindQuery')) showSuggestions(found.slice(0, 10));
+                    }, function () {});
+                }, 250);
+            });
+
+            q('FindQuery').addEventListener('keydown', function (e) {
+                if (q('FindSuggestions').hidden) return;
+                if (e.key === 'ArrowDown') { e.preventDefault(); setActive(active + 1); }
+                else if (e.key === 'ArrowUp') { e.preventDefault(); setActive(active - 1); }
+                else if (e.key === 'Escape') { e.preventDefault(); hideSuggestions(); }
+                else if (e.key === 'Enter' && active >= 0) { e.preventDefault(); choose(suggestions[active]); }
+            });
+            q('FindQuery').addEventListener('blur', function () { setTimeout(hideSuggestions, 150); });
+
+            // ---- Search: results ----
+
+            function statusWords(r) {
+                var db = r.inDatabase === false ? 'Not in the database' : 'In the database';
+                return db + ' · ' + libraryWords(r.library);
+            }
+
+            function libraryWords(library) {
+                if (!library) return '';
+                if (!library.length) return 'Not in your libraries';
+                if (library.some(function (l) { return l.matched; })) return 'In your libraries, matched';
+                return 'In your libraries, not matched';
+            }
+
+            function linkedWords(l) {
+                if (l.matched) return 'Matched';
+                if (l.linkedBy) return 'Not matched (same ' + l.linkedBy + ' ID' + (l.nitrateDbId ? '; has ' + l.nitrateDbId : '') + ')';
+                return l.nitrateDbId ? 'Matched to another entry (' + l.nitrateDbId + ')' : 'Not matched';
+            }
+
+            function statusMarks(r) {
+                var box = el('div');
+                box.appendChild(r.inDatabase === false ? mark('Not in the database', 'none') : mark('In the database', 'good'));
+                var library = r.library || [];
+                if (!library.length) box.appendChild(mark('Not in your libraries', 'none'));
+                else if (library.some(function (l) { return l.matched; })) box.appendChild(mark('In your libraries: matched', 'good'));
+                else box.appendChild(mark('In your libraries: not matched', 'warn'));
+                library.forEach(function (l) {
+                    var line = el('div');
+                    line.className = 'nmdb-muted';
+                    line.appendChild(itemLink(l));
+                    line.appendChild(document.createTextNode(': ' + linkedWords(l)));
+                    box.appendChild(line);
+                });
+                return box;
+            }
+
+            function showResults(found) {
+                var out = q('FindResult');
+                out.textContent = '';
+                if (!found.length) { out.textContent = 'Nothing in the database or your libraries matches. It may not be imported yet.'; return; }
+                out.appendChild(table(['Title', 'What', 'Year', 'Where', 'NitrateDb ID', ''], found.map(function (r) {
+                    var other = Object.keys(r.titles || {}).map(function (lang) { return r.titles[lang]; }).filter(function (t) { return t !== r.title; });
+                    var title = el('span', r.title);
+                    if (other.length) title.title = 'Also: ' + other.join(' · ');
+                    var id = r.id ? el('code', r.id) : el('span', '');
+                    id.style.cssText = 'user-select:all;';
+                    var actions = el('span');
+                    if (r.id) {
+                        actions.appendChild(button('View', function () { openEntry(r.id, null); }));
+                        actions.appendChild(copyButton(r.id));
+                        actions.appendChild(reviewButton(r.id));
+                    }
+                    return [title, kindName(r.kind), r.year, statusMarks(r), id, actions];
+                })));
+            }
+
+            q('NitrateMetadataDbFindForm').addEventListener('submit', function (e) {
+                e.preventDefault();
+                hideSuggestions();
+                var query = q('FindQuery').value.trim();
+                var out = q('FindResult');
+                q('EntryView').textContent = '';
+                if (!query) { out.textContent = 'Enter a title, a name or an ID.'; return false; }
+                out.textContent = 'Searching…';
+                var kind = q('FindKind').value;
+                api('GET', 'Search?q=' + encodeURIComponent(query) + (kind ? '&kind=' + kind : '')).then(showResults, function () {
+                    out.textContent = 'The search could not be done.';
+                });
+                return false;
+            });
+
+            // ---- Entry view ----
+
+            var fieldNames = {
+                title: 'Title', original_title: 'Original title', name: 'Name', overview: 'Overview', tagline: 'Tagline', biography: 'Biography',
+                year: 'Year', first_aired: 'First aired', last_aired: 'Last aired', status: 'Status', type: 'Type', runtime_minutes: 'Runtime (minutes)',
+                genres: 'Genres', networks: 'Networks', studios: 'Studios', countries: 'Countries', content_ratings: 'Content ratings',
+                homepage: 'Homepage', releases: 'Releases', collection: 'Collection', birth_date: 'Born', death_date: 'Died', birth_place: 'Birthplace'
+            };
+
+            function languageSelect(label, languages, chosen, onChange) {
+                var box = el('div');
+                box.className = 'selectContainer';
+                var lab = el('label', label);
+                lab.className = 'selectLabel';
+                var select = el('select');
+                select.className = 'emby-select-withcolor emby-select';
+                var codes = languages.slice();
+                if (chosen && !codes.some(function (c) { return sameLanguage(c, chosen); })) codes.unshift(chosen);
+                codes.forEach(function (code) {
+                    var option = el('option', languageName(code));
+                    option.value = code;
+                    option.selected = sameLanguage(code, chosen);
+                    select.appendChild(option);
+                });
+                select.id = 'EntryLanguage';
+                lab.htmlFor = select.id;
+                select.addEventListener('change', function () { onChange(select.value); });
+                box.appendChild(lab);
+                box.appendChild(select);
+                return box;
+            }
+
+            function plainSelect(id, label, options, chosen, onChange) {
+                var box = el('div');
+                box.className = 'selectContainer';
+                var lab = el('label', label);
+                lab.className = 'selectLabel';
+                lab.htmlFor = id;
+                var select = el('select');
+                select.id = id;
+                select.className = 'emby-select-withcolor emby-select';
+                options.forEach(function (o) {
+                    var option = el('option', o.text);
+                    option.value = o.value;
+                    option.selected = String(o.value) === String(chosen);
+                    select.appendChild(option);
+                });
+                select.addEventListener('change', function () { onChange(select.value); });
+                box.appendChild(lab);
+                box.appendChild(select);
+                return box;
+            }
+
+            // A text in another language than the one chosen, marked with its code (the line above the table says why).
+            function taggedText(value, language, chosen) {
+                var box = el('span', value);
+                if (language && !sameLanguage(language, chosen)) {
+                    var tag = el('span', language);
+                    tag.className = 'nmdb-lang';
+                    tag.title = 'In ' + languageName(language);
+                    box.appendChild(tag);
+                }
+                return box;
+            }
+
+            function textCell(value, language, chosen) {
+                var box = el('div', value);
+                if (language && !sameLanguage(language, chosen)) {
+                    var note = el('div', 'Shown in ' + languageName(language) + ': none in ' + languageName(chosen) + '.');
+                    note.className = 'nmdb-muted';
+                    box.appendChild(note);
+                }
+                return box;
+            }
+
+            function openEntry(id, lang) {
+                var out = q('EntryView');
+                out.textContent = 'Loading…';
+                api('GET', 'Entries/' + encodeURIComponent(id) + '/View' + (lang ? '?lang=' + encodeURIComponent(lang) : '')).then(function (v) {
+                    showEntry(v);
+                    out.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }, function (response) {
+                    out.textContent = response && response.status === 404 ? 'No entry has this ID in the database in use.' : 'The entry could not be loaded.';
+                });
+            }
+
+            function showEntry(v) {
+                var out = q('EntryView');
+                out.textContent = '';
+                out.appendChild(el('h3', v.title + ' (' + kindName(v.kind) + ', ' + v.id + ')'));
+                out.appendChild(statusMarks({ inDatabase: true, library: v.library }));
+
+                var controls = el('div');
+                controls.className = 'nmdb-row';
+                controls.appendChild(languageSelect('Language', v.languages, v.language, function (lang) { openEntry(v.id, lang); }));
+                var actions = el('div');
+                actions.appendChild(copyButton(v.id));
+                actions.appendChild(reviewButton(v.id));
+                controls.appendChild(actions);
+                out.appendChild(controls);
+                if (v.originalLanguage) {
+                    var original = el('div', 'Original language: ' + languageName(v.originalLanguage) + '. Text in ' + v.languages.length + ' language' + (v.languages.length === 1 ? '' : 's') + '.');
+                    original.className = 'fieldDescription';
+                    out.appendChild(original);
+                }
+
+                out.appendChild(el('h4', 'Details'));
+                out.appendChild(table(['Field', 'Value'], v.fields.map(function (f) {
+                    return [fieldNames[f.field] || f.field, f.language ? textCell(f.value, f.language, v.language) : f.value];
+                })));
+
+                var ids = Object.keys(v.externalIds || {}).sort();
+                out.appendChild(el('h4', 'Outside IDs'));
+                out.appendChild(ids.length ? table(['Source', 'ID'], ids.map(function (k) { return [k, v.externalIds[k]]; })) : el('div', 'None.'));
+
+                if (v.kind === 'series') {
+                    var episodes = el('div');
+                    episodes.id = 'EntryEpisodes';
+                    out.appendChild(el('h4', 'Episodes'));
+                    out.appendChild(episodes);
+                    loadEpisodes(v, null, null, 1);
+                }
+            }
+
+            function loadEpisodes(v, ordering, season, pageNumber) {
+                var box = q('EntryEpisodes');
+                if (!box) return;
+                var path = 'Series/' + encodeURIComponent(v.id) + '/Episodes?page=' + pageNumber + '&pageSize=25&lang=' + encodeURIComponent(q('EntryLanguage') ? q('EntryLanguage').value : v.language);
+                if (ordering) path += '&ordering=' + encodeURIComponent(ordering);
+                if (season !== null && season !== undefined) path += '&season=' + encodeURIComponent(season);
+                box.textContent = 'Loading…';
+                api('GET', path).then(function (p) { showEpisodes(v, p); }, function () { box.textContent = 'The episodes could not be loaded.'; });
+            }
+
+            function showEpisodes(v, p) {
+                var box = q('EntryEpisodes');
+                box.textContent = '';
+                if (!p.seasons.length) { box.textContent = 'No episodes are numbered in this ordering.'; return; }
+
+                var controls = el('div');
+                controls.className = 'nmdb-row';
+                if (v.orderings.length > 1) {
+                    controls.appendChild(plainSelect('EntryOrdering', 'Ordering', v.orderings.map(function (o) {
+                        return { value: o.key, text: o.name + ' (' + o.type + (o.isDefault ? ', default' : '') + ', ' + o.episodes + ' episodes)' };
+                    }), p.ordering, function (key) { loadEpisodes(v, key, null, 1); }));
+                }
+                controls.appendChild(plainSelect('EntrySeason', 'Season', p.seasons.map(function (s) {
+                    return { value: s.number, text: (s.number === 0 ? 'Specials' : 'Season ' + s.number) + ' (' + s.episodes + ')' };
+                }), p.season, function (n) { loadEpisodes(v, p.ordering, n, 1); }));
+                box.appendChild(controls);
+
+                var fallen = p.episodes.some(function (e) {
+                    return (e.title && !sameLanguage(e.titleLanguage, p.language)) || (e.overview && !sameLanguage(e.overviewLanguage, p.language));
+                });
+                if (fallen) {
+                    var note = el('div', 'Text with no ' + languageName(p.language) + ' version is shown in another language, marked with its code.');
+                    note.className = 'fieldDescription';
+                    box.appendChild(note);
+                }
+
+                box.appendChild(table(['#', 'Title', 'Aired', 'Minutes', 'Overview'], p.episodes.map(function (e) {
+                    var number = e.number === null || e.number === undefined ? '' : (e.season === 0 ? 'S' : '') + e.number;
+                    var title = e.title ? taggedText(e.title, e.titleLanguage, p.language) : el('span', 'No title');
+                    var overview = e.overview ? taggedText(e.overview, e.overviewLanguage, p.language) : el('span', '');
+                    if (e.kind) title.appendChild(mark(e.kind.replace(/_/g, ' ')));
+                    return [number, title, e.aired || '', e.runtimeMinutes || '', overview];
+                })));
+
+                var pager = el('div');
+                pager.className = 'nmdb-pager';
+                var previous = button('Previous', function () { loadEpisodes(v, p.ordering, p.season, p.page - 1); });
+                previous.disabled = p.page <= 1;
+                var next = button('Next', function () { loadEpisodes(v, p.ordering, p.season, p.page + 1); });
+                next.disabled = p.page >= p.pages;
+                var first = (p.page - 1) * p.pageSize + 1;
+                var last = Math.min(p.total, p.page * p.pageSize);
+                pager.appendChild(previous);
+                pager.appendChild(el('span', 'Page ' + p.page + ' of ' + p.pages + ' (episodes ' + first + ' to ' + last + ' of ' + p.total + ')'));
+                pager.appendChild(next);
+                box.appendChild(pager);
+            }
+
+            // ---- Review ----
 
             function showReview(r) {
                 var out = q('ReviewResult');
@@ -289,60 +782,25 @@
                 }
             }
 
-            function copyButton(id) {
-                var b = el('button', 'Copy');
-                b.type = 'button';
-                b.className = 'raised emby-button';
-                b.style.cssText = 'margin:0 .5em 0 0;padding:.2em .8em;font-size:.9em;';
-                b.addEventListener('click', function () {
-                    var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1500); };
-                    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(id).then(done);
-                    else { var t = el('textarea', id); document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); done(); }
-                });
-                return b;
-            }
-
-            function reviewButton(id) {
-                var b = el('button', 'Review');
-                b.type = 'button';
-                b.className = 'raised emby-button';
-                b.style.cssText = 'margin:0;padding:.2em .8em;font-size:.9em;';
-                b.addEventListener('click', function () {
-                    q('ReviewId').value = id;
-                    q('NitrateMetadataDbReviewForm').requestSubmit();
-                    q('NitrateMetadataDbReviewForm').scrollIntoView({ behavior: 'smooth' });
-                });
-                return b;
-            }
-
-            q('NitrateMetadataDbFindForm').addEventListener('submit', function (e) {
+            q('NitrateMetadataDbReviewForm').addEventListener('submit', function (e) {
                 e.preventDefault();
-                var query = q('FindQuery').value.trim();
-                var out = q('FindResult');
-                if (!query) { out.textContent = 'Enter a title, a name or an id.'; return false; }
-                out.textContent = 'Searching…';
-                var kind = q('FindKind').value;
-                api('GET', 'Search?q=' + encodeURIComponent(query) + (kind ? '&kind=' + kind : '')).then(function (found) {
-                    out.textContent = '';
-                    if (!found.length) { out.textContent = 'Nothing in the database in use matches. It may not be imported yet.'; return; }
-                    out.appendChild(table(['Title', 'What', 'Year', 'NitrateDb id', ''], found.map(function (r) {
-                        var other = Object.keys(r.titles || {}).map(function (lang) { return r.titles[lang]; }).filter(function (t) { return t !== r.title; });
-                        var title = el('span', r.title);
-                        if (other.length) title.title = 'Also: ' + other.join(' · ');
-                        var id = el('code', r.id);
-                        id.style.cssText = 'user-select:all;';
-                        var actions = el('span');
-                        actions.appendChild(copyButton(r.id));
-                        actions.appendChild(reviewButton(r.id));
-                        return [title, r.kind, r.year, id, actions];
-                    })));
-                }, function () { out.textContent = 'The search could not be done.'; });
+                var id = q('ReviewId').value.trim().toLowerCase();
+                var out = q('ReviewResult');
+                if (!/^(tv|mv|pp)-[0-9abcdefghjkmnpqrstvwxyz]{8}$/.test(id)) {
+                    out.textContent = 'Enter a series, movie or person ID, like tv-3k9x2m7q.';
+                    return false;
+                }
+                out.textContent = 'Loading…';
+                api('GET', 'Entries/' + encodeURIComponent(id) + '/Review').then(showReview, function (response) {
+                    var status = response && response.status;
+                    out.textContent = status === 404 ? 'No entry has this ID in the database in use.'
+                        : status === 403 ? 'Only metadata editors and administrators can review entries.'
+                        : 'The entry could not be loaded.';
+                });
                 return false;
             });
 
-            function kindName(kind) {
-                return { tv: 'Series', mv: 'Movie', pp: 'Person', ep: 'Episode' }[kind] || kind;
-            }
+            // ---- Provider ID problems ----
 
             function showIdNotes(notes) {
                 var out = q('IdNotes');
@@ -374,43 +832,8 @@
                 });
             });
 
-            q('NitrateMetadataDbReviewForm').addEventListener('submit', function (e) {
-                e.preventDefault();
-                var id = q('ReviewId').value.trim().toLowerCase();
-                var out = q('ReviewResult');
-                if (!/^(tv|mv|pp)-[0-9abcdefghjkmnpqrstvwxyz]{8}$/.test(id)) {
-                    out.textContent = 'Enter a series, movie or person id, like tv-3k9x2m7q.';
-                    return false;
-                }
-                out.textContent = 'Loading…';
-                api('GET', 'Entries/' + encodeURIComponent(id) + '/Review').then(showReview, function (response) {
-                    var status = response && response.status;
-                    out.textContent = status === 404 ? 'No entry has this id in the database in use.'
-                        : status === 403 ? 'Only metadata editors and administrators can review entries.'
-                        : 'The entry could not be loaded.';
-                });
-                return false;
-            });
             page.addEventListener('pagehide', function () {
                 if (timer) { clearInterval(timer); timer = null; }
-            });
-            q('NitrateMetadataDbConfigForm').addEventListener('submit', function (e) {
-                Dashboard.showLoadingMsg();
-                ApiClient.getPluginConfiguration(pluginId).then(function (config) {
-                    texts.forEach(function (k) { config[k] = q(k).value.trim(); });
-                    checks.forEach(function (k) { config[k] = q(k).checked; });
-                    if (editorsLoaded) {
-                        config.MetadataEditors = Array.prototype.map.call(
-                            q('MetadataEditors').querySelectorAll('input[data-user-id]:checked:not(:disabled)'),
-                            function (box) { return box.getAttribute('data-user-id'); });
-                    }
-                    return ApiClient.updatePluginConfiguration(pluginId, config);
-                }).then(function (result) {
-                    Dashboard.processPluginConfigurationUpdateResult(result);
-                    load();
-                });
-                e.preventDefault();
-                return false;
             });
         })();
     </script>

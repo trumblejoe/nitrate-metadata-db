@@ -25,9 +25,10 @@ public sealed class Localized
     public IReadOnlyDictionary<string, string> All => _byLanguage;
 
     /// <summary>
-    /// The text in the best language for the reader, and that language: the exact language asked for
-    /// (<c>pt-BR</c>), else its base language (<c>pt</c>), else another variant of it, else the
-    /// original language, else English, else any.
+    /// The text in the best language for the reader, and that language (as the entry keeps it): the
+    /// exact language asked for (<c>pt-BR</c>), else its base language (<c>pt</c>), else another
+    /// variant of it, else the original language, else English, else any. Codes may be two- or
+    /// three-letter in any case (<c>eng</c>, <c>ger</c>, <c>por_BR</c>; <see cref="Languages"/>).
     /// </summary>
     public (string Text, string Language)? Pick(string? preferred, string? original)
     {
@@ -36,12 +37,13 @@ public sealed class Localized
             return null;
         }
 
-        if (!string.IsNullOrEmpty(preferred))
+        var keys = _byLanguage.Keys.Order(StringComparer.Ordinal).ToList();
+        if (Languages.Normalize(preferred) is { } wanted)
         {
-            var baseLanguage = BaseOf(preferred);
-            var match = _byLanguage.ContainsKey(preferred) ? preferred
-                : _byLanguage.ContainsKey(baseLanguage) ? baseLanguage
-                : _byLanguage.Keys.Where(k => BaseOf(k) == baseLanguage).Order(StringComparer.Ordinal).FirstOrDefault();
+            var baseLanguage = Languages.BaseOf(wanted);
+            var match = keys.FirstOrDefault(k => Languages.Same(k, wanted))
+                ?? keys.FirstOrDefault(k => Languages.Same(k, baseLanguage))
+                ?? keys.FirstOrDefault(k => Languages.BaseOf(k) == baseLanguage);
             if (match is not null)
             {
                 return (_byLanguage[match], match);
@@ -50,24 +52,17 @@ public sealed class Localized
 
         foreach (var fallback in new[] { original, "en" })
         {
-            if (fallback is not null && _byLanguage.TryGetValue(fallback, out var text))
+            if (keys.FirstOrDefault(k => Languages.Same(k, fallback)) is { } key)
             {
-                return (text, fallback);
+                return (_byLanguage[key], key);
             }
         }
 
-        var first = _byLanguage.Keys.Order(StringComparer.Ordinal).First();
-        return (_byLanguage[first], first);
+        return (_byLanguage[keys[0]], keys[0]);
     }
 
     /// <summary>Just the text of <see cref="Pick"/>.</summary>
     public string? Text(string? preferred, string? original) => Pick(preferred, original)?.Text;
-
-    private static string BaseOf(string tag)
-    {
-        var dash = tag.IndexOf('-', StringComparison.Ordinal);
-        return (dash < 0 ? tag : tag[..dash]).ToLowerInvariant();
-    }
 }
 
 /// <summary>A credit, with the person's names and ids.</summary>

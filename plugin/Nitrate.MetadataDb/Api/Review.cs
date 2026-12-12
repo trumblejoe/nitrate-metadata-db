@@ -8,11 +8,22 @@ namespace Nitrate.MetadataDb.Api;
 public sealed record MeInfo(bool IsAdmin, bool IsEditor);
 
 /// <summary>
-/// An entry found by <c>Search</c>: its NitrateDb id, what it is (series, movie or person), its title
-/// or name (English when it has one), every title it has by language, its year, and whether the
-/// search matched a title exactly.
+/// Something found by <c>Search</c>: an entry (its NitrateDb id, what it is (series, movie or person),
+/// its title or name (English when it has one), every title it has by language, its year, and
+/// whether the search matched a title exactly), or a library item the database doesn't have
+/// (<see cref="InDatabase"/> false, no id). <see cref="Library"/> lists the items in this server's
+/// libraries that are it, and whether each is matched (carries its NitrateDb id); null when the
+/// search didn't look.
 /// </summary>
-public sealed record EntryMatch(string Id, string Kind, string Title, IReadOnlyDictionary<string, string> Titles, int? Year, bool ExactTitle);
+public sealed record EntryMatch(
+    string? Id,
+    string Kind,
+    string Title,
+    IReadOnlyDictionary<string, string> Titles,
+    int? Year,
+    bool ExactTitle,
+    bool InDatabase = true,
+    IReadOnlyList<LibraryLink>? Library = null);
 
 /// <summary>Everything a metadata editor needs to review one series, movie or person.</summary>
 /// <param name="Id">The entry's <c>NitrateDb</c> id.</param>

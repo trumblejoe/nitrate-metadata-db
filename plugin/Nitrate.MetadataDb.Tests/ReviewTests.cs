@@ -233,7 +233,7 @@ public sealed class ReviewTests : IDisposable
 
     private ReviewController Controller(User? user)
     {
-        var controller = new ReviewController(FakeUsers.Of(_admin, _editor, _viewer), FakeLibrary.Create(), _db, NullLogger<ReviewController>.Instance, () => _config);
+        var controller = new ReviewController(FakeUsers.Of(_admin, _editor, _viewer), FakeLibrary.Create(), _db, NullLogger<ReviewController>.Instance, () => _config, new FakeLibraryItems());
         var claims = user is null ? [] : new[] { new Claim("Jellyfin-UserId", user.Id.ToString()) };
         controller.ControllerContext = new ControllerContext { HttpContext = new DefaultHttpContext { User = new ClaimsPrincipal(new ClaimsIdentity(claims, "Test")) } };
         return controller;

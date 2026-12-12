@@ -24,6 +24,9 @@ public class ServiceRegistrator : IPluginServiceRegistrator
         serviceCollection.AddSingleton(sp => new PluginFiles(Path.Combine(sp.GetRequiredService<IApplicationPaths>().DataPath, "nitrate-metadata-db")));
         serviceCollection.AddSingleton(sp => new MetadataDatabase(sp.GetRequiredService<PluginFiles>().DatabasePath));
         serviceCollection.AddSingleton(sp => new IdNotes(sp.GetRequiredService<PluginFiles>().IdNotesPath));
+        serviceCollection.AddSingleton(sp => new Api.LibraryItems(
+            sp.GetRequiredService<MediaBrowser.Controller.Library.ILibraryManager>(),
+            sp.GetRequiredService<MediaBrowser.Controller.Configuration.IServerConfigurationManager>()));
         serviceCollection.AddSingleton(sp => new TokenStore(sp.GetRequiredService<PluginFiles>().GitHubTokenPath));
         serviceCollection.AddSingleton(sp => new GitHubAuth(
             sp.GetRequiredService<IHttpClientFactory>(),

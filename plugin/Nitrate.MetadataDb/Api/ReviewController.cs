@@ -12,6 +12,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Logging;
 using Nitrate.MetadataDb.Configuration;
 using Nitrate.MetadataDb.Database;
+using Nitrate.MetadataDb.Providers;
 
 namespace Nitrate.MetadataDb.Api;
 
@@ -36,16 +37,18 @@ public class ReviewController : ControllerBase
     private readonly MetadataDatabase _db;
     private readonly ILogger<ReviewController> _logger;
     private readonly Func<PluginConfiguration> _config;
+    private readonly LibraryItems _items;
 
     /// <summary>Initializes a new instance of the <see cref="ReviewController"/> class.</summary>
-    public ReviewController(IUserManager users, ILibraryManager library, MetadataDatabase db, ILogger<ReviewController> logger)
-        : this(users, library, db, logger, () => Plugin.Instance?.Configuration ?? new PluginConfiguration())
+    public ReviewController(IUserManager users, ILibraryManager library, MetadataDatabase db, ILogger<ReviewController> logger, LibraryItems items)
+        : this(users, library, db, logger, () => Plugin.Instance?.Configuration ?? new PluginConfiguration(), items)
     {
     }
 
-    internal ReviewController(IUserManager users, ILibraryManager library, MetadataDatabase db, ILogger<ReviewController> logger, Func<PluginConfiguration> config)
+    internal ReviewController(IUserManager users, ILibraryManager library, MetadataDatabase db, ILogger<ReviewController> logger, Func<PluginConfiguration> config, LibraryItems items)
     {
         _users = users;
+        _items = items;
         _library = library;
         _db = db;
         _logger = logger;
@@ -59,23 +62,85 @@ public class ReviewController : ControllerBase
     /// Finds series, movies and people by title or name in any language (every word must match),
     /// or by an outside id (a Wikidata item <c>Q…</c>, an IMDb id <c>tt…</c> or <c>nm…</c>), to get
     /// their <c>NitrateDb</c> id. <paramref name="kind"/> is <c>tv</c>, <c>mv</c> or <c>pp</c> (all when
-    /// not given); <paramref name="year"/> puts entries from that year first. Open data, so any
-    /// signed-in user may search.
+    /// not given); <paramref name="year"/> puts entries from that year first; <paramref name="limit"/>
+    /// (at most <see cref="SearchLimit"/>) is how many of each kind, fewer for suggestions as one types.
+    /// With <paramref name="library"/> (the default) each result says which items in this server's
+    /// libraries are it and whether they're matched, and library items of that name the database
+    /// doesn't have are listed too (after the entries). Open data, so any signed-in user may search;
+    /// the libraries are only those the user may see.
     /// </summary>
     [HttpGet("Search")]
     [ProducesResponseType(typeof(IReadOnlyList<EntryMatch>), StatusCodes.Status200OK)]
     [ProducesResponseType(StatusCodes.Status403Forbidden)]
-    public ActionResult Search([FromQuery] string? q, [FromQuery] string? kind = null, [FromQuery] int? year = null) =>
-        CurrentUser() is null ? Forbid() : Ok(Find(_db, q ?? string.Empty, kind, year));
-
-    internal static List<EntryMatch> Find(MetadataDatabase db, string query, string? kind, int? year)
+    public ActionResult Search([FromQuery] string? q, [FromQuery] string? kind = null, [FromQuery] int? year = null, [FromQuery] int limit = SearchLimit, [FromQuery] bool library = true)
     {
-        string[] kinds = kind switch
+        if (CurrentUser() is not { } user)
         {
-            "tv" or "mv" or "pp" => [kind],
-            null or "" or "all" => ["tv", "mv", "pp"],
-            _ => [],
-        };
+            return Forbid();
+        }
+
+        limit = Math.Clamp(limit, 1, SearchLimit);
+        var found = Find(_db, q ?? string.Empty, kind, year, limit);
+        return Ok(library ? WithLibrary(_db, _items, user, found, q ?? string.Empty, kind, limit) : found);
+    }
+
+    /// <summary>
+    /// The entries found, each with the library items that are it; then the library items of that
+    /// name that are no entry found: added to the entry their ids point to (listed, if it wasn't),
+    /// or listed as not in the database.
+    /// </summary>
+    internal static List<EntryMatch> WithLibrary(MetadataDatabase db, LibraryItems items, User user, List<EntryMatch> found, string query, string? kind, int limit)
+    {
+        var result = found.Select(m => m with { Library = items.LinksTo(user, db, m.Id!) }).ToList();
+        var seen = result.SelectMany(m => m.Library!).Select(l => l.ItemId).ToHashSet();
+        var notInDatabase = new List<EntryMatch>();
+        query = query.Trim();
+        if (query.Length == 0 || query.Length > 200)
+        {
+            return result;
+        }
+
+        foreach (var item in items.Search(user, KindsOf(kind), query, limit))
+        {
+            if (!seen.Add(item.Id) || LibraryItems.KindOf(item) is not { } itemKind)
+            {
+                continue;
+            }
+
+            var entry = Lookup.Match(db, itemKind, item.ProviderIds).Id;
+            var link = LibraryItems.Link(item, entry, entry is null ? null : LibraryItems.EntryIds(db, entry));
+            var index = entry is null ? -1 : result.FindIndex(m => m.Id == entry);
+            if (index >= 0)
+            {
+                result[index] = result[index] with { Library = [.. result[index].Library!, link] };
+            }
+            else if (entry is not null && db.Describe(entry) is { } hit)
+            {
+                result.Add(Match(hit) with { Library = [link] });
+            }
+            else
+            {
+                notInDatabase.Add(new EntryMatch(null, KindWord(itemKind), item.Name ?? string.Empty, new Dictionary<string, string>(), item.ProductionYear, false, false, [link]));
+            }
+        }
+
+        return [.. result, .. notInDatabase];
+    }
+
+    private static string[] KindsOf(string? kind) => kind switch
+    {
+        "tv" or "mv" or "pp" => [kind],
+        null or "" or "all" => ["tv", "mv", "pp"],
+        _ => [],
+    };
+
+    private static string KindWord(string kind) => kind switch { "tv" => "series", "mv" => "movie", _ => "person" };
+
+    private static EntryMatch Match(SearchHit h) => new(h.Id, KindWord(h.Id[..2]), h.Titles.Text("en", null) ?? h.Id, h.Titles.All, h.Year, h.ExactTitle);
+
+    internal static List<EntryMatch> Find(MetadataDatabase db, string query, string? kind, int? year, int limit = SearchLimit)
+    {
+        var kinds = KindsOf(kind);
         query = query.Trim();
         if (query.Length == 0 || query.Length > 200)
         {
@@ -88,14 +153,8 @@ public class ReviewController : ControllerBase
             : null;
         IEnumerable<SearchHit> hits = source is not null
             ? kinds.Select(k => db.FindByExternalId(k, source, source == "wikidata" ? query.ToUpperInvariant() : query)).OfType<string>().Select(db.Describe).OfType<SearchHit>()
-            : kinds.SelectMany(k => db.Search(k, query, year, SearchLimit)).OrderByDescending(h => h.ExactTitle);
-        return hits.Select(h => new EntryMatch(
-            h.Id,
-            h.Id[..2] switch { "tv" => "series", "mv" => "movie", _ => "person" },
-            h.Titles.Text("en", null) ?? h.Id,
-            h.Titles.All,
-            h.Year,
-            h.ExactTitle)).ToList();
+            : kinds.SelectMany(k => db.Search(k, query, year, limit)).OrderByDescending(h => h.ExactTitle);
+        return hits.Select(Match).ToList();
     }
 
     /// <summary>Whether the signed-in user is a server admin and a metadata editor, so apps know whether to offer the review screens.</summary>

@@ -98,3 +98,33 @@ internal sealed class AuthSetup : IDisposable
 
     public void Dispose() => Auth.Dispose();
 }
+
+/// <summary>A library for tests: answers from a list of items, and every user may see them all.</summary>
+internal sealed class FakeLibraryItems : Nitrate.MetadataDb.Api.LibraryItems
+{
+    private readonly List<MediaBrowser.Controller.Entities.BaseItem> _items;
+
+    public FakeLibraryItems(params MediaBrowser.Controller.Entities.BaseItem[] items)
+    {
+        _items = [.. items];
+    }
+
+    /// <summary>Gets or sets the server's metadata language.</summary>
+    public string? Server { get; set; }
+
+    /// <summary>Gets the metadata language of each item's library, by item.</summary>
+    public Dictionary<Guid, string> Libraries { get; } = [];
+
+    public override string? ServerLanguage => Server;
+
+    public override IReadOnlyList<MediaBrowser.Controller.Entities.BaseItem> WithAnyId(Jellyfin.Database.Implementations.Entities.User user, string kind, IReadOnlyDictionary<string, string> providerIds, int limit = 10) =>
+        _items.Where(i => KindOf(i) == kind && i.ProviderIds.Any(p => providerIds.Any(w => string.Equals(w.Key, p.Key, StringComparison.OrdinalIgnoreCase) && w.Value == p.Value)))
+            .Take(limit).ToList();
+
+    public override IReadOnlyList<MediaBrowser.Controller.Entities.BaseItem> Search(Jellyfin.Database.Implementations.Entities.User user, IReadOnlyList<string> kinds, string term, int limit) =>
+        _items.Where(i => KindOf(i) is { } k && kinds.Contains(k) && (i.Name ?? string.Empty).Contains(term, StringComparison.OrdinalIgnoreCase)).Take(limit).ToList();
+
+    public override MediaBrowser.Controller.Entities.BaseItem? ItemById(Jellyfin.Database.Implementations.Entities.User user, Guid id) => _items.FirstOrDefault(i => i.Id == id);
+
+    public override string? LanguageOf(MediaBrowser.Controller.Entities.BaseItem item) => Libraries.GetValueOrDefault(item.Id) ?? Server;
+}
