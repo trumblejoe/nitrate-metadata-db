@@ -1,0 +1,51 @@
+{
+  "id": "pp-s0bme2ra",
+  "name": {
+    "en": "Alexis Martin",
+    "fr": "Alexis Martin"
+  },
+  "gender": "male",
+  "birth_date": "1981-11-10",
+  "biography": {
+    "en": "Alexis Martin (born November 10, 1981) is a Canadian musician and composer, most noted as a frequent collaborator with Viviane Audet and Robin-Joël Cool on film and television scores."
+  },
+  "external_ids": {
+    "imdb": "nm7063771",
+    "wikidata": "Q131105159"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q131105159",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Alexis Martin (musician)",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.fr": {
+      "source": "wikidata"
+    }
+  }
+}
