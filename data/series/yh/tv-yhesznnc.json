@@ -91,7 +91,9 @@
     "zh": "《V星入侵》（英語：V）是一套美國科幻電視連續劇，在2009年11月3日首播於美國廣播公司（ABC）。本劇由肯尼斯·約翰遜所創作，是1983年迷你劇的重製版本，他亦是原版的創始人。本劇的主要演員是伊麗莎白·蜜雪兒和莫蓮娜·芭卡琳，而執行製作人有斯科特·羅森巴姆、伊維斯·西蒙尼奧、斯科特·彼特斯、史蒂夫·皮爾曼和賈斯·霍爾。本劇由The Scott Peters Company、HDFilms和華納兄弟電視公司製作。"
   },
   "premise": {
-    "en": "A technologically advanced alien species arrives on Earth, ostensibly in peace, but with sinister motives."
+    "en": "A technologically advanced alien species arrives on Earth, ostensibly in peace, but with sinister motives.",
+    "fr": "2009, le monde se réveille alors que vingt-neuf gigantesques vaisseaux survolent les plus grandes villes. Les extraterrestres et leur leader Anna déclarent venir en paix, mais certaines personnes ne leur font pas confiance. L'agent spécial Erica Evans découvre que les aliens ont infiltré depuis longtemps les gouvernements et sociétés, afin de prendre le contrôle de la planète. Erica rejoint un mouvement de résistance, dans lequel est présent Ryan, lui-même alien mais souhaitant sauver l'humanité. De son côté, Tyler, le fils d'Erica, est séduit par Lisa, une extraterrestre.",
+    "pt": "Ocorre a aparição de naves gigantes nas 29 principais cidades de todo o mundo e Anna, a bonita e carismática líder dos \"Visitantes\" ou \"V's\", afirma vir em paz. Apesar de aparentemente benevolentes, um pequeno número de seres humanos começam a duvidar da sinceridade dos Visitantes, e Erica Evans descobre que os alienígenas agora estão na fase final do seu plano para assumir a Terra. Érica se junta ao movimento de resistência, denominada Quinta Coluna, que inclui Ryan, um Visitante que quer salvar a humanidade."
   },
   "type": "scripted",
   "status": "ended",
@@ -1475,6 +1477,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "runtime_minutes": {
       "source": "wikidata"

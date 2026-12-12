@@ -83,7 +83,9 @@
     "uk": "Мишачий будинок (англ. House of Mouse) — анімаційний телесеріал Disney Television Animation, що вперше транслювався у 2001-2003 роках."
   },
   "premise": {
-    "en": "In the fictional setting of ToonTown, Mickey Mouse and his friends run a cartoon theatre dinner club, catering to many characters from Disney cartoons and animated movies while showcasing a variety of their cartoon shorts."
+    "en": "In the fictional setting of ToonTown, Mickey Mouse and his friends run a cartoon theatre dinner club, catering to many characters from Disney cartoons and animated movies while showcasing a variety of their cartoon shorts.",
+    "fr": "Mickey Mouse et ses amis tiennent un club appelé Tous en boîte (en anglais : House of Mouse), où ils présentent des dessins animés de Disney comme spectacles en présence de nombreux personnages de l'Univers Disney. Mais Pat Hibulaire est prêt à tout pour prendre leur place à la tête du club et Mortimer Mouse à leur en faire voir de toutes les couleurs.",
+    "pt": "Mickey e Donald são os sócios do Point do Mickey. Mickey é o apresentador dos shows e faz de tudo para que nada saia errado, mas fica perdido se a equilibrada Minnie não está por perto. Mal humorado e seguro de si, Donald está sempre tentando ser a estrela do show, mas geralmente faz a maior bagunça. Amável, o desajeitado Pateta é o desengonçado maitrê, enquanto Margarida é a promotora de uma seleta lista de convidados. Outros personagens favoritos da Disney como Pluto, Max, Horácio, Clarabela e Huguinho, Zezinho e Luizinho também trabalham no clube noturno."
   },
   "type": "scripted",
   "status": "ended",
@@ -2720,6 +2722,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "runtime_minutes": {
       "source": "wikidata"

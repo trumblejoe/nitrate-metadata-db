@@ -107,7 +107,8 @@
     "zh": "《鋼鐵人》（英語：Iron Man）是一部於2008年上映的美國超級英雄電影，本片由強·法夫洛執導，馬克·費格斯、霍克·奧斯比、阿特·馬庫姆和馬特·霍洛威共同撰寫劇本，改編自漫威漫畫旗下的同名超級英雄角色鋼鐵人。本片由漫威影業製作，並由派拉蒙影業負責發行，為漫威電影宇宙的第一部作品，由小勞勃·道尼、泰倫斯·霍華、傑夫·布里吉、肖恩·托布、葛妮絲·派特洛及強·法夫洛主演，劇情講述身兼企業家與發明家的東尼·史塔克在被恐怖分子綁架時打造出一套鋼鐵人動力服，進而成為擁有先進技術的超級英雄「鋼鐵人」。"
   },
   "premise": {
-    "en": "World-famous industrialist and master engineer Tony Stark builds a mechanized suit of armor to escape captivity by a terrorist group, then uses the suit to become the superhero Iron Man."
+    "en": "World-famous industrialist and master engineer Tony Stark builds a mechanized suit of armor to escape captivity by a terrorist group, then uses the suit to become the superhero Iron Man.",
+    "fr": "Tony Stark, un génie, playboy, philanthrope, milliardaire qui est en déplacement en Afghanistan afin de présenter sa dernière création, le missile Jéricho, est enlevé par des terroristes de l'organisation «Les Dix Anneaux». Gravement blessé lors de l'attaque, il survit grâce à l'aide d'un scientifique, le Dr Ho Yinsen, qui lui greffe à la poitrine un électroaimant alimenté par une batterie de voiture afin d’empêcher des éclats d’obus d’atteindre son cœur."
   },
   "release_dates": [
     {
@@ -578,6 +579,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

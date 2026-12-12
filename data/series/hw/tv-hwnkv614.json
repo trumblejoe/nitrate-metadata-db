@@ -112,7 +112,8 @@
     "zh": "《邁阿密風雲》（英語：Miami Vice）是一部美國犯罪動作電視影集，於1984至1989年間播映。"
   },
   "premise": {
-    "en": "Metro-Dade Police Department detectives James Crockett, known as Sonny, and Ricardo Tubbs, known as Rico, work undercover in Miami, Florida, in a world of 1980s rock and pop music, fashion and sports cars."
+    "en": "Metro-Dade Police Department detectives James Crockett, known as Sonny, and Ricardo Tubbs, known as Rico, work undercover in Miami, Florida, in a world of 1980s rock and pop music, fashion and sports cars.",
+    "fr": "James « Sonny » Crockett et Ricardo Tubbs sont deux inspecteurs du département du crime organisé (OCB) de la police de Miami (Miami-Dade Police Department). Ils agissent le plus souvent en civil et sous couverture, utilisant de fausses identités dans le cadre de leurs enquêtes. Crockett est un ancien footballeur américain ayant mis fin à sa carrière à la suite d'une blessure et vétéran de la guerre du Viêt Nam. Tubbs a quant à lui quitté New York pour Miami, à la recherche de l'assassin de son frère. Il s'engage ensuite au Metro-Dade et devient le partenaire attitré de Crockett."
   },
   "type": "scripted",
   "status": "ended",
@@ -5567,6 +5568,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

@@ -108,7 +108,8 @@
     "zh": "《萬世救主》（英語：Jesus of Nazareth）是一部英意合製的1977年電視短劇，講述耶穌的一生，包括他降生、傳道及復活。"
   },
   "premise": {
-    "en": "The life of Jesus, from his birth through his ministry, crucifixion and resurrection."
+    "en": "The life of Jesus, from his birth through his ministry, crucifixion and resurrection.",
+    "fr": "La vie de Jésus de Nazareth telle que relatée dans les trois évangiles synoptiques ; les épisodes sont représentés selon l’ordre chronologique."
   },
   "type": "miniseries",
   "status": "ended",
@@ -470,6 +471,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

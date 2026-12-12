@@ -61,7 +61,8 @@
     "zh": "《愛之船》（英語：The Love Boat）是由美国广播公司在1977年到1986年播放，演示一艘游船上的故事。"
   },
   "premise": {
-    "en": "Aboard the cruise ship Pacific Princess, Captain Merrill Stubing and a handful of his crew look after a new set of passengers on every voyage, each of them caught up in romantic, dramatic and humorous adventures at sea."
+    "en": "Aboard the cruise ship Pacific Princess, Captain Merrill Stubing and a handful of his crew look after a new set of passengers on every voyage, each of them caught up in romantic, dramatic and humorous adventures at sea.",
+    "fr": "À bord du luxueux paquebot Pacific Princess qui vogue sur l'océan Pacifique, tout le monde, ou presque, cherche l'amour. Une équipe efficace et sympathique est là pour satisfaire au mieux les passagers et, même si les choses ne se passent pas toujours aussi bien qu'on le voudrait, l'amour finit toujours par triompher.\n\nChaque épisode reprend souvent la même trame de scénario, à savoir trois histoires en parallèle :\n\nun couple embarque en situation de séparation ou se dispute en début de croisière, puis se réconcilie avant la fin de l'épisode ;\n\ndeux personnes qui ne se connaissent pas se rencontrent, se fâchent, puis vivent le grand amour ;"
   },
   "type": "scripted",
   "status": "ended",
@@ -319,6 +320,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "status": {
       "source": "wikidata"

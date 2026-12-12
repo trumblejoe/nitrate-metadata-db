@@ -32,7 +32,9 @@
     "uk": "«Кохання моє» (ісп. El ser querido) — іспано-французький драматичний кінофільм 2026 року, зрежисований і написаний Родріго Сорогоєном. Головні ролі виконали Хав'єр Бардем і Вікторія Луенго."
   },
   "premise": {
-    "en": "An acclaimed film director casts his estranged daughter in a period piece, and the shoot is soon beset by mishaps on set."
+    "en": "An acclaimed film director casts his estranged daughter in a period piece, and the shoot is soon beset by mishaps on set.",
+    "es": "El aclamado director Esteban Martínez (Bardem) es una leyenda tanto por sus películas como por un pasado marcado por la violencia y los excesos. En su nuevo proyecto, una película sobre la colonización española del Sáhara Occidental, le ofrece un papel a Emilia (Luengo), su hija fruto de una anterior relación a la que no ha visto en más de trece años, con el pretexto de ayudarla a relanzar su estancada carrera como actriz. Convivir en el set fomentará una cercanía que no han compartido en años, pero también reabrirá viejas heridas que nunca cicatrizaron.",
+    "fr": "Esteban Martínez est un réalisateur de cinéma renommé, connu tant pour ses œuvres que pour son passé marqué par la violence et les excès. Pour son nouveau projet, il décide d'engager sa fille Emilia, actrice dont il veut relancer la carrière. Il s'agit d'un drame romantique situé au Sahara occidental dans les années 1930 et intitulé Desierto qui sera tourné à Fuerteventura aux îles Canaries. La collaboration sur le plateau de tournage les rapproche à nouveau sur le plan personnel, mais ravive également des tensions familiales longtemps mises sous le boisseau."
   },
   "release_dates": [
     {
@@ -242,6 +244,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

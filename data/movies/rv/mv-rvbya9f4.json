@@ -138,7 +138,8 @@
     "zh": "《黑客帝国》（英語：The Matrix，新加坡译《梦幻科技》，香港译《22世纪杀人网络》，台湾译《骇客任务》）是一部1999年上映的美國科幻動作電影，由沃卓斯基姐妹編劇和導演。該電影為《駭客任務系列》的首部作品，由基努·李維、勞倫斯·菲什伯恩、凱莉·安摩絲和雨果·威明和喬·潘托利亞諾主演，該片講述了一個反烏托邦未來的故事。在未來世界中，人類不知不覺地被困在一個由智慧機器創造的虛擬現實——「母體」中，母體的目的是分散人類的注意力，同時利用他們的身體作為能量來源。當電腦程式設計師湯瑪斯·安德森以黑客代號「尼奧」發現世界的真相後，他與其他被從母體中解放出來的人加入對抗機器的反叛行動。"
   },
   "premise": {
-    "en": "Neo, a disillusioned computer hacker, discovers that the life he knows is an elaborate deception created by intelligent machines. He is recruited by the underground insurgents Morpheus and Trinity to join the rebellion against the machines."
+    "en": "Neo, a disillusioned computer hacker, discovers that the life he knows is an elaborate deception created by intelligent machines. He is recruited by the underground insurgents Morpheus and Trinity to join the rebellion against the machines.",
+    "fr": "Dans un hôtel abandonné d'une grande ville, une escouade de police coince Trinity, qui les domine avec ses capacités surhumaines. Elle s'enfuit, poursuivie par la police et un groupe d'agents adaptés capables d'exploits surhumains similaires aux siens. Elle répond à la sonnerie d'un téléphone public et disparaît juste avant que Smith, un agent fédéral n'écrase un camion dans sa cabine. Celui-ci apprend néanmoins qu'elle est à la recherche d'un certain « Neo »."
   },
   "release_dates": [
     {
@@ -591,6 +592,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

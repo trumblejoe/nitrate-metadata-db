@@ -81,7 +81,9 @@
     "zh": "《小飞象》（英語：Dumbo）是一部由華特迪士尼於1941年製作並發行的動畫電影。它的上映日期是1941年10月23日，為第4部華特迪士尼經典動畫長片。並入選第2屆坎城影展(1947年)主競賽。2017年，《小飞象》被國會圖書館選為國家影片登記表保存，因為它具有「文化、歷史和美學意義」。"
   },
   "premise": {
-    "en": "Jumbo Jr., a young elephant, is ridiculed for his oversized ears and mockingly nicknamed Dumbo, yet those ears can carry him through the air like wings. Aside from his mother, his only true friend is a mouse named Timothy."
+    "en": "Jumbo Jr., a young elephant, is ridiculed for his oversized ears and mockingly nicknamed Dumbo, yet those ears can carry him through the air like wings. Aside from his mother, his only true friend is a mouse named Timothy.",
+    "es": "Dumbo es un bebé elefante de un circo que nace con unas enormes orejas. Sin embargo, se transforma en la principal estrella del circo cuando descubre que, usando sus orejas, es capaz de volar.",
+    "fr": "C'est la fin de l'hiver en 1941 et les cigognes livrent les nouveaux bébés aux pensionnaires du cirque alors installé dans son quartier d'hiver en Floride. Toutes les mamans reçoivent leur colis sauf une femelle éléphante d'Asie, madame Jumbo. Mais après le départ du cirque, une cigogne égarée lui apporte un éléphanteau qu'elle appellera « Jumbo Junior » qui, à la surprise générale, est affublé d'oreilles démesurées. Devenu l'objet des railleries de la troupe, il est aussitôt surnommé « Dumbo »."
   },
   "release_dates": [
     {
@@ -429,6 +431,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

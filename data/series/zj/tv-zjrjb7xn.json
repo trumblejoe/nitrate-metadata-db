@@ -155,7 +155,8 @@
     "zh": "《巴尼与朋友》（常用譯名： 恐龍仔班尼（香港）, 小博士邦尼（台灣）、巴尼与朋友（中國大陸）, 紫色小恐龍）（英語：Barney & Friends）， 是一部美国的一个独立的儿童电视节目。节目中的霸王龙巴尼会用唱歌，舞蹈等形式指导观看节目的小朋友。于1992年4月6日开播，並於2010年11月2日結束。主要觀眾對象是二到七歲的兒童。"
   },
   "premise": {
-    "en": "Barney, a friendly purple Tyrannosaurus rex, shares educational messages with preschool children through songs and small dance routines."
+    "en": "Barney, a friendly purple Tyrannosaurus rex, shares educational messages with preschool children through songs and small dance routines.",
+    "fr": "Barney est un dinosaure violet qui saute et chante des chansons pour enfants à caractère éducatif."
   },
   "type": "scripted",
   "status": "ended",
@@ -7809,6 +7810,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

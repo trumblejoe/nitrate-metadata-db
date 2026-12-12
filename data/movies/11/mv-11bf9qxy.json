@@ -17,6 +17,10 @@
     "fr": "Heysel 85 est un long métrage coproduit à l'international par la réalisatrice belgo-roumaine Teodora Ana Mihai, sorti en 2026. Ce drame relate les événements tragiques du stade du Heysel lors de la finale de la Coupe d'Europe des clubs champions, le 29 mai 1985 à Bruxelles. Le film a été présenté en avant-première mondiale à la Berlinale, dans la section Berlinale Special Gala.",
     "nl": "Heysel 85 is een Belgisch-Nederlands-Duitse dramafilm uit 2026, geregisseerd door Teodora Ana Mihai. De hoofdrollen worden vertolkt door Violet Braeckman en Matteo Simoni."
   },
+  "premise": {
+    "en": "A drama about the events surrounding the Heysel Stadium disaster at the European Cup final in Brussels on 29 May 1985.",
+    "fr": "Le 29 mai 1985, de graves émeutes ont éclaté au stade du Heysel à Bruxelles avant la finale de la Coupe d'Europe des clubs champions entre Liverpool et la Juventus. Quelques heures avant le coup d'envoi, la situation a dégénéré en violences perpétrées par des hooligans, provoquant une panique générale."
+  },
   "release_dates": [
     {
       "country": "HU",
@@ -211,6 +215,13 @@
     },
     "overview.nl": {
       "source": "wikipedia:nl"
+    },
+    "premise.en": {
+      "source": "wikipedia:de",
+      "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

@@ -16,6 +16,10 @@
     "pt": "Un bon petit soldat (em inglês: A Good Little Soldier, bra: Um Pequeno Bom Soldado) é um longa-metragem dramático francês lançado em 2026, dirigido por Stéphane Brizé, que coescreveu o roteiro com Coralie Amedeo e Oliver Gorce. É estrelado por Alba Rohrwacher como Carla, uma mulher que, após anos dedicados ao trabalho, começa a questionar sua vida profissional e pessoal ao se ver envolvida em uma relação de poder e manipulação no ambiente corporativo. O elenco também conta com Vincent Lindon, David Talbot, e Sharif Andoura.",
     "tr": "Un bon petit soldat, yönetmenliğini Stéphane Brizé'nin üstlendiği başrollerinde Alba Rohrwacher, Vincent Lindon, David Talbot ve Sharif Andoura'nın yer aldığı 2026 çıkışlı Fransız yapımı sinema filmi."
   },
+  "premise": {
+    "en": "After years devoted to her work, Carla begins to question her professional and personal life when she finds herself caught up in a relationship of power and manipulation at the company where she works.",
+    "fr": "Carla vient d'être engagée comme responsable des Ressources Humaines dans les assurances Amali, et sa mission est d'améliorer l'image de l'entreprise pour attirer de nouveaux employés… sauf qu'elle se retrouve coincée entre les ordres des chefs et le bien-être des équipes : elle va devoir faire un choix et accepter un compromis."
+  },
   "release_dates": [
     {
       "country": "FR",
@@ -125,6 +129,13 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

@@ -146,7 +146,8 @@
     "zh": "《勇敢的心》（英語：Braveheart，新加坡译《铁血英雄》，香港、马来西亚译《惊世未了缘》，台湾译《梅尔吉勃逊之英雄本色》）是一部於1995年出品的美國電影，情节根据苏格兰民族英雄威廉·华莱士的事蹟改编，澳洲電影人梅尔·吉布森擔任该片的导演、主角和制片人。"
   },
   "premise": {
-    "en": "Scottish warrior William Wallace fights in the First War of Scottish Independence."
+    "en": "Scottish warrior William Wallace fights in the First War of Scottish Independence.",
+    "pt": "O filme retrata a figura histórica de William Wallace, guerreiro, patriota escocês e herói medieval. O realizador tenta conferir ao protagonista uma faceta mais romântica e idealista e menos sanguinária.\n\nA ação situa-se em finais do século XIII, tempo em que os rebeldes escoceses lutavam contra o domínio do rei inglês Eduardo I."
   },
   "release_dates": [
     {
@@ -570,6 +571,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "release_dates": {
       "source": "wikidata"

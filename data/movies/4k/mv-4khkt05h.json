@@ -149,7 +149,8 @@
     "zh": "《春風化雨》（英語：Dead Poets Society）是1989年彼得·威尔导演的电影。本片讲述一間传统学校的老师用反传统的方法来教学生们诗歌、文学、生活的故事。电影不仅是主演罗宾·威廉斯的经典之作，同时也是一部讲述师生关系的优秀电影。"
   },
   "premise": {
-    "en": "In 1959, at a boarding school called Welton Academy, a select group of boys begin to take the advice of their English teacher, John Keating."
+    "en": "In 1959, at a boarding school called Welton Academy, a select group of boys begin to take the advice of their English teacher, John Keating.",
+    "fr": "À l’automne 1959, aux États-Unis, Todd Anderson, un garçon extrêmement timide, commence sa dernière année d'école secondaire à l’académie de Welton, une école préparatoire pour garçons qui rassemble l'élite. Il est dans la même chambre que l'un des étudiants les plus prometteurs de Welton, Neil Perry, et est rapidement accepté par les amis de celui-ci : Knox Overstreet, Richard Cameron, Steven Meeks, Gerard Pitts et Charlie Dalton."
   },
   "release_dates": [
     {
@@ -533,6 +534,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

@@ -83,7 +83,8 @@
     "zh": "《东区人》（英語：EastEnders，直译为东区尾人）是一部英國長篇電視肥皂劇。從1985年2月19日開始在英國廣播公司第一台播出。至今已經播出了超過5千集。"
   },
   "premise": {
-    "en": "In the fictional borough of Walford in the East End of London, local residents and their families go about their daily lives."
+    "en": "In the fictional borough of Walford in the East End of London, local residents and their families go about their daily lives.",
+    "fr": "La série raconte la vie de quelques habitants du quartier fictif de Walford, situé à l'Est de Londres. Les scènes se passent le plus souvent sur une grand-place appelée Albert Square, mais les autres lieux notables du quartier sont entre autres : le pub The Queen Victoria surnommé The (Queen) Vic sous la direction de Linda Carter et des Knight ; la friterie Beale's Plaice, Kathy's surnommé The Caff et le bar gay The Prince Albert que possèdent la famille Beale ; le marché dans lequel certains protagonistes tiennent leur stand ; la concession automobile Square Dealz gérée par Jay Brown tout comme le funérarium Coker & Mitchell ; le garage Mitchell’s Autos surnommé The Arches que dirige Phil Mitchell, le bar à vin Harry’s Barn supervisé par Nicola Mitchell ; la supérette Minute Mart possédée par Suki Panesar, tout comme le restaurant Walford East en collaboration avec Ravi Gulati. Il y a également le commissariat de police, le monument aux morts des Première et Seconde Guerres Mondiales, l'école primaire, le collège, le lycée, l'hôpital général, la station de métro… La zone postale est E20, elle aussi initialement fictive, jusqu'en 2012."
   },
   "type": "scripted",
   "first_aired": "1985-02-19",
@@ -462,6 +463,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

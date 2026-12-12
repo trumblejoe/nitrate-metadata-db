@@ -67,7 +67,8 @@
     "sv": "Kojak är en amerikansk TV-serie av Abby Mann från 1973 med Telly Savalas med flera."
   },
   "premise": {
-    "en": "Detective Lieutenant Theo Kojak of the New York City Police Department works the city's crimes."
+    "en": "Detective Lieutenant Theo Kojak of the New York City Police Department works the city's crimes.",
+    "fr": "Le lieutenant Theophilus « Theo » Kojak, élégant policier d'origine grecque au crâne rasé et grand amateur de cigares et de sucettes, mène des enquêtes dans le 11e district de la police de New York."
   },
   "type": "scripted",
   "status": "ended",
@@ -5922,6 +5923,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

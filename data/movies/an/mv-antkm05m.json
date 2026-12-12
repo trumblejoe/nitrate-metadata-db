@@ -137,7 +137,8 @@
     "zh": "《侏罗纪公园》（英語：Jurassic Park）是一部1993年的科幻电影，由斯蒂芬·斯皮尔伯格執導，改編自迈克尔·克莱顿於1990年發表的同名小說。《侏羅紀公園》至2022年為止仍名列全球票房榜前十名之內，首集票房成功之後並發展成系列電影。1997年拍攝續集《侏罗纪公园：失落的世界》、2001年的第三集《侏羅紀公園3》、2015年的第四集《侏羅紀世界》，2018年的第五集《侏羅紀世界：殞落國度》和2022年的第六集《侏罗纪世界：统霸天下》。此电影在当时创下全球电影票房最高纪录，目前则仍然保持着全球电影票房第33位（不计通货膨胀影响）以及北美电影票房第33位（不计通货膨胀影响）的纪录，同时也是斯皮尔伯格的執導生涯之中票房最高者。"
   },
   "premise": {
-    "en": "A group of visitors to a dinosaur theme park must struggle to survive after sabotage disables the park's security systems and sets the dinosaurs loose."
+    "en": "A group of visitors to a dinosaur theme park must struggle to survive after sabotage disables the park's security systems and sets the dinosaurs loose.",
+    "fr": "John Hammond est un multi-milliardaire excentrique. Il est le Président-directeur général de l'entreprise International Genetics (InGen), spécialisée dans le génie génétique. Son entreprise et lui-même travaillent en secret à la création du parc d'attractions Jurassic Park sur Isla Nublar, une île privée qu'il possède au large du Costa Rica."
   },
   "release_dates": [
     {
@@ -732,6 +733,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

@@ -53,7 +53,8 @@
     "zh": "《恶魔岛》（英語：Alcatraz）是一部由伊丽莎白·萨诺夫、史蒂文·利连和布莱恩·温布兰特原作，J·J·艾布拉姆斯的壞機械人製片公司制作的美国电视连续剧，于2012年1月16日开始在Fox电视台首映。连续剧以1963年关闭的加州旧金山湾阿尔卡特拉斯岛（俗称恶魔岛）联邦监狱为背景，讲述关闭时监狱的囚犯和狱警神秘失踪并在2012年重新出现，联邦调查局派人追踪他们的下落并调查事件真相的故事。连续剧由莎拉·瓊斯、乔治·加西亚和山姆·尼尔担任主演。2012年5月9日，该电视剧被取消。"
   },
   "premise": {
-    "en": "Alcatraz prison was shut down in 1963, and both its prisoners and its guards disappeared. Now they have abruptly reappeared in modern-day San Francisco, where a government agency tracks them down to stop them committing further crimes and to learn why they have returned. The story switches between eras."
+    "en": "Alcatraz prison was shut down in 1963, and both its prisoners and its guards disappeared. Now they have abruptly reappeared in modern-day San Francisco, where a government agency tracks them down to stop them committing further crimes and to learn why they have returned. The story switches between eras.",
+    "fr": "Le 21 mars 1963, la prison d'Alcatraz ferma officiellement ses portes et tous les prisonniers furent transférés hors de l'île. Seulement la vérité est tout autre : au matin du 20 mars, les deux gardiens de la relève découvrent le bâtiment entièrement vide, sans trace des détenus ni des gardiens et aucun indice indiquant où ils se trouvent."
   },
   "type": "scripted",
   "status": "ended",
@@ -754,6 +755,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

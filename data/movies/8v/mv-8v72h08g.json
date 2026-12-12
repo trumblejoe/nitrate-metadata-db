@@ -132,7 +132,8 @@
     "zh": "《異形》（英語：Alien）是於1979年上映的一部有巨大影響力的科幻恐怖片，由雷利·史考特導演，雪歌妮·薇佛主演。四部曲電影的票房十分成功，是好萊塢創造的一個重要的形象，催生了相關的文學、電子遊戲、紀念品以及三部官方續集。除了介紹「異形」（Xenomorph）以外，女主角艾倫·蕾普利的故事也貫穿了整個系列。"
   },
   "premise": {
-    "en": "The crew of a commercial starship investigate a derelict space vessel and find themselves hunted by a deadly extraterrestrial creature."
+    "en": "The crew of a commercial starship investigate a derelict space vessel and find themselves hunted by a deadly extraterrestrial creature.",
+    "fr": "En 2122, le cargo spatial Nostromo, de retour vers la Terre avec son chargement de minerai, capte un signal radio émis depuis un planétoïde isolé. L'ordinateur de bord du vaisseau — appelé « Maman » — interrompt alors le trajet du Nostromo et réveille l'équipage maintenu en biostase (sommeil artificiel)."
   },
   "release_dates": [
     {
@@ -521,6 +522,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

@@ -58,7 +58,9 @@
     "uk": "«Табу» (англ. Taboo) — британський драматичний восьмисерійний телесеріал, за сценарієм Стівена Найта, розповідає про авантюриста Джеймса Ділейні, який повертається до Лондона з Африки, аби помститися за вбивство свого батька."
   },
   "premise": {
-    "en": "In 1814, adventurer and businessman James Delaney returns to England after twelve years in Africa, following the death of his father. Back in London, he is drawn into a dark world of political and business corruption involving the East India Company, criminal gangs and the misery of the working class."
+    "en": "In 1814, adventurer and businessman James Delaney returns to England after twelve years in Africa, following the death of his father. Back in London, he is drawn into a dark world of political and business corruption involving the East India Company, criminal gangs and the misery of the working class.",
+    "es": "La serie, dividida en ocho capítulos y ambientada en 1814, comienza con James Delaney (Tom Hardy) cuando regresa a Inglaterra, por la muerte de su padre, tras pasar doce años en África y con catorce diamantes robados, mientras la guerra entre Reino Unido y los Estados Unidos, y su disputa por el estrecho clave de Nutca, se acerca a su fin.",
+    "fr": "Présumé mort en Afrique depuis de nombreuses années, en 1814, James Delaney revient à Londres. Homme tourmenté et changé, il apprend à son retour que son père Horace est mort, et constate que son pays, l'Angleterre, est en guerre avec la France et les États-Unis.\n\nL'arrivée de James menace de perturber les ambitions de sa demi-sœur Zilpha et de son époux Thorne Geary, ainsi que les ambitions politiques de la Compagnie des Indes orientales, présidée par Sir Stuart Strange."
   },
   "type": "scripted",
   "status": "ended",
@@ -599,6 +601,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

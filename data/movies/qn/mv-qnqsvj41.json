@@ -75,7 +75,8 @@
     "zh": "《花木蘭》（英語：Mulan）是一部由華特迪士尼製作、於1998年首次上映的電腦動畫電影，為第36部華特迪士尼經典動畫長片，也是迪士尼文藝復興的第九部作品。其內容是改編自中國古代漢化胡人的诗歌《木兰辞》，一位名叫花木蘭的女子代父從軍的女英雄故事。該部電影由班·克洛夫特和貝瑞·庫克執導，羅伯特·D·山·索西編劇，麗塔·蕭、克里斯·桑德斯、菲利普·拉澤布尼克、雷蒙德·辛格和尤金妮亞·博斯特維克-辛格擔任編劇。其配音陣容包括溫明娜、艾迪·墨菲、布萊德利·翁、米高·菲爾、哈維·菲爾斯坦、貝絲·佛勒和喬治·竹井等。"
   },
   "premise": {
-    "en": "In China during an unspecified Imperial dynasty, Fa Mulan, daughter of the aged warrior Fa Zhou, impersonates a man to take her father's place in a general conscription to counter a Hun invasion."
+    "en": "In China during an unspecified Imperial dynasty, Fa Mulan, daughter of the aged warrior Fa Zhou, impersonates a man to take her father's place in a general conscription to counter a Hun invasion.",
+    "fr": "Dans les paysages montagneux de Chine, surplombés par la Grande Muraille, les cruels Huns, menés par leur chef Shan-Yu, envahissent en pleine nuit le pays. L’empereur prévenu, décrète la mobilisation d’un homme par famille."
   },
   "release_dates": [
     {
@@ -428,6 +429,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

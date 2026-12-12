@@ -104,7 +104,9 @@
     "zh": "《都鐸王朝》（英語：The Tudors）是一套在2007年首播的英國歷史電視劇，由米高·赫斯原創，在美國有線頻道Showtime播出，共四季。"
   },
   "premise": {
-    "en": "In 16th-century England, the reign of King Henry VIII unfolds at the Tudor court."
+    "en": "In 16th-century England, the reign of King Henry VIII unfolds at the Tudor court.",
+    "es": "La primera temporada narra el período del reinado de Enrique VIII en la que poco a poco va demostrando su eficacia como rey en los diversos conflictos internacionales, así como la intriga política en su propio reino. Mientras, la presión de engendrar un heredero varón le obliga a rechazar a su esposa, Catalina de Aragón, a favor de la joven inglesa Ana Bolena, lo que provoca conflictos con Roma y el Emperador Carlos V.",
+    "fr": "« Vous pensez connaître l'Histoire, mais vous n'en savez que la fin. Pour en atteindre le cœur, il faut la reprendre au début. »\n\nLa série raconte de manière romancée et librement adaptée de la vérité historique la vie d'Henri VIII d'Angleterre, son règne et ses mariages successifs."
   },
   "type": "scripted",
   "status": "ended",
@@ -2806,6 +2808,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

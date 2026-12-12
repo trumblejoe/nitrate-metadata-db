@@ -52,7 +52,8 @@
     "zh": "《加菲猫和他的朋友们》是一个在1988播出的美国卡通电视连续剧。根据吉姆·戴維斯漫画改编，约翰·沃克，史蒂夫·克拉克等人导演，围绕着加菲猫，欧弟，奥森等主角的生活趣事的电视剧。动画有两个部分，一个是加菲猫的部分，另一个则是奥森的农场部分。"
   },
   "premise": {
-    "en": "Garfield the cat, his owner Jon Arbuckle and Odie the dog star in comic stories, alongside the farmyard tales of Orson Pig and Roy Rooster."
+    "en": "Garfield the cat, his owner Jon Arbuckle and Odie the dog star in comic stories, alongside the farmyard tales of Orson Pig and Roy Rooster.",
+    "fr": "John Arbuckle aurait bien aimé avoir un chat normal. Ce genre d'animal qui ne demande rien d'autre qu'un bol de nourriture et quelques caresses pour être heureux. Malheureusement pour lui, Garfield est bien des choses, mais un chat normal, alors ça non. En effet, le matou amateur de lasagnes ne se contente pas de paresser devant la fenêtre, il profite souvent de la moindre distraction de son maître pour faire les quatre cents coups."
   },
   "type": "scripted",
   "status": "ended",
@@ -2855,6 +2856,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

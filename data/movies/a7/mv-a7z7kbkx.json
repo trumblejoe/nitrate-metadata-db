@@ -191,7 +191,9 @@
     "zh": "《101忠狗》（英語：One Hundred and One Dalmatians）是一部由華特迪士尼製作，並於1961年上映的動畫電影。它的上映日期是1961年1月25日（香港則於1962年5月2日上映），為第17部華特迪士尼經典動畫長片。同時也是继1955年的《小姐与流浪汉》之后的第二部以狗为主角的迪士尼动画片。其內容的故事是自多迪·史密斯所寫的兒童文學作品《第101隻斑點狗》改編而來，同時也被认为是父母最乐意推薦給儿童觀賞的電影之一。"
   },
   "premise": {
-    "en": "In London, the Dalmatians Pongo and Perdita welcome a litter of fifteen puppies, only for the pups to be kidnapped by the obsessive socialite Cruella de Vil, who wants to make their fur into coats. Pongo and Perdita set out on a cross-country rescue mission to save their litter from her."
+    "en": "In London, the Dalmatians Pongo and Perdita welcome a litter of fifteen puppies, only for the pups to be kidnapped by the obsessive socialite Cruella de Vil, who wants to make their fur into coats. Pongo and Perdita set out on a cross-country rescue mission to save their litter from her.",
+    "fr": "Dans sa garçonnière londonienne, Roger Radcliff, un musicien célibataire, compose au piano tandis que son dalmatien Pongo paresse au bord d'une fenêtre. Le désordre règne dans la maison. À la fenêtre, Pongo regarde les femmes passer avec leur chien en espérant trouver deux compagnes — une pour son maître et une pour lui — quand il aperçoit une belle dalmatienne, Perdita, conduite par une jeune femme prénommée Anita. Pour tenter de les retrouver, il incite son maître à sortir au parc, sous prétexte qu'il est 17 heures passées.",
+    "pt": "Cruella de Vil é uma mulher rica, fascinada em peles, e que tem como grande sonho confeccionar um casaco feito de pele de cachorro, mais especificamente de pele de dálmata. Anita, amiga de infância de Cruela, e seu marido Roger possuem um casal de dálmatas chamados Prenda e Pongo. Quando Prenda da a luz a 15 filhotes Cruela aparece querendo comprá-los, mas Roger nega isso a ela."
   },
   "release_dates": [
     {
@@ -526,6 +528,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "release_dates": {
       "source": "wikidata"

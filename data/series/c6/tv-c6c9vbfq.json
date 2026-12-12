@@ -87,7 +87,8 @@
     "vi": "Nature Cat là một bộ phim truyền hình hoạt hình giáo dục của Mỹ được tạo ra bởi PBS Kids. Nature Cat đã trở thành một bộ phim thường xuyên vào năm 2015. Chương trình được thực hiện trên mạng truyền hình cáp PBS Kids có liên quan."
   },
   "premise": {
-    "en": "Four friends, Nature Cat, Hal the Dog, Squeeks the Mouse and Daisy the Bunny, set out on adventures in an educational series for young children."
+    "en": "Four friends, Nature Cat, Hal the Dog, Squeeks the Mouse and Daisy the Bunny, set out on adventures in an educational series for young children.",
+    "fr": "La série suit Fred, un chat domestique qui rêve de partir explorer l’extérieur. Dès que ses propriétaires urbains sont partis pour la journée, il se transforme en Félibert qui ne peut pas attendre de l'arrière-cour, des excursions dans la nature. Cependant, Fred a un problème : il n'a pas d'instinct pour la nature. À travers les expériences d'apprentissage des personnages, cette série entend encourager les enfants à s'engager de la même manière et à développer leur compréhension de la nature."
   },
   "type": "scripted",
   "status": "ended",
@@ -3684,6 +3685,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

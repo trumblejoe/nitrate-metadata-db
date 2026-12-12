@@ -77,7 +77,8 @@
     "zh": "《星际穿越》（英語：Interstellar，香港译《星际启示录》，新加坡、台湾译《星际效应》）是一部2014年上映的科幻電影，由克里斯托弗·諾蘭執導和監製，馬修·麥康納、安妮·海瑟薇、潔西卡·崔絲坦和米高·肯恩主演。本片以全球因人口暴增、地球暖化等天災問題，導致大饥荒为背景，講述了一队宇航员通過穿越蟲洞為人類尋找新家園的高科技冒險故事。"
   },
   "premise": {
-    "en": "In a dystopian future where Earth is suffering from catastrophic blight and famine, a group of astronauts travels through space in search of a new home for humanity."
+    "en": "In a dystopian future where Earth is suffering from catastrophic blight and famine, a group of astronauts travels through space in search of a new home for humanity.",
+    "fr": "En 2067, la Terre est devenue de moins en moins accueillante pour l'humanité, plongée dans une grave crise alimentaire. Etouffées par la poussière, les cultures s’éteignent les unes après les autres.\n\nLa plupart des gens, résignés, vont jusqu’à nier le passé scientifique de l’humanité. Les écoles enseignent ainsi que les missions Apollo n'ont jamais eu lieu et n'étaient que des impostures destinées à ruiner l'URSS en l’entraînant dans une course vaine vers l’Espace.\n\nCooper, ancien pilote de la NASA devenu agriculteur, vit dans une ferme avec Donald, son beau-père, Tom, son fils, et Murphy, sa fille de dix ans."
   },
   "release_dates": [
     {
@@ -510,6 +511,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

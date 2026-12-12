@@ -148,7 +148,8 @@
     "zh": "《冰雪奇緣》（英語：Frozen）是一部於2013年用電腦動畫技術製作成的音樂奇幻喜劇3D電影，由迪士尼動畫制作及迪士尼電影公司發行的第53部迪士尼經典動畫長片，改編自安徒生童话的《冰雪女王》。由珍妮佛·李編劇，克里斯·巴克和珍妮佛·李為聯合導演。配音人員包含克莉絲汀·貝爾、伊迪娜·曼佐、乔纳森·格羅夫、乔什·盖德和桑提诺·丰塔纳。电影的管弦配乐由克里斯托弗·贝克谱写，克莉絲汀·安德森-羅培茲和罗伯特·洛佩兹夫婦负责創作歌曲。"
   },
   "premise": {
-    "en": "Anna, a princess of Arendelle, sets out with ice harvester Kristoff, his reindeer Sven and a snowman named Olaf to find her older sister Elsa, whose magical powers have inadvertently plunged their kingdom into an eternal winter."
+    "en": "Anna, a princess of Arendelle, sets out with ice harvester Kristoff, his reindeer Sven and a snowman named Olaf to find her older sister Elsa, whose magical powers have inadvertently plunged their kingdom into an eternal winter.",
+    "fr": "Elsa et Anna sont deux sœurs, princesses du royaume d'Arendelle, qui ont respectivement huit et cinq ans. Elles sont les filles du roi et de la reine d'Arendelle. Elsa, la grande sœur, possède le pouvoir de créer de la neige et de la glace d'un geste de la main ou du pied. Ensemble, elles s'amusent de cette magie dans la salle du trône faisant des bonshommes de neige et des glissades. Mais un jour, Elsa blesse Anna en lui jetant accidentellement un jet de glace à la tête. À la suite de cet incident, Anna aura une mèche blanche dans les cheveux."
   },
   "release_dates": [
     {
@@ -521,6 +522,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

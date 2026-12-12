@@ -53,7 +53,9 @@
     "zh": "《另一個媽咪》（英語：Other Mommy）是一部2026年美國超自然心理恐怖片，改編自喬許·梅勒曼的2024年恐怖小說《家中發生的事》，由羅布·薩維奇執導，內森·埃爾斯頓（Nathan Elston）執筆劇本，潔西卡·雀絲坦、傑·杜普拉斯、迪辰·拉克曼、西恩·考夫曼以及凱倫·艾蓮主演。"
   },
   "premise": {
-    "en": "A mother must do everything to protect her seven-year-old daughter from a supernatural entity that resembles her."
+    "en": "A mother must do everything to protect her seven-year-old daughter from a supernatural entity that resembles her.",
+    "es": "Una paranormalidad conocida como \"la otra mamá\" amenaza a una niña y comienza a acechar su casa.",
+    "fr": "Bela, une fillette de 8 ans vivant dans un foyer aux prises avec des problèmes conjugaux, affronte une entité sinistre sortant de son placard. Cette présence qu'elle nomme \"Autre Maman\" devient de plus en plus menaçante."
   },
   "release_dates": [
     {
@@ -305,6 +307,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

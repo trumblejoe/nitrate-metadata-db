@@ -47,6 +47,10 @@
     "ru": "«Разум и чувства» (англ. Sense and Sensibility) — художественный фильм в жанре исторической романтической драмы режиссёра Джорджии Окли, экранизация романа Джейн Остин. Фильм вышел в 2026 году. Главные роли исполнили Дейзи Эдгар-Джонс и Эсме Крид-Майлз. Сценарий фильма написан Дианой Рид.",
     "sv": "Sense and Sensibility är en amerikansk-brittisk dramafilm med premiär den 25 september 2026 i Storbritannien. Den är regisserad av Georgia Oakley med manus av Diana Reid baserat på romanen Förnuft och känsla av Jane Austen."
   },
+  "premise": {
+    "en": "After their father's death, two sisters lose their financial security and face the pressing need to find good marriages.",
+    "fr": "Les sœurs Elinor et Marianne Dashwood doivent quitter leur domaine après la mort de leur père et faire face aux difficultés financières et aux complexités de l'amour."
+  },
   "release_dates": [
     {
       "country": "GB",
@@ -295,6 +299,13 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

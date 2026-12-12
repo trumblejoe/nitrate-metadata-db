@@ -159,7 +159,8 @@
     "zh": "《终结者》（英語：The Terminator）是1984年的美国科幻驚悚动作片，詹姆斯·卡梅隆执导，盖尔·安妮·赫德制片，卡梅隆、赫德和小威廉·威谢尔编剧，阿诺德·施瓦辛格、迈克尔·比恩和琳达·汉密尔顿领衔主演。影片由汉德尔电影公司制作，猎户座影业发行，主要在洛杉矶取景拍摄。施瓦辛格扮演人称“終結者”的電子人杀手，从2029年返回1984年试图杀死由汉密尔顿扮演的莎拉·康纳。比恩则扮演同样从2029年返回1984年的人类军人，他的目标是保护莎拉。"
   },
   "premise": {
-    "en": "A cyborg assassin is sent back in time from the post-apocalyptic 2029 to 1984 to kill Sarah Connor, whose future son will one day save the world from Skynet, a hostile artificial intelligence. Soldier Kyle Reese travels back in time to protect her."
+    "en": "A cyborg assassin is sent back in time from the post-apocalyptic 2029 to 1984 to kill Sarah Connor, whose future son will one day save the world from Skynet, a hostile artificial intelligence. Soldier Kyle Reese travels back in time to protect her.",
+    "fr": "En 2029, dans un futur post-apocalyptique, une guerre oppose ce qui reste de l'humanité — décimée par un holocauste nucléaire — aux machines dirigées par Skynet, un système informatique contrôlé par une intelligence artificielle qui a pour objectif la suprématie des machines sur les hommes. La résistance humaine, menée par John Connor, étant sur le point de triompher en 2029, Skynet envoie dans le passé en 1984 un Terminator, un assassin cybernétique à l'apparence humaine afin de tuer la mère de John, Sarah Connor et ainsi empêcher la naissance de John, « effaçant » de manière rétroactive son existence et ses actes futurs. En réaction, John envoie à la même époque Kyle Reese, un résistant humain afin de protéger sa mère."
   },
   "release_dates": [
     {
@@ -579,6 +580,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

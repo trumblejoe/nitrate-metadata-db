@@ -56,6 +56,10 @@
     "vi": "The 7D (dịch là Bảy chú lùn) là loạt phim hoạt hình dài tập sản xuất bởi Disney Television Animation và phát sóng trên kênh Disney XD kể từ ngày 7 tháng 7 năm 2014. Bộ phim dựa vào phim hoạt hình năm 1937 của Disney Bạch tuyết và Bảy chú lùn Mùa 1 bao gồm 24 tập. Vào ngày 2 tháng 12 năm 2015, mùa 2 sẽ bao gồm 20 tập. Phim từng được thuyết minh tiếng Việt trên Disney Channel Asia (nhưng bị giới hạn thuyết minh cho đến hết tập The Jollywood Jam và Hildy The Good).",
     "zh": "《七寶》（英語：The 7D）是一部於迪士尼XD播出的美國喜劇電視動畫，於2014年7月7日首播。該動畫為1937年電影《白雪公主》中七矮人的重新創作版。"
   },
+  "premise": {
+    "en": "The seven dwarfs step into the spotlight as the main characters of their own animated series.",
+    "fr": "Les sept nains (7N) vivent dans un merveilleux royaume appelé : Jollywood au service de la Reine Délicieuse. Ils doivent protéger le royaume contre les méchants : Grim et Hildy Gloom. Les Gloom sont toujours prêts à prendre place de la Reine Délicieuse au royaume de Jollywood et prendre possession de la mine de diamants de 7N. Ensemble, Les 7N réussiront à affronter tous les dangers et périls qui se mettront sur leur passage."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "2014-07-07",
@@ -1584,6 +1588,13 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

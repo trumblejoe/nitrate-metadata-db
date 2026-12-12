@@ -129,7 +129,9 @@
     "zh": "《夏洛特的网》（英語：Charlotte's Web）是一部於1973年上映的美國動畫電影，由Hanna-Barbera改编自美国散文名家E·B·懷特在1952年所著的同名童话。影片由派拉蒙電影公司於1973年3月1日發行，导演是查尔斯·尼科斯和高本嚴夫。电影和小说一样讲述了一只叫做夏洛特的蜘蛛与一只叫韦伯的猪的友谊。影片在1973年2月22日于纽约上映，并且其后分别在1973年3月30日、8月11日及8月25日于西德，瑞典和日本上映。"
   },
   "premise": {
-    "en": "A pig named Wilbur befriends Charlotte, an intelligent spider who sets out to save him from being slaughtered."
+    "en": "A pig named Wilbur befriends Charlotte, an intelligent spider who sets out to save him from being slaughtered.",
+    "fr": "Un fermier décide de tuer un cochon qu'il trouve trop petit, dès sa naissance. Face à l'insistance de sa fille, il décide finalement de l'épargner. Toutefois, le cochon est pris par l'oncle de la ferme Homer Zuckerman quelque temps plus tard, et apprend qu'il sera tué. Dans sa panique, il entend la voix de Charlotte, une araignée grise, qui promet de le sauver. Le cochon, Wilbur, se doute que l'attendent alors de grandes aventures.",
+    "pt": "Um granjeiro decide matar um porco, porque nasceu de um tamanho muito pequeno. Por insistência da filha, ele decide finalmente deixar viver. A menina, chamada Fern Arable, cria o marranillo e chama Wilbur. Mais tarde, o pai de Fern Arable decide vender o cochim, e vendido ao tio da menina, Homer Zuckerman, que também tem uma fazenda."
   },
   "release_dates": [
     {
@@ -438,6 +440,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "release_dates": {
       "source": "wikidata"

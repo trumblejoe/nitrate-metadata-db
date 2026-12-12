@@ -47,7 +47,9 @@
     "zh": "《搶銀行先修班》（英語：How to Rob a Bank）是一部2026年美國動作喜劇搶劫片，由大衛·雷奇執導，馬克·拜安庫利編劇，尼可拉斯·霍特、柔伊·克拉維茲、澤井杏奈、蘭斯·菲利斯、保羅·斯帕克斯、扬·马齐诺、塔蒂·嘉布莉兒、克利斯汀·史萊特、皮特·戴維森及約翰·C·萊利主演。"
   },
   "premise": {
-    "en": "A crew of bank robbers use social media to document their heists."
+    "en": "A crew of bank robbers use social media to document their heists.",
+    "es": "Un grupo de atracadores de bancos ha estado utilizando las redes sociales para documentar los robos que han llevado a cabo, lo que ha provocado su persecución por parte de la policía.",
+    "fr": "Une équipe de braqueurs de banque utilise les réseaux sociaux pour « documenter » les braquages. Cela va cependant conduire la police à leurs trousses."
   },
   "release_dates": [
     {
@@ -270,6 +272,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

@@ -27,7 +27,8 @@
     "sv": "November 1963 är en amerikansk-kanadensisk biografisk kriminalfilm från 2026 i regi av Roland Joffé."
   },
   "premise": {
-    "en": "A historical crime drama about the assassination of John F. Kennedy and the alleged involvement of the Chicago Outfit."
+    "en": "A historical crime drama about the assassination of John F. Kennedy and the alleged involvement of the Chicago Outfit.",
+    "fr": "Novembre 1963. 48 heures après l'assassinat de John F. Kennedy, des liens mettent en cause la mafia, notamment l'Outfit de Chicago dirigée par Sam Giancana."
   },
   "release_dates": [
     {
@@ -171,6 +172,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

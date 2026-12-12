@@ -104,7 +104,8 @@
     "zh": "《阿甘正传》（英語：Forrest Gump）是1994年的美國喜剧電影，改編自美國作家温斯顿·葛鲁姆於1986年出版的同名小說。故事讲述了智力低下但心地善良的阿甘（汤姆·汉克斯饰演）的人生经历，同时穿插讲述了20世纪下半叶美国的一些重要历史事件。影片内容与温斯顿·葛鲁姆的小说原著有很多差别。"
   },
   "premise": {
-    "en": "The life of Forrest Gump, a man from Alabama, and his experiences across the 20th-century United States."
+    "en": "The life of Forrest Gump, a man from Alabama, and his experiences across the 20th-century United States.",
+    "fr": "En 1981, une plume d'oiseau volant dans les airs finit par atterrir aux pieds de Forrest Gump, un homme « simple d'esprit ». Assis sur un banc à Savannah en Géorgie, Forrest attend l'autobus. Au fil des différents interlocuteurs qui vont, à tour de rôle, s'asseoir à côté de lui, Forrest va leur raconter la fabuleuse et trépidante histoire de sa vie. En effet, à l'image de la plume qui se laisse porter par le vent, Forrest s'est laissé porter par les événements de sa vie aux États-Unis pendant la seconde moitié du XXe siècle."
   },
   "release_dates": [
     {
@@ -527,6 +528,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

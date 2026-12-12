@@ -66,7 +66,9 @@
     "zh": "《史酷比的新鮮事》（英語：What's New, Scooby-Doo?）是一部由華納兄弟動畫公司為Kids' WB製作的美國動畫電視連續劇。這是史酷比系列始於《史酷比，你在哪裡！》的第九個作品，以及十年來的第一個史酷比系列。這也是華納兄弟動畫製作的第一部史酷比系列，也是自2001年威廉·汉纳去世以來的第一部。"
   },
   "premise": {
-    "en": "Scooby-Doo and his companions Fred, Daphne, Velma and Shaggy travel to different places solving mysteries, now with the help of modern technology."
+    "en": "Scooby-Doo and his companions Fred, Daphne, Velma and Shaggy travel to different places solving mysteries, now with the help of modern technology.",
+    "fr": "Fred, Daphné, Véra, Sammy et leur chien Scooby-Doo sont à la recherche de fantômes et de créatures en tous genres à travers le monde.\n\nBien que Sammy et Scooby ne soient pas partisans de ces aventures, ils acceptent tout le temps à cause de leurs gourmandises préférées, les Crocs-Scooby.",
+    "pt": "A série mostra a turma do Scooby-Doo ainda com suas habilidades de resolver mistérios, agora eles resolvem mistérios mundo afora utilizando tecnologia de ponta e viajam em diversos países e diversos lugares como um Parque de diversões, praias, pólo sul, acampamentos e muitos."
   },
   "type": "scripted",
   "status": "ended",
@@ -2230,6 +2232,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "runtime_minutes": {
       "source": "wikidata"

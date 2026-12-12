@@ -100,6 +100,10 @@
     "uk": "«Бетмен» (англ. Batman: The Animated Series, скорочено BTAS) — американський анімаційний супергеройський телесеріал, заснований на коміксах видавництва DC Comics про Бетмена. Створений Брюсом Тіммом і Еріком Радомські на студії Warner Bros. Animation, серіал транслювався на каналі Fox Kids з 5 вересня 1992 по 15 вересня 1995 року та налічує 85 серій (два сезони). У другому сезоні проєкт отримав назву «Пригоди Бетмена і Робіна» (англ. The Adventures of Batman & Robin).",
     "zh": "《蝙蝠侠：动画系列》（英語：Batman: The Animated Series，简称为：蝙蝠侠TAS或BTAS）是由美国华纳兄弟动画公司制作的动画剧集，最初于1992年9月5日至1995年9月15日在福克斯儿童频道播出，共85集。1993年推出了本剧集的动画電影《蝙蝠侠：幽灵的面具》（Batman: the Mask of the Phantasm），又在1998年推出动画电影《蝙蝠侠：冰点能量》（Batman: Subzero）。于1997年推出续作《蝙蝠俠新冒险》（The New Batman Adventures)，共24集；延伸剧集有1999年的《未来蝙蝠侠》（Batman Beyond）以及2004年的《新蝙蝠俠》（The Batman），但以故事背景的世界觀來說，動畫系列、新冒險和未來蝙蝠俠是連續的，並在漫畫原著中正式確認此三部動畫影集世界觀為Earth-12，而《新蝙蝠俠》與前三作沒有任何關連性，為獨立世界觀。中国大陆于1999年在上海电视台，四川电视台与广东电视台播出。台灣華納家庭娛樂曾經發行過套裝DVD「蝙蝠俠卡通合集」，其中第1~3套為《蝙蝠俠：動畫系列》，第4套為《蝙蝠俠新冒险》。"
   },
+  "premise": {
+    "en": "In Gotham City, the masked vigilante Bruce Wayne, known as Batman, wages his fight against crime.",
+    "fr": "Homme d'affaires le jour, Bruce Wayne devient Batman la nuit pour protéger Gotham City. Avec l'aide de Dick Grayson / Robin et son majordome Alfred Pennyworth, il affronte de nombreux criminels."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "1992-09-05",
@@ -4541,6 +4545,13 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

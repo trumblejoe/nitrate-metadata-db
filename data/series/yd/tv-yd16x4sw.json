@@ -60,7 +60,9 @@
     "zh": "《星球大戰：抵抗勢力》（英語：Star Wars Resistance）是一部受日本動畫啟發的美國動畫電視劇，由Lucasfilm Animation公司製作。本劇於2018年10月7日在迪士尼頻道和迪士尼XD共同首播，其後在迪士尼频道播放。第二季也是最後一季於2019年10月6日播放。本劇於2020年1月26日在兩季後結束。"
   },
   "premise": {
-    "en": "Kazuda Xiono, a New Republic pilot, is recruited by the Resistance to spy on the growing threat of the First Order."
+    "en": "Kazuda Xiono, a New Republic pilot, is recruited by the Resistance to spy on the growing threat of the First Order.",
+    "fr": "Poe Dameron, un commandant de la Résistance, envoie le jeune pilote Kazuda Xiono espionner le Premier Ordre. Afin de remplir sa mission, Kazuda se rend sur la station spatiale Colossus. Celle-ci est utilisée par de nombreux vaisseaux pour le ravitaillement et les réparations, mais également pour des courses dangereuses. Alors qu'il montre ses compétences de vol à son arrivée, Kazuda se retrouve entraîné dans l'une des courses.",
+    "pt": "Poe Dameron recruta o jovem piloto Kazuda Xiono para se tornar um espião da Resistência e acompanhar a crescente ameaça da Primeira Ordem."
   },
   "type": "scripted",
   "status": "ended",
@@ -1891,6 +1893,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "runtime_minutes": {
       "source": "wikidata"

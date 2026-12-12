@@ -43,7 +43,8 @@
     "zh": "《纸老虎》（英語：Paper Tiger）是2026年上映的美国犯罪片，由詹姆士·葛雷自编自导，亞當·崔佛、史嘉蕾·喬韓森、麥爾斯·泰勒主演。"
   },
   "premise": {
-    "en": "In 1986, a family becomes entangled with the Russian mob."
+    "en": "In 1986, a family becomes entangled with the Russian mob.",
+    "fr": "En voulant profiter du rêve américain, deux frères, Gary et Irwin, se retrouvent liés à la mafia russe. Cette sale affaire va terroriser leur famille, mettant leur relation à rude épreuve, quitte à laisser apparaître la trahison."
   },
   "release_dates": [
     {
@@ -273,6 +274,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

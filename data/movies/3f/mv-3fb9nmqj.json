@@ -107,7 +107,8 @@
     "zh": "《小美人魚》（英語：The Little Mermaid）是1989年由華特迪士尼動畫工作室製作的第28部經典長篇動畫電影，改編自丹麥作家漢斯·克里斯蒂安·安徒生1836年發表的童話《美人魚》。影片講述人魚公主愛麗兒因愛上人類王子，與海巫達成交易、放棄聲音並換取人類雙腿，試圖追求真愛的故事。本片由約翰·馬斯克與羅恩·克萊門茨共同執導，配音陣容包括茱蒂·班森、克里斯托弗·丹尼尔·巴尔奈斯、帕特·卡洛、山姆·E·懷特、傑森·馬丁、露西兒·布里斯、肯尼斯·馬斯與巴迪·哈克特等人，音樂則由亚伦·孟肯負責作曲。"
   },
   "premise": {
-    "en": "Ariel, a teenage mermaid princess, dreams of becoming human. When she falls in love with a human prince named Eric, she strikes a deal with the sea witch Ursula to be with him."
+    "en": "Ariel, a teenage mermaid princess, dreams of becoming human. When she falls in love with a human prince named Eric, she strikes a deal with the sea witch Ursula to be with him.",
+    "fr": "Dans l'océan Atlantique, au royaume d'Atlantica, Ariel, une sirène, mécontente de sa vie sous-marine, est fascinée par le monde humain et en collectionne des artéfacts dans une grotte : avec son meilleur ami Polochon, un poisson-ange, Ariel rend régulièrement visite à Eurêka, un goéland qui la désinforme malencontreusement sur le monde humain. Cependant, le roi Triton, souverain d'Atlantica, a interdit le contact entre le peuple de la mer et les humains."
   },
   "release_dates": [
     {
@@ -445,6 +446,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

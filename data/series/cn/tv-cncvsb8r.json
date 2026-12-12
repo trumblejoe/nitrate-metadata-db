@@ -171,7 +171,8 @@
     "zh": "《大青蛙布偶秀》（英語：The Muppet Show）是一個由吉姆·亨森（Jim Henson）和他的小組製作的布偶（Muppet）所演出的電視節目，播出時間為1976年到1981年。雖然這個具有創意的節目帶有美國風格，吉姆·亨森卻沒有辦法讓這個節目在美國本土製作，而是說服了英國聯合電視網（Associated Television Network）的路·葛瑞德（Lew Grade）讓他在英國製作這個節目。在美國這個節目採用聯賣（syndication）方式播出，在英國則是由獨立電視網（ITV）播出。台灣的中華電視公司曾在約1980年代於每週日上午播出。"
   },
   "premise": {
-    "en": "Led by Kermit the Frog as showrunner and host, the Muppets put on their own variety show, with a rotating slate of guest stars, recurring sketches and musical numbers, while ongoing storylines unfold backstage and in other parts of the venue."
+    "en": "Led by Kermit the Frog as showrunner and host, the Muppets put on their own variety show, with a rotating slate of guest stars, recurring sketches and musical numbers, while ongoing storylines unfold backstage and in other parts of the venue.",
+    "fr": "La série, présentée par Kermit la grenouille dans le rôle du régisseur d’un théâtre, propose une succession de sketches et de numéros musicaux réalisés par les membres de la troupe (les marionnettes Muppets) autour d'une guest star humaine, issue du monde du cinéma, du théâtre ou de la musique."
   },
   "type": "scripted",
   "status": "ended",
@@ -536,6 +537,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

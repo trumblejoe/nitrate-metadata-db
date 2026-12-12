@@ -121,7 +121,8 @@
     "zh": "《復仇者聯盟：史上最強英雄戰隊》（英語：The Avengers: Earth's Mightiest Heroes）是漫威漫畫以其旗下的超級英雄隊伍復仇者為題材的美國動畫，預計製作五十二話。2010年秋天，由迪士尼微型先播放全部二十集的迷你卡通。"
   },
   "premise": {
-    "en": "Iron Man, the Hulk, Thor, Ant-Man and Wasp band together as the Avengers, a team of superheroes later joined by more heroes such as Captain America, Black Panther and Hawkeye."
+    "en": "Iron Man, the Hulk, Thor, Ant-Man and Wasp band together as the Avengers, a team of superheroes later joined by more heroes such as Captain America, Black Panther and Hawkeye.",
+    "fr": "Les plus dangereux super-vilains se sont échappés des prisons les mieux gardées comme la Voûte. Pour leur faire face, cinq des plus puissants super-héros de la terre forment une alliance qui combattra le mal : ce sont les Vengeurs.\n\nÀ leur tête on retrouve l'ingénieur de génie Tony Stark, accompagné de l'Homme-fourmi, du dieu Thor, de Hulk et de Janet Van Dyne. Ils seront rejoints plus tard par Captain America, Œil-de-faucon et le mystérieux T'Challa, alias la Panthère noire."
   },
   "type": "scripted",
   "status": "ended",
@@ -2430,6 +2431,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

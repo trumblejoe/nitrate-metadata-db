@@ -52,7 +52,9 @@
     "zh": "《我演洛奇》（英語：I Play Rocky）是2026年上映的美国传记劇情片，还原了1976年电影《洛奇》的制作过程。电影由彼得·法拉利执导，彼得·甘布尔编剧，演出阵容包括安东尼·伊波利托、史帝芬·詹姆士、安娜蘇菲亞·羅伯、麥·迪倫、P·J·拜恩、托比·凯贝尔、特雷西·萊特、傑·杜普拉斯和罗伯特·摩根。"
   },
   "premise": {
-    "en": "A young Sylvester Stallone battles a tumultuous production to play the title character of Rocky, the film he wrote himself."
+    "en": "A young Sylvester Stallone battles a tumultuous production to play the title character of Rocky, the film he wrote himself.",
+    "es": "La dura lucha y el viaje a contracorriente de un joven y desconocido Sylvester Stallone en la década de 1970. Viviendo en la pobreza y enfrentando rechazos continuos de los estudios de Hollywood, Stallone escribe el guion de Rocky, la historia definitiva de un perdedor (underdog). A pesar de recibir ofertas económicas por el texto, se niega a venderlo a menos que le permitan protagonizar la película. Esto sigue su obstinada apuesta consigo mismo para sacar adelante el proyecto, y conseguir el papel de su vida como Rocky Balboa.",
+    "fr": "Jeune acteur inconnu au parcours et au physique atypique, Sylvester Stallone décide d'écrire, au milieu des années 1970, le scénario d'un film sur la boxe. En s'inspirant notamment de plusieurs boxeurs — dont Chuck Wepner — il développe l'histoire de Rocky Balboa. En grande difficulté financière, il ne veut cependant pas vendre son script à n'importe qui et exige surtout de tenir le rôle principal. Il va devoir batailler pour mener à bien son projet."
   },
   "release_dates": [
     {
@@ -354,6 +356,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

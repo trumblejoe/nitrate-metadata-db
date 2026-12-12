@@ -37,7 +37,9 @@
     "uk": "«Роза» (нім. Rose) — німецькомовна драма 2026 року режисера Маркуса Шляйнцера, який написав сценарій у співавторстві з Александером Бромом. Дія відбувається у XVII столітті: до відлюдного протестантського села приходить загадковий солдат Роза (Сандра Гюллер) — жінка, що видає себе за чоловіка. Вона називає себе спадкоємицею давно занедбаного хутора і показує підозріливим селянам документ на підтвердження свого права."
   },
   "premise": {
-    "en": "In the 17th century, Rose, a mysterious soldier and a woman disguised as a man, appears in a secluded Protestant village. She declares herself the heir of a long-abandoned farmstead and produces a document to support her claim to the suspicious villagers."
+    "en": "In the 17th century, Rose, a mysterious soldier and a woman disguised as a man, appears in a secluded Protestant village. She declares herself the heir of a long-abandoned farmstead and produces a document to support her claim to the suspicious villagers.",
+    "es": "A principios del siglo XVII, un misterioso soldado llega a un aislado pueblo protestante de Alemania afirmando ser el heredero de una granja abandonada. Aunque demuestra ser un buen hombre y se integra en la comunidad, las sospechas de los aldeanos sobre su identidad aumentan y obligan a un ajuste de cuentas.",
+    "fr": "Alors que la guerre de Trente Ans vient de s'achever, Rose, une femme habillée comme un soldat, arrive dans un village protestant reculé, affirmant être l’héritière disparue d’un domaine laissé à l'abandon. Bien qu'elle présente des documents pour étayer ses dires, les villageois, qui ignorent tout de son véritable sexe, réagissent avec prudence et suspicion. Cherchant la stabilité et un endroit où vivre, Rose tente de s’intégrer à cette communauté méfiante, acceptant même de se marier avec Suzanna, la fille d’un fermier influent au risque de se faire démasquer."
   },
   "release_dates": [
     {
@@ -237,6 +239,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

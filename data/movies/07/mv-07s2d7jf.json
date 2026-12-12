@@ -17,7 +17,8 @@
     "sv": "Maserati: The Brothers är en amerikansk-italiensk biografisk dramafilm från 2026 i regi av Robert Moresco."
   },
   "premise": {
-    "en": "The story of the Maserati brothers."
+    "en": "The story of the Maserati brothers.",
+    "fr": "En 1914, les frères Maserati fondent leur propre entreprise automobile. Malgré la rivalité avec les concurrents, Ferrari et Lamborghini, ils vont en faire un constructeur automobile de luxe renommé."
   },
   "release_dates": [
     {
@@ -157,6 +158,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

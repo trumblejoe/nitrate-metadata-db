@@ -74,7 +74,9 @@
     "sv": "Dharma & Greg är en amerikansk situationskomedi som visades på TV-bolaget ABC 1997–2002. Totalt gjordes 119 avsnitt under de fem säsongerna."
   },
   "premise": {
-    "en": "Dharma and Greg Montgomery are polar opposites, yet they married on their first date, and now must make their culture-clash marriage work."
+    "en": "Dharma and Greg Montgomery are polar opposites, yet they married on their first date, and now must make their culture-clash marriage work.",
+    "es": "La instructora de yoga espiritual Dharma, y el abogado Greg se casan en su primera cita a pesar de ser completamente opuestos. Ellos pelean según puntos de vista diferentes, lo que lo lleva a la comedia. Greg nació y fue criado como un republicano conservador. Estudió en Harvard como pre-abogado y luego en Stanford como abogado. Una vez graduado, él fue a trabajar a la Oficina de Abogados de EE. UU. como Asegurador Federal en San Francisco. Conoce a Dharma, quien era instructora de yoga y que había crecido con padres hippies. Ellos se vieron una vez de niños en una estación del Subterráneo. Una vez que crecieron, ellos se encontraron el uno para el otro, y Dharma hizo el primer movimiento y encontró a Greg. Él se enamora a primera vista, se fugan y se casan. Los padres de Dharma y Greg son totalmente diferentes. Pero con el tiempo los padres aprenden a caerse bien, causando una mezcla única de familia.",
+    "fr": "À San Francisco, Dharma, fille de hippies, professeure de yoga, adepte de New Age, et Greg, procureur issu d'un milieu très conservateur et bourgeois, tombent amoureux et se marient le jour-même de leur rencontre. La cohabitation des deux familles, on ne peut plus opposées, va engendrer toutes sortes de situations comiques."
   },
   "type": "scripted",
   "status": "ended",
@@ -5679,6 +5681,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

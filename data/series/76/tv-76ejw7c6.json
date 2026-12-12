@@ -96,7 +96,9 @@
     "uk": "Уряд (Borgen) (данська вимова: [ˈpɒˀwn̩]) — данський політичний драматичний телесеріал, знятий за сценарієм Адама Прайса, у співавторстві з Єппе Гєрвігом Грамом та Тобіасом Ліндхольмом. Серіал створений Данським радіо (DR) — суспільним мовником, який раніше випускав The Killing. У Данії «Борген» або «Замок» — це неофіційна назва палацу Крістіансборг, де розташовані всі три гілки влади Данії: парламент, канцелярія прем'єр-міністра та Верховний суд, і часто використовується як термін для позначення парламенту Данії (Фолькетинг)."
   },
   "premise": {
-    "en": "Against all the odds, Birgitte Nyborg Christensen, a minor centrist politician, becomes the first female prime minister of Denmark. Around her are a TV1 news anchor, a spin doctor, the channel's news editor, her husband Phillip and a journalist, all caught up in the workings of Danish power."
+    "en": "Against all the odds, Birgitte Nyborg Christensen, a minor centrist politician, becomes the first female prime minister of Denmark. Around her are a TV1 news anchor, a spin doctor, the channel's news editor, her husband Phillip and a journalist, all caught up in the workings of Danish power.",
+    "fr": "Borgen (« le Château ») est le surnom que les Danois donnent au siège du Parlement et aux bureaux du Premier ministre, situés au château de Christiansborg à Copenhague.\n\nCheffe du Parti centriste au caractère bien trempé, Birgitte Nyborg devient contre toute attente Première ministre. Mais une fois à la tête du gouvernement, une question ne tarde pas à tarauder Birgitte Nyborg : jusqu’où peut-on aller pour garder le pouvoir ? Au fil des épisodes, Birgitte réalise que concilier vie privée et vie professionnelle ainsi que ses idéaux et les sacrifices politiques nécessaires n'est pas chose aisée, surtout lorsque l'on est Première ministre.",
+    "pt": "Birgitte Nyborg, a líder do partido centrista Os Moderados (De Moderate), é uma política de personalidade forte que, contra todas probabilidades, se torna a primeira mulher do governo executivo da Dinamarca. Como primeira-ministra, Birgitte Nyborg defronta-se logo com uma questão: até onde se pode ir para manter o poder? Ao longo dos episódios, ela vai percebendo que conciliar a vida pessoal e a vida profissional, bem como os seus ideais e os sacrifícios políticos necessários, não é fácil, especialmente quando se é chefe do governo executivo. Paralelamente, explora-se a relação entre os meios de comunicação social e o poder político, que se condicionam mutuamente."
   },
   "type": "scripted",
   "status": "ended",
@@ -2947,6 +2949,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "runtime_minutes": {
       "source": "wikidata"

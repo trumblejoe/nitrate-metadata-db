@@ -85,7 +85,8 @@
     "uk": "«Злюки бобри» (англ. «The Angry Beavers») — американський мультсеріал компанії «Nickelodeon» про двох братів-бобрів: Норберта і Деґґета."
   },
   "premise": {
-    "en": "Norbert and Daggett Beaver, two young anthropomorphic beaver brothers, move out of their parents' home to live as bachelors in the forest near the town of Wayouttatown, Oregon, where they get into zany hijinks."
+    "en": "Norbert and Daggett Beaver, two young anthropomorphic beaver brothers, move out of their parents' home to live as bachelors in the forest near the town of Wayouttatown, Oregon, where they get into zany hijinks.",
+    "fr": "À la naissance de leurs petites sœurs, Daggett et Norbert, deux frères castors, sont mis à la porte de chez eux par leurs parents. Ils vivent désormais dans leur propre barrage. Leurs aventures montrent leurs défauts, mais mettent souvent en valeur leur amour fraternel."
   },
   "type": "scripted",
   "status": "ended",
@@ -3467,6 +3468,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

@@ -95,7 +95,9 @@
     "zh": "《基伊與埃斯托帕歷險記》（葡萄牙語：As Aventuras de Gui & Estopa）是由動畫師兼作家瑪莉安娜·卡爾塔比亞諾（Mariana Caltabiano）創作的巴西動畫系列，於2009年至2017年在巴西卡通頻道播放。"
   },
   "premise": {
-    "en": "A satire of popular cartoons, told through slapstick and nonsense comedy."
+    "en": "A satire of popular cartoons, told through slapstick and nonsense comedy.",
+    "es": "La serie narra las desventuras de Gui & Estopa, dos jóvenes perros antropomorfos y sus amigos, la perrita Croquet, el pitbull Piti, la chica Fifí y el ratón Riba. Los personajes se originaron en el sitio Iguinho perteneciente a IG, en que el personaje Gui tomó el nombre del sitio.",
+    "fr": "La série raconte les mésaventures d'un westie nommé Gui « Iguinho », un chien graisse nommé Estopa et de ses amis."
   },
   "type": "scripted",
   "countries": [
@@ -387,6 +389,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

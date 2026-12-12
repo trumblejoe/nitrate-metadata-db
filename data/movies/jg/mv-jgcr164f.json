@@ -108,7 +108,8 @@
     "zh": "《美女與野獸》（英語：Beauty and the Beast）是1991年由華特迪士尼動畫工作室製作的第30部長篇動畫電影，亦為迪士尼文藝復興時期第三部作品。本片改編自法國作家珍妮-瑪麗·勒普蘭斯·德博蒙於1756年發表的童話《美女與野獸》，並受到1946年同名電影的啟發。本片由加里·特魯茨代爾與柯克·維斯共同執導，唐·哈恩製作，琳达·沃尔夫顿編劇。主要配音陣容包括佩吉·奧哈拉、羅比·班森、理查德·懷特、傑利·歐貝屈及安吉拉·蘭斯伯里等人。劇情講述一位因魔法而變成野獸的王子，以及被困於城堡的僕人們。年輕女子貝兒進入城堡後逐漸改變野獸的內心，使其學會愛與被愛。唯有在魔法玫瑰最後一片花瓣凋落前獲得真愛，詛咒方能解除，否則王子將永遠維持野獸形態。"
   },
   "premise": {
-    "en": "In 18th-century France, a selfish prince is cursed to remain a beast forever unless he can earn the love of Belle, a spirited young woman, before the final petal falls from his enchanted rose."
+    "en": "In 18th-century France, a selfish prince is cursed to remain a beast forever unless he can earn the love of Belle, a spirited young woman, before the final petal falls from his enchanted rose.",
+    "fr": "Le prologue terminé, apparaît un petit village provincial français que l'on peut présumer dater du XVIIIe siècle. Une forêt ancienne, sombre et en partie montagneuse jouxte les lieux. Belle est une adolescente qui vit avec son père Maurice dans une maison à l'écart du centre-ville. Elle est une lectrice assidue et une rêveuse romantique. Les habitants, tous pris dans leurs activités, ne la comprennent pas. Sa grande passion pour la lecture est un passe-temps qu'ils ne partagent pas. Tandis que les villageois vaquent à leurs occupation, Belle se rend chez le libraire afin de lui rendre un ouvrage qu'elle a terminé de lire en une nuit."
   },
   "release_dates": [
     {
@@ -439,6 +440,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

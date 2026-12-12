@@ -83,7 +83,8 @@
     "zh": "《聚散離合》（英語：Home and Away）是澳洲第二長壽的肥皂劇，自1988年1月17日起，於星期日晚上黃金時段在七號電視網播放。故事發生於新南威爾斯一個虛構的地方——夏日海灣（Summer Bay），講述當地居民的軼事，最初圍繞弗萊徹家（Fletcher Family）兩夫婦湯姆·弗萊徹和皮帕·羅斯，及他們5名收養回來的子女——弗蘭克·摩根、卡莉·莫里斯、林恩·達文波特、史蒂芬·馬西森和莎莉·弗萊徹，從大城市遷往臨海小鎮的生活點滴。"
   },
   "premise": {
-    "en": "In Summer Bay, a fictional seaside town in New South Wales, the lives and loves of the residents intertwine. Tom and Pippa Fletcher move from the city with their five foster children to the Summer Bay House to run the local caravan park, and soon take in a sixth foster child, Bobby Simpson."
+    "en": "In Summer Bay, a fictional seaside town in New South Wales, the lives and loves of the residents intertwine. Tom and Pippa Fletcher move from the city with their five foster children to the Summer Bay House to run the local caravan park, and soon take in a sixth foster child, Bobby Simpson.",
+    "fr": "Ce feuilleton met en scène les joies, les ruptures, les espoirs et les mésaventures des locataires d'une petite résidence de Summer Bay, une ville côtière et fictive de la Nouvelle-Galles du Sud en Australie."
   },
   "type": "scripted",
   "first_aired": "1988-01-17",
@@ -370,6 +371,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

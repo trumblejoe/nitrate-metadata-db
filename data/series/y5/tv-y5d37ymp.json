@@ -96,7 +96,8 @@
     "zh": "《天赐》（英語：Kyle XY，又译《神奇小子》、《神秘男孩》）是一部由美国ABC电视台2006年开始播出的科幻悬疑电视连续剧。"
   },
   "premise": {
-    "en": "A teenage boy awakens naked in a forest outside Seattle, Washington, with amnesia and no belly button. Taken in by a family who name him Kyle, he tries to solve the puzzles of who he is and why he has no memory before that day."
+    "en": "A teenage boy awakens naked in a forest outside Seattle, Washington, with amnesia and no belly button. Taken in by a family who name him Kyle, he tries to solve the puzzles of who he is and why he has no memory before that day.",
+    "fr": "Un jeune homme se réveille, entièrement nu, près de Viktor Falls, dans la forêt non loin de Seattle. Il n'a pas le moindre souvenir, et semble aussi ignorant qu'un nouveau-né. Il présente également des particularités étranges aussi bien sur le plan physique que mental.\n\nPlacé dans un centre de détention pour jeunes délinquants, il rencontre le docteur Nicole Trager, qui, fascinée par les aptitudes de ce jeune homme qu'elle baptise Kyle, décide de l'héberger de façon temporaire, contre l'avis de son mari et de ses deux enfants."
   },
   "type": "scripted",
   "status": "ended",
@@ -2379,6 +2380,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

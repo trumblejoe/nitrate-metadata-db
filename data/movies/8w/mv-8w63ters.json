@@ -14,7 +14,8 @@
     "ru": "«Над бездной» (англ. Above the Below) — британский фильм-выживание, снятый Идрисом Эльбой совместно с Мартином Оуэном. В основу сценария, написанного Элизабет Моррис, Мэттом Митчеллом и Вики Сарджент лёг рассказ Оуэна. Главные роли в фильме исполнили Эльба, Кейтлин Фицджеральд и Хиро Файнс-Тиффин. Вышел фильм в широкий прокат в декабре 2026 года."
   },
   "premise": {
-    "en": "Three astronauts are trapped in their capsule as it sinks in the ocean."
+    "en": "Three astronauts are trapped in their capsule as it sinks in the ocean.",
+    "fr": "Trois astronautes — Jackson, Brooks et Rhodes — rentrent sur Terre après une mission spatiale. Leur vaisseau est cependant dévié de sa trajectoire durant la rentrée atmosphérique. Privés de toute communication, ils luttent pour leur survie alors que leur capsule sombre dans l'océan."
   },
   "release_dates": [
     {
@@ -116,6 +117,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

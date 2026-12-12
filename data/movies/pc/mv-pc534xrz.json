@@ -78,7 +78,9 @@
     "zh": "《公民凯恩》（英語：Citizen Kane，港澳台、星馬译《大国民》）是奥森·威尔士于1940年拍摄，1941年由美国RKO（雷电华）电影公司出品的剧情片。影片讲述报业大王查爾斯·福士特·凱恩的一生。由奥森·威尔士担任导演、制片、编剧（之一）以及主演。曾获得1941年美国电影科学与艺术学院奖（即奥斯卡奖）九项提名，并最终获得最佳原著剧本奖。"
   },
   "premise": {
-    "en": "A quasi-biographical examination of the life and legacy of Charles Foster Kane, a composite figure drawn from American media barons and tycoons."
+    "en": "A quasi-biographical examination of the life and legacy of Charles Foster Kane, a composite figure drawn from American media barons and tycoons.",
+    "fr": "Au début des années 1940, Charles Foster Kane meurt dans son manoir de Xanadu, vaste domaine palatial de Floride, en prononçant dans un dernier souffle « rosebud » (bouton de rose) et en laissant échapper de ses mains une boule à neige. Une nécrologie en forme d'actualités cinématographiques raconte l'histoire de la vie de Kane, un éditeur de journaux extrêmement riche. La mort de Kane fait sensation dans le monde entier et le journaliste Jerry Thompson a pour mission de découvrir le sens du mot « Rosebud ». Est-ce un lieu caché ou le surnom d'une femme ? Pour percer le mystère, Thompson va rencontrer tous ceux qui ont connu Kane, amis et associés qui, tous, sont devenus des vieillards. Ces interviews sont accompagnées à chaque fois de flashbacks qui lèvent toujours un peu plus le voile sur sa vie.",
+    "pt": "Citizen Kane é, supostamente, baseado na vida do magnata do jornalismo William Randolph Hearst (publicamente, Welles negava), e conta a história de Charles Foster Kane, um menino pobre que acaba se tornando um dos homens mais ricos do mundo."
   },
   "release_dates": [
     {
@@ -492,6 +494,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "release_dates": {
       "source": "wikidata"

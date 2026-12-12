@@ -125,7 +125,8 @@
     "zh": "《拯救大兵瑞恩》（英語：Saving Private Ryan，香港、马来西亚译《雷霆救兵》，新加坡、台湾译《抢救雷恩大兵》）是一部於1998年上映的美國戰爭片，由史蒂芬·史匹柏執導，羅勃·羅達特編劇。主演包括汤姆·汉克斯、湯姆·賽斯摩、爱德华·伯恩斯及巴里·佩珀，劇情描述諾曼第登陸後，搶救二等兵雷恩的故事。"
   },
   "premise": {
-    "en": "In Normandy in 1944, during World War II, Captain John Miller leads a group of soldiers on a mission to find Private James Francis Ryan and bring him home safely after his three brothers have been killed in action."
+    "en": "In Normandy in 1944, during World War II, Captain John Miller leads a group of soldiers on a mission to find Private James Francis Ryan and bring him home safely after his three brothers have been killed in action.",
+    "fr": "Un vétéran américain de la Seconde Guerre mondiale, maintenant âgé, visite en France le cimetière américain de Colleville-sur-Mer. Accompagné de sa famille et de ses petits-enfants, le viel homme, alors qu'il s'arrête devant une pierre tombale, tombe à genoux sous le coup de l'émotion et commence à se remémorer ses souvenirs de guerre."
   },
   "release_dates": [
     {
@@ -536,6 +537,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

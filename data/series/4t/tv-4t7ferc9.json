@@ -60,7 +60,8 @@
     "zh": "《爆笑超市》（英語：Superstore）是一部由賈斯汀·史匹澤開創，於2015年11月30日在NBC開播的情景喜劇，並由《醜女貝蒂》艾美莉卡·弗利拉主演並身兼製作。2020年2月，續訂第六季，於2020年10月29日播放。"
   },
   "premise": {
-    "en": "A group of employees work at Cloud 9, a big-box retail store in St. Louis, Missouri."
+    "en": "A group of employees work at Cloud 9, a big-box retail store in St. Louis, Missouri.",
+    "fr": "Superstore raconte le quotidien, avec ses aléas, des employés cosmopolites d'un grand magasin de la chaîne fictive Cloud 9, installé dans la banlieue de Saint-Louis (Missouri)."
   },
   "type": "scripted",
   "status": "ended",
@@ -7907,6 +7908,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

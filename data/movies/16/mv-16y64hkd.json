@@ -111,7 +111,8 @@
     "zh": "《美食总动员》（英語：Ratatouille，香港译《五星级大鼠》，星馬、台湾译《料理鼠王》）是2007年的美国電腦动画電影，也是皮克斯动画工作室制作的第八部动画长片。电影由简·皮克瓦及布拉德·伯德執導，华特迪士尼影片发行，2007年6月29日在美国上映。電影主題讲述一隻立志想当大厨的老鼠小米，为实现梦想与在巴黎餐馆擔任清潔工的小林合作；而片名Ratatouille則源自法國名菜普羅旺斯雜燴。"
   },
   "premise": {
-    "en": "In Paris, Remy, a young rat, dreams of becoming a chef at Auguste Gusteau's restaurant, and tries to achieve his goal by forming an unlikely alliance with the restaurant's garbage boy, Alfredo Linguini."
+    "en": "In Paris, Remy, a young rat, dreams of becoming a chef at Auguste Gusteau's restaurant, and tries to achieve his goal by forming an unlikely alliance with the restaurant's garbage boy, Alfredo Linguini.",
+    "fr": "Rémy, un jeune rat, vit dans la campagne française avec son père Django, son frère Émile, et un clan de rats, dans le grenier d'une dame à la retraite. Contrairement aux membres de sa famille, Rémy est un admirateur de la grande cuisine. Grâce à son odorat très fin, le jeune rat sait quels ingrédients ajouter aux plats pour les rendre meilleurs et plus subtils. Le soir il se rend en cachette dans la cuisine pour lire un livre de recettes du chef cuisinier étoilé Auguste Gusteau, mort peu avant ; celui-ci avait perdu une étoile à cause d'un critique culinaire, Anton Ego, qui s'opposait au principe de Gusteau selon lequel « tout le monde peut cuisiner » et dont le chef a tiré un livre."
   },
   "release_dates": [
     {
@@ -465,6 +466,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

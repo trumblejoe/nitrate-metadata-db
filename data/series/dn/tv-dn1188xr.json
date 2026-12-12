@@ -86,7 +86,10 @@
     "zh": "《這就是我們》（英語：This Is Us）是一部由丹·福吉曼開創，於2016年9月20日在NBC開播的美國電視劇。本劇在2016年–2017年電視季度中，位居新劇開播收視第一位，並在後續集數裡，取得相當好的成績，獲得觀眾廣大的迴響。2017年1月18日，本劇獲第2–4季續訂。"
   },
   "premise": {
-    "en": "Two parents and their three children are followed across several different timeframes as their lives and families unfold."
+    "en": "Two parents and their three children are followed across several different timeframes as their lives and families unfold.",
+    "es": "Jack (Milo Ventimiglia) y Rebecca Pearson (Mandy Moore) son un matrimonio a punto de tener trillizos. Kevin (Justin Hartley) es un actor de moda que, a sus 36 años, atraviesa una crisis personal. Kate (Chrissy Metz) es una chica obsesionada con adelgazar. Por su parte, Randall (Sterling K. Brown) ha encontrado lo que llevaba buscando desde hacía mucho tiempo: a su padre biológico. La pregunta es: ¿qué tienen en común estos cinco personajes?",
+    "fr": "Il y a statistiquement 18 millions d'êtres humains qui partagent le même jour d'anniversaire dans le monde. Mais il existe une famille, répartie entre New York et Los Angeles, dont quatre membres partagent la même date d'anniversaire.",
+    "pt": "A série é uma crônica da relação de um grupo de pessoas que nasceram no mesmo dia. Rebecca e Jack são um casal esperando trigêmeos em Pittsburgh. Kevin é um belo ator de televisão que está cansado de fazer papéis superficiais, Kate é uma mulher obesa que vive uma eterna luta para perder peso e Randall reencontra seu pai biológico que o abandonou quando ele era apenas um bebê recém-nascido."
   },
   "type": "scripted",
   "status": "ended",
@@ -6814,6 +6817,15 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "runtime_minutes": {
       "source": "wikidata"

@@ -109,7 +109,9 @@
     "zh": "《仙履奇缘》（英語：Cinderella，又名《灰姑娘》）是一部由華特迪士尼製作公司於1950年製作並發行的動畫電影，改編自夏爾·佩羅的同名散文童話，為第12部華特迪士尼經典動畫長片。該部電影由威爾斐德·傑克遜、 漢密爾頓·呂斯克和克萊德·傑羅尼米執導。梅克·大衛、 傑里·利文斯頓和阿爾霍夫曼負責創作歌曲，配音陣容包含了艾琳·伍茲、艾莉諾·阿德里、薇娜·費頓、威廉·愛德華·菲利普斯、露西兒·布里斯、榮妲·威廉斯、路易斯·凡·魯頓、吉米·麥克唐納等。"
   },
   "premise": {
-    "en": "Cinderella, the daughter of a widowed aristocrat, is forced to serve her cruel stepmother and two stepsisters, until her fairy godmother grants her the chance to attend the royal ball and meet the prince."
+    "en": "Cinderella, the daughter of a widowed aristocrat, is forced to serve her cruel stepmother and two stepsisters, until her fairy godmother grants her the chance to attend the royal ball and meet the prince.",
+    "fr": "Un livre de contes intitulé Cendrillon s'ouvre et une voix entame la narration du conte. Un châtelain veuf élève tendrement sa fille répondant au nom de Cendrillon. L'homme finit par se remarier avec une dame de son rang, elle-même mère de deux autres filles, Anastasie et Javotte. Mais lorsque le père décède prématurément, la marâtre révèle sa véritable nature : froide et jalouse du charme de Cendrillon, cette dernière est condamnée au rôle de servante et doit accomplir toutes les tâches ménagères, aux profils des intérêts de ses deux détestables belles-sœurs.",
+    "pt": "Cinderella, convive com sua madrasta Lady Tremaine, e suas meias-irmãs não biologicas. Obrigada a trabalhar como criada para a casa, Cinderella tem como seus amigos os animais com que convive. O reino onde mora está agitado, devido ao baile que ocorrerá no castelo, com a presença do príncipe. Lady Tremaine planeja levar suas duas filhas ao baile, com esperança que uma delas case-se com o príncipe. Porém Cinderella não pode ir, mas surpreendentemente surge a Fada-madrinha, que dá a Cinderella um belo vestido. Mas há uma condição: Cinderella tem de voltar antes da meia-noite, ou então a magia acabará."
   },
   "release_dates": [
     {
@@ -482,6 +484,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "release_dates": {
       "source": "wikidata"

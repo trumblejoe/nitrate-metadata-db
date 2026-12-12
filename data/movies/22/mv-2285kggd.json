@@ -121,7 +121,8 @@
     "zh": "《狮子王》（英語：The Lion King）是一部1994年由華特迪士尼長篇動畫製作、由华特迪士尼影片發行的动画史诗歌舞電影，為第32部迪士尼经典动画长片，也是迪士尼文藝復興的第五部作品，該故事從威廉·莎士比亚的《哈姆雷特》取得灵感。"
   },
   "premise": {
-    "en": "Simba, a young lion prince, is exiled from his kingdom after his father, King Mufasa, is murdered by his uncle Scar, who usurps the throne. As he grows up, Simba must decide whether to return home to confront Scar and reclaim his rightful place as king."
+    "en": "Simba, a young lion prince, is exiled from his kingdom after his father, King Mufasa, is murdered by his uncle Scar, who usurps the throne. As he grows up, Simba must decide whether to return home to confront Scar and reclaim his rightful place as king.",
+    "fr": "En Afrique, dans une contrée nommée la Terre des Lions, les lions dirigent le monde animal du haut du Rocher des Lions. Le roi Mufasa et la reine Sarabi, aidés du mandrill Rafiki, chaman et conseiller du roi, présentent leur nouveau-né Simba aux animaux du royaume."
   },
   "release_dates": [
     {
@@ -467,6 +468,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

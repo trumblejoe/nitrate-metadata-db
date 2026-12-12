@@ -129,7 +129,8 @@
     "zh": "《哈利波特：神秘的魔法石》（英語：Harry Potter and the Philosopher's Stone，又名 Harry Potter and the Sorcerer's Stone）是一部於2001年上映的奇幻電影，劇情改編自暢銷作家J·K·羅琳所著，同名奇幻小說《哈利波特》第一冊《哈利波特－神秘的魔法石》，且為「哈利波特系列電影」中的第一部作品。電影為克里斯·哥倫布執導，史提夫·克羅夫斯編劇，丹尼爾·雷德克里夫飾演主角哈利·波特，其他演員包括艾瑪·華森、魯伯特·葛林特、羅比·科特瑞恩以及李察·哈里斯等。"
   },
   "premise": {
-    "en": "Harry Potter discovers that he is a wizard and begins his formal wizarding education in his first year at Hogwarts."
+    "en": "Harry Potter discovers that he is a wizard and begins his formal wizarding education in his first year at Hogwarts.",
+    "fr": "Un soir après un tragique événement, les professeurs Albus Dumbledore, directeur de Poudlard, et Minerva McGonagall, directrice adjointe, attendent Rubeus Hagrid, un demi-géant, gardien des clés et des lieux à Poudlard arriver avec un bébé du nom de Harry Potter. Ce dernier, qui vient de perdre ses parents Lily et James Potter, est déposé chez sa tante Pétunia Dursley, la sœur de Lily et son oncle Vernon. Dumbledore lui souhaite bonne chance."
   },
   "release_dates": [
     {
@@ -575,6 +576,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

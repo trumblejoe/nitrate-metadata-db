@@ -76,7 +76,8 @@
     "zh": "《太空無垠》（英語：The Expanse），是一部美國太空歌劇科幻电视剧集，由馬克·費格斯與霍克·奧斯比開發，改編自詹姆斯·S·A·科里（此為筆名，真名是丹尼爾·亞伯拉罕及泰·弗蘭克）的同名科幻小說《蒼穹浩瀚》小說系列。故事讲述二百年后的未来，人类殖民太阳系。由于重力的影响，太阳系的人类逐渐分成了地球人、火星人和小行星带人，三方彼此之间的关系由于资源的争夺而变得紧张。警探喬米勒（湯馬士·珍 飾演）連同船長詹姆斯荷登（史蒂文·斯崔特 飾演）與他的船員一起揭發了一個威脅秩序和平及人類生存的陰謀。"
   },
   "premise": {
-    "en": "In a future where humanity has colonized the Solar System, United Nations Security Council member Chrisjen Avasarala, cynical detective Josephus Miller, and ship's officer James Holden and his crew unwittingly unravel a conspiracy that threatens the system's fragile peace, while newly discovered alien technology brings existential crises."
+    "en": "In a future where humanity has colonized the Solar System, United Nations Security Council member Chrisjen Avasarala, cynical detective Josephus Miller, and ship's officer James Holden and his crew unwittingly unravel a conspiracy that threatens the system's fragile peace, while newly discovered alien technology brings existential crises.",
+    "fr": "Au XXIVe siècle, le Système solaire est entièrement colonisé. Trois grandes puissances se trouvent impliquées dans une guerre froide : la Terre, appauvrie en ressources et dirigée par les Nations unies ; Mars, colonie devenue indépendante sous l'égide de la République du Congrès martien et disposant de la flotte la plus avancée technologiquement ; enfin, les colonies de la ceinture d'astéroïdes, dont les colons sont surexploités par la Terre et Mars et qui suivent plus ou moins le mouvement indépendantiste de l'Alliance des planètes extérieures (APE)."
   },
   "type": "scripted",
   "status": "ended",
@@ -3967,6 +3968,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

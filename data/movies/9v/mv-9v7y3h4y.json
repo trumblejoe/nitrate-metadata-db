@@ -10,7 +10,8 @@
     "es": "Sacamantecas es una película española de género Thriller dirigida por David Pérez Sañudo y protagonizada por Antonio de la Torre y Patricia López Arnaiz, la película está inspirada en el asesino Juan Díaz de Garayo."
   },
   "premise": {
-    "en": "The story of the serial killer Juan Díaz de Garayo."
+    "en": "The story of the serial killer Juan Díaz de Garayo.",
+    "es": "Álava, finales del siglo XIX: mientras la Tercera guerra carlista agoniza, varias mujeres aparecen estranguladas en las afueras de Vitoria. Ángela Berrosteguieta (Patricia López Arnaiz), hermana de una de las víctimas, llega en busca de justicia, decidida a demostrar que Juan Díaz de Garayo (Antonio de la Torre), un campesino analfabeto, es el responsable de los crímenes. Sin embargo, Pío Pinedo (Josean Bengoetxea), jefe de los alguaciles, se enfrenta a la falta de recursos en tiempos de guerra y a la presión de las autoridades, que prefieren ocultar la creciente ola de asesinatos."
   },
   "release_dates": [
     {
@@ -131,6 +132,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
     },
     "release_dates": {
       "source": "wikidata"

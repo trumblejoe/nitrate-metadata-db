@@ -120,7 +120,8 @@
     "zh": "《哈利波特：阿茲卡班的逃犯》（英語：Harry Potter and the Prisoner of Azkaban）是哈利波特電影系列的第三集，由艾方索·柯朗（Alfonso Cuarón）所執導，2004年上映。除了鄧不利多一角由麥克·詹邦（Michael Gambon）取代已逝的李察·哈里斯（Richard Harris）外，其餘的角色繼續由前兩集的演員擔任。參與本片的人員大部分為上集的原班人馬，其中也包括編劇史蒂芬·克羅夫斯（Steven Kloves）。"
   },
   "premise": {
-    "en": "In his third year at Hogwarts, Harry Potter, with his best friends Ron Weasley and Hermione Granger, sets out to uncover the truth about his past, including the connection that Sirius Black, a recently escaped prisoner of Azkaban, has to Harry and his late parents."
+    "en": "In his third year at Hogwarts, Harry Potter, with his best friends Ron Weasley and Hermione Granger, sets out to uncover the truth about his past, including the connection that Sirius Black, a recently escaped prisoner of Azkaban, has to Harry and his late parents.",
+    "fr": "Un an est passé depuis la Chambre des Secrets et Harry Potter est âgé de 13 ans."
   },
   "release_dates": [
     {
@@ -606,6 +607,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

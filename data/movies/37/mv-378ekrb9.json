@@ -89,7 +89,8 @@
     "zh": "《沉默的羔羊》（英語：The Silence of the Lambs，新加坡公映時譯《迷离谋杀》），是於1991年上映的美國犯罪心理恐怖片，導演為強納森·德米。改編自托马斯·哈里斯1988年的同名小說，主要演員茱蒂·福斯特及安東尼·霍普金斯兩人憑此片成為奧斯卡影后及影帝。電影另獲3項奧斯卡獎－最佳導演、最佳影片及最佳改編劇本，被認為是恐怖片的經典之一，也被广泛认为是美国电影史最佳影片之一。本片的續集《人魔》於2001年上映，隨後有兩部前傳：2002年的《紅龍》及2007年的《人魔崛起》。"
   },
   "premise": {
-    "en": "Clarice Starling, a young FBI trainee, is hunting a serial killer known as Buffalo Bill, who skins his female victims. To catch him, she seeks the advice of the imprisoned Hannibal Lecter, a brilliant psychiatrist and cannibalistic serial murderer."
+    "en": "Clarice Starling, a young FBI trainee, is hunting a serial killer known as Buffalo Bill, who skins his female victims. To catch him, she seeks the advice of the imprisoned Hannibal Lecter, a brilliant psychiatrist and cannibalistic serial murderer.",
+    "fr": "Clarice Starling est une brillante stagiaire du FBI à l'académie de Quantico en Virginie. Bien qu'elle n'ait pas encore terminé ses études, ses compétences sont repérées par Jack Crawford, chef du département des sciences comportementales. Le département est sur la brèche dans le cadre de l'enquête sur un tueur en série sadique — surnommé « Buffalo Bill » par la presse — qui découpe une partie aléatoire de la peau de ses victimes."
   },
   "release_dates": [
     {
@@ -485,6 +486,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

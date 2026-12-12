@@ -105,7 +105,8 @@
     "zh": "《核爆危机》（英語：Jericho，又译为《孤城》、《浩劫餘生》、《小镇危机》或《惊兆》），是美国哥倫比亞廣播公司於2006年推出的一部電視影集。"
   },
   "premise": {
-    "en": "After a nuclear attack on 23 major cities across the contiguous United States, the residents of the small city of Jericho, Kansas, must cope with the aftermath."
+    "en": "After a nuclear attack on 23 major cities across the contiguous United States, the residents of the small city of Jericho, Kansas, must cope with the aftermath.",
+    "fr": "Une attaque nucléaire massive détruit 23 villes américaines et plonge les habitants de Jericho, une petite ville de 5 000 habitants du Kansas, dans le chaos. Ils sont coupés du monde extérieur à la suite d'une panne d'électricité, puis à une impulsion électromagnétique. Menés par le maire Johnston Green et ses deux fils, Eric et Jake Green (personnage central de la série), les habitants de Jericho tâcheront de survivre à l'hiver, qui sera particulièrement rude. Les doutes, les peurs et le désespoir commencent à gagner le petit groupe de survivants. Mais, face à cette épreuve, « le pire comme le meilleur peut surgir en chaque être humain »."
   },
   "type": "scripted",
   "status": "ended",
@@ -2358,6 +2359,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

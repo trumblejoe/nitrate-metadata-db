@@ -30,7 +30,8 @@
     "id": "Beware Boiúna adalah sebuah film horor monster tahun 2026 yang disutradarai oleh Mike P. Nelson dari skenario karya Alan B. McElroy, berdasarkan pada cerita karya Tony Giglio dan McElroy. Film tersebut dibintangi oleh Kiana Madeira, Jessica Rothe, dan Logan Marshall-Green."
   },
   "premise": {
-    "en": "A medical mission deep in the Amazon rainforest encounters a colossal mythical serpent."
+    "en": "A medical mission deep in the Amazon rainforest encounters a colossal mythical serpent.",
+    "es": "Un equipo médico se adentra en la selva amazónica y, tras un accidente fluvial, se topa con desarrolladores y una milicia local, despertando a la Boiúna, un depredador mitológico letal tanto en tierra como en agua en una lucha por la supervivencia."
   },
   "release_dates": [
     {
@@ -173,6 +174,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
     },
     "release_dates": {
       "source": "wikidata"

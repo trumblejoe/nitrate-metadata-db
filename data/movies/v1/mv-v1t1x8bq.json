@@ -239,7 +239,8 @@
     "zh": "《哈利波特：死神的聖物Ⅰ》（英語：Harry Potter and the Deathly Hallows – Part 1）根據J·K·罗琳所寫的哈利波特小說系列的第七本《哈利·波特与死亡圣器》改编。此書是唯一一本被改編拍成兩套電影的小說，這兩套電影為哈利波特系列電影中第七及第八部電影，亦是該系列的最後兩部。導演繼續由拍攝第五、六集的導演——大衛·葉斯執導。這兩套電影由華納兄弟發行，第一部以2D版本上映，而第二部則以3D及2D兩種版本。另外，兩部電影亦推出IMAX版本。"
   },
   "premise": {
-    "en": "Asked by Albus Dumbledore to find and destroy the Horcruxes, Lord Voldemort's secret to immortality, Harry Potter sets out on the task."
+    "en": "Asked by Albus Dumbledore to find and destroy the Horcruxes, Lord Voldemort's secret to immortality, Harry Potter sets out on the task.",
+    "fr": "Harry, Ron et Hermione décident de se lancer dans la quête de la destruction des horcruxes."
   },
   "release_dates": [
     {
@@ -708,6 +709,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

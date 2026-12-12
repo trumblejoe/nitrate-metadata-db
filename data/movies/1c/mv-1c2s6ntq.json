@@ -77,7 +77,8 @@
     "zh": "《幻想曲》（英語：Fantasia）是華特迪士尼公司1940年製作的一部美國動畫音乐动画片，屬多段式電影。迪士尼經典動畫長片系列第3部作品。这部影片主要由八部古典音乐组成，演奏者是费城交响乐团，指挥是列奥波尔德·斯托科夫斯基。配合音乐的动画的内容有些是抽象性的图像，有些則是故事性的。影片中某些部分还用了斯托科夫斯基和交响乐团的現場演奏實際畫面。迪姆斯·泰勒在影片中擔任主講人。"
   },
   "premise": {
-    "en": "Eight animated segments are set to pieces of classical music, each introduced in live action by a master of ceremonies."
+    "en": "Eight animated segments are set to pieces of classical music, each introduced in live action by a master of ceremonies.",
+    "fr": "Le film est composé de sept séquences illustrant huit morceaux de musique classique, réorchestrés et dirigés par le chef d'orchestre Leopold Stokowski à la tête de l'Orchestre de Philadelphie. La dernière séquence illustre deux morceaux, et un intermède sépare les séquences 4 et 5. Chaque séquence est précédée d'une courte introduction où l'orchestre est visible en ombre chinoise."
   },
   "release_dates": [
     {
@@ -484,6 +485,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

@@ -77,7 +77,9 @@
     "zh": "《時空怪客》（英語：Quantum Leap）是全國廣播公司於1989年3月到1993年5月之間播映的科幻電視影集，一共播出了97集。"
   },
   "premise": {
-    "en": "Physicist Dr. Sam Beckett believes he has found a way to travel through time and tests it on himself, only to vanish into spacetime. His consciousness now leaps into the bodies of other people along his own timeline, and to return home he must change past events to correct the course of the future. His only guide is his best friend Al Calavicci, who appears as a hologram that only Sam can see."
+    "en": "Physicist Dr. Sam Beckett believes he has found a way to travel through time and tests it on himself, only to vanish into spacetime. His consciousness now leaps into the bodies of other people along his own timeline, and to return home he must change past events to correct the course of the future. His only guide is his best friend Al Calavicci, who appears as a hologram that only Sam can see.",
+    "fr": "En 1995, le docteur Samuel Beckett dit « Sam », scientifique de génie, émet l'hypothèse qu'il est possible de voyager dans le temps au cours de sa propre vie. Voulant prouver que sa théorie est juste, il tente l'expérience sur lui-même en entrant dans un accélérateur temporel qu'il a créé. Mais cela tourne mal : désormais, Sam saute d'une époque à une autre, au cours de la seconde moitié du XXe siècle aux États-Unis, prenant l'identité et l'apparence d'une personne différente à chacune de ses étapes.",
+    "pt": "Acreditando na possibilidade de poder viajar no tempo, Dr. \"Sam\" Beckett, entra numa máquina do tempo e inicia uma viagem intemporal. Sam além de viajar no tempo, em cada salto que dá, encarna uma nova pessoa. Enfrenta reflexos no espelho que não são o seu e, para poder seguir em frente para outro tempo, tem sempre de completar uma missão naquele corpo. Ao seu lado há \"Al\", um observador do seu tempo, em forma de holograma, que apenas ele pode ver e ouvir. Nas suas viagens vai aproveitando para mudar na história as coisas que estavam mal, sempre na esperança de que o seu próximo salto, fosse um salto para casa."
   },
   "type": "scripted",
   "status": "ended",
@@ -4239,6 +4241,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "runtime_minutes": {
       "source": "wikidata"

@@ -153,7 +153,8 @@
     "pt": "The Godfather  é um filme de crime e drama policial de 1972, dirigido por Francis Ford Coppola, produzido nos Estados Unidos e baseado no livro homônimo de Mario Puzo, com o roteiro escrito por ambos. Primeira parte da trilogia The Godfather, narra a história da família Corleone sob o comando do patriarca Vito Corleone, de 1945 a 1955, concentrando-se na transformação de seu filho mais novo, Michael Corleone, de relutante forasteiro da família a implacável chefe da Máfia. É estrelado por Marlon Brando, Al Pacino, James Caan, Richard Castellano, Robert Duvall, Sterling Hayden, John Marley, Richard Conte e Diane Keaton."
   },
   "premise": {
-    "en": "The Corleone family lives under its patriarch, Vito Corleone, while his youngest son, Michael, stands as a reluctant outsider to the family's Mafia business."
+    "en": "The Corleone family lives under its patriarch, Vito Corleone, while his youngest son, Michael, stands as a reluctant outsider to the family's Mafia business.",
+    "fr": "À la fin de l’été 1945, dans sa résidence de Long Island dans l’État de New York, Don Vito Corleone, surnommé le « Parrain », est le chef de la famille Corleone, une organisation criminelle appartenant à la mafia américaine. Entouré de toute sa famille et d'invités, le Don organise chez lui le mariage de sa fille Constanzia (dite « Connie ») à Carlo Rizzi, un des bookmaker de la « famille » Corleone."
   },
   "release_dates": [
     {
@@ -418,6 +419,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

@@ -32,7 +32,9 @@
     "tr": "Elsinore, yönetmenliğini Simon Stone'un üstlendiği başrollerinde Andrew Scott ve Olivia Colman'ın yer aldığı 2026 çıkışlı Birleşik Krallık-ABD-İtalya ortak yapımı sinema filmi."
   },
   "premise": {
-    "en": "In the last months of his life, as he is dying from AIDS, the Scottish actor Ian Charleson performs as Hamlet at London's Royal National Theatre."
+    "en": "In the last months of his life, as he is dying from AIDS, the Scottish actor Ian Charleson performs as Hamlet at London's Royal National Theatre.",
+    "es": "La película retrata la vida del actor Ian Charleson —en particular, sus interpretaciones de Hamlet en el National Theatre durante los últimos meses de su vida— y los desafíos que afrontó al preparar y representar el papel mientras estaba gravemente enfermo de sida.",
+    "fr": "L'acteur Ian Charleson se prépare à jouer Hamlet au Royal National Theatre alors qu'il se bat contre le sida."
   },
   "release_dates": [
     {
@@ -297,6 +299,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

@@ -75,7 +75,8 @@
     "zh": "《小不列颠》（英語：Little Britain）是一部基于英国角色的电视剧，每集以连续喜剧小品的形式展现。它最初是英国广播公司的广播剧，后来被改编并登上荧幕。剧本由笑星二人组戴维·沃廉姆斯和马修·卢卡斯创作，并由该二人主演。剧作的标题是“小英格兰”和“大不列颠”两个词组的融合，小不列颠其实也是伦敦一个维多利亚式建筑的街区。"
   },
   "premise": {
-    "en": "Presented by a narrator as a guide to British society for non-British people, these sketches offer exaggerated parodies of British people from all walks of life. Recurring characters include Andy Pipkin, who falsely claims to need a wheelchair to gain the attention of his carer Lou Todd; Daffyd Thomas, who claims to be the only gay in the village; and Vicky Pollard, a working-class teenager given to anti-social behaviour."
+    "en": "Presented by a narrator as a guide to British society for non-British people, these sketches offer exaggerated parodies of British people from all walks of life. Recurring characters include Andy Pipkin, who falsely claims to need a wheelchair to gain the attention of his carer Lou Todd; Daffyd Thomas, who claims to be the only gay in the village; and Vicky Pollard, a working-class teenager given to anti-social behaviour.",
+    "fr": "Au travers de sketches mettant en scène des personnages plus délirants les uns que les autres, cette série brosse un portrait au vitriol des travers de la société britannique."
   },
   "type": "scripted",
   "status": "ended",
@@ -937,6 +938,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

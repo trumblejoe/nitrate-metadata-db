@@ -63,7 +63,8 @@
     "zh": "《马可波罗》（英語：Marco Polo）是一部由溫斯坦影業制作，在Netflix上首播的电视剧，主要讲述马可·波罗在忽必烈王朝发生的一系列故事，第一季于2014年12月12日發布。"
   },
   "premise": {
-    "en": "The young Marco Polo spends his early years in the court of Kublai Khan, the Khagan of the Mongol Empire and founder of the Yuan dynasty."
+    "en": "The young Marco Polo spends his early years in the court of Kublai Khan, the Khagan of the Mongol Empire and founder of the Yuan dynasty.",
+    "fr": "Marco Polo est amené par son père à la cour du grand Kubilai Khan qui a déjà conquis de nombreux pays d'Orient et l'ensemble de la Chine à l'exception du Sud, toujours dirigé par la dynastie Song. Marco pénètre alors dans un univers où dominent cupidité, trahison, intrigues sexuelles et rivalités, et doit faire preuve d'ingéniosité pour gagner la confiance du Khan et l'accompagner dans sa quête féroce pour régner sur le Sud de la Chine. Il apprend le Kung-fu auprès d'un maître des Monts Wudang."
   },
   "type": "scripted",
   "status": "ended",
@@ -1850,6 +1851,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "status": {
       "source": "wikidata"

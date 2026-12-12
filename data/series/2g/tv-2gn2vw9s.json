@@ -144,6 +144,10 @@
     "uk": "Кріт або Кротик (чес. Krtek) — мультсеріал, а також анімаційний персонаж, створений чеським художником Зденеком Мілером. Перша серія була показана в Празі, в 1957 році. Вона була присвячена переробці льону («Як кріт штанці знайшов»). Це була єдина серія, де використовувалася мова. Всі інші серії були озвучені тільки окликами, щоб їх міг зрозуміти глядач із будь-якої держави. В своєму інтерв'ю присвяченому цьому мультфільму Зденек Мілер сказав:",
     "zh": "《鼹鼠的故事》（捷克语：Krteček，又译“小鼴鼠妙妙奇遇記”或“小鼴鼠”）是捷克斯洛伐克艺术家兹德涅克·米莱尔创作的卡通片，于1956年在布拉格首映。"
   },
+  "premise": {
+    "en": "An endearing little mole takes in the world around it, voicing its feelings in short exclamations rather than words.",
+    "fr": "L’histoire d’une petite taupe à la démarche maladroite à qui il arrive toutes sortes d’aventures : elle se débat souvent avec le monde des humains et vit divers événements avec ses amis les animaux. La taupe est accompagnée, au long des différents épisodes, par plusieurs amis récurrents : la souris Mishka, le lapin Zajic ou le hérisson Jezek."
+  },
   "type": "scripted",
   "countries": [
     "CZ"
@@ -406,6 +410,13 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

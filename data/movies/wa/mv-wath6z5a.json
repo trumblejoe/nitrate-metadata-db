@@ -44,6 +44,11 @@
     "ru": "«Волны» (чеш. Vlny) — чешско-словацкий художественный исторический драматический триллер-фильм 2024 года, снятый и написанный Иржи Мадлом, действие которого происходит на фоне событий Пражской весны. Фильм, основанный на реальных событиях, рассказывает о борьбе сотрудников Чехословацкого радио за сохранение свободы слова в период от студенческой забастовки в Страгове в 1967 году до вторжения войск Варшавского договора в августе 1968 года.. Мировая премьера фильма состоялась на Международном кинофестивале в Карловых Варах. Заглавную песню «Vlny» написала и исполнила Эва Фарна.",
     "uk": "«Хвилі» (чес. Vlny), початкова робоча назва «Дуже короткі хвилі» (чес. Velmi krátké vlny), — чеський ігровий фільм режисера Їржі Мадла 2024 року, дія якого розгортається на тлі подій Празької весни та подальшого вторгнення військ Варшавського договору. Сюжет зосереджується на співробітниках Чехословацького радіо в 1967–1968 роках і, зокрема, стежить за долею братів Томаша і Павла Гавлікових. Світова прем'єра відбулася на кінофестивалі в Карлових Варах. Титульну пісню «Хвилі» написала і виконала Ева Фарна."
   },
+  "premise": {
+    "en": "In Czechoslovakia in 1967 and 1968, against the backdrop of the Prague Spring and the Warsaw Pact invasion that follows, the staff of Czechoslovak Radio live through turbulent times. At the heart of it are two brothers, Tomáš and Pavel Havlík.",
+    "fr": "En toile de fond, le Printemps de Prague et l’invasion de la Tchécoslovaquie par le pacte de Varsovie en 1968. Tomáš décroche un emploi à la radio et travaille pour des journalistes qui défient la censure de l'État. Soumis à un chantage de la police secrète tchécoslovaque, il doit choisir entre son frère dont il a la charge et le département de la radio étrangère dirigé par le célèbre journaliste Milan Weiner, connu pour ses reportages indépendants malgré la censure qui y règne.",
+    "pt": "A história gira em torno do Escritório Editorial de Vida Internacional da Český rozhlas. Ele trabalha sob a liderança de Milan Weiner, um ícone jornalístico. Outros jornalistas incluem Věra Šťovíčková, Jiří Dienstbier, Luboš Dobrovský ou Jan Petránek. O jovem Tomáš entra entre eles um pouco por engano, pois o trabalho no escritório editorial era o sonho de seu irmão mais novo, Pavel, e a principal preocupação de Tomáš é proteger seu irmão. Mal sabe ele que os editores locais são vigiados pela Segurança do Estado (StB). Tomáš é forçado a assinar uma cooperação com a StB se quiser proteger seu irmão que, junto com seus colegas de classe, participa de atividades ilegais. Tomáš se aproxima dos jornalistas no escritório, especialmente com Věra, o que o deixa em conflito entre a preocupação com a segurança de seu irmão e sua própria consciência. Quando o Pacto de Varsóvia invade a Tchecoslováquia, ele se recusa a colaborar com os ocupantes e ajuda jornalistas a transmitir informações sem censura sobre a invasão das tropas do Pacto de Varsóvia e pede resistência passiva aos ocupantes. Ele arrisca sua própria vida para sustentar a transmissão o máximo possível."
+  },
   "release_dates": [
     {
       "country": "CZ",
@@ -330,6 +335,16 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:cs",
+      "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "release_dates": {
       "source": "wikidata"

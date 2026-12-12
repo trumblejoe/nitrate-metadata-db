@@ -142,7 +142,8 @@
     "zh": "《现代启示录》（英語：Apocalypse Now，新加坡首映時譯《战祸》）是一部1979年的戰爭恐怖電影，由美国導演弗朗西斯·科波拉執導，改编自约瑟夫·康拉德的同名中篇小说，背景改成越戰時期的越南。讲述在越戰期间，一名美国陆军军官奉命去刺杀另外一名叛逃並據地為王的美軍上校。通过他在途中的种种经历，深刻地揭露战争对人性的摧残和人性最深層的恐懼，並反映原始叢林文化和美軍的戰爭行為，對文明是否真有進步提出質疑。"
   },
   "premise": {
-    "en": "During the Vietnam War, Captain Willard journeys upriver from South Vietnam into Cambodia on a secret mission to assassinate Colonel Kurtz, a renegade Special Forces officer accused of murder and presumed insane."
+    "en": "During the Vietnam War, Captain Willard journeys upriver from South Vietnam into Cambodia on a secret mission to assassinate Colonel Kurtz, a renegade Special Forces officer accused of murder and presumed insane.",
+    "fr": "Pendant la guerre du Vietnam, les services secrets de l'armée américaine confient au capitaine Willard la mission de retrouver et de tuer le colonel Kurtz, dont les méthodes sont jugées « malsaines ». Celui-ci, établi au-delà de la frontière entre le Cambodge et le Vietnam, a pris la tête d’un groupe de Mnong et mène des opérations contre l’ennemi avec une sauvagerie terrifiante."
   },
   "release_dates": [
     {
@@ -559,6 +560,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

@@ -107,7 +107,9 @@
     "zh": "《美丽心灵》（英語：A Beautiful Mind，港澳译《有你终生美丽》，星馬、台湾译《美丽境界》）是一部于2001年上映的美國電影，改編自西尔维亚·娜萨所撰寫的、讲述约翰·福布斯·纳什的同名传记。約翰·納許是一位患有妄想型精神分裂症的美国数学家，凭借其在博弈论和微分几何学等領域的重要研究，最终獲得1994年诺贝尔经济学奖、2015年数学阿贝尔奖。電影由羅素·克洛、艾德·哈里斯、珍妮佛·康納莉、克里斯托弗·普卢默和保羅·貝特尼主演。2002年，该電影一共獲得了四項奧斯卡金像獎（第74屆），包括奥斯卡最佳影片奖、奥斯卡最佳导演奖、奥斯卡最佳女配角奖以及奥斯卡最佳改编剧本奖。"
   },
   "premise": {
-    "en": "Mathematician John Nash, who would win a Nobel Memorial Prize in Economic Sciences, struggles with the impact of schizophrenia on his life and career."
+    "en": "Mathematician John Nash, who would win a Nobel Memorial Prize in Economic Sciences, struggles with the impact of schizophrenia on his life and career.",
+    "fr": "En 1947, John Forbes Nash Jr. est un brillant élève, qui élabore sa théorie économique des jeux à l'université de Princeton en tant que co-récipiendaire, avec Martin Hansen, de la bourse Carnegie de mathématiques. Il rencontre ses camarades de master en mathématiques et en sciences, Sol, Ainsley et Bender, ainsi que son colocataire Charles Herman, étudiant en littérature.",
+    "pt": "John Nash é um matemático prolífico e de pensamento não convencional, que consegue sucesso em várias áreas da matemática e uma carreira acadêmica respeitável. Após resolver na década de 1950 um problema relacionado à teoria dos jogos, que lhe renderia, em 1994, o Prêmio de Ciências Econômicas em Memória de Alfred Nobel (não confundir com o Prêmio Nobel), Nash se casa com Alicia. Após ser chamado a fazer um trabalho em criptografia para o governo dos Estados Unidos, Nash passa a ser atormentado por delírios e alucinações. Diagnosticado como esquizofrênico, e após várias internações, ele precisará usar de toda a sua racionalidade para distinguir o real do imaginário e voltar a ter uma vida normal assim como seus amigos."
   },
   "release_dates": [
     {
@@ -499,6 +501,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "release_dates": {
       "source": "wikidata"

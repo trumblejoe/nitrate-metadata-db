@@ -138,7 +138,9 @@
     "zh": "《麻辣女孩》（英語：Kim Possible）是美国华特迪士尼公司推出的动画影集。由迪士尼频道与美国广播公司播出，講述高中女生金姆跑遍全球打擊犯罪，但也必須與一般青少年一樣處理許多生活課題的故事。原本製作了三季共65集和兩部電視電影即告完結（在现任CEO罗伯特·艾格上任之前迪士尼電視影集最多製作65集，即著名「65集定律」），但因為這影集實在太受歡迎，愛好者發起了「拯救麻辣女孩」的活動，使迪士尼打破慣例繼續製作第四季，總計87集。播放歷時五年三個月，目前為迪士尼原創系列中第三長，僅次於《飛哥與小佛》和《小公主苏菲亚》。"
   },
   "premise": {
-    "en": "In the town of Middleton, teenager Kim Possible saves the world on a regular basis while coping with the everyday trials of adolescence. With her clumsy best friend Ron Stoppable, his pet naked mole rat Rufus and ten-year-old computer genius Wade, Team Possible sets out to thwart the evil plans of mad scientist Dr. Drakken and his sidekick Shego."
+    "en": "In the town of Middleton, teenager Kim Possible saves the world on a regular basis while coping with the everyday trials of adolescence. With her clumsy best friend Ron Stoppable, his pet naked mole rat Rufus and ten-year-old computer genius Wade, Team Possible sets out to thwart the evil plans of mad scientist Dr. Drakken and his sidekick Shego.",
+    "es": "La serie se centra en la vida y las aventuras de la adolescente Kim Possible, una estudiante de secundaria consumada y animadora que combate el crimen de forma regular, asistida por su mejor amigo y compañero, Ron Stoppable (Ron Imparable en Hispanoamérica y España), y Rufus, la rata topo de este.",
+    "fr": "Kim Possible est une lycéenne habitant dans la ville de Middleton. Mais elle est aussi une aventurière qui tente de faire barrage aux plans machiavéliques de divers personnages qui désirent conquérir le monde, ou à d'autres criminels qu'il faut impérativement arrêter, tels que le Docteur Drakken accompagné de sa complice Shego, Lord Hugo Rille, le professeur Dementor ou encore Señor Senior Senior et son fils Señor Senior Junior."
   },
   "type": "scripted",
   "status": "ended",
@@ -1099,6 +1101,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

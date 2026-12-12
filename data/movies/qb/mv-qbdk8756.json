@@ -40,7 +40,8 @@
     "sv": "A Talent for Murder är en brittisk-amerikansk biografisk kriminaldramafilm som är regisserad av Anton Corbijn efter ett manus skrivet av Joanna Murray-Smith. Filmen har premiär på Toronto International Film Festival i september 2026. [Uppdatering behövs]."
   },
   "premise": {
-    "en": "A thriller about the acclaimed novelist Patricia Highsmith."
+    "en": "A thriller about the acclaimed novelist Patricia Highsmith.",
+    "fr": "La célèbre romancière américaine Patricia Highsmith s'est retirée dans les Alpes suisses. Sa maison d'édition à New York envoie sur place Edward Ridgeway, un jeune agent littéraire. Ce dernier doit la pousser à écrire une toute dernière aventure mettant en scène son célèbre personnage de Tom Ripley. L'écrivaine va alors tenter d'effrayer le jeune homme, grâce à son imagination. Mais ils vont peu à peu nouer des liens étroits."
   },
   "release_dates": [
     {
@@ -232,6 +233,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

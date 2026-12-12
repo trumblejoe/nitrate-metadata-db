@@ -67,7 +67,8 @@
     "zh": "《非凡家庭》（英語：No Ordinary Family）是一部美國電視連續劇，由ABC製作。故事描述鮑氏一家四口在一次乘搭飛機時發生意外，其後雖安全歸家，但卻得到了超能力。在一家四口得到超能力後，生活出現了重大改變。"
   },
   "premise": {
-    "en": "The Powells, a typical American family living in Pacific Bay, California, gain special powers after their plane crashes in Brazil's Amazon rainforest."
+    "en": "The Powells, a typical American family living in Pacific Bay, California, gain special powers after their plane crashes in Brazil's Amazon rainforest.",
+    "fr": "La famille Powell est une famille comme les autres. Mais un jour, alors que les Powell survolent l'Amazonie pour aller en vacances, leur avion s'écrase dans un lac dans la forêt amazonienne. À la suite de cet événement, ils se découvrent des pouvoirs surnaturels. Le père, Jim, dessinateur de portrait robot pour la police, se retrouve doté d'une force et d'une invulnérabilité surhumaines. La mère, Stéphanie, scientifique, devient la femme la plus rapide du monde et peut désormais se déplacer à une vitesse supersonique. Leur fille ainée, Daphne, est devenue télépathe, et peut entendre les pensées de n'importe qui. Quant au fils cadet, J.J., il obtient des capacités intellectuelles surdimensionnées et passe subitement de simplet à surdoué."
   },
   "type": "scripted",
   "status": "ended",
@@ -1005,6 +1006,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

@@ -37,6 +37,10 @@
     "tr": "İdeal Koca, yönetmenliğini Alex Huston Fischer ve Eleanor Wilson'ın üstlendiği başrollerinde Olivia Colman, Alexander Skarsgård, Elizabeth Debicki ve Peter Dinklage'ın yer aldığı 2026 çıkışlı Avustralya-Birleşik Krallık-ABD ortak yapımı sinema filmi.",
     "uk": "«Плетений» (англ. Wicker) — романтична фентезійна комедійна драма 2026 року, сценаристами та режисерами якої виступили Алекс Г'юстон Фішер і Елеанор Вілсон. Фільм заснований на оповіданні Урсули Віллс «Плетений чоловік» (англ. The Wicker Husband). У ньому зіграли Олівія Колман, Александр Скашгорд, Елізабет Дебікі, Марлі Сіу, Набхан Різван, Річард Е. Грант і Пітер Дінклейдж."
   },
+  "premise": {
+    "en": "A fisherwoman falls in love with a man made of wicker.",
+    "es": "Una pescadora solitaria vive a las afueras de una aldea y es objeto frecuente de burlas y acoso debido a su soltería. Durante la boda entre la hermana de la esposa del sastre y el lavador de botellas de la posada, este tiene dificultades para colocar un collar ritual alrededor del cuello de la novia. Tras la ceremonia, las mujeres solteras agitan ritualmente unas cestitas que contienen huevos, los cuales desprenden un humo de color amarillo. La cesta de la pescadora, que ha caído al suelo, comienza a agitarse por sí sola y desprende un humo de color púrpura, lo que indica que ella será la próxima en casarse. Las mujeres de la aldea interpretan esto como un mal augurio."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -302,6 +306,13 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
     },
     "release_dates": {
       "source": "wikidata"

@@ -174,7 +174,8 @@
     "zh": "《星艦前傳》（英語：Star Trek: Enterprise，簡稱為ST:ENT或ENT）是一部将剧情设定在《星艦奇航記》的宇宙的科幻电视连续剧。于2001年9月26日在美国首映。记述联邦建立前，第一艘曲速5级的地球星舰企業號（NX-01）全体成员的历险故事。"
   },
   "premise": {
-    "en": "In the 22nd century, a hundred years before the original Star Trek, the Enterprise, Earth's first starship capable of traveling at warp five, sets out to explore the galaxy and encounters various alien species."
+    "en": "In the 22nd century, a hundred years before the original Star Trek, the Enterprise, Earth's first starship capable of traveling at warp five, sets out to explore the galaxy and encounters various alien species.",
+    "fr": "Au XXIIe siècle (de 2151 à 2161), avant l'existence de la Fédération, le capitaine Jonathan Archer reçoit le commandement de l’Enterprise (NX-01), premier vaisseau spatial humain équipé de la Distorsion 5 et envoyé par Starfleet pour explorer la galaxie.\n\nCes événements conduiront à la fondation en 2161 de la Fédération des planètes unies, institution utopique au cœur de l’univers Star Trek."
   },
   "type": "scripted",
   "status": "ended",
@@ -12128,6 +12129,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

@@ -94,7 +94,8 @@
     "uk": "Борджіа (англ. The Borgias) — канадсько-угорсько-ірландський історичний телесеріал, що оповідає про знамениту італійську родину Борджіа. Дата прем'єри в США — 17 квітня 2011 року. Прем'єра другого сезону 8 квітня 2012 року. Третій сезон, що почався 14 квітня і закінчився 16 червня 2013 року, був останнім."
   },
   "premise": {
-    "en": "In Renaissance-era Italy, the Borgia family makes its scandalous ascension to the papacy."
+    "en": "In Renaissance-era Italy, the Borgia family makes its scandalous ascension to the papacy.",
+    "fr": "L'intrigue se déroule principalement dans les États pontificaux entre la fin du XVe et le début du XVIe siècle, dans les premiers temps de la Renaissance, et raconte l'histoire de la famille Borgia, une dynastie italienne d'origine espagnole, centrée sur Rodrigo Borgia, qui devint le pape Alexandre VI en 1492."
   },
   "type": "scripted",
   "status": "ended",
@@ -1274,6 +1275,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

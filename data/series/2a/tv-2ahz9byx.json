@@ -117,7 +117,9 @@
     "zh": "《瑞克和莫蒂》（英語：Rick and Morty）是一部於Adult Swim播出的美國電視科幻情景喜劇動畫，主要圍繞於憤世嫉俗的瘋狂科學家瑞克·桑切斯和他容易受挫折的外孙莫蒂·史密斯在自己的生活和其他異空間穿梭的奇妙冒險。該劇由賈斯汀·羅蘭德和丹·哈蒙所創作，而羅蘭德也與克里斯·帕內爾、史賓瑟·葛拉莫、莎拉·查爾克等人擔任角色配音。該劇於2013年12月2日首播。"
   },
   "premise": {
-    "en": "Rick Sanchez, a cynical mad scientist, drags his good-hearted but fretful grandson Morty Smith into misadventures. The two split their time between domestic family life and interdimensional adventures across an infinite number of realities, travelling to other planets and dimensions through portals and on Rick's flying saucer."
+    "en": "Rick Sanchez, a cynical mad scientist, drags his good-hearted but fretful grandson Morty Smith into misadventures. The two split their time between domestic family life and interdimensional adventures across an infinite number of realities, travelling to other planets and dimensions through portals and on Rick's flying saucer.",
+    "fr": "La série suit les mésaventures de Rick Sanchez, un scientifique cynique et fantasque, et de son petit-fils, Morty Smith, perturbé et facilement influençable, qui partagent leur temps entre une vie domestique et des aventures interdimensionnelles.",
+    "pt": "O show gira em torno das aventuras dos membros da família Smith, que consiste nos pais Jerry e Beth, seus filhos Summer e Morty, e o pai de Beth, chamado Rick Sanchez, que mora com eles como hóspede. De acordo com Justin Roiland, a família mora fora da cidade de Seattle, no estado norte-americano de Washington. No entanto, as aventuras de Rick e Morty ocorrem em um número infinito de realidades, com os personagens viajando para outros planetas e dimensões através de portais usando o veículo voador de Rick."
   },
   "type": "scripted",
   "first_aired": "2013-12-02",
@@ -8290,6 +8292,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "runtime_minutes": {
       "source": "wikidata"

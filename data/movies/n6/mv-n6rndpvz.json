@@ -13,7 +13,8 @@
     "fr": "I'm Glad You're Dead Now est un film palestinien réalisé par Tawfeek Barhom, sorti en 2025."
   },
   "premise": {
-    "en": "Brothers Reda and Abu Rashid return to the island where they were born and raised and confront buried secrets from their past."
+    "en": "Brothers Reda and Abu Rashid return to the island where they were born and raised and confront buried secrets from their past.",
+    "fr": "Deux frères retournent sur l'île où ils ont grandi."
   },
   "release_dates": [
     {
@@ -110,6 +111,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

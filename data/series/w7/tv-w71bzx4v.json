@@ -68,7 +68,10 @@
     "zh": "《贝茨旅馆》（英語：Bates Motel）是一部美国恐怖电视连续剧，由卡尔顿·库斯、凯莉·艾琳和安东尼·西普里亚诺开发，A&E播出。本剧被视为阿尔弗雷德·希区柯克的1960年电影《惊魂记》（根据罗伯特·布洛克的同名小说改编）的当代前传，讲述了诺曼·贝茨和他的母亲诺玛在电影故事发生之前在小镇上经历的一系列离奇惊险的事件，以及诺曼逐渐演变成人格分裂的连环杀手的故事。"
   },
   "premise": {
-    "en": "After the death of her husband in Arizona, Norma Bates buys the Seafairer motel in the coastal Oregon town of White Pine Bay so that she and her son, Norman, can start a new life there."
+    "en": "After the death of her husband in Arizona, Norma Bates buys the Seafairer motel in the coastal Oregon town of White Pine Bay so that she and her son, Norman, can start a new life there.",
+    "es": "La historia comienza después de la muerte del señor Bates, cuando Norman y su madre compran el motel que llevará su apellido. La serie retrata la vida del joven de aspecto frágil llamado Norman Bates y de su posesiva madre Norma, unos años antes de los acontecimientos narrados en la película Psicosis.",
+    "fr": "À la suite de la mort mystérieuse et brutale de son mari, Norma Bates décide de refaire sa vie loin de l'Arizona, dans la petite ville de White Pine Bay dans l'Oregon. En effet, elle y a acheté un vieux motel à l'abandon avec comme projet de le restaurer afin de se refaire une nouvelle vie et de tourner la page d'un lourd passé. Elle emmène avec elle son fils Norman, âgé de 17 ans, avec qui elle partage une relation fusionnelle compliquée.",
+    "pt": "Após a misteriosa morte de seu marido, Norma Bates decidiu começar uma nova vida longe do Arizona, na pequena cidade de White Pine Bay, em Oregon, e leva o filho Norman, de 17 anos, com ela. Ela compra um velho motel abandonado e a mansão ao lado. Mãe e filho sempre compartilharam uma relação complexa, quase incestuosa. Trágicos acontecimentos vão empurrá-los ainda mais. Todos eles agora compartilham um segredo obscuro."
   },
   "type": "scripted",
   "status": "ended",
@@ -3558,6 +3561,15 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "runtime_minutes": {
       "source": "wikidata"

@@ -230,7 +230,8 @@
     "zh": "《2001太空漫遊》（英語：2001: A Space Odyssey）是一部1968年上映的史詩科幻電影，由斯坦利·库布里克製作並執導。劇本由庫布力克與亚瑟·查理斯·克拉克共同撰寫。其劇情靈感來自克拉克的多篇短篇小說，主要包括〈前哨〉與〈黎明邂逅〉等被選購的作品。本片由凱爾·杜拉、蓋瑞·洛克伍德、威廉·席維斯特與道格拉斯·雷恩主演，講述一群太空人與科學家，以及具備意識的超級電腦HAL 9000，前往木星調查一座神秘的黑石板的旅程。"
   },
   "premise": {
-    "en": "Astronauts, scientists and the sentient supercomputer HAL 9000 set out on a voyage to Jupiter to investigate an alien monolith."
+    "en": "Astronauts, scientists and the sentient supercomputer HAL 9000 set out on a voyage to Jupiter to investigate an alien monolith.",
+    "fr": "Note : les titres des sections suivantes sont des retranscriptions des intertitres du film pour chacune de ses parties."
   },
   "release_dates": [
     {
@@ -625,6 +626,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

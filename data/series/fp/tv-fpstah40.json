@@ -124,7 +124,9 @@
     "zh": "《史前逃龍》（英語：Primeval）是一套由英國獨立電視台（ITV）和負責製作的Impossible Pictures公司，聯手打造的科幻電視劇。史前逃龍是由亞德里安·霍奇斯及添姆·海恩斯原創，他們以往是《與…同行》系列紀綠片的原創者，而Impossible Pictures亦有參與製作這系列的紀錄片。"
   },
   "premise": {
-    "en": "When temporal anomalies begin appearing across the United Kingdom, letting prehistoric and futuristic creatures into the present, a team of scientists is tasked with investigating them, while also trying to stop a terrorist plot to bring about the end of the world."
+    "en": "When temporal anomalies begin appearing across the United Kingdom, letting prehistoric and futuristic creatures into the present, a team of scientists is tasked with investigating them, while also trying to stop a terrorist plot to bring about the end of the world.",
+    "es": "Unas inexplicables anomalías están abriendo agujeros en la barrera del tiempo, permitiendo a las criaturas más salvajes de la evolución, del pasado y del futuro, viajar en el tiempo hacia la Inglaterra actual.\n\nAlgunas son feroces, otras inofensivas y todas ellas extrañas, además de tener algo más en común: éste no es su tiempo. ¿Sobrevivirá la humanidad a esta nueva amenaza?",
+    "fr": "Des créatures d'autres époques (futur et passé) apparaissent aux quatre coins de l'Angleterre. Entre plusieurs époques des portes temporelles s’ouvrent d’un coup, sans explication. Bon nombre d'animaux disparus depuis plusieurs millions d'années et non apparus aujourd'hui réapparaissent et sèment le trouble dans la ville.\n\nLe paléontologue Nick Cutter a pour mission de créer une équipe de chercheurs pour étudier et comprendre ces évènements. Son équipe et lui-même devront tout faire pour empêcher ces portails nommés « anomalies spatio-temporelles » de réapparaître. Et il essayera de retrouver son épouse, Helen disparue huit ans avant l'apparition de ces créatures et anomalies…"
   },
   "type": "scripted",
   "status": "ended",
@@ -1942,6 +1944,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

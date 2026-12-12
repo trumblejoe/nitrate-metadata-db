@@ -118,6 +118,10 @@
     "sv": "För talesättet, se lista över svenska idiomatiska uttryck.",
     "tr": "Home Improvement 17 Eylül 1991'le 25 Mayıs 1999 tarihleri arasında yayınlanmış, başrolünde Tim Allen'nın olduğu Amerikan sitcom dizisi. Matt Williams, Carmen Finestra ve David McFadzean tarafından yaratılmıştır."
   },
+  "premise": {
+    "en": "In Detroit, Tim Taylor, host of the home-improvement show Tool Time, navigates everyday life with his wife Jill, their sons Brad, Randy and Mark, their neighbor Wilson and his assistant Al Borland. Family problems mix with do-it-yourself jobs that Tim tackles with excessive technical means, which usually end in accidents.",
+    "fr": "Présentateur d'une émission de téléachat sur le bricolage, Tim Taylor est en fait un piètre bricoleur ! Pourtant, l'« homme outil », comme il se surnomme, adore modifier et améliorer les choses qui l'entourent, ce qui l'entraîne souvent à l'hôpital."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "1991-09-17",
@@ -10276,6 +10280,13 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:de",
+      "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

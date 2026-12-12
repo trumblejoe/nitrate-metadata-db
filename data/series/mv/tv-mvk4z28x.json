@@ -113,7 +113,9 @@
     "zh": "《指路明灯》（英語：Guiding Light，1975年以前名為The Guiding Light）是美国日間系列肥皂剧，1937年1月25日在富兰克林·罗斯福总统的第二次就职典礼后五日首次广播，1952年6月30日首次在电视上放映，从1952年播放至2009年，总集数达到18,262集，是金氏世界紀錄登記的播映期間最長的電視劇。"
   },
   "premise": {
-    "en": "A long-running daytime soap opera following the lives of several core families, first the Bauers, a German immigrant family, and later the Norrises, Marlers, Spauldings, Coopers, Lewises and Reardons. It began with Reverend John Ruthledge, whose study lamp served as a sign to those seeking his help."
+    "en": "A long-running daytime soap opera following the lives of several core families, first the Bauers, a German immigrant family, and later the Norrises, Marlers, Spauldings, Coopers, Lewises and Reardons. It began with Reverend John Ruthledge, whose study lamp served as a sign to those seeking his help.",
+    "es": "La historia gira alrededor de unas grandes familias de gente adinerada que viven en Springfield, una ciudad imaginaria.\n\nLos personajes de la telenovela se dividen en diferentes clanes, como son el de los Lewis, los Bauer y los Spaulding. En un primer momento la trama se centraba en la rivalidad de los Brooks y de los Jeremia, aunque desde entonces ha evolucionado mucho. Actualmente los Spaulding poseen una gran notoriedad histórica en la ciudad, mientras que los Cooper y los Bauer dominan el mundo de los negocios a nivel mundial.",
+    "fr": "Ce feuilleton met en scène la vie des familles Bauer, puis Spaulding, Chamberlain, Reardon, Lewis dans la ville imaginaire de Springfield."
   },
   "type": "scripted",
   "status": "ended",
@@ -456,6 +458,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

@@ -135,7 +135,8 @@
     "zh": "《星際大戰：複製人之戰》（英語：Star Wars: The Clone Wars）是星際大戰系列描寫複製人之戰的影視作品之一，接續2008年電影《星際大戰：複製人之戰》敘述後半的戰役。美國電影公司盧卡斯影業於2008年推出第一季，於2014年推出最終季第六季，但還未播完盧卡斯影業就被迪士尼收購。收購後迪士尼迅速取消相關播出及製作事業，轉而製作《星際大戰：反抗軍起義》（Star Wars Rebels），2018年7月，盧卡斯影業在聖地牙哥國際漫畫展宣布將會推出系列第七季，將未完結的故事補完，共有12集的第七季也是最後一季於2020年2月21日起在Disney+播出。"
   },
   "premise": {
-    "en": "During the Clone Wars, Jedi Knights Anakin Skywalker and Obi-Wan Kenobi, with Anakin's Padawan, Ahsoka Tano, lead the Galactic Republic's clone army against the Separatist Alliance, commanded by Count Dooku."
+    "en": "During the Clone Wars, Jedi Knights Anakin Skywalker and Obi-Wan Kenobi, with Anakin's Padawan, Ahsoka Tano, lead the Galactic Republic's clone army against the Separatist Alliance, commanded by Count Dooku.",
+    "fr": "L'univers de Star Wars se déroule dans une galaxie qui est le théâtre d'affrontements entre les Chevaliers Jedi et les Seigneurs noirs des Sith, personnes sensibles à la Force, un champ énergétique mystérieux leur procurant des pouvoirs psychiques. Les Jedi maîtrisent le côté lumineux de la Force, pouvoir bénéfique et défensif, pour maintenir la paix dans la galaxie. Les Sith utilisent le côté obscur, pouvoir nuisible et destructeur, pour leurs usages personnels et pour dominer la galaxie."
   },
   "type": "scripted",
   "status": "ended",
@@ -7546,6 +7547,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

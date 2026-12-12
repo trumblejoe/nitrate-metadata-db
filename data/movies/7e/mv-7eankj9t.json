@@ -67,7 +67,8 @@
     "zh": "《變形金剛電影版》（英語：The Transformers: The Movie，又譯變形金剛大電影），是一部於1986年上映的卡通科幻动作電影，改編自同名產品系列。日本動畫工作室東映動畫負責作畫繪製，本部電影在卡司部分請來了幾位知名的演員如喬德·尼爾遜、李奧納德·尼摩伊、奧森·威爾斯、勞勃·史達克等人參與了主要角色配音之演出。"
   },
   "premise": {
-    "en": "In 2005, the heroic Autobot robots are hunted by Unicron, a planet-sized Transformer."
+    "en": "In 2005, the heroic Autobot robots are hunted by Unicron, a planet-sized Transformer.",
+    "fr": "En l'an 2005. Unicron, un robot géant sous forme d'une planète, s'attaque à Lithone, une planète située sur le chemin de Cybertron. Il dévore la planète et aspire les décombres, éradiquant la quasi-totalité de ses habitants. Seuls Kranix et Arblus l'échappent belle."
   },
   "release_dates": [
     {
@@ -323,6 +324,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

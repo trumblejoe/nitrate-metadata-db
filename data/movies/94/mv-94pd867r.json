@@ -180,7 +180,8 @@
     "zh": "《肖申克的救赎》（英語：The Shawshank Redemption）是1994年的美国劇情片，由弗兰克·德拉邦特编剧并导演，根据斯蒂芬·金1982年中篇小说《麗塔海華絲與蕭山克監獄的救贖》改编。影片讲述银行家安迪·杜弗伦（蒂姆·罗宾斯）因遭诬陷谋杀妻子及其情夫含冤入狱被判无期徒刑，进入缅因州立肖申克监狱服刑后，他与能为狱友走私各种违禁商品的埃利斯·“瑞德”·雷丁（摩根·弗里曼）成为朋友，同时利用金融、税务才能为典狱长塞缪尔·诺顿（鲍勃·冈顿）等监狱官员和看守洗钱逃税的故事。其他演员包括威廉·托马斯·桑德勒、克蘭西·布朗、吉爾·貝羅斯和詹姆斯·惠特摩。"
   },
   "premise": {
-    "en": "Banker Andy Dufresne is sentenced to life in Shawshank State Penitentiary for the murders of his wife and her lover, despite his claims of innocence. Over the following two decades, he befriends fellow prisoner and contraband smuggler Ellis Red Redding, and becomes instrumental in a money laundering operation led by the prison warden, Samuel Norton."
+    "en": "Banker Andy Dufresne is sentenced to life in Shawshank State Penitentiary for the murders of his wife and her lover, despite his claims of innocence. Over the following two decades, he befriends fellow prisoner and contraband smuggler Ellis Red Redding, and becomes instrumental in a money laundering operation led by the prison warden, Samuel Norton.",
+    "fr": "1947. Andy Dufresne, un banquier américain, est jugé coupable du meurtre de son épouse et de l'homme avec qui celle-ci le trompait. Pour ce double meurtre, et bien qu'il ait clamé son innocence depuis le début, Dufresne est condamné à subir deux peines de prison à vie consécutives."
   },
   "release_dates": [
     {
@@ -594,6 +595,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

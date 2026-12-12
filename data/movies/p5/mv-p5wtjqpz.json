@@ -158,7 +158,8 @@
     "zh": "《哈利波特－混血王子的背叛》（英語：Harry Potter and the Half-Blood Prince）根據羅琳所寫的哈利波特系列的第六本《哈利·波特与“混血王子”》改编。中國大陸、台灣、香港、日本等地區，都與美國同日(2009年7月15日)上映第六集電影。在美國在線網站的最令人期待暑假電影的選舉中，由二十八萬名網友共同參與，《哈利波特—混血王子的背叛》以得到百分之三十九的選票成為冠軍。"
   },
   "premise": {
-    "en": "In his sixth year at Hogwarts, Harry Potter finds a mysterious textbook, falls in love and attempts to retrieve a memory that holds the key to Lord Voldemort's downfall."
+    "en": "In his sixth year at Hogwarts, Harry Potter finds a mysterious textbook, falls in love and attempts to retrieve a memory that holds the key to Lord Voldemort's downfall.",
+    "fr": "Après la bataille au Département des Mystères survenue quelques semaines auparavant, le ministère de la magie a rendu public le retour de Voldemort. Le mage noir et ses disciples exercent désormais leur pouvoir sur le monde entier. Sorciers comme Moldus sont maintenant en danger. Des mangemorts apparaissent à Londres et provoquent l'effondrement du Millennium Bridge, tout en kidnappant au passage le fabricant de baguettes, Ollivander."
   },
   "release_dates": [
     {
@@ -622,6 +623,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

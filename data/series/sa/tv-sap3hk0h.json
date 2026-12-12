@@ -59,7 +59,8 @@
     "vi": "Zoboomafoo là một chương trình truyền hình Mỹ dành cho thiếu nhi mở đường cho những chương trình pha trộn cả giáo dục cả giải trí (edutainment)."
   },
   "premise": {
-    "en": "Zoboomafoo, an anthropomorphic Coquerel's sifaka lemur, is joined by a collection of animal guests."
+    "en": "Zoboomafoo, an anthropomorphic Coquerel's sifaka lemur, is joined by a collection of animal guests.",
+    "fr": "Cette série met en scène les frères Chris et Martin Kratt habitant une grande cabane dans la forêt nommée « le carrefour des animaux ». Chaque jour un thème est choisi et les animaux regroupés seront liés par ce dernier. Dans ce carrefour où tous les animaux se croisent et se recroisent, quelques personnages sont récurrents :\n\nles frères Kratt : Chris et Martin Kratt ;\n\nZoboomafoo, un lémurien joué le plus souvent par une marionnette ou par Jovian, un véritable lémur ;\n\nles amis de Zoboo, des animaux imaginaires qui apparaissent en pâte à modeler dans le monde imaginaire de Zoboo (zobooland) et en figurine dans la réalité."
   },
   "type": "scripted",
   "status": "ended",
@@ -2486,6 +2487,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

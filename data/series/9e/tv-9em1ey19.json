@@ -81,7 +81,8 @@
     "zh": "《杏林春暖》（英語：General Hospital，或簡稱GH）是一部於ABC播出的美國日間醫學電視劇。它因作為美國史上最長壽的肥皂劇而被列入金氏世界紀錄，也是美國繼《指路明燈》後史上最長壽的電視劇。同時，這也是繼英國電視劇《弓箭手》和《加冕街》之後的世界第二長壽的電視劇。"
   },
   "premise": {
-    "en": "Set in a hospital in the city of Port Charles, New York, this long-running drama has storylines centred on the Spencer and Quartermaine families."
+    "en": "Set in a hospital in the city of Port Charles, New York, this long-running drama has storylines centred on the Spencer and Quartermaine families.",
+    "fr": "Ce soap opera se déroule dans la ville fictive de Port-Charles et met en scène les romances entre le personnel de l'hôpital, les relations entre les familles Hardy, Webber, Spencer, Quartermaine et Cassadine. Au fil des épisodes, le feuilleton a pris de nouvelles orientations consécutives à l'entrée en scène d'un parrain de la mafia et d'espions, tout en conservant certaines intrigues dans le milieu hospitalier."
   },
   "type": "scripted",
   "first_aired": "1963-04-01",
@@ -414,6 +415,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

@@ -123,7 +123,8 @@
     "zh": "《大侦探波洛》（英語：Agatha Christie's Poirot），英国探案电视剧，改编自阿加莎·克里斯蒂的小说，讲述了侦探赫丘勒·波洛的探案故事，由大衛·蘇歇飾演白羅。"
   },
   "premise": {
-    "en": "The cases of the fictional private investigator Hercule Poirot."
+    "en": "The cases of the fictional private investigator Hercule Poirot.",
+    "fr": "Hercule Poirot, ancien policier belge, a pris sa retraite et quitté son pays pendant la Première Guerre mondiale. Il vit désormais à Londres, où il s'est établi comme détective privé. Durant les années 1930, sa réputation d'enquêteur hors pair est devenue internationale et de nombreuses personnes font appel à lui pour percer des mystères (souvent des assassinats) que la police n'a pas pu résoudre."
   },
   "type": "scripted",
   "status": "ended",
@@ -2990,6 +2991,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "status": {
       "source": "wikidata"

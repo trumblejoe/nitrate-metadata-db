@@ -19,7 +19,9 @@
     "fr": "L'Affaire Marie-Claire est un film français réalisé par Lauriane Escaffre et Yvo Muller et sorti en 2026."
   },
   "premise": {
-    "en": "In 1972, teenager Marie-Claire Chevalier is put on trial in Bobigny for having an abortion after being raped by a classmate, and the lawyer Gisèle Halimi takes on her defense."
+    "en": "In 1972, teenager Marie-Claire Chevalier is put on trial in Bobigny for having an abortion after being raped by a classmate, and the lawyer Gisèle Halimi takes on her defense.",
+    "es": "El drama judicial rememora el juicio de Bobigny que la abogada Gisèle Halimi convirtió la defensa de una adolescente acusada de abortar en una protesta pública contra la ley.\n\nn noviembre de 1972, Marie-Claire Chevalier, una joven de 16 años, comparece ante el tribunal de Bobigny por haber abortado después de haber sido violada. Su madre, así como las mujeres que la ayudaron, también son procesadas. Gisèle Halimi decide no defender la culpabilidad de sus clientas y opta, en cambio, por denunciar la ley que en ese momento reprimía el aborto.",
+    "fr": "En 1972, Michèle Chevalier approche l'avocate Gisèle Halimi pour lui demander de la défendre pour avoir, avec deux autres femmes, aidé sa fille aînée de 16 ans, Marie-Claire, à avorter après un viol. Devant l'histoire de la jeune femme et étant elle-même signataire du Manifeste des 343, Halimi accepte et décide de combattre l'injustice en faisant tout pour que soit fait le procès de la loi de 1920. Soutenue par Jacques Monod, Simone de Beauvoir, et son mari, l'avocate se heurte à la détresse de la mère de famille, à la difficulté de trouver des témoins de moralité prêts à prendre le parti de l'accusée, mais aussi à la colère de Fritna, sa propre mère tunisienne qui lui rappelle constamment ses origines."
   },
   "release_dates": [
     {
@@ -188,6 +190,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

@@ -64,7 +64,9 @@
     "zh": "《神探加杰特》（英語：Inspector Gadget），又译“奇探加杰特”、“G型神探”、台灣迪士尼頻道譯“G型神探顯神通”，“NG大神探”，或是“神探萬事通”，是一部1983年9月10日播出第1季的卡通。影集由美國DiC Entertainment公司制作。後來在1995年出版第2季，總共86集(65+21)，後續在2015年新推出，並全面改為3D動畫。"
   },
   "premise": {
-    "en": "Inspector Gadget, a clumsy, dim-witted police officer from Metro City with various bionic gadgets built into his body, is sent on missions to thwart the plans of his nemesis Dr. Claw, leader of the evil organization M.A.D., while unknowingly being assisted by his niece Penny and their dog, Brain."
+    "en": "Inspector Gadget, a clumsy, dim-witted police officer from Metro City with various bionic gadgets built into his body, is sent on missions to thwart the plans of his nemesis Dr. Claw, leader of the evil organization M.A.D., while unknowingly being assisted by his niece Penny and their dog, Brain.",
+    "es": "El inspector Gadget (Truquini en el segundo doblaje hispanoamericano) es un agente de policía de Metrópolis o Metroville, en donde tienen lugar la mayoría de los episodios. Gadget es una especie de policía cyborg, con numerosos implantes biónicos instalados en su cuerpo.",
+    "fr": "L'inspecteur Gadget est un policier cyborg doté de nombreux gadgets (d'où son nom) directement intégrés à son corps. Il lutte pour la police contre l'organisation MAD (une parodie de l'organisation criminelle du SPECTRE de la saga James Bond) dirigée par le sinistre Dr Gang (Dr Claw dans la version américaine, qui est inspiré d'Ernst Stavro Blofeld) que l'on voit toujours assis de dos dans son quartier général."
   },
   "type": "scripted",
   "status": "ended",
@@ -4543,6 +4545,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

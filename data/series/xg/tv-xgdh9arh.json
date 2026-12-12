@@ -65,7 +65,9 @@
     "uk": "Фатмаґюль (тур. Fatmagül'ün Suçu Ne?) — турецький телесеріал драматичного типу, який транслювався на Kanal D у 2010—2012 роках."
   },
   "premise": {
-    "en": "A woman falls victim to a group rape and is then forced to marry one of the men who was present during the attack."
+    "en": "A woman falls victim to a group rape and is then forced to marry one of the men who was present during the attack.",
+    "fr": "Fatmagül (Beren Saat) est une jeune fille de milieu modeste s'apprêtant à se marier à son amour de jeunesse Mustafa (Fırat Çelik). Elle vit avec son frère, handicapé mental, sa belle-sœur et leur fils. Peu avant son mariage, elle est violée par trois hommes, issus de familles riches. Afin de sauver l'honneur familial, elle est contrainte de se marier à Kerim (Engin Akyürek), présent lors de la tragédie mais n'y ayant pas participé.",
+    "pt": "Fatmagül, uma bela e humilde jovem de Esmirna, cidade no sudoeste da Turquia, que trabalha na fazenda do seu irmão Rahmi e está prometida a Mustafá, um jovem pescador com quem sonha em se casar.\n\nA cidade está agitada devido ao casamento de Selim, filho do influente empresário Resat, com Meltem, uma socialite. Na festa de noivado do casal, Fatmagül conhece Kerim Ilgaz, que se apaixona por ela à primeira vista.\n\nSelim aproveita a ocasião para reencontrar Kerim, Vural e seu primo Erdogan para comemorar. Bêbados, os quatro amigos encontram Fatmagül no meio da estrada e a violentam. Kerim não participa do abuso, mas não faz nada para evitar."
   },
   "type": "scripted",
   "status": "ended",
@@ -284,6 +286,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "runtime_minutes": {
       "source": "wikidata"

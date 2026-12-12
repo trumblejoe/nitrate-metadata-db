@@ -121,7 +121,8 @@
     "sv": "Spanarna på Hill Street (eng: Hill Street Blues) är en amerikansk TV-serie från 1981–1987 om storstadspolisers vardag på en polisstation på den fiktiva gatan Hill Street i en onämnd stad som liknar Chicago (där serien spelades in). Seriens skapare var Steven Bochco och Michael Kozoll. Serien fick totalt 98 Emmy-nomineringar, endast överträffat av Vita Huset."
   },
   "premise": {
-    "en": "The staff of a single police station on Hill Street, in an unnamed large U.S. city, face each shift with weary resignation, melancholy and quiet struggle, mixed with a small, hopeful readiness."
+    "en": "The staff of a single police station on Hill Street, in an unnamed large U.S. city, face each shift with weary resignation, melancholy and quiet struggle, mixed with a small, hopeful readiness.",
+    "fr": "Cette série met en scène la vie d'un commissariat de quartier de Chicago. Loin de l'action et des héros éclatants, des policiers sans moyens sont confrontés à des situations humaines difficiles, eux-mêmes en proie à des difficultés personnelles (échecs sentimentaux, alcoolisme, relations père-fils conflictuelles…)."
   },
   "type": "scripted",
   "status": "ended",
@@ -6845,6 +6846,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

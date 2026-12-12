@@ -113,7 +113,8 @@
     "zh": "《角斗士》（英語：Gladiator，新加坡译《战斗勇将》，香港、马来西亚译《帝国骄雄》，台湾译《神鬼战士》）是一部2000年英美合拍的史詩電影，雷利·史考特執導，大衛·法蘭索尼編劇。由罗素·克劳、瓦昆·菲尼克斯、康妮·尼尔森、奧利佛·李德、戴瑞克·傑寇比、杰曼·翰苏、李察·哈里斯等人主演。劇情講述了羅馬帝國五賢君時期的末任君主馬爾庫斯·奧列里烏斯之子康莫德斯奪位，而将军麦希穆斯被其陷害沦为角鬥士，最终展開复仇的故事。"
   },
   "premise": {
-    "en": "Roman general Maximus Decimus Meridius is betrayed when Commodus, the ambitious son of Emperor Marcus Aurelius, murders his father and seizes the throne. Reduced to a slave, Maximus becomes a gladiator and rises through the ranks of the arena, determined to avenge the murders of his family and the emperor."
+    "en": "Roman general Maximus Decimus Meridius is betrayed when Commodus, the ambitious son of Emperor Marcus Aurelius, murders his father and seizes the throne. Reduced to a slave, Maximus becomes a gladiator and rises through the ranks of the arena, determined to avenge the murders of his family and the emperor.",
+    "fr": "Sur le front du limes du Danube en 180, Maximus Decimus Meridius, général romain ibérique renommé, mène une nouvelle fois les légions de l'empereur Marc Aurèle à la victoire en ce jour de bataille en Germanie contre les Marcomans. L'empereur, sentant sa fin proche, annonce le soir même en privé à Maximus qu'il souhaite lui laisser le pouvoir à sa mort, pour qu'il puisse le transmettre au Sénat et que Rome devienne à nouveau une République."
   },
   "release_dates": [
     {
@@ -555,6 +556,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

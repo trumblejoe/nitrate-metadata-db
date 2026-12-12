@@ -23,7 +23,9 @@
     "fr": "Ni vue, ni connue est un film franco-belge réalisé par Marc Fitoussi et sorti en 2026."
   },
   "premise": {
-    "en": "Corinne Maclou, a background actress who longs to break through to starring roles, befriends the actress Sandrine Kiberlain in the hope of achieving her dream, in a world of film people playing fictionalized versions of themselves."
+    "en": "Corinne Maclou, a background actress who longs to break through to starring roles, befriends the actress Sandrine Kiberlain in the hope of achieving her dream, in a world of film people playing fictionalized versions of themselves.",
+    "es": "Corinne Maclou, una extra de cine, trabaja duramente con la esperanza de conseguir por fin un papel protagónico. Irritante para algunos, entregada para otros, Corinne se aferra a su sueño y se niega a perder la esperanza. Cuando conoce a Sandrine Kiberlain, con quien poco a poco simpatizará, Corinne cree que por fin está alcanzando su sueño, aunque no es tan sencillo como parece.",
+    "fr": "Corinne Maclou, alors figurante, rêve d'être enfin remarquée pour un rôle sérieux. Celle-ci rencontre par coïncidence Sandrine Kiberlain, avec qui elle se lie d'amitié, tout en espérant que cette actrice va la soutenir à se faire un nom parmi les étoiles."
   },
   "release_dates": [
     {
@@ -150,6 +152,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

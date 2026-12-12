@@ -44,6 +44,10 @@
     "ru": "«До последнего грамма» (англ. The Weight) — историческая драма 2026 года режиссёра Падрика Маккинли. Совместное производство США, Германии и Канады. В главных ролях снялись Итан Хоук, Джулия Джонс и Расселл Кроу.",
     "sv": "The Weight är en amerikansk äventyrs- och actionfilm som premiärvisades på Sundance Film Festival den 26 januari 2026. Filmen är regisserad av Padraic McKinley efter ett manus skrivet av Matthew Booi, Matthew Chapman och Shelby Gaines."
   },
+  "premise": {
+    "en": "In 1933, Samuel Murphy, a father separated from his daughter, is sent to a labor camp. To win back his freedom and find her again, he agrees to transport a fortune in gold, facing danger and betrayal along the way.",
+    "fr": "Dans l'Oregon en 1933, Samuel Murphy a perdu sa femme et vit seul avec sa fille Penny. Mais il est arrêté et placé dans un camp de travail. Clancy, le directeur de la prison, propose à Samuel et à plusieurs autres détenus de regagner leur liberté en échange de leur participation à un dangereux trafic d'or. Pour retrouver la garde de sa fille, Samuel n'a pas le choix."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -253,6 +257,13 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

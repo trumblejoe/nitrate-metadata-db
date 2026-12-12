@@ -12,7 +12,8 @@
     "fr": "La Maison des femmes est un film dramatique français réalisé par Mélisa Godet sorti en 2025."
   },
   "premise": {
-    "en": "A team at a women's shelter dedicated to supporting victims of violence goes about its daily work. Through Diane, Manon, Inès, Awa and others, caregivers and activists help women rebuild their lives through care, solidarity and support."
+    "en": "A team at a women's shelter dedicated to supporting victims of violence goes about its daily work. Through Diane, Manon, Inès, Awa and others, caregivers and activists help women rebuild their lives through care, solidarity and support.",
+    "fr": "Inès, jeune interne, débute son stage à la Maison des Femmes, au grand dam de sa mère, qui aurait préféré pour elle une place de stage plus prestigieuse. Ce n'est que temporaire, Inès a déjà un poste qui l'attend dans une clinique privée du 16e arrondissement de Paris."
   },
   "release_dates": [
     {
@@ -136,6 +137,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

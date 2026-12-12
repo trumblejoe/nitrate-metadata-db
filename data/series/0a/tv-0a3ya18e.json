@@ -105,7 +105,9 @@
     "sv": "Jag, Claudius (originaltitel: I, Claudius) är en brittisk TV-serie från 1976. Den handlar om kejsar Claudius liv, med Derek Jacobi i titelrollen och regisserad av Herbert Wise. Serien hade 12 avsnitt, varav det första hade dubbel programlängd. Den bygger på Robert Graves romaner Jag, Claudius (1934) och Claudius – guden och hans hustru Messalina (1934)."
   },
   "premise": {
-    "en": "The elderly Emperor Claudius looks back on the history of the early Roman Empire, narrating events as he saw them."
+    "en": "The elderly Emperor Claudius looks back on the history of the early Roman Empire, narrating events as he saw them.",
+    "fr": "Claude raconte sa vie dans une énorme autobiographie qui devrait, selon la Sibylle, être découverte 2 000 ans plus tard. Il commence par le règne d'Auguste et par les manigances criminelles de l'impératrice Livie, prête à tout pour que son fils Tibère hérite de l'Empire. Puis, c'est au tour de l'empereur Tibère, qui laisse Séjan, ambitieux sans scrupules, gouverner à sa place. Caligula, un fou sanguinaire qui se prend pour un dieu, lui succède. Enfin, Claude raconte son règne personnel, caractérisé par les débauches de sa femme Messaline et les intrigues de sa dernière épouse, Agrippine la Jeune.",
+    "pt": "I, Claudius segue a história do início do Império Romano, narrada pelo idoso imperador romano Cláudio, desde o ano 24 a.C. até à sua morte em 54 d.C."
   },
   "type": "miniseries",
   "status": "ended",
@@ -421,6 +423,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "runtime_minutes": {
       "source": "wikidata"

@@ -205,7 +205,8 @@
     "zh": "《怪兽电力公司》（英語：Monsters, Inc.，香港译《怪兽公司》）是一部2001年的美国计算机动画喜剧片，由皮特·多克特执导，皮克斯动画工作室制作，华特迪士尼影片发行，李·昂克里奇和大卫·斯沃曼担任副导演。影片主要围绕怪獸公司旗下雇佣的两个怪物展开，一个是头号吓人专家“萨利”詹姆斯·P·萨利文（James P. \"Sulley\" Sullivan，約翰·古德曼配音），他是一只大个头，混身长满蓝色长毛的怪物；另一位则是萨利的助手兼最好的朋友「大眼仔」麥可·華斯基（Mike Wazowski，比利·克里斯托配音）。他们的工作就是晚上通过一扇又一扇有特殊功能的门，从怪物的世界进入人类世界中幼童的房间去吓他们，因为孩子们的尖叫声可以成为怪物世界所需能源的来源。但是对于怪物来说，人类孩童据说是非常危险和致命的，只要轻轻的一下接触就可以致死，并且爆发大范围感染。于是当一个人类孩童因偶然机缘进入怪物世界时，麦克和萨利必须冒着“生命危险”把她送回去。"
   },
   "premise": {
-    "en": "Monsters James P. Sullivan and his one-eyed best friend Mike Wazowski work at Monsters, Inc., a factory that generates power by scaring human children. The monster world believes children are toxic, so when a little human girl, Boo, sneaks into the factory, the pair must get her safely home while evading discovery."
+    "en": "Monsters James P. Sullivan and his one-eyed best friend Mike Wazowski work at Monsters, Inc., a factory that generates power by scaring human children. The monster world believes children are toxic, so when a little human girl, Boo, sneaks into the factory, the pair must get her safely home while evading discovery.",
+    "fr": "L'histoire se déroule à Monstropolis, une ville habitée par toutes sortes de créatures. Au cœur de la ville se situe l'usine de traitements de cris d'enfants, énergie nécessaire à la ville. Des monstres se rendent chaque jour chez des enfants par les portes de placards de chambres pour recueillir leurs précieux cris pour les transformer en énergie pour la ville."
   },
   "release_dates": [
     {
@@ -573,6 +574,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

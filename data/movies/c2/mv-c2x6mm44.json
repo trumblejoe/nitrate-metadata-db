@@ -10,7 +10,8 @@
     "fr": "Pauline Julien : femme pays est un film québécois réalisé par Anaïs Barbeau-Lavalette sorti le 25 septembre 2026 dans les salles du Québec. Il s'agit d'un film biographique sur la vie de Pauline Julien, icône de la chanson québécoise, ici incarnée par Suzanne Clément à travers plusieurs décennies de l'histoire du Québec."
   },
   "premise": {
-    "en": "A portrait of Pauline Julien, the singer and Quebec sovereignty activist who became a significant figure in the musical and political history of Quebec."
+    "en": "A portrait of Pauline Julien, the singer and Quebec sovereignty activist who became a significant figure in the musical and political history of Quebec.",
+    "fr": "Pauline Julien est une chanteuse, comédienne et militante dont l'œuvre accompagne l'affirmation culturelle et politique de la société québécoise. De ses débuts comme artiste jusqu'aux dernières années de sa vie, il explore sa relation avec le politicien Gérald Godin, son implication dans les mouvements sociaux et culturels du Québec dans les années 1960 à 1990. Elle va devenir l'une des figures emblématiques de la culture québécoise du XXe siècle. Elle reçoit un diagnostic d'aphasie dégénérative et perdra la parole."
   },
   "release_dates": [
     {
@@ -110,6 +111,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

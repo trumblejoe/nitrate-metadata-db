@@ -225,7 +225,8 @@
     "zh": "《加勒比海盗2：聚魂棺》（英語：Pirates of the Caribbean: Dead Man's Chest）是一部2006年的美国历险奇幻喜劇電影，是2003年同类电影《加勒比海盗：黑珍珠号的诅咒》的续集，加勒比海盗系列电影的第二部。同样由高爾·韋賓斯基执导，特里·鲁西奥和泰德·艾略特编剧，傑瑞·布洛克海默担任制片人。影片的剧情主要围绕着“死魂棺”展开，威尔·特纳（Will Turner，奥兰多·布鲁姆饰）与伊丽莎白·斯旺（Elizabeth Swann，凯拉·奈特莉饰）的婚礼被库特勒·贝克特勋爵中断（Cutler Beckett，湯姆·荷蘭德饰），后者要求特纳前去找到杰克·斯派罗船长（约翰尼·德普饰）的指南针，这个指南针可以用来找到死魂棺，其中盛有传说中飞翔的荷兰人号海盗船船长戴夫·琼斯（Davy Jones，比·乃爾饰）的心脏，只要控制了这个心脏，就可以命令琼斯做任何事情，从而称霸整个海洋。斯派罗与琼斯之间也有尚未了结的恩怨，正努力逃避后者的追踪。"
   },
   "premise": {
-    "en": "A year after his last adventure, Captain Jack Sparrow owes a debt to Davy Jones, the ghastly captain of the Flying Dutchman, and is marked for death and pursued by the Kraken. Meanwhile, the wedding of Will Turner and Elizabeth Swann is interrupted by Lord Cutler Beckett, who wants Will to get Jack's magic compass in a bid to find the Dead Man's Chest."
+    "en": "A year after his last adventure, Captain Jack Sparrow owes a debt to Davy Jones, the ghastly captain of the Flying Dutchman, and is marked for death and pursued by the Kraken. Meanwhile, the wedding of Will Turner and Elizabeth Swann is interrupted by Lord Cutler Beckett, who wants Will to get Jack's magic compass in a bid to find the Dead Man's Chest.",
+    "fr": "En 1729, à Port Royal, Will Turner et Elizabeth Swann sont sur le point de se marier, lorsqu'ils se font arrêter par Cutler Beckett, devenu lord et qui dirige la Compagnie des Indes orientales. Ils ont en effet précédemment aidé le capitaine Jack Sparrow, un pirate, à échapper à la peine de mort. En échange de leur libération, Will accepte de partir comme émissaire à la recherche de Jack pour proposer un marché : l'amnistie et une lettre de marque pour devenir corsaire en échange du compas de Jack. Celui-ci a la particularité d'indiquer la direction de ce que le porteur désire le plus. Elizabeth arrive à s'échapper de la prison grâce à son père, le Gouverneur, dérobe la lettre de marque destinée à Jack, et part à la poursuite de Will."
   },
   "release_dates": [
     {
@@ -674,6 +675,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

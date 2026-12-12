@@ -75,7 +75,9 @@
     "zh": "《罗马》（英語：Rome）是一部英国、意大利及美國合作拍摄播出的历史剧集电视连续剧，由Bruno Heller、约翰·米利厄斯、和William J. MacDonald创作。 第一季於2005年8月28日到11月20日在美国HBO台播出，随后于2005年11月2日到2006年1月4日在英国BBC二台播出 ，2006年3月17日到2006年4月28日在意大利Rai Due频道播出。第二季从2007年1月14日到3月25日在美国HBO播出。"
   },
   "premise": {
-    "en": "In the 1st century BC, as Ancient Rome makes its transition from Republic to Empire, two soldiers, Lucius Vorenus and Titus Pullo, find their lives intertwined with key historical events."
+    "en": "In the 1st century BC, as Ancient Rome makes its transition from Republic to Empire, two soldiers, Lucius Vorenus and Titus Pullo, find their lives intertwined with key historical events.",
+    "fr": "Cette série relate à la fois les événements ayant entraîné la chute de la République romaine et la naissance de l'Empire romain, vus à travers les yeux de leurs principaux protagonistes, et la vie et les aventures de deux soldats de la Treizième légion, le légionnaire Titus Pullo et le centurion Lucius Vorenus, qui sont témoins de ces événements, et parfois même les influencent.",
+    "pt": "A série se inicia em 52 a.C., quando o general romano Júlio César derrota seu inimigo Vercingetórix na batalha de Alésia. Seu êxito desequilibra a batalha pelo poder contra o cônsul de Roma, Pompeu, que representa a luta entre o povo, que apoia César, e os patrícios, que apoiam Pompeu. A série trata dessa luta de poderes, na qual César, triunfante tenta transformar a República Romana em um Império. Este objetivo, entretanto, somente será conseguido por seu sobrinho-neto, Otávio Augusto, no ano de 27 a.C."
   },
   "type": "scripted",
   "status": "ended",
@@ -1838,6 +1840,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "runtime_minutes": {
       "source": "wikidata"

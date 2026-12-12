@@ -156,7 +156,8 @@
     "zh": "《星际旅行：初代》（英語：Star Trek）是一部在文化上有重大意義的科幻電視影集，由吉恩·羅登貝瑞（Gene Roddenberry）於1960年代所創造。它有廣大的愛好者，《電視指南》（TV Guide）將它評為「史上25大人文劇集」的第一名，之後更陸續製播了5部衍生電視影集以及12部院線電影。吉尼斯世界纪录大全更將它列入有最多衍生作品的項目。"
   },
   "premise": {
-    "en": "In the Milky Way galaxy around 2266 to 2269, the starship USS Enterprise and its crew set out on a series of adventures, led by Captain James T. Kirk, First Officer and Science Officer Spock, and Chief Medical Officer Leonard H. McCoy."
+    "en": "In the Milky Way galaxy around 2266 to 2269, the starship USS Enterprise and its crew set out on a series of adventures, led by Captain James T. Kirk, First Officer and Science Officer Spock, and Chief Medical Officer Leonard H. McCoy.",
+    "fr": "La série Star Trek, se situant au XXIIIe siècle, raconte les aventures de l'équipage du vaisseau spatial USS Enterprise (NCC-1701) (« Entreprise » en VF) de la Fédération des planètes unies et notamment celles de son commandant, le capitaine James T. Kirk.\n\nLa mission de l'Entreprise, d'une durée de cinq ans, est d'explorer la galaxie afin d'y découvrir d'autres formes de vie et de civilisations, pour ainsi enrichir les connaissances humaines."
   },
   "type": "scripted",
   "status": "ended",
@@ -14802,6 +14803,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

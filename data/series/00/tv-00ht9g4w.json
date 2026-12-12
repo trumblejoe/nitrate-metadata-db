@@ -135,7 +135,8 @@
     "uk": "Пат і Мат (чес. Pat a Mat) — чехословацький і чеський дитячий телевізійний мультсеріал, який розповідає про двох друзів і сусідів Пата і Мата. Створений режисером Любоміром Бенешом і художником-карикатуристом Владіміром Їранеком. Маючи 130 серій, це один із чеських вечірніх серіалів з найбільшою кількістю епізодів."
   },
   "premise": {
-    "en": "Pat and Mat are two inventive yet clumsy handymen whose every job seems to end in a fresh series of mishaps."
+    "en": "Pat and Mat are two inventive yet clumsy handymen whose every job seems to end in a fresh series of mishaps.",
+    "fr": "Les aventures de deux voisins, petits bricoleurs, qui, même quand tout est perdu, trouvent toujours une solution et en sont toujours satisfaits."
   },
   "type": "scripted",
   "first_aired": "1982-11-23",
@@ -465,6 +466,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

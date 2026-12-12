@@ -329,7 +329,8 @@
     "zh": "《忍者神龟》（英語：Teenage Mutant Ninja Turtles）是一部2012年出品的美国的动画系列，由幻影工作室和尼克罗迪恩动画工作室创作，此片是继1987年《忍者神龟》和2003年《忍者神龟》电视动画系列后，又一部全新制作并采用3D渲染技术出品的电视动画连续剧，于2012年9月29日在尼克国际儿童频道首播。2014年6月14日起每周六晚間17:30 YOYO TV全台首播。"
   },
   "premise": {
-    "en": "The Turtles emerge from their sewer home for the first time and use their ninjutsu training to fight enemies in present-day New York City."
+    "en": "The Turtles emerge from their sewer home for the first time and use their ninjutsu training to fight enemies in present-day New York City.",
+    "fr": "Après avoir été exposées à du mutagène extraterrestre, les aventures de quatre jeunes tortues, Leonardo, Raphael, Donatello et Michelangelo, sont adoptées par un humain (Hamato Yoshi), mutant lui aussi, transformé en rat et surnommé Splinter. Ce dernier les élève comme ses propres enfants et leur enseigne les arts martiaux (Ninjutsu)."
   },
   "type": "scripted",
   "status": "ended",
@@ -8864,6 +8865,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

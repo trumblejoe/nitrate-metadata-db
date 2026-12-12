@@ -34,7 +34,8 @@
     "it": "Los domingos (lett. \"Le domeniche\" in spagnolo) è un film del 2025 scritto e diretto da Alauda Ruiz de Azúa."
   },
   "premise": {
-    "en": "In the Basque Country, a teenager ponders joining a cloistered convent, deepening family rifts involving her aloof father and her more involved aunt."
+    "en": "In the Basque Country, a teenager ponders joining a cloistered convent, deepening family rifts involving her aloof father and her more involved aunt.",
+    "fr": "Le film raconte l'histoire d'une jeune fille de dix-sept ans, Ainara, orpheline de mère dans une famille de la classe moyenne supérieure à Bilbao et scolarisée dans une institution religieuse. Elle manifeste le souhait de devenir nonne dans un couvent."
   },
   "release_dates": [
     {
@@ -191,6 +192,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

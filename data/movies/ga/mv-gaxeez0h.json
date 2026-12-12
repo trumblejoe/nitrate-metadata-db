@@ -21,7 +21,8 @@
     "sv": "Heartland är en amerikansk thrillerfilm som hade premiär den 13 november 2026 på Netflix. Den är regisserad av Shana Feste som även skrivit dess manus."
   },
   "premise": {
-    "en": "A former country singer returns to Nashville in search of her missing niece."
+    "en": "A former country singer returns to Nashville in search of her missing niece.",
+    "fr": "Dans le Tennessee, Misty Jones est une ancienne gloire de la country, aujourd'hui à la retraite. Elle va pourtant se lancer à la recherche de sa nièce, Charlie Heart, elle aussi artiste country, disparue dans les bas-fonds de Nashville. Plutôt solitaire, Misty va par ailleurs devoir replonger avec violence dans les zones d'ombre de son passé."
   },
   "release_dates": [
     {
@@ -192,6 +193,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

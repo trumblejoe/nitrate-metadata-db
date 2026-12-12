@@ -261,7 +261,8 @@
     "zh": "《CSI犯罪現場：紐約》（英語：CSI: New York，簡稱CSI: NY）是一部美國刑事電視影集，首播於2004年9月22日。它是《CSI犯罪現場》的第二個衍生影集（spinoff）。首次出現是在《CSI犯罪現場: 邁阿密－CSI: Miami》第二季的23集（NonStop），劇中主角何瑞修（Horatio Caine）前往紐約市追捕一名從邁阿密逃逸的謀殺嫌犯。有趣的是，影集在美國播映的時段與國家廣播公司的《法網遊龍》（Law & Order）一樣，而後者是以紐約市為舞臺的老牌犯罪影集。"
   },
   "premise": {
-    "en": "A team of NYPD forensic scientists and police officers, known as Crime Scene Investigators, uncovers the circumstances behind mysterious and unusual deaths and other crimes in New York."
+    "en": "A team of NYPD forensic scientists and police officers, known as Crime Scene Investigators, uncovers the circumstances behind mysterious and unusual deaths and other crimes in New York.",
+    "fr": "À Manhattan, l'un des cinq arrondissements de New York, une équipe de la police scientifique du NYPD, a recours à la technologie de pointe pour trouver des indices sur les lieux des crimes et résoudre ainsi des enquêtes. Cette équipe est dirigée par Mac Taylor, dont la femme est décédée durant les attentats du 11 septembre 2001."
   },
   "type": "scripted",
   "status": "ended",
@@ -10952,6 +10953,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

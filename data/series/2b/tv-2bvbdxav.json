@@ -88,6 +88,11 @@
     "uk": "«Гордість і упередження» (англ. Pride and Prejudice) — шестисерійний драматичний мінісеріал за однойменним романом англійської письменниці Джейн Остін, опублікованим 1813 року, який вийшов на екрани 1995 року на каналі Бі-бі-сі. Цей серіал — сьома екранізація роману. Попередні вийшли 1938, 1940, 1952, 1958, 1967 і 1980 року. Восьмою екранізацією став фільм 2005 року.",
     "zh": "《傲慢與偏見》（英語：Pride and Prejudice）是一部1995年的英國六集電視劇，改編自珍·奧斯汀出版于1813年的同名小说。本剧由英国广播公司（BBC）制作，美国A&E电视台联合出资。制片人为苏·伯特维瑟（Sue Birtwistle），编剧为安德鲁·戴维斯，导演为西蒙·朗顿（Simon Langton）。詹妮弗·艾莉出演女主角伊丽莎白·班内特，科林·费尔斯出演費茨威廉·達西。本剧于1995年9月24日至10月29日在BBC一台首播，A&E电视台于1996年1月14日起以每天播放两集、连续播放三晚的形式播出。"
   },
+  "premise": {
+    "en": "In early 19th-century England, Mr. and Mrs. Bennet and their five unmarried daughters see their lives stirred when the wealthy, eligible Mr. Bingley and his friend Mr. Darcy move into the neighborhood. While Bingley takes an immediate interest in Jane, the eldest Bennet daughter, Darcy struggles to fit into local society and keeps crossing paths with the next sister in age, Elizabeth.",
+    "fr": "Cette adaptation se veut une transposition fidèle du roman de Jane Austen, sa longueur lui permettant de garder la plupart des situations et des personnages qui s'y trouvent : pour plus de détails, voir Construction et découpage.",
+    "pt": "Episódio 1 — Mr. Charles Bingley, um rico jovem do norte da Inglaterra, instala-se em Netherfield, propriedade próxima a Meryton, em Hertfordshire, para passar o verão. Mrs. Bennet, ao contrário de seu marido, fica excitada pela possibilidade de casar uma de suas 5 filhas (Jane, Elizabeth, Mary, Kitty, e Lydia) com o novo vizinho. Bingley interessa-se imediatamente por Jane, em uma dança típica local, enquanto seu grande amigo, Mr. Darcy, que os rumores dão como duas vezes mais rico do que Bingley, resolve não dançar com nenhuma das moças, inclusive Elizabeth, ironizando e rejeitando a população local."
+  },
   "type": "miniseries",
   "status": "ended",
   "first_aired": "1995-09-24",
@@ -461,6 +466,16 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "runtime_minutes": {
       "source": "wikidata"

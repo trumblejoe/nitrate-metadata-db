@@ -109,7 +109,9 @@
     "zh": "《医院风云》（丹麥語：Riget）是一部1994年至1997年播出的丹麥超自然恐怖迷你影集，由拉斯·馮·提爾開創，並與尼爾斯·沃塞爾共同編劇，以及與墨坦·亞佛烈共同執導。背景舞臺設置位於哥本哈根的哥本哈根大學附設醫院內的神經外科病房展開。"
   },
   "premise": {
-    "en": "In the neurosurgical ward of Copenhagen's Rigshospitalet, nicknamed the Kingdom, the hospital's eccentric staff and patients encounter bizarre and sometimes supernatural phenomena, while a chorus of dishwashers with Down syndrome discusses the strange occurrences in intimate detail."
+    "en": "In the neurosurgical ward of Copenhagen's Rigshospitalet, nicknamed the Kingdom, the hospital's eccentric staff and patients encounter bizarre and sometimes supernatural phenomena, while a chorus of dishwashers with Down syndrome discusses the strange occurrences in intimate detail.",
+    "es": "La acción se ubica en la sala neurológica del Rigshospitalet de Copenhague, el principal hospital de la ciudad, que traducido al castellano significa literalmente “Hospital del reino”. El programa sigue la historia de un grupo de personajes tanto del personal como pacientes que descubren una serie de fenómenos sobrenaturales. El programa se destaca por el escenario sobrio de color sepia, en un estilo de filmación Dogma (con la adición de cortes imprevistos en la edición), y el personal de limpieza de la cocina en el sótano, dos personas con síndrome de Down que discuten los extraños eventos del hospital a medida que se desarrolla la trama.",
+    "fr": "L'histoire se déroule dans le département de neurochirurgie du Rigshospitalet (l'hôpital du royaume) de Copenhague, le principal hôpital de la ville et en fait, de tout le pays. On suit un petit nombre de patients et membres de l'équipe médicale découvrant un monde surnaturel."
   },
   "type": "scripted",
   "status": "ended",
@@ -454,6 +456,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

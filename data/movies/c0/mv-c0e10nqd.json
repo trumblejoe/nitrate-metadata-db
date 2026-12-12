@@ -231,7 +231,8 @@
     "zh": "《机器人总动员》（英語：WALL-E，香港译《太空奇兵·威E》，新加坡、台湾译《瓦力》）是2008年一部由皮克斯動畫工作室製作、華特迪士尼影片發行的電腦動畫科幻電影，由安德魯·史丹頓編導。故事描述地球上的清掃型機器人瓦力愛上了機器人伊芙後，跟隨她進入太空歷險的故事。"
   },
   "premise": {
-    "en": "In 2805, a solitary robot named WALL-E is left on a deserted, uninhabitable Earth to clean up garbage. When a robot called EVE arrives from the starship Axiom, he falls in love with her and pursues her across the galaxy."
+    "en": "In 2805, a solitary robot named WALL-E is left on a deserted, uninhabitable Earth to clean up garbage. When a robot called EVE arrives from the starship Axiom, he falls in love with her and pursues her across the galaxy.",
+    "fr": "Au début du XXIIe siècle, la compagnie Buy-N-Large (BnL) monopolise l'économie de la Terre par un trust concentrant les biens et les services. Cette entreprise est devenue un gouvernement mondial globalisé. La surconsommation effrénée a tôt fait de transformer le monde en un dépotoir gigantesque. La société commandite un exode massif à bord de vaisseaux spatiaux dans une tentative de préserver l'humanité. Des milliers de machines robotiques dénommées WALL-E (Waste Allocation Load Lifter: Earth-Class - littéralement en français « compacteur terrien de déchets ») ont été fabriquées par la compagnie. Ces engins ont pour unique tâche de « nettoyer » la Terre en compactant la myriade de détritus qui parsèment le sol, durant les cinq années que doit durer l'exode. Mais beaucoup d'entre eux se désactivent inexplicablement et sont vite hors-service, forçant les humains qui n'ont pas d'autre plan de repli à rester dans l'espace."
   },
   "release_dates": [
     {
@@ -608,6 +609,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

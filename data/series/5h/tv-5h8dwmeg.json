@@ -89,7 +89,9 @@
     "zh": "《黑名单》（英語：The Blacklist，马来西亚译《罪恶黑名单》，新加坡译《罪恶黑名单》，香港译《黑名单》，台湾译《谍海黑名单》），是一部由喬·柏根坎普（Jon Bokenkamp）編劇製作，詹姆斯·斯派德、梅根·布恩 、萊恩·艾格爾德、迪亞哥·克萊坦霍夫等人演出的美國連續劇。"
   },
   "premise": {
-    "en": "Raymond Reddington, an international criminal and one of the FBI's Most Wanted fugitives, cooperates with the FBI in hunting down other criminals on his Blacklist."
+    "en": "Raymond Reddington, an international criminal and one of the FBI's Most Wanted fugitives, cooperates with the FBI in hunting down other criminals on his Blacklist.",
+    "fr": "Ancien officier de l'US Navy, Raymond « Red » Reddington était porté disparu vingt ans plus tôt. Il est devenu un criminel de premier plan, surnommé le « Médiateur du crime », figurant parmi les dix fugitifs les plus recherchés du FBI. Contre tout attente, Reddington se rend volontairement au FBI, dans le quartier général de Washington.",
+    "pt": "Raymond Reddington, o criminoso mais procurado pelo FBI, entrega-se às autoridades. Promete entregar diversos criminosos e terroristas desde que por intermédio exclusivo de Elizabeth Keen, uma agente novata do FBI. Aparentemente não há ligação entre eles, sendo certo que este também não revela o motivo dessa preferência.\n\nReddington revela o nome de um criminoso internacional e seu plano de sequestro da filha de um militar estadunidense. A informação é comprovada, sendo este apenas um dos nomes que integram uma lista que Reddington chama de Blacklist (Lista Negra)."
   },
   "type": "scripted",
   "status": "ended",
@@ -12589,6 +12591,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "runtime_minutes": {
       "source": "wikidata"

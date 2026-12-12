@@ -70,7 +70,9 @@
     "zh": "《米羅的莫非命運》（英語：Milo Murphy's Law），是迪士尼頻道《飛哥與小佛》製作人丹·波文邁爾與傑夫·馬胥的全新力作，並且故事與《飛哥與小佛》的故事有很大關聯。中国大陆由爱奇艺独家播出。"
   },
   "premise": {
-    "en": "Milo Murphy is a descendant of the Original Murphy of Murphy's law, which states that anything that can go wrong will go wrong."
+    "en": "Milo Murphy is a descendant of the Original Murphy of Murphy's law, which states that anything that can go wrong will go wrong.",
+    "fr": "La Loi de Milo Murphy est une série sur Milo Murphy, le descendant d'Edward A. Murphy Jr., l'homonyme de la loi de Murphy, un principe qui dit que « tout ce qui est susceptible de mal tourner tournera nécessairement mal ». Avec sa meilleure amie Melissa et leur nouvel ami Zack, ils tentent de survivre tant bien que mal à la « loi de Murphy ».",
+    "pt": "Milo Murphy é o pentaneto do Murphy da 'Lei de Murphy'. Milo está sempre a espera do inesperado. Corra mal o que correr, Milo está preparado para todas as possibilidades, munido de conhecimento, de uma mochila de mantimentos e de um infalível sentido de otimismo que transforma qualquer catástrofe numa aventura. Milo sua amiga Melissa e seu amigo Zack vivem muitas aventuras."
   },
   "type": "scripted",
   "status": "ended",
@@ -332,6 +334,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "runtime_minutes": {
       "source": "wikidata"

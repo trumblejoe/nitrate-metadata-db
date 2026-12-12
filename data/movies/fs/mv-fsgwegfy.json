@@ -19,7 +19,9 @@
     "ru": "«Астрона́вт» (англ. The Astronaut) — американский художественный фильм режиссёра Джесс Варли в жанре научно-фантастического триллера. В фильме снялись Кейт Мара, Лоренс Фишберн и Гэбриел Луна. Его премьера состоялась 7 марта 2025 года на фестивале South by Southwest."
   },
   "premise": {
-    "en": "An astronaut comes to believe that an extraterrestrial entity has followed her back to Earth."
+    "en": "An astronaut comes to believe that an extraterrestrial entity has followed her back to Earth.",
+    "fr": "Après un incident lors de sa toute première mission spatiale pour la NASA, l'astronaute Sam Walker se crashe sur Terre et est récupérée au large de l'océan Atlantique. Sous l'autorité du général William Harris, elle est ensuite placée en quarantaine. Sam est ainsi isolée dans une grande propriété du gouvernement, pour enquêter sur les causes de son échec et en savoir plus sur son état. Alors qu'elle tente de se réadapter à la vie sur Terre, elle remarque d'étranges phénomènes et commence à croire qu'une entité extraterrestre inconnue l'a suivie sur Terre.",
+    "pt": "Resgatada do oceano, a astronauta Sam Walker atrai atenção global ao retornar de sua primeira missão espacial. No entanto, sua volta não é marcada apenas pela celebração, mas também por um clima de cautela e vigilância. Autoridades manifestam preocupações sobre a possibilidade de uma presença alienígena ter acompanhado Walker de volta à Terra, desencadeando investigações rigorosas e debates intensos sobre os riscos potenciais envolvidos. Enquanto isso, o mundo aguarda ansiosamente por esclarecimentos sobre o verdadeiro desenrolar dessa intrigante história espacial."
   },
   "release_dates": [
     {
@@ -156,6 +158,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "release_dates": {
       "source": "wikidata"

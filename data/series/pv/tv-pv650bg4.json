@@ -79,7 +79,8 @@
     "zh": "《七王国的骑士》（英語：A Knight of the Seven Kingdoms）是由艾拉·帕克和乔治·R·R·马丁創作的美國奇幻电视剧，改編自马丁所著的《鄧克與伊戈的故事》系列中篇小說，是《權力的遊戲》（2011-2019）的前傳，也是《冰與火之歌》系列的第三部電視劇。劇中由爱尔兰演员彼得·克拉菲飾演「高個」鄧肯爵士，即劇名中的僱傭騎士；英国儿童演员德克斯特·索爾·安塞爾飾演他的侍從伊耿·“伊戈”·坦格利安王子。"
   },
   "premise": {
-    "en": "A hedge knight, Ser Duncan the Tall, known as Dunk, travels with his squire, Aegon Targaryen, known as Egg."
+    "en": "A hedge knight, Ser Duncan the Tall, known as Dunk, travels with his squire, Aegon Targaryen, known as Egg.",
+    "fr": "La série, dont les évènements racontés se déroulent 72 ans après House of the Dragon et 90 ans avant Game of Thrones, raconte les aventures du chevalier Duncan le grand et de l'Œuf, son écuyer."
   },
   "type": "scripted",
   "first_aired": "2026-01-18",
@@ -1204,6 +1205,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

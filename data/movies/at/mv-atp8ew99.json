@@ -129,7 +129,9 @@
     "zh": "《森林王子》（英語：The Jungle Book）是一部由華特迪士尼製作公司於1967年製作並發行的動畫電影。它的上映日期是1967年10月18日（香港則於1968年5月16日上映），為第19部華特迪士尼經典動畫長片。改編自吉卜林的同名小說《叢林之書》（另譯：叢林奇譚、森林王子）。主角是名為“毛克利”(Mowgli）的人類男孩和名叫“巴魯”的大熊。 电影，像书，讲述了敘述人類小男孩毛克利從小在森林中被狼群養大，和動物朋友們在森林裡中的冒險過程。"
   },
   "premise": {
-    "en": "Mowgli, a feral child raised by wolves in the Indian jungle, is urged by his friends Bagheera the panther and Baloo the bear to leave the jungle before the ruthless tiger Shere Khan arrives."
+    "en": "Mowgli, a feral child raised by wolves in the Indian jungle, is urged by his friends Bagheera the panther and Baloo the bear to leave the jungle before the ruthless tiger Shere Khan arrives.",
+    "fr": "Un jour, la panthère noire Bagheera trouve un bébé abandonné dans un panier au fin fond de la jungle indienne. Bagheera s'empresse d'apporter le bébé à une louve qui vient d'avoir des petits et qui accepte de l'élever. Pendant dix ans, le « petit d'homme » baptisé Mowgli grandit paisiblement parmi ses frères louveteaux. Mais une nuit, la meute de loups apprend le retour dans la jungle du tigre mangeur d'hommes Shere Khan. Pour protéger Mowgli, le conseil de la meute décide de le renvoyer au village humain le plus proche, Bagheera acceptant de l'escorter. La panthère et l'enfant quittent les loups le soir même, mais l'enfant refuse de partir de la jungle. Le chemin restant à parcourir étant long, ils s'endorment dans un arbre pour le reste de la nuit. Durant leur sommeil, un python affamé, nommé Kaa surgit, hypnotise Mowgli et l'enserre dans ses anneaux. Le serpent tente de dévorer l'enfant mais Bagheera intervient et le sauve.",
+    "pt": "A história se passa na Índia. Mogli, garoto criado por lobos, é convencido pela pantera Baguera, seu amigo, a buscar segurança no mundo dos homens. Mas Mogli resiste à ideia e resolve seguir a filosofia otimista do urso Balu, que faz somente o que gosta. Juntos, dão início a uma grande jornada em direção à civilização e encontram no meio do caminho um orangotango maluco, uma cobra com poder de hipnotizar e Shere Khan, um tigre ameaçador."
   },
   "release_dates": [
     {
@@ -476,6 +478,12 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "release_dates": {
       "source": "wikidata"

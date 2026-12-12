@@ -64,7 +64,8 @@
     "zh": "《办公室风云》（英語：The Office）是一部英国喜剧電視剧集，2001年7月在BBC2台首播，编剧和导演为瑞吉·葛文及史蒂芬·默錢特。故事發生在一間位於斯勞市的虚构紙張公司Wernham Hogg Paper Company裡，劇情描述公司职员的日常生活。该剧內容虽然是虚构，拍攝手法卻采用了纪录片的形式。"
   },
   "premise": {
-    "en": "The office employees of the Slough branch of the fictional Wernham Hogg paper company, led by David Brent, are followed through their day-to-day lives in mockumentary style."
+    "en": "The office employees of the Slough branch of the fictional Wernham Hogg paper company, led by David Brent, are followed through their day-to-day lives in mockumentary style.",
+    "fr": "Cette série met en scène le quotidien des employés de bureau d'une usine de fabrication de papier (la Wernham-Hogg Paper Company), à Slough. Le responsable de ces employés, David Brent, pense être le « patron » idéal, alors qu'il est détesté de certains, et passe ses journées à essayer d'être drôle et populaire en ne faisant qu'empirer les choses."
   },
   "type": "documentary",
   "status": "ended",
@@ -1230,6 +1231,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

@@ -11,6 +11,10 @@
     "fr": "The Beast est un film américain réalisé par Renny Harlin et sorti en 2026. Il met en scène Samuel L. Jackson et Joel Kinnaman dans les rôles principaux. Le premier incarne le président des États-Unis, qui se retrouve coincé avec un agent des services secrets dans sa Cadillac One, sa limousine présidentielle ultra-blindée. Ils doivent faire face à des assaillants voulant tuer le chef d'État.",
     "ko": "《더 비스트》(영어: The Beast)는 2026년 개봉한 드라마 액션 스릴러 영화이다"
   },
+  "premise": {
+    "en": "The President of the United States finds himself trapped with a Secret Service agent inside Cadillac One, his heavily armored presidential limousine. Together they must hold off attackers determined to kill the head of state.",
+    "fr": "Lors d'un important sommet politique à Madrid, des terroristes lourdement armés et parfaitement organisés lancent un assaut. Le président des États-Unis parvient à s'échapper à bord de son véhicule officiel, la Cadillac One, une limousine présidentielle ultra-blindée, surnommée The Beast (litt. « la Bête »). Alors que toute son équipe d'agents de l'Secret Service a été décimée, le président n'est désormais qu'accompagné d'un agent nommé Taft. Alors que ce dernier tente de soigner ses blessures, le président prend les commandes du véhicule, guidé par le centre de commandement du Secret Service vers un point d'extraction. Les assaillants ouvrent le feu sur des civils dans la rue ; il apparaît rapidement qu'ils ont connaissance de tous les plans d'urgence du Secret Service. Le centre de commandement signale que la base aérienne de Morón et la base navale de Rota ont également été attaquées, rendant tout soutien aérien impossible. Par ailleurs, d'autres attaques surviennent à travers l'Europe, tandis que les renseignements concernant les auteurs de ces actes s'avèrent confus et contradictoires."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -112,6 +116,13 @@
     },
     "overview.ko": {
       "source": "wikipedia:ko"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

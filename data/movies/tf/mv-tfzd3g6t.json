@@ -14,7 +14,8 @@
     "sv": "Jimmy är en kommande amerikansk biografisk dramafilm, som har en planerad premiär den 6 november 2026[Uppdatering behövs]. Filmen är regisserad av Aaron Burns efter ett manus skrivet av Justin Strawhand."
   },
   "premise": {
-    "en": "The life of actor James Stewart, known as Jimmy, from his military service to his Hollywood career, touching on his Presbyterian upbringing and his relationship with his father."
+    "en": "The life of actor James Stewart, known as Jimmy, from his military service to his Hollywood career, touching on his Presbyterian upbringing and his relationship with his father.",
+    "fr": "En 1941, James Stewart obtient l'Oscar du meilleur acteur pour Indiscrétions. Déjà pilote, il s'engage dans l'United States Army Air Forces. Durant la Seconde Guerre mondiale, il effectue notamment plusieurs missions à bord d’un bombardier Consolidated B-24 Liberator au-dessus de l’Europe. Il atteint notamment le grade de colonel, avant de retourner à Hollywood pour tourner dans le film La vie est belle (1946) de Frank Capra"
   },
   "release_dates": [
     {
@@ -177,6 +178,9 @@
     "premise.en": {
       "source": "wikipedia:en",
       "ai_generated": true
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"
