@@ -127,6 +127,9 @@
     "vi": "Hannah Montana là một series phim sitcom của Mỹ, được chiếu trên kênh Disney từ ngày 24 tháng 3 năm 2006. Bộ phim kể về một nữ sinh trung học sống một cuộc sống hai mặt, ban ngày là Miley Stewart (diễn xuất bởi Miley Cyrus) một nữ sinh bình thường, ban đêm là ca sĩ nhạc pop nổi tiếng quốc tế Hannah Montana, và không ai biết bí mật này, trừ gia đình và vài người bạn của cô.",
     "zh": "《汉娜·蒙塔娜》（英語：Hannah Montana，香港译《乐坛Teen后》，新加坡、台湾译《孟汉娜》）是一部美國青少年情境喜劇，由麥可·波爾耶斯、瑞奇·寇瑞爾和貝瑞·奧布賴恩開創，從2006年3月24日至2011年1月16日在迪士尼頻道播出4季。故事圍繞過著雙重生活的少女麥莉·史都華（麥莉·希拉飾），她的另個身份是當紅流行歌手孟汉娜，這樣做就能夠保持匿名，讓麥莉像個過著正常生活的典型青少年。劇集講述麥莉日常應對社會和青春期帶來的個人問題，更需保持配戴金色假髮來維護神秘身份這個額外錯綜複雜的情況。哥哥傑克森（杰森·艾尔飾）、父親羅比·雷（比利·雷·赛勒斯飾）、好朋友莉莉·特斯卡（艾蜜莉·奧斯蒙飾）和奧立佛·歐肯（米切尔·莫索飾）由於和麥莉關係密切，因而都知道她的秘密。《孟漢娜》的首要主題是家庭、友情、音樂的重要性和尋找自我身份。"
   },
+  "premise": {
+    "en": "Teenager Miley Stewart lives a double life as the famous pop singer Hannah Montana, an alter ego that lets her keep her anonymity and live a normal life. Hiding her identity under a blonde wig, she copes with the everyday social and personal issues of adolescence, supported by her brother Jackson, her father Robby Ray, and her best friends Lilly and Oliver, who know her secret."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "2006-03-24",
@@ -7072,6 +7075,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "status": {
       "source": "wikidata"

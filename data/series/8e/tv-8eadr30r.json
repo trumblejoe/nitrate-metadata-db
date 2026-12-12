@@ -103,6 +103,9 @@
     "sv": "Big Time Rush (BTR) var en amerikansk TV-serie som visades på Nickelodeon mellan 2009-2013 skapad av Scott Fellows (som också har skapat Nickelodeon-serien Ned's Declassified). Serien handlar om fyra bästa vänner från Minnesota: Kendall, Logan, James och Carlos, som också är ishockeyspelare. De flyttar in på Palmwoods Hotel i Los Angeles, Kalifornien, tillsammans med Kendalls mamma (Jennifer) och lillasyster (Katie) i hopp om en karriär tillsammans som ett pojkband. I första avsnittet bevisar de för sin potentielle låtskrivare Gustavo (som egentligen gillar killarna, men inte vill visa det) vad de går för och deras karriär tar fart. Serien följer deras utveckling tillsammans med vardagliga problem och romanser. Gustavo har en assistent, Kelly, som försöker hjälpa Gustavo att visa sitt kompisskap till killarna och vägleda dem när de hamnat i trubbel.",
     "tr": "Big Time Rush (BTR olarak da bilinir), orijinal bir Nickelodeon dizisidir."
   },
+  "premise": {
+    "en": "Four hockey players from Duluth, Minnesota, Kendall Knight, James Diamond, Carlos Garcia and Logan Mitchell, are selected by mega music producer Gustavo Rocque to form a boy band, and head into a series of Hollywood misadventures."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "2009-11-28",
@@ -3580,6 +3583,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "status": {
       "source": "wikidata"

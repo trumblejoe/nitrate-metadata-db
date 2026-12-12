@@ -81,6 +81,9 @@
     "uk": "«Зоряний крейсер „Галактика“» (англ. Battlestar Galactica) — американський науково-фантастичний телесеріал, створений Гленом А. Ларсоном, який транслювався на каналі ABC з 17 вересня 1978 року по 29 квітня 1979 року. Серіал розповідає про групу людей, які на космічних кораблях тікають від роботів сайлонів у пошуках легендарної планети Земля.",
     "zh": "《太空堡垒卡拉狄加》（英語：Battlestar Galactica，新加坡译《宇宙战舰》，台湾译《星际大争霸》）是美國科幻電影以及電視劇，最初是在1978年製播，製作人格林·拉森（Glen A. Larson），由隆·古林（Lorne Greene）、理查·哈契（Richard Hatch）、以及德克·班奈迪特（Dirk Benedict）主演。在2003年，科幻頻道（Sci-Fi Channel）重拍，由爱德华·詹姆斯·奥莫斯（Edward James Olmos）取代隆·古林演出艾達瑪指揮官的角色，之後在2005年1月起在科幻頻道開始每週播映。"
   },
+  "premise": {
+    "en": "After the destruction of their homeworlds, a group of humans flees aboard the spacecraft Galactica in search of a new home, pursued by the Cylons, a fearsome society of robots intent on exterminating all humans."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "1978-09-17",
@@ -2846,6 +2849,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

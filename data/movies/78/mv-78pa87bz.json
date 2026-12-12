@@ -15,6 +15,9 @@
     "en": "Haunted (French: Hantée) is a Canadian fantasy comedy film, directed by Rafaël Ouellet and released in 2026. The film stars Jade Brind'Amour as Mathilde, a teenage girl who moves to rural Quebec with her parents Louis (François Létourneau) and Judith (Evelyne Brochu); discovering that their new home is haunted, she forges an unlikely friendship with Isabeau (Virginie Fortin), the 19th-century ghost who inhabits the building.",
     "fr": "Hantée est un film québécois réalisé par Rafaël Ouellet, sorti en 2026 et mettant en vedette Jade Brind'Amour et Virginie Fortin."
   },
+  "premise": {
+    "en": "Teenager Mathilde moves to rural Quebec with her parents, Louis and Judith, and discovers that their new home is haunted. She forges an unlikely friendship with Isabeau, the 19th-century ghost who lives there."
+  },
   "release_dates": [
     {
       "country": "CA",
@@ -168,6 +171,10 @@
     },
     "overview.fr": {
       "source": "wikipedia:fr"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

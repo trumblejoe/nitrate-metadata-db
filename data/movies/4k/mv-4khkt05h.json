@@ -148,6 +148,9 @@
     "vi": "Dead Poets Society (tạm dịch: Hội cố thi nhân) là một bộ phim teen Mỹ ra mắt năm 1989 của đạo diễn Peter Weir, được viết bởi Tom Schulman, và có sự tham gia của Robin Williams. Lấy bối cảnh vào năm 1959 tại học viện nội trú bảo thủ Walton Academy tại Vermont, câu chuyện kể về một giáo viên tiếng Anh truyền cảm hứng cho các học sinh của mình bằng một góc nhìn khác về kiến thức và cảm xúc đích thực thông qua việc dạy thơ.",
     "zh": "《春風化雨》（英語：Dead Poets Society）是1989年彼得·威尔导演的电影。本片讲述一間传统学校的老师用反传统的方法来教学生们诗歌、文学、生活的故事。电影不仅是主演罗宾·威廉斯的经典之作，同时也是一部讲述师生关系的优秀电影。"
   },
+  "premise": {
+    "en": "In 1959, at a boarding school called Welton Academy, a select group of boys begin to take the advice of their English teacher, John Keating."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -526,6 +529,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

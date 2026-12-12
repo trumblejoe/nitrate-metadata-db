@@ -103,6 +103,9 @@
     "vi": "Forrest Gump là một bộ phim điện ảnh của Mỹ nói về cuộc đời của Forrest Gump, một người có chỉ số IQ là 75. Nội dung của bộ phim trải dài xuyên suốt một thời kỳ lịch sử của nước Mỹ. Bộ phim được chuyển thể từ một tác phẩm văn học cùng tên của Winston Groom. Khi bộ phim được công chiếu vào năm 1994 nó đã đem về một doanh thu kỷ lục 677 triệu USD. Ngoài doanh thu thương mại bộ phim còn thâu tóm rất nhiều giải thưởng, trong đó phải kể đến 4 giải Oscar cho Phim hay nhất, Đạo diễn xuất sắc nhất, Nam diễn viên chính xuất sắc nhất… Đây là lần thứ hai liên tiếp nam diễn viên Tom Hanks đoạt giải Oscar.",
     "zh": "《阿甘正传》（英語：Forrest Gump）是1994年的美國喜剧電影，改編自美國作家温斯顿·葛鲁姆於1986年出版的同名小說。故事讲述了智力低下但心地善良的阿甘（汤姆·汉克斯饰演）的人生经历，同时穿插讲述了20世纪下半叶美国的一些重要历史事件。影片内容与温斯顿·葛鲁姆的小说原著有很多差别。"
   },
+  "premise": {
+    "en": "The life of Forrest Gump, a man from Alabama, and his experiences across the 20th-century United States."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -520,6 +523,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

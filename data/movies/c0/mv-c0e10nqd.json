@@ -230,6 +230,9 @@
     "vi": "Robot biết yêu (tựa gốc tiếng Anh: WALL-E, cách điệu bằng dấu chấm ngang là WALL·E) là một bộ phim hoạt hình tình cảm, khoa học viễn tưởng của Mỹ năm 2008 do Andrew Stanton đạo diễn, người đồng viết kịch bản với Jim Reardon, dựa trên một câu chuyện của Stanton và Pete Docter. Được sản xuất bởi Pixar Animation Studios cho Walt Disney Pictures, bộ phim có sự tham gia lồng tiếng của Ben Burtt, Elissa Knight, Jeff Garlin, John Ratzenberger, Kathy Najimy và Sigourney Weaver, với Fred Willard trong một vai người đóng. Bộ phim theo chân một chú robot đơn độc tên là WALL-E trên một Trái Đất hoang vắng, không thể sống được trong tương lai vào năm 2805, bị bỏ lại để dọn rác. Anh bám đuổi theo một con robot tên là EVE được gửi từ tàu vũ trụ Axiom đến thăm dò, người mà anh yêu và theo đuổi khắp thiên hà.",
     "zh": "《机器人总动员》（英語：WALL-E，香港译《太空奇兵·威E》，新加坡、台湾译《瓦力》）是2008年一部由皮克斯動畫工作室製作、華特迪士尼影片發行的電腦動畫科幻電影，由安德魯·史丹頓編導。故事描述地球上的清掃型機器人瓦力愛上了機器人伊芙後，跟隨她進入太空歷險的故事。"
   },
+  "premise": {
+    "en": "In 2805, a solitary robot named WALL-E is left on a deserted, uninhabitable Earth to clean up garbage. When a robot called EVE arrives from the starship Axiom, he falls in love with her and pursues her across the galaxy."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -601,6 +604,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

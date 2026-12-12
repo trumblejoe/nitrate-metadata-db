@@ -146,6 +146,9 @@
     "vi": "Đi tìm Nemo (tiếng Anh: Finding Nemo, tại Việt Nam còn được gọi là Cuộc phiêu lưu của Nemo) là một bộ phim hoạt hình của Hoa Kỳ được công chiếu vào năm 2003. Phim do Andrew Stanton viết kịch bản, Stanton và Lee Unkrich đạo diễn, hai hãng Walt Disney và Pixar đồng sản xuất. Phim nói về câu chuyện của chú cá hề Marlin (do Albert Brooks lồng tiếng) cùng với một con cá khác là Dory (do Ellen DeGeneres lồng tiếng) đi tìm con trai của anh là Nemo (do Alexander Gould lồng tiếng). Trên đường đi anh hiểu ra một điều là con trai của mình - Nemo, có thể tự chăm sóc lấy bản thân mà không cần đến sự can thiệp của anh.",
     "zh": "《海底总动员》（英語：Finding Nemo，香港译《海底奇兵》）是一部2003年上映的美國喜劇劇情冒險動畫電影，由安德鲁·斯坦顿執導，並與鮑勃·彼得森及大衛·雷諾茲共同編劇。影片由皮克斯動畫工作室製作，華特迪士尼影業發行；主要配音演員包括艾伯特·布鲁克斯、艾倫·狄珍妮、亞歷山大·古爾德、威廉·達福及傑佛瑞·羅許等人。"
   },
+  "premise": {
+    "en": "Marlin, an overprotective clownfish, sets out to find his long-lost son Nemo, joined by Dory, a forgetful regal blue tang. Along the way, Marlin must learn to take risks."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -494,6 +497,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

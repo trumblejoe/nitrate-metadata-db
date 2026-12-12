@@ -139,6 +139,9 @@
     "vi": "Ở nhà một mình (tên gốc tiếng Anh: Home Alone) là một bộ phim hài của Mỹ sản xuất vào năm 1990 kể về cậu bé Kevin bị gia đình bỏ rơi khi đi nghỉ Noel chỉ vì mâu thuẫn với mẹ cậu. Trong thời gian này, cậu rất vui vẻ nhưng bị vướng rắc rối với hai tên trộm. Sau đó cậu ra kế hoạch đặt bẫy và cho chúng bài học. Cậu đã trải qua kì Giáng Sinh một mình và gặp lại mẹ vào sáng hôm sau. Cậu vô cùng sung sướng vì gặp lại gia đình.",
     "zh": "《小鬼当家》（英語：Home Alone，香港、新加坡译《宝贝智多星》）是一部由約翰·休斯製作、克里斯·哥倫布執導的美國聖誕喜劇電影，在1990年於美國首映。由麥考利·克金、喬·派西、丹尼爾·斯特恩、約翰·赫德和凱薩琳·奧哈拉主演。故事描述8歲小孩凱文在圣诞节期間被父母獨留在家，獨自對抗兩名小偷並保衛自己的家。電影於1990年2月至5月間在伊利諾州拍攝，原先由華納兄弟發行，但因約翰·休斯在製作過程中超出預算，改由二十世紀福斯發行。"
   },
+  "premise": {
+    "en": "When his family mistakenly leaves him behind on their Christmas vacation to Paris, eight-year-old Kevin McCallister must defend his suburban Chicago home from a pair of robbers."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -559,6 +562,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

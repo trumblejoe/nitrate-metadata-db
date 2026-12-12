@@ -51,6 +51,9 @@
     "vi": "The Amazing Race là một chương trình gameshow ở Mỹ gồm những đội hai người đi vòng quanh thế giới. Các đội cố gắng về đích sớm nhất ở mỗi chặng để tránh khả năng bị loại. Các đội sẽ lần lượt bị loại đến khi chỉ còn lại 3 đội cuối cùng; lúc đó, đội về nhất ở chặng chung kết sẽ giành giải thưởng bằng tiền mặt trị giá 1 triệu đô la Mỹ.",
     "zh": "《极速前进》（英語：The Amazing Race）是极速前进系列节目的最早版本，由美国CBS电视台从2001年开始按季播出，节目记录多对选手在一个月中进行的环球竞赛。"
   },
+  "premise": {
+    "en": "Teams of two race around the world, solving clues, finding their way through foreign places, dealing with locals and taking on physical and mental challenges, all while traveling by plane, boat, taxi and public transport on a limited budget. Teams are eliminated along the way, and the first to finish the final leg wins one million US dollars."
+  },
   "type": "reality",
   "first_aired": "2001-09-05",
   "countries": [
@@ -2279,6 +2282,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

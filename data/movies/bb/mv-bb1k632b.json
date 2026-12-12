@@ -9,6 +9,9 @@
     "en": "SCTV: The Greatest Show You've Never Heard Of is a 2026 American documentary film, directed by Jason Hehir, about the sketch comedy television show SCTV. The film was released on Netflix on October 30, 2026.",
     "sv": "SCTV: The Greatest Show You've Never Heard Of är en amerikansk dokumentärfilm från 2026 i regi av Jason Hehir, om den kanadensiska sketchshowen Second City Television."
   },
+  "premise": {
+    "en": "A documentary about the sketch comedy television show SCTV."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -77,6 +80,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

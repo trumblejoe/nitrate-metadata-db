@@ -60,6 +60,9 @@
     "sv": "Duck Dodgers är en amerikansk animerad serie som började sändas 2003 på Cartoon Network. Den har även visats på bland annat Boomerang.",
     "tr": "Duck Dodgers, 2003 yılından 2005 yılına kadar Warner Bros. Animation tarafından üretilen, 24. Yüzyılın 1953 teatral karikatür kısa Duck Dodgers'ı temel alan bir Amerikan animasyon televizyon dizisidir. Serinin baş karakteri Daffy Duck ile metaftik rollerde aktörler olarak kurgusal Looney Tunes karakterleri içeren komik bir bilimkurgu dizisi. Başlangıçta Cartoon Network ve Boomerang'da 22 Mart 2010'a kadar yayınlandı."
   },
+  "premise": {
+    "en": "Daffy Duck returns as Duck Dodgers in a comic science fiction series in which the Looney Tunes characters take on metafictional roles."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "2003-08-23",
@@ -2212,6 +2215,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

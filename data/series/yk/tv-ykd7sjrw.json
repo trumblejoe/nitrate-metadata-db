@@ -150,6 +150,9 @@
     "tr": "Cinayet Dosyası (İngilizce: Murder, She Wrote), ABD yapımı bir polisiye televizyon dizisidir. Dizi, CBS kanalında 1984'ten 1996'ya kadar 12 sezon boyunca toplam 264 bölüm olarak yayınlandı. Tarihin en başarılı ve en uzun süredir devam eden televizyon şovları arasından biri olarak haftada 30 milyondan fazla izleyici ortalaması bulunmaktaydı ve on yıl boyunca CBS Sundey gecesi dizisinin bir elyafıydı. Sendikasyonda, seri tüm dünyada hala oldukça başarılıdır.",
     "uk": "«Вона написала вбивство» (англ. Murder, She Wrote) — американський детективний телесеріал з Анджелою Ленсбері у головній ролі, який розповідає про пригоди письменниці Джессіки Флетчер. Серіал виходив в ефір протягом 12 сезонів, з 1984-го по 1996 рік на каналі CBS."
   },
+  "premise": {
+    "en": "Jessica Fletcher, a mystery writer and amateur detective, finds herself solving murders in the town of Cabot Cove, Maine, as well as across the United States and abroad."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "1984-09-30",
@@ -10535,6 +10538,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

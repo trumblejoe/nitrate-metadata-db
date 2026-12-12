@@ -15,6 +15,9 @@
     "de": "C’est ma sœur (internationaler Titel: That’s My Sister) ist ein kanadischer Kurzfilm von Zoé Pelchat aus dem Jahr 2026.",
     "en": "That's My Sister (French: C'est ma sœur) is a Canadian coming-of-age drama short film, directed by Zoé Pelchat and released in 2026. The film centres on the relationship between Camille (Florence Saint-Yves), a teenage girl with Down syndrome who aspires to join a dance company, and Agathe (Anne Florence), her younger sister who resents having to accompany Camille to her audition but builds up the courage to defend and support Camille when she realizes that her sister is being patronized and discriminated against."
   },
+  "premise": {
+    "en": "Camille, a teenage girl with Down syndrome, dreams of joining a dance company. Her younger sister Agathe resents having to accompany her to her audition."
+  },
   "release_dates": [
     {
       "country": "CA",
@@ -105,6 +108,10 @@
     },
     "overview.en": {
       "source": "wikipedia:en"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

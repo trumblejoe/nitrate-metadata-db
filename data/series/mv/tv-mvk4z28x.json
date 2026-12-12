@@ -112,6 +112,9 @@
     "vi": "Guiding Light (hay còn gọi là The Guiding Light trước năm 1975; GL) là một bộ phim kịch xà phòng phát thanh và truyền hình của Mỹ. Phim đã được ghi vào Kỷ lục Guinness Thế giới là bộ phim truyền hình dài thứ nhất trong lịch sử nước Mỹ tính đến năm 2009, phát sóng trên kênh truyền hình CBS trong suốt 57 năm kể từ ngày 30 tháng 6 năm 1952 cho đến ngày 18 tháng 9 năm 2009, trong đó có 19 năm phát thanh qua radio (từ năm 1937 đến năm 1956). Với 72 năm phát thanh và truyền hình, Guiding Light là loạt phim kịch xà phòng dài nhất và là chương trình dài thứ tư trong lịch sử phát sóng các chương trình.",
     "zh": "《指路明灯》（英語：Guiding Light，1975年以前名為The Guiding Light）是美国日間系列肥皂剧，1937年1月25日在富兰克林·罗斯福总统的第二次就职典礼后五日首次广播，1952年6月30日首次在电视上放映，从1952年播放至2009年，总集数达到18,262集，是金氏世界紀錄登記的播映期間最長的電視劇。"
   },
+  "premise": {
+    "en": "A long-running daytime soap opera following the lives of several core families, first the Bauers, a German immigrant family, and later the Norrises, Marlers, Spauldings, Coopers, Lewises and Reardons. It began with Reverend John Ruthledge, whose study lamp served as a sign to those seeking his help."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "1937-01-25",
@@ -449,6 +452,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

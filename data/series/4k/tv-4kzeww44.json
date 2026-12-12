@@ -57,6 +57,9 @@
     "tr": "Taboo, 2017 yapımı İngiliz dram dizisi. 7 Ocak 2017'de gösterime girmiştir. Tom Hardy, Edward Hardy, Steven Knight tarafından yaratılmıştır. Tom Hardy aynı zamanda dizide başroldür. Yönetmenliği ise Kristoffer Nyholm ile Anders Engström paylaşır.",
     "uk": "«Табу» (англ. Taboo) — британський драматичний восьмисерійний телесеріал, за сценарієм Стівена Найта, розповідає про авантюриста Джеймса Ділейні, який повертається до Лондона з Африки, аби помститися за вбивство свого батька."
   },
+  "premise": {
+    "en": "In 1814, adventurer and businessman James Delaney returns to England after twelve years in Africa, following the death of his father. Back in London, he is drawn into a dark world of political and business corruption involving the East India Company, criminal gangs and the misery of the working class."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "2017-01-07",
@@ -592,6 +595,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

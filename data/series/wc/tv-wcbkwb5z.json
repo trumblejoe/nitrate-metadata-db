@@ -86,6 +86,9 @@
     "vi": "Westworld (tựa Việt: Thế giới miền Tây) là loạt phim truyền hình viễn tưởng miền Tây Mỹ do Jonathan Nolan và Lisa Joy sáng lập, chiếu trên kênh HBO.",
     "zh": "《西部世界》（英語：Westworld，台湾译《西方极乐园》）是一部於HBO播出的美國科幻西部電視影集，由強納森·諾蘭和麗莎·喬伊夫妻共同創作，改編自美國小說家麥可·克萊頓導演和編劇的1973年同名科幻電影，以及較少程度的1976年續集《未來世界》。這是第二次根據兩部電影改編的電視劇，第一次是一部短暫的1980年劇集《西部之外》。強納森·諾蘭、麗莎·喬伊、J·J·亞柏拉罕與布萊恩·柏克共同擔任執行製片人，強納森擔任第一集與季末最終集的導演。本作於2016年10月2日首播第一季，以10集構成。"
   },
+  "premise": {
+    "en": "Westworld is a technologically advanced Wild West-themed amusement park where high-paying guests can indulge their wildest fantasies among android hosts, who are programmed never to harm humans and whose memories are reset every night. But one of the creators of the hosts' software has added code that lets them, over decades, become sentient."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "2016-10-02",
@@ -3168,6 +3171,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

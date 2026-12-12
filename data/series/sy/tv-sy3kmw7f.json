@@ -101,6 +101,9 @@
     "vi": "Saturday Night Live (thường được viết tắt thành SNL) là chương trình hài kịch tạp kỹ truyền hình trực tiếp của Mỹ, do Lorne Michaels và Dick Ebersol phát triển. Chương trình lần đầu công chiếu trên đài NBC vào ngày 11 tháng 10 năm 1975 dưới tựa đề gốc NBC's Saturday Night. Màn hài kịch tạp kỹ của chương trình thường châm biếm lại văn hóa đương đại và chính trị, được thể hiện bởi dàn diễn viên đông đảo và thay đổi theo thời gian. Mỗi tập của chương trình đều có một khách mời nổi tiếng chủ trì và tham gia trình diễn một tiết mục nhạc kịch. Vào mở đầu của mỗi tập, có một màn tạp kỹ được kết thúc khi một người tuyên bố câu \"Live from New York, it's Saturday Night!\" và bắt đầu chương trình.",
     "zh": "《周六夜现场》（英語：Saturday Night Live，缩写为SNL，港澳、星馬作《周末夜现场》）是美国一档于周六深夜时段直播的喜剧小品类综艺节目。节目由洛恩·迈克尔斯创立，并由迪克·埃伯索尔发展。节目于1975年10月11日在全国广播公司首播，原名《NBC的週末夜》（NBC's Saturday Night）。节目由一系列讽刺恶搞当下政治和文化的喜剧小品组成，其演职人员数量众多且不断更新。因此，節目自開播以來培育出了許多優秀的喜劇演員與脫口秀主持人等喜劇人才。每集节目均有一位嘉宾担任客座主持，这位嘉宾通常要表演一段独角戏作为节目开场，同时还会与演职人员一同表演节目中其他的喜剧小品。每集节目还会邀请一位音乐嘉宾在节目中表演。每集节目一般以片头及片头字幕之前的一段冷開場小品作为开始，在小品结尾，演员会跳出角色并高喊“來自紐約的直播，這是週六夜！”（Live from New York, it's Saturday Night!），然后节目便正式开始。"
   },
+  "premise": {
+    "en": "A live late-night sketch comedy show from New York, performed before a studio audience by a large cast of regular and featured players. Each episode has a celebrity guest host, who opens with a comedic monologue and joins the cast in sketches, and a musical guest, and usually begins with a cold open on current political or pop cultural events."
+  },
   "type": "scripted",
   "first_aired": "1975-10-11",
   "countries": [
@@ -30842,6 +30845,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

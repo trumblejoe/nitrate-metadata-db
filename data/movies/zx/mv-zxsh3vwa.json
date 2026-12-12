@@ -184,6 +184,9 @@
     "vi": "Người đẹp tóc mây (tiếng Anh: Tangled) là một bộ phim điện ảnh hoạt hình máy tính 3D thuộc thể loại nhạc kịch và phiêu lưu của Mỹ năm 2010 do xưởng phim Walt Disney Animation Studios sản xuất và hãng Walt Disney Pictures chịu trách nhiệm phát hành. Chủ yếu dựa trên truyện cổ tích của Đức \"Rapunzel\" nằm trong bộ sưu tập truyện cổ tích do anh em nhà Grimm xuất bản, đây là tác phẩm điện ảnh hoạt hình thứ 50 của Disney. Với sự tham gia lồng tiếng của Mandy Moore, Zachary Levi và Donna Murphy, cốt truyện phim kể về một nàng công chúa bị mất tích với mái tóc dài có phép thuật, người luôn ao ước được ra khỏi tòa tháp hẻo lánh của mình. Không tuân theo mong muốn của mẹ mình, nàng tham gia giúp đỡ cho một tên trộm để đưa nàng tới thế giới mà cô chưa bao giờ được thấy.",
     "zh": "《魔髮奇緣》（英語：Tangled）是一部由美國華特迪士尼製作的電腦動畫電影，第50部華特迪士尼經典動畫長片，於2010年11月24日感恩節在美國上映，並於次年的大年初一（2011年2月3日）在台灣、香港上映。參與這部電影的配音員包括了曼迪·穆尔以及柴克·萊威等人。這部電影的劇情大致上取材自德國格林兄弟所蒐集到的童話故事《長髮姑娘》，使用了歌舞片元素貫穿劇情。"
   },
+  "premise": {
+    "en": "Rapunzel, a young princess with magical long blonde hair, longs to leave her secret tower. She accepts the help of an intruder, the outlaw Flynn Rider, to take her out into a world she has never seen."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -525,6 +528,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

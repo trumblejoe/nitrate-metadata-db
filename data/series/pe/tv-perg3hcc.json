@@ -166,6 +166,9 @@
     "vi": "The O.C. là một chương trình truyền hình Hoa Kỳ, được chiếu trên hệ thống truyền hình FOX từ ngày 5 tháng 8 năm 2003 đến 22 tháng 2, 2007. Chương trình được tạo ra bởi Josh Schwartz, và miêu tả đời sống của một nhóm vị thành niên hư cấu và gia đình họ tại Quận Cam, California, một nơi nổi tiếng là giàu có. Đến nay, chương trình đã được phát sóng trên hơn 50 quốc gia trên thế giới.",
     "zh": "《橘郡风云》（英語：The O.C.）是一套美國電視影集，經常被定位為肥皂劇類型。而此劇英文原名「The O.C.」代表加州的富裕县奥兰治县。"
   },
+  "premise": {
+    "en": "In the wealthy harbor-front community of Newport Beach, in California's Orange County, the Cohen family takes in Ryan Atwood, a troubled teenager from Chino. His arrival draws the Cohens and their neighbors, the Coopers, into each other's lives."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "2003-08-05",
@@ -5563,6 +5566,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

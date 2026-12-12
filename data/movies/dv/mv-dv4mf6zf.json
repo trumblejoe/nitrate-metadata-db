@@ -18,6 +18,9 @@
     "es": "El Caso Marie-Claire (fr: L'Affaire Marie-Claire) es una película dramática francesa de 2026 escrita y dirigida por Lauriane Escaffre e Yvo Muller. Sigue el Proceso de Bobigny de 1972, en el que la adolescente Marie-Claire Chevalier (Saül Benchetrit) fue juzgada por someterse a un aborto tras ser violada por un compañero de clase, y cuya exitosa defensa a cargo de la abogada Gisèle Halimi (Charlotte Gainsbourg) marcó uno de los precedentes clave para la aprobación de la Ley Veil que despenalizó el aborto en Francia.",
     "fr": "L'Affaire Marie-Claire est un film français réalisé par Lauriane Escaffre et Yvo Muller et sorti en 2026."
   },
+  "premise": {
+    "en": "In 1972, teenager Marie-Claire Chevalier is put on trial in Bobigny for having an abortion after being raped by a classmate, and the lawyer Gisèle Halimi takes on her defense."
+  },
   "release_dates": [
     {
       "country": "FR",
@@ -181,6 +184,10 @@
     },
     "overview.fr": {
       "source": "wikipedia:fr"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

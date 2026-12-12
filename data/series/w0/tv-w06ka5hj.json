@@ -76,6 +76,9 @@
     "uk": "«Квантовий стрибок» (англ. Quantum Leap) — науково-фантастичний американський телесеріал, що транслювався на каналі NBC з 26 березня 1989 до 5 травня 1993 року. Був створений Дональдом Белісаріо. В головних ролях знялися Скотт Бакула (у ролі доктора Сема Бекіта), фізика, що застряг в часі після невдалого експерименту, і Дін Стоквелл (у ролі його друга Ела Калавічі), що допомагає Сему виплутатися з неприємностей.",
     "zh": "《時空怪客》（英語：Quantum Leap）是全國廣播公司於1989年3月到1993年5月之間播映的科幻電視影集，一共播出了97集。"
   },
+  "premise": {
+    "en": "Physicist Dr. Sam Beckett believes he has found a way to travel through time and tests it on himself, only to vanish into spacetime. His consciousness now leaps into the bodies of other people along his own timeline, and to return home he must change past events to correct the course of the future. His only guide is his best friend Al Calavicci, who appears as a hologram that only Sam can see."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "1989-03-26",
@@ -4232,6 +4235,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

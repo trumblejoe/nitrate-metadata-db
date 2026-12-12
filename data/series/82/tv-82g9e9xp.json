@@ -188,6 +188,9 @@
     "vi": "Những câu chuyện về nhà vịt (tên gốc tiếng Anh: DuckTales) là một bộ phim hoạt hình truyền hình Mỹ, được sản xuất bởi Walt Disney Television Animation và được phân phối bởi Buena Vista tivi. Sê-ri phim hoạt hình được công chiếu vào ngày 18 tháng 9 năm 1987 và đã có tổng cộng 100 tập trong bốn mùa, với tập cuối phát sóng vào ngày 28 tháng 11 năm 1990. Dựa trên Uncle Scrooge và các bộ truyện tranh Vũ trụ vịt Donald khác do Carl Barks tạo ra, chương trình đi theo Scrooge McDuck, ba cháu trai của ông là Huey, Dewey và Louie và những người bạn thân của nhóm, trong những cuộc phiêu lưu khác nhau, hầu hết đều liên quan đến việc tìm kiếm kho báu hoặc cản trở những nỗ lực của những kẻ xấu tìm cách đánh cắp tài sản của Scrooge hoặc Số 1 đồng xu của anh ta.",
     "zh": "《唐老鴨俱樂部》（英語：DuckTales）是美國1987年製作的卡通影集，於1987年9月18日至1990年10月28日播映共100集。"
   },
+  "premise": {
+    "en": "Scrooge McDuck, his three grandnephews Huey, Dewey and Louie, and their close friends set out on adventures, seeking treasure or thwarting villains who are out to steal Scrooge's fortune or his Number One Dime."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "1987-09-18",
@@ -6992,6 +6995,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

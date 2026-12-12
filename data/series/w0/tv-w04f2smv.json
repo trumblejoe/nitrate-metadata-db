@@ -115,6 +115,9 @@
     "vi": "Thị trấn Smallville là một bộ phim truyền hình do Hoa Kỳ sản xuất với nội dung chính kể về cuộc sống của Clark Kent (Siêu nhân) thời niên thiếu. Câu chuyện xoay quanh Clark Kent, gia đình và bạn bè anh trong việc dần khám phá ra bí mật rằng mình có nguồn gốc lạ thường và là người đến từ một hành tinh khác.",
     "zh": "《超人前传》（英語：Smallville），又译作《小镇超人》、《超人首部曲》或《小超人》，是美国一部以DC漫画超级英雄为背景的科幻/科学奇幻电视连续剧，于2001～2011年播出共十季217集，由阿尔福莱德·高夫（Alfred Gough）和迈尔斯·米拉（Miles Millar）创作。故事灵感大致来源于DC于1949～2014年间出版的《小超人》（Superboy）系列漫画，讲述的是白银时代的克拉克·肯特在正式成为超人之前，在堪萨斯州乡下的斯莫维尔（Smallville）小镇经历青年时期生活的故事。"
   },
+  "premise": {
+    "en": "Long before he becomes the Man of Steel, teenage Clark Kent comes of age in his hometown of Smallville, Kansas. He navigates high school life with his friends, a complicated romance with the girl next door, Lana Lang, and a friendship with Lex Luthor."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "2001-10-16",
@@ -14821,6 +14824,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

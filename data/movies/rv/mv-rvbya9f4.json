@@ -137,6 +137,9 @@
     "vi": "Ma trận (tựa tiếng Anh: The Matrix) là một bộ phim khoa học viễn tưởng, hành động của Mỹ được sản xuất năm 1999 do Lana Wachowski và Lilly Wachowski đạo diễn, hãng phim Warner Bros phát hành. Bộ phim đã khởi xướng trào lưu sử dụng một hiệu ứng hình ảnh mang tên bullet time (viên đạn thời gian) – cho phép người xem chứng kiến một hành động đang diễn ra ở tốc độ chậm trong khi máy quay dường như di chuyển xung quanh hiện trường ở tốc độ bình thường.",
     "zh": "《黑客帝国》（英語：The Matrix，新加坡译《梦幻科技》，香港译《22世纪杀人网络》，台湾译《骇客任务》）是一部1999年上映的美國科幻動作電影，由沃卓斯基姐妹編劇和導演。該電影為《駭客任務系列》的首部作品，由基努·李維、勞倫斯·菲什伯恩、凱莉·安摩絲和雨果·威明和喬·潘托利亞諾主演，該片講述了一個反烏托邦未來的故事。在未來世界中，人類不知不覺地被困在一個由智慧機器創造的虛擬現實——「母體」中，母體的目的是分散人類的注意力，同時利用他們的身體作為能量來源。當電腦程式設計師湯瑪斯·安德森以黑客代號「尼奧」發現世界的真相後，他與其他被從母體中解放出來的人加入對抗機器的反叛行動。"
   },
+  "premise": {
+    "en": "Neo, a disillusioned computer hacker, discovers that the life he knows is an elaborate deception created by intelligent machines. He is recruited by the underground insurgents Morpheus and Trinity to join the rebellion against the machines."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -584,6 +587,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

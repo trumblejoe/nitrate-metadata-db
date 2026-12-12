@@ -158,6 +158,9 @@
     "vi": "Kẻ hủy diệt (tiếng Anh: The Terminator) là một bộ phim điện ảnh hành động/khoa học viễn tưởng phát hành vào năm 1984. Phim được đạo diễn bởi James Cameron, đồng tác giả kịch bản bởi Cameron và William Wisher Jr với sự tham gia diễn xuất của Arnold Schwarzenegger, Linda Hamilton và Michael Biehn. Bộ phim được sản xuất bởi Hemdale Film Corporation và được phân phối bởi Orion Pictures. Bối cảnh quay tại Los Angeles.",
     "zh": "《终结者》（英語：The Terminator）是1984年的美国科幻驚悚动作片，詹姆斯·卡梅隆执导，盖尔·安妮·赫德制片，卡梅隆、赫德和小威廉·威谢尔编剧，阿诺德·施瓦辛格、迈克尔·比恩和琳达·汉密尔顿领衔主演。影片由汉德尔电影公司制作，猎户座影业发行，主要在洛杉矶取景拍摄。施瓦辛格扮演人称“終結者”的電子人杀手，从2029年返回1984年试图杀死由汉密尔顿扮演的莎拉·康纳。比恩则扮演同样从2029年返回1984年的人类军人，他的目标是保护莎拉。"
   },
+  "premise": {
+    "en": "A cyborg assassin is sent back in time from the post-apocalyptic 2029 to 1984 to kill Sarah Connor, whose future son will one day save the world from Skynet, a hostile artificial intelligence. Soldier Kyle Reese travels back in time to protect her."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -572,6 +575,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

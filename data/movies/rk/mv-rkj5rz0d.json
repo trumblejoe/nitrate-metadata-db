@@ -76,6 +76,9 @@
     "vi": "Hố đen tử thần (tiếng Anh: Interstellar, nghĩa đen: Giữa các vì sao) là một bộ phim điện ảnh sử thi - khoa học viễn tưởng ra mắt năm 2014 do Christopher Nolan làm đạo diễn, người cũng đồng viết kịch bản với em trai ông là Jonathan Nolan. Phim sở hữu dàn diễn viên tên tuổi được dẫn dắt bởi Matthew McConaughey, Anne Hathaway, Jessica Chastain, Bill Irwin, Ellen Burstyn và Michael Caine. Lấy bối cảnh ở một tương lai tận thế khi Trái Đất đang phải gánh chịu thảm họa dịch bệnh cây trồng và nạn đói tàn khốc, bộ phim theo chân một nhóm phi hành gia du hành xuyên không gian để tìm kiếm một ngôi nhà mới cho nhân loại.",
     "zh": "《星际穿越》（英語：Interstellar，香港译《星际启示录》，新加坡、台湾译《星际效应》）是一部2014年上映的科幻電影，由克里斯托弗·諾蘭執導和監製，馬修·麥康納、安妮·海瑟薇、潔西卡·崔絲坦和米高·肯恩主演。本片以全球因人口暴增、地球暖化等天災問題，導致大饥荒为背景，講述了一队宇航员通過穿越蟲洞為人類尋找新家園的高科技冒險故事。"
   },
+  "premise": {
+    "en": "In a dystopian future where Earth is suffering from catastrophic blight and famine, a group of astronauts travels through space in search of a new home for humanity."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -503,6 +506,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

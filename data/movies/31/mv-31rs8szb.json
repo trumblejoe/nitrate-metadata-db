@@ -11,6 +11,9 @@
     "fr": "Le Mystère Lucy Lost est un film d'animation français réalisé par Olivier Clert sorti en 2026. Il s'agit d'une adaptation du roman Listen to the Moon de Michael Morpurgo.",
     "nl": "Le Mystère Lucy Lost (of kortweg Lucy Lost) is een Franse animatiefilm uit 2026, geregisseerd en medegeschreven door Olivier Clert in zijn speelfilmregiedebuut. De film is gebaseerd op het jeugdboek Listen to the Moon (vertaald in het Frans als Le mystère de Lucy Lost) uit 2014 van Michael Morpurgo."
   },
+  "premise": {
+    "en": "During World War I, a young girl named Lucy is raised by a clan of fishermen on a small, remote island."
+  },
   "release_dates": [
     {
       "country": "FR",
@@ -75,6 +78,10 @@
     },
     "overview.nl": {
       "source": "wikipedia:nl"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

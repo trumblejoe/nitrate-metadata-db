@@ -45,6 +45,9 @@
     "sv": "Fort Boyard är ett franskt programformat för ett tävlingsprogram i TV. Det hela utspelar sig på Fort Boyard utanför La Rochelle i Frankrike. Formatet har sänts i 28 länder runt om i världen, bland annat i Sverige.",
     "uk": "«Форт Буая́р» (фр. Fort Boyard) — популярне пригодницьке телешоу, дія якого розгортається в Біскайській затоці в форті Буаяр. Уперше програма була показана на французькому телеканалі «Antenne 2» влітку 1990 року. Надалі отримала численні іноземні версії, що знімаються в тому ж форті. В цьому шоу учасники проходять різноманітні фізичні та інтелектуальні випробування, щоб отримати «скарб»."
   },
+  "premise": {
+    "en": "Set on a real fortress off the west coast of France, this game show has contestants take on mainly physical and endurance challenges to win prize money."
+  },
   "type": "game_show",
   "first_aired": "1990-07-07",
   "countries": [
@@ -364,6 +367,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

@@ -87,6 +87,9 @@
     "uk": "«The Transformers», також знаний як «Transformers: Generation 1» — перший мультсеріал про трансформерів у однойменній франшизі, що вийшов 1984 року. Він був створений на основі серії іграшок «Трансформери» та задумувався в тому числі для їх реклами. Мультсеріал тривав чотири сезони і мав один повнометражний мультфільм 1986 року. Після здобуття всесвітньої популярності, отримав численні продовження і перезапуски.",
     "zh": "《變形金剛》（英語：The Transformers）是一部機器人超級英雄電視動畫，最初於1984年9月17日至1987年11月11日播放。該作為美國玩具製造商孩之寶與日本玩具製造商特佳麗合作的同名玩具的首部電視動畫作品，故事主要描述轉變為車輛和其他物體的機器人間的爭鬥。"
   },
+  "premise": {
+    "en": "A war rages between the Autobots and the Decepticons, robots who can transform into vehicles, other objects and animals."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "1984-09-17",
@@ -2886,6 +2889,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

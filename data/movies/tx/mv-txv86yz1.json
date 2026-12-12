@@ -81,6 +81,9 @@
     "vi": "Pinocchio là một bộ phim hoạt hình Mỹ sản xuất vào năm 1940 bởi hãng Walt Disney, dựa trên tiểu thuyết Những cuộc phiêu lưu của Pinocchio của nhà văn Carlo Collodi. Đây là bộ phim thứ hai của hãng hoạt hình Walt Disney, sau phim Nàng Bạch Tuyết và bảy chú lùn.",
     "zh": "《木偶奇遇記》（英語：Pinocchio）是一部1940年的美國奇幻音樂劇動畫電影，改編自卡洛·科洛迪撰写的《木偶奇遇记》。本片是迪士尼继《白雪公主》的成功之後，推出的第二部動畫長篇電影。該作品在特效動畫上有著突破性的成就，在許多方面展現逼真的動畫成果，包括車輛和機械的移動，以及如雨、閃電、雪、煙霧和水的表現等。電影最初在1940年2月7日上映，由雷電華電影發行，並獲得評論界的一致好評，並成為第一部獲得競爭性奧斯卡金像獎的動畫長片。"
   },
+  "premise": {
+    "en": "Pinocchio, a wooden puppet created by the old woodcarver Geppetto and brought to life by a blue fairy, wishes to become a real boy and must prove himself brave, truthful and unselfish. Along his journey he meets characters who represent the temptations and consequences of wrongdoing, while a cricket named Jiminy, acting as his conscience, tries to guide him."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -446,6 +449,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

@@ -101,6 +101,9 @@
     "tr": "Postacı Pat (orijinal adı: Postman Pat), John Cunliffe tarafından yaratılan ve ilk olarak Woodland Animations tarafından hazırlanan, İngiliz stop-motion animasyonlu çocuk televizyon dizisidir. Dizi, kurgusal Greendale (Kendal yakınındaki gerçek Longsleddale vadisinden esinlenerek) köyünde Royal Mail posta hizmetinde çalışan postacı Pat Clifton'ın maceralarını konu alıyor.",
     "zh": "《郵差叔叔》（英語：Postman Pat）是由Woodland Animations制作的英国定格动画电视连续剧。该系列讲述了在虚构的格林代尔（Greendale）村庄为皇家邮政邮政服务工作的邮递员帕特·克利夫顿（Pat Clifton）的冒险经历。1981年，《郵差叔叔》的首部13集剧集在BBC一台上映。该剧由艾弗·伍德执导，脚本则是由英国儿童文学家约翰·康利夫创作。"
   },
+  "premise": {
+    "en": "Pat Clifton is a postman for the Royal Mail in the village of Greendale, and his rounds lead to all kinds of adventures."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "1981-09-16",
@@ -6207,6 +6210,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

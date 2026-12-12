@@ -82,6 +82,9 @@
     "vi": "EastEnders là một vở opera xà phòng của Anh được tạo bởi Julia Smith và Tony Holland, được phát trên BBC One từ năm 1985. Lấy bối cảnh tại Quảng trường Albert ở East End of London trong Borough of Walford hư cấu, chương trình kể về câu chuyện của cư dân địa phương và gia đình họ khi họ đi về cuộc sống hàng ngày của họ. Ban đầu có hai tập 30 phút mỗi tuần nhưng kể từ năm 2001 đã được phát sóng mỗi ngày trong tuần ngoài thứ Tư.",
     "zh": "《东区人》（英語：EastEnders，直译为东区尾人）是一部英國長篇電視肥皂劇。從1985年2月19日開始在英國廣播公司第一台播出。至今已經播出了超過5千集。"
   },
+  "premise": {
+    "en": "In the fictional borough of Walford in the East End of London, local residents and their families go about their daily lives."
+  },
   "type": "scripted",
   "first_aired": "1985-02-19",
   "countries": [
@@ -455,6 +458,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

@@ -75,6 +75,9 @@
     "vi": "Avatar (còn được tiếp thị là James Cameron's Avatar) là một bộ phim điện ảnh Anh – Mỹ thuộc thể loại sử thi – khoa học viễn tưởng ra mắt vào năm 2009 do James Cameron đạo diễn, viết kịch bản, đồng sản xuất và đồng biên tập, với sự tham gia diễn xuất của các diễn viên gồm Sam Worthington, Zoe Saldana, Stephen Lang, Michelle Rodriguez, và Sigourney Weaver. Lấy bối cảnh vào giữa thế kỷ 22, khi con người đang xâm chiếm Pandora, một mặt trăng tươi tốt ở được của một hành tinh khí khổng lồ trong hệ sao Alpha Centauri, để khai thác khoáng sản quý giá unobtanium. Việc mở rộng thuộc địa khai thác mỏ đe dọa sự tồn tại liên tục của bộ tộc địa phương Na'vi, một loài hình người bản địa của Pandora. Nội dung của bộ phim đề cập đến một cơ thể Na'vi biến đổi gen được vận hành từ bộ não của một con người ở xa được sử dụng để tương tác với người bản địa của Pandora.",
     "zh": "《阿凡達》（英語：Avatar）是一部2009年上映的美國史詩式科幻電影，為《阿凡達系列》的第一部電影。由詹姆斯·卡麥隆撰寫劇本並執導，主要演員有山姆·沃辛頓、柔伊·沙達納、西格妮·韦弗、蜜雪兒·羅德里奎茲和史帝芬·朗。電影設定於2154年，當時人類正在南門二恆星系生態茂盛的潘朵拉衛星上開採珍稀礦產難得素。 採礦殖民地的擴張威脅到了當地部落纳美人的生存：納美人是土生土長於潘多拉星球上的有感知智慧能力的類人種族。「阿凡達」指的是經過基因改造而能為部分人類所控制的納美人身體，人類使用他們來同潘朵拉星上的原住民展開交流。"
   },
+  "premise": {
+    "en": "In the mid-22nd century, humans are colonizing Pandora, a lush habitable moon, to mine the valuable mineral unobtanium. The expansion of the mining colony threatens the existence of a local tribe of Na'vi, a humanoid species indigenous to Pandora. To interact with the Na'vi, humans use avatars: genetically engineered Na'vi bodies remotely operated from a human brain."
+  },
   "release_dates": [
     {
       "country": "FR",
@@ -521,6 +524,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

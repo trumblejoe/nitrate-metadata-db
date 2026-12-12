@@ -10,6 +10,9 @@
     "en": "Jazz Infernal is a Canadian short drama film, directed by Will Niava and released in 2025. A semi-autobiographical story set in Montreal, the film explores themes of immigration, grief, and family legacy through the lens of the city's jazz scene.",
     "fr": "Jazz infernal est un court métrage dramatique canadien, réalisé par Will Niava et sorti en 2025. Le film met en vedette Ange Eric N'Guessan dans le rôle de Koffi, un trompettiste ivoirien qui arrive à Montréal comme nouvel immigrant, mais qui se voit confronté à l’héritage qu’il cherchait à fuir lorsqu’on le reconnaît comme le fils d’un célèbre musicien de jazz."
   },
+  "premise": {
+    "en": "Set in Montreal, this semi-autobiographical story explores immigration, grief and family legacy through the lens of the city's jazz scene."
+  },
   "release_dates": [
     {
       "country": "CA",
@@ -95,6 +98,10 @@
     },
     "overview.fr": {
       "source": "wikipedia:fr"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

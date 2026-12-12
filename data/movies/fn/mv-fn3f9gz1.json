@@ -15,6 +15,9 @@
     "fr": "It Ends est un film américain réalisé par Alexander Ullom et sorti en 2025.",
     "it": "It Ends è un film del 2025, scritto, diretto e montato da Alexander Ullom, al suo esordio alla regia."
   },
+  "premise": {
+    "en": "A group of friends on a late-night drive turn onto a two-lane highway that appears to go on forever."
+  },
   "release_dates": [
     {
       "country": "DE",
@@ -155,6 +158,10 @@
     },
     "overview.it": {
       "source": "wikipedia:it"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

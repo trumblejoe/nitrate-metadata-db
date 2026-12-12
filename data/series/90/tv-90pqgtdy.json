@@ -66,6 +66,9 @@
     "ru": "«Коджак» — американский 118-серийный телесериал 1973—1978 годов канала «Си-би-эс» о Тео Коджаке — харизматичном, неравнодушном к леденцам нью-йоркском детективе в исполнении Телли Саваласа. Был продолжен телефильмами «Досье «Беларусь»» (1985) и «Цена справедливости» (1987).",
     "sv": "Kojak är en amerikansk TV-serie av Abby Mann från 1973 med Telly Savalas med flera."
   },
+  "premise": {
+    "en": "Detective Lieutenant Theo Kojak of the New York City Police Department works the city's crimes."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "1973-10-24",
@@ -5915,6 +5918,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

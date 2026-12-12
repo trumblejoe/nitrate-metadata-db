@@ -68,6 +68,9 @@
     "ru": "Survivor (с англ. — «Выживший») — американское реалити-шоу, транслируемое каналом CBS. Игра является адаптацией шведской телепередачи «Expedition Robinson». Бессменным ведущим американского варианта шоу является Джефф Пробст, а продюсером — Марк Бёрнетт.",
     "th": "เซอร์ไวเวอร์ คือ รายการ เรียลลิตี้โชว์ ซึ่งถูกสร้างในหลายๆ ประเทศทั่วโลก ในรายการเซอร์ไวเวอร์นี้ผู้เข้าแข่งขันจะถูกปล่อยเกาะกลางทะเลหรือป่าที่ห่างไกลผู้คน และจะต้องแข่งขันกันเพื่อเงินรางวัล เซอร์ไวเวอร์ได้รับแรงบันดาลใจมาจาก รายการ Expedition Robinson ของสวีเดนซึ่งมีเนื้อหาคล้ายคลึงกัน ประเด็นสำคัญมาจากเรื่องราวการเอาตัวรอดในสถานะการที่ยากลำบากท่ามกลางธรรมชาติของ โรบินสัน ครูโซ และทำให้เซอร์ไวเวอร์กลายเป็น \"เรียลลิตี้โชว์ต้นแบบ\" เนื่องจากได้รับความนิยมและทำให้รายการในรูปแบบนี้เริ่มผลิตออกมาเรื่อยๆ ในช่วงต่อมา"
   },
+  "premise": {
+    "en": "A group of people is placed in an isolated location, where they must provide their own food, fire and shelter. They compete in physical and mental challenges for rewards and immunity, and vote one another out until only two or three remain; the eliminated players then choose the winner, who is named Sole Survivor and takes home the grand prize of $1,000,000."
+  },
   "type": "reality",
   "first_aired": "2000-05-31",
   "countries": [
@@ -272,6 +275,10 @@
     },
     "overview.th": {
       "source": "wikipedia:th"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

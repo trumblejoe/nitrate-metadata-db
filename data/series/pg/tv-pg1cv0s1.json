@@ -93,6 +93,9 @@
     "tr": "The Borgias, İrlanda-Kanada ortak yapımı olan 2011-2013 yılları arasında yayınlanan tarihi-drama televizyon dizisidir.",
     "uk": "Борджіа (англ. The Borgias) — канадсько-угорсько-ірландський історичний телесеріал, що оповідає про знамениту італійську родину Борджіа. Дата прем'єри в США — 17 квітня 2011 року. Прем'єра другого сезону 8 квітня 2012 року. Третій сезон, що почався 14 квітня і закінчився 16 червня 2013 року, був останнім."
   },
+  "premise": {
+    "en": "In Renaissance-era Italy, the Borgia family makes its scandalous ascent to the papacy, led by Pope Alexander VI and his children Cesare, Lucrezia and Juan, while Cardinal della Rovere stands against them."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "2011-04-03",
@@ -1267,6 +1270,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

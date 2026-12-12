@@ -10,6 +10,9 @@
     "de": "I Am Martin Parr ist ein zirka einstündiger französischer Dokumentarfilm von Lee Shulman über den britischen Fotografen Martin Parr (1952–2025) aus dem Jahr 2024, der 2026 auch in die deutschen Kinos kam.",
     "en": "I Am Martin Parr is a 2024 documentary film directed by Lee Shulman, about Martin Parr. It shadows Parr while he works and shows photographs from across his career."
   },
+  "premise": {
+    "en": "A documentary that shadows the photographer Martin Parr at work and shows photographs from across his career."
+  },
   "release_dates": [
     {
       "country": "DE",
@@ -70,6 +73,10 @@
     },
     "overview.en": {
       "source": "wikipedia:en"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

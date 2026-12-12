@@ -229,6 +229,9 @@
     "vi": "2001: A Space Odyssey là một bộ phim khoa học viễn tưởng sản xuất và phát triển vào năm 1968 do Stanley Kubrick sản xuất và đạo diễn. Kịch bản phim được Kubrick và Arthur C. Clarke viết, dựa trên câu chuyện ngắn \"The Sentinel\" của Clarke. Clarke lúc đó đồng thời viết cuốn tiểu thuyết 2001: A Space Odyssey, cuốn này được xuất bản ngay sau khi bộ phim được phát hành. Bộ phim mô tả một chuyến hành trình tới sao Mộc của Hal sau khi phát hiện một tảng đá nguyên khối màu đen bí ẩn được mô tả là đã ảnh hưởng đến quá trình tiến hóa của con người. Bộ phim đề cập đến Chủ nghĩa hiện sinh, tiến hóa của loài người, công nghệ, trí tuệ nhân tạo, và sự sống ngoài Trái Đất. Bộ phim được ghi nhận cho việc mô tả khoa học chính xác của các chuyến bay không gian, hiệu ứng đặc biệt mang tính tiên phong. Nó sử dụng âm thanh và đối thoại tối thiểu thay cho kỹ thuật kể chuyện truyền thống; âm nhạc của phim gồm các bản nhạc cổ điển như The Blue Danube và Also sprach Zarathustra.",
     "zh": "《2001太空漫遊》（英語：2001: A Space Odyssey）是一部1968年上映的史詩科幻電影，由斯坦利·库布里克製作並執導。劇本由庫布力克與亚瑟·查理斯·克拉克共同撰寫。其劇情靈感來自克拉克的多篇短篇小說，主要包括〈前哨〉與〈黎明邂逅〉等被選購的作品。本片由凱爾·杜拉、蓋瑞·洛克伍德、威廉·席維斯特與道格拉斯·雷恩主演，講述一群太空人與科學家，以及具備意識的超級電腦HAL 9000，前往木星調查一座神秘的黑石板的旅程。"
   },
+  "premise": {
+    "en": "Astronauts, scientists and the sentient supercomputer HAL 9000 set out on a voyage to Jupiter to investigate an alien monolith."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -618,6 +621,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

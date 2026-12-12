@@ -87,6 +87,9 @@
     "vi": "Aladdin là bộ phim hoạt hình của hãng hoạt hình Walt Disney sản xuất năm 1992, dựa trên truyện cổ tích Aladdin và cây đèn thần. Phim kể về một chàng trai trẻ tên Aladdin vô tình có được cây đèn thần kỳ diệu, nhờ có vị thần đèn vui tính, Aladdin mồ côi lang thang có tất cả những gì anh mơ ước như của cải và có được cô công chúa xinh đẹp.",
     "zh": "《阿拉丁》（英語：Aladdin）是一部由華特迪士尼影業製作、於1992年上映的動畫電影，為第31部華特迪士尼經典動畫長片，亦為迪士尼文藝復興時期的重要作品之一。影片改編自阿拉伯世界民間故事集《一千零一夜》中的《阿拉丁與神燈》。本片由約翰·馬斯克與羅恩·克萊門茨共同執導，配音陣容包括史考特·溫格、羅賓·威廉斯、琳達·拉金、喬納森·弗里曼、法蘭克·維爾克、吉尔伯特·戈特弗里德及道格拉斯·希爾等人。"
   },
+  "premise": {
+    "en": "Aladdin, an Arabian street urchin, discovers a magic lamp containing a genie. With the genie's help, he disguises himself as a wealthy prince to win the heart of Princess Jasmine, the Sultan of Agrabah's free-spirited daughter, while the Sultan's evil vizier, Jafar, plots to steal the lamp."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -429,6 +432,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

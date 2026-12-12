@@ -155,6 +155,9 @@
     "uk": "«Зоряний шлях: Оригінальний серіал» (англ. Star Trek: The Original Series, TOS) — американський науково-фантастичний телевізійний серіал, який був створений Джином Родденберрі і транслювався з вересня 1966 по грудень 1967 року компанією Desilu Productions, та Paramount Television з січня 1968 року по червень 1969 року на телеканалі NBC. Тривав 3 сезони, що налічують 80 епізодів.",
     "zh": "《星际旅行：初代》（英語：Star Trek）是一部在文化上有重大意義的科幻電視影集，由吉恩·羅登貝瑞（Gene Roddenberry）於1960年代所創造。它有廣大的愛好者，《電視指南》（TV Guide）將它評為「史上25大人文劇集」的第一名，之後更陸續製播了5部衍生電視影集以及12部院線電影。吉尼斯世界纪录大全更將它列入有最多衍生作品的項目。"
   },
+  "premise": {
+    "en": "Captain James T. Kirk, Mr. Spock and Dr. Leonard McCoy serve aboard the Federation starship USS Enterprise."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "1966-09-08",
@@ -14795,6 +14798,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

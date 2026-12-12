@@ -195,6 +195,9 @@
     "vi": "PAW Patrol là một loạt phim truyền hình dành cho trẻ em của Canada được tạo ra bởi Keith Chapman. Nó được sản xuất bởi Spin Master Entertainment, với hoạt hình được cung cấp bởi Guru Studio. Ở Canada, bộ phim chủ yếu được phát sóng trên TVOKids, nơi đã chạy các bản xem trước của chương trình lần đầu tiên vào tháng 8 năm 2013. Bộ phim được công chiếu lần đầu trên Nickelodeon ở Hoa Kỳ vào ngày 12 tháng 8 năm 2013.",
     "zh": "《汪汪隊立大功》（英語：PAW Patrol）是加拿大電腦成像兒童动画影集，由基思·查普曼創作，斯平玛斯特製作。內容敘述由一位熱心、精通科技、聰明，名叫萊德的11歲小孩帶領的小狗巡邏隊，共同保護一個名為冒險灣的海岸城市的故事。"
   },
+  "premise": {
+    "en": "A young boy named Ryder leads the Paw Patrol, a crew of police, fire and search and rescue dogs who protect the shoreside community of Adventure Bay. Each pup has skills drawn from a profession, a doghouse that transforms into a customized vehicle, and a hi-tech pup pack holding the tools of their job."
+  },
   "type": "scripted",
   "first_aired": "2013-08-12",
   "countries": [
@@ -11535,6 +11538,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

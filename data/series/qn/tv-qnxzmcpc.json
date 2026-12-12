@@ -72,6 +72,9 @@
     "uk": "Абатство Даунтон (англ. Downton Abbey) — британський телесеріал, знятий за сценарієм Джуліана Феллоуза у співробітництві з компаніями Carnival Films та Masterpiece. Вперше серіал вийшов на телеекрани у Британії та Ірландії 26 вересня 2010 року. У 2011 році його побачили й американські телеглядачі. Серіал закінчився на 6 сезоні, остання різдвяна серія вийшла на телеекрани 25 грудня 2015.",
     "zh": "《唐頓莊園》（英語：Downton Abbey），是一部嘉年華電影公司製作的時代迷你劇，由朱利安·費羅斯（Julian Fellowes）創作並共同編劇，主演有休·邦尼維爾（Hugh Bonneville）、伊莉莎白·麥高文（Elizabeth McGovern）及瑪姬·史密芙（Maggie Smith）等演員。本劇於2010年9月26日在英國獨立電視台ITV首播，並於2011年1月9日在美國公共廣播電視公司PBS播出。整部劇有六季、共52集，包括五集聖誕特別篇。"
   },
+  "premise": {
+    "en": "On the Yorkshire country estate of Downton Abbey, from 1912 to the mid-1920s, the aristocratic Crawley family and their domestic servants navigate their lives within the British social hierarchy as the great events of the age, from the sinking of the Titanic to the First World War, reach their door."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "2010-09-26",
@@ -1854,6 +1857,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "status": {
       "source": "wikidata"

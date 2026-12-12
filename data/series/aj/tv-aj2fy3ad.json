@@ -149,6 +149,9 @@
     "vi": "Six Feet Under (tạm dịch: Bên dưới sáu phút) là loạt phim truyền hình gồm có năm mùa của Mỹ. Dự án phim được đạo diễn Alan Ball khởi tạo và sản xuất, kéo dài từ năm 2001 đến 2005.",
     "zh": "《六呎風雲》（英語：Six Feet Under）是一部由艾倫·鮑爾創作的美國影集，六呎指的是歐美國家先人土葬埋棺木時, 多將棺材埋至地面六呎以下。本劇以經營「費雪與子葬儀社」（Fisher & Sons）的費雪家族為重心，描述每個家族成員在父親死亡之後的生活。故事的場景主要設定在現代的洛杉磯。"
   },
+  "premise": {
+    "en": "The Fisher family runs a funeral home in Los Angeles, and their lives, along with those of their friends and lovers, unfold around it."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "2001-06-03",
@@ -5224,6 +5227,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

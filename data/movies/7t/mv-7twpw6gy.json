@@ -80,6 +80,9 @@
     "vi": "Chú voi biết bay Dumbo (tên gốc: Dumbo) là một phim hoạt hình sản xuất bởi Disney dựa vào truyện cùng tên của Helen Aberson và Harold Perl vào năm 1941 cùng với hãng RKO Radio Pictures. Bộ phim được ra mắt vào ngày 23/10/1941 để thu lại lợi nhuận do với mức kinh phí thấp của bộ phim Fantasia. Và bản chuyển thể của phim được ra mắt vào ngày 29/3/2019 do Tim Burton đạo diễn.",
     "zh": "《小飞象》（英語：Dumbo）是一部由華特迪士尼於1941年製作並發行的動畫電影。它的上映日期是1941年10月23日，為第4部華特迪士尼經典動畫長片。並入選第2屆坎城影展(1947年)主競賽。2017年，《小飞象》被國會圖書館選為國家影片登記表保存，因為它具有「文化、歷史和美學意義」。"
   },
+  "premise": {
+    "en": "Jumbo Jr., a young elephant, is ridiculed for his oversized ears and mockingly nicknamed Dumbo, yet those ears can carry him through the air like wings. Aside from his mother, his only true friend is a mouse named Timothy."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -422,6 +425,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

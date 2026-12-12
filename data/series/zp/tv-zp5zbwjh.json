@@ -45,6 +45,9 @@
     "uk": "Люди Ікс: Еволюція — американський мультсеріал за мотивами коміксів про Людей Ікс.",
     "zh": "《X戰警：進化》（英語：X-Men: Evolution）是根據漫威漫畫出版的超級英雄系列X戰警改編的美國動畫電視連續劇。該劇從原版漫畫的早期幾期中汲取靈感，將X戰警描繪成青少年而不是成年人，講述他們在面臨各種威脅和強烈反對時努力控制變種人的力量。"
   },
+  "premise": {
+    "en": "The X-Men are teenagers struggling to control their mutant powers as they face various threats and backlash."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "2000-11-04",
@@ -2723,6 +2726,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

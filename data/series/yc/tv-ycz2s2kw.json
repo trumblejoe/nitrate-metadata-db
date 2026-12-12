@@ -137,6 +137,9 @@
     "vi": "Kim Possible (tạm dịch: Kim Khả thi) là loạt phim hoạt hình ăn khách dành cho tuổi teen của kênh Disney Channel, nội dung phim nói về Kim Possible, cô là một học sinh trung học và là đội trưởng đội cổ vũ của trường Middleton. Nhờ vào những kĩ năng tác chiến và với sự giúp đỡ của Ron - người bạn trai, Wade - thiên tài máy tính và Rufus - chú chuột trũi trụi lông, Kim đã liên tục giải cứu thế giới khỏi các âm mưu thống trị.",
     "zh": "《麻辣女孩》（英語：Kim Possible）是美国华特迪士尼公司推出的动画影集。由迪士尼频道与美国广播公司播出，講述高中女生金姆跑遍全球打擊犯罪，但也必須與一般青少年一樣處理許多生活課題的故事。原本製作了三季共65集和兩部電視電影即告完結（在现任CEO罗伯特·艾格上任之前迪士尼電視影集最多製作65集，即著名「65集定律」），但因為這影集實在太受歡迎，愛好者發起了「拯救麻辣女孩」的活動，使迪士尼打破慣例繼續製作第四季，總計87集。播放歷時五年三個月，目前為迪士尼原創系列中第三長，僅次於《飛哥與小佛》和《小公主苏菲亚》。"
   },
+  "premise": {
+    "en": "In the town of Middleton, teenager Kim Possible saves the world on a regular basis while coping with the everyday trials of adolescence. With her clumsy best friend Ron Stoppable, his pet naked mole rat Rufus and ten-year-old computer genius Wade, Team Possible sets out to thwart the evil plans of mad scientist Dr. Drakken and his sidekick Shego."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "2002-06-07",
@@ -1092,6 +1095,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

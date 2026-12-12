@@ -84,6 +84,9 @@
     "ko": "《카사블랑카》(Casablanca)는 1942년 제작된 마이클 커티즈 감독의 험프리 보가트, 잉그리드 버그먼, 폴 헨리드 주연의 로맨틱 드라마 영화이다. 조연으로 클로드 레인스, 콘레드 베이트, 시드니 그린스트리트, 피터 로리, 돌리 윌슨, S. K. 사칼이 출연하였다. 이 영화는 제2차 세계대전 때의 모로코의 도시 카사블랑카를 배경으로 담아 큰 인기를 얻었으나 촬영 당시 북아프리카에서는 횃불 작전이라는 전쟁이 벌어져 실제로 카사블랑카에서는 촬영되지 않았다.",
     "pt": "Casablanca (bra/prt: Casablanca) é um filme de drama romântico estadunidense de 1942 dirigido por Michael Curtiz e estrelado por Humphrey Bogart, Ingrid Bergman e Paul Henreid. Filmado e ambientado durante a Segunda Guerra Mundial, o longa-metragem foca em um expatriado americano (Bogart) que deve escolher entre seu amor por uma mulher (Bergman) e ajudar seu marido (Henreid), um líder da resistência checoslovaca, a escapar da cidade de Casablanca que é controlada por Vichy para continuar sua luta contra os nazistas. O roteiro é baseado em Everybody Comes to Rick's, uma peça teatral não lançada de Murray Burnett e Joan Alison. O elenco de apoio conta com Claude Rains, Conrad Veidt, Sydney Greenstreet, Peter Lorre e Dooley Wilson."
   },
+  "premise": {
+    "en": "During World War II, an American expatriate in Vichy-controlled Casablanca must choose between his love for a woman and helping her husband, a Czechoslovak resistance leader, escape the city to continue his fight against the Nazis."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -353,6 +356,10 @@
     },
     "overview.pt": {
       "source": "wikipedia:pt"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

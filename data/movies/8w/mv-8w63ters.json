@@ -13,6 +13,9 @@
     "nl": "Above the Below is een Brits-Amerikaanse survival-thrillerfilm uit 2026, geregisseerd door Idris Elba en Martin Owen. De film ging op 3 december 2026 in de Nederlandse bioscopen in première.",
     "ru": "«Над бездной» (англ. Above the Below) — британский фильм-выживание, снятый Идрисом Эльбой совместно с Мартином Оуэном. В основу сценария, написанного Элизабет Моррис, Мэттом Митчеллом и Вики Сарджент лёг рассказ Оуэна. Главные роли в фильме исполнили Эльба, Кейтлин Фицджеральд и Хиро Файнс-Тиффин. Вышел фильм в широкий прокат в декабре 2026 года."
   },
+  "premise": {
+    "en": "Three astronauts are trapped in their capsule as it sinks in the ocean."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -109,6 +112,10 @@
     },
     "overview.ru": {
       "source": "wikipedia:ru"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

@@ -22,6 +22,9 @@
     "es": "Ni vue, ni connue (traducida como Ni vista ni conocida) es una película de comedia francesa, dirigida por Marc Fitoussi y estrenada en 2026. La película está protagonizada por Isabelle Huppert como Corinne Maclou, una actriz de reparto que aspira a conseguir papeles protagonistas y entabla amistad con la actriz Sandrine Kiberlain con la esperanza de lograr su sueño.",
     "fr": "Ni vue, ni connue est un film franco-belge réalisé par Marc Fitoussi et sorti en 2026."
   },
+  "premise": {
+    "en": "Corinne Maclou, a background actress who longs to break through to starring roles, befriends the actress Sandrine Kiberlain in the hope of achieving her dream, in a world of film people playing fictionalized versions of themselves."
+  },
   "release_dates": [
     {
       "country": "FR",
@@ -143,6 +146,10 @@
     },
     "overview.fr": {
       "source": "wikipedia:fr"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

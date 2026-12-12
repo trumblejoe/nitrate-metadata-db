@@ -66,6 +66,9 @@
     "sv": "No Ordinary Family är en amerikansk TV-serie från 2010 som handlar om en familj som får superkrafter efter en flygkrasch.",
     "zh": "《非凡家庭》（英語：No Ordinary Family）是一部美國電視連續劇，由ABC製作。故事描述鮑氏一家四口在一次乘搭飛機時發生意外，其後雖安全歸家，但卻得到了超能力。在一家四口得到超能力後，生活出現了重大改變。"
   },
+  "premise": {
+    "en": "The Powells, a typical American family living in Pacific Bay, California, find that each of them has gained special powers after their plane crashes in Brazil's Amazon rainforest."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "2010-09-28",
@@ -998,6 +1001,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

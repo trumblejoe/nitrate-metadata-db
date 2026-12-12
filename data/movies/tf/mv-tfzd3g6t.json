@@ -13,6 +13,9 @@
     "fr": "Jimmy est un film américain réalisé par Aaron Burns et dont la sortie est prévue en 2026. Il s'agit d'un film biographique sur James Stewart, ici incarné par K. J. Apa. Le film explore sa carrière militaire et celle d'acteur à Hollywood ainsi que son rapport à la religion.",
     "sv": "Jimmy är en kommande amerikansk biografisk dramafilm, som har en planerad premiär den 6 november 2026[Uppdatering behövs]. Filmen är regisserad av Aaron Burns efter ett manus skrivet av Justin Strawhand."
   },
+  "premise": {
+    "en": "The life of actor James Stewart, known as Jimmy, from his military service to his Hollywood career, touching on his Presbyterian upbringing and his relationship with his father."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -170,6 +173,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

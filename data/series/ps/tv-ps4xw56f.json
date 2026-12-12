@@ -82,6 +82,9 @@
     "vi": "Home and Away (tạm dịch: Nhà và sân khách) là một bộ phim kịch truyền hình Úc. Nó được tạo ra bởi Alan Bateman và bắt đầu phát sóng trên Seven Network trên 17 tháng 1 năm 1988. Chương trình chiếu lần đầu với tập phim thí điểm chín mươi phút. Kể từ đó, mỗi tập phim tiếp theo được phát sóng trong thời gian hai mươi hai phút và Home and Away đã trở thành bộ phim truyền hình thứ hai dài nhất trong truyền hình Úc. Ở Úc, hiện đang phát sóng từ thứ Hai đến thứ Năm lúc 19h (ngày thứ năm, hai tập phim được chiếu trong một giờ).",
     "zh": "《聚散離合》（英語：Home and Away）是澳洲第二長壽的肥皂劇，自1988年1月17日起，於星期日晚上黃金時段在七號電視網播放。故事發生於新南威爾斯一個虛構的地方——夏日海灣（Summer Bay），講述當地居民的軼事，最初圍繞弗萊徹家（Fletcher Family）兩夫婦湯姆·弗萊徹和皮帕·羅斯，及他們5名收養回來的子女——弗蘭克·摩根、卡莉·莫里斯、林恩·達文波特、史蒂芬·馬西森和莎莉·弗萊徹，從大城市遷往臨海小鎮的生活點滴。"
   },
+  "premise": {
+    "en": "In Summer Bay, a fictional seaside town in New South Wales, the lives and loves of the residents intertwine. Tom and Pippa Fletcher move from the city with their five foster children to the Summer Bay House to run the local caravan park, and soon take in a sixth foster child, Bobby Simpson."
+  },
   "type": "scripted",
   "first_aired": "1988-01-17",
   "countries": [
@@ -363,6 +366,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

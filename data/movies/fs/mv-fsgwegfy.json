@@ -18,6 +18,9 @@
     "pt": "The Astronaut é um filme americano que será escrito e dirigido por Jess Varley e estrelado por Kate Mara, Gabriel Luna e Laurence Fishburne sobre uma astronauta que acredita que um extraterrestre a seguiu de volta à Terra.",
     "ru": "«Астрона́вт» (англ. The Astronaut) — американский художественный фильм режиссёра Джесс Варли в жанре научно-фантастического триллера. В фильме снялись Кейт Мара, Лоренс Фишберн и Гэбриел Луна. Его премьера состоялась 7 марта 2025 года на фестивале South by Southwest."
   },
+  "premise": {
+    "en": "An astronaut comes to believe that an extraterrestrial entity has followed her back to Earth."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -149,6 +152,10 @@
     },
     "overview.ru": {
       "source": "wikipedia:ru"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "release_dates": {
       "source": "wikidata"

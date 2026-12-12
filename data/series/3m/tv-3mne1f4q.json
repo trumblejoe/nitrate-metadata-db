@@ -125,6 +125,9 @@
     "vi": "Bí danh (Alias) là một bộ series phim của Mỹ, được sáng lập bởi J. J. Abrams và trình chiếu trên kênh truyền hình ABC từ ngày 30 tháng 9 năm 2001 đến ngày 22 tháng 5 năm 2006 với tất cả năm phần. Diễn viên chính của bộ phim là Jennifer Garner với vai Sydney Bristow, một điệp viên hai mang của CIA, cô gái với nhiều bộ mặt để hoàn thành các nhiệm vụ của mình.",
     "zh": "《双面女间谍》（英語：Alias）是美國廣播公司於2001年9月至2006年5月期間播放的電視連續劇，總共五季。由製片人傑弗瑞·亞柏拉罕負責，珍妮佛·嘉納、維克多·賈博、朗·瑞弗金等主演。"
   },
+  "premise": {
+    "en": "Sydney Bristow is a double agent for the Central Intelligence Agency, posing as an operative for SD-6, a worldwide criminal and espionage organization. Assuming multiple aliases to carry out her missions, she must hide her true career from her friends and family while working with the CIA to take SD-6 down."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "2001-09-30",
@@ -7189,6 +7192,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

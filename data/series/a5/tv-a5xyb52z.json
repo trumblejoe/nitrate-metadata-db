@@ -69,6 +69,9 @@
     "vi": "Milo Murphy's Law (dịch: Định luật Milo Murphy) là một chương trình hoạt hình dài tập được tạo ra bởi nhà sáng lập Phineas and Ferb, Dan Povenmire và Jeff \"Swampy\" Marsh. Chương trình được phát sóng lần đầu trên Disney XD vào ngày 3 tháng 10 năm 2016. Chương trình xoay quanh về Milo Murphy, con cháu của Edward A. Murphy Jr. - người lập ra định luật Murphy, khẳng định rằng \"Nếu một việc có thể diễn tiến xấu, nó sẽ diễn tiến đúng như thế\". Chương trình diễn ra cùng bối cảnh với Phineas and Ferb.",
     "zh": "《米羅的莫非命運》（英語：Milo Murphy's Law），是迪士尼頻道《飛哥與小佛》製作人丹·波文邁爾與傑夫·馬胥的全新力作，並且故事與《飛哥與小佛》的故事有很大關聯。中国大陆由爱奇艺独家播出。"
   },
+  "premise": {
+    "en": "Milo Murphy is a descendant of the Original Murphy of Murphy's law, which states that anything that can go wrong will go wrong."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "2016-10-03",
@@ -325,6 +328,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

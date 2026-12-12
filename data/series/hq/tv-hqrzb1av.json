@@ -75,6 +75,9 @@
     "vi": "True Detective (Thám tử chân chính) là một bộ phim truyền hình chính kịch hình sự được sản xuất và viết kịch bản bởi Nic Pizzolatto. Bộ phim được phát sóng trên hệ thống truyền hình cáp HBO tại Hoa Kỳ và được công chiếu vào 12 tháng 1 năm 2014. Mỗi mùa của bộ phim là một câu chuyện tách biệt, dàn diễn viên mới, và cách xây dựng tính cách mỗi nhân vật khác nhau.",
     "zh": "《真探》（英語：True Detective，香港译《刑警双雄》，星馬、台湾译《无间警探》）是一部在HBO頻道上播放的美國獨立單元犯罪電視劇，由尼克·皮佐拉托創作和編劇，全剧第1集于2014年1月12日播出。每一季都是一個不同的獨立故事，选用全新的演員組合。"
   },
+  "premise": {
+    "en": "Each season of this anthology crime drama tells a self-contained story with new characters and a new setting. Detectives in Louisiana pursue a serial killer with occult links over 17 years; detectives from three California jurisdictions and a criminal-turned-businessman investigate crimes tied to a corrupt politician's murder; Arkansas detectives in the Ozarks investigate a macabre crime involving two missing children; and in Alaska, investigators look into the sudden disappearance of eight men from a research station."
+  },
   "type": "scripted",
   "first_aired": "2014-01-12",
   "countries": [
@@ -2410,6 +2413,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

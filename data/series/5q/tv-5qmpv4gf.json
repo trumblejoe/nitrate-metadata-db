@@ -83,6 +83,9 @@
     "vi": "Last Week Tonight with John Oliver (dịch nghĩa: Tuần trước tối nay với John Oliver, thường được rút ngắn là Last Week Tonight) là một chương trình truyền hình đêm khuya và châm biếm tin tức của Mỹ do diễn viên hài John Oliver dẫn chương trình. Chương trình kéo dài nửa giờ này được ra mắt lần đầu tiên vào ngày 27 tháng 4 năm 2014, trên HBO. Last Week Tonight chia sẻ một số điểm tương đồng với The Daily Show của Comedy Central (nơi trước đây Oliver làm việc với tư cách là một phóng viên và người dẫn chương trình tạm thời), vì nó có một cái nhìn châm biếm về tin tức, chính trị và các sự kiện hiện tại, nhưng xuất hiện hàng tuần.",
     "zh": "《上周今夜秀》（英語：Last Week Tonight with John Oliver），美國的晚間娛樂節目。主持人為約翰·奧利佛，自2014年4月27日起，在美國HBO頻道播出。每集長度為30至45分鐘，探討各項新聞主題，並加以嘲諷。"
   },
+  "premise": {
+    "en": "A weekly news satire show covers news stories, current events, public figures and organizations, with each episode's main segment devoting its length to one political or social issue, whether or not it has been in the news lately."
+  },
   "type": "talk_show",
   "first_aired": "2014-04-27",
   "countries": [
@@ -1023,6 +1026,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"

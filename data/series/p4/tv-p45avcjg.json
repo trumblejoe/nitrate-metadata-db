@@ -114,6 +114,9 @@
     "vi": "Lính cứu hỏa Sam (tiếng Anh: Fireman Sam; tiếng Wales: Sam Tân) là một phim hoạt hình thiếu nhi Wales xuất hiện lần đầu trên S4C với tên gọi là Sam Tân vào năm 1987.",
     "zh": "《消防员山姆》（威爾斯語：Sam Tân; 英語：Fireman Sam，中国大陆引进相关产品时译为《小小救生队》，香港译名为《消防员阿森》）是一部英国动画儿童电视连续剧，讲述的是一个名叫山姆·琼斯（Sam Jones）的消防员，他的消防队员以及威尔士虚构的庞蒂潘迪乡村（Pontypandy，从现实的龐特普里斯（Pontypridd）和托尼潘迪（Tonypandy）合成而成，中国大陆引进时译为“平安镇”）的其他居民，以全能消防英雄山姆为核心的消防队，每天面对各种突发险情和居民危机，凭借智慧与专业装备展开紧急救援的故事。该剧于1987年11月17日在英国威爾斯第四台首播，之后在155个国家播放过。第1~5季为定格动画，第6~16季为计算机动画。"
   },
+  "premise": {
+    "en": "Fireman Sam Jones, his fellow firefighters and the other residents of the fictional Welsh village of Pontypandy go about village life."
+  },
   "type": "scripted",
   "first_aired": "1987-11-17",
   "countries": [
@@ -6944,6 +6947,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en",
+      "ai_generated": true
     },
     "runtime_minutes": {
       "source": "wikidata"
