@@ -10,6 +10,17 @@
     "nl": "Matthew A. Cherry",
     "ru": "Мэттью А. Черри"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Matthew Alexander Cherry"
+    },
+    {
+      "lang": "en",
+      "name": "Matthew Cherry"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1981-12-14",
   "birth_place": "Chicago",
   "biography": {
@@ -24,7 +35,7 @@
     {
       "source": "wikidata",
       "id": "Q60191900",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -51,6 +62,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -73,6 +87,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

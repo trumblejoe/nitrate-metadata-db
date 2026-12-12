@@ -24,10 +24,25 @@
     "uk": "Ліза Енн Волтер",
     "zh": "莉萨·安·沃尔特"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Уолтер, Лиза Энн"
+    },
+    {
+      "lang": "zh",
+      "name": "麗莎·安·沃爾特"
+    },
+    {
+      "lang": "zh",
+      "name": "麗莎·安·瓦特"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1963-08-03",
   "birth_place": "Silver Spring",
   "biography": {
-    "en": "Lisa Ann Walter (born August 3, 1963) is an American actress, comedian, and television producer, best known for her roles as Chessy in the romantic comedy film The Parent Trap (1998) and Melissa Schemmenti on the  ABC mockumentary sitcom Abbott Elementary (2021–present), for which she received a Screen Actors Guild Award for Outstanding Ensemble in a Comedy Series."
+    "en": "Lisa Ann Walter (born August 3, 1963) is an American actress, comedian, and television producer, best known for her roles as Chessy in the romantic comedy film The Parent Trap (1998) and Melissa Schemmenti on the ABC mockumentary sitcom Abbott Elementary (2021–present), for which she received a Screen Actors Guild Award for Outstanding Ensemble in a Comedy Series."
   },
   "external_ids": {
     "imdb": "nm0910076",
@@ -38,12 +53,12 @@
     {
       "source": "wikidata",
       "id": "Q434802",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
       "id": "Lisa Ann Walter",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -63,6 +78,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -129,6 +147,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
