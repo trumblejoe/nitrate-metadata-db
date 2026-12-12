@@ -145,7 +145,7 @@ internal fun values(entry: JsonObject?): Map<String, Pair<JsonElement, String?>>
                     val o = ep as? JsonObject ?: return@forEach
                     add("${prefix}episodes.${o["id"]?.string()}.", o)
                 }
-                value is JsonObject && field in setOf("title", "overview", "tagline", "biography", "name", "content_ratings", "external_ids", "orderings") ->
+                value is JsonObject && field in setOf("title", "overview", "premise", "tagline", "biography", "name", "content_ratings", "external_ids", "orderings") ->
                     value.forEach { (k, v) -> result["$prefix$field.$k"] = v to source("$field.$k") }
                 else -> result["$prefix$field"] = value to source(field)
             }

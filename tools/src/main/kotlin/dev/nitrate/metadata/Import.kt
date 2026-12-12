@@ -247,6 +247,7 @@ class Importer(
             originalLanguage = language.also { p.wd("original_language") },
             aliases = aliases(e, title).also { if (it.isNotEmpty()) p.wd("aliases") },
             overview = overview,
+            premise = premises(e, p, series = true),
             type = seriesType(e.items("P31"), e.items("P136").mapNotNull { wikidata.entity(it)?.labels?.get("en")?.lowercase() })?.also { p.wd("type") },
             status = status,
             firstAired = firstAired,
@@ -307,6 +308,7 @@ class Importer(
             originalLanguage = language.also { p.wd("original_language") },
             aliases = aliases(e, title).also { if (it.isNotEmpty()) p.wd("aliases") },
             overview = overviews(e, p),
+            premise = premises(e, p, series = false),
             releaseDates = releases.also { if (it.isNotEmpty()) p.wd("release_dates") },
             runtimeMinutes = runtime(e)?.also { p.wd("runtime_minutes") },
             countries = countries.also { if (it.isNotEmpty()) p.wd("countries") },
@@ -794,6 +796,19 @@ class Importer(
                 put(tag, it)
                 p.record("wikipedia:$edition", title)
                 p.wp(edition, "overview.$tag")
+            }
+        }
+    }
+
+    /** Wikipedia's premise sections (the story's setup, no cast or production), as premises. */
+    private fun premises(e: WdEntity, p: Recorder, series: Boolean): Map<String, String> = buildMap {
+        WIKIPEDIA_EDITIONS.filterKeys { it in editions && it in PREMISE_HEADINGS }.forEach { (edition, tag) ->
+            val title = e.sitelinks["${edition}wiki"] ?: return@forEach
+            if (tag in this) return@forEach
+            wikipedia.premise(edition, title, series)?.let {
+                put(tag, it)
+                p.record("wikipedia:$edition", title)
+                p.wp(edition, "premise.$tag")
             }
         }
     }

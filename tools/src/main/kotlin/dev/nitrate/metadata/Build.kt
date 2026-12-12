@@ -163,7 +163,7 @@ private val SCHEMA = """
     ) WITHOUT ROWID;
     CREATE INDEX episodes_by_air_date ON episodes (series_id, aired);
 
-    -- Localized text for any entry: field is title, overview, tagline, name or biography.
+    -- Localized text for any entry: field is title, overview, premise, tagline, name or biography.
     CREATE TABLE texts (
         entity_id TEXT NOT NULL, field TEXT NOT NULL, lang TEXT NOT NULL, value TEXT NOT NULL,
         PRIMARY KEY (entity_id, field, lang)
@@ -334,6 +334,7 @@ private class SqliteWriter(private val connection: Connection) {
         insert("series", s.id, s.originalLanguage, s.type?.let { SeriesType.serializer().descriptor.getElementName(it.ordinal) }, s.status?.name?.lowercase(), s.firstAired, s.lastAired, s.firstAired?.take(4)?.toInt(), s.runtimeMinutes, s.homepage)
         texts(s.id, "title", s.title)
         texts(s.id, "overview", s.overview)
+        texts(s.id, "premise", s.premise)
         searchable(s.id, s.title, s.aliases)
         aliases(s.id, s.aliases)
         values(s.id, "country", s.countries)
@@ -382,6 +383,7 @@ private class SqliteWriter(private val connection: Connection) {
         insert("movies", m.id, m.originalLanguage, year, m.runtimeMinutes, m.homepage, m.collection?.externalIds?.get("wikidata"))
         texts(m.id, "title", m.title)
         texts(m.id, "overview", m.overview)
+        texts(m.id, "premise", m.premise)
         texts(m.id, "tagline", m.tagline)
         searchable(m.id, m.title, m.aliases)
         aliases(m.id, m.aliases)

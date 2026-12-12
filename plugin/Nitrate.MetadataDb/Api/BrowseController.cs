@@ -209,6 +209,7 @@ public class BrowseController : ControllerBase
                 original = s.OriginalLanguage;
                 Text("title", s.Text("title"), original);
                 Plain("original_title", s.Text("title").All.GetValueOrDefault(original));
+                Text("premise", s.Text("premise"), original);
                 Text("overview", s.Text("overview"), original);
                 Plain("year", s.Year);
                 Plain("first_aired", s.FirstAired);
@@ -231,6 +232,7 @@ public class BrowseController : ControllerBase
                 Text("title", m.Text("title"), original);
                 Plain("original_title", m.Text("title").All.GetValueOrDefault(original));
                 Text("tagline", m.Text("tagline"), original);
+                Text("premise", m.Text("premise"), original);
                 Text("overview", m.Text("overview"), original);
                 Plain("year", m.Year);
                 Plain("releases", m.Releases.Select(r => r.Date + " " + r.Country + " (" + r.Type + ")"));

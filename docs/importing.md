@@ -5,7 +5,7 @@
 | Source | License | What it gives |
 | --- | --- | --- |
 | [Wikidata](https://www.wikidata.org) | CC0 | Titles in many languages, original language, dates, countries, networks and production companies, genres, runtimes, official websites, trailers (YouTube videos marked as trailers), film series, ids in other databases, cast and crew (with their other names and gender), episode lists with seasons |
-| [Wikipedia](https://www.wikipedia.org) | CC BY-SA 4.0 | Summaries: the first paragraph of each article, as overviews (and English biographies for people). English episode lists ("List of … episodes", or for series without one, the article of each season Wikidata lists, as for The Amazing Race): episode summaries, titles and air dates, and the numbering of seasons Wikidata has incomplete |
+| [Wikipedia](https://www.wikipedia.org) | CC BY-SA 4.0 | Summaries: the first paragraph of each article, as overviews (and English biographies for people). Premises: the premise section of series and film articles (Premise or Synopsis in English, the same headings in Spanish, French, Portuguese, Italian, German and Dutch), or for an English series without one, the first paragraph of its Overview or Plot section; never a film's Plot, which retells the whole story. English episode lists ("List of … episodes", or for series without one, the article of each season Wikidata lists, as for The Amazing Race): episode summaries, titles and air dates, and the numbering of seasons Wikidata has incomplete |
 
 ```bash
 ./gradlew :tools:run --args="import series Q29647346"          # one or more Wikidata items

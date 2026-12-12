@@ -244,6 +244,7 @@ private class Validator(private val root: Path) {
             if (s.originalLanguage !in s.title) fail("title: needs the original language (${s.originalLanguage})")
             aliases(s.aliases, s.title)
             localized("overview", s.overview)
+            localized("premise", s.premise)
             s.firstAired?.let { date("first_aired", it) }
             s.lastAired?.let { date("last_aired", it) }
             if (s.firstAired != null && s.lastAired != null && s.lastAired < s.firstAired) fail("last_aired: before first_aired")
@@ -392,6 +393,7 @@ private class Validator(private val root: Path) {
             if (m.originalLanguage !in m.title) fail("title: needs the original language (${m.originalLanguage})")
             aliases(m.aliases, m.title)
             localized("overview", m.overview)
+            localized("premise", m.premise)
             localized("tagline", m.tagline)
             val releases = hashSetOf<ReleaseDate>()
             m.releaseDates.forEach { r ->

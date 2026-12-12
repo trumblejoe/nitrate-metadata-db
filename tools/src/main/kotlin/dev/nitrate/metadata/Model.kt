@@ -22,7 +22,10 @@ data class Series(
     val title: Localized,
     val originalLanguage: String,
     val aliases: List<Alias> = emptyList(),
+    /** About the series: an encyclopedia's account (who made it, who stars, what it's based on, what it's about). */
     val overview: Localized = emptyMap(),
+    /** The story's setup, the way a details page introduces it: who, where, what's at stake. No cast, no production. */
+    val premise: Localized = emptyMap(),
     val type: SeriesType? = null,
     val status: SeriesStatus? = null,
     val firstAired: String? = null,
@@ -191,7 +194,10 @@ data class Movie(
     val title: Localized,
     val originalLanguage: String,
     val aliases: List<Alias> = emptyList(),
+    /** About the movie: an encyclopedia's account (who made it, who stars, what it's based on, what it's about). */
     val overview: Localized = emptyMap(),
+    /** The story's setup, the way a details page introduces it: who, where, what's at stake. No cast, no production. */
+    val premise: Localized = emptyMap(),
     val tagline: Localized = emptyMap(),
     val releaseDates: List<ReleaseDate> = emptyList(),
     val runtimeMinutes: Int? = null,
@@ -430,7 +436,7 @@ data class EntrySource(
 data class Provenance(
     /** A source the entry lists in its `sources`. */
     val source: String,
-    /** Written, condensed or translated by an AI from [source]; only for overviews, taglines and biographies. */
+    /** Written, condensed or translated by an AI from [source]; only for overviews, premises, taglines and biographies. */
     val aiGenerated: Boolean = false,
 )
 

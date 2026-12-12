@@ -7,13 +7,13 @@ import kotlinx.serialization.json.jsonObject
 // Where values came from: the keys `provenance` uses, and matching source names.
 
 /** Fields whose values are maps (text per language, ids per source, orderings): provenance names each key. */
-private val MAP_FIELDS = setOf("title", "overview", "tagline", "biography", "name", "content_ratings", "external_ids", "orderings", "editions")
+private val MAP_FIELDS = setOf("title", "overview", "premise", "tagline", "biography", "name", "content_ratings", "external_ids", "orderings", "editions")
 
 /** Fields provenance doesn't cover: identity, the records themselves, episodes (they have their own) and tags (they carry their source). */
 private val NOT_TRACKED = setOf("id", "sources", "provenance", "episodes", "tags")
 
 /** Fields an AI may write, condense or translate from a source. */
-internal val AI_TEXT_FIELDS = setOf("overview", "tagline", "biography")
+internal val AI_TEXT_FIELDS = setOf("overview", "premise", "tagline", "biography")
 
 /** The provenance keys [value] has values for: `first_aired`, `genres`, `overview.en`, `external_ids.imdb`. */
 internal fun <T> provenanceKeys(serializer: KSerializer<T>, value: T): Set<String> =

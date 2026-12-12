@@ -12,6 +12,30 @@ public class ProviderTests
 {
     private static readonly Dictionary<string, string> SeriesIds = new() { [Names.ProviderIdKey] = Example.Series };
 
+    private const string Premise = "When the supply boat fails to return, two keepers must decide whether to keep the light burning.";
+
+    [Fact]
+    public void TheOverviewIsThePremiseTheEncyclopedicTextOrBothAsChosen()
+    {
+        var series = Example.Database().Series(Example.Series)!;
+        string? Overview(string choice, string lang) => Lookup.Overview(series, lang, series.OriginalLanguage, new PluginConfiguration { OverviewText = choice });
+
+        Assert.Equal(Premise, Overview(OverviewTexts.Premise, "en"));
+        Assert.Equal("Two keepers on a remote island.", Overview(OverviewTexts.Encyclopedic, "en"));
+        Assert.Equal(Premise + "\n\nTwo keepers on a remote island.", Overview(OverviewTexts.Both, "eng"));
+        // Neither in French: the premise in the fallback language, as for any text.
+        Assert.Equal(Premise, Overview(OverviewTexts.Premise, "fr"));
+        Assert.Equal(OverviewTexts.Premise, new PluginConfiguration().OverviewText);
+    }
+
+    [Fact]
+    public void AMovieWithOnlyAPremiseGetsIt()
+    {
+        var movie = Example.Database().Movie("mv-8f2h4j6k")!;
+        Assert.Equal("The keepers face one last winter on the island.", Lookup.Overview(movie, "en", "en", new PluginConfiguration { OverviewText = OverviewTexts.Premise }));
+        Assert.Null(Lookup.Overview(movie, "en", "en", new PluginConfiguration { OverviewText = OverviewTexts.Encyclopedic }));
+    }
+
     [Fact]
     public async Task SeriesAreMatchedByTitleAndYear()
     {
@@ -21,7 +45,7 @@ public class ProviderTests
         Assert.False(result.QueriedById);
         var s = result.Item;
         Assert.Equal("The Lighthouse Keepers", s.Name);
-        Assert.Equal("Two keepers on a remote island.", s.Overview);
+        Assert.Equal(Premise, s.Overview);
         Assert.Equal(SeriesStatus.Ended, s.Status);
         Assert.Equal(new DateTime(2019, 3, 1, 0, 0, 0, DateTimeKind.Utc), s.PremiereDate);
         Assert.Equal(new DateTime(2020, 4, 10, 0, 0, 0, DateTimeKind.Utc), s.EndDate);

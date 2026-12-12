@@ -219,6 +219,26 @@ class Wikipedia(
         DataJson.parseToJsonElement(body).jsonObject["parse"]?.jsonObject?.get("wikitext")?.string()
     }
 
+    private val premises = hashMapOf<Pair<String, String>, String?>()
+
+    /**
+     * The premise of [title] in the [edition]: its premise section (see [PREMISE_HEADINGS]), the
+     * story's setup without cast or production, or null if the article has none or the edition has
+     * no such heading. For a [series] without one, the first paragraph of its overview or plot
+     * section ([SERIES_SETUP_HEADINGS]), which sets the series up before it goes season by season.
+     * One request per article: whole-article extracts come one at a time.
+     */
+    fun premise(edition: String, title: String, series: Boolean): String? = premises.getOrPut(edition to title) {
+        val headings = PREMISE_HEADINGS[edition] ?: return@getOrPut null
+        val url = "https://$edition.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1" +
+            "&prop=extracts&explaintext=1&exsectionformat=wiki&titles=" + URLEncoder.encode(title, Charsets.UTF_8)
+        val body = http.get(url) ?: return@getOrPut null
+        val page = DataJson.parseToJsonElement(body).jsonObject["query"]?.jsonObject?.get("pages").orEmptyArray().firstOrNull()?.jsonObject
+        val extract = page?.get("extract")?.string() ?: return@getOrPut null
+        premiseSection(extract, headings)
+            ?: SERIES_SETUP_HEADINGS[edition]?.takeIf { series }?.let { premiseSection(extract, it, firstParagraphOnly = true) }
+    }
+
     /** Fetches the summaries of [titles] in one [edition], 20 per request. */
     fun prefetch(edition: String, titles: Collection<String>) {
         titles.distinct().filter { (edition to it) !in cache }.chunked(20).forEach { batch ->
@@ -249,3 +269,56 @@ class Wikipedia(
 internal fun JsonElement?.orEmptyObject(): JsonObject = this as? JsonObject ?: JsonObject(emptyMap())
 internal fun JsonElement?.orEmptyArray(): JsonArray = this as? JsonArray ?: JsonArray(emptyList())
 internal fun JsonElement.string(): String? = (this as? JsonPrimitive)?.contentOrNull
+
+/**
+ * Section headings that hold a premise, by Wikipedia edition: the story's setup, written short and
+ * without spoilers. Headings that hold the whole plot ("Plot", "Handlung", "Trama") are left out on
+ * purpose: those retell the story to its end.
+ */
+internal val PREMISE_HEADINGS = mapOf(
+    "en" to setOf("Premise", "Synopsis"),
+    "es" to setOf("Sinopsis", "Premisa"),
+    "fr" to setOf("Synopsis"),
+    "pt" to setOf("Sinopse", "Premissa"),
+    "it" to setOf("Premessa", "Sinossi"),
+    "de" to setOf("Prämisse"),
+    "nl" to setOf("Premisse"),
+)
+
+/**
+ * Sections of series articles that open with the series' setup and then go on season by season,
+ * by Wikipedia edition: only their first paragraph is taken. Never used for films, whose plot
+ * sections retell the story to its end.
+ */
+internal val SERIES_SETUP_HEADINGS = mapOf(
+    "en" to setOf("Overview", "Plot"),
+)
+
+/** A paragraph this long or longer is a plot summary, not a premise. */
+private const val PREMISE_PARAGRAPH_LIMIT = 1200
+
+/** Paragraphs are added to a premise while it stays this short. */
+private const val PREMISE_LENGTH = 700
+
+/**
+ * The premise in a plain-text article ([extract], with `== Heading ==` lines): the paragraphs of
+ * the first top-level section named in [headings], as long as they read as a premise (short), or null.
+ */
+internal fun premiseSection(extract: String, headings: Set<String>, firstParagraphOnly: Boolean = false): String? {
+    val lines = extract.lines()
+    val heading = Regex("^(=+)\\s*(.*?)\\s*\\1$")
+    val start = lines.indexOfFirst { line ->
+        heading.matchEntire(line.trim())?.let { it.groupValues[1] == "==" && headings.any { h -> h.equals(it.groupValues[2], ignoreCase = true) } } == true
+    }
+    if (start < 0) return null
+    val paragraphs = lines.drop(start + 1).takeWhile { heading.matchEntire(it.trim()) == null }
+        .map { it.trim() }.filter { it.isNotEmpty() }.mapNotNull(::plainText)
+    val first = paragraphs.firstOrNull() ?: return null
+    if (first.length >= PREMISE_PARAGRAPH_LIMIT) return null
+    val taken = mutableListOf(first)
+    for (p in if (firstParagraphOnly) emptyList() else paragraphs.drop(1)) {
+        if (taken.sumOf { it.length } + p.length > PREMISE_LENGTH) break
+        taken += p
+    }
+    return taken.joinToString("\n\n")
+}

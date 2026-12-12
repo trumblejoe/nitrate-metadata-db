@@ -47,9 +47,9 @@ Lookup should also work from ids the library already has (TVDB, TMDB, IMDb ids i
 
 ## Data model (first pass)
 
-- **Series**: titles and aliases per language, overview, status, first/last aired, networks, genres, content ratings by country, runtime, original language/country.
+- **Series**: titles and aliases per language, overview (encyclopedic) and premise (the story's setup), status, first/last aired, networks, genres, content ratings by country, runtime, original language/country.
 - **Seasons and episodes** with multiple **orderings**: aired, DVD, absolute, alternate/story, and specials placed relative to regular episodes (airs-before/after season/episode). This is TheTVDB's core strength and the main thing to get right.
-- **Movies**: titles, overview, tagline, release dates per country, collections, ratings, runtime, studios.
+- **Movies**: titles, overview, premise, tagline, release dates per country, collections, ratings, runtime, studios.
 - **People and credits**: cast with character names and order, crew with jobs, per series/episode/movie.
 - **Artwork**: typed, language-tagged, with size, uploader and vote/score.
 - **Tags**: themes, moods, settings, eras, styles and content notes, each marked with its source and whether an AI suggested it.

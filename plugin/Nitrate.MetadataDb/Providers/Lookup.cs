@@ -34,6 +34,38 @@ internal static class Lookup
     }
 
     /// <summary>
+    /// The overview to give a series or movie, following the plugin's Overview text setting
+    /// (<paramref name="config"/>, or the current configuration): its premise, its encyclopedic
+    /// overview, or both. A premise only in another language gives way to an overview in the
+    /// reader's (<paramref name="lang"/>), as Jellyfin prefers text in the library's language.
+    /// </summary>
+    internal static string? Overview(Entry entry, string? lang, string? original, PluginConfiguration? config = null)
+    {
+        config ??= Plugin.Instance?.Configuration ?? new PluginConfiguration();
+        var overview = entry.Text("overview").Pick(lang, original);
+        var premise = entry.Text("premise").Pick(lang, original);
+        if (config.OverviewText == OverviewTexts.Encyclopedic || premise is not { } p)
+        {
+            return overview?.Text;
+        }
+
+        if (overview is not { } o)
+        {
+            return p.Text;
+        }
+
+        var wanted = Languages.BaseOf(lang);
+        if (wanted is not null && Languages.BaseOf(p.Language) != wanted && Languages.BaseOf(o.Language) == wanted)
+        {
+            return o.Text;
+        }
+
+        return config.OverviewText == OverviewTexts.Both && Languages.BaseOf(p.Language) == Languages.BaseOf(o.Language)
+            ? p.Text + "\n\n" + o.Text
+            : p.Text;
+    }
+
+    /// <summary>
     /// Text safe to hand to Jellyfin (<see cref="TextSafety"/>). Localized text is cleaned as it is
     /// read; this is for the plain strings: characters, networks, studios, places.
     /// </summary>

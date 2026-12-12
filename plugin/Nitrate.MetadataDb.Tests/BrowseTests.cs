@@ -211,7 +211,9 @@ public class BrowseTests
         var v = Assert.IsType<ItemValues>(ok.Value);
         Assert.Equal((Example.Series, "fr", "Les Gardiens du phare", "The Lighthouse Keepers", "en"), (v.EntryId, v.Language, v.Name, v.OriginalTitle, v.OriginalLanguage));
         Assert.Equal(new FieldSource("wikidata", false), v.Sources["name"]);
-        Assert.Equal(new FieldSource("wikipedia:en", true), v.Sources["overview"]); // no French overview: the English one
+        // No French premise: the English one, which a contributor wrote (the encyclopedic overview's source is Wikipedia's).
+        Assert.StartsWith("When the supply boat", v.Overview);
+        Assert.Equal(new FieldSource(Review.Contributor, false), v.Sources["overview"]);
         Assert.Equal("wikidata", v.Sources["premiereDate"].Source);
         Assert.Equal(Review.Contributor, v.Sources["originalTitle"].Source);
         Assert.False(v.Sources.ContainsKey("tagline"));

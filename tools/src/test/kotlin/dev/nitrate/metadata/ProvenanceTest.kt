@@ -57,7 +57,7 @@ class ProvenanceTest {
         val aiOverview = sourced.copy(provenance = sourced.provenance + ("overview.en" to Provenance("wikipedia:en", aiGenerated = true)))
         assertEquals(emptyList(), problems(repo(series = listOf(aiOverview))))
         val aiTitle = sourced.copy(provenance = sourced.provenance + ("title.en" to Provenance("wikidata", aiGenerated = true)))
-        assertProblem(repo(series = listOf(aiTitle)), "only overview, tagline, biography may be AI-written")
+        assertProblem(repo(series = listOf(aiTitle)), "only overview, premise, tagline, biography may be AI-written")
     }
 
     @Test

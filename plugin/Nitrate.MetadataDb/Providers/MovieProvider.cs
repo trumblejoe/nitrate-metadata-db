@@ -31,7 +31,7 @@ public class MovieProvider : IRemoteMetadataProvider<Movie, MovieInfo>
         var ids = Lookup.Candidates(_db, "mv", searchInfo);
         var results = ids.Select(_db.Movie).OfType<MovieRecord>().Select(m =>
         {
-            var result = Lookup.Result(m.Id, m.Text("title"), m.OriginalLanguage, m.Year, m.Text("overview").Text(lang, m.OriginalLanguage), m.ExternalIds, lang);
+            var result = Lookup.Result(m.Id, m.Text("title"), m.OriginalLanguage, m.Year, Lookup.Overview(m, lang, m.OriginalLanguage), m.ExternalIds, lang);
             result.PremiereDate = Lookup.Date(Release(m, searchInfo.MetadataCountryCode));
             return result;
         });
@@ -54,7 +54,7 @@ public class MovieProvider : IRemoteMetadataProvider<Movie, MovieInfo>
             Name = title?.Text,
             OriginalTitle = m.Text("title").All.GetValueOrDefault(m.OriginalLanguage),
             OriginalLanguage = m.OriginalLanguage,
-            Overview = m.Text("overview").Text(lang, m.OriginalLanguage),
+            Overview = Lookup.Overview(m, lang, m.OriginalLanguage),
             Tagline = m.Text("tagline").Text(lang, m.OriginalLanguage),
             PremiereDate = Lookup.Date(Release(m, info.MetadataCountryCode)),
             ProductionYear = m.Year,
