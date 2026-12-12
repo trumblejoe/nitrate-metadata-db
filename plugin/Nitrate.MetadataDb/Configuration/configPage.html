@@ -89,6 +89,14 @@
                 <button is="emby-button" type="submit" class="raised emby-button"><span>Review</span></button>
                 <div id="ReviewResult" style="margin-top:1em;"></div>
             </form>
+
+            <div>
+                <h3>Provider ID problems</h3>
+                <div class="fieldDescription">Items whose IDs from other providers (TheTVDB, TMDB, IMDb and others) disagree. <b>Conflicting IDs</b>: the item's IDs point to different entries, so it was not matched; choose the right one with Identify, which lists each. <b>Different IDs</b>: the item was matched, but already had IDs that the database has differently; those were left as they were. If the item's ID is wrong, remove it in the metadata editor and refresh the metadata; if the database's is wrong, correct the entry. Each refresh notes again whatever is still wrong.</div>
+                <div id="IdNotes" style="margin-top:1em;"></div>
+                <button is="emby-button" type="button" id="IdNotesRefresh" class="raised emby-button"><span>Refresh</span></button>
+                <button is="emby-button" type="button" id="IdNotesClear" class="raised emby-button"><span>Clear the list</span></button>
+            </div>
         </div>
     </div>
     <script type="text/javascript">
@@ -167,6 +175,7 @@
             });
 
             page.addEventListener('pageshow', function () {
+                loadIdNotes();
                 load();
                 ApiClient.getPluginConfiguration(pluginId).then(function (config) {
                     texts.forEach(function (k) { q(k).value = config[k] || ''; });
@@ -329,6 +338,40 @@
                     })));
                 }, function () { out.textContent = 'The search could not be done.'; });
                 return false;
+            });
+
+            function kindName(kind) {
+                return { tv: 'Series', mv: 'Movie', pp: 'Person', ep: 'Episode' }[kind] || kind;
+            }
+
+            function showIdNotes(notes) {
+                var out = q('IdNotes');
+                out.textContent = '';
+                if (!notes || !notes.length) {
+                    out.textContent = 'No problems have been noted.';
+                    return;
+                }
+                out.appendChild(table(['Item', 'Problem', 'IDs', 'Noted'], notes.map(function (n) {
+                    var item = n.Title + (n.Year ? ' (' + n.Year + ')' : '') + '\n' + kindName(n.Kind) + (n.Path ? '\n' + n.Path : '');
+                    var problem = n.Problem === 'conflict' ? 'Conflicting IDs: not matched' : 'Different IDs: matched to ' + n.Entry + ', the item\'s IDs kept';
+                    var ids = (n.Ids || []).map(function (p) {
+                        var points = p.Entry ? 'points to ' + p.Entry : 'not in the database';
+                        var ours = n.Database && n.Database[p.Key] ? '; the database has ' + n.Database[p.Key] : '';
+                        return p.Key + ' ' + p.Value + ': ' + points + ours;
+                    }).join('\n');
+                    return [item, problem, ids, new Date(n.Seen).toLocaleString()];
+                })));
+            }
+
+            function loadIdNotes() {
+                return api('GET', 'IdNotes').then(showIdNotes, function () { q('IdNotes').textContent = 'The list could not be loaded.'; });
+            }
+
+            q('IdNotesRefresh').addEventListener('click', loadIdNotes);
+            q('IdNotesClear').addEventListener('click', function () {
+                ApiClient.ajax({ type: 'DELETE', url: ApiClient.getUrl('NitrateMetadataDb/IdNotes') }).then(loadIdNotes, function () {
+                    Dashboard.alert({ message: 'The list could not be cleared.' });
+                });
             });
 
             q('NitrateMetadataDbReviewForm').addEventListener('submit', function (e) {

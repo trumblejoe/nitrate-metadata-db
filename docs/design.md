@@ -54,7 +54,7 @@ Lookup should also work from ids the library already has (TVDB, TMDB, IMDb ids i
 - **Artwork**: typed, language-tagged, with size, uploader and vote/score.
 - **Tags**: themes, moods, settings, eras, styles and content notes, each marked with its source and whether an AI suggested it.
 - **Translations** for every text field.
-- **External ids**: TVDB, TMDB, IMDb, Wikidata, AniDB and others, so items can be matched across sources.
+- **External ids**: TVDB, TMDB, IMDb, Wikidata, AniDB and others, so items can be matched across sources. An item whose ids point to different entries is never matched by itself, and the plugin only adds ids an item lacks, never replacing one another provider set (`plugin/README.md`, "Matching").
 
 ## Where the data comes from
 

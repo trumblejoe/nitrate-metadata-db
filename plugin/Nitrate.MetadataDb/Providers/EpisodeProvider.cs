@@ -13,11 +13,13 @@ namespace Nitrate.MetadataDb.Providers;
 public class EpisodeProvider : IRemoteMetadataProvider<Episode, EpisodeInfo>
 {
     private readonly MetadataDatabase _db;
+    private readonly IdNotes? _notes;
 
     /// <summary>Initializes a new instance of the <see cref="EpisodeProvider"/> class.</summary>
-    public EpisodeProvider(MetadataDatabase db)
+    public EpisodeProvider(MetadataDatabase db, IdNotes? notes = null)
     {
         _db = db;
+        _notes = notes;
     }
 
     /// <inheritdoc />
@@ -80,7 +82,7 @@ public class EpisodeProvider : IRemoteMetadataProvider<Episode, EpisodeInfo>
             item.AirsAfterSeasonNumber = placement.AirsAfterSeason;
         }
 
-        Lookup.SetIds(item, first.Id, first.ExternalIds);
+        Lookup.SetIds(item, first.Id, first.ExternalIds, info, _db, _notes);
         result.Item = item;
         result.HasMetadata = true;
         result.Provider = Name;

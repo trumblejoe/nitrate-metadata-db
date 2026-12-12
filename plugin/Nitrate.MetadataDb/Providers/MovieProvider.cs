@@ -12,11 +12,13 @@ public class MovieProvider : IRemoteMetadataProvider<Movie, MovieInfo>
     private static readonly string[] ReleaseOrder = ["theatrical", "premiere", "digital", "physical", "tv"];
 
     private readonly MetadataDatabase _db;
+    private readonly IdNotes? _notes;
 
     /// <summary>Initializes a new instance of the <see cref="MovieProvider"/> class.</summary>
-    public MovieProvider(MetadataDatabase db)
+    public MovieProvider(MetadataDatabase db, IdNotes? notes = null)
     {
         _db = db;
+        _notes = notes;
     }
 
     /// <inheritdoc />
@@ -26,7 +28,7 @@ public class MovieProvider : IRemoteMetadataProvider<Movie, MovieInfo>
     public Task<IEnumerable<RemoteSearchResult>> GetSearchResults(MovieInfo searchInfo, CancellationToken cancellationToken)
     {
         var lang = searchInfo.MetadataLanguage;
-        var ids = Lookup.ById(_db, "mv", searchInfo) is { } id ? [id] : _db.Search("mv", searchInfo.Name ?? string.Empty, searchInfo.Year).Select(h => h.Id).ToList();
+        var ids = Lookup.Candidates(_db, "mv", searchInfo);
         var results = ids.Select(_db.Movie).OfType<MovieRecord>().Select(m =>
         {
             var result = Lookup.Result(m.Id, m.Text("title"), m.OriginalLanguage, m.Year, m.Text("overview").Text(lang, m.OriginalLanguage), m.ExternalIds, lang);
@@ -40,7 +42,7 @@ public class MovieProvider : IRemoteMetadataProvider<Movie, MovieInfo>
     public Task<MetadataResult<Movie>> GetMetadata(MovieInfo info, CancellationToken cancellationToken)
     {
         var result = new MetadataResult<Movie>();
-        if (Lookup.Resolve(_db, "mv", info, out var byId) is not { } id || _db.Movie(id) is not { } m)
+        if (Lookup.Resolve(_db, "mv", info, out var byId, _notes) is not { } id || _db.Movie(id) is not { } m)
         {
             return Task.FromResult(result);
         }
@@ -65,7 +67,7 @@ public class MovieProvider : IRemoteMetadataProvider<Movie, MovieInfo>
             ProductionLocations = Lookup.Countries(m.Countries),
             OfficialRating = Lookup.Rating(m.ContentRatings, info.MetadataCountryCode),
         };
-        Lookup.SetIds(item, m.Id, m.ExternalIds);
+        Lookup.SetIds(item, m.Id, m.ExternalIds, info, _db, _notes);
         if (m.Collection?.Tmdb is { } collection)
         {
             // Jellyfin's automatic box sets group movies by their TMDB collection.

@@ -18,6 +18,9 @@ public sealed class PluginFiles
     /// <summary>Gets the manifest of the database in use.</summary>
     public string ManifestPath => Path.Combine(Folder, "nitrate-metadata.json");
 
+    /// <summary>Gets the provider id notes: items whose ids disagree, for an admin to look at.</summary>
+    public string IdNotesPath => Path.Combine(Folder, "id-notes.json");
+
     /// <summary>Gets the GitHub sign-in, readable only by the server's own account.</summary>
     public string GitHubTokenPath => Path.Combine(Folder, "github.json");
 }

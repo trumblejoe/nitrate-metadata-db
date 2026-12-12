@@ -10,11 +10,13 @@ namespace Nitrate.MetadataDb.Providers;
 public class SeriesProvider : IRemoteMetadataProvider<Series, SeriesInfo>
 {
     private readonly MetadataDatabase _db;
+    private readonly IdNotes? _notes;
 
     /// <summary>Initializes a new instance of the <see cref="SeriesProvider"/> class.</summary>
-    public SeriesProvider(MetadataDatabase db)
+    public SeriesProvider(MetadataDatabase db, IdNotes? notes = null)
     {
         _db = db;
+        _notes = notes;
     }
 
     /// <inheritdoc />
@@ -24,7 +26,7 @@ public class SeriesProvider : IRemoteMetadataProvider<Series, SeriesInfo>
     public Task<IEnumerable<RemoteSearchResult>> GetSearchResults(SeriesInfo searchInfo, CancellationToken cancellationToken)
     {
         var lang = searchInfo.MetadataLanguage;
-        var ids = Lookup.ById(_db, "tv", searchInfo) is { } id ? [id] : _db.Search("tv", searchInfo.Name ?? string.Empty, searchInfo.Year).Select(h => h.Id).ToList();
+        var ids = Lookup.Candidates(_db, "tv", searchInfo);
         var results = ids.Select(_db.Series).OfType<SeriesRecord>().Select(s =>
         {
             var result = Lookup.Result(s.Id, s.Text("title"), s.OriginalLanguage, s.Year, s.Text("overview").Text(lang, s.OriginalLanguage), s.ExternalIds, lang);
@@ -38,7 +40,7 @@ public class SeriesProvider : IRemoteMetadataProvider<Series, SeriesInfo>
     public Task<MetadataResult<Series>> GetMetadata(SeriesInfo info, CancellationToken cancellationToken)
     {
         var result = new MetadataResult<Series>();
-        if (Lookup.Resolve(_db, "tv", info, out var byId) is not { } id || _db.Series(id) is not { } s)
+        if (Lookup.Resolve(_db, "tv", info, out var byId, _notes) is not { } id || _db.Series(id) is not { } s)
         {
             return Task.FromResult(result);
         }
@@ -70,7 +72,7 @@ public class SeriesProvider : IRemoteMetadataProvider<Series, SeriesInfo>
                 _ => null,
             },
         };
-        Lookup.SetIds(item, s.Id, s.ExternalIds);
+        Lookup.SetIds(item, s.Id, s.ExternalIds, info, _db, _notes);
         if (info.ProviderIds.TryGetValue(Names.OrderingKey, out var chosenOrdering) && !string.IsNullOrWhiteSpace(chosenOrdering))
         {
             // Keep the admin's choice of ordering through a full refresh.

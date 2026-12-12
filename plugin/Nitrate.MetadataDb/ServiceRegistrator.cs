@@ -7,6 +7,7 @@ using Microsoft.Extensions.Logging;
 using Nitrate.MetadataDb.Configuration;
 using Nitrate.MetadataDb.Database;
 using Nitrate.MetadataDb.GitHub;
+using Nitrate.MetadataDb.Providers;
 using Nitrate.MetadataDb.Updates;
 
 namespace Nitrate.MetadataDb;
@@ -22,6 +23,7 @@ public class ServiceRegistrator : IPluginServiceRegistrator
     {
         serviceCollection.AddSingleton(sp => new PluginFiles(Path.Combine(sp.GetRequiredService<IApplicationPaths>().DataPath, "nitrate-metadata-db")));
         serviceCollection.AddSingleton(sp => new MetadataDatabase(sp.GetRequiredService<PluginFiles>().DatabasePath));
+        serviceCollection.AddSingleton(sp => new IdNotes(sp.GetRequiredService<PluginFiles>().IdNotesPath));
         serviceCollection.AddSingleton(sp => new TokenStore(sp.GetRequiredService<PluginFiles>().GitHubTokenPath));
         serviceCollection.AddSingleton(sp => new GitHubAuth(
             sp.GetRequiredService<IHttpClientFactory>(),

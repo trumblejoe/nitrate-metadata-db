@@ -58,45 +58,82 @@ internal static class Lookup
     };
 
     /// <summary>
-    /// The entry of one kind (<c>tv</c>, <c>mv</c>, <c>pp</c>) that an item's provider ids point to:
-    /// its own <c>NitrateDb</c> id, else any external id the database knows.
+    /// The order an item's ids are listed in for each kind (<c>tv</c>, <c>mv</c>, <c>pp</c>,
+    /// <c>ep</c>), the most dependable source for that kind first: in conflict notes and in Identify's
+    /// candidates. Matching itself never picks one id over another: they must all agree.
     /// </summary>
-    internal static string? ById(MetadataDatabase db, string kind, IHasProviderIds item) => ById(db, kind, item.ProviderIds);
+    internal static IReadOnlyList<string> SourceOrder(string kind) => kind switch
+    {
+        "mv" => ["imdb", "tmdb", "wikidata", "tvdb", "anidb"],
+        "pp" => ["imdb", "tmdb", "wikidata", "tvdb"],
+        _ => ["tvdb", "tvmaze", "imdb", "tmdb", "anidb", "wikidata"],
+    };
 
-    /// <inheritdoc cref="ById(MetadataDatabase, string, IHasProviderIds)"/>
-    internal static string? ById(MetadataDatabase db, string kind, IReadOnlyDictionary<string, string>? providerIds)
+    /// <summary>
+    /// The entry of one kind (<c>tv</c>, <c>mv</c>, <c>pp</c>) that an item's provider ids point to:
+    /// its own <c>NitrateDb</c> id, else the one entry every external id the database knows points to.
+    /// Ids pointing to different entries match nothing (<see cref="IdMatch.Conflict"/>).
+    /// </summary>
+    internal static IdMatch Match(MetadataDatabase db, string kind, IReadOnlyDictionary<string, string>? providerIds)
     {
         if (providerIds is null)
         {
-            return null;
+            return new IdMatch(null, []);
         }
 
-        string? Get(string key) => providerIds.FirstOrDefault(p => string.Equals(p.Key, key, StringComparison.OrdinalIgnoreCase)).Value is { Length: > 0 } v ? v.Trim() : null;
-
-        if (Get(Names.ProviderIdKey) is { } own && own.StartsWith(kind + "-", StringComparison.Ordinal) && db.Contains(own))
+        if (Get(providerIds, Names.ProviderIdKey) is { } own && own.StartsWith(kind + "-", StringComparison.Ordinal) && db.Contains(own))
         {
-            return own;
+            return new IdMatch(own, []);
         }
 
-        foreach (var (source, key) in JellyfinKeys)
+        var pointers = SourceOrder(kind)
+            .Select(source => Get(providerIds, JellyfinKeys[source]) is { } value ? new IdPointer(JellyfinKeys[source], value, db.FindByExternalId(kind, source, value)) : null)
+            .OfType<IdPointer>()
+            .ToList();
+        var match = new IdMatch(null, pointers);
+        return match.Entries.Count == 1 ? match with { Id = match.Entries[0] } : match;
+    }
+
+    /// <summary>The entry an item's provider ids point to (<see cref="Match"/>), or null.</summary>
+    internal static string? ById(MetadataDatabase db, string kind, IHasProviderIds item) => Match(db, kind, item.ProviderIds).Id;
+
+    /// <inheritdoc cref="ById(MetadataDatabase, string, IHasProviderIds)"/>
+    internal static string? ById(MetadataDatabase db, string kind, IReadOnlyDictionary<string, string>? providerIds) => Match(db, kind, providerIds).Id;
+
+    /// <summary>
+    /// The entries Identify offers for an item: the one its ids point to; or, when they disagree,
+    /// every entry they point to and then the title's hits; else the title's hits.
+    /// </summary>
+    internal static List<string> Candidates(MetadataDatabase db, string kind, ItemLookupInfo info)
+    {
+        var match = Match(db, kind, info.ProviderIds);
+        if (match.Id is { } id)
         {
-            if (Get(key) is { } value && db.FindByExternalId(kind, source, value) is { } found)
-            {
-                return found;
-            }
+            return [id];
         }
 
-        return null;
+        var byTitle = db.Search(kind, info.Name ?? string.Empty, kind == "pp" ? null : info.Year).Select(h => h.Id);
+        return match.Entries.Concat(byTitle).Distinct(StringComparer.Ordinal).ToList();
     }
 
     /// <summary>
     /// An item's entry by id, else by a title search confident enough to use without asking: the best
     /// hit has exactly the item's title, and its year is within one of the item's (when both are known).
+    /// Ids that point to different entries match nothing, not even by title: the item is noted
+    /// (<paramref name="notes"/>) for an admin to choose in Identify.
     /// </summary>
-    internal static string? Resolve(MetadataDatabase db, string kind, ItemLookupInfo info, out bool byId)
+    internal static string? Resolve(MetadataDatabase db, string kind, ItemLookupInfo info, out bool byId, IdNotes? notes = null)
     {
         byId = true;
-        if (ById(db, kind, info) is { } id)
+        var match = Match(db, kind, info.ProviderIds);
+        if (match.Conflict)
+        {
+            notes?.Add("conflict", kind, info.Name ?? string.Empty, info.Year, info.Path, null, match.Pointers);
+            return null;
+        }
+
+        notes?.Clear(kind, info.Name ?? string.Empty, info.Year, info.Path, "conflict");
+        if (match.Id is { } id)
         {
             return id;
         }
@@ -112,6 +149,9 @@ internal static class Lookup
             ? best.Id
             : null;
     }
+
+    private static string? Get(IReadOnlyDictionary<string, string>? providerIds, string key) =>
+        providerIds?.FirstOrDefault(p => string.Equals(p.Key, key, StringComparison.OrdinalIgnoreCase)).Value is { Length: > 0 } v ? v.Trim() : null;
 
     /// <summary>The type of ordering Jellyfin's display order asks for (unknown ones read as aired).</summary>
     internal static string Ordering(string? displayOrder) => displayOrder?.Trim().ToLowerInvariant() switch
@@ -145,18 +185,57 @@ internal static class Lookup
             ?? "aired";
     }
 
-    /// <summary>Sets the item's provider ids: its own and every external id the database has for it.</summary>
-    internal static void SetIds(IHasProviderIds item, string id, IReadOnlyDictionary<string, string> externalIds)
+    /// <summary>
+    /// Sets the item's provider ids: its own, and every external id the database has for it that the
+    /// item doesn't have yet (<paramref name="existing"/>: the ids it came with). An id the item already
+    /// has differently is left as it is, never replaced (another provider or an admin set it), and
+    /// noted (<paramref name="notes"/>) with the entry the item's own value points to, if any.
+    /// </summary>
+    internal static void SetIds(
+        IHasProviderIds item,
+        string id,
+        IReadOnlyDictionary<string, string> externalIds,
+        ItemLookupInfo? existing = null,
+        MetadataDatabase? db = null,
+        IdNotes? notes = null)
     {
         item.ProviderIds[Names.ProviderIdKey] = id;
+        var kept = new List<IdPointer>();
+        var ours = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
         foreach (var (source, value) in externalIds)
         {
-            if (JellyfinKeys.TryGetValue(source, out var key))
+            if (!JellyfinKeys.TryGetValue(source, out var key))
             {
-                item.ProviderIds[key] = value;
+                continue;
             }
+
+            if (Get(existing?.ProviderIds, key) is { } theirs && !string.Equals(theirs, value.Trim(), StringComparison.OrdinalIgnoreCase))
+            {
+                kept.Add(new IdPointer(key, theirs, db?.FindByExternalId(KindOf(id), source, theirs)));
+                ours[key] = value;
+                continue;
+            }
+
+            item.ProviderIds[key] = value;
+        }
+
+        if (notes is null || existing is null)
+        {
+            return;
+        }
+
+        if (kept.Count > 0)
+        {
+            notes.Add("differs", KindOf(id), existing.Name ?? string.Empty, existing.Year, existing.Path, id, kept, ours);
+        }
+        else
+        {
+            notes.Clear(KindOf(id), existing.Name ?? string.Empty, existing.Year, existing.Path, "differs");
         }
     }
+
+    /// <summary>The kind of an entry (<c>tv</c>, <c>mv</c>, <c>pp</c>, <c>ep</c>) from its id.</summary>
+    internal static string KindOf(string id) => id.Length > 2 ? id[..2] : id;
 
     /// <summary>Provider ids for a search result.</summary>
     internal static Dictionary<string, string> Ids(string id, IReadOnlyDictionary<string, string> externalIds)
@@ -248,4 +327,18 @@ internal static class Lookup
         ProviderIds = Ids(id, externalIds),
         SearchProviderName = Names.Provider,
     };
+}
+
+/// <summary>
+/// What an item's provider ids say: <see cref="Id"/> is the entry they point to, when its own
+/// <c>NitrateDb</c> id names one or every id the database knows points to the same one;
+/// <see cref="Pointers"/> lists each id and the entry it points to (none when the item's own id decided).
+/// </summary>
+internal sealed record IdMatch(string? Id, IReadOnlyList<IdPointer> Pointers)
+{
+    /// <summary>Gets the different entries the ids point to.</summary>
+    public IReadOnlyList<string> Entries => Pointers.Select(p => p.Entry).OfType<string>().Distinct(StringComparer.Ordinal).ToList();
+
+    /// <summary>Gets a value indicating whether the ids point to more than one entry.</summary>
+    public bool Conflict => Id is null && Entries.Count > 1;
 }

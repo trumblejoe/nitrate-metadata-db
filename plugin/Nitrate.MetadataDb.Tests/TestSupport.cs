@@ -13,6 +13,9 @@ internal static class Example
 {
     public const string Series = "tv-3k9x2m7q";
     public const string Movie = "mv-8f2h4j6k";
+
+    /// <summary>A second film, Harbour Lights (2015), known by its IMDb id tt9990003 only.</summary>
+    public const string OtherMovie = "mv-yfj8k60k";
     public const string Alice = "pp-a1b2c3d4";
     public const string Bruno = "pp-e5f6g7h8";
     public const string Arrival = "ep-7d1q9w3e";

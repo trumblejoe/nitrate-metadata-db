@@ -7,6 +7,7 @@ using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Nitrate.MetadataDb.Database;
 using Nitrate.MetadataDb.GitHub;
+using Nitrate.MetadataDb.Providers;
 using Nitrate.MetadataDb.Updates;
 
 namespace Nitrate.MetadataDb.Api;
@@ -85,10 +86,12 @@ public class MetadataDbController : ControllerBase
     private readonly GitHubAuth _gitHub;
     private readonly MetadataDatabase _db;
     private readonly PluginUpdater _plugin;
+    private readonly IdNotes _notes;
 
     /// <summary>Initializes a new instance of the <see cref="MetadataDbController"/> class.</summary>
-    public MetadataDbController(IUserManager users, DatabaseUpdater updater, GitHubAuth gitHub, MetadataDatabase db, PluginUpdater plugin)
+    public MetadataDbController(IUserManager users, DatabaseUpdater updater, GitHubAuth gitHub, MetadataDatabase db, PluginUpdater plugin, IdNotes notes)
     {
+        _notes = notes;
         _plugin = plugin;
         _users = users;
         _updater = updater;
@@ -168,6 +171,31 @@ public class MetadataDbController : ControllerBase
         // The plugin first, so a database that needs a newer plugin finds one waiting.
         await _plugin.UpdateAsync(asked: true, cancellationToken).ConfigureAwait(false);
         return await _updater.UpdateAsync(null, cancellationToken).ConfigureAwait(false);
+    }
+
+    /// <summary>
+    /// Items whose provider ids disagree, newest first: ids pointing to different entries (not
+    /// matched; choose in Identify), and ids the item already had that the database has differently
+    /// (left as they were).
+    /// </summary>
+    [HttpGet("IdNotes")]
+    [ProducesResponseType(StatusCodes.Status200OK)]
+    [ProducesResponseType(StatusCodes.Status403Forbidden)]
+    public ActionResult<IReadOnlyList<IdNote>> IdNotes() => IsAdmin() ? Ok(_notes.All) : Forbid();
+
+    /// <summary>Clears the provider id notes (the next refresh notes again whatever is still wrong).</summary>
+    [HttpDelete("IdNotes")]
+    [ProducesResponseType(StatusCodes.Status204NoContent)]
+    [ProducesResponseType(StatusCodes.Status403Forbidden)]
+    public ActionResult ClearIdNotes()
+    {
+        if (!IsAdmin())
+        {
+            return Forbid();
+        }
+
+        _notes.ClearAll();
+        return NoContent();
     }
 
     /// <summary>Starts signing in to GitHub: returns the code to enter at the address given.</summary>
