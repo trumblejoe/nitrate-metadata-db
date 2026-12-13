@@ -1,0 +1,792 @@
+{
+  "id": "mv-gvy0gark",
+  "title": {
+    "ar": "العالم المفقود: الحديقة الجوراسية",
+    "cs": "Ztracený svět: Jurský park",
+    "de": "Vergessene Welt: Jurassic Park",
+    "el": "Ο Χαμένος Κόσμος: Τζουράσικ Παρκ",
+    "en": "The Lost World: Jurassic Park",
+    "fi": "Kadonnut maailma – Jurassic Park",
+    "fr": "Le Monde perdu : Jurassic Park",
+    "he": "פארק היורה: העולם האבוד",
+    "hi": "द लॉस्ट वर्ल्ड: जुरासिक पार्क",
+    "hu": "Az elveszett világ: Jurassic Park",
+    "it": "Il mondo perduto - Jurassic Park",
+    "ja": "ロスト・ワールド/ジュラシック・パーク",
+    "ko": "쥬라기 공원 2: 잃어버린 세계",
+    "nb": "Den tapte verden",
+    "pl": "Zaginiony świat: Jurassic Park",
+    "ru": "Парк юрского периода: Затерянный мир",
+    "th": "ใครว่ามันสูญพันธุ์",
+    "uk": "Парк Юрського періоду 2: Загублений світ",
+    "vi": "Thế giới bị mất: Công viên kỷ Jura",
+    "zh": "侏罗纪公园：失落的世界",
+    "zh-Hans": "侏罗纪公园：失落的世界",
+    "zh-Hant": "侏儸紀公園：失落的世界"
+  },
+  "original_language": "en",
+  "aliases": [
+    {
+      "lang": "es",
+      "title": "El mundo perdido: Parque Jurásico II"
+    },
+    {
+      "lang": "es",
+      "title": "El mundo perdido: Parque Jurásico"
+    },
+    {
+      "lang": "es",
+      "title": "El mundo perdido: Jurassic Park"
+    },
+    {
+      "lang": "fr",
+      "title": "Le monde perdu: Jurassic Park"
+    },
+    {
+      "lang": "fr",
+      "title": "Jurassic Park II"
+    },
+    {
+      "lang": "fr",
+      "title": "Jurassic Park : le Monde Perdu"
+    },
+    {
+      "lang": "de",
+      "title": "Vergessene Welt - Jurassic Park"
+    },
+    {
+      "lang": "de",
+      "title": "Vergessene Welt Jurassic Park"
+    },
+    {
+      "lang": "it",
+      "title": "Il mondo perduto"
+    },
+    {
+      "lang": "it",
+      "title": "The Lost World"
+    },
+    {
+      "lang": "it",
+      "title": "Il mondo perduto: Jurassic Park"
+    },
+    {
+      "lang": "pt",
+      "title": "O Mundo Perdido - Jurassic Park"
+    },
+    {
+      "lang": "pt",
+      "title": "O Mundo Perdido: Jurassic Park"
+    },
+    {
+      "lang": "nl",
+      "title": "Jurassic park II"
+    },
+    {
+      "lang": "nl",
+      "title": "Jurassic park 2"
+    },
+    {
+      "lang": "nl",
+      "title": "Jurassic Park: Lost World"
+    },
+    {
+      "lang": "sv",
+      "title": "The Lost World"
+    },
+    {
+      "lang": "sv",
+      "title": "Jurassic Park II"
+    },
+    {
+      "lang": "nb",
+      "title": "Jurassic Park 2: Den tapte verden"
+    },
+    {
+      "lang": "fi",
+      "title": "Kadonnut maailma - Jurassic Park"
+    },
+    {
+      "lang": "fi",
+      "title": "Jurassic Park II"
+    },
+    {
+      "lang": "fi",
+      "title": "Kadonnut maailma: Jurassic Park"
+    },
+    {
+      "lang": "pl",
+      "title": "Zaginiony Świat: Park Jurajski"
+    },
+    {
+      "lang": "cs",
+      "title": "Jurský park 2:Ztracený svět"
+    },
+    {
+      "lang": "cs",
+      "title": "Jurský park 2: Ztracený svět"
+    },
+    {
+      "lang": "cs",
+      "title": "Ztracený svět:Jurský park"
+    },
+    {
+      "lang": "ru",
+      "title": "Парк Юрского периода II"
+    },
+    {
+      "lang": "ru",
+      "title": "Парк юрского периода 2: Затерянный мир"
+    },
+    {
+      "lang": "ru",
+      "title": "Парк Юрского периода 2"
+    },
+    {
+      "lang": "ar",
+      "title": "العالم المفقود:جوراسيك بارك"
+    },
+    {
+      "lang": "ar",
+      "title": "العالم الضائع:الحديقة الجوراسية"
+    },
+    {
+      "lang": "he",
+      "title": "פארק היורה 2: העולם האבוד"
+    },
+    {
+      "lang": "he",
+      "title": "פארק היורה 2"
+    },
+    {
+      "lang": "th",
+      "title": "เดอะ ลอสต์ เวิลด์ จูราสสิค พาร์ค"
+    },
+    {
+      "lang": "ja",
+      "title": "ロスト・ワールド ジュラシック・パーク"
+    },
+    {
+      "lang": "ko",
+      "title": "쥬라기공원 2"
+    },
+    {
+      "lang": "ko",
+      "title": "쥬라기 공원 2"
+    },
+    {
+      "lang": "ko",
+      "title": "쥬라기 공원 2 : 잃어버린 세계"
+    },
+    {
+      "lang": "zh",
+      "title": "侏羅紀公園：迷失世界"
+    },
+    {
+      "lang": "zh",
+      "title": "侏儸紀公園：失落的世界"
+    }
+  ],
+  "overview": {
+    "ar": "العالم المفقود: الحديقة الجوراسية (الإنجليزية: The Lost World:Jurassic Park) فيلم من أفلام الخيال العلمي الأمريكية أنتج بالعام 1997، وهو جزء من سلسلة أفلام الحديقة الجوراسية للمخرج ستيفن سبيلبرغ، والفيلم من بطولة جيف غولدبلوم وجوليان مور.",
+    "cs": "Ztracený svět: Jurský park (anglicky The Lost World: Jurassic Park) je pokračování velmi úspěšného filmu Jurský park. Byl natočen podle stejnojmenného románu Michaela Crichtona a uveden do kin v roce 1997 a do roku 2007 získal na tržbách více než 620 milionů dolarů, čímž se dlouho řadil mezi dvacítku nejúspěšnějších filmů všech dob.",
+    "da": "The Lost World: Jurassic Park er en amerikansk science fiction film fra 1997, instrueret af Steven Spielberg og baseret på en roman af Michael Crichton.",
+    "de": "Vergessene Welt: Jurassic Park (Alternativtitel Jurassic Park II, Originaltitel The Lost World: Jurassic Park) ist ein US-amerikanischer Abenteuerfilm mit Thrillerelementen von Steven Spielberg und setzt den Erfolgsfilm Jurassic Park (1993) fort. Er basiert auf Michael Crichtons Roman Vergessene Welt, der wiederum eine Fortsetzung seines Romans DinoPark ist, der Vorlage von Jurassic Park.",
+    "el": "Η ταινία Ο Χαμένος Κόσμος: Τζουράσικ Παρκ, αλλιώς γνωστή και με τους τίτλους Τζουράσικ Παρκ 2: Χαμένος Κόσμος, Jurassic Park 2 και The Lost World (πρωτότυπος τίτλος:The Lost World: Jurassic Park) είναι μια ταινία θρίλερ και επιστημονικής φαντασίας, σε σκηνοθεσία του Στίβεν Σπίλμπεργκ και κυκλοφόρησε το 1997 με παραγωγούς τους Μπόνι Κέρτις, Κάθλιν Κένεντυ, Τζέραλντ Μόλεν και Κόλιν Γουίλσον, ενώ το σενάριο γράφτηκε από τον Ντέιβιντ Κόεπ και είναι βασισμένο στο μυθιστόρημα του Michael Crichton του 1995, τιτλοδοτούμενο Ο χαμένος κόσμος. Στην ταινία πρωταγωνιστούν οι Τζεφ Γκόλντμπλουμ, Τζούλιαν Μουρ, Πιτ Ποστλθγουέιτ, Ρίτσαρντ Σιφ, Βινς Βον, Αρλίς Χάουαρντ, και Ρίτσαρντ Ατένμπορο.",
+    "en": "The Lost World: Jurassic Park is a 1997 American science fiction action film directed by Steven Spielberg from a screenplay by David Koepp. It is the second film in the Jurassic Park franchise and the original Jurassic Park trilogy, and is loosely based on Michael Crichton's 1995 novel The Lost World. Jeff Goldblum, Richard Attenborough, Joseph Mazzello and Ariana Richards reprise their roles from the original film with Julianne Moore, Pete Postlethwaite, Vince Vaughn and Arliss Howard joining the cast.",
+    "es": "The Lost World: Jurassic Park (titulada: El mundo perdido: Parque Jurásico en México y también conocida como Jurassic Park 2: el mundo perdido ) es una película estadounidense de ciencia ficción y aventura estrenada en 1997, segunda entrega de la franquicia de Parque Jurásico (1993). El filme fue nuevamente dirigido por Steven Spielberg y escrito por David Koepp, basándose de forma muy libre en la novela homónima de Michael Crichton. Jeff Goldblum, que repite en el papel del excéntrico matemático Ian Malcolm, encabeza un reparto que completan Julianne Moore, Pete Postlethwaite, Vince Vaughn y Vanessa Lee Chester. Goldblum es el único actor de la exitosa primera entrega que repite en un rol protagonista, aunque la película cuenta con cameos de Richard Attenborough como John Hammond y de Joseph Mazzello y Ariana Richards como sus nietos.",
+    "fi": "Kadonnut maailma – Jurassic Park (engl. The Lost World: Jurassic Park) on Steven Spielbergin ohjaama elokuva vuodelta 1997. Se on Jurassic Park -elokuvasarjan toinen osa ja perustuu löyhästi Michael Crichtonin romaaniin Kadonnut maailma, jonka pohjalta David Koepp laati käsikirjoituksen. Elokuva sijoittuu neljä vuotta Jurassic Parkin tapahtumien jälkeen.",
+    "fr": "Le Monde perdu : Jurassic Park (The Lost World: Jurassic Park) est un film de science-fiction américain réalisé par Steven Spielberg, sorti en 1997. Suite de Jurassic Park, c'est le deuxième volet de la saga du même nom et l'adaptation du roman de Michael Crichton publié en 1995, qui est lui-même la suite du roman original.",
+    "he": "פארק היורה: העולם האבוד או פארק היורה 2 (באנגלית: The Lost World: Jurassic Park) הוא סרט ההמשך לשובר הקופות פארק היורה מ-1993. הסרט מבוסס על הספר העולם האבוד של מייקל קרייטון.",
+    "hi": "द लॉस्ट वर्ल्ड: जुरासिक पार्क (अंग्रेज़ी: The Lost World: Jurassic Park) 1997 में बनी अमरिकी विज्ञान पर आधारित थ्रिलर फ़िल्म है जिसका निर्देशन स्टिवन स्पिलबर्ग द्वारा किया गया है। यह जुरासिक पार्क का दुसरा भाग है।",
+    "hu": "Az elveszett világ: Jurassic Park (Eredeti cím: The Lost World: Jurassic Park; Alternatív cím: Jurassic Park 2. – Az elveszett világ) a Jurassic Park című film folytatása. A film forgatókönyvének alapja Michael Crichton Az elveszett világ című könyve. Steven Spielberg rendezte, bemutatójára 1997-ben került sor. Ez a Jurassic Park filmsorozat második része.",
+    "id": "The Lost World: Jurassic Park adalah sebuah film aksi fiksi ilmiah Amerika tahun 1997. Ini adalah angsuran kedua dalam franchise Jurassic Park dan film kedua dalam trilogi Jurassic Park asli. Sekuel dari Jurassic Park tahun 1993 dan berdasarkan novel The Lost World karya Michael Crichton tahun 1995, film ini disutradarai oleh Steven Spielberg dari skenario karya David Koepp. Jeff Goldblum, Richard Attenborough, Joseph Mazzello, dan Ariana Richards mengulangi peran mereka dari film aslinya dengan Julianne Moore, Pete Postlethwaite, dan Arliss Howard bergabung sebagai pemeran.",
+    "it": "Il mondo perduto - Jurassic Park (The Lost World: Jurassic Park) è un film del 1997 diretto da Steven Spielberg.",
+    "ja": "『ロスト・ワールド/ジュラシック・パーク』（The Lost World: Jurassic Park）は、1997年のアメリカ映画で、映画『ジュラシック・パーク』の続編。",
+    "ko": "《쥬라기 공원 2: 잃어버린 세계》(영어: The Lost World：Jurassic Park)는 1997년 개봉한 미국의 SF 모험 영화로, 《쥬라기 공원》의 속편이다. 스티븐 스필버그가 전편에 이어 감독을 맡았고, 데이비드 켑 각본가도 참여하였다. 전편의 조역이었던 이언 말콤 박사가 주인공으로 나서 존 해먼드의 손을 벗어난 인젠사와 맞서는 내용을 다루며, 전편 출연진 제프 골드블룸, 리처드 애튼버러에 더해 줄리앤 무어, 피트 포슬스웨이트, 빈스 본, 버네사 리 체스터, 알리스 하워드가 새로 참여하였다.",
+    "nb": "Den tapte verden (originaltittel The Lost World: Jurassic Park) er en amerikansk science fiction og eventyrfilm fra 1997 regissert av Steven Spielberg. Den er en oppfølger til Jurassic Park og er i likhet med den basert på Michael Crichtons roman med samme navn. De ledende rollene spilles av Jeff Goldblum, Julianne Moore, Pete Postlethwaite og Richard Attenborough.",
+    "nl": "The Lost World: Jurassic Park (ook wel Jurassic Park 2 genoemd) is een Amerikaanse film uit 1997. Het is de opvolger van de film Jurassic Park uit 1993. De film is een sciencefiction-avonturenfilm naar de roman The Lost World van Michael Crichton.",
+    "pl": "Zaginiony świat: Jurassic Park (ang. The Lost World: Jurassic Park) – amerykański film fabularny z 1997 roku, będący ekranizacją powieści Zaginiony świat Michaela Crichtona i sequelem filmu Jurassic Park. W polskiej telewizji emitowany również pod tytułem Zaginiony świat: Park jurajski.",
+    "pt": "The Lost World: Jurassic Park (prt: Jurassic Park II, ou Parque Jurássico - O Mundo Perdido, ou O Mundo Perdido; bra: O Mundo Perdido: Jurassic Park) é um filme estadunidense de aventura e ficção científica de 1997, dirigido por Steven Spielberg, sendo o segundo da franquia Jurassic Park. O filme foi produzido por Gerald R. Molen e Colin Wilson. O roteiro foi escrito por David Koepp, baseado no romance The Lost World, de Michael Crichton. O filme é estrelado por Jeff Goldblum, Julianne Moore, Vince Vaughn, Pete Postlethwaite, Richard Schiff, Arliss Howard, Joseph Mazzello, Ariana Richards, Vanessa Lee Chester e Richard Attenborough.",
+    "ru": "«Парк ю́рского пери́ода: Зате́рянный мир» (англ. The Lost World: Jurassic Park) — американский научно-фантастический боевик 1997 года. Это второй фильм франшизы «Парк юрского периода», второй фильм в оригинальной трилогии и продолжение фильма «Парк юрского периода». Фильм основан на романе Майкла Крайтона «Затерянный мир» и был снят Стивеном Спилбергом по сценарию Дэвида Кеппа. Джефф Голдблюм и Ричард Аттенборо повторяют свои роли из оригинального фильма с Джулианной Мур, Питом Послтуэйтом и Арлиссом Ховардом.",
+    "sv": "The Lost World: Jurassic Park är en amerikansk Oscarnominerad film som hade biopremiär i USA den 23 maj 1997, i regi av Steven Spielberg efter Michael Crichtons roman En försvunnen värld.",
+    "th": "เดอะ ลอสต์ เวิลด์ จูราสสิค พาร์ค (อังกฤษ: The Lost World: Jurassic Park) เป็นภาพยนตร์ในแนวนวนิยายวิทยาศาสตร์ในปี 1997 เป็นภาพยนตร์ภาคต่อจาก Jurassic Park ในปี 1993 กำกับโดยสตีเวน สปีลเบิร์ก สร้างโดยบอนนี เคอร์ติส, แคธลีน เคนเนดี, เจอรัลด์ อาร์. โมเลนและโคลิน วิลสัน บทภาพยนตร์โดยเดวิด โคเอปปื สร้างจากบทประพันธ์ในปี 1995 โดย The Lost World โดยไมเคิล ไครช์ตัน ภาพยนตร์นำแสดงโดยเจฟฟ์ โกลด์บลัม, จูลีแอนน์ มัวร์, พีท โพสเทลเวท, อาร์ลิส ฮาวเวิร์ด, วินซ์ วอห์น, วาเนสซา ลี เชสเตอร์ และ ริชาร์ต แอตเทนเบอโร",
+    "tr": "Kayıp Dünya: Jurassic Park (Jurassic Park 2: Kayıp Dünya olarak da bilinir), 1997 yapımı Amerikan bilimkurgu ve macera filmi. Yönetmenliğini Steven Spielberg yapmıştır. Filmin yapımcılığını ise Gerald R. Molen ve Colin Wilson üstlenmiştir. Filmin senaryosu David Koepp tarafından yazılmış ve Michael Crichton'ın 1995 tarihli romanı The Lost World den esinlenilmiştir. Önemli oyuncuları; Jeff Goldblum, Julianne Moore, Vince Vaughn, Pete Postlethwaite, Richard Schiff, Arliss Howard, Thomas F. Duffy, Vanessa Lee Chester ve Richard Attenborough'dan oluşmaktadır.",
+    "uk": "«Парк Юрського періоду 2: Загублений світ» (англ. The Lost World: Jurassic Park) — американський пригодницький фільм 1997 року режисера Стівена Спілберга.",
+    "vi": "Thế giới bị mất: Công viên kỷ Jura hoặc là Công viên khủng long 2 (tựa tiếng Anh: The Lost World: Jurassic Park) là một bộ phim kinh dị, viễn tưởng và phiêu lưu năm 1997 của Mỹ, là phần tiếp theo của phim Công viên kỷ Jura, đạo diễn của phim vẫn là Steven Spielberg. Phim vẫn dựa theo một tiểu thuyết của nhà văn Michael Crichton có tựa đề The Lost World, phim có sự góp mặt của Jeff Goldblum, Julianne Moore, Vince Vaughn, Pete Postlethwaite, Richard Schiff, Arliss Howard, Thomas F. Duffy, Vanessa Lee Chester và Richard Attenborough. Phần tiếp theo của bộ phim ra mắt năm 2001 có tên Công viên kỷ Jura III.",
+    "zh": "《侏罗纪公园：失落的世界》（英語：The Lost World: Jurassic Park），簡稱《侏羅紀公園2》，是一部1997年的科幻冒險電影，本片為《侏罗纪公园》的續集，同樣根據麥可·克萊頓的原著小說改編並由史蒂芬·史匹柏執導。電影的主要場景在作為「侏罗纪公园」輔助地點的索納島上，該島上已經充斥野生的各種恐龍，前集主角伊恩·馬爾科姆率領一個探險隊去紀錄恐龍的生態，同時國際遺傳公司為了在聖地牙哥開設另一座「侏罗纪公园」，也派了一組人馬去捕捉恐龍。"
+  },
+  "premise": {
+    "fr": "Quatre ans ont passé depuis le désastre de Jurassic Park sur Isla Nublar lorsqu'un incident impliquant une famille anglaise en croisière se produit sur Isla Sorna, la plus grande des cinq îles de l'archipel Las Cinco Muertes (« Les Cinq Morts »), situé à cent quarante kilomètres au sud-ouest d'Isla Nublar et à environ 370 km des côtes du Costa Rica. Isla Sorna servait à élever les dinosaures avant de les envoyer au Jurassic Park. L'incident, durant lequel une petite fille est attaquée par des Compsognathus, révèle l'existence des dinosaures au public et est utilisé par Peter Ludlow, neveu de John Hammond, pour démettre son oncle de la présidence d'InGen et renflouer la compagnie par la constitution d'un nouveau parc sur le continent à San Diego, en Californie."
+  },
+  "release_dates": [
+    {
+      "country": "US",
+      "date": "1997-05-23",
+      "type": "premiere"
+    },
+    {
+      "country": "DE",
+      "date": "1997-08-07",
+      "type": "theatrical"
+    },
+    {
+      "country": "SE",
+      "date": "1997-09-19",
+      "type": "theatrical"
+    },
+    {
+      "country": "FR",
+      "date": "1997-10-22",
+      "type": "theatrical"
+    }
+  ],
+  "runtime_minutes": 128,
+  "countries": [
+    "US"
+  ],
+  "studios": [
+    "Universal Pictures",
+    "Amblin Entertainment"
+  ],
+  "genres": [
+    "science_fiction",
+    "adventure",
+    "action"
+  ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The lost world-logo.svg",
+      "license": "Public domain",
+      "author": "Cygomezm",
+      "width": 1125,
+      "height": 188
+    },
+    {
+      "kind": "logo",
+      "file": "The Lost World Jurassic Park logo.webp",
+      "license": "CC0",
+      "width": 800,
+      "height": 310
+    }
+  ],
+  "collection": {
+    "name": {
+      "cs": "Jurský park",
+      "da": "Jurassic Park",
+      "de": "Jurassic Park",
+      "en": "Jurassic Park",
+      "es": "Jurassic Park",
+      "fr": "Jurassic Park",
+      "hi": "जुरासिक पार्क",
+      "hu": "Jurassic Park",
+      "it": "Jurassic Park",
+      "ko": "쥬라기 공원",
+      "nb": "Jurassic Park",
+      "nl": "Jurassic Park",
+      "pl": "Jurassic Park",
+      "ru": "Парк Юрского периода",
+      "zh": "侏罗纪公园电影系列",
+      "zh-Hant": "侏儸紀公園電影系列"
+    },
+    "external_ids": {
+      "wikidata": "Q17862144"
+    }
+  },
+  "content_ratings": {
+    "BR": "12",
+    "DE": "12",
+    "DK": "11",
+    "ES": "12",
+    "FR": "U",
+    "GB": "PG",
+    "JP": "G",
+    "NL": "12",
+    "RO": "AG",
+    "US": "PG-13"
+  },
+  "external_ids": {
+    "imdb": "tt0119567",
+    "tmdb": "330",
+    "wikidata": "Q200873"
+  },
+  "credits": [
+    {
+      "person": "pp-6nqv5wc6",
+      "role": "actor",
+      "character": "Ian Malcolm"
+    },
+    {
+      "person": "pp-vm7b75k3",
+      "role": "actor"
+    },
+    {
+      "person": "pp-trt949t2",
+      "role": "actor"
+    },
+    {
+      "person": "pp-2vctj5j9",
+      "role": "actor"
+    },
+    {
+      "person": "pp-vx2x29s0",
+      "role": "actor"
+    },
+    {
+      "person": "pp-pbg0h94a",
+      "role": "actor"
+    },
+    {
+      "person": "pp-y06v55gv",
+      "role": "actor"
+    },
+    {
+      "person": "pp-6tksxbfp",
+      "role": "actor",
+      "character": "Peter Ludlow"
+    },
+    {
+      "person": "pp-qra63hdc",
+      "role": "actor"
+    },
+    {
+      "person": "pp-739k622v",
+      "role": "actor"
+    },
+    {
+      "person": "pp-kch2wmjb",
+      "role": "actor",
+      "character": "John Hammond"
+    },
+    {
+      "person": "pp-5ca43y7b",
+      "role": "actor"
+    },
+    {
+      "person": "pp-ezfbychj",
+      "role": "actor"
+    },
+    {
+      "person": "pp-qw070q3g",
+      "role": "actor"
+    },
+    {
+      "person": "pp-jen8m75j",
+      "role": "actor"
+    },
+    {
+      "person": "pp-55agkmn0",
+      "role": "actor"
+    },
+    {
+      "person": "pp-td5y8m9r",
+      "role": "actor"
+    },
+    {
+      "person": "pp-rwgc9y2r",
+      "role": "actor"
+    },
+    {
+      "person": "pp-0ydfqckw",
+      "role": "actor"
+    },
+    {
+      "person": "pp-re8ecb58",
+      "role": "actor"
+    },
+    {
+      "person": "pp-c8c8f8q2",
+      "role": "director"
+    },
+    {
+      "person": "pp-rwgc9y2r",
+      "role": "writer"
+    },
+    {
+      "person": "pp-hhrkhghf",
+      "role": "composer"
+    },
+    {
+      "person": "pp-fz7288sq",
+      "role": "producer"
+    },
+    {
+      "person": "pp-jth84gf5",
+      "role": "producer"
+    }
+  ],
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q200873",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:The Lost World Jurassic Park logo.webp",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:The lost world-logo.svg",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:ar",
+      "id": "العالم المفقود: الحديقة الجوراسية",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:cs",
+      "id": "Ztracený svět: Jurský park",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:da",
+      "id": "The Lost World: Jurassic Park",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:de",
+      "id": "Vergessene Welt: Jurassic Park",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:el",
+      "id": "Ο Χαμένος Κόσμος: Jurassic Park",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "The Lost World: Jurassic Park",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:es",
+      "id": "The Lost World: Jurassic Park",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:fi",
+      "id": "Kadonnut maailma – Jurassic Park",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:fr",
+      "id": "Le Monde perdu : Jurassic Park",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:he",
+      "id": "פארק היורה: העולם האבוד",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:hi",
+      "id": "द लॉस्ट वर्ल्ड: जुरासिक पार्क",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:hu",
+      "id": "Az elveszett világ: Jurassic Park",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:id",
+      "id": "The Lost World: Jurassic Park",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:it",
+      "id": "Il mondo perduto - Jurassic Park",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:ja",
+      "id": "ロスト・ワールド/ジュラシック・パーク",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:ko",
+      "id": "쥬라기 공원 2: 잃어버린 세계",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:nl",
+      "id": "The Lost World: Jurassic Park",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:no",
+      "id": "Den tapte verden (film)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:pl",
+      "id": "Zaginiony świat: Jurassic Park",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:pt",
+      "id": "The Lost World: Jurassic Park",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:ru",
+      "id": "Парк юрского периода: Затерянный мир",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:sv",
+      "id": "The Lost World: Jurassic Park",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:th",
+      "id": "เดอะ ลอสต์ เวิล์ด จูราสสิค พาร์ค",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:tr",
+      "id": "Kayıp Dünya: Jurassic Park",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:uk",
+      "id": "Парк Юрського періоду 2: Загублений світ",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:vi",
+      "id": "Thế giới bị mất: Công viên kỷ Jura",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:zh",
+      "id": "侏罗纪公园：失落的世界",
+      "retrieved": "2026-12-13"
+    }
+  ],
+  "provenance": {
+    "aliases": {
+      "source": "wikidata"
+    },
+    "collection": {
+      "source": "wikidata"
+    },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
+    "countries": {
+      "source": "wikidata"
+    },
+    "credits": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "genres": {
+      "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
+    },
+    "original_language": {
+      "source": "wikidata"
+    },
+    "overview.ar": {
+      "source": "wikipedia:ar"
+    },
+    "overview.cs": {
+      "source": "wikipedia:cs"
+    },
+    "overview.da": {
+      "source": "wikipedia:da"
+    },
+    "overview.de": {
+      "source": "wikipedia:de"
+    },
+    "overview.el": {
+      "source": "wikipedia:el"
+    },
+    "overview.en": {
+      "source": "wikipedia:en"
+    },
+    "overview.es": {
+      "source": "wikipedia:es"
+    },
+    "overview.fi": {
+      "source": "wikipedia:fi"
+    },
+    "overview.fr": {
+      "source": "wikipedia:fr"
+    },
+    "overview.he": {
+      "source": "wikipedia:he"
+    },
+    "overview.hi": {
+      "source": "wikipedia:hi"
+    },
+    "overview.hu": {
+      "source": "wikipedia:hu"
+    },
+    "overview.id": {
+      "source": "wikipedia:id"
+    },
+    "overview.it": {
+      "source": "wikipedia:it"
+    },
+    "overview.ja": {
+      "source": "wikipedia:ja"
+    },
+    "overview.ko": {
+      "source": "wikipedia:ko"
+    },
+    "overview.nb": {
+      "source": "wikipedia:no"
+    },
+    "overview.nl": {
+      "source": "wikipedia:nl"
+    },
+    "overview.pl": {
+      "source": "wikipedia:pl"
+    },
+    "overview.pt": {
+      "source": "wikipedia:pt"
+    },
+    "overview.ru": {
+      "source": "wikipedia:ru"
+    },
+    "overview.sv": {
+      "source": "wikipedia:sv"
+    },
+    "overview.th": {
+      "source": "wikipedia:th"
+    },
+    "overview.tr": {
+      "source": "wikipedia:tr"
+    },
+    "overview.uk": {
+      "source": "wikipedia:uk"
+    },
+    "overview.vi": {
+      "source": "wikipedia:vi"
+    },
+    "overview.zh": {
+      "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "release_dates": {
+      "source": "wikidata"
+    },
+    "runtime_minutes": {
+      "source": "wikidata"
+    },
+    "studios": {
+      "source": "wikidata"
+    },
+    "title.ar": {
+      "source": "wikidata"
+    },
+    "title.cs": {
+      "source": "wikidata"
+    },
+    "title.de": {
+      "source": "wikidata"
+    },
+    "title.el": {
+      "source": "wikidata"
+    },
+    "title.en": {
+      "source": "wikidata"
+    },
+    "title.fi": {
+      "source": "wikidata"
+    },
+    "title.fr": {
+      "source": "wikidata"
+    },
+    "title.he": {
+      "source": "wikidata"
+    },
+    "title.hi": {
+      "source": "wikidata"
+    },
+    "title.hu": {
+      "source": "wikidata"
+    },
+    "title.it": {
+      "source": "wikidata"
+    },
+    "title.ja": {
+      "source": "wikidata"
+    },
+    "title.ko": {
+      "source": "wikidata"
+    },
+    "title.nb": {
+      "source": "wikidata"
+    },
+    "title.pl": {
+      "source": "wikidata"
+    },
+    "title.ru": {
+      "source": "wikidata"
+    },
+    "title.th": {
+      "source": "wikidata"
+    },
+    "title.uk": {
+      "source": "wikidata"
+    },
+    "title.vi": {
+      "source": "wikidata"
+    },
+    "title.zh": {
+      "source": "wikidata"
+    },
+    "title.zh-Hans": {
+      "source": "wikidata"
+    },
+    "title.zh-Hant": {
+      "source": "wikidata"
+    }
+  }
+}

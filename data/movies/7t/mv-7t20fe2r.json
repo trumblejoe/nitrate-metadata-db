@@ -1,0 +1,658 @@
+{
+  "id": "mv-7t20fe2r",
+  "title": {
+    "ar": "بروميثيوس",
+    "de": "Prometheus – Dunkle Zeichen",
+    "el": "Προμηθέας",
+    "en": "Prometheus",
+    "he": "פרומתאוס",
+    "hi": "प्रोमेथियस",
+    "ja": "プロメテウス",
+    "ko": "프로메테우스",
+    "pl": "Prometeusz",
+    "ru": "Прометей",
+    "th": "โพรมีธีอุส",
+    "uk": "Прометей",
+    "vi": "Bí ẩn hành tinh chết",
+    "zh": "普羅米修斯",
+    "zh-Hans": "普罗米修斯",
+    "zh-Hant": "普羅米修斯"
+  },
+  "original_language": "en",
+  "aliases": [
+    {
+      "lang": "es",
+      "title": "Prometeo"
+    },
+    {
+      "lang": "fr",
+      "title": "Alien Prequel"
+    },
+    {
+      "lang": "de",
+      "title": "Prometheus - Dunkle Zeichen"
+    },
+    {
+      "lang": "fi",
+      "title": "Alien 5"
+    },
+    {
+      "lang": "ru",
+      "title": "Чужой"
+    },
+    {
+      "lang": "vi",
+      "title": "Hành trình đến hành tinh chết"
+    }
+  ],
+  "overview": {
+    "ar": "بروميثيوس (بالإنجليزية: Prometheus) هو فيلم خيال علمي ورعب صدر عام 2012، من إخراج ريدلي سكوت، وكتب السيناريو جون سبايتس وديمون ليندلوف. يُعد الفيلم الجزء الخامس ضمن سلسلة أفلام Alien، ويضم طاقم التمثيل نومي راباس، مايكل فاسبندر، غاي بيرس، إدريس إلبا، لوغان مارشال-غرين، وتشارليز ثيرون.",
+    "cs": "Prometheus je americký film z roku 2012, který režíroval Ridley Scott. Představuje prequel ke snímku Vetřelec.",
+    "da": "For alternative betydninger, se Prometheus (flertydig). (Se også artikler, som begynder med Prometheus)",
+    "de": "Prometheus – Dunkle Zeichen (Originaltitel: Prometheus) ist ein US-amerikanisch-britischer Science-Fiction-Film mit Body-Horror-Elementen von Ridley Scott aus dem Jahr 2012. Das Drehbuch schrieben Jon Spaihts und Damon Lindelof. In den Hauptrollen sind Noomi Rapace, Michael Fassbender und Charlize Theron zu sehen.",
+    "el": "Ο Προμηθέας (αγγλικά: Prometheus) είναι αμερικανική περιπέτεια επιστημονικής φαντασίας, παραγωγής 2012, σε σκηνοθεσία Ρίντλεϊ Σκοτ και σε σενάριο των Τζον Σπάιτς και Ντέιμον Λίντελοφ. Πρωταγωνιστούν οι Νούμι Ραπάς, Μάικλ Φασμπέντερ, Γκάι Πιρς, Ίντρις Έλμπα, Λόγκαν Μάρσαλ-Γκριν και Σαρλίζ Θερόν. Τοποθετημένο στα τέλη του 21ου αιώνα, η ιστορία επικεντρώνεται στο πλήρωμα του διαστημόπλοιου \"Προμηθέας\", όταν αυτό οδηγείται σε έναν μακρινό κόσμο με προηγμένο πολιτισμό, ψάχνοντας την προέλευση της ανθρωπότητας. Γρήγορα θα έρθουν αντιμέτωποι με μια απειλή που μπορεί να εξαφανίσει ολόκληρο το ανθρώπινο γένος.",
+    "en": "Prometheus is a 2012 science fiction horror film directed by Ridley Scott and written by Jon Spaihts and Damon Lindelof. It is the fifth installment of the Alien film series and features an ensemble cast including Noomi Rapace, Michael Fassbender, Guy Pearce, Idris Elba, Logan Marshall-Green, and Charlize Theron. Set in the late 21st century, the film centers on the crew of the spaceship Prometheus as it follows a star map discovered among the artifacts of several ancient Earth cultures. Seeking the origins of humanity, the crew arrives on a distant world and discovers a threat that could cause human extinction.",
+    "es": "Prometheus (Prometeo en Hispanoamérica) es una película de ciencia ficción y terror de 2012 dirigida por Ridley Scott y escrita por Jon Spaihts y Damon Lindelof. La película es protagonizada por Noomi Rapace, Michael Fassbender y Charlize Theron. El argumento sigue a la tripulación de la nave espacial Prometheus a finales del siglo XXI, a medida que exploran una avanzada civilización alienígena en busca de los orígenes de la humanidad.",
+    "fi": "Prometheus on vuonna 2012 ensi-iltansa saanut Ridley Scottin ohjaama yhdysvaltalainen tieteiselokuva. Sen pääosia esittävät Noomi Rapace, Charlize Theron, Michael Fassbender ja Idris Elba.",
+    "fr": "Prometheus est un film de science-fiction américano-britannique réalisé par Ridley Scott, sorti en 2012. Il met en scène, dans les rôles principaux, Noomi Rapace, Michael Fassbender, Idris Elba et Charlize Theron.",
+    "he": "פרומתאוס (באנגלית: Prometheus) הוא סרט מדע בדיוני משנת 2012 בבימויו של רידלי סקוט ובכתיבתם של התסריטאים ג'ון ספייץ ודיימון לינדלוף. בסרט מככבים: נומי ראפאס, מייקל פסבנדר, גאי פירס, אידריס אלבה ושרליז ת'רון. בסוף המאה ה-21, מפת כוכבים מתגלית בינות איוריהן של תרבויות האצטקים, המסופוטמים והמגדלנים. צוות ספינת החלל פרומתאוס נשלח למשימת מחקר לעקוב אחר המפה במטרה לגלות את מקור האנושות. כאשר הם חוקרים ציוויליזציה חייזרית מתקדמת, הם נתקלים באיום לעצם קיומה של האנושות.",
+    "hi": "प्रोमिथियस (अंग्रेज़ी: Prometheus/ prəˈmiːθɪəs/ pro-MEE -thee-uhs) वर्ष २०१२ की विज्ञान-फंतासी आधारित फ़िल्म है जिसे रिड्ली स्काॅट ने निर्देशन किया है, तथा पटकथा जोन स्पैह्ट्स और डैमन लिंडेलाॅफ ने लिखा है, और मुख्य भूमिकाओं में नूमी रैपेस, माइकल फेस़बेंडर, गाइ पियर्स, इड्रिस एल्बा, लोगन मार्शल-ग्रीन एवं चार्लीज़ थेरॉन शामिल हैं। फ़िल्म की कहानी अनुसार यह २१वीं शताब्दी के अंतिम दशकों में बने एक अंतरिक्ष यान 'प्रोमिथियस' के उन खोजी दलों का जिक्र है जिन्होंने पृथ्वी पर मिले प्राचीन सभ्याताओं के आधार एक 'स्टार-मैप' (नक्षत्रों का नक्शा) ढुंढ़ निकाला हैं। मानवता के उद्गमस्थल की खोज में यह दल एक सुदूरवर्ती ग्रह में उतरता है और जल्द ही उन सबका सामना मानव जाति के विनाश जैसी परिस्थिति से होता है।",
+    "hu": "A Prometheus (eredeti cím: Prometheus) 2012-ben bemutatott amerikai-brit sci-fi horror Ridley Scott rendezésében.",
+    "id": "Prometheus adalah sebuah film fiksi ilmiah Amerika Serikat tahun 2012 yang disutradarai oleh Ridley Scott dan diskenarioi oleh Jon Spaihts dan Damon Lindelof. Film ini dibintangi oleh Noomi Rapace, Michael Fassbender, Guy Pearce, Idris Elba, Logan Marshall-Green, dan Charlize Theron. Film ini adalah seri kelima dari waralaba Alien setelah Alien (1979), Aliens (1986), Alien 3 (1992) dan Alien Resurrection (1997).",
+    "it": "Prometheus è un film del 2012 diretto da Ridley Scott.",
+    "ja": "『プロメテウス』（Prometheus）は、リドリー・スコット監督による2012年公開のSF映画。",
+    "ko": "프로메테우스(Prometheus)는 리들리 스콧 감독, 존 스페이츠와 데이먼 린들로프 각본의 2012년 SF 영화이다. 이 영화에는 노미 라파스, 마이클 패스벤더, 가이 피어스, 이드리스 엘바, 로건 마셜그린 그리고 샬리즈 시어런이 출연한다. 영화의 줄거리는 21세기 후반, 우주선 프로메테우스의 선원들이 몇몇의 고대 지구의 유적에서 발견된 우주의 지도를 따라 인류의 근원을 찾아가지만 인류의 종말을 야기하는 위험과 마주하게 된다는 내용이다.",
+    "nb": "Prometheus er en britisk-amerikansk science fiction-grøsser fra 2012 regissert av Ridley Scott. Filmen handler om en gruppe arkeologer som legger ut på en romferd for å finne menneskets opphav. Ferden ender på en fjerntliggende måne. Hovedrollene spilles av Noomi Rapace, Michael Fassbender, Idris Elba, Logan Marshall-Green og Charlize Theron.",
+    "nl": "Prometheus is een Amerikaanse-Britse sciencefictionfilm uit 2012, in een regie van Ridley Scott.",
+    "pl": "Prometeusz (tytuł oryg. Prometheus) – amerykańsko-angielski horror science fiction z 2012 roku w reżyserii Ridleya Scotta, ze scenariuszem Damona Lindelofa i Jona Spaihtsa. Muzykę do filmu skomponował Marc Streitenfeld, natomiast autorem zdjęć jest Dariusz Wolski. Producentami filmu są reżyser, Ridley Scott oraz Walter Hill i David Giler. W głównych rolach występują Noomi Rapace, Michael Fassbender, Charlize Theron, Guy Pearce oraz Idris Elba.",
+    "pt": "Prometheus é um filme britânico-americano de ficção científica, do tipo biopunk, de 2012, escrito por Jon Spaihts e Damon Lindelof e, dirigido por Ridley Scott, como o quinto filme da franquia Alien. Estrelado por Noomi Rapace, Michael Fassbender, Guy Pearce, Idris Elba, Logan Marshall-Green e Charlize Theron. História no final do século XXI centrado na tripulação da nave espacial Prometheus, que seguem um mapa estelar escrito entre os remanescentes de várias culturas antigas da Terra, em busca das origens da humanidade e chega a um mundo distante e a uma civilização avançada, mas a tripulação descobre uma ameaça que pode causar a extinção da raça humana. O filme tem uma sequência, Alien: Covenant (2017).",
+    "ru": "«Промете́й» (англ. Prometheus) — американский научно-фантастический фильм ужасов 2012 года режиссёра Ридли Скотта. Изначально задумывался как приквел фильма «Чужой» 1979 года, но позже трансформировался в самостоятельный фильм, ставший первым в трилогии приквелов.",
+    "sv": "Prometheus är en amerikansk science-fiction-film från 2012, i regi av Ridley Scott och skriven av Jon Spaihts och Damon Lindelof. Filmens huvudroller spelas av bland andra Noomi Rapace, Michael Fassbender, Charlize Theron, Guy Pearce och Idris Elba.",
+    "th": "โพรมีธีอุส (อังกฤษ: Prometheus) เป็นภาพยนตร์ไซไฟสยองขวัญ กำกับโดย ริดลีย์ สก็อตต์ เนื้อเรื่องเกิดในจักรวาลเดียวกับเอเลียน ภาพยนตร์ที่สก็อตกำกับเมื่อ 33 ปีที่แล้ว โดยเล่าเรื่องราวของนักสำรวจที่ออกเดินทางเพื่อค้นหาต้นกำเนิดของมนุษยชาติ",
+    "tr": "Prometheus (pro-MEE-thee-uhs), yönetmenliğini Ridley Scott'ın, senaristliğini Jon Spaihts ve Damon Lindelof'un yaptığı, başrollerinde Noomi Rapace, Michael Fassbender, Guy Pearce, İdris Elba, Logan Marshall-Green ve Charlize Theron gibi isimlerin oynadığı 2012 yapımı bilimkurgu filmi. 21. yüzyıl sonlarında doğru, birkaç antik kültürün eserleri arasında keşfedilen yıldız haritaları Prometheus mürettebatının ilgisini çekmektedir. İnsanlığın kökeni arayan mürettebat farklı bir gezegene gelerek insan ırkının yok olmasına neden olabilecek bir tehdidi keşfeder.",
+    "uk": "Прометей (англ. Prometheus) — науково-фантастичний фільм жахів 2012 року режисера Рідлі Скотта, сценарій до якого написали Джон Спейтс і Деймон Лінделоф. Це п'ята частина серії фільмів «Чужий»; в акторському ансамблі — Нумі Рапас, Майкл Фассбендер, Гай Пірс, Ідріс Ельба, Логан Маршалл-Грін і Шарліз Терон. Дія відбувається наприкінці XXI століття: екіпаж космічного корабля «Прометей» слідує за зоряною мапою, знайденою серед артефактів кількох стародавніх земних культур. У пошуках походження людства команда прибуває на далекий світ і виявляє загрозу, здатну спричинити вимирання людства.",
+    "vi": "Hành trình đến hành tinh chết (tiếng Anh: Prometheus) là một bộ phim điện ảnh thuộc thể loại khoa học viễn tưởng – kinh dị – kỳ ảo ra mắt vào năm 2012 do Anh – Mỹ hợp tác sản xuất. Là phần thứ năm và cũng là phần tiền truyện của thương hiệu Alien, tác phẩm do Ridley Scott làm đạo diễn và đồng sản xuất, với phần kịch bản do Jon Spaihts và Damon Lindelof chắp bút, cùng sự tham gia của các diễn viên chính gồm Noomi Rapace, Michael Fassbender, Guy Pearce, Idris Elba, Logan Marshall-Green và Charlize Theron. Lấy bối cảnh vào cuối thế kỷ 21, bộ phim theo chân một nhóm phi hành đoàn trên phi thuyền vũ trụ Prometheus phát hiện có một tấm bản đồ sao về hướng dẫn cách tìm kiếm các hiện vật của những nền văn hóa cổ xưa trên Trái Đất. Nhằm tìm kiếm nguồn gốc loài người, họ đã mạo hiểm tìm đến một thế giới xa xôi và bất ngờ phát hiện ra một mối đe dọa có thể khiến loài người tuyệt chủng.",
+    "zh": "《普罗米修斯》（英語：Prometheus）是2012年的美国科幻电影，由雷德利·斯科特执导，乔·斯派茨和戴蒙·林道夫编剧，劳米·拉佩斯、麥可·法斯賓達、盖·皮尔斯、伊德瑞斯·艾尔巴、羅根·馬歇爾-格林和查理兹·塞隆主演。故事背景是21世纪末，剧情围绕“普罗米修斯号”（Prometheus）太空船及船员展开，他们根据从多个地球古文明文物中发现的星图前往外太空寻找人类的起源。然而当他们到达一个遥远的世界后，却发现了可能导致人类灭绝的威胁。"
+  },
+  "premise": {
+    "fr": "Dans un passé lointain, un vaisseau extraterrestre arrive sur Terre. Un être humanoïde y est déposé et s'y sacrifie en absorbant un liquide noir sous l'effet duquel son corps se désagrège, répandant son ADN dans un cours d'eau."
+  },
+  "release_dates": [
+    {
+      "country": "BE",
+      "date": "2012-05-30",
+      "type": "premiere"
+    },
+    {
+      "country": "GB",
+      "date": "2012-06-01",
+      "type": "theatrical"
+    },
+    {
+      "country": "SE",
+      "date": "2012-06-01",
+      "type": "theatrical"
+    },
+    {
+      "country": "HU",
+      "date": "2012-06-07",
+      "type": "theatrical"
+    },
+    {
+      "country": "US",
+      "date": "2012-06-08",
+      "type": "theatrical"
+    },
+    {
+      "country": "DE",
+      "date": "2012-08-09",
+      "type": "theatrical"
+    }
+  ],
+  "runtime_minutes": 124,
+  "countries": [
+    "GB",
+    "US"
+  ],
+  "studios": [
+    "Scott Free Productions",
+    "Brandywine Productions",
+    "RatPac-Dune Entertainment",
+    "20th Century Studios"
+  ],
+  "genres": [
+    "science_fiction",
+    "horror",
+    "adventure",
+    "action",
+    "thriller"
+  ],
+  "homepage": "http://www.projectprometheus.com/",
+  "collection": {
+    "name": {
+      "ar": "فضائي",
+      "cs": "Vetřelec",
+      "da": "Alien",
+      "de": "Alien",
+      "en": "Alien",
+      "es": "Alien",
+      "fi": "Alien",
+      "fr": "Alien",
+      "he": "הנוסע השמיני",
+      "hi": "एलियन",
+      "hu": "Alien",
+      "it": "Alien",
+      "ja": "エイリアン",
+      "ko": "에이리언",
+      "nb": "Alien",
+      "nl": "Alien",
+      "pl": "Obcy",
+      "pt": "Alien",
+      "ru": "Чужой",
+      "sv": "Alien",
+      "th": "เอเลียน",
+      "tr": "Yaratık",
+      "uk": "Чужий (серія фільмів)",
+      "zh": "异形"
+    },
+    "external_ids": {
+      "tmdb": "8091",
+      "wikidata": "Q1990792"
+    }
+  },
+  "content_ratings": {
+    "BR": "14",
+    "DE": "16",
+    "DK": "15",
+    "ES": "12",
+    "FR": "12",
+    "GB": "15",
+    "HU": "16",
+    "IE": "15A",
+    "JP": "PG12",
+    "MX": "B",
+    "NL": "16",
+    "RO": "N-15",
+    "US": "R"
+  },
+  "external_ids": {
+    "imdb": "tt1446714",
+    "tmdb": "70981",
+    "wikidata": "Q192686"
+  },
+  "credits": [
+    {
+      "person": "pp-vmgawmb1",
+      "role": "actor",
+      "character": "Elizabeth Shaw"
+    },
+    {
+      "person": "pp-5s3ntqfy",
+      "role": "actor",
+      "character": "David 8"
+    },
+    {
+      "person": "pp-n5yapndy",
+      "role": "actor",
+      "character": "Peter Weyland"
+    },
+    {
+      "person": "pp-pexs4kf2",
+      "role": "actor",
+      "character": "Idris Janek"
+    },
+    {
+      "person": "pp-jx5z00ra",
+      "role": "actor",
+      "character": "Charlie Holloway"
+    },
+    {
+      "person": "pp-j59weq14",
+      "role": "actor",
+      "character": "Meredith Vickers"
+    },
+    {
+      "person": "pp-p89sj6c3",
+      "role": "actor",
+      "character": "Rafe Millburn"
+    },
+    {
+      "person": "pp-29r8h4va",
+      "role": "actor"
+    },
+    {
+      "person": "pp-kgnnrdy0",
+      "role": "actor"
+    },
+    {
+      "person": "pp-jsm4p6v5",
+      "role": "actor",
+      "character": "Sean Fifield"
+    },
+    {
+      "person": "pp-e08pm050",
+      "role": "actor"
+    },
+    {
+      "person": "pp-gk4rw8q6",
+      "role": "actor"
+    },
+    {
+      "person": "pp-ktpbda4b",
+      "role": "actor",
+      "character": "Kate Ford"
+    },
+    {
+      "person": "pp-dcww1ws6",
+      "role": "actor",
+      "character": "Benedict Ravel"
+    },
+    {
+      "person": "pp-21ssbktg",
+      "role": "actor"
+    },
+    {
+      "person": "pp-d0ry0dy4",
+      "role": "actor"
+    },
+    {
+      "person": "pp-nq0g9xph",
+      "role": "actor",
+      "character": "Emun Chance"
+    },
+    {
+      "person": "pp-6kyddhzz",
+      "role": "actor"
+    },
+    {
+      "person": "pp-092cbk4h",
+      "role": "actor"
+    },
+    {
+      "person": "pp-vaerjgkq",
+      "role": "actor"
+    },
+    {
+      "person": "pp-nwthrw9n",
+      "role": "director"
+    },
+    {
+      "person": "pp-v4xnbk2f",
+      "role": "writer"
+    },
+    {
+      "person": "pp-m76rgvah",
+      "role": "writer"
+    },
+    {
+      "person": "pp-ybzc1dq5",
+      "role": "composer"
+    },
+    {
+      "person": "pp-nwthrw9n",
+      "role": "producer"
+    },
+    {
+      "person": "pp-grf075b6",
+      "role": "producer"
+    },
+    {
+      "person": "pp-ns5b682f",
+      "role": "producer"
+    }
+  ],
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q192686",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:ar",
+      "id": "بروميثيوس (فلم)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:cs",
+      "id": "Prometheus (film)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:da",
+      "id": "Prometheus (film)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:de",
+      "id": "Prometheus – Dunkle Zeichen",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:el",
+      "id": "Προμηθέας (ταινία)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Prometheus (2012 film)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:es",
+      "id": "Prometheus (película)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:fi",
+      "id": "Prometheus (elokuva)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:fr",
+      "id": "Prometheus (film)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:he",
+      "id": "פרומתאוס (סרט)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:hi",
+      "id": "प्रोमिथियस (फ़िल्म)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:hu",
+      "id": "Prometheus (film, 2012)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:id",
+      "id": "Prometheus (film)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:it",
+      "id": "Prometheus (film)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:ja",
+      "id": "プロメテウス (映画)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:ko",
+      "id": "프로메테우스 (영화)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:nl",
+      "id": "Prometheus (film)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:no",
+      "id": "Prometheus (film)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:pl",
+      "id": "Prometeusz (film)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:pt",
+      "id": "Prometheus (filme)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:ru",
+      "id": "Прометей (фильм, 2012)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:sv",
+      "id": "Prometheus (film)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:th",
+      "id": "โพรมีธีอุส",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:tr",
+      "id": "Prometheus (film, 2012)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:uk",
+      "id": "Прометей (фільм, 2012)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:vi",
+      "id": "Hành trình đến hành tinh chết",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:zh",
+      "id": "普罗米修斯 (电影)",
+      "retrieved": "2026-12-13"
+    }
+  ],
+  "provenance": {
+    "aliases": {
+      "source": "wikidata"
+    },
+    "collection": {
+      "source": "wikidata"
+    },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
+    "countries": {
+      "source": "wikidata"
+    },
+    "credits": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "genres": {
+      "source": "wikidata"
+    },
+    "homepage": {
+      "source": "wikidata"
+    },
+    "original_language": {
+      "source": "wikidata"
+    },
+    "overview.ar": {
+      "source": "wikipedia:ar"
+    },
+    "overview.cs": {
+      "source": "wikipedia:cs"
+    },
+    "overview.da": {
+      "source": "wikipedia:da"
+    },
+    "overview.de": {
+      "source": "wikipedia:de"
+    },
+    "overview.el": {
+      "source": "wikipedia:el"
+    },
+    "overview.en": {
+      "source": "wikipedia:en"
+    },
+    "overview.es": {
+      "source": "wikipedia:es"
+    },
+    "overview.fi": {
+      "source": "wikipedia:fi"
+    },
+    "overview.fr": {
+      "source": "wikipedia:fr"
+    },
+    "overview.he": {
+      "source": "wikipedia:he"
+    },
+    "overview.hi": {
+      "source": "wikipedia:hi"
+    },
+    "overview.hu": {
+      "source": "wikipedia:hu"
+    },
+    "overview.id": {
+      "source": "wikipedia:id"
+    },
+    "overview.it": {
+      "source": "wikipedia:it"
+    },
+    "overview.ja": {
+      "source": "wikipedia:ja"
+    },
+    "overview.ko": {
+      "source": "wikipedia:ko"
+    },
+    "overview.nb": {
+      "source": "wikipedia:no"
+    },
+    "overview.nl": {
+      "source": "wikipedia:nl"
+    },
+    "overview.pl": {
+      "source": "wikipedia:pl"
+    },
+    "overview.pt": {
+      "source": "wikipedia:pt"
+    },
+    "overview.ru": {
+      "source": "wikipedia:ru"
+    },
+    "overview.sv": {
+      "source": "wikipedia:sv"
+    },
+    "overview.th": {
+      "source": "wikipedia:th"
+    },
+    "overview.tr": {
+      "source": "wikipedia:tr"
+    },
+    "overview.uk": {
+      "source": "wikipedia:uk"
+    },
+    "overview.vi": {
+      "source": "wikipedia:vi"
+    },
+    "overview.zh": {
+      "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "release_dates": {
+      "source": "wikidata"
+    },
+    "runtime_minutes": {
+      "source": "wikidata"
+    },
+    "studios": {
+      "source": "wikidata"
+    },
+    "title.ar": {
+      "source": "wikidata"
+    },
+    "title.de": {
+      "source": "wikidata"
+    },
+    "title.el": {
+      "source": "wikidata"
+    },
+    "title.en": {
+      "source": "wikidata"
+    },
+    "title.he": {
+      "source": "wikidata"
+    },
+    "title.hi": {
+      "source": "wikidata"
+    },
+    "title.ja": {
+      "source": "wikidata"
+    },
+    "title.ko": {
+      "source": "wikidata"
+    },
+    "title.pl": {
+      "source": "wikidata"
+    },
+    "title.ru": {
+      "source": "wikidata"
+    },
+    "title.th": {
+      "source": "wikidata"
+    },
+    "title.uk": {
+      "source": "wikidata"
+    },
+    "title.vi": {
+      "source": "wikidata"
+    },
+    "title.zh": {
+      "source": "wikidata"
+    },
+    "title.zh-Hans": {
+      "source": "wikidata"
+    },
+    "title.zh-Hant": {
+      "source": "wikidata"
+    }
+  }
+}
