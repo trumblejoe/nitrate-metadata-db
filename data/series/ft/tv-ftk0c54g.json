@@ -231,6 +231,24 @@
     "children"
   ],
   "runtime_minutes": 10,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Bob the Builder logo.png",
+      "license": "Public domain",
+      "author": "HIT entertainment",
+      "width": 1920,
+      "height": 1229
+    },
+    {
+      "kind": "logo",
+      "file": "Bob The Builder (Jaapanese).png",
+      "license": "Public domain",
+      "author": "HIT Entertainment",
+      "width": 770,
+      "height": 507
+    }
+  ],
   "external_ids": {
     "imdb": "tt0262151",
     "tmdb": "10938",
@@ -6057,6 +6075,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Bob The Builder (Jaapanese).png",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Bob the Builder logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بوب البناء",
       "retrieved": "2026-12-07"
@@ -6227,6 +6255,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

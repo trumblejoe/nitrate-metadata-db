@@ -15,6 +15,16 @@
   "gender": "female",
   "birth_date": "1964-10-09",
   "birth_place": "Antalya",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Asuman Çakır.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "HayatiÇakır",
+      "width": 479,
+      "height": 720
+    }
+  ],
   "external_ids": {
     "imdb": "nm1856654",
     "tmdb": "1473054",
@@ -25,6 +35,11 @@
       "source": "wikidata",
       "id": "Q25473188",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Asuman Çakır.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -45,6 +60,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

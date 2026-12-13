@@ -100,6 +100,16 @@
   ],
   "runtime_minutes": 26,
   "homepage": "https://pbskids.org/arthur/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "ArthurTVLogo.svg",
+      "license": "Public domain",
+      "author": "PBS",
+      "width": 214,
+      "height": 86
+    }
+  ],
   "external_ids": {
     "imdb": "tt0169414",
     "tmdb": "2153",
@@ -6962,11 +6972,19 @@
       "title": {
         "en": "Fright Night / Citizen Cheikh"
       },
+      "overview": {
+        "en": "Buster's uncle Bob tells him a story about a creature called the lycanbunny."
+      },
       "aired": "2019-10-14",
       "external_ids": {
         "wikidata": "Q128305077"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1732745",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q128305077",
@@ -6980,6 +6998,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -6990,11 +7011,19 @@
       "title": {
         "en": "When Duty Calls"
       },
+      "overview": {
+        "en": "Cheikh and his family prepare to be American citizens."
+      },
       "aired": "2019-10-16",
       "external_ids": {
         "wikidata": "Q128305078"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1732746",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q128305078",
@@ -7008,6 +7037,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -7018,11 +7050,19 @@
       "title": {
         "en": "The Pea and the Princess / D.W. and Dr. Whosit"
       },
+      "overview": {
+        "en": "Prunella directs a play based on the fairy tale \"The Princess and the Pea."
+      },
       "aired": "2019-10-15",
       "external_ids": {
         "wikidata": "Q128305079"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1732747",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q128305079",
@@ -7035,6 +7075,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -7955,9 +7998,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "7583",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q1056342",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:ArthurTVLogo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -8093,6 +8146,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

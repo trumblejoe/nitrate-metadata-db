@@ -91,6 +91,16 @@
     "science_fiction"
   ],
   "homepage": "https://www.marvel.com/tv-shows/x-men-97/1",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "X-Men '97 logo.png",
+      "license": "Public domain",
+      "author": "Marvel Animation",
+      "width": 1638,
+      "height": 1076
+    }
+  ],
   "external_ids": {
     "imdb": "tt16026746",
     "tmdb": "138502",
@@ -679,6 +689,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:X-Men '97 logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:de",
       "id": "X-Men ’97",
       "retrieved": "2026-12-07"
@@ -827,6 +842,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

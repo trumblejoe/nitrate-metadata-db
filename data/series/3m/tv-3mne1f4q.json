@@ -150,6 +150,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://www.watchalias.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Alias (TV series) red logo.svg",
+      "license": "CC0",
+      "author": "Touchstone Television",
+      "width": 500,
+      "height": 192
+    }
+  ],
   "external_ids": {
     "imdb": "tt0285333",
     "tmdb": "2046",
@@ -1734,6 +1744,9 @@
         "de": "Erpressung",
         "en": "Trust Me"
       },
+      "overview": {
+        "en": "Sydney begins to question whether her mother is trying to help her or trying to get her killed."
+      },
       "aired": "2002-10-06",
       "runtime_minutes": 43,
       "external_ids": {
@@ -1756,6 +1769,11 @@
       ],
       "sources": [
         {
+          "source": "tvmaze",
+          "id": "51855",
+          "retrieved": "2026-12-12"
+        },
+        {
           "source": "wikidata",
           "id": "Q111655435",
           "retrieved": "2026-12-06"
@@ -1773,6 +1791,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "runtime_minutes": {
           "source": "wikidata"
@@ -1855,6 +1876,9 @@
         "de": "Bewährungsproben",
         "en": "Dead Drop"
       },
+      "overview": {
+        "en": "Sydney's dealings with her mother lead Jack to take drastic measures to ensure his daughter's safety. Meanwhile Will is confronted by a mysterious woman about resurrecting his story on SD-6."
+      },
       "aired": "2002-10-20",
       "external_ids": {
         "imdb": "tt0508602",
@@ -1871,6 +1895,11 @@
         }
       ],
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "51857",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q111655437",
@@ -1889,6 +1918,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -6944,9 +6976,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "557",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q212807",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Alias (TV series) red logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -7107,6 +7149,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

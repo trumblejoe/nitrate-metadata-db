@@ -31,6 +31,10 @@
   "genres": [
     "horror"
   ],
+  "content_ratings": {
+    "DE": "16",
+    "HU": "18"
+  },
   "external_ids": {
     "imdb": "tt42439612",
     "wikidata": "Q141124396"
@@ -87,6 +91,12 @@
     }
   ],
   "provenance": {
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },

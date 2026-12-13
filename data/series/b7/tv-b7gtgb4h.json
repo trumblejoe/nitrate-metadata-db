@@ -102,6 +102,16 @@
   ],
   "runtime_minutes": 25,
   "homepage": "https://nick.com/shows/rugrats",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Rugrats logo2.png",
+      "license": "Public domain",
+      "author": "Rugrats",
+      "width": 547,
+      "height": 264
+    }
+  ],
   "external_ids": {
     "imdb": "tt0101188",
     "tmdb": "3022",
@@ -6087,6 +6097,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Rugrats logo2.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "راجراتس",
       "retrieved": "2026-12-07"
@@ -6235,6 +6250,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

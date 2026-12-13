@@ -73,6 +73,16 @@
   "genres": [
     "drama"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Logo Narcos Mexico.png",
+      "license": "Public domain",
+      "author": "Netflix",
+      "width": 251,
+      "height": 113
+    }
+  ],
   "external_ids": {
     "imdb": "tt8714904",
     "tmdb": "80968",
@@ -1032,6 +1042,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Logo Narcos Mexico.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ناركوس: مكسيكو",
       "retrieved": "2026-12-07"
@@ -1152,6 +1167,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

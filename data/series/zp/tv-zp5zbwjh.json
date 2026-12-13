@@ -67,6 +67,16 @@
     "comedy"
   ],
   "runtime_minutes": 22,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "X-Men - Evolution (2000) logo.svg",
+      "license": "Public domain",
+      "author": "Film Roman, Warner Bros. Animation, and Marvel Animation",
+      "width": 1024,
+      "height": 346
+    }
+  ],
   "external_ids": {
     "imdb": "tt0247827",
     "tmdb": "668",
@@ -1927,12 +1937,20 @@
       "title": {
         "en": "X23"
       },
+      "overview": {
+        "en": "A mysterious female assassin terrorizes the X-Mansion, knocking out the X-Men one by one. Wolverine finds out that it is his clone, created by the Dr. Deborah Risman and raised without love by HYDRA, and she wants to kill him because she holds him responsible for her miserable life. Wolverine and X-23, as she is called, square off in a battle that Wolverine does not want to win."
+      },
       "aired": "2003-08-02",
       "external_ids": {
         "imdb": "tt0751401",
         "wikidata": "Q114471838"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "141736",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114471838",
@@ -1949,6 +1967,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1960,12 +1981,20 @@
         "en": "Dark Horizon – Part 1",
         "pl": "Mroczny horyzont – część 1"
       },
+      "overview": {
+        "en": "Rogue falls under the mind control of Mesmero and is used as a weapon to absorb the mutant powers of every X-Man, Brotherhood, and Acolyte member."
+      },
       "aired": "2003-08-09",
       "external_ids": {
         "imdb": "tt0751361",
         "wikidata": "Q114503927"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "141737",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114503927",
@@ -1982,6 +2011,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         },
@@ -1996,12 +2028,20 @@
         "en": "Dark Horizon – Part 2",
         "pl": "Mroczny horyzont – część 2"
       },
+      "overview": {
+        "en": "The X-Men, Brotherhood, and Acolytes track Apocalypse to Egypt, but fail to prevent him from coming back to life."
+      },
       "aired": "2003-08-16",
       "external_ids": {
         "imdb": "tt0751362",
         "wikidata": "Q114528550"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "141738",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114528550",
@@ -2018,6 +2058,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         },
@@ -2032,12 +2075,20 @@
         "en": "Cruise Control",
         "pl": "Wybuchowy rejs"
       },
+      "overview": {
+        "en": "Taking a break from superhero duty, the X-Men (without Rogue and Berzerker) take a pleasure cruise."
+      },
       "aired": "2003-08-23",
       "external_ids": {
         "imdb": "tt0751360",
         "wikidata": "Q114488898"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "141739",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114488898",
@@ -2053,6 +2104,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -2531,8 +2585,18 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "1612",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q369286",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:X-Men - Evolution (2000) logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -2658,6 +2722,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -129,6 +129,16 @@
     "drama"
   ],
   "runtime_minutes": 70,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Il Signore degli Anelli - Gli Anelli del Potere.png",
+      "license": "Public domain",
+      "author": "Amazon MGM Studios",
+      "width": 3120,
+      "height": 1754
+    }
+  ],
   "external_ids": {
     "imdb": "tt7631058",
     "tmdb": "84773",
@@ -2168,6 +2178,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Il Signore degli Anelli - Gli Anelli del Potere.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "سيد الخواتم: خواتم السلطة",
       "retrieved": "2026-12-06"
@@ -2318,6 +2333,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

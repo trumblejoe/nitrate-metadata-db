@@ -95,6 +95,16 @@
     "mystery"
   ],
   "runtime_minutes": 48,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Twin Peaks title.svg",
+      "license": "Public domain",
+      "author": "Pacific Title and Art Studio (original) / nclm (re-creation)",
+      "width": 512,
+      "height": 73
+    }
+  ],
   "external_ids": {
     "imdb": "tt0098936",
     "tmdb": "1920",
@@ -4114,6 +4124,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Twin Peaks title.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "توين بيكس",
       "retrieved": "2026-12-06"
@@ -4264,6 +4279,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

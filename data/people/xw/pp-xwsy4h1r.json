@@ -20,6 +20,16 @@
   },
   "birth_date": "1978-03-01",
   "birth_place": "Munich",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "2016 Quirin Berg - by 2eight - 8SC2268.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Stefan Brending ( 2eight )",
+      "width": 1367,
+      "height": 2048
+    }
+  ],
   "external_ids": {
     "imdb": "nm0073875",
     "tmdb": "8209",
@@ -30,6 +40,11 @@
       "source": "wikidata",
       "id": "Q2123431",
       "retrieved": "2026-12-06"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:2016 Quirin Berg - by 2eight - 8SC2268.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -47,6 +62,9 @@
     },
     "external_ids.wikidata": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

@@ -145,6 +145,16 @@
   ],
   "runtime_minutes": 66,
   "homepage": "https://www.hbo.com/game-of-thrones",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Game of Thrones 2011 logo.svg",
+      "license": "Public domain",
+      "author": "Uploaded to Commons by Xeworlebi , self created",
+      "width": 1000,
+      "height": 123
+    }
+  ],
   "external_ids": {
     "imdb": "tt0944947",
     "tmdb": "1399",
@@ -12721,6 +12731,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Game of Thrones 2011 logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "صراع العروش",
       "retrieved": "2026-12-06"
@@ -12894,6 +12909,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

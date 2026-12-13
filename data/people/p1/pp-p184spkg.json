@@ -11,6 +11,16 @@
   "gender": "female",
   "birth_date": "1983-02-12",
   "birth_place": "South Korea",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "미녀배우 한은선과 귀여운그녀 가수 은유와의 2대1 데이트!! 2h 01m 09s 한은선.jpg",
+      "license": "CC BY 3.0",
+      "author": "BJ현수 뻔fun한 TV (Official Youtube channel)",
+      "width": 700,
+      "height": 720
+    }
+  ],
   "external_ids": {
     "imdb": "nm3789895",
     "tmdb": "1287905",
@@ -21,6 +31,11 @@
       "source": "wikidata",
       "id": "Q8966609",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:미녀배우 한은선과 귀여운그녀 가수 은유와의 2대1 데이트!! 2h 01m 09s 한은선.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -41,6 +56,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

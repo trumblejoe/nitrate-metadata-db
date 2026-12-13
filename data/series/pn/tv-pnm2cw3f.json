@@ -80,6 +80,16 @@
     "drama"
   ],
   "homepage": "https://www.fox.com/the-gifted",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Gifted Logo.png",
+      "license": "Public domain",
+      "author": "Fox",
+      "width": 3000,
+      "height": 720
+    }
+  ],
   "external_ids": {
     "imdb": "tt4396630",
     "tmdb": "69629",
@@ -780,6 +790,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Gifted Logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الموهوبين (مسلسل)",
       "retrieved": "2026-12-06"
@@ -928,6 +943,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

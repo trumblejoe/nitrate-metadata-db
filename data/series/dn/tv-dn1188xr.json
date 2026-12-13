@@ -107,6 +107,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "https://www.nbc.com/this-is-us",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Logo This Is Us.svg",
+      "license": "Public domain",
+      "author": "NBCUniversal",
+      "width": 512,
+      "height": 88
+    }
+  ],
   "external_ids": {
     "imdb": "tt5555260",
     "tmdb": "67136",
@@ -6584,6 +6594,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Logo This Is Us.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "هؤلاء نحن",
       "retrieved": "2026-12-06"
@@ -6732,6 +6747,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

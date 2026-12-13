@@ -25,6 +25,16 @@
   "gender": "male",
   "birth_date": "1956-01-13",
   "birth_place": "Basel",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Claude Cueni.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Sebastian Magnani, Zürich",
+      "width": 665,
+      "height": 472
+    }
+  ],
   "external_ids": {
     "imdb": "nm0191101",
     "wikidata": "Q1096591"
@@ -34,6 +44,11 @@
       "source": "wikidata",
       "id": "Q1096591",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Claude Cueni.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -51,6 +66,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

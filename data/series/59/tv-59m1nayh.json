@@ -157,6 +157,16 @@
     "horror"
   ],
   "homepage": "http://www.cbs.com/shows/the_twilight_zone/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Thetwilightzone-logo.svg",
+      "license": "Public domain",
+      "author": "the twilight zone",
+      "width": 512,
+      "height": 363
+    }
+  ],
   "external_ids": {
     "imdb": "tt0052520",
     "tmdb": "6357",
@@ -12987,6 +12997,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Thetwilightzone-logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "توايلايت زون",
       "retrieved": "2026-12-06"
@@ -13130,6 +13145,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

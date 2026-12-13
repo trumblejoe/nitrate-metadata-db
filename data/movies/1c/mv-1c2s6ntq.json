@@ -111,6 +111,16 @@
     "animation"
   ],
   "homepage": "http://movies.disney.com/fantasia/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Fantasia 1942 advert.jpg",
+      "license": "Public domain",
+      "author": "Motion Picture Daily",
+      "width": 520,
+      "height": 263
+    }
+  ],
   "collection": {
     "name": {
       "ar": "أفلام استديوهات والت ديزني للرسوم المتحركة",
@@ -128,6 +138,17 @@
     "external_ids": {
       "wikidata": "Q56070713"
     }
+  },
+  "content_ratings": {
+    "DE": "6",
+    "DK": "16",
+    "FR": "U",
+    "GB": "U",
+    "JP": "G",
+    "KR": "ALL",
+    "MX": "A",
+    "NL": "9",
+    "US": "G"
   },
   "external_ids": {
     "imdb": "tt0032455",
@@ -248,6 +269,11 @@
     {
       "source": "wikidata",
       "id": "Q943192",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Fantasia 1942 advert.jpg",
       "retrieved": "2026-12-12"
     },
     {
@@ -383,6 +409,33 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -403,6 +456,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

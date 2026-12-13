@@ -4,6 +4,16 @@
     "fr": "Mélisa Godet"
   },
   "gender": "female",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Mélisa Godet (2026).jpg",
+      "license": "CC0",
+      "author": "Joost Pauwels",
+      "width": 1125,
+      "height": 1775
+    }
+  ],
   "external_ids": {
     "imdb": "nm4992343",
     "wikidata": "Q141162816"
@@ -12,6 +22,11 @@
     {
       "source": "wikidata",
       "id": "Q141162816",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Mélisa Godet (2026).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -24,6 +39,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.fr": {
       "source": "wikidata"

@@ -74,6 +74,16 @@
   ],
   "runtime_minutes": 40,
   "homepage": "http://www.fxnetworks.com/thestrain",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "TheStrainLogo.png",
+      "license": "Public domain",
+      "author": "The Strain (franchise)",
+      "width": 800,
+      "height": 310
+    }
+  ],
   "external_ids": {
     "imdb": "tt2654620",
     "tmdb": "47640",
@@ -2181,6 +2191,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:TheStrainLogo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "السلالة (مسلسل)",
       "retrieved": "2026-12-06"
@@ -2314,6 +2329,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

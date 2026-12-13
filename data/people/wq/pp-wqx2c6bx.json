@@ -30,6 +30,16 @@
   "gender": "female",
   "birth_date": "1954-07-19",
   "birth_place": "Budapest",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Papadimitriu Athina (2012).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Solymári",
+      "width": 277,
+      "height": 454
+    }
+  ],
   "external_ids": {
     "imdb": "nm0660175",
     "tmdb": "1758633",
@@ -40,6 +50,11 @@
       "source": "wikidata",
       "id": "Q1229426",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Papadimitriu Athina (2012).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -60,6 +75,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

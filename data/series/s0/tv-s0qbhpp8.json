@@ -95,6 +95,16 @@
     "drama"
   ],
   "runtime_minutes": 58,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Queer As Folk.png",
+      "license": "Public domain",
+      "author": "Showtime",
+      "width": 600,
+      "height": 332
+    }
+  ],
   "external_ids": {
     "imdb": "tt0262985",
     "tmdb": "2902",
@@ -2138,6 +2148,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Queer As Folk.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أحرار الجنس مثل الناس",
       "retrieved": "2026-12-06"
@@ -2308,6 +2323,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

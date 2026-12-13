@@ -93,6 +93,16 @@
     "romance"
   ],
   "homepage": "http://www.starz.com/originals/outlander",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "OutlanderLogo.png",
+      "license": "Public domain",
+      "author": "TheVampire",
+      "width": 4316,
+      "height": 578
+    }
+  ],
   "external_ids": {
     "imdb": "tt3006802",
     "tmdb": "56570",
@@ -5162,6 +5172,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:OutlanderLogo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "دخيلة (مسلسل)",
       "retrieved": "2026-12-06"
@@ -5315,6 +5330,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

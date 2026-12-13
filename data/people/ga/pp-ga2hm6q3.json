@@ -23,6 +23,16 @@
   "gender": "male",
   "birth_date": "1968-02-24",
   "birth_place": "Chicago",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Andy Berman crop.jpg",
+      "license": "CC BY 2.0",
+      "author": "vagueonthehow",
+      "width": 1952,
+      "height": 2232
+    }
+  ],
   "external_ids": {
     "imdb": "nm0075724",
     "tmdb": "166278",
@@ -33,6 +43,11 @@
       "source": "wikidata",
       "id": "Q2849062",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Andy Berman crop.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -53,6 +68,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

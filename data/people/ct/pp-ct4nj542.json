@@ -32,6 +32,16 @@
   "gender": "male",
   "birth_date": "1943-03-21",
   "birth_place": "Madrid",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Angel Durandez.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "OJDianos",
+      "width": 564,
+      "height": 768
+    }
+  ],
   "external_ids": {
     "imdb": "nm1212824",
     "tmdb": "1875054",
@@ -41,6 +51,11 @@
     {
       "source": "wikidata",
       "id": "Q18618625",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Angel Durandez.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -62,6 +77,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

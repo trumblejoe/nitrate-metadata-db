@@ -113,6 +113,21 @@
     "adventure"
   ],
   "homepage": "http://www.anya.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Anastasiamovielogo.webp",
+      "license": "CC0",
+      "author": "20th Century Studios",
+      "width": 1280,
+      "height": 406
+    }
+  ],
+  "content_ratings": {
+    "DK": "7",
+    "FR": "U",
+    "NL": "6"
+  },
   "external_ids": {
     "imdb": "tt0118617",
     "tmdb": "9444",
@@ -156,6 +171,11 @@
     {
       "source": "wikidata",
       "id": "Q486609",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Anastasiamovielogo.webp",
       "retrieved": "2026-12-12"
     },
     {
@@ -298,6 +318,15 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -318,6 +347,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

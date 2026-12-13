@@ -129,6 +129,16 @@
     "horror"
   ],
   "runtime_minutes": 26,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Tales from the Crypt (HBO anthology television series) logo.svg",
+      "license": "Public domain",
+      "author": "Tales from the Crypt Holdings and HBO",
+      "width": 1032,
+      "height": 566
+    }
+  ],
   "external_ids": {
     "imdb": "tt0096708",
     "tmdb": "2391",
@@ -4329,6 +4339,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Tales from the Crypt (HBO anthology television series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Příběhy ze záhrobí",
       "retrieved": "2026-12-07"
@@ -4449,6 +4464,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

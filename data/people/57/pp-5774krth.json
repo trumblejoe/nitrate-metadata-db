@@ -28,6 +28,16 @@
   "gender": "male",
   "birth_date": "1980-06-06",
   "birth_place": "Rome",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Giancane Sherwood.it 2026.png",
+      "license": "CC BY 4.0",
+      "author": "Sherwood.it",
+      "width": 700,
+      "height": 700
+    }
+  ],
   "external_ids": {
     "wikidata": "Q56248140"
   },
@@ -35,6 +45,11 @@
     {
       "source": "wikidata",
       "id": "Q56248140",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Giancane Sherwood.it 2026.png",
       "retrieved": "2026-12-12"
     }
   ],
@@ -50,6 +65,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

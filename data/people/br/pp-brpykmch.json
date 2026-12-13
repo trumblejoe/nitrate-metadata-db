@@ -31,6 +31,16 @@
   "gender": "female",
   "birth_date": "1960-07-11",
   "birth_place": "Saint Petersburg",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Марина Ланда на концерте Новый год со Смешариками (cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Okras",
+      "width": 1199,
+      "height": 1785
+    }
+  ],
   "external_ids": {
     "imdb": "nm2772817",
     "tmdb": "1628928",
@@ -41,6 +51,11 @@
       "source": "wikidata",
       "id": "Q4253818",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Марина Ланда на концерте Новый год со Смешариками (cropped).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -61,6 +76,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

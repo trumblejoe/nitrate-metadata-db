@@ -119,6 +119,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "https://www.usanetwork.com/psych",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Psych.svg",
+      "license": "Public domain",
+      "author": "USA Network",
+      "width": 495,
+      "height": 153
+    }
+  ],
   "external_ids": {
     "imdb": "tt0491738",
     "tmdb": "1447",
@@ -6813,6 +6823,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Psych.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "سايك (مسلسل)",
       "retrieved": "2026-12-06"
@@ -6951,6 +6966,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

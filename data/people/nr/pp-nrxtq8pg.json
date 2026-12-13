@@ -9,6 +9,16 @@
   "gender": "male",
   "birth_date": "1984-11-23",
   "birth_place": "Stockton",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Januel Mercado at MultiCon 2026-1.jpg",
+      "license": "CC BY 4.0",
+      "author": "Kevin Paul",
+      "width": 1600,
+      "height": 2000
+    }
+  ],
   "external_ids": {
     "imdb": "nm2591093",
     "tmdb": "3012833",
@@ -18,6 +28,11 @@
     {
       "source": "wikidata",
       "id": "Q138787958",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Januel Mercado at MultiCon 2026-1.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -39,6 +54,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

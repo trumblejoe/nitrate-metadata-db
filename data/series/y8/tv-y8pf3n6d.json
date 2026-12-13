@@ -146,6 +146,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://abc.go.com/shows/brothers-and-sisters",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Brothers & Sisters (Berlanti Productions TV series) logo (2).svg",
+      "license": "Public domain",
+      "author": "Berlanti Television / American Broadcasting Company",
+      "width": 662,
+      "height": 155
+    }
+  ],
   "external_ids": {
     "imdb": "tt0758737",
     "tmdb": "341",
@@ -5147,6 +5157,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Brothers & Sisters (Berlanti Productions TV series) logo (2).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الإخوة والأخوات (مسلسل)",
       "retrieved": "2026-12-06"
@@ -5295,6 +5310,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

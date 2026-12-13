@@ -27,6 +27,16 @@
   "birth_date": "1938-10-13",
   "death_date": "2026-07-07",
   "birth_place": "Berlin",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Achim Wolff mit Rita Feldmeier Sommer 2025.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "BusseMatthias",
+      "width": 672,
+      "height": 840
+    }
+  ],
   "external_ids": {
     "imdb": "nm0938194",
     "tmdb": "1331210",
@@ -37,6 +47,11 @@
       "source": "wikidata",
       "id": "Q340508",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Achim Wolff mit Rita Feldmeier Sommer 2025.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -60,6 +75,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

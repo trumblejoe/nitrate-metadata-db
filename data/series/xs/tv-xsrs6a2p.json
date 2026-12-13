@@ -76,6 +76,16 @@
   ],
   "runtime_minutes": 30,
   "homepage": "https://www.cbs.com/shows/murphy-brown/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Murphy Brown red logo.png",
+      "license": "Public domain",
+      "author": "CBS / Warner Bros.",
+      "width": 792,
+      "height": 93
+    }
+  ],
   "external_ids": {
     "imdb": "tt0094514",
     "tmdb": "3219",
@@ -12629,6 +12639,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Murphy Brown red logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ميرفي براون",
       "retrieved": "2026-12-12"
@@ -12747,6 +12762,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -125,6 +125,9 @@
     "drama"
   ],
   "homepage": "http://www.kbs.co.kr/drama/sun/",
+  "content_ratings": {
+    "NL": "12"
+  },
   "external_ids": {
     "imdb": "tt4925000",
     "tmdb": "65143",
@@ -2255,6 +2258,9 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
       "source": "wikidata"
     },
     "countries": {

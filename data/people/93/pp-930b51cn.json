@@ -73,6 +73,16 @@
   "biography": {
     "en": "Donald Petrie is an American film director and actor."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Donald Petrie.jpg",
+      "license": "CC BY 2.0",
+      "author": "Canadian Film Centre / Jesse Grant",
+      "width": 852,
+      "height": 1055
+    }
+  ],
   "external_ids": {
     "imdb": "nm0677953",
     "tmdb": "18281",
@@ -83,6 +93,11 @@
       "source": "wikidata",
       "id": "Q521262",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Donald Petrie.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -111,6 +126,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

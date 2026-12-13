@@ -98,6 +98,16 @@
   ],
   "runtime_minutes": 23,
   "homepage": "https://www.paramountplus.com/shows/daria/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "DariaLogo.png",
+      "license": "Public domain",
+      "author": "MTV (Music Television)",
+      "width": 1285,
+      "height": 678
+    }
+  ],
   "external_ids": {
     "imdb": "tt0118298",
     "tmdb": "2131",
@@ -3192,6 +3202,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:DariaLogo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "داريا (مسلسل كرتوني)",
       "retrieved": "2026-12-07"
@@ -3325,6 +3340,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -15,6 +15,16 @@
   "gender": "female",
   "birth_date": "1962-08-25",
   "birth_place": "Barcelona",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Sílvia Quer, XIII Premis Gaudí (2021).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "GuillemMedina",
+      "width": 2390,
+      "height": 3543
+    }
+  ],
   "external_ids": {
     "imdb": "nm0994567",
     "tmdb": "1141769",
@@ -25,6 +35,11 @@
       "source": "wikidata",
       "id": "Q36692762",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Sílvia Quer, XIII Premis Gaudí (2021).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -45,6 +60,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

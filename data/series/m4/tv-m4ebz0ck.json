@@ -131,6 +131,16 @@
   ],
   "runtime_minutes": 90,
   "homepage": "http://www.bbc.co.uk/programmes/b018ttws",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Sherlock Logo.svg",
+      "license": "Public domain",
+      "author": "RanZag",
+      "width": 815,
+      "height": 142
+    }
+  ],
   "external_ids": {
     "imdb": "tt1475582",
     "tmdb": "19885",
@@ -3416,6 +3426,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Sherlock Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "شرلوك (مسلسل)",
       "retrieved": "2026-12-06"
@@ -3589,6 +3604,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

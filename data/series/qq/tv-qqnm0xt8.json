@@ -98,6 +98,16 @@
     "drama"
   ],
   "homepage": "https://disneyplusoriginals.disney.com/show/the-book-of-boba-fett",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Book of Boba Fett.svg",
+      "license": "Public domain",
+      "author": "Lucasfilm",
+      "width": 983,
+      "height": 572
+    }
+  ],
   "external_ids": {
     "imdb": "tt13668894",
     "tmdb": "115036",
@@ -923,6 +933,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Book of Boba Fett.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ذا بوك أوف بوبا فيت",
       "retrieved": "2026-12-06"
@@ -1071,6 +1086,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

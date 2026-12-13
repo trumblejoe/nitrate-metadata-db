@@ -122,6 +122,16 @@
   ],
   "runtime_minutes": 55,
   "homepage": "http://www.sho.com/homeland",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Homeland (Showtime TV series) logo.svg",
+      "license": "Public domain",
+      "author": "Teakwood Lane Productions",
+      "width": 980,
+      "height": 100
+    }
+  ],
   "external_ids": {
     "imdb": "tt1796960",
     "tmdb": "1407",
@@ -7983,6 +7993,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Homeland (Showtime TV series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أرض الوطن (مسلسل)",
       "retrieved": "2026-12-06"
@@ -8136,6 +8151,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

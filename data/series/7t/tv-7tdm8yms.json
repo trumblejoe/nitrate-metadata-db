@@ -108,6 +108,16 @@
   "networks": [
     "CBS"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Gunsmoke (Paramount Television) logo.svg",
+      "license": "Public domain",
+      "author": "Paramount Television",
+      "width": 939,
+      "height": 235
+    }
+  ],
   "external_ids": {
     "imdb": "tt0047736",
     "tmdb": "3713",
@@ -29116,6 +29126,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Gunsmoke (Paramount Television) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "غان سموك",
       "retrieved": "2026-12-06"
@@ -29243,6 +29258,9 @@
     },
     "first_aired": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

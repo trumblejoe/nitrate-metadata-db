@@ -30,6 +30,16 @@
   "gender": "male",
   "birth_date": "1978-09-14",
   "birth_place": "Yonago",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Ацуси Нисигори.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "VirtuoZZ2K21",
+      "width": 1350,
+      "height": 2100
+    }
+  ],
   "external_ids": {
     "imdb": "nm2031461",
     "tmdb": "109192",
@@ -40,6 +50,11 @@
       "source": "wikidata",
       "id": "Q9015911",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Ацуси Нисигори.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -60,6 +75,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

@@ -147,6 +147,16 @@
     "crime"
   ],
   "homepage": "http://www.tntdrama.com/shows/hawaii-five-0.html",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Hawaii-Five-0-Logo.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 673,
+      "height": 354
+    }
+  ],
   "external_ids": {
     "imdb": "tt0062568",
     "tmdb": "2303",
@@ -12463,12 +12473,20 @@
         "de": "Im Jahr des Pferdes",
         "en": "The Year of the Horse"
       },
+      "overview": {
+        "en": "When a woman dies due to heroin packets bursting inside her and the Governor is implicated, McGarrett and Danno head off to Singapore to discover a smuggling operation."
+      },
       "aired": "1979-04-05",
       "external_ids": {
         "imdb": "tt0394618",
         "wikidata": "Q114494494"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "93837",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114494494",
@@ -12484,6 +12502,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -13737,9 +13758,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "962",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q697407",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Hawaii-Five-0-Logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -13870,6 +13901,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

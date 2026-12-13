@@ -17,6 +17,16 @@
     }
   ],
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "William Duffy Signature.png",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 904,
+      "height": 427
+    }
+  ],
   "external_ids": {
     "imdb": "nm0240633",
     "tmdb": "58597",
@@ -27,6 +37,11 @@
       "source": "wikidata",
       "id": "Q22670032",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:William Duffy Signature.png",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -41,6 +56,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

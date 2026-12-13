@@ -107,6 +107,16 @@
     "drama"
   ],
   "homepage": "https://www.hbo.com/succession",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Succession (TV series) logo.svg",
+      "license": "Public domain",
+      "author": "Original: Succession (TV series) / HBO   Vector: SINGmeAsadSONG",
+      "width": 512,
+      "height": 43
+    }
+  ],
   "external_ids": {
     "imdb": "tt7660850",
     "tmdb": "76331",
@@ -2863,6 +2873,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Succession (TV series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الخلافة (مسلسل)",
       "retrieved": "2026-12-06"
@@ -3011,6 +3026,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

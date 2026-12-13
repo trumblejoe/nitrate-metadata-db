@@ -111,6 +111,16 @@
   ],
   "runtime_minutes": 40,
   "homepage": "http://andromedatv.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Gene Roddenberry's Andromeda - 3D logo.svg",
+      "license": "Public domain",
+      "author": "Gene Roddenberry",
+      "width": 1224,
+      "height": 586
+    }
+  ],
   "external_ids": {
     "imdb": "tt0213327",
     "tmdb": "2985",
@@ -5056,6 +5066,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Gene Roddenberry's Andromeda - 3D logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Andromeda (seriál)",
       "retrieved": "2026-12-06"
@@ -5179,6 +5194,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

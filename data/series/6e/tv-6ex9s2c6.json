@@ -89,6 +89,16 @@
   ],
   "runtime_minutes": 40,
   "homepage": "https://www.marvel.com/tv-shows/hawkeye/1",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Hawkeye Logo.svg",
+      "license": "CC BY-SA 4.0",
+      "author": "Josephzbazin",
+      "width": 512,
+      "height": 239
+    }
+  ],
   "external_ids": {
     "imdb": "tt10160804",
     "tmdb": "88329",
@@ -732,6 +742,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Hawkeye Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "عين الصقر (مسلسل قصير)",
       "retrieved": "2026-12-06"
@@ -900,6 +915,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -18,6 +18,16 @@
   "gender": "male",
   "birth_date": "1996-07-21",
   "birth_place": "France",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Reims polar jury sang neuf 1560421 (stefan Crepon).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Gérald Garitan",
+      "width": 894,
+      "height": 1126
+    }
+  ],
   "external_ids": {
     "imdb": "nm9729717",
     "tmdb": "2601088",
@@ -28,6 +38,11 @@
       "source": "wikidata",
       "id": "Q108292761",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Reims polar jury sang neuf 1560421 (stefan Crepon).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -48,6 +63,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

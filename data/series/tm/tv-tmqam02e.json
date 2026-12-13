@@ -108,6 +108,16 @@
     "science_fiction"
   ],
   "runtime_minutes": 47,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Lost in Space (Legendary Television) logo.svg",
+      "license": "Public domain",
+      "author": "Sazama Sharpless Productions Applebox Entertainment Synthesis Entertainment Clickety-Clack Productions Legendary Entertainment",
+      "width": 1196,
+      "height": 642
+    }
+  ],
   "external_ids": {
     "imdb": "tt5232792",
     "tmdb": "75758",
@@ -201,12 +211,20 @@
         "ja": "衝撃",
         "ru": "Столкновение"
       },
+      "overview": {
+        "en": "On the way to a space colony, a crisis sends the Robinsons hurtling toward an unfamiliar planet, where they struggle to survive a harrowing night."
+      },
       "aired": "2018-04-13",
       "external_ids": {
         "imdb": "tt6112292",
         "wikidata": "Q56007665"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1414495",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q56007665",
@@ -222,6 +240,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -249,12 +270,20 @@
         "ja": "空に浮かぶダイアモンド",
         "ru": "Бриллианты в небе"
       },
+      "overview": {
+        "en": "Another crash brings more travelers to the planet as the Robinsons work to salvage their ship with help from their mysterious new companion."
+      },
       "aired": "2018-04-13",
       "external_ids": {
         "imdb": "tt7011984",
         "wikidata": "Q74389002"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1430736",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q74389002",
@@ -270,6 +299,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -297,12 +329,20 @@
         "ja": "侵入者",
         "ru": "Заражение"
       },
+      "overview": {
+        "en": "Flashbacks reveal clues to Dr. Smith's past. The Robinsons contend with a new threat as the ship's fuel supply starts dropping -- fast."
+      },
       "aired": "2018-04-13",
       "external_ids": {
         "imdb": "tt7011982",
         "wikidata": "Q83483647"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1430737",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q83483647",
@@ -318,6 +358,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -345,12 +388,20 @@
         "ja": "ロビンソン一家参上",
         "ru": "Здесь были Робинсоны"
       },
+      "overview": {
+        "en": "The Robinsons make contact with another family of survivors, and Will races to protect his friend after Judy learns what happened aboard the Resolute."
+      },
       "aired": "2018-04-13",
       "external_ids": {
         "imdb": "tt7011998",
         "wikidata": "Q83484085"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1430738",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q83484085",
@@ -366,6 +417,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2013,9 +2067,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "8898",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q25341232",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Lost in Space (Legendary Television) logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -2153,6 +2217,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

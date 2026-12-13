@@ -95,6 +95,16 @@
     "family"
   ],
   "homepage": "https://www.dreamworks.com/movies/kung-fu-panda",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Kung Fu Panda logo.svg",
+      "license": "Public domain",
+      "author": "DreamWorks Animation",
+      "width": 300,
+      "height": 88
+    }
+  ],
   "collection": {
     "name": {
       "ar": "كونغ فو باندا",
@@ -127,6 +137,14 @@
       "tmdb": "77816",
       "wikidata": "Q2081372"
     }
+  },
+  "content_ratings": {
+    "DE": "6",
+    "DK": "7",
+    "FR": "U",
+    "NL": "6",
+    "NZ": "PG",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt0441773",
@@ -183,6 +201,11 @@
     {
       "source": "wikidata",
       "id": "Q129193",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Kung Fu Panda logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -328,6 +351,24 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.NZ": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -348,6 +389,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

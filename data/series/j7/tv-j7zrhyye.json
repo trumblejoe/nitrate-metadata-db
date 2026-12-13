@@ -76,6 +76,16 @@
   ],
   "runtime_minutes": 41,
   "homepage": "http://www.deadlikeme.tv/index.php",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Dead Like Me (MGM Television Entertainment) logo.svg",
+      "license": "Public domain",
+      "author": "MGM Global Holdings Inc.",
+      "width": 728,
+      "height": 176
+    }
+  ],
   "external_ids": {
     "imdb": "tt0348913",
     "tmdb": "2566",
@@ -1826,6 +1836,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Dead Like Me (MGM Television Entertainment) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Mrtví jako já",
       "retrieved": "2026-12-07"
@@ -1944,6 +1959,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

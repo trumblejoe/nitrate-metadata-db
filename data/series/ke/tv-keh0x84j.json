@@ -73,6 +73,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "http://www.disney.co.uk/disney-channel/shows/violetta",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Disney Violetta logo.svg",
+      "license": "Public domain",
+      "author": "Disney Enterprises, Inc.",
+      "width": 107,
+      "height": 59
+    }
+  ],
   "external_ids": {
     "imdb": "tt2171665",
     "tmdb": "61720",
@@ -7157,6 +7167,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Disney Violetta logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "فيوليتا (مسلسل تلفزيوني)",
       "retrieved": "2026-12-07"
@@ -7304,6 +7319,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

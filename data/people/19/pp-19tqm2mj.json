@@ -4,6 +4,16 @@
     "en": "Maia Michaels"
   },
   "gender": "female",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Maia Michaels portrait at TIFF 2026.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "K6ka",
+      "width": 5504,
+      "height": 8256
+    }
+  ],
   "external_ids": {
     "imdb": "nm5923997",
     "tmdb": "2334839",
@@ -13,6 +23,11 @@
     {
       "source": "wikidata",
       "id": "Q136955330",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Maia Michaels portrait at TIFF 2026.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -28,6 +43,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

@@ -72,6 +72,16 @@
   "biography": {
     "en": "Joanne Rowling ( ROH-ling; born 31 July 1965), better known by her pen name J. K. Rowling, is a British author, philanthropist, producer and screenwriter. She is best known for writing Harry Potter, a seven-volume fantasy series about a young wizard and the best-selling book series in history, with over 600 million copies sold. She also writes Cormoran Strike, an ongoing crime fiction series, under the alias Robert Galbraith."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "J. K. Rowling 2010.jpg",
+      "license": "CC BY 2.0",
+      "author": "Daniel Ogren",
+      "width": 1373,
+      "height": 1693
+    }
+  ],
   "external_ids": {
     "imdb": "nm0746830",
     "tmdb": "10966",
@@ -82,6 +92,11 @@
       "source": "wikidata",
       "id": "Q34660",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:J. K. Rowling 2010.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -110,6 +125,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

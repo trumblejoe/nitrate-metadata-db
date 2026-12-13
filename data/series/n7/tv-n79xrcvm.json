@@ -119,6 +119,16 @@
     "children"
   ],
   "runtime_minutes": 22,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "SPIDER-MAN 1994 animated series logo.svg",
+      "license": "Public domain",
+      "author": "Saban Entertainment & Marvel Animation",
+      "width": 400,
+      "height": 135
+    }
+  ],
   "external_ids": {
     "imdb": "tt0112175",
     "tmdb": "888",
@@ -3417,6 +3427,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:SPIDER-MAN 1994 animated series logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "سبايدرمان (1994)",
       "retrieved": "2026-12-07"
@@ -3562,6 +3577,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

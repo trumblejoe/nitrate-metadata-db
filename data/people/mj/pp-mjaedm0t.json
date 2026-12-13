@@ -26,6 +26,16 @@
   "gender": "female",
   "birth_date": "1994-05-23",
   "birth_place": "Málaga",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Málaga Film Festival 2026 - Masi Rodriguez - 2 (cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Pedro J Pacheco",
+      "width": 1936,
+      "height": 2511
+    }
+  ],
   "external_ids": {
     "imdb": "nm15658209",
     "tmdb": "4455299",
@@ -36,6 +46,11 @@
       "source": "wikidata",
       "id": "Q110979294",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Málaga Film Festival 2026 - Masi Rodriguez - 2 (cropped).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -56,6 +71,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

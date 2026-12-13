@@ -99,6 +99,16 @@
   ],
   "runtime_minutes": 7,
   "homepage": "https://www.bluey.tv/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Bluey (TV series) logo.svg",
+      "license": "Public domain",
+      "author": "Ludo Studio & BBC Studios Distribution Ltd.",
+      "width": 429,
+      "height": 199
+    }
+  ],
   "external_ids": {
     "imdb": "tt7678620",
     "tmdb": "82728",
@@ -9189,6 +9199,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Bluey (TV series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بلووي",
       "retrieved": "2026-12-12"
@@ -9352,6 +9367,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

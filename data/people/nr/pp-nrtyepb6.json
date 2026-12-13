@@ -37,6 +37,16 @@
   "gender": "female",
   "birth_date": "2000-09-16",
   "birth_place": "Busan",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Yoon Ga-i in 2024.png",
+      "license": "CC BY 3.0",
+      "author": "Marie Claire Korea",
+      "width": 468,
+      "height": 664
+    }
+  ],
   "external_ids": {
     "imdb": "nm10450834",
     "tmdb": "4198665",
@@ -46,6 +56,11 @@
     {
       "source": "wikidata",
       "id": "Q124039286",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Yoon Ga-i in 2024.png",
       "retrieved": "2026-12-12"
     }
   ],
@@ -67,6 +82,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

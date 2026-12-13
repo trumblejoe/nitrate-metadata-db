@@ -151,6 +151,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "https://www.cartoonnetwork.co.uk/show/classic-ben-10",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Ben 10 2005 logo.png",
+      "license": "Public domain",
+      "author": "Cartoon Network, Man of Action",
+      "width": 1280,
+      "height": 1281
+    }
+  ],
   "external_ids": {
     "imdb": "tt0760437",
     "tmdb": "4686",
@@ -3381,6 +3391,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Ben 10 2005 logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بن 10 (مسلسل 2005)",
       "retrieved": "2026-12-07"
@@ -3549,6 +3564,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

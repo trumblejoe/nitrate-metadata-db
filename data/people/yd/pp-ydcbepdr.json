@@ -51,6 +51,16 @@
   "birth_date": "1916-05-20",
   "death_date": "1973-08-07",
   "birth_place": "Saint Petersburg",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Evgeny Kuznetsov 1947.JPG",
+      "license": "Public domain",
+      "author": "Film screenshot",
+      "width": 193,
+      "height": 347
+    }
+  ],
   "external_ids": {
     "imdb": "nm0476863",
     "tmdb": "1352772",
@@ -61,6 +71,11 @@
       "source": "wikidata",
       "id": "Q4244975",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Evgeny Kuznetsov 1947.JPG",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -84,6 +99,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

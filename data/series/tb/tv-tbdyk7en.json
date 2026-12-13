@@ -101,6 +101,16 @@
     "drama",
     "romance"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Emily in Paris logo.svg",
+      "license": "Public domain",
+      "author": "Netflix",
+      "width": 500,
+      "height": 363
+    }
+  ],
   "external_ids": {
     "imdb": "tt8962124",
     "tmdb": "82596",
@@ -3002,6 +3012,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Emily in Paris logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "إميلي في باريس",
       "retrieved": "2026-12-06"
@@ -3157,6 +3172,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

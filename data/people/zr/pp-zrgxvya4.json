@@ -11,6 +11,16 @@
     "sv": "Todd Helbing"
   },
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Todd Helbing by Gage Skidmore.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Gage Skidmore",
+      "width": 1656,
+      "height": 2310
+    }
+  ],
   "external_ids": {
     "imdb": "nm1054609",
     "tmdb": "209763",
@@ -21,6 +31,11 @@
       "source": "wikidata",
       "id": "Q28830390",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Todd Helbing by Gage Skidmore.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -35,6 +50,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

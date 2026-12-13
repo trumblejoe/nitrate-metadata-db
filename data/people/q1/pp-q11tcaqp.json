@@ -20,6 +20,16 @@
   },
   "birth_date": "1964-02-14",
   "birth_place": "Saint-Étienne",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Christiane Bopp.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Marlène Goulard",
+      "width": 967,
+      "height": 960
+    }
+  ],
   "external_ids": {
     "imdb": "nm0095890",
     "tmdb": "64592",
@@ -30,6 +40,11 @@
       "source": "wikidata",
       "id": "Q2965745",
       "retrieved": "2026-12-06"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Christiane Bopp.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -47,6 +62,9 @@
     },
     "external_ids.wikidata": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

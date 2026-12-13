@@ -282,6 +282,16 @@
     "children"
   ],
   "homepage": "https://www.pixar.com/feature-films/walle",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "WALL·E Logo.svg",
+      "license": "Public domain",
+      "author": "Pixar Animation Studios , Walt Disney Pictures",
+      "width": 979,
+      "height": 195
+    }
+  ],
   "collection": {
     "name": {
       "ar": "قائمة أفلام بيكسار",
@@ -312,6 +322,14 @@
     "external_ids": {
       "wikidata": "Q2732470"
     }
+  },
+  "content_ratings": {
+    "DE": "0",
+    "DK": "7",
+    "FR": "U",
+    "GB": "U",
+    "NL": "6",
+    "US": "G"
   },
   "external_ids": {
     "imdb": "tt0910970",
@@ -356,6 +374,11 @@
     {
       "source": "wikidata",
       "id": "Q104905",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:WALL·E Logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -501,6 +524,24 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -521,6 +562,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

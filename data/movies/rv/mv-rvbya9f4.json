@@ -180,6 +180,16 @@
     }
   ],
   "homepage": "https://www.warnerbros.com/movies/matrix",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The-matrix-logo.svg",
+      "license": "Public domain",
+      "author": "Warner Bros. Pictures / Village Roadshow Pictures",
+      "width": 2048,
+      "height": 352
+    }
+  ],
   "collection": {
     "name": {
       "ar": "ثلاثية الماتريكس",
@@ -212,6 +222,15 @@
     "external_ids": {
       "wikidata": "Q1210827"
     }
+  },
+  "content_ratings": {
+    "BR": "14",
+    "DE": "16",
+    "DK": "15",
+    "FR": "U",
+    "JP": "G",
+    "NL": "12",
+    "US": "R"
   },
   "external_ids": {
     "imdb": "tt0133093",
@@ -339,6 +358,11 @@
     {
       "source": "wikidata",
       "id": "Q83495",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:The-matrix-logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -484,6 +508,27 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -504,6 +549,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

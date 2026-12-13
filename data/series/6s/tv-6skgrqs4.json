@@ -159,6 +159,16 @@
   ],
   "runtime_minutes": 43,
   "homepage": "http://stargate.mgm.com/view/series/3/index.html",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "SGUTVlogo.jpg",
+      "license": "Public domain",
+      "author": "MGM och Sci Fi Kanalen",
+      "width": 637,
+      "height": 334
+    }
+  ],
   "external_ids": {
     "imdb": "tt1286039",
     "tmdb": "5148",
@@ -4631,6 +4641,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:SGUTVlogo.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ستارغيت يونيفرس (مسلسل)",
       "retrieved": "2026-12-06"
@@ -4779,6 +4794,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

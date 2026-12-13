@@ -122,6 +122,24 @@
     "war"
   ],
   "homepage": "https://www.warnerbros.com/movies/gone-wind",
+  "images": [
+    {
+      "kind": "poster",
+      "file": "Poster - Gone With the Wind 01.jpg",
+      "license": "Public domain",
+      "author": "Armando Seguso (per Heritage Auctions )",
+      "width": 1299,
+      "height": 2000
+    }
+  ],
+  "content_ratings": {
+    "DE": "12",
+    "DK": "12",
+    "FR": "U",
+    "JP": "G",
+    "NL": "6",
+    "NZ": "PG"
+  },
   "external_ids": {
     "imdb": "tt0031381",
     "tmdb": "770",
@@ -276,6 +294,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Poster - Gone With the Wind 01.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ذهب مع الريح (فلم)",
       "retrieved": "2026-12-12"
@@ -410,6 +433,24 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.NZ": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -430,6 +471,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

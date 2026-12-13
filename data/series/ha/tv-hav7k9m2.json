@@ -164,6 +164,16 @@
     "drama"
   ],
   "runtime_minutes": 44,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "JAG title.svg",
+      "license": "Public domain",
+      "author": "FOX 52",
+      "width": 244,
+      "height": 92
+    }
+  ],
   "external_ids": {
     "imdb": "tt0112022",
     "tmdb": "4376",
@@ -11963,6 +11973,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:JAG title.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "جاغ (مسلسل)",
       "retrieved": "2026-12-06"
@@ -12098,6 +12113,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

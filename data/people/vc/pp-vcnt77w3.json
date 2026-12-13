@@ -4,6 +4,16 @@
     "en": "Carrie Carusone"
   },
   "gender": "female",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Carrie Carusone at SXSW 2025 02.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Rosiestep",
+      "width": 1012,
+      "height": 1198
+    }
+  ],
   "external_ids": {
     "wikidata": "Q133450319"
   },
@@ -11,6 +21,11 @@
     {
       "source": "wikidata",
       "id": "Q133450319",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Carrie Carusone at SXSW 2025 02.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -20,6 +35,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

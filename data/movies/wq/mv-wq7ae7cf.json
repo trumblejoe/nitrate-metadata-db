@@ -131,6 +131,31 @@
     "science_fiction"
   ],
   "homepage": "https://www.warnerbros.com/movies/v-vendetta",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "V for vendetta.svg",
+      "license": "Public domain",
+      "author": "Diseñadores publicitarios",
+      "width": 350,
+      "height": 155
+    },
+    {
+      "kind": "logo",
+      "file": "V för Vendetta logotyp.svg",
+      "license": "Public domain",
+      "author": "Warner Bros. Pictures",
+      "width": 2388,
+      "height": 1003
+    }
+  ],
+  "content_ratings": {
+    "DE": "16",
+    "DK": "15",
+    "FR": "U",
+    "NL": "16",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt0434409",
     "tmdb": "752",
@@ -258,6 +283,16 @@
     {
       "source": "wikidata",
       "id": "Q5890",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:V for vendetta.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:V för Vendetta logotyp.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -395,6 +430,21 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -415,6 +465,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

@@ -119,6 +119,16 @@
   ],
   "runtime_minutes": 60,
   "homepage": "http://www.dr.dk/dr1/borgen",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Borgen Logo.png",
+      "license": "Public domain",
+      "author": "DR",
+      "width": 320,
+      "height": 78
+    }
+  ],
   "external_ids": {
     "imdb": "tt1526318",
     "tmdb": "42445",
@@ -2735,6 +2745,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Borgen Logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بورغن (مسلسل)",
       "retrieved": "2026-12-06"
@@ -2873,6 +2888,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -80,6 +80,16 @@
   "biography": {
     "en": "Sir Ian Holm Cuthbert (12 September 1931 – 19 June 2020) was an English actor. After graduating from RADA (Royal Academy of Dramatic Art) and beginning his career on the British stage as a member of the Royal Shakespeare Company, he became a successful and prolific performer on television and in film. He received numerous accolades including two BAFTA Awards and a Tony Award, along with a nomination for an Academy Award. He was knighted by Queen Elizabeth II in 1998 for services to drama."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Ian Holm.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "CossieMoJo at English Wikipedia",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
   "external_ids": {
     "imdb": "nm0000453",
     "tmdb": "65",
@@ -89,6 +99,11 @@
     {
       "source": "wikidata",
       "id": "Q223091",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Ian Holm.jpg",
       "retrieved": "2026-12-12"
     },
     {
@@ -121,6 +136,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

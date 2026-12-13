@@ -161,6 +161,16 @@
     "comedy",
     "western"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Breaking Bad logo.svg",
+      "license": "Public domain",
+      "author": "AMC",
+      "width": 369,
+      "height": 220
+    }
+  ],
   "external_ids": {
     "imdb": "tt0903747",
     "tmdb": "1396",
@@ -6685,6 +6695,11 @@
       "retrieved": "2026-12-06"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Breaking Bad logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:de",
       "id": "Breaking Bad",
       "retrieved": "2026-12-06"
@@ -6755,6 +6770,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

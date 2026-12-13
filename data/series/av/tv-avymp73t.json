@@ -117,6 +117,9 @@
   ],
   "runtime_minutes": 60,
   "homepage": "http://www.hbo.com/the-pacific/",
+  "content_ratings": {
+    "DK": "15"
+  },
   "external_ids": {
     "imdb": "tt0374463",
     "tmdb": "16997",
@@ -1120,6 +1123,9 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
       "source": "wikidata"
     },
     "countries": {

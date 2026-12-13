@@ -98,6 +98,16 @@
     "drama"
   ],
   "runtime_minutes": 42,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Beauty & the Beast (2012 TV series) logo.svg",
+      "license": "Public domain",
+      "author": "CBS Studios, Inc.",
+      "width": 1009,
+      "height": 335
+    }
+  ],
   "external_ids": {
     "imdb": "tt2193041",
     "tmdb": "44606",
@@ -2205,6 +2215,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Beauty & the Beast (2012 TV series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الجميلة والوحش (مسلسل 2012)",
       "retrieved": "2026-12-07"
@@ -2365,6 +2380,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -19,6 +19,16 @@
   "gender": "female",
   "birth_date": "1983",
   "birth_place": "Nagano",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Seminci 2026 - Yukiko Sode - 2 (cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Pedro J Pacheco",
+      "width": 2162,
+      "height": 2950
+    }
+  ],
   "external_ids": {
     "imdb": "nm3176690",
     "tmdb": "1611414",
@@ -28,6 +38,11 @@
     {
       "source": "wikidata",
       "id": "Q20041015",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Seminci 2026 - Yukiko Sode - 2 (cropped).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -49,6 +64,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

@@ -99,6 +99,16 @@
     "comedy"
   ],
   "runtime_minutes": 22,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Joey (Warner Bros. television series) NBC official site logo.svg",
+      "license": "Public domain",
+      "author": "National Broadcasting Company (NBC)",
+      "width": 960,
+      "height": 508
+    }
+  ],
   "external_ids": {
     "imdb": "tt0375355",
     "tmdb": "1466",
@@ -1557,6 +1567,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Joey (Warner Bros. television series) NBC official site logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "جوي (مسلسل)",
       "retrieved": "2026-12-07"
@@ -1702,6 +1717,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

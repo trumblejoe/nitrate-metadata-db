@@ -16,6 +16,16 @@
   "gender": "female",
   "birth_date": "1984-08-20",
   "birth_place": "San Carlos",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "10.18.09RachelleLeahByLuigiNovi.jpg",
+      "license": "CC BY 3.0",
+      "author": "Nightscream",
+      "width": 1536,
+      "height": 2048
+    }
+  ],
   "external_ids": {
     "imdb": "nm2283095",
     "wikidata": "Q7279480"
@@ -25,6 +35,11 @@
       "source": "wikidata",
       "id": "Q7279480",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:10.18.09RachelleLeahByLuigiNovi.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -42,6 +57,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

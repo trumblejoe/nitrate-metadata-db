@@ -86,6 +86,16 @@
     "fantasy"
   ],
   "homepage": "http://www.starz.com/originals/ashvsevildead/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Ash vs Evil Dead.svg",
+      "license": "Public domain",
+      "author": "Original: Unknown   Vector: Gunnar.offel",
+      "width": 512,
+      "height": 248
+    }
+  ],
   "external_ids": {
     "imdb": "tt4189022",
     "tmdb": "62264",
@@ -1841,6 +1851,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Ash vs Evil Dead.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:de",
       "id": "Ash vs Evil Dead",
       "retrieved": "2026-12-07"
@@ -1959,6 +1974,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

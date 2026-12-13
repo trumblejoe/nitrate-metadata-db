@@ -157,6 +157,16 @@
     "science_fiction"
   ],
   "runtime_minutes": 42,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "FlashForward 2009 logo.svg",
+      "license": "Public domain",
+      "author": "Uploaded to Commons by Xeworlebi , self created",
+      "width": 1000,
+      "height": 100
+    }
+  ],
   "external_ids": {
     "imdb": "tt1441135",
     "tmdb": "19092",
@@ -1417,6 +1427,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:FlashForward 2009 logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "فلاش فورورد",
       "retrieved": "2026-12-06"
@@ -1557,6 +1572,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

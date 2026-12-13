@@ -25,6 +25,16 @@
   "gender": "male",
   "birth_date": "1988-06-30",
   "birth_place": "Edegem",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Adil El Arbi (2021).jpg",
+      "license": "CC0",
+      "author": "Joost Pauwels",
+      "width": 1096,
+      "height": 1277
+    }
+  ],
   "external_ids": {
     "imdb": "nm4816401",
     "tmdb": "1399841",
@@ -35,6 +45,11 @@
       "source": "wikidata",
       "id": "Q17190262",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Adil El Arbi (2021).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -55,6 +70,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

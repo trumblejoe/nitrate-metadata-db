@@ -19,6 +19,16 @@
   "gender": "male",
   "birth_date": "1964-12-21",
   "birth_place": "Hamburg",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Oliver Bokelberg at Sundance 2025.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Rosiestep",
+      "width": 128,
+      "height": 202
+    }
+  ],
   "external_ids": {
     "imdb": "nm0092575",
     "tmdb": "20268",
@@ -29,6 +39,11 @@
       "source": "wikidata",
       "id": "Q2020093",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Oliver Bokelberg at Sundance 2025.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -49,6 +64,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

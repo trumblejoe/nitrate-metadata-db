@@ -81,6 +81,16 @@
     "family"
   ],
   "runtime_minutes": 42,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Joan of Arcadia (logo).svg",
+      "license": "Public domain",
+      "author": "CBS Paramount Television /Sony Pictures Television",
+      "width": 400,
+      "height": 69
+    }
+  ],
   "external_ids": {
     "imdb": "tt0367345",
     "tmdb": "1593",
@@ -1516,6 +1526,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Joan of Arcadia (logo).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Joan z Arkádie",
       "retrieved": "2026-12-07"
@@ -1636,6 +1651,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

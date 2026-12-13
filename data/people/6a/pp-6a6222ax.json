@@ -38,6 +38,16 @@
   "biography": {
     "en": "Gavin O'Connor (born December 24, 1963) is an American film director, screenwriter, producer, playwright, and actor. He is best known for directing the films Miracle (2004), Warrior (2011), The Accountant (2016), and The Way Back (2020)."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "GavinOconnor.jpg",
+      "license": "Public domain",
+      "author": "Me",
+      "width": 408,
+      "height": 421
+    }
+  ],
   "external_ids": {
     "imdb": "nm0640334",
     "tmdb": "77003",
@@ -48,6 +58,11 @@
       "source": "wikidata",
       "id": "Q3099599",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:GavinOconnor.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -76,6 +91,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

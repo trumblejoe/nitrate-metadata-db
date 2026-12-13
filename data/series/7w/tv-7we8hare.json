@@ -150,6 +150,16 @@
     "music"
   ],
   "homepage": "https://shows.disney.com/hannah-montana",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Hannah Montana logo Black.png",
+      "license": "Public domain",
+      "author": "The Walt Disney Company",
+      "width": 484,
+      "height": 308
+    }
+  ],
   "external_ids": {
     "imdb": "tt0493093",
     "tmdb": "4610",
@@ -6815,6 +6825,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Hannah Montana logo Black.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "هانا مونتانا",
       "retrieved": "2026-12-07"
@@ -6983,6 +6998,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

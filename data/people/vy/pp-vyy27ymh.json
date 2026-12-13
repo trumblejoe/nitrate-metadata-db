@@ -7,6 +7,16 @@
     "ru": "лейтенант",
     "sv": "Löjtant"
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Red Starfleet uniform sleeve.tif",
+      "license": "CC0",
+      "author": "Smithsonian Institution",
+      "width": 5913,
+      "height": 4554
+    }
+  ],
   "external_ids": {
     "wikidata": "Q77798291"
   },
@@ -15,11 +25,19 @@
       "source": "wikidata",
       "id": "Q77798291",
       "retrieved": "2026-12-06"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Red Starfleet uniform sleeve.tif",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
     "external_ids.wikidata": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

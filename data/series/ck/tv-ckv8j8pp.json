@@ -159,6 +159,16 @@
     "comedy"
   ],
   "runtime_minutes": 25,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Golden Girls title.svg",
+      "license": "Public domain",
+      "author": "Witt/Thomas/Harris Productions (?) SVG conversion by Jbarta",
+      "width": 1965,
+      "height": 433
+    }
+  ],
   "external_ids": {
     "imdb": "tt0088526",
     "tmdb": "1678",
@@ -8987,6 +8997,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Golden Girls title.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ذا غولدن غيرلز",
       "retrieved": "2026-12-07"
@@ -9127,6 +9142,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

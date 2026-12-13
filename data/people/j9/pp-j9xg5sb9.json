@@ -16,6 +16,16 @@
   "biography": {
     "en": "Leo Emanuel Reich (born 1 August 1998) is an English comedian, actor and writer."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Leo Reich.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Marlene Landu",
+      "width": 2000,
+      "height": 3000
+    }
+  ],
   "external_ids": {
     "imdb": "nm11840969",
     "wikidata": "Q124611613"
@@ -24,6 +34,11 @@
     {
       "source": "wikidata",
       "id": "Q124611613",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Leo Reich.jpg",
       "retrieved": "2026-12-12"
     },
     {
@@ -50,6 +65,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

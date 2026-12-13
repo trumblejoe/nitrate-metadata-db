@@ -129,6 +129,32 @@
       "source": "wikidata"
     }
   ],
+  "images": [
+    {
+      "kind": "poster",
+      "file": "CasablancaPoster-Gold.jpg",
+      "license": "Public domain",
+      "author": "Bill Gold",
+      "width": 580,
+      "height": 859
+    },
+    {
+      "kind": "logo",
+      "file": "Casablanca logo.svg",
+      "license": "Public domain",
+      "author": "Original: Warner Bros. Pictures Vectorization: Logovectorizer",
+      "width": 224,
+      "height": 106
+    }
+  ],
+  "content_ratings": {
+    "DE": "6",
+    "DK": "A",
+    "FR": "U",
+    "JP": "G",
+    "NL": "6",
+    "US": "PG"
+  },
   "external_ids": {
     "imdb": "tt0034583",
     "tmdb": "289",
@@ -269,6 +295,16 @@
       "retrieved": "2026-12-06"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Casablanca logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:CasablancaPoster-Gold.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:de",
       "id": "Casablanca (Film)",
       "retrieved": "2026-12-06"
@@ -313,6 +349,24 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -330,6 +384,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

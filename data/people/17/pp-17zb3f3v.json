@@ -29,6 +29,16 @@
   "gender": "male",
   "birth_date": "1971-05-04",
   "birth_place": "Rottweil",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "MJK 68758 Aleksandar Jovanovic (Bayern-Empfang, Berlinale 2020).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Martin Kraft",
+      "width": 2701,
+      "height": 4052
+    }
+  ],
   "external_ids": {
     "imdb": "nm0431235",
     "tmdb": "5497",
@@ -39,6 +49,11 @@
       "source": "wikidata",
       "id": "Q1278867",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:MJK 68758 Aleksandar Jovanovic (Bayern-Empfang, Berlinale 2020).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -59,6 +74,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

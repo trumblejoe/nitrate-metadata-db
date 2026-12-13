@@ -69,6 +69,16 @@
     "comedy"
   ],
   "runtime_minutes": 22,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Lizzie McGuire logo.svg",
+      "license": "Public domain",
+      "author": "Disney",
+      "width": 1805,
+      "height": 815
+    }
+  ],
   "external_ids": {
     "imdb": "tt0273366",
     "tmdb": "4575",
@@ -3136,6 +3146,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Lizzie McGuire logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Lizzie McGuire",
       "retrieved": "2026-12-07"
@@ -3278,6 +3293,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

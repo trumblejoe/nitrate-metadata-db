@@ -14,6 +14,16 @@
   "gender": "male",
   "birth_date": "1996-11-20",
   "birth_place": "Cape Town",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Aidan Scott (53940643225).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "John Manard",
+      "width": 1116,
+      "height": 1489
+    }
+  ],
   "external_ids": {
     "imdb": "nm9714176",
     "tmdb": "2414242",
@@ -24,6 +34,11 @@
       "source": "wikidata",
       "id": "Q111513201",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Aidan Scott (53940643225).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -44,6 +59,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

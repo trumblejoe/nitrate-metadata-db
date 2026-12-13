@@ -111,6 +111,24 @@
     "thriller"
   ],
   "runtime_minutes": 42,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "V 2009 Intertitle.png",
+      "license": "Public domain",
+      "author": "Original uploader was Xeworlebi at en.wikipedia , transferred to Commons by Xeworlebi",
+      "width": 624,
+      "height": 352
+    },
+    {
+      "kind": "logo",
+      "file": "V (2009 TV series) logo.svg",
+      "license": "CC BY-SA 4.0",
+      "author": "American Broadcasting Company",
+      "width": 119,
+      "height": 136
+    }
+  ],
   "external_ids": {
     "imdb": "tt1307824",
     "tmdb": "21494",
@@ -1255,6 +1273,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:V (2009 TV series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:V 2009 Intertitle.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "في (مسلسل 2009)",
       "retrieved": "2026-12-06"
@@ -1395,6 +1423,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

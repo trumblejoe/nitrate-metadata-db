@@ -142,6 +142,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://disneyxd.disney.com/avengers-earths-mightiest-heroes",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Avengers Earth's Mightiest Heroes logo.svg",
+      "license": "Public domain",
+      "author": "The Walt Disney Company",
+      "width": 300,
+      "height": 147
+    }
+  ],
   "external_ids": {
     "imdb": "tt1626038",
     "tmdb": "33623",
@@ -2201,6 +2211,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Avengers Earth's Mightiest Heroes logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "المنتقمون: أقوى أبطال الأرض",
       "retrieved": "2026-12-07"
@@ -2349,6 +2364,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

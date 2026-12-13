@@ -82,6 +82,16 @@
     "comedy"
   ],
   "homepage": "https://www.apple.com/tv-pr/originals/ted-lasso/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Ted Lasso logo.svg",
+      "license": "Public domain",
+      "author": "Original: Ted Lasso / Apple TV+   Vector: SINGmeAsadSONG",
+      "width": 512,
+      "height": 74
+    }
+  ],
   "external_ids": {
     "imdb": "tt10986410",
     "tmdb": "97546",
@@ -2776,6 +2786,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Ted Lasso logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "تيد لاسو",
       "retrieved": "2026-12-07"
@@ -2909,6 +2924,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

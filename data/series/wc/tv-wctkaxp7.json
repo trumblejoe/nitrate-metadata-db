@@ -98,6 +98,16 @@
   ],
   "runtime_minutes": 49,
   "homepage": "https://www.hulu.com/marvels-runaways",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Runaways (Marvel Television) logo.svg",
+      "license": "Public domain",
+      "author": "Marvel Television",
+      "width": 834,
+      "height": 228
+    }
+  ],
   "external_ids": {
     "imdb": "tt1236246",
     "tmdb": "67466",
@@ -887,6 +897,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Runaways (Marvel Television) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Runaways (seriál)",
       "retrieved": "2026-12-07"
@@ -1030,6 +1045,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

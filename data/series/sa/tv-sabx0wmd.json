@@ -73,6 +73,16 @@
   ],
   "runtime_minutes": 43,
   "homepage": "http://www.mylifetime.com/shows/witches-of-east-end",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Witches of East End.png",
+      "license": "Public domain",
+      "author": "Lifetime",
+      "width": 478,
+      "height": 269
+    }
+  ],
   "external_ids": {
     "imdb": "tt2288064",
     "tmdb": "60557",
@@ -1156,6 +1166,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Witches of East End.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Witches of East End",
       "retrieved": "2026-12-07"
@@ -1274,6 +1289,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

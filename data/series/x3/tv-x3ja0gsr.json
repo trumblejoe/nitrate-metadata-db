@@ -121,6 +121,32 @@
   ],
   "runtime_minutes": 22,
   "homepage": "https://www.cbs.com/shows/sabrina-the-teenage-witch/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Sabrina the Teenage Witch (1996 TV series) official logo.svg",
+      "license": "Public domain",
+      "author": "Viacom Productions",
+      "width": 2048,
+      "height": 959
+    },
+    {
+      "kind": "logo",
+      "file": "Sabrina the Teenage Witch (1996 TV series) official The WB logo.svg",
+      "license": "Public domain",
+      "author": "Viacom Productions",
+      "width": 296,
+      "height": 112
+    },
+    {
+      "kind": "logo",
+      "file": "Sabrina the Teenage Witch (1996 TV series) text logo.svg",
+      "license": "Public domain",
+      "author": "Viacom Productions",
+      "width": 235,
+      "height": 93
+    }
+  ],
   "external_ids": {
     "imdb": "tt0115341",
     "tmdb": "605",
@@ -3948,8 +3974,16 @@
       "title": {
         "en": "Time After Time"
       },
+      "overview": {
+        "en": "Sabrina mixes old fashioned witchcraft with modern technology to help Zelda mend a long time broken heart, but the spell backfires altering Spellman family history and erasing Sabrina."
+      },
       "aired": "2002-03-15",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "96451",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of Sabrina the Teenage Witch episodes",
@@ -3959,6 +3993,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -5140,9 +5177,29 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "976",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q383104",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Sabrina the Teenage Witch (1996 TV series) official The WB logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Sabrina the Teenage Witch (1996 TV series) official logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Sabrina the Teenage Witch (1996 TV series) text logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -5288,6 +5345,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

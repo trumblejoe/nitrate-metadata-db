@@ -109,6 +109,24 @@
   ],
   "runtime_minutes": 54,
   "homepage": "https://www.amazon.com/gp/product/B00RSGIVVO/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Man in the High Castle logo.svg",
+      "license": "Public domain",
+      "author": "Amazon Video",
+      "width": 829,
+      "height": 224
+    },
+    {
+      "kind": "logo",
+      "file": "The Man in the High Castle title screen logo.svg",
+      "license": "Public domain",
+      "author": "Amazon Video",
+      "width": 507,
+      "height": 253
+    }
+  ],
   "external_ids": {
     "imdb": "tt1740299",
     "tmdb": "62017",
@@ -2393,6 +2411,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Man in the High Castle logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:The Man in the High Castle title screen logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الرجل في القلعة العالية (مسلسل)",
       "retrieved": "2026-12-06"
@@ -2536,6 +2564,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

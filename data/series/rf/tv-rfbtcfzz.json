@@ -112,6 +112,16 @@
     "drama"
   ],
   "runtime_minutes": 47,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Mad Men (logo).svg",
+      "license": "Public domain",
+      "author": "SVG version: Jimmy Original: AMC",
+      "width": 332,
+      "height": 69
+    }
+  ],
   "external_ids": {
     "imdb": "tt0804503",
     "tmdb": "1104",
@@ -7375,6 +7385,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Mad Men (logo).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "رجال ماد",
       "retrieved": "2026-12-06"
@@ -7525,6 +7540,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

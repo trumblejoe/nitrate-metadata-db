@@ -17,6 +17,16 @@
   "gender": "female",
   "birth_date": "1997",
   "birth_place": "Madrid",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Seminci 2026 - Houda Marrouch - 3 (cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Pedro J Pacheco",
+      "width": 1564,
+      "height": 2052
+    }
+  ],
   "external_ids": {
     "imdb": "nm16921795",
     "wikidata": "Q136333132"
@@ -25,6 +35,11 @@
     {
       "source": "wikidata",
       "id": "Q136333132",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Seminci 2026 - Houda Marrouch - 3 (cropped).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -43,6 +58,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

@@ -93,6 +93,19 @@
   "genres": [
     "drama"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "When they see us Title.png",
+      "license": "CC BY-SA 4.0",
+      "author": "إبراهيم الشعيبي",
+      "width": 326,
+      "height": 336
+    }
+  ],
+  "content_ratings": {
+    "NL": "16"
+  },
   "external_ids": {
     "imdb": "tt7137906",
     "tmdb": "81355",
@@ -126,11 +139,191 @@
       "role": "director"
     }
   ],
+  "episodes": [
+    {
+      "id": "ep-1e644p35",
+      "title": {
+        "en": "Part One"
+      },
+      "overview": {
+        "en": "In the spring of 1989, five boys of color are arrested, interrogated and coerced into confessing to the vicious attack of a woman in Central Park."
+      },
+      "aired": "2019-05-31",
+      "runtime_minutes": 64,
+      "external_ids": {
+        "tvmaze": "1619285"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1619285",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-j4em63zb",
+      "title": {
+        "en": "Part Two"
+      },
+      "overview": {
+        "en": "As the jogger case stirs tensions nationwide, the families of the boys and their lawyers prepare for a bitter legal fight against the city of New York."
+      },
+      "aired": "2019-05-31",
+      "runtime_minutes": 71,
+      "external_ids": {
+        "tvmaze": "1619286"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1619286",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-nm8cp371",
+      "title": {
+        "en": "Part Three"
+      },
+      "overview": {
+        "en": "The boys struggle with the difficult reality of life behind bars. Years later, Raymond, Antron, Yusef and Kevin return home as men to a changed world."
+      },
+      "aired": "2019-05-31",
+      "runtime_minutes": 73,
+      "external_ids": {
+        "tvmaze": "1619287"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1619287",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-wavke2h1",
+      "title": {
+        "en": "Part Four"
+      },
+      "overview": {
+        "en": "At age 16, Korey begins a brutal journey through the adult prison system. A shocking turn of events reveals the truth of the crime, long ignored."
+      },
+      "aired": "2019-05-31",
+      "runtime_minutes": 88,
+      "external_ids": {
+        "tvmaze": "1619288"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1619288",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    }
+  ],
+  "orderings": {
+    "aired": {
+      "type": "aired",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-1e644p35",
+            "ep-j4em63zb",
+            "ep-nm8cp371",
+            "ep-wavke2h1"
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
+    {
+      "source": "tvmaze",
+      "id": "30202",
+      "retrieved": "2026-12-12"
+    },
     {
       "source": "wikidata",
       "id": "Q55606843",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:When they see us Title.png",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -222,6 +415,9 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -249,8 +445,14 @@
     "genres": {
       "source": "wikidata"
     },
+    "images": {
+      "source": "wikimedia-commons"
+    },
     "networks": {
       "source": "wikidata"
+    },
+    "orderings.aired": {
+      "source": "tvmaze"
     },
     "original_language": {
       "source": "wikidata"

@@ -301,6 +301,12 @@
     "children",
     "drama"
   ],
+  "content_ratings": {
+    "DK": "7",
+    "FR": "U",
+    "HU": "12",
+    "US": "PG"
+  },
   "external_ids": {
     "imdb": "tt0245429",
     "tmdb": "129",
@@ -373,6 +379,18 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
       "source": "wikidata"
     },
     "countries": {

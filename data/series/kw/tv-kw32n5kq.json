@@ -108,6 +108,16 @@
     "drama"
   ],
   "homepage": "https://www.netflix.com/houseofcards",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "House of Cards logo.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 640,
+      "height": 136
+    }
+  ],
   "external_ids": {
     "imdb": "tt1856010",
     "tmdb": "1425",
@@ -5479,6 +5489,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:House of Cards logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بيت البطاقات",
       "retrieved": "2026-12-06"
@@ -5637,6 +5652,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

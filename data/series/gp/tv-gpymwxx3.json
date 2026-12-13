@@ -87,6 +87,16 @@
     "adventure"
   ],
   "homepage": "https://www.bbc.co.uk/programmes/m000b1v2",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "His Dark Materials TV Series Logo.svg",
+      "license": "Public domain",
+      "author": "HBO",
+      "width": 1323,
+      "height": 402
+    }
+  ],
   "external_ids": {
     "imdb": "tt5607976",
     "tmdb": "68507",
@@ -1336,6 +1346,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:His Dark Materials TV Series Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "مواده المظلمة (مسلسل تلفزيوني)",
       "retrieved": "2026-12-06"
@@ -1459,6 +1474,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

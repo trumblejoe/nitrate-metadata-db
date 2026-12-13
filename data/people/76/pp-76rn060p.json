@@ -25,6 +25,16 @@
   "gender": "male",
   "birth_date": "1986-01-04",
   "birth_place": "Vilvoorde",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Bilall Fallah (2018).jpg",
+      "license": "CC BY 3.0",
+      "author": "DWDD",
+      "width": 599,
+      "height": 799
+    }
+  ],
   "external_ids": {
     "imdb": "nm4263190",
     "tmdb": "1399842",
@@ -35,6 +45,11 @@
       "source": "wikidata",
       "id": "Q19587511",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Bilall Fallah (2018).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -55,6 +70,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

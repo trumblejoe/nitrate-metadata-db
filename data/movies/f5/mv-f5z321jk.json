@@ -284,6 +284,16 @@
     "adventure"
   ],
   "homepage": "http://pirates.disney.com/pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Pirates of the Caribbean logo.svg",
+      "license": "Public domain",
+      "author": "The Walt Disney Company",
+      "width": 300,
+      "height": 36
+    }
+  ],
   "collection": {
     "name": {
       "ar": "قراصنة الكاريبي",
@@ -318,6 +328,13 @@
       "tmdb": "295",
       "wikidata": "Q194318"
     }
+  },
+  "content_ratings": {
+    "DE": "12",
+    "DK": "11",
+    "FR": "U",
+    "NL": "12",
+    "US": "PG-13"
   },
   "external_ids": {
     "imdb": "tt0325980",
@@ -451,6 +468,11 @@
     {
       "source": "wikidata",
       "id": "Q46717",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Pirates of the Caribbean logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -596,6 +618,21 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -616,6 +653,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

@@ -161,6 +161,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://www.cartoonnetwork.com/tv_shows/eds/index.html",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Ed, Edd n Eddy.svg",
+      "license": "Public domain",
+      "author": "Cartoon Network",
+      "width": 738,
+      "height": 162
+    }
+  ],
   "external_ids": {
     "imdb": "tt0184111",
     "tmdb": "606",
@@ -1712,6 +1722,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Ed, Edd n Eddy.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "إد، إدد وإدي",
       "retrieved": "2026-12-07"
@@ -1865,6 +1880,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

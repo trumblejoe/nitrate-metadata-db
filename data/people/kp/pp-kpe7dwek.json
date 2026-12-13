@@ -22,6 +22,16 @@
   "gender": "female",
   "birth_date": "1977-08-06",
   "birth_place": "Pasadena",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Jennifer Lyons 2008.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Toglenn",
+      "width": 1873,
+      "height": 2810
+    }
+  ],
   "external_ids": {
     "imdb": "nm0529078",
     "tmdb": "63470",
@@ -32,6 +42,11 @@
       "source": "wikidata",
       "id": "Q293042",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Jennifer Lyons 2008.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -52,6 +67,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

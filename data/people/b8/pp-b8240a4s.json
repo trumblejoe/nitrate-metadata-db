@@ -21,6 +21,16 @@
   ],
   "gender": "male",
   "birth_date": "1965-11-16",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "משה זונדר.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "משה יוסף זונדר",
+      "width": 320,
+      "height": 480
+    }
+  ],
   "external_ids": {
     "imdb": "nm0957801",
     "tmdb": "1019885",
@@ -31,6 +41,11 @@
       "source": "wikidata",
       "id": "Q6840116",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:משה זונדר.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -48,6 +63,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

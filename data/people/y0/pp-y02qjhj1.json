@@ -22,6 +22,16 @@
   "gender": "male",
   "birth_date": "1978-02-07",
   "birth_place": "Ruhstorf an der Rott",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Premios Goya 2018 - Jonas Dornbach.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Carlos Delgado",
+      "width": 2000,
+      "height": 3000
+    }
+  ],
   "external_ids": {
     "imdb": "nm1548905",
     "tmdb": "583516",
@@ -31,6 +41,11 @@
     {
       "source": "wikidata",
       "id": "Q1300310",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Premios Goya 2018 - Jonas Dornbach.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -52,6 +67,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

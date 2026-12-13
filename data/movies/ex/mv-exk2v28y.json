@@ -29,6 +29,9 @@
     "drama",
     "family"
   ],
+  "content_ratings": {
+    "IE": "PG"
+  },
   "external_ids": {
     "imdb": "tt38907401",
     "tmdb": "1209723",
@@ -98,6 +101,9 @@
     }
   ],
   "provenance": {
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },

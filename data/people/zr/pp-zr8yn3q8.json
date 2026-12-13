@@ -63,6 +63,16 @@
   "biography": {
     "en": "Alik Sakharov (born May 17, 1959) is a film and television director. A former director of photography, he is an active member of the American Society of Cinematographers (ASC)."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Sakharov image.jpg",
+      "license": "CC0",
+      "author": "Harte-thompson",
+      "width": 643,
+      "height": 926
+    }
+  ],
   "external_ids": {
     "imdb": "nm0002399",
     "tmdb": "1318704",
@@ -73,6 +83,11 @@
       "source": "wikidata",
       "id": "Q4409470",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Sakharov image.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -101,6 +116,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

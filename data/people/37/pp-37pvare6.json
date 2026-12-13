@@ -13,6 +13,16 @@
   },
   "gender": "male",
   "birth_date": "1980",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Jonas Katzenstein at the 2024 Toronto International Film Festival (cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "John Sears",
+      "width": 2210,
+      "height": 2611
+    }
+  ],
   "external_ids": {
     "imdb": "nm3474579",
     "tmdb": "1650782",
@@ -22,6 +32,11 @@
     {
       "source": "wikidata",
       "id": "Q95891128",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Jonas Katzenstein at the 2024 Toronto International Film Festival (cropped).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -40,6 +55,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

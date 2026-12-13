@@ -52,6 +52,16 @@
   "biography": {
     "en": "John Rubinstein (born December 8, 1946) is an American actor, composer and director."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "John Rubinstein.jpg",
+      "license": "Public domain",
+      "author": "Melesse",
+      "width": 656,
+      "height": 925
+    }
+  ],
   "external_ids": {
     "imdb": "nm0748270",
     "tmdb": "44261",
@@ -62,6 +72,11 @@
       "source": "wikidata",
       "id": "Q1701620",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:John Rubinstein.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -90,6 +105,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

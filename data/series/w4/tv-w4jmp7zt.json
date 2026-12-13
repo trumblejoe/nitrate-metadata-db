@@ -91,6 +91,16 @@
     "adventure"
   ],
   "runtime_minutes": 60,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Fallout television series logo.svg",
+      "license": "Public domain",
+      "author": "Amazon Studios",
+      "width": 400,
+      "height": 160
+    }
+  ],
   "external_ids": {
     "imdb": "tt12637874",
     "tmdb": "106379",
@@ -1467,6 +1477,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Fallout television series logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "فول أوت (مسلسل)",
       "retrieved": "2026-12-06"
@@ -1597,6 +1612,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

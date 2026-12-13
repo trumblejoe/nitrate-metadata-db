@@ -254,6 +254,16 @@
   ],
   "runtime_minutes": 11,
   "homepage": "http://www.nick.com/rise-of-the-teenage-mutant-ninja-turtles/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Nickelodeon Rise of the Teenage Mutant Ninja Turtles.svg",
+      "license": "Public domain",
+      "author": "Viacom International Inc.",
+      "width": 1000,
+      "height": 429
+    }
+  ],
   "external_ids": {
     "imdb": "tt6601082",
     "tmdb": "81026",
@@ -3377,6 +3387,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Nickelodeon Rise of the Teenage Mutant Ninja Turtles.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "صعود سلاحف النينجا المراهقون المتحولون",
       "retrieved": "2026-12-07"
@@ -3502,6 +3517,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

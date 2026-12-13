@@ -72,6 +72,16 @@
     "comedy"
   ],
   "homepage": "http://www.hubworld.com/transformers/shows/prime",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Transformers layered text logo.png",
+      "license": "Public domain",
+      "author": "Hasbro",
+      "width": 329,
+      "height": 85
+    }
+  ],
   "external_ids": {
     "imdb": "tt1659175",
     "tmdb": "32910",
@@ -3063,6 +3073,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Transformers layered text logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ترانسفورمرز: برايم",
       "retrieved": "2026-12-07"
@@ -3208,6 +3223,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

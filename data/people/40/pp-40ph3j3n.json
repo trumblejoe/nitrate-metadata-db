@@ -56,6 +56,16 @@
   "biography": {
     "en": "Eric Keenleyside (born October 11, 1957) is a Canadian actor."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Eric Keenleyside.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Eric Keenleyside",
+      "width": 600,
+      "height": 800
+    }
+  ],
   "external_ids": {
     "imdb": "nm0444776",
     "tmdb": "2250",
@@ -66,6 +76,11 @@
       "source": "wikidata",
       "id": "Q3731491",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Eric Keenleyside.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -94,6 +109,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

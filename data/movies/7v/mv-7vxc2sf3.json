@@ -62,6 +62,13 @@
     "thriller",
     "drama"
   ],
+  "content_ratings": {
+    "BR": "16",
+    "GB": "18",
+    "HU": "16",
+    "IE": "16",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt32321285",
     "tmdb": "1299329",
@@ -165,6 +172,21 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
       "source": "wikidata"
     },
     "countries": {

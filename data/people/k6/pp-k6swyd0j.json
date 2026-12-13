@@ -21,6 +21,16 @@
   "gender": "female",
   "birth_date": "2000-04-05",
   "birth_place": "Uppsala",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Felicia Truedsson (cropped).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Frankie Fouganthin",
+      "width": 941,
+      "height": 1346
+    }
+  ],
   "external_ids": {
     "imdb": "nm4739992",
     "tmdb": "2837349",
@@ -31,6 +41,11 @@
       "source": "wikidata",
       "id": "Q115955070",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Felicia Truedsson (cropped).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -51,6 +66,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

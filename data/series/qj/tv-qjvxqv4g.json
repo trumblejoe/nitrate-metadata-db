@@ -102,6 +102,24 @@
   ],
   "runtime_minutes": 6,
   "homepage": "http://www.smeshariki.ru/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Смешарики логотип.png",
+      "license": "Public domain",
+      "author": "Студия компьютерной анимации «Петербург»",
+      "width": 600,
+      "height": 275
+    },
+    {
+      "kind": "logo",
+      "file": "Kikoriki logo.png",
+      "license": "Public domain",
+      "author": "Kikoriki",
+      "width": 233,
+      "height": 107
+    }
+  ],
   "external_ids": {
     "imdb": "tt0853174",
     "tmdb": "6589",
@@ -10931,6 +10949,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Kikoriki logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Смешарики логотип.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:de",
       "id": "Kikoriki",
       "retrieved": "2026-12-07"
@@ -11039,6 +11067,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

@@ -9,6 +9,16 @@
   "gender": "male",
   "birth_date": "1990-09-26",
   "birth_place": "Děčín",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "58th Karlovy Vary International Film Festival, Waves 31 (cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jan Beránek",
+      "width": 2706,
+      "height": 3609
+    }
+  ],
   "external_ids": {
     "imdb": "nm8777950",
     "tmdb": "2230987",
@@ -18,6 +28,11 @@
     {
       "source": "wikidata",
       "id": "Q100957860",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:58th Karlovy Vary International Film Festival, Waves 31 (cropped).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -39,6 +54,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

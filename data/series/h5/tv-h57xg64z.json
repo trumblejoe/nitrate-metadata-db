@@ -79,6 +79,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://www.nbc.com/constantine",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Constantine (Arrowverse television series) logo.svg",
+      "license": "Public domain",
+      "author": "DC Entertainment",
+      "width": 1525,
+      "height": 256
+    }
+  ],
   "external_ids": {
     "imdb": "tt3489184",
     "tmdb": "60743",
@@ -1242,6 +1252,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Constantine (Arrowverse television series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "قسطنطين (مسلسل)",
       "retrieved": "2026-12-07"
@@ -1365,6 +1380,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -123,6 +123,16 @@
     "children"
   ],
   "runtime_minutes": 25,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Disney's Hercules The Animated Series logo.png",
+      "license": "Public domain",
+      "author": "Disney Television Animation",
+      "width": 432,
+      "height": 184
+    }
+  ],
   "external_ids": {
     "imdb": "tt0138967",
     "tmdb": "2567",
@@ -3046,6 +3056,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Disney's Hercules The Animated Series logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:da",
       "id": "Herkules (tv-serie)",
       "retrieved": "2026-12-07"
@@ -3166,6 +3181,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

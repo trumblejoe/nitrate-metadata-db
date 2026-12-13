@@ -42,6 +42,11 @@
   "genres": [
     "comedy"
   ],
+  "content_ratings": {
+    "GB": "12A",
+    "IE": "12A",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt36980182",
     "tmdb": "1554956",
@@ -102,6 +107,15 @@
     }
   ],
   "provenance": {
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },

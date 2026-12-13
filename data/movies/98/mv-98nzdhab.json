@@ -313,6 +313,16 @@
     "action"
   ],
   "homepage": "http://www.thegodfather.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Godfather 2 logo.svg",
+      "license": "Public domain",
+      "author": "Paramount Pictures",
+      "width": 2000,
+      "height": 691
+    }
+  ],
   "collection": {
     "name": {
       "ar": "ثلاثية العراب",
@@ -340,6 +350,17 @@
       "tmdb": "230",
       "wikidata": "Q3225260"
     }
+  },
+  "content_ratings": {
+    "BR": "14",
+    "DE": "16",
+    "FR": "U",
+    "GB": "15",
+    "JP": "PG12",
+    "KR": "Restricted Screening",
+    "MX": "B-15",
+    "NL": "12",
+    "US": "R"
   },
   "external_ids": {
     "imdb": "tt0071562",
@@ -476,6 +497,11 @@
     {
       "source": "wikidata",
       "id": "Q184768",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Godfather 2 logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -616,6 +642,33 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -636,6 +689,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

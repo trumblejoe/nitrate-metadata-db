@@ -14,6 +14,16 @@
   "gender": "male",
   "birth_date": "1944-12-14",
   "birth_place": "Euclid",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "James Sutorius 1977 CBS Publicity.jpg",
+      "license": "Public domain",
+      "author": "CBS Photo Division",
+      "width": 1836,
+      "height": 2340
+    }
+  ],
   "external_ids": {
     "imdb": "nm0840211",
     "tmdb": "147942",
@@ -24,6 +34,11 @@
       "source": "wikidata",
       "id": "Q22673535",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:James Sutorius 1977 CBS Publicity.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -44,6 +59,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

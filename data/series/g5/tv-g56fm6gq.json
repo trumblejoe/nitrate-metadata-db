@@ -114,6 +114,16 @@
     "drama"
   ],
   "homepage": "https://abc.com/shows/the-good-doctor",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Good Doctor logo 2.svg",
+      "license": "Public domain",
+      "author": "ABC",
+      "width": 682,
+      "height": 158
+    }
+  ],
   "external_ids": {
     "imdb": "tt6470478",
     "tmdb": "71712",
@@ -6039,6 +6049,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Good Doctor logo 2.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الطبيب الطيب (مسلسل 2017)",
       "retrieved": "2026-12-06"
@@ -6197,6 +6212,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

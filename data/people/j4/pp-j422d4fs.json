@@ -14,6 +14,16 @@
   },
   "birth_date": "1978",
   "birth_place": "East Berlin",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "MJK 71363 Martin Behnke (Berlin Alexanderplatz, Berlinale 2020).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Martin Kraft",
+      "width": 4208,
+      "height": 6312
+    }
+  ],
   "external_ids": {
     "imdb": "nm2935195",
     "tmdb": "49375",
@@ -24,6 +34,11 @@
       "source": "wikidata",
       "id": "Q86467216",
       "retrieved": "2026-12-06"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:MJK 71363 Martin Behnke (Berlin Alexanderplatz, Berlinale 2020).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -41,6 +56,9 @@
     },
     "external_ids.wikidata": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

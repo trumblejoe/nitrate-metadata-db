@@ -21,6 +21,16 @@
   "gender": "female",
   "birth_date": "1989-02-06",
   "birth_place": "Gold Coast",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Джемма Форсайт.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Sasha Almaty",
+      "width": 600,
+      "height": 800
+    }
+  ],
   "external_ids": {
     "imdb": "nm2387231",
     "tmdb": "1120663",
@@ -31,6 +41,11 @@
       "source": "wikidata",
       "id": "Q16741670",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Джемма Форсайт.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -51,6 +66,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

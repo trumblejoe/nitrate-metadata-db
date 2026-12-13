@@ -82,6 +82,16 @@
     "crime"
   ],
   "runtime_minutes": 53,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Mindhunter Logo.svg",
+      "license": "Public domain",
+      "author": "Netflix",
+      "width": 1000,
+      "height": 272
+    }
+  ],
   "external_ids": {
     "imdb": "tt5290382",
     "tmdb": "67744",
@@ -1037,6 +1047,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Mindhunter Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "مايندهنتر (مسلسل)",
       "retrieved": "2026-12-06"
@@ -1177,6 +1192,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

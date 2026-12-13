@@ -26,6 +26,16 @@
   ],
   "gender": "male",
   "birth_date": "1960",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Dan Riba by Gage Skidmore.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Gage Skidmore",
+      "width": 1423,
+      "height": 1864
+    }
+  ],
   "external_ids": {
     "imdb": "nm0722713",
     "tmdb": "34921",
@@ -36,6 +46,11 @@
       "source": "wikidata",
       "id": "Q534743",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Dan Riba by Gage Skidmore.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -53,6 +68,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

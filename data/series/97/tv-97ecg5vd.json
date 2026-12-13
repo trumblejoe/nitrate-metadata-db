@@ -95,6 +95,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "http://freeform.go.com/shows/siren",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Siren (2018).png",
+      "license": "Public domain",
+      "author": "Logopedia, Freeform",
+      "width": 800,
+      "height": 310
+    }
+  ],
   "external_ids": {
     "imdb": "tt5615700",
     "tmdb": "71886",
@@ -1215,6 +1225,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Siren (2018).png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "صفارة الإنذار (سلسلة)",
       "retrieved": "2026-12-07"
@@ -1343,6 +1358,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

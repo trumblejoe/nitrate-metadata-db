@@ -239,6 +239,16 @@
     "comedy"
   ],
   "homepage": "https://www.pixar.com/feature-films/monsters-inc",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Monsters, Inc. logo.svg",
+      "license": "Public domain",
+      "author": "The Walt Disney Company",
+      "width": 300,
+      "height": 39
+    }
+  ],
   "collection": {
     "name": {
       "ar": "قائمة أفلام بيكسار",
@@ -269,6 +279,18 @@
     "external_ids": {
       "wikidata": "Q2732470"
     }
+  },
+  "content_ratings": {
+    "DE": "6",
+    "DK": "7",
+    "ES": "A",
+    "FR": "U",
+    "GB": "U",
+    "JP": "G",
+    "KR": "ALL",
+    "MX": "AA",
+    "NL": "AL",
+    "US": "G"
   },
   "external_ids": {
     "imdb": "tt0198781",
@@ -321,6 +343,11 @@
     {
       "source": "wikidata",
       "id": "Q187726",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Monsters, Inc. logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -466,6 +493,36 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -486,6 +543,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

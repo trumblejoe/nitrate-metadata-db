@@ -80,6 +80,16 @@
   "biography": {
     "en": "Sir Arthur Charles Clarke (16 December 1917 – 19 March 2008) was an English science fiction writer, inventor, undersea explorer and TV series host."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Arthur C. Clarke 1965.jpg",
+      "license": "CC BY 2.0",
+      "author": "ITU Pictures",
+      "width": 1024,
+      "height": 689
+    }
+  ],
   "external_ids": {
     "imdb": "nm0002009",
     "tmdb": "241",
@@ -89,6 +99,11 @@
     {
       "source": "wikidata",
       "id": "Q47087",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Arthur C. Clarke 1965.jpg",
       "retrieved": "2026-12-12"
     },
     {
@@ -121,6 +136,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

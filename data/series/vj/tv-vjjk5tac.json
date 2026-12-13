@@ -94,6 +94,16 @@
   ],
   "runtime_minutes": 55,
   "homepage": "http://www.hbo.com/the-sopranos",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Sopranos promotional logo.svg",
+      "license": "Public domain",
+      "author": "HBO, Chase Films",
+      "width": 3396,
+      "height": 1016
+    }
+  ],
   "external_ids": {
     "imdb": "tt0141842",
     "tmdb": "1398",
@@ -7728,6 +7738,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Sopranos promotional logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "آل سوبرانو",
       "retrieved": "2026-12-06"
@@ -7881,6 +7896,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

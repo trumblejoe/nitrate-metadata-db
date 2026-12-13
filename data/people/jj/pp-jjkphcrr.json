@@ -31,6 +31,16 @@
   "gender": "female",
   "birth_date": "1998-11-28",
   "birth_place": "New York City",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Olivia Nikkanen at the 2025 Sundance Film Festival (cropped).jpg",
+      "license": "CC BY 4.0",
+      "author": "Everwest",
+      "width": 1492,
+      "height": 1991
+    }
+  ],
   "external_ids": {
     "imdb": "nm4070375",
     "tmdb": "1568047",
@@ -41,6 +51,11 @@
       "source": "wikidata",
       "id": "Q89152193",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Olivia Nikkanen at the 2025 Sundance Film Festival (cropped).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -61,6 +76,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

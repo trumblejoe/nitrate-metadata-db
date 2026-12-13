@@ -119,6 +119,16 @@
     "science_fiction"
   ],
   "homepage": "https://www.startrek.com/en-un/series/star-trek-strange-new-worlds",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Star Trek SNW logo.svg",
+      "license": "Public domain",
+      "author": "Vilnisr",
+      "width": 723,
+      "height": 156
+    }
+  ],
   "external_ids": {
     "imdb": "tt12327578",
     "tmdb": "103516",
@@ -4438,6 +4448,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Star Trek SNW logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ستار تريك: عوالم جديدة غريبة",
       "retrieved": "2026-12-07"
@@ -4586,6 +4601,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

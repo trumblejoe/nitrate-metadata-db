@@ -129,6 +129,16 @@
   ],
   "runtime_minutes": 21,
   "homepage": "https://www.nbc.com/30-rock",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "30rock.svg",
+      "license": "Public domain",
+      "author": "NBC Universal",
+      "width": 512,
+      "height": 75
+    }
+  ],
   "external_ids": {
     "imdb": "tt0496424",
     "tmdb": "4608",
@@ -11513,6 +11523,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:30rock.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "30 روك",
       "retrieved": "2026-12-07"
@@ -11676,6 +11691,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

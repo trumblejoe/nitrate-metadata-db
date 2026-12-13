@@ -17,6 +17,16 @@
   "gender": "male",
   "birth_date": "1966-03-10",
   "birth_place": "Noginsk",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Герасимов Александр Петрович кинопродюсер на 33 фестивале Россия 1 октября 2022 года.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Иван Абатуров",
+      "width": 952,
+      "height": 802
+    }
+  ],
   "external_ids": {
     "imdb": "nm0314041",
     "tmdb": "1240133",
@@ -27,6 +37,11 @@
       "source": "wikidata",
       "id": "Q28177550",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Герасимов Александр Петрович кинопродюсер на 33 фестивале Россия 1 октября 2022 года.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -47,6 +62,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

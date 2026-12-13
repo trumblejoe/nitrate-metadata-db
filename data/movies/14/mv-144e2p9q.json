@@ -190,6 +190,16 @@
     "fantasy"
   ],
   "homepage": "https://www.pixar.com/feature-films/up",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Up (2009 film) logo.svg",
+      "license": "Public domain",
+      "author": "Pixar",
+      "width": 300,
+      "height": 117
+    }
+  ],
   "collection": {
     "name": {
       "ar": "قائمة أفلام بيكسار",
@@ -220,6 +230,13 @@
     "external_ids": {
       "wikidata": "Q2732470"
     }
+  },
+  "content_ratings": {
+    "DE": "0",
+    "DK": "7",
+    "FR": "U",
+    "NL": "6",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt1049413",
@@ -256,6 +273,11 @@
     {
       "source": "wikidata",
       "id": "Q174811",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Up (2009 film) logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -401,6 +423,21 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -421,6 +458,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

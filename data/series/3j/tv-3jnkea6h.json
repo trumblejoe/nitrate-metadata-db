@@ -78,6 +78,16 @@
   "genres": [
     "drama"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Morning Show.svg",
+      "license": "Public domain",
+      "author": "Original: Apple Inc.   Vector: Limmidy",
+      "width": 512,
+      "height": 155
+    }
+  ],
   "external_ids": {
     "imdb": "tt7203552",
     "tmdb": "90282",
@@ -2476,6 +2486,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Morning Show.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "البرنامج الصباحي",
       "retrieved": "2026-12-06"
@@ -2606,6 +2621,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

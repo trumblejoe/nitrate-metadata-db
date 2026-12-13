@@ -36,6 +36,16 @@
     }
   ],
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "RobSeidenglanzII.jpg",
+      "license": "CC0",
+      "author": "Harwell Harris",
+      "width": 3024,
+      "height": 4032
+    }
+  ],
   "external_ids": {
     "imdb": "nm1032600",
     "tmdb": "1417895",
@@ -46,6 +56,11 @@
       "source": "wikidata",
       "id": "Q66838249",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:RobSeidenglanzII.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -60,6 +75,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

@@ -86,6 +86,22 @@
     "comedy",
     "drama"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "I Swear (film) - logo.png",
+      "license": "Public domain",
+      "author": "Tempo Productions, One Story High",
+      "width": 589,
+      "height": 117
+    }
+  ],
+  "content_ratings": {
+    "HU": "16",
+    "IE": "15A",
+    "NL": "12",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt31514146",
     "tmdb": "1317149",
@@ -224,6 +240,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:I Swear (film) - logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أقسم",
       "retrieved": "2026-12-12"
@@ -318,6 +339,18 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -335,6 +368,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

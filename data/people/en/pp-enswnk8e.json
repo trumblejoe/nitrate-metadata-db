@@ -18,6 +18,16 @@
   "gender": "male",
   "birth_date": "1961-11-16",
   "birth_place": "Orange",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "BrunoAmato.png",
+      "license": "CC BY-SA 4.0",
+      "author": "Matt Stasi",
+      "width": 1076,
+      "height": 1132
+    }
+  ],
   "external_ids": {
     "imdb": "nm1106793",
     "tmdb": "168829",
@@ -28,6 +38,11 @@
       "source": "wikidata",
       "id": "Q16148950",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:BrunoAmato.png",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -48,6 +63,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

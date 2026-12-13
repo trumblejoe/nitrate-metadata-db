@@ -79,6 +79,16 @@
     "animation"
   ],
   "runtime_minutes": 24,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Castlevania-logo.png",
+      "license": "Public domain",
+      "author": "Konami Digital Entertainment Co. LTD",
+      "width": 800,
+      "height": 310
+    }
+  ],
   "external_ids": {
     "imdb": "tt6517102",
     "tmdb": "71024",
@@ -1064,6 +1074,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Castlevania-logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "كاسلفينيا (مسلسل تلفزيوني)",
       "retrieved": "2026-12-06"
@@ -1194,6 +1209,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -26,6 +26,16 @@
     }
   ],
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Patrick Currie.jpg",
+      "license": "CC BY 2.0",
+      "author": "Brad B from Everett, USA",
+      "width": 2397,
+      "height": 2936
+    }
+  ],
   "external_ids": {
     "imdb": "nm0192959",
     "tmdb": "1678985",
@@ -36,6 +46,11 @@
       "source": "wikidata",
       "id": "Q369545",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Patrick Currie.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -50,6 +65,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

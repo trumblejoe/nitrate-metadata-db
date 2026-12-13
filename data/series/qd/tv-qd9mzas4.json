@@ -78,6 +78,16 @@
   "genres": [
     "horror"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Ratched (Ryan Murphy TV series) logo.svg",
+      "license": "Public domain",
+      "author": "Ryan Murphy Television",
+      "width": 400,
+      "height": 111
+    }
+  ],
   "external_ids": {
     "imdb": "tt7423538",
     "tmdb": "81354",
@@ -421,6 +431,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Ratched (Ryan Murphy TV series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "راتشيد (مسلسل)",
       "retrieved": "2026-12-07"
@@ -551,6 +566,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

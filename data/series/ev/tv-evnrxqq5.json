@@ -120,6 +120,16 @@
   ],
   "runtime_minutes": 47,
   "homepage": "https://disneyplusoriginals.disney.com/show/andor",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Andor.svg",
+      "license": "Public domain",
+      "author": "Scholarlyhexes",
+      "width": 512,
+      "height": 229
+    }
+  ],
   "external_ids": {
     "imdb": "tt9253284",
     "tmdb": "83867",
@@ -2190,6 +2200,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Andor.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أندور (مسلسل)",
       "retrieved": "2026-12-06"
@@ -2343,6 +2358,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

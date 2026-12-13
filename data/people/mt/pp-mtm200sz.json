@@ -23,6 +23,16 @@
   "gender": "female",
   "birth_date": "1995-08-30",
   "birth_place": "Laval",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Anaëlle Duguet.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "R barreau",
+      "width": 2851,
+      "height": 4096
+    }
+  ],
   "external_ids": {
     "imdb": "nm9421856",
     "tmdb": "3215842",
@@ -33,6 +43,11 @@
       "source": "wikidata",
       "id": "Q53599357",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Anaëlle Duguet.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -53,6 +68,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

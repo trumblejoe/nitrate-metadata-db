@@ -175,6 +175,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "https://www.baywatch.com",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Baywatch-logo.svg",
+      "license": "Public domain",
+      "author": "Baywatch",
+      "width": 1138,
+      "height": 362
+    }
+  ],
   "external_ids": {
     "imdb": "tt0096542",
     "tmdb": "4386",
@@ -12842,6 +12852,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Baywatch-logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بيواتش",
       "retrieved": "2026-12-06"
@@ -13010,6 +13025,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

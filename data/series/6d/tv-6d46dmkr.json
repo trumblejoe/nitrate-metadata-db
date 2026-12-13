@@ -68,6 +68,16 @@
     "fantasy"
   ],
   "runtime_minutes": 42,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Sliders Logo.png",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 637,
+      "height": 477
+    }
+  ],
   "external_ids": {
     "imdb": "tt0112167",
     "tmdb": "1649",
@@ -2807,6 +2817,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Sliders Logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Cesta do neznáma",
       "retrieved": "2026-12-07"
@@ -2922,6 +2937,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

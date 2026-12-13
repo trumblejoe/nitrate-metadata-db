@@ -132,6 +132,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://www.nbc.com/classic-tv/miami-vice",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Miami Vice.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 800,
+      "height": 350
+    }
+  ],
   "external_ids": {
     "imdb": "tt0086759",
     "tmdb": "1908",
@@ -5322,6 +5332,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Miami Vice.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ميامي فايس",
       "retrieved": "2026-12-06"
@@ -5480,6 +5495,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

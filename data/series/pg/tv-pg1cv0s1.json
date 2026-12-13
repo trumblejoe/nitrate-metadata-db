@@ -118,6 +118,16 @@
   ],
   "runtime_minutes": 50,
   "homepage": "https://www.sho.com/the-borgias",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Borgias (Take 5 Productions) logo.svg",
+      "license": "Public domain",
+      "author": "Take 5 Productions",
+      "width": 554,
+      "height": 129
+    }
+  ],
   "external_ids": {
     "imdb": "tt1582457",
     "tmdb": "33025",
@@ -1061,6 +1071,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Borgias (Take 5 Productions) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "البورجياس",
       "retrieved": "2026-12-06"
@@ -1199,6 +1214,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

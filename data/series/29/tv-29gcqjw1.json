@@ -185,6 +185,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "http://www.cannell.com/tv-show-detail/1/the-a-team.html",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The A-Team press logo.svg",
+      "license": "Public domain",
+      "author": "Stephen J. Cannell Productions / Universal (originally NBC )",
+      "width": 305,
+      "height": 92
+    }
+  ],
   "external_ids": {
     "imdb": "tt0084967",
     "tmdb": "1516",
@@ -5800,6 +5810,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The A-Team press logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "فريق النخبة",
       "retrieved": "2026-12-06"
@@ -5948,6 +5963,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

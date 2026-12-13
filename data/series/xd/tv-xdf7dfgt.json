@@ -76,6 +76,16 @@
     "crime"
   ],
   "homepage": "http://www.fxnetworks.com/fargo",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Fargo (TV logo).svg",
+      "license": "Public domain",
+      "author": "FX Networks",
+      "width": 1091,
+      "height": 540
+    }
+  ],
   "external_ids": {
     "imdb": "tt2802850",
     "tmdb": "60622",
@@ -3517,6 +3527,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Fargo (TV logo).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "فارغو (مسلسل)",
       "retrieved": "2026-12-06"
@@ -3660,6 +3675,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

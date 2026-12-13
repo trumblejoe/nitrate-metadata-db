@@ -222,7 +222,15 @@
         "en": "After Love",
         "es": "After Love"
       },
+      "overview": {
+        "en": "Cameron's resurfaced trauma bursts in at an illegal street race. The plan enters a new phase as the gang flees the police, who are hot on their heels."
+      },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2648065",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "Berlin (Spanish TV series)",
@@ -230,6 +238,9 @@
         }
       ],
       "provenance": {
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikipedia:en"
         },
@@ -515,6 +526,11 @@
     }
   },
   "sources": [
+    {
+      "source": "tvmaze",
+      "id": "59241",
+      "retrieved": "2026-12-12"
+    },
     {
       "source": "wikidata",
       "id": "Q109850709",

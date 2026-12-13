@@ -36,6 +36,15 @@
   "biography": {
     "en": "Richard Quine (November 12, 1920 – June 10, 1989) was an American director, actor, and singer."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Richard Quine (1942).jpg",
+      "license": "Public domain",
+      "width": 320,
+      "height": 236
+    }
+  ],
   "external_ids": {
     "imdb": "nm0703689",
     "tmdb": "18907",
@@ -46,6 +55,11 @@
       "source": "wikidata",
       "id": "Q919750",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Richard Quine (1942).jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -77,6 +91,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

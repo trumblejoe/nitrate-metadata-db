@@ -103,6 +103,16 @@
     "family"
   ],
   "homepage": "https://movies.disney.com/mulan",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Mulan Logo Black.svg",
+      "license": "Public domain",
+      "author": "Walt Disney Animation Studios",
+      "width": 261,
+      "height": 93
+    }
+  ],
   "collection": {
     "name": {
       "ar": "أفلام استديوهات والت ديزني للرسوم المتحركة",
@@ -120,6 +130,17 @@
     "external_ids": {
       "wikidata": "Q56070713"
     }
+  },
+  "content_ratings": {
+    "DE": "0",
+    "DK": "7",
+    "FR": "U",
+    "GB": "U",
+    "JP": "G",
+    "KR": "ALL",
+    "MX": "A",
+    "NL": "6",
+    "US": "G"
   },
   "external_ids": {
     "imdb": "tt0120762",
@@ -176,6 +197,11 @@
     {
       "source": "wikidata",
       "id": "Q537407",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Mulan Logo Black.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -321,6 +347,33 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -341,6 +394,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

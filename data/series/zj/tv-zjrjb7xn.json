@@ -180,6 +180,16 @@
   ],
   "runtime_minutes": 30,
   "homepage": "http://barney.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Barney & Friends logo.svg",
+      "license": "Public domain",
+      "author": "Lyons Partnership L.P.",
+      "width": 335,
+      "height": 191
+    }
+  ],
   "external_ids": {
     "imdb": "tt0144701",
     "tmdb": "4887",
@@ -7556,6 +7566,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Barney & Friends logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بارني والأصدقاء",
       "retrieved": "2026-12-07"
@@ -7719,6 +7734,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

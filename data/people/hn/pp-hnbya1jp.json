@@ -63,6 +63,16 @@
   "biography": {
     "en": "Douglas Noël Adams (11 March 1952 – 11 May 2001) was an English author, humourist, and screenwriter. He wrote The Hitchhiker's Guide to the Galaxy, which originated in 1978 as a BBC radio comedy, before developing into a \"trilogy of five books\" that sold more than 14 million copies in his lifetime. He also adapted it into a 1981 television series, a 1984 video game and a 2005 feature film."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Douglas adams portrait.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Michael Hughes",
+      "width": 600,
+      "height": 386
+    }
+  ],
   "external_ids": {
     "imdb": "nm0010930",
     "tmdb": "52843",
@@ -73,6 +83,11 @@
       "source": "wikidata",
       "id": "Q42",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Douglas adams portrait.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -104,6 +119,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

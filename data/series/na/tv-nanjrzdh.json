@@ -137,6 +137,16 @@
   ],
   "runtime_minutes": 25,
   "homepage": "http://movies.disney.com/quack-pack",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Quack Pack Logo.png",
+      "license": "Public domain",
+      "author": "Quack Pack and all characters are owned by The Walt Disney Company .",
+      "width": 685,
+      "height": 462
+    }
+  ],
   "external_ids": {
     "imdb": "tt0136658",
     "tmdb": "1863",
@@ -1302,6 +1312,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Quack Pack Logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "شلة بط",
       "retrieved": "2026-12-07"
@@ -1440,6 +1455,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

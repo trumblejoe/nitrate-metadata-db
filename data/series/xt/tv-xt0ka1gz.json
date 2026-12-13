@@ -68,6 +68,16 @@
     "drama"
   ],
   "runtime_minutes": 43,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Nikita 2010 logo.svg",
+      "license": "Public domain",
+      "author": "Uploaded to Commons by Xeworlebi , self created",
+      "width": 1000,
+      "height": 150
+    }
+  ],
   "external_ids": {
     "imdb": "tt1592154",
     "tmdb": "32868",
@@ -4500,6 +4510,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Nikita 2010 logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "نيكيتا (مسلسل)",
       "retrieved": "2026-12-06"
@@ -4632,6 +4647,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -80,6 +80,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://www.cbs.com/shows/ncis-new-orleans",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "NCIS New Orleans logo.svg",
+      "license": "Public domain",
+      "author": "SVG: Depthfield Logo: CBS",
+      "width": 248,
+      "height": 97
+    }
+  ],
   "external_ids": {
     "imdb": "tt3560084",
     "tmdb": "61387",
@@ -3600,6 +3610,9 @@
         "de": "Befehl ist Befehl",
         "en": "The Last Stand"
       },
+      "overview": {
+        "en": "Pride's longtime friend, state and military attorney Rita Devereaux, asks NCIS to investigate the disappearance of a JAG lawyer who specializes in classified cases and volunteers at a private military academy"
+      },
       "aired": "2017-03-07",
       "external_ids": {
         "imdb": "tt6523010",
@@ -3612,6 +3625,11 @@
         }
       ],
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1060996",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q109830728",
@@ -3630,6 +3648,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -8865,9 +8886,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "45",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q16802335",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:NCIS New Orleans logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -9013,6 +9044,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -54,6 +54,16 @@
   "biography": {
     "en": "Barry Mann (born Barry Imberman; February 9, 1939) is an American songwriter and musician, and was part of a successful songwriting partnership with his wife, Cynthia Weil."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Barry Mann.png",
+      "license": "Public domain",
+      "author": "RCA Records",
+      "width": 775,
+      "height": 755
+    }
+  ],
   "external_ids": {
     "imdb": "nm0542656",
     "wikidata": "Q809067"
@@ -62,6 +72,11 @@
     {
       "source": "wikidata",
       "id": "Q809067",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Barry Mann.png",
       "retrieved": "2026-12-12"
     },
     {
@@ -88,6 +103,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

@@ -63,6 +63,16 @@
   "biography": {
     "en": "Elizabeth Sarnoff is an American television writer and producer."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Elizabeth Sarnoff by Gage Skidmore.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Gage Skidmore",
+      "width": 1680,
+      "height": 2358
+    }
+  ],
   "external_ids": {
     "imdb": "nm0765438",
     "tmdb": "167784",
@@ -73,6 +83,11 @@
       "source": "wikidata",
       "id": "Q1134799",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Elizabeth Sarnoff by Gage Skidmore.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -95,6 +110,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

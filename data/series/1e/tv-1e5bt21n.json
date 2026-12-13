@@ -201,6 +201,16 @@
   ],
   "runtime_minutes": 30,
   "homepage": "https://www.hbo.com/sex-and-the-city",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Böyük şəhərdə seks.png",
+      "license": "Public domain",
+      "author": "Keete 37",
+      "width": 800,
+      "height": 310
+    }
+  ],
   "external_ids": {
     "imdb": "tt0159206",
     "tmdb": "105",
@@ -6107,6 +6117,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Böyük şəhərdə seks.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الجنس والمدينة",
       "retrieved": "2026-12-07"
@@ -6275,6 +6290,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

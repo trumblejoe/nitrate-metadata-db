@@ -83,6 +83,16 @@
     "thriller"
   ],
   "homepage": "https://www.whoismrrobot.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "MR Robot.svg",
+      "license": "Public domain",
+      "author": "USA Network",
+      "width": 1975,
+      "height": 442
+    }
+  ],
   "external_ids": {
     "imdb": "tt4158110",
     "tmdb": "62560",
@@ -3179,6 +3189,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:MR Robot.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "السيد روبوت",
       "retrieved": "2026-12-06"
@@ -3327,6 +3342,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

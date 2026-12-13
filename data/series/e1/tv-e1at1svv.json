@@ -98,6 +98,16 @@
     "drama"
   ],
   "homepage": "http://www.hbo.com/the-newsroom/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Thenewsroom.jpg",
+      "license": "CC BY 3.0",
+      "author": "TheBrailovsky",
+      "width": 600,
+      "height": 317
+    }
+  ],
   "external_ids": {
     "imdb": "tt1870479",
     "tmdb": "15621",
@@ -1716,6 +1726,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Thenewsroom.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "غرفة الأخبار (مسلسل أمريكي)",
       "retrieved": "2026-12-06"
@@ -1854,6 +1869,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

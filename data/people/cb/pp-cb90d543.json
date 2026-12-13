@@ -80,6 +80,16 @@
   "biography": {
     "en": "Ludwig van Beethoven (baptised 17 December 1770 – 26 March 1827) was a German composer and pianist. A seminal figure in the history of music, his personal style was a key driver of the transition from Classical to Romantic music. He expanded instrumental forms such as the symphony, the piano sonata, and the string quartet. Beethoven is widely revered as one of the greatest composers of all time, and his compositions are among the most performed in the world."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Beethoven.jpg",
+      "license": "Public domain",
+      "author": "Joseph Karl Stieler",
+      "width": 1200,
+      "height": 1443
+    }
+  ],
   "external_ids": {
     "imdb": "nm0002727",
     "tmdb": "2522",
@@ -89,6 +99,11 @@
     {
       "source": "wikidata",
       "id": "Q255",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Beethoven.jpg",
       "retrieved": "2026-12-12"
     },
     {
@@ -121,6 +136,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

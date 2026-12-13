@@ -69,6 +69,10 @@
     "comedy",
     "crime"
   ],
+  "content_ratings": {
+    "HU": "16",
+    "IE": "15A"
+  },
   "external_ids": {
     "imdb": "tt36491632",
     "tmdb": "1462322",
@@ -139,6 +143,12 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
       "source": "wikidata"
     },
     "countries": {

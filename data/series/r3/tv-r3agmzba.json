@@ -112,6 +112,16 @@
   ],
   "runtime_minutes": 11,
   "homepage": "https://www.cartoonnetwork.co.uk/show/the-powerpuff-girls",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Powerpuff Girls (2016) reboot logo.svg",
+      "license": "Public domain",
+      "author": "Cartoon Network",
+      "width": 512,
+      "height": 220
+    }
+  ],
   "external_ids": {
     "imdb": "tt4718304",
     "tmdb": "66149",
@@ -5028,6 +5038,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Powerpuff Girls (2016) reboot logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "فتيات القوة (مسلسل تلفزيوني 2016)",
       "retrieved": "2026-12-07"
@@ -5151,6 +5166,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

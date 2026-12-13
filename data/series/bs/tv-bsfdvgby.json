@@ -148,6 +148,24 @@
   ],
   "runtime_minutes": 44,
   "homepage": "http://www.dawsonscreek.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Dawson's Creek (Sony Pictures Television) logo.svg",
+      "license": "Public domain",
+      "author": "Sony Pictures Television",
+      "width": 807,
+      "height": 101
+    },
+    {
+      "kind": "logo",
+      "file": "Dawson's Creek (Sony Pictures Television) logo (2).svg",
+      "license": "Public domain",
+      "author": "Sony Pictures Television",
+      "width": 821,
+      "height": 105
+    }
+  ],
   "external_ids": {
     "imdb": "tt0118300",
     "tmdb": "2327",
@@ -6260,12 +6278,20 @@
         "de": "Lieben heißt Leben – Teil 2",
         "en": "All Good Things..."
       },
+      "overview": {
+        "en": "The gang rallies around one of their own as they face a major health concern."
+      },
       "aired": "2003-05-14",
       "external_ids": {
         "imdb": "tt0555075",
         "wikidata": "Q114520238"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "78752",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114520238",
@@ -6281,6 +6307,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -6458,9 +6487,24 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "845",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q461357",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Dawson's Creek (Sony Pictures Television) logo (2).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Dawson's Creek (Sony Pictures Television) logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:cs",
@@ -6606,6 +6650,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

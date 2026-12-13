@@ -30,6 +30,16 @@
   "biography": {
     "en": "John Ales is an American actor."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "John Ales by Gage Skidmore.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Gage Skidmore",
+      "width": 1744,
+      "height": 2536
+    }
+  ],
   "external_ids": {
     "imdb": "nm0018099",
     "tmdb": "64343",
@@ -40,6 +50,11 @@
       "source": "wikidata",
       "id": "Q727024",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:John Ales by Gage Skidmore.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -68,6 +83,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

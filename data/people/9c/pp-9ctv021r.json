@@ -8,6 +8,16 @@
   "gender": "male",
   "birth_date": "1978-03-16",
   "birth_place": "Montreal",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "GuillaumeLespérance.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vrguay17",
+      "width": 1117,
+      "height": 1465
+    }
+  ],
   "external_ids": {
     "imdb": "nm2293770",
     "tmdb": "1676649",
@@ -17,6 +27,11 @@
     {
       "source": "wikidata",
       "id": "Q60198948",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:GuillaumeLespérance.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -38,6 +53,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

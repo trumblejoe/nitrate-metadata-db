@@ -6,6 +6,16 @@
   },
   "gender": "female",
   "birth_date": "1979-05-07",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Crystal Chesney-Thompson by Gage Skidmore.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Gage Skidmore",
+      "width": 1728,
+      "height": 2176
+    }
+  ],
   "external_ids": {
     "imdb": "nm1434884",
     "tmdb": "1113192",
@@ -16,6 +26,11 @@
       "source": "wikidata",
       "id": "Q118141553",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Crystal Chesney-Thompson by Gage Skidmore.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -33,6 +48,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

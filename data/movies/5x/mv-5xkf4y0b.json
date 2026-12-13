@@ -153,6 +153,16 @@
     "comedy"
   ],
   "homepage": "https://www.dreamworks.com/movies/madagascar",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Madagascar logo.png",
+      "license": "Public domain",
+      "author": "DreamWorks Animation",
+      "width": 1670,
+      "height": 550
+    }
+  ],
   "collection": {
     "name": {
       "ar": "أفلام الرسوم المتحركة لدريم ووركس أنيميشن",
@@ -166,6 +176,15 @@
     "external_ids": {
       "wikidata": "Q26196748"
     }
+  },
+  "content_ratings": {
+    "DE": "0",
+    "DK": "A",
+    "ES": "A",
+    "FR": "U",
+    "GB": "U",
+    "NL": "6",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt0351283",
@@ -206,6 +225,11 @@
     {
       "source": "wikidata",
       "id": "Q174555",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Madagascar logo.png",
       "retrieved": "2026-12-12"
     },
     {
@@ -351,6 +375,27 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -371,6 +416,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

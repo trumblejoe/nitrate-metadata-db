@@ -79,6 +79,16 @@
   "biography": {
     "en": "Hans Florian Zimmer (born 12 September 1957) is a German film composer and music producer. He has received numerous accolades including two Academy Awards, a BAFTA Award, three Golden Globe Awards, and five Grammy Awards, as well as nominations for seven Primetime Emmy Awards. Zimmer was also named one of the Top 100 Living Geniuses by The Daily Telegraph in 2007."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Hans-Zimmer-profile.jpg",
+      "license": "CC BY 3.0",
+      "author": "ColliderVideo . Uploader cropped.",
+      "width": 512,
+      "height": 680
+    }
+  ],
   "external_ids": {
     "imdb": "nm0001877",
     "tmdb": "947",
@@ -89,6 +99,11 @@
       "source": "wikidata",
       "id": "Q76364",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Hans-Zimmer-profile.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -117,6 +132,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

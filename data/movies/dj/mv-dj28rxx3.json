@@ -48,6 +48,10 @@
   "genres": [
     "science_fiction"
   ],
+  "content_ratings": {
+    "HU": "16",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt12616480",
     "tmdb": "916728",
@@ -140,6 +144,12 @@
     }
   ],
   "provenance": {
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },

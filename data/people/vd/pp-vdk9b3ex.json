@@ -16,6 +16,16 @@
   "gender": "female",
   "birth_date": "1945-10-28",
   "birth_place": "Montreal",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Louise Deschâtelets dans《La souricière d'Agatha Chrisitie》.jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser",
+      "width": 530,
+      "height": 1017
+    }
+  ],
   "external_ids": {
     "imdb": "nm0221048",
     "tmdb": "1691762",
@@ -25,6 +35,11 @@
     {
       "source": "wikidata",
       "id": "Q3263726",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Louise Deschâtelets dans《La souricière d'Agatha Chrisitie》.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -46,6 +61,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

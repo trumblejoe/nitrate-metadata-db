@@ -18,6 +18,16 @@
   "gender": "male",
   "birth_date": "1961-08-02",
   "birth_place": "Épinal",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Didier FROEHLY.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Guntherprod",
+      "width": 1125,
+      "height": 1479
+    }
+  ],
   "external_ids": {
     "wikidata": "Q3027017"
   },
@@ -25,6 +35,11 @@
     {
       "source": "wikidata",
       "id": "Q3027017",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Didier FROEHLY.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -40,6 +55,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

@@ -143,6 +143,24 @@
     "science_fiction"
   ],
   "runtime_minutes": 40,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Smallville 2001 logo.svg",
+      "license": "Public domain",
+      "author": "Uploaded to Commons by Xeworlebi , self created",
+      "width": 1000,
+      "height": 228
+    },
+    {
+      "kind": "logo",
+      "file": "Smallville (The WB promotional logo).svg",
+      "license": "Public domain",
+      "author": "Warner Bros. Television and Tollin/Robbins Production",
+      "width": 928,
+      "height": 209
+    }
+  ],
   "external_ids": {
     "imdb": "tt0279600",
     "tmdb": "4604",
@@ -14576,6 +14594,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Smallville (The WB promotional logo).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Smallville 2001 logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "سمولفيل",
       "retrieved": "2026-12-06"
@@ -14736,6 +14764,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

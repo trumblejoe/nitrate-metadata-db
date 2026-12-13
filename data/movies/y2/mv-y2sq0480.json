@@ -201,6 +201,22 @@
       "key": "vI-lAIY2Iok"
     }
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Slumdog-logo.svg",
+      "license": "Public domain",
+      "author": "Slumdog Millionär",
+      "width": 206,
+      "height": 41
+    }
+  ],
+  "content_ratings": {
+    "DE": "12",
+    "DK": "15",
+    "FR": "U",
+    "NL": "16"
+  },
   "external_ids": {
     "imdb": "tt1010048",
     "tmdb": "12405",
@@ -315,6 +331,11 @@
     {
       "source": "wikidata",
       "id": "Q125076",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Slumdog-logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -457,6 +478,18 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -477,6 +510,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

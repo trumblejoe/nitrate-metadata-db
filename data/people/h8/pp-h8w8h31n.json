@@ -10,6 +10,16 @@
   "gender": "female",
   "birth_date": "1989-07-11",
   "birth_place": "The Nation",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Spectacle Katherine Levac Centre des arts Shenkman (cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Gabrielle Marcotte",
+      "width": 1864,
+      "height": 2289
+    }
+  ],
   "external_ids": {
     "imdb": "nm7215992",
     "tmdb": "1550436",
@@ -19,6 +29,11 @@
     {
       "source": "wikidata",
       "id": "Q20723783",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Spectacle Katherine Levac Centre des arts Shenkman (cropped).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -40,6 +55,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

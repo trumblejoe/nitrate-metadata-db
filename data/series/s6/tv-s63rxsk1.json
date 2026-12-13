@@ -111,6 +111,16 @@
     "adventure"
   ],
   "runtime_minutes": 45,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Firefly (Mutant Enemy television series) logo.svg",
+      "license": "Public domain",
+      "author": "Mutant Enemy & 20th Century Fox Television",
+      "width": 994,
+      "height": 475
+    }
+  ],
   "external_ids": {
     "imdb": "tt0303461",
     "tmdb": "1437",
@@ -1645,6 +1655,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Firefly (Mutant Enemy television series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "فايرفلاي (مسلسل)",
       "retrieved": "2026-12-06"
@@ -1790,6 +1805,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

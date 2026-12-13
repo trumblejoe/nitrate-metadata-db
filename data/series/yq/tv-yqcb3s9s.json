@@ -150,6 +150,16 @@
     "thriller"
   ],
   "runtime_minutes": 42,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Mentalist logo.svg",
+      "license": "Public domain",
+      "author": "Dha ; Infanf ; ( Dha ; )",
+      "width": 918,
+      "height": 125
+    }
+  ],
   "external_ids": {
     "imdb": "tt1196946",
     "tmdb": "5920",
@@ -11313,6 +11323,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Mentalist logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الوسيط الروحي (مسلسل)",
       "retrieved": "2026-12-06"
@@ -11463,6 +11478,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

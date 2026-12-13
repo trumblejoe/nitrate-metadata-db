@@ -28,6 +28,16 @@
   "gender": "male",
   "birth_date": "1969-02-06",
   "birth_place": "Ankara",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Serdar Deniz.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Takanaki",
+      "width": 5616,
+      "height": 3744
+    }
+  ],
   "external_ids": {
     "imdb": "nm1522920",
     "tmdb": "3117205",
@@ -38,6 +48,11 @@
       "source": "wikidata",
       "id": "Q50573912",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Serdar Deniz.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -58,6 +73,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

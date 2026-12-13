@@ -9,6 +9,16 @@
   "gender": "female",
   "birth_date": "1991-12-24",
   "birth_place": "Perth-Andover",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Coco Belliveau au Brouhaha Papineau.jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser",
+      "width": 253,
+      "height": 321
+    }
+  ],
   "external_ids": {
     "imdb": "nm10144657",
     "tmdb": "2228461",
@@ -18,6 +28,11 @@
     {
       "source": "wikidata",
       "id": "Q109018651",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Coco Belliveau au Brouhaha Papineau.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -39,6 +54,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

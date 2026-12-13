@@ -7,6 +7,16 @@
   },
   "gender": "male",
   "birth_date": "1975",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "DJ Camilo Lara 2016 (cropped).jpg",
+      "license": "CC BY 3.0",
+      "author": "NotimexTV",
+      "width": 480,
+      "height": 720
+    }
+  ],
   "external_ids": {
     "imdb": "nm1469550",
     "wikidata": "Q99353771"
@@ -15,6 +25,11 @@
     {
       "source": "wikidata",
       "id": "Q99353771",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:DJ Camilo Lara 2016 (cropped).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -30,6 +45,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

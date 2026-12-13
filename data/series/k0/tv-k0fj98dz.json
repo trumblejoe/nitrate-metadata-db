@@ -133,6 +133,15 @@
     "reality"
   ],
   "homepage": "http://www.eonline.com/shows/kardashians",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Keeping Up with the Kardashians 2015.svg",
+      "license": "Public domain",
+      "width": 800,
+      "height": 150
+    }
+  ],
   "external_ids": {
     "imdb": "tt1086761",
     "tmdb": "14814",
@@ -8651,6 +8660,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Keeping Up with the Kardashians 2015.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "مواكبة عائلة كارداشيان",
       "retrieved": "2026-12-07"
@@ -8809,6 +8823,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

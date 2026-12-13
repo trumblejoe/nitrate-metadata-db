@@ -75,6 +75,16 @@
   "biography": {
     "en": "Georges St-Pierre (French pronunciation: [ʒɔʁʒ sɛ̃ pjɛʁ]; born May 19, 1981), also known by his initials GSP, is a Canadian former professional mixed martial artist. He is widely regarded as one of the greatest fighters in mixed martial arts (MMA) history. St-Pierre was a two-division champion in the Ultimate Fighting Championship (UFC), winning titles in the welterweight and middleweight divisions."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Georges St-Pierre crop.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Bad intentionz",
+      "width": 384,
+      "height": 480
+    }
+  ],
   "external_ids": {
     "imdb": "nm2017048",
     "tmdb": "74750",
@@ -85,6 +95,11 @@
       "source": "wikidata",
       "id": "Q356271",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Georges St-Pierre crop.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -113,6 +128,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

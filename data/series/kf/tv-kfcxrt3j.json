@@ -95,6 +95,19 @@
   ],
   "runtime_minutes": 60,
   "homepage": "http://www.hbo.com/the-young-pope",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Logo de la série \"The Young Pope\".jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Canal plus",
+      "width": 400,
+      "height": 312
+    }
+  ],
+  "content_ratings": {
+    "NL": "16"
+  },
   "external_ids": {
     "imdb": "tt3655448",
     "tmdb": "62699",
@@ -467,6 +480,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Logo de la série \"The Young Pope\".jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "البابا اليافع",
       "retrieved": "2026-12-06"
@@ -571,6 +589,9 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -600,6 +621,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

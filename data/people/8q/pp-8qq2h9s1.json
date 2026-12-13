@@ -79,6 +79,16 @@
   "biography": {
     "en": "Sir Peter Alexander Ustinov ( OO-stin-ov; 16 April 1921 – 28 March 2004) was a British actor, writer and humanitarian. An internationally known raconteur, he was a fixture on television talk shows and lecture circuits for much of his career. Ustinov received numerous accolades including two Academy Awards, three Primetime Emmy Awards, a Golden Globe Award, a Silver Bear, a Laurel Award, a Photoplay Award and a Grammy Award, as well as nominations for three BAFTAs, two Tony Awards, two Laurence Olivier Awards and a Gemini Award. In 1992, Ustinov was awarded with the British Academy Britannia Award."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Sir Peter Ustinov Allan Warren.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Allan Warren",
+      "width": 4845,
+      "height": 4947
+    }
+  ],
   "external_ids": {
     "imdb": "nm0001811",
     "tmdb": "14501",
@@ -89,6 +99,11 @@
       "source": "wikidata",
       "id": "Q55796",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Sir Peter Ustinov Allan Warren.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -120,6 +135,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

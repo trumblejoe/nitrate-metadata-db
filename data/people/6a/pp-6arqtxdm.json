@@ -80,6 +80,16 @@
   "biography": {
     "en": "Johann Sebastian Bach (31 March [O.S. 21 March] 1685 – 28 July 1750) was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral Brandenburg Concertos; solo instrumental works such as the Cello Suites and Sonatas and Partitas for Solo Violin; keyboard works such as the Goldberg Variations and The Well-Tempered Clavier; organ works such as the Schübler Chorales and the Toccata and Fugue in D minor; and choral works such as the St Matthew Passion and the Mass in B minor. He is known for his mastery of counterpoint, as heard in The Musical Offering and The Art of Fugue. Felix Mendelssohn precipitated the Bach Revival with a performance of the St Matthew Passion in 1829. Ever since, Bach has been acclaimed as one of the greatest composers in the history of Western music."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Johann Sebastian Bach.png",
+      "license": "Public domain",
+      "author": "Elias Gottlob Haussmann",
+      "width": 1376,
+      "height": 1786
+    }
+  ],
   "external_ids": {
     "imdb": "nm0001925",
     "tmdb": "67826",
@@ -89,6 +99,11 @@
     {
       "source": "wikidata",
       "id": "Q1339",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Johann Sebastian Bach.png",
       "retrieved": "2026-12-12"
     },
     {
@@ -121,6 +136,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

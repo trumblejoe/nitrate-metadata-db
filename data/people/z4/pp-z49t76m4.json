@@ -4,6 +4,16 @@
     "en": "Alaska Riley"
   },
   "birth_date": "2000",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Alaska Riley at the 2026 New York Film Festival.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Claire Fridkin",
+      "width": 4564,
+      "height": 7583
+    }
+  ],
   "external_ids": {
     "imdb": "nm18550254",
     "tmdb": "6459226",
@@ -13,6 +23,11 @@
     {
       "source": "wikidata",
       "id": "Q141643954",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Alaska Riley at the 2026 New York Film Festival.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -28,6 +43,9 @@
     },
     "external_ids.wikidata": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

@@ -130,6 +130,16 @@
   ],
   "runtime_minutes": 23,
   "homepage": "https://intl.startrek.com/shows/star-trek-the-animated-series",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Star Trek - The Animated Series logo.svg",
+      "license": "Public domain",
+      "author": "Roddenberry Entertainment Inc.",
+      "width": 1200,
+      "height": 428
+    }
+  ],
   "external_ids": {
     "imdb": "tt0069637",
     "tmdb": "1992",
@@ -2462,6 +2472,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Star Trek - The Animated Series logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "النجم اللامع",
       "retrieved": "2026-12-07"
@@ -2600,6 +2615,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

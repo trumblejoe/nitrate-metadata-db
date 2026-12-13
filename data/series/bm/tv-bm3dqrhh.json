@@ -108,6 +108,16 @@
     "drama"
   ],
   "runtime_minutes": 60,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Party of Five (1994 television logo).svg",
+      "license": "Public domain",
+      "author": "Sony Pictures Television",
+      "width": 829,
+      "height": 190
+    }
+  ],
   "external_ids": {
     "imdb": "tt0108894",
     "tmdb": "4266",
@@ -7073,6 +7083,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Party of Five (1994 television logo).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:da",
       "id": "Vi bli'r i familien",
       "retrieved": "2026-12-07"
@@ -7198,6 +7213,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

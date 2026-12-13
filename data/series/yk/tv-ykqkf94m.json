@@ -124,6 +124,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://abc.go.com/shows/body-of-proof",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Body of Proof Logo.svg",
+      "license": "Public domain",
+      "author": "Jbarta",
+      "width": 900,
+      "height": 293
+    }
+  ],
   "external_ids": {
     "imdb": "tt1587669",
     "tmdb": "32708",
@@ -2677,6 +2687,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Body of Proof Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Tělo jako důkaz (seriál)",
       "retrieved": "2026-12-07"
@@ -2800,6 +2815,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -9,6 +9,16 @@
   },
   "gender": "male",
   "birth_date": "1981-05-05",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Graham Sack-1 FULL.jpg",
+      "license": "CC BY 4.0",
+      "author": "Everwest",
+      "width": 4480,
+      "height": 6720
+    }
+  ],
   "external_ids": {
     "imdb": "nm0755228",
     "tmdb": "1218058",
@@ -19,6 +29,11 @@
       "source": "wikidata",
       "id": "Q22893798",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Graham Sack-1 FULL.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -36,6 +51,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

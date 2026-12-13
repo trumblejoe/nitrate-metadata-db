@@ -161,6 +161,16 @@
     "action"
   ],
   "homepage": "http://www.alienlegend.com",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Alien logo.jpeg",
+      "license": "Public domain",
+      "author": "Pierpao",
+      "width": 638,
+      "height": 228
+    }
+  ],
   "collection": {
     "name": {
       "ar": "فضائي",
@@ -192,6 +202,16 @@
       "tmdb": "8091",
       "wikidata": "Q1990792"
     }
+  },
+  "content_ratings": {
+    "DE": "16",
+    "ES": "12",
+    "FR": "12",
+    "GB": "18",
+    "JP": "G",
+    "KR": "15",
+    "NL": "16",
+    "US": "R"
   },
   "external_ids": {
     "imdb": "tt0078748",
@@ -277,6 +297,11 @@
     {
       "source": "wikidata",
       "id": "Q103569",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Alien logo.jpeg",
       "retrieved": "2026-12-12"
     },
     {
@@ -417,6 +442,30 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -437,6 +486,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

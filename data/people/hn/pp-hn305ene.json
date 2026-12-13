@@ -11,6 +11,16 @@
   },
   "gender": "female",
   "birth_place": "Nebraska",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Casey Camp Horinek 2018.png",
+      "license": "CC BY 3.0",
+      "author": "Soil Not Oil Coalition",
+      "width": 983,
+      "height": 679
+    }
+  ],
   "external_ids": {
     "imdb": "nm0132023",
     "tmdb": "1052618",
@@ -21,6 +31,11 @@
       "source": "wikidata",
       "id": "Q80107310",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Casey Camp Horinek 2018.png",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -38,6 +53,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

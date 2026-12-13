@@ -117,6 +117,16 @@
   ],
   "runtime_minutes": 50,
   "homepage": "http://www.starz.com/originals/Spartacus",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Spartacus logo.svg",
+      "license": "Public domain",
+      "author": "Steven S. DeKnight",
+      "width": 807,
+      "height": 168
+    }
+  ],
   "external_ids": {
     "imdb": "tt1442449",
     "tmdb": "46296",
@@ -1989,6 +1999,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Spartacus logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "سبارتاكوس (مسلسل)",
       "retrieved": "2026-12-06"
@@ -2122,6 +2137,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

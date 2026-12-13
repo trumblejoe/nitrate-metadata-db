@@ -87,6 +87,16 @@
     "drama",
     "crime"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Ozark TV series logo.svg",
+      "license": "Public domain",
+      "author": "Netflix",
+      "width": 378,
+      "height": 100
+    }
+  ],
   "external_ids": {
     "imdb": "tt5071412",
     "tmdb": "69740",
@@ -2855,6 +2865,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Ozark TV series logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أوزارك (مسلسل)",
       "retrieved": "2026-12-06"
@@ -3005,6 +3020,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

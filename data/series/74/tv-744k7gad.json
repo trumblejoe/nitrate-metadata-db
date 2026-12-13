@@ -74,6 +74,16 @@
     "drama"
   ],
   "runtime_minutes": 42,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "CARRIEDIARIESLOGO.svg",
+      "license": "Public domain",
+      "author": "User:Gabuxae",
+      "width": 525,
+      "height": 299
+    }
+  ],
   "external_ids": {
     "imdb": "tt2056366",
     "tmdb": "46157",
@@ -1315,6 +1325,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:CARRIEDIARIESLOGO.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "يوميات كاري",
       "retrieved": "2026-12-07"
@@ -1447,6 +1462,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

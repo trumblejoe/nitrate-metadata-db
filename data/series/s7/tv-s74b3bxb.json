@@ -131,6 +131,16 @@
   ],
   "runtime_minutes": 100,
   "homepage": "http://www.itv.com/midsomermurders",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Midsomer Murders Logo.jpg",
+      "license": "Public domain",
+      "author": "Продюсер Брайан Тру-Мэй",
+      "width": 320,
+      "height": 240
+    }
+  ],
   "external_ids": {
     "imdb": "tt0118401",
     "tmdb": "764",
@@ -3386,8 +3396,16 @@
     },
     {
       "id": "ep-r1vd70fc",
+      "overview": {
+        "en": "When a leading wellness practitioner inherits a vast manor and turns it into an exclusive retreat, her plans spark outrage in the village. However, it is not long before the calm is broken and the retreat turns deadly."
+      },
       "aired": "2026-11-07",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3808016",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of Midsomer Murders episodes",
@@ -3397,13 +3415,24 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         }
       }
     },
     {
       "id": "ep-1d0836h4",
+      "overview": {
+        "en": "The murder of the President of a motorcycle club plunges its members into turmoil. As suspicion spreads throughout the group, Barnaby must determine if the killing was driven by resistance to change or a more personal motive."
+      },
       "aired": "2026-11-07",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3808017",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of Midsomer Murders episodes",
@@ -3413,13 +3442,24 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         }
       }
     },
     {
       "id": "ep-n3tx90d7",
+      "overview": {
+        "en": "A luxury dining experience aboard a restored railway carriage turns deadly when a woman is murdered before Barnaby's eyes. Now a witness, he must hand the reins to Winter. Is the killer wanting to shut the restaurant down?"
+      },
       "aired": "2026-11-07",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3808018",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of Midsomer Murders episodes",
@@ -3429,13 +3469,24 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         }
       }
     },
     {
       "id": "ep-anp7zs9f",
+      "overview": {
+        "en": "When a nanny for a VIP family is killed by an exploding ring light, it quickly becomes clear that this was no accident. Barnaby and Winter find themselves propelled into the worlds of social media influencing and domestic staff for the super-rich."
+      },
       "aired": "2026-11-07",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3808019",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of Midsomer Murders episodes",
@@ -3445,6 +3496,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         }
       }
     }
@@ -3732,9 +3786,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "328",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q751917",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Midsomer Murders Logo.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:cs",
@@ -3870,6 +3934,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

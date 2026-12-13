@@ -85,6 +85,16 @@
     "drama"
   ],
   "runtime_minutes": 42,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Lie to Me.svg",
+      "license": "Public domain",
+      "author": "Uploaded to Commons by RanZag , self created",
+      "width": 870,
+      "height": 165
+    }
+  ],
   "external_ids": {
     "imdb": "tt1235099",
     "tmdb": "8358",
@@ -2760,6 +2770,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Lie to Me.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "اكذب علي (مسلسل)",
       "retrieved": "2026-12-06"
@@ -2905,6 +2920,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

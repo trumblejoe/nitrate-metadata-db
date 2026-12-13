@@ -176,6 +176,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://www.cbs.com/primetime/without_a_trace/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Without a Trace.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 673,
+      "height": 319
+    }
+  ],
   "external_ids": {
     "imdb": "tt0321021",
     "tmdb": "2593",
@@ -13329,6 +13339,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Without a Trace.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "دون أثر",
       "retrieved": "2026-12-06"
@@ -13472,6 +13487,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

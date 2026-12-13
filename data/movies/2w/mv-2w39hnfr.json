@@ -191,6 +191,16 @@
     "family"
   ],
   "homepage": "https://www.pixar.com/feature-films/the-incredibles",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Incredibles logo.svg",
+      "license": "Public domain",
+      "author": "Pixar Animation Studios , Walt Disney Pictures",
+      "width": 511,
+      "height": 261
+    }
+  ],
   "collection": {
     "name": {
       "ar": "قائمة أفلام بيكسار",
@@ -221,6 +231,13 @@
     "external_ids": {
       "wikidata": "Q2732470"
     }
+  },
+  "content_ratings": {
+    "DE": "6",
+    "DK": "7",
+    "FR": "U",
+    "NL": "6",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt0317705",
@@ -265,6 +282,11 @@
     {
       "source": "wikidata",
       "id": "Q213326",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:The Incredibles logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -410,6 +432,21 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -430,6 +467,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

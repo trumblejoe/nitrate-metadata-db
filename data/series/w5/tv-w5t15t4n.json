@@ -137,6 +137,16 @@
     "comedy"
   ],
   "runtime_minutes": 23,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Goodluck charly logo.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 300,
+      "height": 110
+    }
+  ],
   "external_ids": {
     "imdb": "tt1415889",
     "tmdb": "21641",
@@ -4952,6 +4962,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Goodluck charly logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Hodně štěstí, Charlie",
       "retrieved": "2026-12-07"
@@ -5107,6 +5122,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

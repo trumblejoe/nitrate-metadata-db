@@ -114,6 +114,16 @@
     "adventure"
   ],
   "homepage": "http://pirates.disney.com/pirates-of-the-caribbean-at-worlds-end",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Pirates of the Caribbean 3 Logo.svg",
+      "license": "Public domain",
+      "author": "Walt Disney Pictures",
+      "width": 531,
+      "height": 128
+    }
+  ],
   "collection": {
     "name": {
       "ar": "قراصنة الكاريبي",
@@ -148,6 +158,19 @@
       "tmdb": "295",
       "wikidata": "Q194318"
     }
+  },
+  "content_ratings": {
+    "BR": "12",
+    "DE": "12",
+    "DK": "11",
+    "FR": "U",
+    "GB": "12A",
+    "JP": "G",
+    "KR": "12",
+    "MX": "B",
+    "NL": "12",
+    "RO": "AP-12",
+    "US": "PG-13"
   },
   "external_ids": {
     "imdb": "tt0449088",
@@ -278,6 +301,11 @@
     {
       "source": "wikidata",
       "id": "Q54274",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Pirates of the Caribbean 3 Logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -423,6 +451,39 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -443,6 +504,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

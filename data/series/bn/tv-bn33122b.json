@@ -61,6 +61,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "http://www.starz.com/originals/Camelot",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Camelot (Take 5 Productions) logo.svg",
+      "license": "Public domain",
+      "author": "Take 5 Productions",
+      "width": 540,
+      "height": 130
+    }
+  ],
   "external_ids": {
     "imdb": "tt1672189",
     "tmdb": "33958",
@@ -468,6 +478,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Camelot (Take 5 Productions) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "كاميلوت (مسلسل)",
       "retrieved": "2026-12-07"
@@ -583,6 +598,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

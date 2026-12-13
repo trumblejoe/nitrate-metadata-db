@@ -97,6 +97,16 @@
     "action"
   ],
   "runtime_minutes": 45,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Walker, Texas Ranger (Sony Pictures Television) logo.svg",
+      "license": "Public domain",
+      "author": "Sony Pictures Television and CBS Inc.",
+      "width": 376,
+      "height": 118
+    }
+  ],
   "external_ids": {
     "imdb": "tt0106168",
     "tmdb": "3772",
@@ -284,12 +294,20 @@
         "de": "Schwarze Spinne – Teil 1",
         "en": "One Riot, One Ranger, part 1"
       },
+      "overview": {
+        "en": "Amidst a bank robbery in Dallas, Walker's partner is killed. While trying to solve this case, Walker finds out that the hold-up could have been only a test for a much bigger booty: simultaneously robbing four banks lying next to each other. No one believes him. After a bomb explodes in a distant bank, which has just gotten a valuable load, every officer runs to there. When the actual raid starts Walker must face the gang alone."
+      },
       "aired": "1993-04-21",
       "external_ids": {
         "imdb": "tt0394976",
         "wikidata": "Q114517992"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "42891",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114517992",
@@ -305,6 +323,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -7781,9 +7802,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "468",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q426432",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Walker, Texas Ranger (Sony Pictures Television) logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -7916,6 +7947,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

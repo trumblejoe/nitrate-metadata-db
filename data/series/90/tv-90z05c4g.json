@@ -222,6 +222,16 @@
   ],
   "runtime_minutes": 24,
   "homepage": "http://www.warnerbros.co.uk/television/freshprince/index2.html",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Fresh Prince Bel-Air text logo.svg",
+      "license": "Public domain",
+      "author": "Universal Television / Warner Bros. Television Studios",
+      "width": 1200,
+      "height": 1060
+    }
+  ],
   "external_ids": {
     "imdb": "tt0098800",
     "tmdb": "1892",
@@ -7498,6 +7508,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Fresh Prince Bel-Air text logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أمير بيل-إير الجديد",
       "retrieved": "2026-12-07"
@@ -7641,6 +7656,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

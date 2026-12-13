@@ -23,6 +23,16 @@
   "gender": "female",
   "birth_date": "1996",
   "birth_place": "Wetteren",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Violet Braeckman at Berlin Film Festival 2026, (P1230440).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User:Celestinesucess",
+      "width": 3583,
+      "height": 3456
+    }
+  ],
   "external_ids": {
     "imdb": "nm2968456",
     "tmdb": "1411388",
@@ -32,6 +42,11 @@
     {
       "source": "wikidata",
       "id": "Q47496126",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Violet Braeckman at Berlin Film Festival 2026, (P1230440).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -53,6 +68,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

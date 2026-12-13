@@ -27,6 +27,16 @@
   "biography": {
     "en": "Mark Ferguson is a New Zealand–based Australian actor and television presenter."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "MarkFerguson.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Alexandr Polnikov",
+      "width": 1400,
+      "height": 1892
+    }
+  ],
   "external_ids": {
     "imdb": "nm0272527",
     "tmdb": "1217771",
@@ -36,6 +46,11 @@
     {
       "source": "wikidata",
       "id": "Q3390514",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:MarkFerguson.jpg",
       "retrieved": "2026-12-12"
     },
     {
@@ -65,6 +80,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

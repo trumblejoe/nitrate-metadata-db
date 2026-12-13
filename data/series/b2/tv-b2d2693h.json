@@ -188,6 +188,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "https://intl.startrek.com/shows/star-trek-voyager",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Star Trek Voyager Logo.svg",
+      "license": "Public domain",
+      "author": "Paramount / ViacomCBS",
+      "width": 150,
+      "height": 40
+    }
+  ],
   "external_ids": {
     "imdb": "tt0112178",
     "tmdb": "1855",
@@ -20753,6 +20763,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Star Trek Voyager Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ستار تريك: فوياجر",
       "retrieved": "2026-12-06"
@@ -20906,6 +20921,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

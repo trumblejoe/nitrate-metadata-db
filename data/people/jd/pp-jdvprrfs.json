@@ -33,6 +33,24 @@
   "gender": "male",
   "birth_date": "1972-10-24",
   "birth_place": "San Diego",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Scott Lee Peterson mugshot 2011.jpg",
+      "license": "Public domain",
+      "author": "California Department of Corrections",
+      "width": 241,
+      "height": 283
+    },
+    {
+      "kind": "photo",
+      "file": "Spetersonmug1.jpg",
+      "license": "Public domain",
+      "author": "w:San Quentin State Prison , w:California Department of Corrections and Rehabilitation",
+      "width": 450,
+      "height": 600
+    }
+  ],
   "external_ids": {
     "wikidata": "Q746988"
   },
@@ -41,6 +59,16 @@
       "source": "wikidata",
       "id": "Q746988",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Scott Lee Peterson mugshot 2011.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Spetersonmug1.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -55,6 +83,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

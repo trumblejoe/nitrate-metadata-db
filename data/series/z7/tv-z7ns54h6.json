@@ -216,6 +216,16 @@
   ],
   "runtime_minutes": 50,
   "homepage": "http://www.sho.com/the-l-word",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The l word logo.svg",
+      "license": "Public domain",
+      "author": "Original: Lukas0907   Vector: Sarang",
+      "width": 1377,
+      "height": 332
+    }
+  ],
   "external_ids": {
     "imdb": "tt0330251",
     "tmdb": "3475",
@@ -2019,6 +2029,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The l word logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "كلمة إل",
       "retrieved": "2026-12-06"
@@ -2202,6 +2217,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

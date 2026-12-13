@@ -30,6 +30,16 @@
   "gender": "male",
   "birth_date": "1962-02-13",
   "birth_place": "Innsbruck",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Heikko Deutschmann Berlinale 2008.jpg",
+      "license": "CC BY 3.0",
+      "author": "Siebbi",
+      "width": 686,
+      "height": 1024
+    }
+  ],
   "external_ids": {
     "imdb": "nm0222126",
     "tmdb": "1186710",
@@ -39,6 +49,11 @@
     {
       "source": "wikidata",
       "id": "Q1594631",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Heikko Deutschmann Berlinale 2008.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -60,6 +75,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

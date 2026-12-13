@@ -84,6 +84,16 @@
   ],
   "runtime_minutes": 44,
   "homepage": "https://www.cbs.com/shows/fbi/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "FBI Logo.svg",
+      "license": "Public domain",
+      "author": "AgorahillsCW",
+      "width": 2418,
+      "height": 1286
+    }
+  ],
   "external_ids": {
     "imdb": "tt7491982",
     "tmdb": "80748",
@@ -4409,6 +4419,9 @@
         "de": "Der verlorene Sohn",
         "en": "Prodigal Son"
       },
+      "overview": {
+        "en": "As the team investigates a deadly robbery that garnered a cache of automatic weapons for the killers, they discover one of the perps is a classmate of Jubal's son, who is reluctant to cooperate."
+      },
       "aired": "2022-10-04",
       "external_ids": {
         "imdb": "tt19226428",
@@ -4421,6 +4434,11 @@
         }
       ],
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2301232",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q123296267",
@@ -4439,6 +4457,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -7135,8 +7156,16 @@
       "title": {
         "en": "Rendition"
       },
+      "overview": {
+        "en": "After a young traveler is found shot dead in a state park, the team discovers she was witness to an execution of a person involved in a top-secret government sponsored project. Meanwhile, Maggie struggles to bond with her new partner Isaiah Green, OA adjusts to a new role and CIA's Deputy Chief of Station Nikki Reynard lends a helping hand on the case."
+      },
       "aired": "2026-10-05",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3675941",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of FBI episodes",
@@ -7146,6 +7175,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -7157,8 +7189,16 @@
       "title": {
         "en": "Omissions"
       },
+      "overview": {
+        "en": "After an undercover NYPD officer is murdered in front of his daughter's school, the team investigates the likely culprit, a drug dealer trying to clear his name. But the deeper the team digs, the more cover-ups they discover. Meanwhile, Maggie bonds with her new partner, and is pulled in to secretly help OA."
+      },
       "aired": "2026-10-12",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3767919",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of FBI episodes",
@@ -7168,6 +7208,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -7179,8 +7222,16 @@
       "title": {
         "en": "White Rock"
       },
+      "overview": {
+        "en": "The team pulls out all stops to finally move against Anna Vorpe and her seemingly impervious Strike Team. While undercover, OA struggles with what he has to become in order to keep his identity hidden, and put Anna behind bars for good."
+      },
       "aired": "2026-10-19",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3769675",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of FBI episodes",
@@ -7190,6 +7241,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -7201,8 +7255,16 @@
       "title": {
         "en": "Reticence"
       },
+      "overview": {
+        "en": "The team investigates a missing infant and a string of murders as it all connects to a rocket propulsion company on the verge of going public. They struggle to find the truth when their investigation points to the daunting conclusion that the suspect is one of their own."
+      },
       "aired": "2026-10-26",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3788656",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of FBI episodes",
@@ -7212,6 +7274,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -7223,8 +7288,16 @@
       "title": {
         "en": "Atonement"
       },
+      "overview": {
+        "en": "When a prison transport van is attacked and eight female convicts escape, the team is sent on a hunt for the missing prisoners. When all but one is located, they look to find the motive behind the escape. Meanwhile, Scola grapples with a big life change."
+      },
       "aired": "2026-11-02",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3788657",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of FBI episodes",
@@ -7234,6 +7307,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -7245,8 +7321,16 @@
       "title": {
         "en": "Ultimatum"
       },
+      "overview": {
+        "en": "A highly radioactive material is stolen from a medical disposal facility, sending the team to track down the thief. Meanwhile, after Eva goes to check on her mom, she finds herself in the middle of a fragile situation on the Staten Island Ferry."
+      },
       "aired": "2026-11-09",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3788658",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of FBI episodes",
@@ -7256,6 +7340,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -7267,8 +7354,16 @@
       "title": {
         "en": "Posterity"
       },
+      "overview": {
+        "en": "After the murder of an online influencer, the team discovers that one of their cameras captured video of a criminal on the Most Wanted list. The team works alongside Special Agent Nina Chase to intercept him before he disappears."
+      },
       "aired": "2026-11-16",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3796963",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of FBI episodes",
@@ -7278,6 +7373,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -7289,8 +7387,16 @@
       "title": {
         "en": "22 Minutes"
       },
+      "overview": {
+        "en": "When a DEA informant is murdered, the team must stop the local drug lord responsible before he neutralizes the lone witness to this heinous crime: a 16-year-old girl; Isobel puts pressure on Maggie to rein in her relationship with OA since his return to 26 Fed."
+      },
       "aired": "2026-11-30",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3797492",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of FBI episodes",
@@ -7300,6 +7406,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -7311,8 +7420,16 @@
       "title": {
         "en": "Perdition"
       },
+      "overview": {
+        "en": "When an IRS Criminal Investigation agent is executed, Maggie and OA head upstate to investigate."
+      },
       "aired": "2026-12-07",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3797493",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of FBI episodes",
@@ -7322,6 +7439,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -7333,8 +7453,16 @@
       "title": {
         "en": "Albatross"
       },
+      "overview": {
+        "en": "Before Maggie and OA return to the city, they are called in to help investigate the murder of a tribal council member on reservation land. Upon the discovery of another victim, Maggie and OA are drawn deep into a web of corruption and danger."
+      },
       "aired": "2026-12-14",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3797494",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of FBI episodes",
@@ -7344,6 +7472,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -7572,9 +7703,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "32158",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q42301907",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:FBI Logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -7710,6 +7851,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

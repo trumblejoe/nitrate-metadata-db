@@ -154,6 +154,16 @@
       "key": "6c3K7LhA9Yc"
     }
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Toy Story 3 logo.png",
+      "license": "Public domain",
+      "author": "Disney/Pixar",
+      "width": 1542,
+      "height": 1952
+    }
+  ],
   "collection": {
     "name": {
       "ar": "قائمة أفلام بيكسار",
@@ -184,6 +194,18 @@
     "external_ids": {
       "wikidata": "Q2732470"
     }
+  },
+  "content_ratings": {
+    "DE": "0",
+    "DK": "7",
+    "ES": "A",
+    "FR": "U",
+    "GB": "U",
+    "JP": "G",
+    "KR": "ALL",
+    "MX": "AA",
+    "NL": "6",
+    "US": "G"
   },
   "external_ids": {
     "imdb": "tt0435761",
@@ -216,6 +238,11 @@
     {
       "source": "wikidata",
       "id": "Q187278",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Toy Story 3 logo.png",
       "retrieved": "2026-12-12"
     },
     {
@@ -361,6 +388,36 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -381,6 +438,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

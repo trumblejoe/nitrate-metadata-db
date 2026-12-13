@@ -158,6 +158,16 @@
     "drama"
   ],
   "homepage": "http://www.toei-anim.co.jp/tv/digimon02/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Digimon Adventure 02.png",
+      "license": "Public domain",
+      "author": "Akiyoshi Hongo, Toei Animation",
+      "width": 1666,
+      "height": 960
+    }
+  ],
   "external_ids": {
     "anidb": "561",
     "imdb": "tt0243694",
@@ -187,6 +197,11 @@
       "source": "wikidata",
       "id": "Q715731",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Digimon Adventure 02.png",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -319,6 +334,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

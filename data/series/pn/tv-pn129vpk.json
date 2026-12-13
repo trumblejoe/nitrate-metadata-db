@@ -138,6 +138,16 @@
     "drama"
   ],
   "homepage": "https://www.paramountplus.com/shows/star-trek-discovery/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Star Trek Discovery logo.svg",
+      "license": "Public domain",
+      "author": "Vilnisr",
+      "width": 791,
+      "height": 256
+    }
+  ],
   "external_ids": {
     "imdb": "tt5171438",
     "tmdb": "67198",
@@ -7134,6 +7144,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Star Trek Discovery logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ستار تريك: ديسكفري",
       "retrieved": "2026-12-06"
@@ -7312,6 +7327,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

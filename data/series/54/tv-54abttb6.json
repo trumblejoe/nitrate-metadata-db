@@ -225,6 +225,16 @@
     "thriller"
   ],
   "runtime_minutes": 42,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Prison Break logo.svg",
+      "license": "Public domain",
+      "author": "Peepay",
+      "width": 512,
+      "height": 77
+    }
+  ],
   "external_ids": {
     "imdb": "tt0455275",
     "tmdb": "2288",
@@ -8848,6 +8858,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Prison Break logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الهروب من السجن",
       "retrieved": "2026-12-06"
@@ -9018,6 +9033,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

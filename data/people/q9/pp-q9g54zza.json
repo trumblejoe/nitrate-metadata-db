@@ -5,6 +5,16 @@
     "nl": "Will Price"
   },
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Will Price at the 2026 New York Film Festival-10.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Bryan Berlin",
+      "width": 3333,
+      "height": 5000
+    }
+  ],
   "external_ids": {
     "imdb": "nm11153903",
     "tmdb": "2348730",
@@ -14,6 +24,11 @@
     {
       "source": "wikidata",
       "id": "Q132444240",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Will Price at the 2026 New York Film Festival-10.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -29,6 +44,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.he": {
       "source": "wikidata"

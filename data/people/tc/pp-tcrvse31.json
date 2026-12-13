@@ -15,6 +15,16 @@
   },
   "gender": "female",
   "birth_date": "1999-03-30",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Megan Richards LotR-TRoP Asia 2022.jpg",
+      "license": "CC BY 3.0",
+      "author": "BB Entertainment",
+      "width": 572,
+      "height": 799
+    }
+  ],
   "external_ids": {
     "imdb": "nm10090380",
     "tmdb": "2145794",
@@ -25,6 +35,11 @@
       "source": "wikidata",
       "id": "Q113754330",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Megan Richards LotR-TRoP Asia 2022.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -42,6 +57,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

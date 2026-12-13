@@ -1751,6 +1751,9 @@
       "title": {
         "en": "The Last to Go"
       },
+      "overview": {
+        "en": "Layton goes on the hunt, as Wilford works to boost morale. The resistance discovers a threat that could undermine everything they've worked for."
+      },
       "aired": "2022-01-31",
       "external_ids": {
         "imdb": "tt15215388",
@@ -1763,6 +1766,11 @@
         }
       ],
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2261614",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q125920601",
@@ -1781,6 +1789,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -2568,6 +2579,11 @@
     }
   },
   "sources": [
+    {
+      "source": "tvmaze",
+      "id": "23030",
+      "retrieved": "2026-12-12"
+    },
     {
       "source": "wikidata",
       "id": "Q60691083",

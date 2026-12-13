@@ -24,6 +24,16 @@
   "gender": "male",
   "birth_date": "1969-09-17",
   "birth_place": "Amsterdam",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Dieter Jansen 20110923.jpg",
+      "license": "CC BY 3.0",
+      "author": "Dieter Jansen",
+      "width": 320,
+      "height": 240
+    }
+  ],
   "external_ids": {
     "imdb": "nm0417983",
     "wikidata": "Q2316616"
@@ -33,6 +43,11 @@
       "source": "wikidata",
       "id": "Q2316616",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Dieter Jansen 20110923.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -50,6 +65,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

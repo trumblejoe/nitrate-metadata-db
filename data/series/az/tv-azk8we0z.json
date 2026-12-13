@@ -139,6 +139,24 @@
   ],
   "runtime_minutes": 22,
   "homepage": "https://www.comedycentral.com/shows/futurama/index.jhtml",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Futurama 1999 logo.svg",
+      "license": "Public domain",
+      "author": "Uploaded to Commons by Xeworlebi , self created",
+      "width": 1000,
+      "height": 326
+    },
+    {
+      "kind": "logo",
+      "file": "Futurama curve logo.svg",
+      "license": "Public domain",
+      "author": "20th Century Fox Television",
+      "width": 880,
+      "height": 291
+    }
+  ],
   "external_ids": {
     "imdb": "tt0149460",
     "tmdb": "615",
@@ -15745,6 +15763,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Futurama 1999 logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Futurama curve logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "فيوتشوراما (مسلسل)",
       "retrieved": "2026-12-06"
@@ -15908,6 +15936,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

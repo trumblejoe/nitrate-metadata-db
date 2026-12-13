@@ -28,6 +28,16 @@
   "gender": "male",
   "birth_date": "1947",
   "birth_place": "Dublin",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "David Feldman SA at Autumn Stampex 2017.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Philafrenzy",
+      "width": 2255,
+      "height": 2055
+    }
+  ],
   "external_ids": {
     "wikidata": "Q1174405"
   },
@@ -36,6 +46,11 @@
       "source": "wikidata",
       "id": "Q1174405",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:David Feldman SA at Autumn Stampex 2017.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -50,6 +65,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

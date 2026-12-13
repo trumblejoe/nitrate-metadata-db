@@ -219,6 +219,16 @@
     "soap"
   ],
   "runtime_minutes": 42,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Desperate Housewives Logo.svg",
+      "license": "Public domain",
+      "author": "ABC",
+      "width": 420,
+      "height": 90
+    }
+  ],
   "external_ids": {
     "imdb": "tt0410975",
     "tmdb": "693",
@@ -4249,6 +4259,7 @@
         "ja": "別れは突然に"
       },
       "overview": {
+        "en": "Dr. Ron finds out about Susan's remarriage, and she asks him to meet Karl; Gaby and Carlos look for a baby to adopt; Bree takes a step to deal with her drinking problem in response to Andrew's extortion; and Lynette's new employee has mothering issues.",
         "hu": "Az Elválások (Could I Leave You?) a Született feleségek (Desperate Housewives) című amerikai filmsorozat negyvenedik epizódja. Az Amerikai Egyesült Államokban először az ABC (American Broadcasting Company) adó sugározta 2006. március 26-án.",
         "pt": "Desperate Housewives é uma série de televisão estadunidense, dos gêneros comédia dramática e mistério, criada por Marc Cherry. Foi exibida no canal ABC de 3 de outubro de 2004 a 13 de maio de 2012, nos Estados Unidos. A primeira temporada teve um único episódio especial, enquanto a segunda e terceira temporada tiveram dois. Todas as temporadas da série foram lançadas em DVD nas Regiões 1, 2, 3, 4 e 5. Os episódios tiveram seus títulos geralmente retirados de letras do compositor Stephen Sondheim."
       },
@@ -4264,6 +4275,11 @@
         }
       ],
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "50960",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q722405",
@@ -4292,6 +4308,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "overview.hu": {
           "source": "wikipedia:hu"
@@ -4891,6 +4910,9 @@
         "it": "Ricordare - Parte I",
         "ja": "過ぎ去りし日々"
       },
+      "overview": {
+        "en": "In Part 1 of two, Susan moves into a trailer while Betty's attempt to move away from Wisteria Lane unobtrusively fails miserably; Lynette learns about the other woman in Tom's life; Gaby has a surrogate peek into Xiao-Mei's past; Bree's sanitarium \"rest\" proves less than restful; and Zach, needing money for Paul's legal bills, requires prodding to act decisively. Meanwhile, flashbacks recall move-in day for the Wisteria ladies."
+      },
       "aired": "2006-05-21",
       "external_ids": {
         "imdb": "tt0801551",
@@ -4903,6 +4925,11 @@
         }
       ],
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "50966",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q28130606",
@@ -4921,6 +4948,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -4948,6 +4978,9 @@
         "it": "Ricordare - Parte II",
         "ja": "人生のいたずら"
       },
+      "overview": {
+        "en": "Conclusion. Susan plans to propose to Mike, who visits Orson to get a chipped tooth fixed; Bree strains under the sanitarium's restraints; Gaby meets a blast from her past, while Lynette meets a blast from Tom's past; and Danielle learns the truth about Matthew."
+      },
       "aired": "2006-05-21",
       "external_ids": {
         "imdb": "tt0801552",
@@ -4960,6 +4993,11 @@
         }
       ],
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "50967",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q28130608",
@@ -4978,6 +5016,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -14863,9 +14904,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "550",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q131758",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Desperate Housewives Logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -15033,6 +15084,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

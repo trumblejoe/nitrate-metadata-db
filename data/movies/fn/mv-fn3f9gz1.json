@@ -47,6 +47,9 @@
     "horror",
     "thriller"
   ],
+  "content_ratings": {
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt35519455",
     "tmdb": "1422011",
@@ -123,6 +126,9 @@
     }
   ],
   "provenance": {
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },

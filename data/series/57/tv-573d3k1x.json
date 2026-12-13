@@ -87,6 +87,16 @@
     "drama",
     "action"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Cobra Kai (Sony Pictures Television) logo.svg",
+      "license": "Public domain",
+      "author": "Sony Pictures Television",
+      "width": 323,
+      "height": 59
+    }
+  ],
   "external_ids": {
     "imdb": "tt7221388",
     "tmdb": "77169",
@@ -3866,6 +3876,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Cobra Kai (Sony Pictures Television) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "كوبرا كاي",
       "retrieved": "2026-12-06"
@@ -4021,6 +4036,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

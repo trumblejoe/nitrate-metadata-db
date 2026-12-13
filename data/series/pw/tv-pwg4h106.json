@@ -79,6 +79,24 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://video.foxjapan.com/tv/darkangel/s1/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Dark Angel (Cameron-Eglee Productions television series) logo.svg",
+      "license": "Public domain",
+      "author": "20th Century Fox Television",
+      "width": 865,
+      "height": 353
+    },
+    {
+      "kind": "logo",
+      "file": "James Cameron's Dark Angel logo.svg",
+      "license": "Public domain",
+      "author": "20th Century Fox Television",
+      "width": 355,
+      "height": 106
+    }
+  ],
   "external_ids": {
     "imdb": "tt0204993",
     "tmdb": "2407",
@@ -2636,6 +2654,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Dark Angel (Cameron-Eglee Productions television series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:James Cameron's Dark Angel logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ملاك الظلام (مسلسل)",
       "retrieved": "2026-12-06"
@@ -2779,6 +2807,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

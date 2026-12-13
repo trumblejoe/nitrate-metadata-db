@@ -111,6 +111,16 @@
     "romance"
   ],
   "runtime_minutes": 45,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Jane the Virgin.png",
+      "license": "Public domain",
+      "author": "The CW",
+      "width": 432,
+      "height": 231
+    }
+  ],
   "external_ids": {
     "imdb": "tt3566726",
     "tmdb": "61418",
@@ -6339,6 +6349,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Jane the Virgin.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "جين العذراء",
       "retrieved": "2026-12-07"
@@ -6479,6 +6494,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

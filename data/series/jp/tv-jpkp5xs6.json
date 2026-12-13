@@ -61,6 +61,16 @@
     "history",
     "science_fiction"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "1899 Logo.png",
+      "license": "Public domain",
+      "author": "1899 (Fernsehserie)",
+      "width": 549,
+      "height": 213
+    }
+  ],
   "external_ids": {
     "imdb": "tt9319668",
     "tmdb": "90669",
@@ -527,6 +537,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:1899 Logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "1899 (مسلسل)",
       "retrieved": "2026-12-07"
@@ -624,6 +639,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

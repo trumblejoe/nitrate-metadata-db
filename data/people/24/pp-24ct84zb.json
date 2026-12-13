@@ -19,6 +19,16 @@
   "gender": "female",
   "birth_date": "1972-07-28",
   "birth_place": "Terrassa",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "La rambla de les floristes 2, de Josep Maria de Sagarra (Teatre Nacional de Catalunya, 2019) (cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "José María Rodríguez Rodríguez (àlies «May Zircus»)",
+      "width": 1130,
+      "height": 1394
+    }
+  ],
   "external_ids": {
     "imdb": "nm1531167",
     "tmdb": "932072",
@@ -28,6 +38,11 @@
     {
       "source": "wikidata",
       "id": "Q16178963",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:La rambla de les floristes 2, de Josep Maria de Sagarra (Teatre Nacional de Catalunya, 2019) (cropped).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -49,6 +64,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

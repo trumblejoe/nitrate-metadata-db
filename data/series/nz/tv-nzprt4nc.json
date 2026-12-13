@@ -75,6 +75,16 @@
     "comedy"
   ],
   "homepage": "https://www.bbc.co.uk/comedy/keepingupappearances/index.shtml",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Keeping Up Appearances logo.svg",
+      "license": "Public domain",
+      "author": "BBC",
+      "width": 343,
+      "height": 124
+    }
+  ],
   "external_ids": {
     "imdb": "tt0098837",
     "tmdb": "34",
@@ -1509,6 +1519,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Keeping Up Appearances logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Zachovávat dekorum",
       "retrieved": "2026-12-12"
@@ -1622,6 +1637,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

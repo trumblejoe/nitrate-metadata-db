@@ -22,6 +22,16 @@
   "gender": "male",
   "birth_date": "1979-05-01",
   "birth_place": "Samut Prakan",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Anuchyd Sapanphong.jpg",
+      "license": "Public domain",
+      "author": "Thaipinoyboy",
+      "width": 545,
+      "height": 679
+    }
+  ],
   "external_ids": {
     "imdb": "nm1328066",
     "tmdb": "145720",
@@ -32,6 +42,11 @@
       "source": "wikidata",
       "id": "Q15939171",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Anuchyd Sapanphong.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -52,6 +67,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

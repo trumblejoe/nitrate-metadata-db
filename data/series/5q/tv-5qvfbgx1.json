@@ -78,6 +78,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://www.fox.com/alcatraz",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Alcatraz-jj-abrams-tv-show-logo.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author Original uploader was Xavax at de.wikipedia",
+      "width": 789,
+      "height": 229
+    }
+  ],
   "external_ids": {
     "imdb": "tt1728102",
     "tmdb": "35339",
@@ -549,6 +559,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Alcatraz-jj-abrams-tv-show-logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الكاتراز (مسلسل)",
       "retrieved": "2026-12-07"
@@ -682,6 +697,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

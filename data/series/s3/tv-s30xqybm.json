@@ -117,6 +117,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "https://www.fox.com/24/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "24 (20th Century Fox Television) logo.svg",
+      "license": "Public domain",
+      "author": "20th Century Fox Television",
+      "width": 512,
+      "height": 384
+    }
+  ],
   "external_ids": {
     "imdb": "tt0285331",
     "tmdb": "1973",
@@ -19992,6 +20002,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:24 (20th Century Fox Television) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "24 (مسلسل)",
       "retrieved": "2026-12-06"
@@ -20165,6 +20180,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

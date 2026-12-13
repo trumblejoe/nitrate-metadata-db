@@ -76,6 +76,16 @@
     "fantasy"
   ],
   "runtime_minutes": 44,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Early Edition (CBS Productions) logo.svg",
+      "license": "Public domain",
+      "author": "TriStar Television in association with CBS Productions.",
+      "width": 3200,
+      "height": 811
+    }
+  ],
   "external_ids": {
     "imdb": "tt0115163",
     "tmdb": "1716",
@@ -4113,6 +4123,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Early Edition (CBS Productions) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "طبعة مبكرة",
       "retrieved": "2026-12-07"
@@ -4233,6 +4248,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

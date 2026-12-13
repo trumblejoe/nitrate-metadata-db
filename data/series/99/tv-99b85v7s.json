@@ -141,6 +141,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "https://abc.com/show/b775fccd-63aa-4968-b23b-aec5de29d9e0",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Scrubs (TV series) logo.svg",
+      "license": "Public domain",
+      "author": "Touchstone Television NBC",
+      "width": 2128,
+      "height": 584
+    }
+  ],
   "external_ids": {
     "imdb": "tt0285403",
     "tmdb": "4556",
@@ -12048,6 +12058,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Scrubs (TV series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "سكرابز (مسلسل)",
       "retrieved": "2026-12-07"
@@ -12196,6 +12211,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

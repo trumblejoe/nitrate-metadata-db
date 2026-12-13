@@ -14,6 +14,16 @@
   "gender": "male",
   "birth_date": "1979-03-01",
   "birth_place": "Salò",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Marco Perego at the 2026 New York Film Festival-041.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Bryan Berlin",
+      "width": 3333,
+      "height": 5000
+    }
+  ],
   "external_ids": {
     "imdb": "nm5939695",
     "wikidata": "Q40164720"
@@ -22,6 +32,11 @@
     {
       "source": "wikidata",
       "id": "Q40164720",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Marco Perego at the 2026 New York Film Festival-041.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -40,6 +55,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

@@ -145,6 +145,40 @@
   ],
   "runtime_minutes": 22,
   "homepage": "https://disneynow.go.com/shows/ducktales-disney-channel",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Ducktales2017Logo.svg",
+      "license": "Public domain",
+      "author": "Original: The Walt Disney Company   Vector: TilmannR",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "kind": "logo",
+      "file": "Patoaventuras Logo.png",
+      "license": "Public domain",
+      "author": "Disney Channel",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "kind": "logo",
+      "file": "Патешки истории.png",
+      "license": "Public domain",
+      "author": "Midoledd2",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "kind": "logo",
+      "file": "Качині історії 2017 лоґотип.png",
+      "license": "Public domain",
+      "author": "Raccooonua",
+      "width": 1280,
+      "height": 754
+    }
+  ],
   "external_ids": {
     "imdb": "tt5531466",
     "tmdb": "72350",
@@ -166,11 +200,2661 @@
       "role": "composer"
     }
   ],
+  "episodes": [
+    {
+      "id": "ep-0betzayz",
+      "title": {
+        "en": "Woo-oo!"
+      },
+      "overview": {
+        "en": "Donald Duck reluctantly takes his nephews Huey, Dewey and Louie to the home of their reclusive great-uncle Scrooge McDuck. Enthralled by their once legendary great-uncle and the wonder of McDuck Manor, the triplets and their newfound fierce friend Webby learn of long-kept family secrets and unleash totems from Scrooge's epic past, sending the family on an adventure of a lifetime to the Lost City of Atlantis."
+      },
+      "aired": "2017-08-11",
+      "runtime_minutes": 60,
+      "external_ids": {
+        "tvmaze": "1271815"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1271815",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-z67p43tv",
+      "title": {
+        "en": "Daytrip of Doom!"
+      },
+      "overview": {
+        "en": "The nephews take Webby to Funso's Fun Zone and have a dangerous run-in with the Beagle Boys."
+      },
+      "aired": "2017-09-23",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1271816"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1271816",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-s5trv09b",
+      "title": {
+        "en": "The Great Dime Chase!"
+      },
+      "overview": {
+        "en": "Louie accidentally spends Scrooge's Number One Dime and turns to mad inventor Gyro Gearloose for help to get it back, while Dewey and Webby become entangled in a conspiracy."
+      },
+      "aired": "2017-09-23",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1272132"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1272132",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-8by7j1k0",
+      "title": {
+        "en": "The Beagle Birthday Massacre!"
+      },
+      "overview": {
+        "en": "After crashing Ma Beagle's birthday party, Webby and new mysterious friend Lena must fight their way through Beagle Boy turf to get back home."
+      },
+      "aired": "2017-09-30",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1286884"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1286884",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-4cyrw188",
+      "title": {
+        "en": "Terror of the Terra-Firmians!"
+      },
+      "overview": {
+        "en": "Huey and Webby's disagreement over the existence of a mythic species leads the kids to explore an eerie abandoned subway tunnel, while Mrs. Beakley grows suspicious of Lena."
+      },
+      "aired": "2017-10-07",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1314869"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1314869",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-e517zv5j",
+      "title": {
+        "en": "The House of the Lucky Gander!"
+      },
+      "overview": {
+        "en": "Donald competes with his cousin Gladstone Gander to impress Louie at a mysterious resort in Macaw, while Scrooge tries to lure the kids away from the resort's endless distractions."
+      },
+      "aired": "2017-10-14",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1314870"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1314870",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-5vjpv4gd",
+      "title": {
+        "en": "The Infernal Internship of Mark Beaks!"
+      },
+      "overview": {
+        "en": "Huey competes with Dewey for a coveted internship with Duckburg's newest tech billionaire, Mark Beaks, while Scrooge and Glomgold team up to take this new competitor down."
+      },
+      "aired": "2017-10-21",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1314871"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1314871",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-62k03z5r",
+      "title": {
+        "en": "The Living Mummies of Toth-Ra!"
+      },
+      "overview": {
+        "en": "In a lost pyramid, Louie interprets a pharaoh's prophecy to his advantage, forcing Scrooge and Launchpad to convince a group of living mummies to rescue him."
+      },
+      "aired": "2017-10-28",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1315514"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1315514",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-ajywr3wy",
+      "title": {
+        "en": "The Impossible Summit of Mt. Neverrest!"
+      },
+      "overview": {
+        "en": "Scrooge and Huey are determined to be the first to set foot atop an impossible summit, but the snow-capped mountain holds a treacherous secret that tests both their willpower and survival skills."
+      },
+      "aired": "2017-12-02",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1351042"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1351042",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-pq13kp7m",
+      "title": {
+        "en": "The Spear of Selene!"
+      },
+      "overview": {
+        "en": "Donald is dragged into a feud between Scrooge and Zeus, while Dewey and Webby search for an artifact that may provide the truth about Dewey's mother."
+      },
+      "aired": "2018-05-04",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1438119"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1438119",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-r28kevq1",
+      "title": {
+        "en": "Beware the B.U.D.D.Y. System!"
+      },
+      "overview": {
+        "en": "The brilliant young scientist Fenton is recruited by Launchpad who is feeling menaced by tech genius Mark Beaks' newest invention."
+      },
+      "aired": "2018-05-11",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1438120"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1438120",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-v248vcms",
+      "title": {
+        "en": "The Missing Links of Moorshire!"
+      },
+      "overview": {
+        "en": "Dewey's natural golf abilities challenge Scrooge's ego while, a seemingly innocent, mystical golf course leads the group into trouble."
+      },
+      "aired": "2018-05-18",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1436752"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1436752",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-4rpsjsqa",
+      "title": {
+        "en": "McMystery at McDuck McManor!"
+      },
+      "overview": {
+        "en": "When Scrooge unexpectedly disappears during his birthday party, Huey, Dewey and Louie find themselves hosting a mystery party where everyone is a suspect."
+      },
+      "aired": "2018-05-25",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1438121"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1438121",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-rvbga14f",
+      "title": {
+        "en": "Jaw$!"
+      },
+      "aired": "2018-06-16",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1467983"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1467983",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-yrrz9q82",
+      "title": {
+        "en": "The Golden Lagoon of White Agony Plains!"
+      },
+      "aired": "2018-06-23",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1467984"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1467984",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-0rwed8az",
+      "title": {
+        "en": "Day of the Only Child!"
+      },
+      "aired": "2018-06-30",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1467985"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1467985",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-p30cak66",
+      "title": {
+        "en": "From the Confidential Case Files of Agent 22!"
+      },
+      "overview": {
+        "en": "Webby finds out how Scrooge and Mrs Beakley first met, as she helps Scrooge on a mission to save her granny from the clutches of old nemesis Black Heron."
+      },
+      "aired": "2018-07-07",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1479435"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1479435",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-d960nhkb",
+      "title": {
+        "en": "Who is Gizmoduck?!"
+      },
+      "overview": {
+        "en": "As Fenton figures out how to be a hero, Mark Beaks offers to hire Gizmoduck and help him defend all of Duckburg."
+      },
+      "aired": "2018-07-14",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1479436"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1479436",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-dsqtmmpb",
+      "title": {
+        "en": "The Other Bin of Scrooge McDuck!"
+      },
+      "aired": "2018-07-21",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1479437"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1479437",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-haaj8g22",
+      "title": {
+        "en": "Sky Pirates...In the Sky!"
+      },
+      "aired": "2018-07-28",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1479438"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1479438",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-7rh863xj",
+      "title": {
+        "en": "The Secret(s) of Castle McDuck!"
+      },
+      "aired": "2018-08-04",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1495234"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1495234",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-2z22qg9r",
+      "title": {
+        "en": "The Last Crash of the Sunchaser!"
+      },
+      "aired": "2018-08-11",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1495235"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1495235",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-0c5r5swb",
+      "title": {
+        "en": "The Shadow War!"
+      },
+      "overview": {
+        "en": "Magica De Spell is close to exacting revenge on Scrooge, so the family races against time to plan a dangerous rescue mission to save Scrooge and the city."
+      },
+      "aired": "2018-08-18",
+      "runtime_minutes": 60,
+      "external_ids": {
+        "tvmaze": "1495236"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1495236",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-hqnyzc99",
+      "title": {
+        "en": "The Most Dangerous Game… Night!"
+      },
+      "overview": {
+        "en": "A game night is anything but relaxing as the family faces shrink rays, a barbaric civilization and an unhealthy level of competitiveness."
+      },
+      "aired": "2018-10-20",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1534083"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1534083",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-tm90h29k",
+      "title": {
+        "en": "The Depths of Cousin Fethry!"
+      },
+      "aired": "2018-10-27",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1536156"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1536156",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-d9w96mxy",
+      "title": {
+        "en": "The Ballad of Duke Baloney!"
+      },
+      "aired": "2018-11-03",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1546190"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1546190",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-8t829d7z",
+      "title": {
+        "en": "The Town Where Everyone Was Nice!"
+      },
+      "overview": {
+        "en": "A visit to a South American town reunites Donald with his old bandmates from The Three Caballeros, Panchito Pistoles and José Carioca. But underneath the town's hospitable atmosphere lies a dark secret about their annual festival."
+      },
+      "aired": "2018-11-10",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1546191"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1546191",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-tr12zhwj",
+      "title": {
+        "en": "Storkules in Duckburg!"
+      },
+      "aired": "2018-11-17",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1546192"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1546192",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-jhnpe7p4",
+      "title": {
+        "en": "Last Christmas!"
+      },
+      "overview": {
+        "en": "Scrooge travels back in time to visit the Christmas parties of his past."
+      },
+      "aired": "2018-12-01",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1561685"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1561685",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-d00qw7hd",
+      "title": {
+        "en": "What Ever Happened to Della Duck?!"
+      },
+      "aired": "2019-03-09",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1607255"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1607255",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-3v6r87z5",
+      "title": {
+        "en": "Treasure of the Found Lamp!"
+      },
+      "overview": {
+        "en": "As the boys track a missing artifact across Duckburg, Scrooge and Webby stall the warrior looking for it with a phony quest."
+      },
+      "aired": "2019-05-07",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1636423"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1636423",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-k26hdktm",
+      "title": {
+        "en": "The Outlaw Scrooge McDuck!"
+      },
+      "aired": "2019-05-08",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1645706"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1645706",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-ktseqfpg",
+      "title": {
+        "en": "The 87 Cent Solution!"
+      },
+      "overview": {
+        "en": "The kids must stop Scrooge's unhealthy obsession with a few missing coins to keep him from becoming the next Glomgold."
+      },
+      "aired": "2019-05-09",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1636424"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1636424",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-jzd05g8p",
+      "title": {
+        "en": "The Golden Spear!"
+      },
+      "overview": {
+        "en": "As Della rebuilds her ship, Penumbra becomes convinced Della's planning an attack. Meanwhile, Donald's nap keeps getting interrupted by adventure."
+      },
+      "aired": "2019-05-10",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1644833"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1644833",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-mgbm09fn",
+      "title": {
+        "en": "Nothing Can Stop Della Duck!"
+      },
+      "overview": {
+        "en": "Della Duck has faced every danger the moon has to offer to reunite with her family, but greatest challenge is one she might not be able to fight her way out of."
+      },
+      "aired": "2019-05-13",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1644836"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1644836",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-aeqwbm6b",
+      "title": {
+        "en": "Raiders of the Doomsday Vault!"
+      },
+      "overview": {
+        "en": "Dewey tries to prove himself to his mom by exploring a frozen fortress in search of a money tree seed, but Glomgold has kidnapped Scrooge in order to find it first."
+      },
+      "aired": "2019-05-14",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1644839"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1644839",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-e609h9g9",
+      "title": {
+        "en": "Friendship Hates Magic!"
+      },
+      "overview": {
+        "en": "While trying to find a way to free Lena from the Shadow Realm, Webby meets a new girl, Violet, who has a similar interest in the supernatural and invites her to a sleepover. But the ghostly Lena, who is watching them from the Shadow Realm, is concerned that Violet has ulterior motives."
+      },
+      "aired": "2019-05-15",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1636425"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1636425",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-ah4sj350",
+      "title": {
+        "en": "The Dangerous Chemistry of Gandra Dee!"
+      },
+      "overview": {
+        "en": "After meeting a fellow scientist, Fenton Crackshell-Cabrera, aided by Webby and Huey, takes her to his lab on a date. However, her motives have more to do with Fenton's alter-ego, Gizmoduck."
+      },
+      "aired": "2019-05-16",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1636426"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1636426",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-760ndm4h",
+      "title": {
+        "en": "The Duck Knight Returns!"
+      },
+      "overview": {
+        "en": "When McDuck Studios moves ahead with a Darkwing Duck reboot movie with a new cast, the original Darkwing actor attempts to thwart the production."
+      },
+      "aired": "2019-05-17",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1655636"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1655636",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-s0mjgwkd",
+      "title": {
+        "en": "What Ever Happened to Donald Duck?!"
+      },
+      "overview": {
+        "en": "Donald attempts to escape the Moon."
+      },
+      "aired": "2019-09-03",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1694185"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1694185",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-6427jggg",
+      "title": {
+        "en": "Happy Birthday, Doofus Drake!"
+      },
+      "overview": {
+        "en": "Louie and Goldie try to con Doofus Drake at his birthday party."
+      },
+      "aired": "2019-09-04",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1690647"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1690647",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-kxk50evs",
+      "title": {
+        "en": "A Nightmare on Killmotor Hill!"
+      },
+      "overview": {
+        "en": "The kids become involved in Lena's nightmare during a sleepover."
+      },
+      "aired": "2019-09-05",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1690648"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1690648",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-g6twa5q0",
+      "title": {
+        "en": "The Golden Armory of Cornelius Coot!"
+      },
+      "overview": {
+        "en": "The kids must find the Golden Armory of Cornelius Coot before the Beagles."
+      },
+      "aired": "2019-09-06",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1690649"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1690649",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-8rndrgpa",
+      "title": {
+        "en": "Timephoon!"
+      },
+      "overview": {
+        "en": "Louie's scheme causes an odd storm that disrupts life and time in Duckburg."
+      },
+      "aired": "2019-09-09",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1690650"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1690650",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-xej2jqsr",
+      "title": {
+        "en": "GlomTales!"
+      },
+      "overview": {
+        "en": "In a last ditch effort to win his bet against Scrooge, Glomgold enlists aid from unlikely sources."
+      },
+      "aired": "2019-09-10",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1694186"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1694186",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-g7q3ser5",
+      "title": {
+        "en": "The Richest Duck in the World!"
+      },
+      "overview": {
+        "en": "After becoming the richest duck in the world, Louie finds the title comes with a curse."
+      },
+      "aired": "2019-09-11",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1694187"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1694187",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-yz6vwcq4",
+      "title": {
+        "en": "Moonvasion!"
+      },
+      "overview": {
+        "en": "The Moonlanders invade Earth."
+      },
+      "aired": "2019-09-12",
+      "runtime_minutes": 43,
+      "external_ids": {
+        "tvmaze": "1694188"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1694188",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-n5nasz13",
+      "title": {
+        "en": "Challenge of the Senior Junior Woodchucks!"
+      },
+      "overview": {
+        "en": "Huey races against Violet in a challenge to be named Senior Junior Woodchuck, while Scrooge and the family search for a secret Woodchuck treasure."
+      },
+      "aired": "2020-04-04",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1812627"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1812627",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-mpdebw9c",
+      "title": {
+        "en": "Quack Pack!"
+      },
+      "overview": {
+        "en": "The family is not quite themselves as they discover the planned family photoshoot might just be a part of a bigger \"wish\" gone wrong."
+      },
+      "aired": "2020-04-04",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1813175"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1813175",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-jx5nbhmt",
+      "title": {
+        "en": "Double-O-Duck in You Only Crash Twice!"
+      },
+      "overview": {
+        "en": "A spy video game turns dangerously real as Launchpad and Dewey must stop F.O.W.L. agent Steelbeak's plan to destroy Duckburg."
+      },
+      "aired": "2020-04-11",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1825038"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1825038",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-r3kgjp0n",
+      "title": {
+        "en": "The Lost Harp of Mervana!"
+      },
+      "overview": {
+        "en": "The family joins a zen mermaid society to find a missing mystery, but Louie is convinced the seemingly innocent mermaids have a villainous agenda of their own."
+      },
+      "aired": "2020-04-18",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1825040"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1825040",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-0gvh4e83",
+      "title": {
+        "en": "Louie's Eleven!"
+      },
+      "overview": {
+        "en": "Louie plans a break-in at a high-class party so the Three Caballeros can play as Donald tries to get past the party's no-nonsense planner."
+      },
+      "aired": "2020-04-25",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1825041"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1825041",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-arfmwja5",
+      "title": {
+        "en": "Astro B.O.Y.D.!"
+      },
+      "aired": "2020-05-02",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1825042"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1825042",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-yzrjznfe",
+      "title": {
+        "en": "The Rumble for Ragnarok!"
+      },
+      "aired": "2020-05-09",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1825043"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1825043",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-nhzb68w2",
+      "title": {
+        "en": "The Phantom and the Sorceress!"
+      },
+      "overview": {
+        "en": "When a mysterious magic thief arrives in Duckburg, Lena must confront her past and team with her treacherous aunt, Magica."
+      },
+      "aired": "2020-09-21",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1914121"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1914121",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-8gyqzpse",
+      "title": {
+        "en": "They Put a Moonlander on the Earth!"
+      },
+      "overview": {
+        "en": "Webby sets out to prove to a homesick Penumbra that Earth can be a lot of fun by riding Glomgold's newest gift to Duckburg, the suspicious Flintferris Glomwheel."
+      },
+      "aired": "2020-09-28",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1914122"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1914122",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-gpzmw0zw",
+      "title": {
+        "en": "The Trickening!"
+      },
+      "overview": {
+        "en": "The kids forego their usual trick-or-treat path and instead take on the most haunted house in Duckburg, while Launchpad confronts ghosts from the past."
+      },
+      "aired": "2020-10-05",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1914123"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1914123",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-dsyjwbq8",
+      "title": {
+        "en": "The Forbidden Fountain of the Foreverglades!"
+      },
+      "overview": {
+        "en": "Scrooge and Goldie O'Gilt are turned into teenagers as they race Rockerduck to the Fountain of Youth, while the boys' sibling rivalry uncovers danger at a spring break hotel."
+      },
+      "aired": "2020-10-12",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1914124"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1914124",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-qa1gs17r",
+      "title": {
+        "en": "Let's Get Dangerous!"
+      },
+      "overview": {
+        "en": "Darkwing gains an unlikely sidekick as he uncovers a dark conspiracy tied to the Missing Mysteries and one of Scrooge's employees."
+      },
+      "aired": "2020-10-19",
+      "runtime_minutes": 60,
+      "external_ids": {
+        "tvmaze": "1914125"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1914125",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-e9vhzy86",
+      "title": {
+        "en": "Escape from the ImpossiBin!"
+      },
+      "overview": {
+        "en": "With F.O.W.L. at their heels, Scrooge tests out the Money Bin's new security system on Louie and Della, while Beakley and Webby train the others for an enemy attack."
+      },
+      "aired": "2020-10-26",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1914126"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1914126",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-kwtc5cw0",
+      "title": {
+        "en": "The Split Sword of Swanstantine!"
+      },
+      "overview": {
+        "en": "The kids pair off to find the missing pieces of a mystical sword hidden throughout a marketplace unless F.O.W.L. gets to them first."
+      },
+      "aired": "2020-11-02",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1958071"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1958071",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-5xc6axgw",
+      "title": {
+        "en": "New Gods on the Block!"
+      },
+      "overview": {
+        "en": "The kids try to prove themselves by auditioning to take Zeus' place amongst the Greek gods, while Storkules interferes with Donald and Daisy's date."
+      },
+      "aired": "2020-11-09",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1958072"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1958072",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-tn8hmkft",
+      "title": {
+        "en": "The First Adventure!"
+      },
+      "overview": {
+        "en": "Scrooge is forced to babysit young Donald and Della as they go on their first adventure to find a powerful artifact, unaware that Bradford is taking on this mission personally."
+      },
+      "aired": "2020-11-16",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1958073"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1958073",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-fgmdnt4a",
+      "title": {
+        "en": "The Fight for Castle McDuck!"
+      },
+      "overview": {
+        "en": "A bitter feud between Scrooge and his sister, Matilda, spreads to the rest of the family as Phantom Blot attempts to steal a priceless artifact and destroy Castle McDuck once and for all."
+      },
+      "aired": "2020-11-23",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1958074"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1958074",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-ahrjwze1",
+      "title": {
+        "en": "How Santa Stole Christmas!"
+      },
+      "overview": {
+        "en": "Scrooge teams up with his archrival, Santa Claus, to save Christmas, while Webby discovers the true history behind their infamous feud."
+      },
+      "aired": "2020-11-30",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1958075"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1958075",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-rg02zkvg",
+      "title": {
+        "en": "Beaks in the Shell!"
+      },
+      "aired": "2021-02-22",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "2012941"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2012941",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-066acrwc",
+      "title": {
+        "en": "The Lost Cargo of Kit Cloudkicker!"
+      },
+      "overview": {
+        "en": "Della, Dewey & Huey recruit a showboating pilot to take them to an island full of monsters, While F.O.W.L. lurk in the shadow waiting patiently. With danger at every bend and turn, the family must join together to fight for their future."
+      },
+      "aired": "2021-03-01",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "2032777"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2032777",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-4mse5qdd",
+      "title": {
+        "en": "The Life and Crimes of Scrooge McDuck!"
+      },
+      "overview": {
+        "en": "Scrooge's enemies reveal a secret history to prove that he is responsible for turning them evil, forcing Louie to defend his uncle against their prosecutor, Doofus Drake."
+      },
+      "aired": "2021-03-08",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "2032778"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2032778",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-01aa9gtf",
+      "title": {
+        "en": "The Last Adventure!"
+      },
+      "overview": {
+        "en": "The future of adventuring hangs in the balance as the Duck family uncovers earth-shattering secrets in a final standoff with the Fiendish Organization for World Larceny (F.O.W.L.)."
+      },
+      "aired": "2021-03-15",
+      "runtime_minutes": 90,
+      "external_ids": {
+        "tvmaze": "2032779"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2032779",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    }
+  ],
+  "orderings": {
+    "aired": {
+      "type": "aired",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-0betzayz",
+            "ep-z67p43tv",
+            "ep-s5trv09b",
+            "ep-8by7j1k0",
+            "ep-4cyrw188",
+            "ep-e517zv5j",
+            "ep-5vjpv4gd",
+            "ep-62k03z5r",
+            "ep-ajywr3wy",
+            "ep-pq13kp7m",
+            "ep-r28kevq1",
+            "ep-v248vcms",
+            "ep-4rpsjsqa",
+            "ep-rvbga14f",
+            "ep-yrrz9q82",
+            "ep-0rwed8az",
+            "ep-p30cak66",
+            "ep-d960nhkb",
+            "ep-dsqtmmpb",
+            "ep-haaj8g22",
+            "ep-7rh863xj",
+            "ep-2z22qg9r",
+            "ep-0c5r5swb"
+          ]
+        },
+        {
+          "number": 2,
+          "episodes": [
+            "ep-hqnyzc99",
+            "ep-tm90h29k",
+            "ep-d9w96mxy",
+            "ep-8t829d7z",
+            "ep-tr12zhwj",
+            "ep-jhnpe7p4",
+            "ep-d00qw7hd",
+            "ep-3v6r87z5",
+            "ep-k26hdktm",
+            "ep-ktseqfpg",
+            "ep-jzd05g8p",
+            "ep-mgbm09fn",
+            "ep-aeqwbm6b",
+            "ep-e609h9g9",
+            "ep-ah4sj350",
+            "ep-760ndm4h",
+            "ep-s0mjgwkd",
+            "ep-6427jggg",
+            "ep-kxk50evs",
+            "ep-g6twa5q0",
+            "ep-8rndrgpa",
+            "ep-xej2jqsr",
+            "ep-g7q3ser5",
+            "ep-yz6vwcq4"
+          ]
+        },
+        {
+          "number": 3,
+          "episodes": [
+            "ep-n5nasz13",
+            "ep-mpdebw9c",
+            "ep-jx5nbhmt",
+            "ep-r3kgjp0n",
+            "ep-0gvh4e83",
+            "ep-arfmwja5",
+            "ep-yzrjznfe",
+            "ep-nhzb68w2",
+            "ep-8gyqzpse",
+            "ep-gpzmw0zw",
+            "ep-dsyjwbq8",
+            "ep-qa1gs17r",
+            "ep-e9vhzy86",
+            "ep-kwtc5cw0",
+            "ep-5xc6axgw",
+            "ep-tn8hmkft",
+            "ep-fgmdnt4a",
+            "ep-ahrjwze1",
+            "ep-rg02zkvg",
+            "ep-066acrwc",
+            "ep-4mse5qdd",
+            "ep-01aa9gtf"
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
+    {
+      "source": "tvmaze",
+      "id": "19621",
+      "retrieved": "2026-12-12"
+    },
     {
       "source": "wikidata",
       "id": "Q28739895",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Ducktales2017Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Patoaventuras Logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Качині історії 2017 лоґотип.png",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Патешки истории.png",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -312,11 +2996,17 @@
     "homepage": {
       "source": "wikidata"
     },
+    "images": {
+      "source": "wikimedia-commons"
+    },
     "last_aired": {
       "source": "wikidata"
     },
     "networks": {
       "source": "wikidata"
+    },
+    "orderings.aired": {
+      "source": "tvmaze"
     },
     "original_language": {
       "source": "wikidata"

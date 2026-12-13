@@ -175,6 +175,16 @@
   ],
   "runtime_minutes": 44,
   "homepage": "http://www.fxnetworks.com/shows/originals/niptuck/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Nip-Tuck (Ryan Murphy Television) black logo.svg",
+      "license": "Public domain",
+      "author": "Ryan Murphy Television",
+      "width": 531,
+      "height": 274
+    }
+  ],
   "external_ids": {
     "imdb": "tt0361217",
     "tmdb": "3750",
@@ -5598,6 +5608,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Nip-Tuck (Ryan Murphy Television) black logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "نيب/تك",
       "retrieved": "2026-12-06"
@@ -5751,6 +5766,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

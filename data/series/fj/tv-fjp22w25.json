@@ -82,6 +82,16 @@
     "Sony Pictures Television"
   ],
   "runtime_minutes": 45,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Slow Horses logo.svg",
+      "license": "Public domain",
+      "author": "Apple TV",
+      "width": 3586,
+      "height": 771
+    }
+  ],
   "external_ids": {
     "imdb": "tt5875444",
     "tmdb": "95480",
@@ -1842,6 +1852,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Slow Horses logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "خيول بطيئة",
       "retrieved": "2026-12-07"
@@ -1964,6 +1979,9 @@
     },
     "first_aired": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

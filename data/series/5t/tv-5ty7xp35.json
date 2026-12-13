@@ -77,6 +77,19 @@
   ],
   "runtime_minutes": 60,
   "homepage": "https://www.hbo.com/watchmen",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Watchmen TV series logo (SVG).svg",
+      "license": "Public domain",
+      "author": "HBO",
+      "width": 1771,
+      "height": 375
+    }
+  ],
+  "content_ratings": {
+    "NL": "16"
+  },
   "external_ids": {
     "imdb": "tt7049682",
     "tmdb": "79788",
@@ -960,6 +973,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Watchmen TV series logo (SVG).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "واتشمن (مسلسل)",
       "retrieved": "2026-12-06"
@@ -1064,6 +1082,9 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -1093,6 +1114,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

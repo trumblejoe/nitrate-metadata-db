@@ -98,6 +98,16 @@
   ],
   "runtime_minutes": 26,
   "homepage": "http://www.ergoproxy.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Ergo Proxy logo.svg",
+      "license": "Public domain",
+      "author": "™/®Manglobe, WOWOW, NBCUniversal Entertainment",
+      "width": 1797,
+      "height": 437
+    }
+  ],
   "external_ids": {
     "anidb": "3302",
     "imdb": "tt0791205",
@@ -892,6 +902,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Ergo Proxy logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "إيرغو بروكسي",
       "retrieved": "2026-12-06"
@@ -1023,6 +1038,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -24,6 +24,16 @@
   "biography": {
     "en": "Bob Boykin (September 24, 1942 – February 22, 2020) was an American musician, session musician, composer, and producer, best known as a guitarist."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Bob Boykin Playing Guitar.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Bob Boykin",
+      "width": 242,
+      "height": 198
+    }
+  ],
   "external_ids": {
     "imdb": "nm1905551",
     "wikidata": "Q4931902"
@@ -33,6 +43,11 @@
       "source": "wikidata",
       "id": "Q4931902",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Bob Boykin Playing Guitar.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +76,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

@@ -28,6 +28,16 @@
   "gender": "male",
   "birth_date": "1984-01-20",
   "birth_place": "Wiesbaden",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Daniel Roesner.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "9EkieraM1",
+      "width": 1934,
+      "height": 2682
+    }
+  ],
   "external_ids": {
     "imdb": "nm2071416",
     "tmdb": "556732",
@@ -38,6 +48,11 @@
       "source": "wikidata",
       "id": "Q1162339",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Daniel Roesner.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -58,6 +73,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

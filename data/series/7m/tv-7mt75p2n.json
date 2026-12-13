@@ -75,6 +75,16 @@
   ],
   "runtime_minutes": 50,
   "homepage": "https://www.cinemax.com/banshee",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Banshee (Home Box Office, Inc) blood red logo.svg",
+      "license": "Public domain",
+      "author": "Cinemax",
+      "width": 887,
+      "height": 340
+    }
+  ],
   "external_ids": {
     "imdb": "tt2017109",
     "tmdb": "41727",
@@ -2345,6 +2355,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Banshee (Home Box Office, Inc) blood red logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بانشي (مسلسل)",
       "retrieved": "2026-12-06"
@@ -2478,6 +2493,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

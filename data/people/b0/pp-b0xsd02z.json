@@ -42,6 +42,16 @@
   "biography": {
     "en": "Sally Rooney (born 1990 or 1991) is an Irish author. She is best known for her novels Conversations with Friends (2017), Normal People (2018), Beautiful World, Where Are You (2021), and Intermezzo (2024). The first two works were adapted into the television miniseries Normal People (2020) and Conversations with Friends (2022)."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Sally Rooney.png",
+      "license": "CC BY 4.0",
+      "author": "Frank Barat",
+      "width": 630,
+      "height": 508
+    }
+  ],
   "external_ids": {
     "imdb": "nm10745607",
     "tmdb": "2814307",
@@ -52,6 +62,11 @@
       "source": "wikidata",
       "id": "Q54861296",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Sally Rooney.png",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -80,6 +95,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

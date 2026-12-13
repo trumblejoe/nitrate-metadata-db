@@ -96,6 +96,16 @@
   ],
   "runtime_minutes": 30,
   "homepage": "https://www.bbc.co.uk/comedy/littlebritain/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "LittleBritain.svg",
+      "license": "Public domain",
+      "author": "Vektorisiert von Orange Apple.",
+      "width": 1024,
+      "height": 420
+    }
+  ],
   "external_ids": {
     "imdb": "tt0358856",
     "tmdb": "380",
@@ -280,8 +290,16 @@
     },
     {
       "id": "ep-y9r18hzm",
+      "overview": {
+        "en": "Matt Lucas and David Walliams take a comic look at British life in this character-based sketch series. Characters include corpulent health-spa guest Desiree and Thai bride Ting Tong. Features guest turns from Rob Brydon and Cat Deeley."
+      },
       "aired": "2005-11-17",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "151224",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of Little Britain episodes",
@@ -291,13 +309,24 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         }
       }
     },
     {
       "id": "ep-5yymq404",
+      "overview": {
+        "en": "Matt Lucas and David Walliams take a comic look at life in Britain. Featuring Anthony Head, Rob Brydon, Nigel Havers and special guests Judy Finnigan and Richard Madeley."
+      },
       "aired": "2005-11-24",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "151225",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of Little Britain episodes",
@@ -307,13 +336,24 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         }
       }
     },
     {
       "id": "ep-mf6meme6",
+      "overview": {
+        "en": "Roman gets more than he bargained for at a health spa, and Thai bride Ting Tong has yet more secrets to divulge. Features guest appearances from Rob Brydon, Derek Martin, and Anthony Head as the long-suffering prime minister."
+      },
       "aired": "2005-12-01",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "151226",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of Little Britain episodes",
@@ -323,13 +363,24 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         }
       }
     },
     {
       "id": "ep-0shvwwja",
+      "overview": {
+        "en": "A comic look at Britain with Lucas and Walliams. Emily and Florence go on a stag night, the Prime Minister's moustache tickles Sebastian, and Andy and Lou have frisbee trouble."
+      },
       "aired": "2005-12-08",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "151227",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of Little Britain episodes",
@@ -339,13 +390,24 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         }
       }
     },
     {
       "id": "ep-rnhgb6hj",
+      "overview": {
+        "en": "Matt Lucas and David Walliams take a comic look at life in Britain. Featuring Anthony Head and special guests Ruth Madoc and David Baddiel."
+      },
       "aired": "2005-12-15",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "151228",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of Little Britain episodes",
@@ -355,13 +417,24 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         }
       }
     },
     {
       "id": "ep-zxk91317",
+      "overview": {
+        "en": "Matt Lucas and David Walliams take a comic look at life in Britain, helped out by guests Rob Brydon, Anthony Head and Imelda Staunton."
+      },
       "aired": "2005-12-24",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "979944",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of Little Britain episodes",
@@ -371,6 +444,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         }
       }
     },
@@ -727,9 +803,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "1716",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q637033",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:LittleBritain.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:cs",
@@ -865,6 +951,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

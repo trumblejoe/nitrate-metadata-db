@@ -17,6 +17,16 @@
   },
   "birth_date": "1952",
   "birth_place": "A Coruña",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Gonzalo Uriarte, Avelino González María Casares 2014.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Elisardojm",
+      "width": 1956,
+      "height": 1920
+    }
+  ],
   "external_ids": {
     "imdb": "nm0881891",
     "tmdb": "116071",
@@ -27,6 +37,11 @@
       "source": "wikidata",
       "id": "Q12390112",
       "retrieved": "2026-12-06"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Gonzalo Uriarte, Avelino González María Casares 2014.JPG",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -44,6 +59,9 @@
     },
     "external_ids.wikidata": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

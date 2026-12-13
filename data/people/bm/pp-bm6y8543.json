@@ -10,6 +10,16 @@
   "gender": "female",
   "birth_date": "1980",
   "birth_place": "Gothenburg",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Maria Bäck at the 2026 Locarno Film Festival 07.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Quejaytee",
+      "width": 2832,
+      "height": 3540
+    }
+  ],
   "external_ids": {
     "imdb": "nm2156061",
     "tmdb": "1574859",
@@ -19,6 +29,11 @@
     {
       "source": "wikidata",
       "id": "Q30331287",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Maria Bäck at the 2026 Locarno Film Festival 07.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -40,6 +55,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

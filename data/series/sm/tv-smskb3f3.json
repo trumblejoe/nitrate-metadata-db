@@ -80,6 +80,16 @@
   ],
   "runtime_minutes": 11,
   "homepage": "http://disneychannel.disney.com/wander-over-yonder",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Wander Over Yonder wordmark.svg",
+      "license": "Public domain",
+      "author": "Disney Channels Worldwide",
+      "width": 300,
+      "height": 194
+    }
+  ],
   "external_ids": {
     "imdb": "tt2252938",
     "tmdb": "45013",
@@ -1526,6 +1536,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Wander Over Yonder wordmark.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "المجرة واندر",
       "retrieved": "2026-12-06"
@@ -1669,6 +1684,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -19,6 +19,16 @@
   "gender": "female",
   "birth_date": "1989-11-08",
   "birth_place": "Odense",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Kathrine Thorborg Johansen at the 2026 Locarno Film Festival 03.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Quejaytee",
+      "width": 4000,
+      "height": 6000
+    }
+  ],
   "external_ids": {
     "imdb": "nm7021118",
     "tmdb": "2036660",
@@ -28,6 +38,11 @@
     {
       "source": "wikidata",
       "id": "Q105475082",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Kathrine Thorborg Johansen at the 2026 Locarno Film Festival 03.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -49,6 +64,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

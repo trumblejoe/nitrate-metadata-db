@@ -30,6 +30,16 @@
   "biography": {
     "en": "Robert Boyle II is an American animator, director, producer, writer, storyboard artist, author and illustrator."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Bob Boyle.png",
+      "license": "CC BY 3.0",
+      "author": "American Library Association",
+      "width": 515,
+      "height": 700
+    }
+  ],
   "external_ids": {
     "imdb": "nm0102196",
     "wikidata": "Q887818"
@@ -39,6 +49,11 @@
       "source": "wikidata",
       "id": "Q887818",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Bob Boyle.png",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +79,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

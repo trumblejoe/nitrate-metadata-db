@@ -33,6 +33,16 @@
   "biography": {
     "en": "This is a list of characters in the American television series Prison Break. The characters are listed alphabetically by their last name or by the name which appears in the episode credits."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Lincoln Burrows.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Arturo de Albornoz",
+      "width": 1024,
+      "height": 768
+    }
+  ],
   "external_ids": {
     "wikidata": "Q261222"
   },
@@ -41,6 +51,11 @@
       "source": "wikidata",
       "id": "Q261222",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Lincoln Burrows.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -60,6 +75,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

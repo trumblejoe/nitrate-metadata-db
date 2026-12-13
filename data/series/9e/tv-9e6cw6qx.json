@@ -92,6 +92,27 @@
     "drama"
   ],
   "runtime_minutes": 60,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Adolescence miniserie logo.png",
+      "license": "CC BY-SA 4.0",
+      "author": "Albert Montblanch",
+      "width": 1274,
+      "height": 84
+    },
+    {
+      "kind": "logo",
+      "file": "شعار مسلسل مراهق العائلة.svg",
+      "license": "Public domain",
+      "author": "Netflix",
+      "width": 400,
+      "height": 64
+    }
+  ],
+  "content_ratings": {
+    "NL": "12"
+  },
   "external_ids": {
     "imdb": "tt31806037",
     "tmdb": "249042",
@@ -289,6 +310,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Adolescence miniserie logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:شعار مسلسل مراهق العائلة.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "مراهق العائلة",
       "retrieved": "2026-12-06"
@@ -408,6 +439,9 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -434,6 +468,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

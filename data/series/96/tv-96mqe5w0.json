@@ -181,6 +181,16 @@
     "science_fiction"
   ],
   "homepage": "http://www.toei-anim.co.jp/tv/dragongt/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Dragon Ball GT logo.png",
+      "license": "Public domain",
+      "author": "Bird Studio/ Shueisha , Toei Animation",
+      "width": 2048,
+      "height": 1078
+    }
+  ],
   "external_ids": {
     "anidb": "233",
     "imdb": "tt0139774",
@@ -3237,6 +3247,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Dragon Ball GT logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "دراغون بول جي تي",
       "retrieved": "2026-12-06"
@@ -3390,6 +3405,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

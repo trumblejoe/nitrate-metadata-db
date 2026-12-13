@@ -26,6 +26,16 @@
   "gender": "male",
   "birth_date": "1980-11-11",
   "birth_place": "Herdecke",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Marian Meder.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Cuthman",
+      "width": 580,
+      "height": 870
+    }
+  ],
   "external_ids": {
     "imdb": "nm2929650",
     "tmdb": "1810053",
@@ -36,6 +46,11 @@
       "source": "wikidata",
       "id": "Q1465489",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Marian Meder.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -56,6 +71,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

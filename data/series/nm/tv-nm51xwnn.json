@@ -91,6 +91,16 @@
   ],
   "runtime_minutes": 44,
   "homepage": "https://www.disneyplus.com/en/series/obi-wan-kenobi/2JYKcHv9fRJb",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Obi Wan Kenobi series logo simplified.svg",
+      "license": "Public domain",
+      "author": "Lucasfilm, Disney, and/or the graphic artist(s)",
+      "width": 834,
+      "height": 469
+    }
+  ],
   "external_ids": {
     "imdb": "tt8466564",
     "tmdb": "92830",
@@ -387,6 +397,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Obi Wan Kenobi series logo simplified.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أوبي وان كينوبي (مسلسل)",
       "retrieved": "2026-12-06"
@@ -545,6 +560,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

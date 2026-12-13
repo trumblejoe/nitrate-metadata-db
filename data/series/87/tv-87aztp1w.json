@@ -95,6 +95,16 @@
   ],
   "runtime_minutes": 11,
   "homepage": "https://www.cartoonnetwork.co.uk/show/we-bare-bears",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "We Bare Bears wordmark.svg",
+      "license": "Public domain",
+      "author": "Cartoon Network",
+      "width": 508,
+      "height": 239
+    }
+  ],
   "external_ids": {
     "imdb": "tt4839610",
     "tmdb": "63401",
@@ -6936,6 +6946,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:We Bare Bears wordmark.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الدببة الثلاثة",
       "retrieved": "2026-12-07"
@@ -7104,6 +7119,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

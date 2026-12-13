@@ -118,6 +118,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://www.cartoonnetwork.com/tv_shows/billymandy/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Grim Adventures of Billy & Mandy logo.svg",
+      "license": "Public domain",
+      "author": "The Cartoon Network, Inc.",
+      "width": 2128,
+      "height": 1242
+    }
+  ],
   "external_ids": {
     "imdb": "tt0292800",
     "tmdb": "897",
@@ -198,6 +208,11 @@
       "source": "wikidata",
       "id": "Q13923",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:The Grim Adventures of Billy & Mandy logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -350,6 +365,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

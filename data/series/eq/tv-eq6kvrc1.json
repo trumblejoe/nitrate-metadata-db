@@ -84,6 +84,16 @@
     "thriller"
   ],
   "homepage": "https://www.mylifetime.com/shows/you",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "You-Logo.png",
+      "license": "Public domain",
+      "author": "Netflix",
+      "width": 2801,
+      "height": 893
+    }
+  ],
   "external_ids": {
     "imdb": "tt7335184",
     "tmdb": "78191",
@@ -3064,6 +3074,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:You-Logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أنت (مسلسل)",
       "retrieved": "2026-12-06"
@@ -3207,6 +3222,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

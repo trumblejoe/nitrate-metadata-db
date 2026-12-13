@@ -80,6 +80,24 @@
   "biography": {
     "en": "Stephen William Hawking (8 January 1942 – 14 March 2018) was an English theoretical astrophysicist, cosmologist, and author who was director of research at the Centre for Theoretical Cosmology at the University of Cambridge. Between 1979 and 2009, he was the Lucasian Professor of Mathematics at Cambridge, widely viewed as one of the most prestigious academic posts in the world."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Stephen Hawking.StarChild.jpg",
+      "license": "Public domain",
+      "author": "NASA",
+      "width": 250,
+      "height": 359
+    },
+    {
+      "kind": "photo",
+      "file": "Relative time (2886233692) (Stephen Hawking cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Tanya Hart",
+      "width": 1122,
+      "height": 1337
+    }
+  ],
   "external_ids": {
     "imdb": "nm0370071",
     "tmdb": "39657",
@@ -90,6 +108,16 @@
       "source": "wikidata",
       "id": "Q17714",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Relative time (2886233692) (Stephen Hawking cropped).jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Stephen Hawking.StarChild.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -121,6 +149,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

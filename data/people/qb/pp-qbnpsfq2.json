@@ -14,6 +14,16 @@
   "gender": "male",
   "birth_date": "1980-08-18",
   "birth_place": "Hartberg",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Österreichischer Filmpreis 2017 photo call Egon Schiele Tod und Mädchen Alexander Glehr.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Manfred Werner (Tsui)",
+      "width": 2500,
+      "height": 3500
+    }
+  ],
   "external_ids": {
     "imdb": "nm1789794",
     "tmdb": "2177164",
@@ -23,6 +33,11 @@
     {
       "source": "wikidata",
       "id": "Q64711922",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Österreichischer Filmpreis 2017 photo call Egon Schiele Tod und Mädchen Alexander Glehr.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -44,6 +59,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

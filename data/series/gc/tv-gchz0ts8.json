@@ -72,6 +72,16 @@
     "comedy"
   ],
   "runtime_minutes": 22,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Last Man Standing (American sitcom) logo.svg",
+      "license": "Public domain",
+      "author": "Double Wide Productions",
+      "width": 433,
+      "height": 86
+    }
+  ],
   "external_ids": {
     "imdb": "tt1828327",
     "tmdb": "39297",
@@ -10409,6 +10419,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Last Man Standing (American sitcom) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "آخر الرجال (مسلسل)",
       "retrieved": "2026-12-12"
@@ -10524,6 +10539,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

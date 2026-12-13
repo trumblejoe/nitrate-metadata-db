@@ -150,6 +150,9 @@
   "genres": [
     "musical"
   ],
+  "content_ratings": {
+    "NL": "AL"
+  },
   "external_ids": {
     "imdb": "tt0070016",
     "tmdb": "15171",
@@ -333,6 +336,9 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
       "source": "wikidata"
     },
     "countries": {

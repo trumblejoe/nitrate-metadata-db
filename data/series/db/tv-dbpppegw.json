@@ -49,7 +49,191 @@
     "tvmaze": "35173",
     "wikidata": "Q6918728"
   },
+  "episodes": [
+    {
+      "id": "ep-g059xecq",
+      "overview": {
+        "en": "The episode begins with a tour of Furfuri Nagar. It then shows Motu walking to the Tea Stall while saying that his grandfather taught him that one cannot think without a full stomach. Motu then starts eating samosa and he is introduced, along with Patlu. Motu says that there is a person to get the ripped note, John. He gets introduced and Motu and Patlu see the red bag with 10 crores rupees. After that Chingum comes and gives them a 1 crore rupees check. They fight with each other and thus the check is ripped in half. This shows that Motu and Patlu are really friends."
+      },
+      "aired": "2012-10-16",
+      "runtime_minutes": 11,
+      "external_ids": {
+        "tvmaze": "2185098"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2185098",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-q7a4ryvs",
+      "overview": {
+        "en": "Motu & Patlu approach Dr Jhatka asking for help to train them to be pilots. They jump into his new flying car and take off. But things go bad when Dr Jhatka informs them that he has not yet taken care of the mechanism that would make the car stop or land"
+      },
+      "aired": "2012-10-16",
+      "runtime_minutes": 10,
+      "external_ids": {
+        "tvmaze": "2185099"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2185099",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-ebwr11c7",
+      "overview": {
+        "en": "A scooter race has been organised in Furfuri Nagar and Motu Patlu steal Dr Jhatka's scooter as they do not own a scooter. Just like Jhatka's every other invention this scooter goes out of control on the race track; all the parts of the scooter fall off and Motu Patlu crosses the finish line first. Unfortunately, they do not win the competition. Why does that happen?"
+      },
+      "aired": "2012-10-16",
+      "runtime_minutes": 11,
+      "external_ids": {
+        "tvmaze": "2185100"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2185100",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-1tmh5zm1",
+      "overview": {
+        "en": "Dr Jhatka has invented a sticker which makes humans invisible. John and his goons steal it and use it to rob a diamond from a museum."
+      },
+      "aired": "2012-10-17",
+      "runtime_minutes": 12,
+      "external_ids": {
+        "tvmaze": "2185101"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2185101",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-60mjh5bs",
+      "overview": {
+        "en": "Motu takes Boxer's new car out for a ride and lands up accepting a race challenge and breaking a lot other rules. He later has to face Boxer's anger."
+      },
+      "aired": "2012-10-18",
+      "runtime_minutes": 12,
+      "external_ids": {
+        "tvmaze": "2192087"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2192087",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    }
+  ],
+  "orderings": {
+    "aired": {
+      "type": "aired",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-g059xecq",
+            "ep-q7a4ryvs",
+            "ep-ebwr11c7",
+            "ep-1tmh5zm1",
+            "ep-60mjh5bs"
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
+    {
+      "source": "tvmaze",
+      "id": "35173",
+      "retrieved": "2026-12-12"
+    },
     {
       "source": "wikidata",
       "id": "Q6918728",
@@ -128,6 +312,9 @@
     },
     "networks": {
       "source": "wikidata"
+    },
+    "orderings.aired": {
+      "source": "tvmaze"
     },
     "original_language": {
       "source": "wikidata"

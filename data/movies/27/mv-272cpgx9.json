@@ -373,6 +373,16 @@
     "adventure",
     "fantasy"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Revengeofthesith-logo.svg",
+      "license": "Public domain",
+      "author": "LucasFilm",
+      "width": 512,
+      "height": 162
+    }
+  ],
   "collection": {
     "name": {
       "ar": "حرب النجوم",
@@ -399,6 +409,19 @@
       "tmdb": "10",
       "wikidata": "Q22092344"
     }
+  },
+  "content_ratings": {
+    "BR": "14",
+    "DE": "12",
+    "DK": "11",
+    "FR": "U",
+    "GB": "12A",
+    "HU": "12",
+    "JP": "G",
+    "KR": "ALL",
+    "MX": "B",
+    "NL": "12",
+    "US": "PG-13"
   },
   "external_ids": {
     "imdb": "tt0121766",
@@ -525,6 +548,11 @@
     {
       "source": "wikidata",
       "id": "Q42051",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Revengeofthesith-logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -670,6 +698,39 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -687,6 +748,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

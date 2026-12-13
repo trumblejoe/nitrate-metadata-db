@@ -12,6 +12,16 @@
     "sv": "Kelly Souders"
   },
   "gender": "female",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Kelly Souders.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Kristin Dos Santos",
+      "width": 635,
+      "height": 748
+    }
+  ],
   "external_ids": {
     "imdb": "nm1313038",
     "tmdb": "1237420",
@@ -22,6 +32,11 @@
       "source": "wikidata",
       "id": "Q5549411",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Kelly Souders.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -36,6 +51,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

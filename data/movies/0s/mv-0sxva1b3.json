@@ -80,6 +80,11 @@
     "crime",
     "thriller"
   ],
+  "content_ratings": {
+    "GB": "15",
+    "HU": "16",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt27706593",
     "tmdb": "1124142",
@@ -216,6 +221,15 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
       "source": "wikidata"
     },
     "countries": {

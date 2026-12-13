@@ -107,6 +107,16 @@
   ],
   "runtime_minutes": 60,
   "homepage": "https://www.primevideo.com/detail/0KRGHGZCHKS920ZQGY5LBRF7MA",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Boys TV series logo.svg",
+      "license": "Public domain",
+      "author": "Original: The Boys / Amazon Prime Video   Vector: SINGmeAsadSONG",
+      "width": 2500,
+      "height": 975
+    }
+  ],
   "external_ids": {
     "imdb": "tt1190634",
     "tmdb": "76479",
@@ -2311,6 +2321,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Boys TV series logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الرفاق (مسلسل)",
       "retrieved": "2026-12-06"
@@ -2464,6 +2479,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

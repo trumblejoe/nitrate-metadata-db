@@ -22,6 +22,16 @@
   "gender": "male",
   "birth_date": "1991-09-19",
   "birth_place": "Verona",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Eugenio Franceschini Lega Nerd 2018.png",
+      "license": "CC BY 3.0",
+      "author": "Lega Nerd",
+      "width": 1060,
+      "height": 1060
+    }
+  ],
   "external_ids": {
     "imdb": "nm5404745",
     "tmdb": "1300918",
@@ -32,6 +42,11 @@
       "source": "wikidata",
       "id": "Q20007839",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Eugenio Franceschini Lega Nerd 2018.png",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -52,6 +67,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

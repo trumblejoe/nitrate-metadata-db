@@ -244,6 +244,16 @@
     "children"
   ],
   "runtime_minutes": 22,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Liv and Maddie.svg",
+      "license": "Public domain",
+      "author": "Graphic designers",
+      "width": 487,
+      "height": 126
+    }
+  ],
   "external_ids": {
     "imdb": "tt2794380",
     "tmdb": "59375",
@@ -3847,6 +3857,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Liv and Maddie.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ليف ومادي (مسلسل)",
       "retrieved": "2026-12-07"
@@ -4012,6 +4027,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

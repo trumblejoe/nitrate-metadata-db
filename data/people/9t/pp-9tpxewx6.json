@@ -18,6 +18,16 @@
   "gender": "male",
   "birth_date": "1976-02-25",
   "birth_place": "Padua",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Fabrizio Castania.jpg",
+      "license": "Public domain",
+      "author": "MarcoCaco",
+      "width": 800,
+      "height": 533
+    }
+  ],
   "external_ids": {
     "imdb": "nm0144473",
     "wikidata": "Q3737973"
@@ -27,6 +37,11 @@
       "source": "wikidata",
       "id": "Q3737973",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Fabrizio Castania.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -44,6 +59,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

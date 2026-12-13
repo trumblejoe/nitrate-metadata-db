@@ -90,6 +90,32 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://www.nbc.com/grimm",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Grimm-logo.png",
+      "license": "CC BY-SA 3.0",
+      "author": "Spillik",
+      "width": 811,
+      "height": 248
+    },
+    {
+      "kind": "logo",
+      "file": "Grimm (Universal Television) logo.svg",
+      "license": "Public domain",
+      "author": "Universal Television",
+      "width": 723,
+      "height": 226
+    },
+    {
+      "kind": "logo",
+      "file": "Grimm (TV series) logo 2.svg",
+      "license": "Public domain",
+      "author": "Universal Television",
+      "width": 249,
+      "height": 78
+    }
+  ],
   "external_ids": {
     "imdb": "tt1830617",
     "tmdb": "39351",
@@ -9281,6 +9307,21 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Grimm (TV series) logo 2.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Grimm (Universal Television) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Grimm-logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Grimm (seriál)",
       "retrieved": "2026-12-06"
@@ -9434,6 +9475,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

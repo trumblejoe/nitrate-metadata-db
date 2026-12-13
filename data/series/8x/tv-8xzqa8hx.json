@@ -82,6 +82,16 @@
   ],
   "runtime_minutes": 90,
   "homepage": "https://www.bbc.co.uk/programmes/p07rxf89",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Dracula (Hartswood Films) logo.svg",
+      "license": "Public domain",
+      "author": "Hartswood Films",
+      "width": 1200,
+      "height": 568
+    }
+  ],
   "external_ids": {
     "imdb": "tt9139220",
     "tmdb": "86850",
@@ -461,6 +471,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Dracula (Hartswood Films) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:da",
       "id": "Dracula (tv-serie fra 2020)",
       "retrieved": "2026-12-07"
@@ -579,6 +594,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -157,6 +157,33 @@
     "adventure",
     "history"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Gladiator logo.svg",
+      "license": "CC BY-SA 4.0",
+      "author": "Pietrus",
+      "width": 889,
+      "height": 130
+    },
+    {
+      "kind": "logo",
+      "file": "Il gladiatore.png",
+      "license": "Public domain",
+      "author": "Universal Pictures",
+      "width": 800,
+      "height": 450
+    }
+  ],
+  "content_ratings": {
+    "DE": "16",
+    "DK": "15",
+    "ES": "12",
+    "FR": "U",
+    "JP": "PG12",
+    "NL": "12",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt0172495",
     "tmdb": "98",
@@ -312,6 +339,16 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Gladiator logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Il gladiatore.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "المجالد (فلم)",
       "retrieved": "2026-12-12"
@@ -451,6 +488,27 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -468,6 +526,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

@@ -248,6 +248,16 @@
     "action",
     "adventure"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Star Wars Logo.svg",
+      "license": "Public domain",
+      "author": "File by User:KAMiKAZOW , original logo by Suzy Rice",
+      "width": 694,
+      "height": 419
+    }
+  ],
   "collection": {
     "name": {
       "ar": "حرب النجوم",
@@ -274,6 +284,17 @@
       "tmdb": "10",
       "wikidata": "Q22092344"
     }
+  },
+  "content_ratings": {
+    "BR": "12",
+    "DE": "6",
+    "DK": "12",
+    "FR": "U",
+    "JP": "G",
+    "MX": "AA",
+    "NL": "12",
+    "RO": "AP-12",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt0076759",
@@ -406,6 +427,11 @@
     {
       "source": "wikidata",
       "id": "Q17738",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Star Wars Logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -551,6 +577,33 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -568,6 +621,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

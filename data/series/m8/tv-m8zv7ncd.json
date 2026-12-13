@@ -110,6 +110,16 @@
     "children",
     "comedy"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "I Am Weasel logo.svg",
+      "license": "Public domain",
+      "author": "The Cartoon Network, Inc.",
+      "width": 2351,
+      "height": 347
+    }
+  ],
   "external_ids": {
     "imdb": "tt0218769",
     "tmdb": "177",
@@ -3773,6 +3783,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:I Am Weasel logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أنا ويزل",
       "retrieved": "2026-12-07"
@@ -3898,6 +3913,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

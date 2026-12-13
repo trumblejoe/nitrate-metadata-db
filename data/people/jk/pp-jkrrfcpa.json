@@ -29,6 +29,16 @@
   "gender": "male",
   "birth_date": "1968-07-28",
   "birth_place": "Santa Coloma de Gramenet",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Eduardo Velasco.jpg",
+      "license": "CC BY 3.0",
+      "author": "infoLibre",
+      "width": 625,
+      "height": 454
+    }
+  ],
   "external_ids": {
     "imdb": "nm1898655",
     "tmdb": "971933",
@@ -38,6 +48,11 @@
     {
       "source": "wikidata",
       "id": "Q5819797",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Eduardo Velasco.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -59,6 +74,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

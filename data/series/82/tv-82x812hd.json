@@ -110,6 +110,16 @@
     "thriller"
   ],
   "homepage": "https://www.fox.com/fringe",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Fringe (Bad Robot Productions) logo.webp",
+      "license": "Public domain",
+      "author": "Bad Robot Productions / Warner Bros. Television",
+      "width": 661,
+      "height": 140
+    }
+  ],
   "external_ids": {
     "imdb": "tt1119644",
     "tmdb": "1705",
@@ -7808,6 +7818,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Fringe (Bad Robot Productions) logo.webp",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "فرينج (مسلسل)",
       "retrieved": "2026-12-06"
@@ -7966,6 +7981,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

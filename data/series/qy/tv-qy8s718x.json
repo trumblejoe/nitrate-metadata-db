@@ -74,6 +74,16 @@
   ],
   "runtime_minutes": 43,
   "homepage": "https://www.cbs.com/shows/amazing_race/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Amazing Race.svg",
+      "license": "Public domain",
+      "author": "User: Kartoffel07",
+      "width": 283,
+      "height": 63
+    }
+  ],
   "external_ids": {
     "imdb": "tt0285335",
     "tmdb": "30957",
@@ -101,8 +111,16 @@
       "title": {
         "en": "The Race Begins"
       },
+      "overview": {
+        "en": "The 11 teams begin the first leg of their global journey, racing from New York City's Central Park to Johannesburg, South Africa. During the initial leg, the teams visit Victoria Falls, use a zip line to cross a valley and bungee jump off of a steep cliff. The pit stop is at Songwe Village."
+      },
       "aired": "2001-09-05",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "683",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 1",
@@ -112,6 +130,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -123,8 +144,16 @@
       "title": {
         "en": "Divide and Conquer"
       },
+      "overview": {
+        "en": "The 10 remaining teams travel from South Africa to Paris, where they must locate a monument from atop the Eiffel Tower before going to the pit stop near the Arc de Triomphe."
+      },
       "aired": "2001-09-19",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "684",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 1",
@@ -134,6 +163,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -145,8 +177,16 @@
       "title": {
         "en": "Home for Some"
       },
+      "overview": {
+        "en": "The nine teams must find La Grande Roue, a giant Ferris wheel, in Paris, and then locate Foucault's pendulum. Then it's on to the top of Notre Dame to ring the bells. Next, a member of each team must travel through the Paris sewers before heading to the pit stop in Les Baux."
+      },
       "aired": "2001-09-26",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "685",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 1",
@@ -156,6 +196,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -167,8 +210,16 @@
       "title": {
         "en": "Colossal Showdown"
       },
+      "overview": {
+        "en": "The eight teams travel from France to Tunisia, where they must locate the colosseum in El-Jem, which serves as the pit stop for the fourth leg of the race, and find a sword in the \"Pit of Death.\""
+      },
       "aired": "2001-10-03",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "686",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 1",
@@ -178,6 +229,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -189,8 +243,16 @@
       "title": {
         "en": "Desert Storm"
       },
+      "overview": {
+        "en": "The seven teams depart the colosseum in El-Jem, Tunisia, and travel to Tataouine, where they must find a flag in the Sahara Desert. Next, a member of each team must ride a camel to the pit stop."
+      },
       "aired": "2001-10-10",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "687",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 1",
@@ -200,6 +262,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -211,8 +276,16 @@
       "title": {
         "en": "Whatever It Takes to Win"
       },
+      "overview": {
+        "en": "The six teams travel from Tunisia to the Colosseum in Rome and then on to Castelfranco Emilia. Two teams are given a time penalty at the pit stop for disobeying travel rules."
+      },
       "aired": "2001-10-17",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "688",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 1",
@@ -222,6 +295,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -233,8 +309,16 @@
       "title": {
         "en": "Triumph and Loss"
       },
+      "overview": {
+        "en": "The six teams must travel to Ferrara, Italy, by using a glider or riding bikes. Next, they fly to New Delhi, India, and search a crowded market for a shopkeeper before going to the pit stop in Agra, near the Taj Mahal."
+      },
       "aired": "2001-10-24",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "689",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 1",
@@ -244,6 +328,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -255,8 +342,16 @@
       "title": {
         "en": "Competition to the Fullest"
       },
+      "overview": {
+        "en": "In India, the five teams visit the Taj Mahal and then race off to the Palace of the Winds in Jaipur. From there, they go to Bikaner, where a member of each team must obtain a clue inside a temple filled with rats, which are considered sacred by locals."
+      },
       "aired": "2001-10-31",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "690",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 1",
@@ -266,6 +361,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -277,8 +375,16 @@
       "title": {
         "en": "The Unexpected Twist"
       },
+      "overview": {
+        "en": "The five teams travel from India to Bangkok, Thailand, and encounter tigers in a pit where a clue is located. One team gives up on a challenge that involves finding a car in a neighborhood and takes a taxi instead, which is against the rules. They receive a stiff penalty when they check in at the pit stop in Krabi."
+      },
       "aired": "2001-11-14",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "691",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 1",
@@ -288,6 +394,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -299,8 +408,16 @@
       "title": {
         "en": "To the Physical and Mental Limit"
       },
+      "overview": {
+        "en": "The four teams depart the pit stop in Krabi, Thailand, and then compete in outdoor-adventure races that include rock climbing, kayaking and diving, before checking into another pit stop, this time at Pai Plong Beach."
+      },
       "aired": "2001-11-21",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "692",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 1",
@@ -310,6 +427,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -321,8 +441,16 @@
       "title": {
         "en": "Fight to the Last Minute"
       },
+      "overview": {
+        "en": "The four teams travel from Thailand to Beijing, China, where two teams opt to play table tennis against a local champion while the other two pairs compete in a road rally. Next, they all must buy beetle larvae, chicken feet and squid, and then take it to a cook. After the food is prepared, one team member must eat all of his or her team's portions. The pit stop is at Tiantan Park."
+      },
       "aired": "2001-11-28",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "693",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 1",
@@ -332,6 +460,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -343,8 +474,16 @@
       "title": {
         "en": "Race to the Finish – Part 1"
       },
+      "overview": {
+        "en": "The final three teams climb steep steps to retrieve a clue at the Great Wall of China. They then fly from Beijing to Alaska, where they take part in an Alaskan ritual called a blanket toss to find a clue. Next, the teams must go to the Matanuska Glacier and climb an ice wall. The pit stop is reached via snowmobiles."
+      },
       "aired": "2001-12-05",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "694",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 1",
@@ -354,6 +493,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -365,8 +507,16 @@
       "title": {
         "en": "Race to the Finish – Part 2"
       },
+      "overview": {
+        "en": "The final three teams dash to the finish, with the winning pair claiming the $1 million first-place prize. The duos begin in Alaska and race a team of sled dogs to reach a clue. Next, one member of each team dives into frigid water to claim a clue that tells them to fly to New York City. The final destination is in Flushing Meadows."
+      },
       "aired": "2001-12-13",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "695",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 1",
@@ -376,6 +526,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -387,8 +540,16 @@
       "title": {
         "en": "The World Is Waiting: Go!"
       },
+      "overview": {
+        "en": "Eleven two-member teams begin their worldwide race for $1 million in Las Vegas and learn of their first stop: Rio de Janeiro."
+      },
       "aired": "2002-03-11",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "696",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 2",
@@ -398,6 +559,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -409,8 +573,16 @@
       "title": {
         "en": "Help Me, I'm American!"
       },
+      "overview": {
+        "en": "Ten teams begin the second leg of the race as they travel from Rio de Janeiro to Iguacu Falls near the Brazil-Argentina border."
+      },
       "aired": "2002-03-13",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "697",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 2",
@@ -420,6 +592,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -431,8 +606,16 @@
       "title": {
         "en": "My Alarm Clock Didn't Go Off!"
       },
+      "overview": {
+        "en": "Nine teams jet from the jungles of Brazil to Cape Town, South Africa, where a third pair is eliminated."
+      },
       "aired": "2002-03-20",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "698",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 2",
@@ -442,6 +625,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -453,8 +639,16 @@
       "title": {
         "en": "The Game Is About Minutes"
       },
+      "overview": {
+        "en": "The teams struggle to make the first charter flight from Cape Town, South Africa, to Namibia, and then travel more than 500 miles by truck along unmarked desert roads to reach the next pit stop."
+      },
       "aired": "2002-03-27",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "699",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 2",
@@ -464,6 +658,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -475,8 +672,16 @@
       "title": {
         "en": "Welcome to the World of Being Human"
       },
+      "overview": {
+        "en": "The teams fly from Namibia to Bangkok, Thailand."
+      },
       "aired": "2002-04-03",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "700",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 2",
@@ -486,6 +691,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -497,8 +705,16 @@
       "title": {
         "en": "I'm Gonna Take His Girl"
       },
+      "overview": {
+        "en": "The teams endure a 15-hour train ride from Bangkok to Northern Thailand then drive into the mountains where they compete in a river-rafting race."
+      },
       "aired": "2002-04-10",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "701",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 2",
@@ -508,6 +724,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -519,8 +738,16 @@
       "title": {
         "en": "I'm Gonna Throw Up on Phil's Shoes"
       },
+      "overview": {
+        "en": "The teams travel from Northern Thailand to Hong Kong, where they must control a 40-ton crane and consume an ancient Chinese remedy."
+      },
       "aired": "2002-04-17",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "702",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 2",
@@ -530,6 +757,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -541,8 +771,16 @@
       "title": {
         "en": "I'm Not a Miner! No, You're an Idiot!"
       },
+      "overview": {
+        "en": "The five remaining teams travel from Hong Kong to the Australian outback."
+      },
       "aired": "2002-04-24",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "703",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 2",
@@ -552,6 +790,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -629,8 +870,16 @@
       "title": {
         "en": "What If Our Parachute Doesn't Open?"
       },
+      "overview": {
+        "en": "The third edition of the $1 million race around the world begins in Miami, as the 12 teams of two learn of their first destination: Mexico City. There they must choose between skydiving and donkey-cart racing, and the first team is eliminated."
+      },
       "aired": "2002-10-02",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "709",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 3",
@@ -640,6 +889,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -651,8 +903,16 @@
       "title": {
         "en": "This Seems Like the Path Straight to Hell"
       },
+      "overview": {
+        "en": "A car collides with a bus carrying several teams on a Mexican road, leaving the players to deal with the aftermath. Also, two teams wipe-out while riding waverunners."
+      },
       "aired": "2002-10-09",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "710",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 3",
@@ -662,6 +922,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -673,8 +936,16 @@
       "title": {
         "en": "You Always Just Forget About Me!"
       },
+      "overview": {
+        "en": "The teams travel to Scotland and participate in traditional Scottish games to avoid elimination. Also, an alliance develops among several teams in order to oust one specific duo, and two teams miss a crucial airline connection."
+      },
       "aired": "2002-10-16",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "711",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 3",
@@ -684,6 +955,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -695,8 +969,16 @@
       "title": {
         "en": "Did You See How I Stopped It? In My Face"
       },
+      "overview": {
+        "en": "The teams race from Scotland to Portugal, where a fourth pair is eliminated."
+      },
       "aired": "2002-10-23",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "712",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 3",
@@ -706,6 +988,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -717,8 +1002,16 @@
       "title": {
         "en": "What Happens If I Slip? Am I Just Hanging Off a Cliff?"
       },
+      "overview": {
+        "en": "The teams rappel down a cliff in Lisbon, Portugal, and then race to Spain and Morocco. While traveling, some teams mistakenly fill their vehicles with the wrong fuel and suffer the consequences."
+      },
       "aired": "2002-10-30",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "713",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 3",
@@ -728,6 +1021,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -739,8 +1035,16 @@
       "title": {
         "en": "I'm a Much Better Liar Than You Are"
       },
+      "overview": {
+        "en": "The teams dash through Morocco to Marrakesh to avoid elimination. One task each pair must complete involves selling escargot to local citizens."
+      },
       "aired": "2002-11-13",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "714",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 3",
@@ -750,6 +1054,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -761,8 +1068,16 @@
       "title": {
         "en": "I'm Supposed to Be Indebted to Her for the Rest of the Race?!"
       },
+      "overview": {
+        "en": "The teams fly to Munich and then travel by train to Austria. One team oversleeps on the train and misses its stop."
+      },
       "aired": "2002-11-20",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "715",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 3",
@@ -772,6 +1087,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -783,8 +1101,16 @@
       "title": {
         "en": "This Is More Important Than Your Pants Falling Down!"
       },
+      "overview": {
+        "en": "The five remaining teams race through Zurich, Switzerland, to reach the next pit stop. Also, a romantic bond develops between two members of opposing teams."
+      },
       "aired": "2002-11-27",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "716",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 3",
@@ -794,6 +1120,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -805,8 +1134,16 @@
       "title": {
         "en": "Why Did You Have to Take Your Pants Off?"
       },
+      "overview": {
+        "en": "Five teams race from the Swiss Alps to Malaysia and then to Singapore. Along the way, the teams must bungee jump more than 600 feet."
+      },
       "aired": "2002-12-04",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "717",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 3",
@@ -816,6 +1153,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -871,8 +1211,16 @@
       "title": {
         "en": "Cheaters Never Win... and They Cheated!"
       },
+      "overview": {
+        "en": "The fourth edition of the race around the world for $1 million begins at Dodger Stadium in Los Angeles, where the 12 teams of two learn their first destination: Milan, Italy. From there, the pairs travel to the Cinque Torri area of the Alps and must choose between searching for an object hidden in the snow or walking across a rope bridge and then riding a zip line between two high peaks."
+      },
       "aired": "2003-05-29",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "722",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 4",
@@ -882,6 +1230,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -893,8 +1244,16 @@
       "title": {
         "en": "It Doesn't Say Anything About First Come First Served... and We're Bigger"
       },
+      "overview": {
+        "en": "The teams slide down a snowy mountain on rafts, but one pair ends up going down on their backsides. Also: one team bullies its way to the front of a line and then barricades a door to keep the others out; and one team member's injury threatens to destroy the duo."
+      },
       "aired": "2003-06-05",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "723",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 4",
@@ -904,6 +1263,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -915,8 +1277,16 @@
       "title": {
         "en": "I Wasn't Even Going to Touch You Until You Slammed My Head Backwards"
       },
+      "overview": {
+        "en": "A frightening asthma attack brings one team to a sudden halt. Also: the teams must bungee jump from 460 feet"
+      },
       "aired": "2003-06-12",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "724",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 4",
@@ -926,6 +1296,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -937,8 +1310,16 @@
       "title": {
         "en": "Check Your Tires Because... Oh God, You Never Know What'll Happen!"
       },
+      "overview": {
+        "en": "The teams travel to Le Mans, France, and must ride in a racing car. Also: two teams jump to the head of a line which leads to bitter accusations and threats."
+      },
       "aired": "2003-06-19",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "725",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 4",
@@ -948,6 +1329,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -959,8 +1343,16 @@
       "title": {
         "en": "You Are Just Deliberately Trying to Make Us Lose!"
       },
+      "overview": {
+        "en": "One team faces a complete breakdown which leads the members to contemplate quitting the race. Also: teams must deal with a 15-ft. pile of cow manure in a competition."
+      },
       "aired": "2003-06-26",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "726",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 4",
@@ -970,6 +1362,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -981,8 +1376,16 @@
       "title": {
         "en": "I Could Have Never Been Prepared for What I'm Looking at Right Now"
       },
+      "overview": {
+        "en": "The teams travel to Bombay, India, and some of the women are offended by advances made by local men. Also: one team pursues a risky flight option that the other pairs refuse."
+      },
       "aired": "2003-07-03",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "727",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 4",
@@ -992,6 +1395,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1003,8 +1409,16 @@
       "title": {
         "en": "We're Going Down the Wrong Side of The Freeway... and the Lights Are Off!"
       },
+      "overview": {
+        "en": "Teams must endure a 26-hour ride on a hot, filthy train. Also: two teams opt for bizarre forms of transportation to reach a pit stop."
+      },
       "aired": "2003-07-10",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "728",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 4",
@@ -1014,6 +1428,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1025,8 +1442,16 @@
       "title": {
         "en": "The Priestess Reminded Me of My Grandmother. She Was Very Old but Still Very, Very With It"
       },
+      "overview": {
+        "en": "A team reveals a secret during an emotional reunion between the remaining contestants; and another team tries to eavesdrop on opponents receiving information at an airline office."
+      },
       "aired": "2003-07-17",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "729",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 4",
@@ -1036,6 +1461,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1047,8 +1475,16 @@
       "title": {
         "en": "We're Not at Charm School Learning How to Be a Gentleman, We're Racing"
       },
+      "overview": {
+        "en": "Exhaustion and infighting contribute to one team becoming lost in Malaysia, and the two last-placed teams dash to the finish just seconds apart to avoid being eliminated."
+      },
       "aired": "2003-07-24",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "730",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 4",
@@ -1058,6 +1494,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1069,8 +1508,16 @@
       "title": {
         "en": "That's Me. That's My Face. Just Hit My Face. Hit My Face!"
       },
+      "overview": {
+        "en": "Teams attempt to eat live baby octopi, two teams get lost and inadvertently drive toward the North Korean border only to face columns of tanks and machine-gun nests, and players must swim through frigid water beneath a frozen lake."
+      },
       "aired": "2003-07-31",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "731",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 4",
@@ -1080,6 +1527,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1091,8 +1541,16 @@
       "title": {
         "en": "Such a Nice Pheromone Smell to You; Just Makes Me Want to Stay Close to You"
       },
+      "overview": {
+        "en": "Teams attempt to descend face first down the side of a skyscraper. Later, they are required to retrieve a clue from a tank filled with sharks."
+      },
       "aired": "2003-08-07",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "732",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 4",
@@ -1102,6 +1560,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1113,8 +1574,16 @@
       "title": {
         "en": "He's a Couple of Ticks Away from Having a Heart Attack"
       },
+      "overview": {
+        "en": "One team's attempt to use humor to lighten up a competition backfires; one player overturns a dune buggy; a competitor runs over his partner's foot with a car."
+      },
       "aired": "2003-08-14",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "733",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 4",
@@ -1124,6 +1593,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1135,8 +1607,16 @@
       "title": {
         "en": "It's Like Adam Building His First House"
       },
+      "overview": {
+        "en": "The fourth edition of the 45,000-mile race around the world concludes as the final three teams dash to the finish line in the western U.S., after stops in Australia and Hawaii. The pairs vying for the $1 million first-place prize: married gay partners Reichen and Chip; best friends David and Jeff; and engaged couple Kelly and Jon."
+      },
       "aired": "2003-08-21",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "734",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 4",
@@ -1146,6 +1626,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1157,8 +1640,16 @@
       "title": {
         "en": "Go, Mommy, Go! We Can Beat Them!"
       },
+      "overview": {
+        "en": "Ten families will embark on the ultimate family vacation with one family taking home the $1 million prize."
+      },
       "aired": "2005-09-27",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "772",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 8",
@@ -1168,6 +1659,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1179,8 +1673,16 @@
       "title": {
         "en": "How Do We Know We Aren't Going to Get Shot?"
       },
+      "overview": {
+        "en": "Several Teams misinterpret a clue, confusing one city landmark for another."
+      },
       "aired": "2005-10-04",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "773",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 8",
@@ -1190,6 +1692,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1201,8 +1706,16 @@
       "title": {
         "en": "I Don't Kiss, I Make Out"
       },
+      "overview": {
+        "en": "Teams are sent on a journey to a mystery location where they must perform a challenge that is out of this world."
+      },
       "aired": "2005-10-11",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "774",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 8",
@@ -1212,6 +1725,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1223,8 +1739,16 @@
       "title": {
         "en": "Think Like an Office Chair"
       },
+      "overview": {
+        "en": "Close race to the Pit Stop fuels an intense rivalry between two families."
+      },
       "aired": "2005-10-18",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "775",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 8",
@@ -1234,6 +1758,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1245,8 +1772,16 @@
       "title": {
         "en": "We're Getting Out of the Country, Girls"
       },
+      "overview": {
+        "en": "Teams are ecstatic to trade their car keys for plane tickets to their next destination out of the country."
+      },
       "aired": "2005-10-25",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "776",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 8",
@@ -1256,6 +1791,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1267,8 +1805,16 @@
       "title": {
         "en": "I'm Sick of Doing Stuff I Can't Do"
       },
+      "overview": {
+        "en": "In an exciting foot race to the mat, Teams are within seconds of each other as they fight exhaustion to claim first prize."
+      },
       "aired": "2005-11-01",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "777",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 8",
@@ -1278,6 +1824,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1289,8 +1838,16 @@
       "title": {
         "en": "You Look Ridiculous"
       },
+      "overview": {
+        "en": "Safety divers are forced to rescue one of the racers who's struggling to stay afloat during a challenge."
+      },
       "aired": "2005-11-08",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "778",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 8",
@@ -1300,6 +1857,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1399,8 +1959,16 @@
       "title": {
         "en": "Real Fast! Quack, Quack!"
       },
+      "overview": {
+        "en": "The 12 Teams, including the first Indian-American team, a coal miner and his wife, reigning beauty queens, an amputee and a high school teacher, will compete against one another in a race around the world for a $1 million prize.."
+      },
       "aired": "2006-09-17",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "797",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 10",
@@ -1410,6 +1978,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1421,8 +1992,16 @@
       "title": {
         "en": "Can Horses Smell Fear?"
       },
+      "overview": {
+        "en": "One team goes into an emotional tailspin when they're thrown from their horse during a detour, while alliances start forming between several of the teams."
+      },
       "aired": "2006-09-24",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "798",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 10",
@@ -1432,6 +2011,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1443,8 +2025,16 @@
       "title": {
         "en": "Oh Wow! It's Like One of Those Things You've Seen on TV!"
       },
+      "overview": {
+        "en": "Tempers flare between two teams when one team thinks the other team isn't playing fairly."
+      },
       "aired": "2006-10-01",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "799",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 10",
@@ -1454,6 +2044,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1465,8 +2058,16 @@
       "title": {
         "en": "I Know Phil, Little Ol' Gorgeous Thing"
       },
+      "overview": {
+        "en": "While racing through Vietnam, teams must navigate their way through rough waters and around rocky islands."
+      },
       "aired": "2006-10-08",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "800",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 10",
@@ -1476,6 +2077,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1487,8 +2091,16 @@
       "title": {
         "en": "I Covered His Mouth, Oh My Gosh!"
       },
+      "overview": {
+        "en": "An impromptu alliance between two teams crumbles when they both try to ditch each other at a connecting airport."
+      },
       "aired": "2006-10-15",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "801",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 10",
@@ -1498,6 +2110,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1509,8 +2124,16 @@
       "title": {
         "en": "Maybe Steven Seagal Will See Me and Want Me to Be in One of His Movies"
       },
+      "overview": {
+        "en": "While racing through Kuwait, one team gets lost finding a clue and allows three teams to pass them before getting back on track."
+      },
       "aired": "2006-10-22",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "802",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 10",
@@ -1520,6 +2143,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1531,8 +2157,16 @@
       "title": {
         "en": "I Wonder if This Is Going to Make My Fingers Prickle"
       },
+      "overview": {
+        "en": "Tempers flare at the airport when one team books tickets for an allied team further back in the ticket line, causing major hostility."
+      },
       "aired": "2006-10-29",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "803",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 10",
@@ -1542,6 +2176,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1553,8 +2190,16 @@
       "title": {
         "en": "He Can't Swim But He Can Eat Cow Lips!"
       },
+      "overview": {
+        "en": "The game's newest twist shocks the racers and forces rival teams to set aside their differences and work together."
+      },
       "aired": "2006-11-05",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "804",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 10",
@@ -1564,6 +2209,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1575,8 +2223,16 @@
       "title": {
         "en": "Being Polite Sucks Sometimes"
       },
+      "overview": {
+        "en": "The teams are faced with a challenging Roadblock that will test the racers' ability to stay calm in a claustrophobic setting, while one racer struggles to overcome their fear of heights."
+      },
       "aired": "2006-11-12",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "805",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 10",
@@ -1586,6 +2242,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1597,8 +2256,16 @@
       "title": {
         "en": "Lookin' Like a Blue-Haired Lady on a Sunday Drive"
       },
+      "overview": {
+        "en": "Will one long-standing alliance continue to stay strong or will Teams finally break out on their own to improve their standing."
+      },
       "aired": "2006-11-19",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "806",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 10",
@@ -1608,6 +2275,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1619,8 +2289,16 @@
       "title": {
         "en": "We Just Won't Die, Like Roaches"
       },
+      "overview": {
+        "en": "Animosity escalates between two teams while racing through Morocco when one team \"yields\" the other."
+      },
       "aired": "2006-11-26",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "807",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 10",
@@ -1630,6 +2308,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1641,8 +2322,16 @@
       "title": {
         "en": "Dude, I'm Such a Hot Giant Chick Right Now!"
       },
+      "overview": {
+        "en": "Only four teams remain as the Racers continue their quest for a spot in the final three and a chance at One Million Dollars."
+      },
       "aired": "2006-12-03",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "808",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 10",
@@ -1652,6 +2341,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1663,8 +2355,16 @@
       "title": {
         "en": "Say Your Deepest Prayers Ever!"
       },
+      "overview": {
+        "en": "The final three Teams race to the Finish Line for their chance at the One Million Dollar Prize."
+      },
       "aired": "2006-12-10",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "809",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 10",
@@ -1674,6 +2374,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1685,8 +2388,16 @@
       "title": {
         "en": "I Told You Less Martinis and More Cardio"
       },
+      "overview": {
+        "en": "Eleven former teams return to compete in a Race around the world on THE AMAZING RACE: ALL-STARS."
+      },
       "aired": "2007-02-18",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "810",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 11",
@@ -1696,6 +2407,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1707,8 +2421,16 @@
       "title": {
         "en": "Beauty Is Sometimes Skin Deep"
       },
+      "overview": {
+        "en": "One Team's daring attempts to outsmart the competition fall drastically when a chanced flight is delayed."
+      },
       "aired": "2007-02-25",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "811",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 11",
@@ -1718,6 +2440,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1729,8 +2454,16 @@
       "title": {
         "en": "I'm Sorry I'm Wearing a Bathing Suit. It Is Very Weird, I Know"
       },
+      "overview": {
+        "en": "At the Pit Stop, one Team's joy turns to shock when Phil tells them that they did not get one of their clues and they must have them all before checking in."
+      },
       "aired": "2007-03-04",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "812",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 11",
@@ -1740,6 +2473,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1751,8 +2487,16 @@
       "title": {
         "en": "No Babies on the Race!"
       },
+      "overview": {
+        "en": "Confusion at the Detour puts one Team in peril when a long standing rival overtakes them."
+      },
       "aired": "2007-03-11",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "813",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 11",
@@ -1762,6 +2506,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1773,8 +2520,16 @@
       "title": {
         "en": "You Need to Watch Your Jokes, Guy"
       },
+      "overview": {
+        "en": "During a Roadblock, Teams must get up close and personal with a rat in order to receive their next clue."
+      },
       "aired": "2007-03-18",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "814",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 11",
@@ -1784,6 +2539,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1795,8 +2553,16 @@
       "title": {
         "en": "We're Going to Trade You for Food Now"
       },
+      "overview": {
+        "en": "As the Racers head to Tanzania, one Team takes a huge risk and puts it all on the line in an attempt to get ahead of the pack."
+      },
       "aired": "2007-03-25",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "815",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 11",
@@ -1806,6 +2572,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1817,8 +2586,16 @@
       "title": {
         "en": "If I Were in Town, I'd Ask for Your Number"
       },
+      "overview": {
+        "en": "Teams head to Warsaw, Poland where a disagreement sparks an intense argument and name calling between teammates."
+      },
       "aired": "2007-04-01",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "816",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 11",
@@ -1828,6 +2605,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1839,8 +2619,16 @@
       "title": {
         "en": "If I Were in Town, I'd Ask for Your Number"
       },
+      "overview": {
+        "en": "Teams head to Warsaw, Poland where a disagreement sparks an intense argument and name calling between teammates."
+      },
       "aired": "2007-04-01",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "817",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 11",
@@ -1850,6 +2638,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1861,8 +2652,16 @@
       "title": {
         "en": "The Way You Look, Yeah"
       },
+      "overview": {
+        "en": "Some locals in Malaysia can't help but encourage certain Racers in surprising ways and one Racer offers words of advice for the Malaysian youth."
+      },
       "aired": "2007-04-08",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "818",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 11",
@@ -1872,6 +2671,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1883,8 +2685,16 @@
       "title": {
         "en": "We Are Trying to Make Love, Not War"
       },
+      "overview": {
+        "en": "Teams get a kick out of their next destination when they're challenged by high flying Kung Fu Warriors while scaling a massive bamboo scaffold."
+      },
       "aired": "2007-04-15",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "819",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 11",
@@ -1894,6 +2704,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1905,8 +2718,16 @@
       "title": {
         "en": "Good Doing Business With You"
       },
+      "overview": {
+        "en": "Teams come face-to-face with their fear of heights during a harrowing Roadblock that finds the Racers plunging over 600 feet in the highest \"descender\" jump in the history of the Race."
+      },
       "aired": "2007-04-22",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "820",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 11",
@@ -1916,6 +2737,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1927,8 +2751,16 @@
       "title": {
         "en": "Oh My God, the Teletubbies Go to War"
       },
+      "overview": {
+        "en": "While in Guam, one Team is overcome by feelings of patriotism while visiting the U.S. military bases. Not even the thrill of zero gravity can stop one Racer from urging the crew of the plane to race faster."
+      },
       "aired": "2007-04-29",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "821",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 11",
@@ -1938,6 +2770,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1949,8 +2784,16 @@
       "title": {
         "en": "Low to the Ground, That's My Technique"
       },
+      "overview": {
+        "en": "The final three All-Star Teams Race towards the finish line for their second chance at one million dollars and, for two teams, its the chance to become the first all-female team to win the Race."
+      },
       "aired": "2007-05-06",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "822",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "The Amazing Race 11",
@@ -1960,6 +2803,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -2096,9 +2942,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "18",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q60096",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:The Amazing Race.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -2234,6 +3090,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

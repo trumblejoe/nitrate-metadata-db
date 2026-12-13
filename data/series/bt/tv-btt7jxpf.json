@@ -88,6 +88,16 @@
   ],
   "runtime_minutes": 56,
   "homepage": "http://www.starz.com/originals/davincisdemons",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Da Vinci's Demons logo.png",
+      "license": "Public domain",
+      "author": "Pichicho222",
+      "width": 711,
+      "height": 282
+    }
+  ],
   "external_ids": {
     "imdb": "tt2094262",
     "tmdb": "40293",
@@ -456,6 +466,9 @@
         "de": "Das Urteil",
         "en": "The Tower"
       },
+      "overview": {
+        "en": "Lorenzo demands that Leonardo's estranged father defend his son in court. Later, Leonardo surprises a corrupt judge during a performance for visiting royals, and is surprised himself when the Turk makes an appearance at the workshop."
+      },
       "aired": "2013-05-10",
       "external_ids": {
         "imdb": "tt2239644",
@@ -472,6 +485,11 @@
         }
       ],
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "13265",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q111340064",
@@ -490,6 +508,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -1765,9 +1786,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "197",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q1026696",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Da Vinci's Demons logo.png",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -1908,6 +1939,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

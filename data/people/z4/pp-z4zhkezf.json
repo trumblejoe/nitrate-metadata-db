@@ -4,6 +4,16 @@
     "en": "Evan Barber"
   },
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Evan Barber at SXSW 2025 01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Rosiestep",
+      "width": 4672,
+      "height": 7008
+    }
+  ],
   "external_ids": {
     "wikidata": "Q133450629"
   },
@@ -11,6 +21,11 @@
     {
       "source": "wikidata",
       "id": "Q133450629",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Evan Barber at SXSW 2025 01.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -20,6 +35,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

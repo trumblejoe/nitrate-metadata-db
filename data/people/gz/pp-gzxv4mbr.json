@@ -14,6 +14,16 @@
   "gender": "male",
   "birth_date": "1980-10-09",
   "birth_place": "Brobyværk",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Martin Greis.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Martin Greis",
+      "width": 3512,
+      "height": 4683
+    }
+  ],
   "external_ids": {
     "imdb": "nm1563441",
     "tmdb": "1437421",
@@ -23,6 +33,11 @@
     {
       "source": "wikidata",
       "id": "Q12326249",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Martin Greis.JPG",
       "retrieved": "2026-12-12"
     }
   ],
@@ -44,6 +59,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

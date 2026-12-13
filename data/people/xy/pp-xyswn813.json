@@ -21,6 +21,16 @@
   "gender": "male",
   "birth_date": "1971-04-11",
   "birth_place": "Rome",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Sergio Romano TeatroStabileTorino TST 2018.png",
+      "license": "CC BY 3.0",
+      "author": "TeatroStabileTorino TST",
+      "width": 275,
+      "height": 275
+    }
+  ],
   "external_ids": {
     "imdb": "nm1133780",
     "tmdb": "1491567",
@@ -30,6 +40,11 @@
     {
       "source": "wikidata",
       "id": "Q3956257",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Sergio Romano TeatroStabileTorino TST 2018.png",
       "retrieved": "2026-12-12"
     }
   ],
@@ -51,6 +66,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

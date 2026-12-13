@@ -224,6 +224,16 @@
     "action"
   ],
   "homepage": "https://www.warnerbros.com/movies/lord-rings-fellowship-ring/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "LotR21.png",
+      "license": "Public domain",
+      "author": "New Line Cinema",
+      "width": 1280,
+      "height": 720
+    }
+  ],
   "collection": {
     "name": {
       "ar": "سيد الخواتم",
@@ -260,6 +270,19 @@
       "tmdb": "119",
       "wikidata": "Q190214"
     }
+  },
+  "content_ratings": {
+    "BR": "14",
+    "DE": "12",
+    "DK": "11",
+    "ES": "12",
+    "FR": "U",
+    "GB": "PG",
+    "JP": "G",
+    "KR": "12",
+    "MX": "B",
+    "NL": "12",
+    "US": "PG-13"
   },
   "external_ids": {
     "imdb": "tt0120737",
@@ -411,6 +434,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:LotR21.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "سيد الخواتم: رفقة الخاتم",
       "retrieved": "2026-12-12"
@@ -553,6 +581,39 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -573,6 +634,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

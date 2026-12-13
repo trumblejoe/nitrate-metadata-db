@@ -103,6 +103,16 @@
   ],
   "runtime_minutes": 7,
   "homepage": "http://www.caillou.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Caillou logo.svg",
+      "license": "Public domain",
+      "author": "Caillou (vectorized by Deltaspace42 )",
+      "width": 702,
+      "height": 268
+    }
+  ],
   "external_ids": {
     "imdb": "tt0262153",
     "tmdb": "3218",
@@ -110,11 +120,752 @@
     "tvmaze": "12083",
     "wikidata": "Q857007"
   },
+  "episodes": [
+    {
+      "id": "ep-jyns2gj7",
+      "aired": "1998-01-01",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580402"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580402",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-dfxkn1mt",
+      "aired": "1998-01-02",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580403"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580403",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-gtdbcq1t",
+      "aired": "1998-01-03",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580404"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580404",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-afdrwk5p",
+      "aired": "1998-01-04",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580405"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580405",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-0r6jva5q",
+      "aired": "1998-01-05",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580406"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580406",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-hw29f5gt",
+      "aired": "2000-09-04",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580407"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580407",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-vg7smdwt",
+      "aired": "2003-02-10",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580408"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580408",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-mfad6qa1",
+      "aired": "2003-02-11",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580409"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580409",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-vd1sg23x",
+      "aired": "2003-02-12",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580410"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580410",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-xrqgvbmt",
+      "aired": "2003-02-13",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580411"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580411",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-cxv8s9p9",
+      "aired": "2003-02-14",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580412"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580412",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-yp8vd9bs",
+      "aired": "2003-02-17",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580413"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580413",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-42w7xpae",
+      "aired": "2003-02-18",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580414"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580414",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-682fxx2k",
+      "aired": "2003-02-19",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580415"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580415",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-hgk0a4bs",
+      "aired": "2003-09-15",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580416"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580416",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-nbn5zv5k",
+      "aired": "2003-09-16",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580417"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580417",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-zf6b2qkr",
+      "aired": "2003-09-17",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580418"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580418",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-6jxv53fn",
+      "aired": "2003-09-18",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580419"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580419",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-4yz923mc",
+      "aired": "2003-09-19",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580420"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580420",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-hswe8pdj",
+      "aired": "2003-09-22",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580421"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580421",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-hx5b62mb",
+      "aired": "2003-09-23",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580422"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580422",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-3q50mw7z",
+      "aired": "2003-09-24",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580423"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580423",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-zrec58vt",
+      "aired": "2009-04-02",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580424"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580424",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-zxsqyyyt",
+      "aired": "2009-08-19",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580425"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580425",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-jtnmn8wf",
+      "aired": "2009-09-01",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580426"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580426",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-f9h20ddt",
+      "aired": "2009-09-25",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "580427"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "580427",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    }
+  ],
+  "orderings": {
+    "aired": {
+      "type": "aired",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-jyns2gj7",
+            "ep-dfxkn1mt",
+            "ep-gtdbcq1t",
+            "ep-afdrwk5p",
+            "ep-0r6jva5q"
+          ]
+        },
+        {
+          "number": 2,
+          "episodes": [
+            "ep-hw29f5gt"
+          ]
+        },
+        {
+          "number": 3,
+          "episodes": [
+            "ep-vg7smdwt",
+            "ep-mfad6qa1",
+            "ep-vd1sg23x",
+            "ep-xrqgvbmt",
+            "ep-cxv8s9p9",
+            "ep-yp8vd9bs",
+            "ep-42w7xpae",
+            "ep-682fxx2k",
+            "ep-hgk0a4bs",
+            "ep-nbn5zv5k",
+            "ep-zf6b2qkr",
+            "ep-6jxv53fn",
+            "ep-4yz923mc",
+            "ep-hswe8pdj",
+            "ep-hx5b62mb",
+            "ep-3q50mw7z"
+          ]
+        },
+        {
+          "number": 5,
+          "episodes": [
+            "ep-zrec58vt",
+            "ep-zxsqyyyt",
+            "ep-jtnmn8wf",
+            "ep-f9h20ddt"
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
+    {
+      "source": "tvmaze",
+      "id": "12083",
+      "retrieved": "2026-12-12"
+    },
     {
       "source": "wikidata",
       "id": "Q857007",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Caillou logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -243,11 +994,17 @@
     "homepage": {
       "source": "wikidata"
     },
+    "images": {
+      "source": "wikimedia-commons"
+    },
     "last_aired": {
       "source": "wikidata"
     },
     "networks": {
       "source": "wikidata"
+    },
+    "orderings.aired": {
+      "source": "tvmaze"
     },
     "original_language": {
       "source": "wikidata"

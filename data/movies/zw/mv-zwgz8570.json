@@ -63,6 +63,10 @@
     "adventure",
     "family"
   ],
+  "content_ratings": {
+    "GB": "PG",
+    "US": "PG"
+  },
   "external_ids": {
     "imdb": "tt14413964",
     "tmdb": "1595124",
@@ -158,6 +162,12 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
       "source": "wikidata"
     },
     "countries": {

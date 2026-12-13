@@ -38,6 +38,16 @@
   "gender": "male",
   "birth_date": "1971-11-24",
   "birth_place": "Pocatello",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Brandon Molale 2007.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Toglenn",
+      "width": 1159,
+      "height": 1738
+    }
+  ],
   "external_ids": {
     "imdb": "nm0596404",
     "tmdb": "63238",
@@ -48,6 +58,11 @@
       "source": "wikidata",
       "id": "Q3643715",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Brandon Molale 2007.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -68,6 +83,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

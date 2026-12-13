@@ -116,6 +116,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "https://www.starwars.com/series/star-wars-rebels",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Logo Star Wars Rebels schwarz.svg",
+      "license": "Public domain",
+      "author": "The Walt Disney Company",
+      "width": 441,
+      "height": 266
+    }
+  ],
   "external_ids": {
     "imdb": "tt2930604",
     "tmdb": "60554",
@@ -4380,6 +4390,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Logo Star Wars Rebels schwarz.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "متمردو حرب النجوم",
       "retrieved": "2026-12-06"
@@ -4548,6 +4563,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -205,6 +205,23 @@
     "drama",
     "war"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Pans Labyrinth (deutsch) Titel 2011.jpg",
+      "license": "Public domain",
+      "author": "IgorCalzone1",
+      "width": 394,
+      "height": 261
+    }
+  ],
+  "content_ratings": {
+    "DE": "16",
+    "DK": "15",
+    "FR": "12",
+    "NL": "16",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt0457430",
     "tmdb": "1417",
@@ -311,6 +328,11 @@
       "retrieved": "2026-12-06"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Pans Labyrinth (deutsch) Titel 2011.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:de",
       "id": "Pans Labyrinth",
       "retrieved": "2026-12-06"
@@ -355,6 +377,21 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -372,6 +409,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

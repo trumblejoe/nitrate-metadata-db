@@ -53,6 +53,16 @@
   "birth_date": "1948-07-17",
   "death_date": "2020-08-30",
   "birth_place": "Oslo",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Anatoly Prohorov.jpg",
+      "license": "CC BY 4.0",
+      "author": "kremlin.ru",
+      "width": 1081,
+      "height": 1621
+    }
+  ],
   "external_ids": {
     "imdb": "nm2031483",
     "tmdb": "1240129",
@@ -63,6 +73,11 @@
       "source": "wikidata",
       "id": "Q4382124",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Anatoly Prohorov.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -86,6 +101,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

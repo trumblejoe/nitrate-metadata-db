@@ -105,6 +105,16 @@
     "drama"
   ],
   "homepage": "https://www.hbo.com/content/house-of-the-dragon",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "House of the dragon logo.png",
+      "license": "Public domain",
+      "author": "Unknown",
+      "width": 522,
+      "height": 274
+    }
+  ],
   "external_ids": {
     "imdb": "tt11198330",
     "tmdb": "94997",
@@ -3358,6 +3368,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:House of the dragon logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "آل التنين",
       "retrieved": "2026-12-06"
@@ -3516,6 +3531,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

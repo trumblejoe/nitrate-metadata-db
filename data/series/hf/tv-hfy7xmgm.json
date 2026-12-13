@@ -114,6 +114,16 @@
   ],
   "runtime_minutes": 24,
   "homepage": "http://www.theslap.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "מתוך הערך ויקטוריוס באנגלית 2013-12-02 16-28.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "User:דניאל פסקר",
+      "width": 400,
+      "height": 76
+    }
+  ],
   "external_ids": {
     "imdb": "tt1604099",
     "tmdb": "31251",
@@ -3030,6 +3040,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:מתוך הערך ויקטוריוס באנגלית 2013-12-02 16-28.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "المتألقة (مسلسل أمريكي)",
       "retrieved": "2026-12-07"
@@ -3198,6 +3213,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

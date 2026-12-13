@@ -118,6 +118,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://www.nbc.com/parks-and-recreation",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Parks and Recreation (Universal Television).svg",
+      "license": "Public domain",
+      "author": "Universal Television",
+      "width": 429,
+      "height": 100
+    }
+  ],
   "external_ids": {
     "imdb": "tt1266020",
     "tmdb": "8592",
@@ -7872,6 +7882,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Parks and Recreation (Universal Television).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الحدائق والمنتزهات (مسلسل)",
       "retrieved": "2026-12-07"
@@ -8025,6 +8040,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

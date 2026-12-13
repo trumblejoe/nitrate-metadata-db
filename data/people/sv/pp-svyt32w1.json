@@ -27,6 +27,16 @@
     "zh-Hant": "弗朗索瓦·佩拉什"
   },
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "François Pérache.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jean Christophe Frèche",
+      "width": 2848,
+      "height": 4288
+    }
+  ],
   "external_ids": {
     "imdb": "nm5279594",
     "tmdb": "2182211",
@@ -36,6 +46,11 @@
     {
       "source": "wikidata",
       "id": "Q50821107",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:François Pérache.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -51,6 +66,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

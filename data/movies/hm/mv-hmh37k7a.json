@@ -78,6 +78,11 @@
     "horror"
   ],
   "homepage": "https://www.itsbuddyclubhouse.com/",
+  "content_ratings": {
+    "HU": "18",
+    "IE": "15A",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt37281055",
     "tmdb": "1514026",
@@ -221,6 +226,15 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
       "source": "wikidata"
     },
     "countries": {

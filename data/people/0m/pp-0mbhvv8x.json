@@ -33,6 +33,16 @@
   "gender": "female",
   "birth_date": "1977-11-24",
   "birth_place": "Bilbao",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Nahikari Ipiña at the 2024 Toronto International Film Festival.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Frank Sun",
+      "width": 3500,
+      "height": 5247
+    }
+  ],
   "external_ids": {
     "imdb": "nm1749863",
     "tmdb": "1383082",
@@ -42,6 +52,11 @@
     {
       "source": "wikidata",
       "id": "Q6037502",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Nahikari Ipiña at the 2024 Toronto International Film Festival.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -63,6 +78,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

@@ -71,6 +71,16 @@
     "drama"
   ],
   "homepage": "http://www.fox.com/touch",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Touch-Logo.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 508,
+      "height": 255
+    }
+  ],
   "external_ids": {
     "imdb": "tt1821681",
     "tmdb": "39510",
@@ -1012,6 +1022,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Touch-Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "تاتش (مسلسل تلفزيوني)",
       "retrieved": "2026-12-12"
@@ -1135,6 +1150,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

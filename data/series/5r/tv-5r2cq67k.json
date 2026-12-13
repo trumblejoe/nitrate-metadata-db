@@ -83,6 +83,16 @@
   ],
   "runtime_minutes": 7,
   "homepage": "http://www.pocoyo.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Pocoyo 2024 logo.svg",
+      "license": "Public domain",
+      "author": "Animaj",
+      "width": 512,
+      "height": 92
+    }
+  ],
   "external_ids": {
     "imdb": "tt0487849",
     "tmdb": "2437",
@@ -8697,6 +8707,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Pocoyo 2024 logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بوكويو (مسلسل رسوم متحركة)",
       "retrieved": "2026-12-07"
@@ -8840,6 +8855,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

@@ -40,6 +40,16 @@
   "biography": {
     "en": "Meghan Heffern (born October 3, 1983) is a Canadian actress. She was born in Edmonton, Alberta, and lives in Vancouver, British Columbia."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Meghan Heffern.jpg",
+      "license": "CC BY 2.0",
+      "author": "Canadian Film Centre",
+      "width": 1262,
+      "height": 1516
+    }
+  ],
   "external_ids": {
     "imdb": "nm1725322",
     "tmdb": "27004",
@@ -50,6 +60,11 @@
       "source": "wikidata",
       "id": "Q438278",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Meghan Heffern.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -78,6 +93,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

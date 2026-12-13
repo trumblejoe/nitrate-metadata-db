@@ -86,6 +86,16 @@
     "comedy",
     "drama"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Atypical.png",
+      "license": "CC BY-SA 4.0",
+      "author": "© Netflix, 2017",
+      "width": 780,
+      "height": 270
+    }
+  ],
   "external_ids": {
     "imdb": "tt6315640",
     "tmdb": "71578",
@@ -1329,6 +1339,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Atypical.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "غير اعتيادي",
       "retrieved": "2026-12-06"
@@ -1474,6 +1489,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

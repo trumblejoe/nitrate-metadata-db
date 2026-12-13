@@ -130,6 +130,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://abc.go.com/primetime/accordingtojim/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "According to Jim text logo.svg",
+      "license": "Public domain",
+      "author": "ABC Studios",
+      "width": 544,
+      "height": 178
+    }
+  ],
   "external_ids": {
     "imdb": "tt0285351",
     "tmdb": "1739",
@@ -8980,6 +8990,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:According to Jim text logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "وفقا لجيم",
       "retrieved": "2026-12-12"
@@ -9103,6 +9118,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

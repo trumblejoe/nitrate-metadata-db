@@ -27,6 +27,16 @@
   "gender": "female",
   "birth_date": "1993-10-29",
   "birth_place": "Santa Monica",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Nina Cuso.png",
+      "license": "CC BY-SA 4.0",
+      "author": "Sillyrabbitok",
+      "width": 1031,
+      "height": 944
+    }
+  ],
   "external_ids": {
     "imdb": "nm8569954",
     "tmdb": "1900381",
@@ -37,6 +47,11 @@
       "source": "wikidata",
       "id": "Q29938080",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Nina Cuso.png",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -57,6 +72,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

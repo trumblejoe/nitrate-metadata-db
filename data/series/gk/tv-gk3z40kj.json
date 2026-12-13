@@ -189,8 +189,16 @@
       "title": {
         "en": "Hot Snow"
       },
+      "overview": {
+        "en": "Dr. David Keel's fiancée Peggy is murdered by a ruthless gang of drug dealers, and he accidentally receives a consignment of heroin. He believes the heroin was sent by the same gang, and seeks revenge with the help of the mysterious John Steed."
+      },
       "aired": "1961-01-07",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "159476",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of The Avengers (TV series) episodes",
@@ -200,6 +208,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -5696,6 +5707,11 @@
     }
   },
   "sources": [
+    {
+      "source": "tvmaze",
+      "id": "1929",
+      "retrieved": "2026-12-12"
+    },
     {
       "source": "wikidata",
       "id": "Q113700",

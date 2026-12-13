@@ -102,6 +102,16 @@
     "science_fiction"
   ],
   "homepage": "https://www.marvel.com/tv-shows/echo/1",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Echo Logo.svg",
+      "license": "CC0",
+      "author": "Josephzbazin",
+      "width": 512,
+      "height": 267
+    }
+  ],
   "external_ids": {
     "imdb": "tt13966962",
     "tmdb": "122226",
@@ -312,6 +322,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Echo Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "إيكو (مسلسل قصير)",
       "retrieved": "2026-12-06"
@@ -470,6 +485,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

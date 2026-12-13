@@ -87,6 +87,16 @@
   ],
   "runtime_minutes": 43,
   "homepage": "http://www.nbc.com/hannibal/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Hannibal (Chiswick Productions) official production logo.svg",
+      "license": "Public domain",
+      "author": "Chiswick Productions",
+      "width": 1200,
+      "height": 352
+    }
+  ],
   "external_ids": {
     "imdb": "tt2243973",
     "tmdb": "40008",
@@ -2864,6 +2874,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Hannibal (Chiswick Productions) official production logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "هانيبال (مسلسل)",
       "retrieved": "2026-12-06"
@@ -3022,6 +3037,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

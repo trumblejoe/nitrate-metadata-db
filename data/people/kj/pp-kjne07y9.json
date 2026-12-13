@@ -26,6 +26,16 @@
   "biography": {
     "en": "Frank Converse (born May 22, 1938) is an American actor."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "NYPD 1968.JPG",
+      "license": "Public domain",
+      "author": "ABC Television",
+      "width": 741,
+      "height": 557
+    }
+  ],
   "external_ids": {
     "imdb": "nm0176586",
     "tmdb": "100632",
@@ -36,6 +46,11 @@
       "source": "wikidata",
       "id": "Q680629",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:NYPD 1968.JPG",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +79,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

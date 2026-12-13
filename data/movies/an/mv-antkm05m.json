@@ -350,6 +350,16 @@
     "action",
     "thriller"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Jurassic Park wordmark.svg",
+      "license": "Public domain",
+      "author": "Universal City Studios LLC and Amblin Entertainment, Inc.",
+      "width": 3401,
+      "height": 760
+    }
+  ],
   "collection": {
     "name": {
       "cs": "Jurský park",
@@ -372,6 +382,13 @@
     "external_ids": {
       "wikidata": "Q17862144"
     }
+  },
+  "content_ratings": {
+    "DE": "12",
+    "DK": "12",
+    "FR": "U",
+    "NL": "12",
+    "US": "PG-13"
   },
   "external_ids": {
     "imdb": "tt0107290",
@@ -483,6 +500,11 @@
     {
       "source": "wikidata",
       "id": "Q167726",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Jurassic Park wordmark.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -628,6 +650,21 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -645,6 +682,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

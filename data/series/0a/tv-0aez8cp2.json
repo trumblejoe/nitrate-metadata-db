@@ -222,6 +222,16 @@
   ],
   "runtime_minutes": 43,
   "homepage": "http://www.fox.com/blogs/terminator/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Terminator - The Sarah Connor Chronicles (official site logo).svg",
+      "license": "Public domain",
+      "author": "Fox Television Network / Warner Bros. Television",
+      "width": 1073,
+      "height": 153
+    }
+  ],
   "external_ids": {
     "imdb": "tt0851851",
     "tmdb": "433",
@@ -1752,6 +1762,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Terminator - The Sarah Connor Chronicles (official site logo).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ترمنايتور: ذا سارة كونور كرونكلز",
       "retrieved": "2026-12-06"
@@ -1915,6 +1930,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

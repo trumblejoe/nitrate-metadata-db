@@ -137,6 +137,34 @@
     "drama",
     "thriller"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Parasite Korean logo.png",
+      "license": "Public domain",
+      "author": "Parasite (film)",
+      "width": 1280,
+      "height": 480
+    }
+  ],
+  "content_ratings": {
+    "BR": "16",
+    "DE": "16",
+    "DK": "15",
+    "ES": "16",
+    "FR": "U",
+    "GB": "15",
+    "HU": "16",
+    "IE": "16",
+    "IN": "A",
+    "JP": "PG12",
+    "KR": "15",
+    "MX": "B-15",
+    "NL": "16",
+    "NZ": "R13",
+    "RO": "N-15",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt6751668",
     "tmdb": "496243",
@@ -219,6 +247,11 @@
       "retrieved": "2026-12-06"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Parasite Korean logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:de",
       "id": "Parasite (Film)",
       "retrieved": "2026-12-06"
@@ -263,6 +296,54 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.IN": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.NZ": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -280,6 +361,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

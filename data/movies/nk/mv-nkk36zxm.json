@@ -247,6 +247,16 @@
     "adventure"
   ],
   "homepage": "https://www.marvel.com/movies/avengers-endgame",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Avengers endgame logo.png",
+      "license": "Public domain",
+      "author": "Marvel Studios",
+      "width": 445,
+      "height": 173
+    }
+  ],
   "collection": {
     "name": {
       "ar": "عالم مارفل السينمائي",
@@ -283,6 +293,20 @@
     "external_ids": {
       "wikidata": "Q642878"
     }
+  },
+  "content_ratings": {
+    "BR": "12",
+    "DK": "11",
+    "ES": "7",
+    "FR": "U",
+    "GB": "12A",
+    "HU": "12",
+    "IE": "12A",
+    "JP": "G",
+    "MX": "B",
+    "NL": "12",
+    "RO": "AP-12",
+    "US": "PG-13"
   },
   "external_ids": {
     "imdb": "tt4154796",
@@ -430,6 +454,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Avengers endgame logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "المنتقمون: نهاية اللعبة",
       "retrieved": "2026-12-12"
@@ -572,6 +601,42 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -592,6 +657,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

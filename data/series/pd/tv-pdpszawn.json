@@ -131,6 +131,19 @@
     "history"
   ],
   "homepage": "https://www.hbo.com/chernobyl",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Chernobyl logo.svg",
+      "license": "Public domain",
+      "author": "HBO",
+      "width": 1462,
+      "height": 200
+    }
+  ],
+  "content_ratings": {
+    "NL": "12"
+  },
   "external_ids": {
     "imdb": "tt7366338",
     "tmdb": "87108",
@@ -426,6 +439,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Chernobyl logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "تشيرنوبل (مسلسل قصير)",
       "retrieved": "2026-12-06"
@@ -560,6 +578,9 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -589,6 +610,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

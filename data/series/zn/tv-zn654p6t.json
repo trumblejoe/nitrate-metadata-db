@@ -261,7 +261,182 @@
       "role": "producer"
     }
   ],
+  "episodes": [
+    {
+      "id": "ep-mhmsbr8k",
+      "title": {
+        "en": "Part One"
+      },
+      "overview": {
+        "en": "The life of Christ is chronicled in this 1977 TV-biography directed by Franco Zeffirelli, who imbues the drama with sensitivity and reverence."
+      },
+      "aired": "1977-03-27",
+      "runtime_minutes": 95,
+      "external_ids": {
+        "tvmaze": "842324"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "842324",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-tkk37bpj",
+      "title": {
+        "en": "Part Two"
+      },
+      "overview": {
+        "en": "Christ's teachings and miracles bring Him new followers, and Herod Antipas imprisons John the Baptist."
+      },
+      "aired": "1977-03-27",
+      "runtime_minutes": 95,
+      "external_ids": {
+        "tvmaze": "842325"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "842325",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-cwc8mndg",
+      "title": {
+        "en": "Part Three"
+      },
+      "overview": {
+        "en": "Judas implores Zerah to let Jesus appear before the Sanhedrin in Jerusalem, where \"He will be handed over to the unbelievers.\""
+      },
+      "aired": "1977-04-10",
+      "runtime_minutes": 95,
+      "external_ids": {
+        "tvmaze": "842326"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "842326",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-1xy20w4c",
+      "title": {
+        "en": "Part Four"
+      },
+      "overview": {
+        "en": "The drama concludes with powerful scenes of Christ's condemnation, His agony on the cross, and the Resurrection."
+      },
+      "aired": "1977-04-10",
+      "runtime_minutes": 95,
+      "external_ids": {
+        "tvmaze": "842327"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "842327",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    }
+  ],
+  "orderings": {
+    "aired": {
+      "type": "aired",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-mhmsbr8k",
+            "ep-tkk37bpj",
+            "ep-cwc8mndg",
+            "ep-1xy20w4c"
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
+    {
+      "source": "tvmaze",
+      "id": "18545",
+      "retrieved": "2026-12-12"
+    },
     {
       "source": "wikidata",
       "id": "Q470572",
@@ -404,6 +579,9 @@
     },
     "networks": {
       "source": "wikidata"
+    },
+    "orderings.aired": {
+      "source": "tvmaze"
     },
     "original_language": {
       "source": "wikidata"

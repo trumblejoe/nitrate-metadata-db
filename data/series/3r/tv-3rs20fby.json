@@ -85,6 +85,16 @@
   ],
   "runtime_minutes": 26,
   "homepage": "http://webarchive.loc.gov/all/20071016121329/http://www.sho.com/site/weeds/home.do",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Weeds Logo.jpg",
+      "license": "Public domain",
+      "author": "Showtime",
+      "width": 716,
+      "height": 288
+    }
+  ],
   "external_ids": {
     "imdb": "tt0439100",
     "tmdb": "186",
@@ -6181,6 +6191,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Weeds Logo.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ويدز (مسلسل)",
       "retrieved": "2026-12-06"
@@ -6329,6 +6344,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -137,6 +137,16 @@
     "comedy"
   ],
   "homepage": "https://www.pixar.com/feature-films/toy-story-2",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Toy Story 2 logo.svg",
+      "license": "Public domain",
+      "author": "Disney Pixar",
+      "width": 300,
+      "height": 329
+    }
+  ],
   "collection": {
     "name": {
       "ar": "قائمة أفلام بيكسار",
@@ -167,6 +177,17 @@
     "external_ids": {
       "wikidata": "Q2732470"
     }
+  },
+  "content_ratings": {
+    "DE": "0",
+    "DK": "7",
+    "FR": "U",
+    "GB": "U",
+    "JP": "G",
+    "KR": "ALL",
+    "MX": "AA",
+    "NL": "AL",
+    "US": "G"
   },
   "external_ids": {
     "imdb": "tt0120363",
@@ -219,6 +240,11 @@
     {
       "source": "wikidata",
       "id": "Q187266",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Toy Story 2 logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -364,6 +390,33 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -384,6 +437,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

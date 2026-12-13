@@ -254,6 +254,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "https://www.paramountplus.com/shows/star_trek_deep_space_nine/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Star Trek DS9 logo.svg",
+      "license": "Public domain",
+      "author": "Paramount",
+      "width": 702,
+      "height": 182
+    }
+  ],
   "external_ids": {
     "imdb": "tt0106145",
     "tmdb": "580",
@@ -20543,6 +20553,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Star Trek DS9 logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ستار تريك: ديب سبيس ناين",
       "retrieved": "2026-12-06"
@@ -20696,6 +20711,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

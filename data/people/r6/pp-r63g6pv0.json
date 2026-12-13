@@ -18,6 +18,16 @@
   "gender": "male",
   "birth_date": "1975-03-30",
   "birth_place": "Waregem",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Han Coucke.jpg",
+      "license": "CC BY 3.0",
+      "author": "Paul van Welden",
+      "width": 2464,
+      "height": 1632
+    }
+  ],
   "external_ids": {
     "imdb": "nm1052315",
     "wikidata": "Q3223106"
@@ -26,6 +36,11 @@
     {
       "source": "wikidata",
       "id": "Q3223106",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Han Coucke.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -44,6 +59,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

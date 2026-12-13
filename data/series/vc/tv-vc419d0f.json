@@ -128,6 +128,16 @@
     "romance"
   ],
   "runtime_minutes": 42,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Shadowhunters-The Mortal Instruments-Logo.svg",
+      "license": "Public domain",
+      "author": "ABC Family, Constantin Film",
+      "width": 756,
+      "height": 618
+    }
+  ],
   "external_ids": {
     "imdb": "tt4145054",
     "tmdb": "63210",
@@ -3395,6 +3405,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Shadowhunters-The Mortal Instruments-Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "صائدو الظل",
       "retrieved": "2026-12-06"
@@ -3540,6 +3555,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

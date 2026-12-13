@@ -223,6 +223,28 @@
     "crime"
   ],
   "homepage": "http://www.shawshankredemption.org/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Shawshank Redemption movie logo.png",
+      "license": "Public domain",
+      "author": "Marmolejo1489",
+      "width": 1872,
+      "height": 364
+    }
+  ],
+  "content_ratings": {
+    "BR": "16",
+    "DE": "12",
+    "DK": "16",
+    "FR": "U",
+    "GB": "15",
+    "JP": "G",
+    "KR": "15",
+    "MX": "B",
+    "NL": "12",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt0111161",
     "tmdb": "278",
@@ -345,6 +367,11 @@
     {
       "source": "wikidata",
       "id": "Q172241",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:The Shawshank Redemption movie logo.png",
       "retrieved": "2026-12-12"
     },
     {
@@ -487,6 +514,36 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -507,6 +564,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

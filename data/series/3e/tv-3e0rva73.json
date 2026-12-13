@@ -188,6 +188,24 @@
   ],
   "runtime_minutes": 25,
   "homepage": "https://www.tv-tokyo.co.jp/anime/ppgz/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Demashita! Powerpuff Girls Z logo.svg",
+      "license": "Public domain",
+      "author": "Cartoon Network, Toei Animation & Aniplex",
+      "width": 1214,
+      "height": 552
+    },
+    {
+      "kind": "logo",
+      "file": "Powerpuff Girls Z logo.svg",
+      "license": "Public domain",
+      "author": "The Cartoon Network, Inc.",
+      "width": 2571,
+      "height": 681
+    }
+  ],
   "external_ids": {
     "anidb": "3207",
     "imdb": "tt0989771",
@@ -1889,6 +1907,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Demashita! Powerpuff Girls Z logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Powerpuff Girls Z logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:de",
       "id": "Demashita! Powerpuff Girls Z",
       "retrieved": "2026-12-07"
@@ -2030,6 +2058,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

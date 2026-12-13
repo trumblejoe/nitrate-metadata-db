@@ -149,6 +149,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://www.thenannytv.com",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Nanny (Sony Picture Television series) logo.svg",
+      "license": "Public domain",
+      "author": "Sony Pictures Home Entertainment Inc.",
+      "width": 492,
+      "height": 266
+    }
+  ],
   "external_ids": {
     "imdb": "tt0106080",
     "tmdb": "2352",
@@ -9212,6 +9222,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Nanny (Sony Picture Television series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "المربية (مسلسل)",
       "retrieved": "2026-12-07"
@@ -9350,6 +9365,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -21,6 +21,16 @@
   "gender": "female",
   "birth_date": "1983-07-19",
   "birth_place": "Manfredonia",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Ivana Lotito, November 2017.jpg",
+      "license": "CC BY 3.0",
+      "author": "Lega Nerd",
+      "width": 1121,
+      "height": 1074
+    }
+  ],
   "external_ids": {
     "imdb": "nm2586196",
     "tmdb": "120137",
@@ -30,6 +40,11 @@
     {
       "source": "wikidata",
       "id": "Q3804806",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Ivana Lotito, November 2017.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -51,6 +66,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

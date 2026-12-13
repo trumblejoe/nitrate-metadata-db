@@ -44,6 +44,16 @@
   "biography": {
     "en": "Dermot Crowley (born 19 March 1947) is an Irish stage, film and television actor."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "DermotCrowley.jpg",
+      "license": "CC BY 3.0",
+      "author": "Dermot Crowley. Photo: Nobby Clark",
+      "width": 479,
+      "height": 719
+    }
+  ],
   "external_ids": {
     "imdb": "nm0189720",
     "tmdb": "17484",
@@ -54,6 +64,11 @@
       "source": "wikidata",
       "id": "Q5262794",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:DermotCrowley.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -82,6 +97,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

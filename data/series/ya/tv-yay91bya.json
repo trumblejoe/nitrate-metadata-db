@@ -150,6 +150,16 @@
   ],
   "runtime_minutes": 25,
   "homepage": "https://www.henson.com/fraggle-rock/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Jim Henson's Fraggle Rock Logo.png",
+      "license": "Public domain",
+      "author": "The Jim Henson Company",
+      "width": 500,
+      "height": 127
+    }
+  ],
   "external_ids": {
     "imdb": "tt0085017",
     "tmdb": "2957",
@@ -4448,6 +4458,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Jim Henson's Fraggle Rock Logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:da",
       "id": "Fragglerne",
       "retrieved": "2026-12-07"
@@ -4556,6 +4571,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

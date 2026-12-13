@@ -17,6 +17,16 @@
     "sv": "Christopher Zalla"
   },
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Festival de Málaga 2024 - Christopher Zalla (cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Pedro J Pacheco",
+      "width": 2135,
+      "height": 2589
+    }
+  ],
   "external_ids": {
     "imdb": "nm2343031",
     "tmdb": "931327",
@@ -27,6 +37,11 @@
       "source": "wikidata",
       "id": "Q113155411",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Festival de Málaga 2024 - Christopher Zalla (cropped).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -41,6 +56,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

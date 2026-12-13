@@ -25,6 +25,16 @@
   "gender": "male",
   "birth_date": "1984-05-25",
   "birth_place": "Ankara",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Cihan Ercan.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Chnercn",
+      "width": 7952,
+      "height": 5304
+    }
+  ],
   "external_ids": {
     "imdb": "nm5728301",
     "tmdb": "1397249",
@@ -35,6 +45,11 @@
       "source": "wikidata",
       "id": "Q17045574",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Cihan Ercan.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -55,6 +70,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

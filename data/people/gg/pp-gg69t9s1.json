@@ -6,6 +6,16 @@
   },
   "gender": "female",
   "birth_date": "1994",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Madeline Delp - Being Heumann - TIFF 2026-28.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Sarran Hamilton",
+      "width": 3031,
+      "height": 4277
+    }
+  ],
   "external_ids": {
     "imdb": "nm13112285",
     "tmdb": "5554500",
@@ -15,6 +25,11 @@
     {
       "source": "wikidata",
       "id": "Q141448959",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Madeline Delp - Being Heumann - TIFF 2026-28.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -33,6 +48,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

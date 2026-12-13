@@ -18,6 +18,16 @@
   "gender": "female",
   "birth_date": "2001-04-14",
   "birth_place": "Kivik",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Rockbjörnen 2024 (35).jpg",
+      "license": "CC BY 4.0",
+      "author": "Jytte Lindberg",
+      "width": 1365,
+      "height": 2048
+    }
+  ],
   "external_ids": {
     "imdb": "nm12580114",
     "tmdb": "3096028",
@@ -28,6 +38,11 @@
       "source": "wikidata",
       "id": "Q107483746",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Rockbjörnen 2024 (35).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -48,6 +63,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

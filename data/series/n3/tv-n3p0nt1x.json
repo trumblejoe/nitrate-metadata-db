@@ -133,6 +133,16 @@
     "comedy"
   ],
   "runtime_minutes": 22,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "2 Broke Girls.jpg",
+      "license": "Public domain",
+      "author": "CBS",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
   "external_ids": {
     "imdb": "tt1845307",
     "tmdb": "39340",
@@ -8125,6 +8135,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:2 Broke Girls.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "فتاتان مفلستان",
       "retrieved": "2026-12-07"
@@ -8270,6 +8285,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

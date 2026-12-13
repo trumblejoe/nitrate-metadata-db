@@ -133,6 +133,16 @@
     "fantasy"
   ],
   "runtime_minutes": 96,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Stranger Things logo.svg",
+      "license": "Public domain",
+      "author": "Netflix",
+      "width": 1000,
+      "height": 363
+    }
+  ],
   "external_ids": {
     "imdb": "tt4574334",
     "tmdb": "66732",
@@ -4875,6 +4885,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Stranger Things logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أشياء غريبة",
       "retrieved": "2026-12-06"
@@ -5040,6 +5055,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

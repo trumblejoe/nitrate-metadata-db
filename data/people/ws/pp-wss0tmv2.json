@@ -79,6 +79,16 @@
   "biography": {
     "en": "Jane Seymour Fonda (born December 21, 1937) is an American actress and activist. Fonda's work spans several genres and over seven decades of film and television. She is the recipient of numerous accolades, including two Academy Awards, two British Academy Film Awards, seven Golden Globe Awards, and a Primetime Emmy Award as well as nominations for four Actor Awards, a Grammy Award, and two Tony Awards. Fonda is also the recipient of various honorary awards including the Honorary Palme d'Or in 2007, the AFI Life Achievement Award in 2014, the Golden Lion for Lifetime Achievement in 2017, the Cecil B. DeMille Award in 2021, and the Screen Actors Guild Life Achievement Award in 2025."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Jane Fonda 1963.jpg",
+      "license": "Public domain",
+      "author": "Studio",
+      "width": 769,
+      "height": 1065
+    }
+  ],
   "external_ids": {
     "imdb": "nm0000404",
     "tmdb": "6352",
@@ -89,6 +99,11 @@
       "source": "wikidata",
       "id": "Q41142",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Jane Fonda 1963.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -117,6 +132,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

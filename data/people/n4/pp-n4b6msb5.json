@@ -18,6 +18,16 @@
   "gender": "female",
   "birth_date": "1995-11-15",
   "birth_place": "Argentina",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Malena Ratner.png",
+      "license": "CC BY 3.0",
+      "author": "Valen y Sofi",
+      "width": 468,
+      "height": 548
+    }
+  ],
   "external_ids": {
     "imdb": "nm7718433",
     "wikidata": "Q24574354"
@@ -27,6 +37,11 @@
       "source": "wikidata",
       "id": "Q24574354",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Malena Ratner.png",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -44,6 +59,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

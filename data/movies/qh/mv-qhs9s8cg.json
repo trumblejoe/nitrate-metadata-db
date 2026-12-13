@@ -70,6 +70,17 @@
   "genres": [
     "horror"
   ],
+  "content_ratings": {
+    "BR": "16",
+    "DE": "16",
+    "FR": "12",
+    "GB": "15",
+    "HU": "16",
+    "IE": "15A",
+    "KR": "15",
+    "MX": "B",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt35672862",
     "tmdb": "1430077",
@@ -183,6 +194,33 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
       "source": "wikidata"
     },
     "countries": {

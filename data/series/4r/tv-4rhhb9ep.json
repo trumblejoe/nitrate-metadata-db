@@ -82,6 +82,24 @@
     "fantasy"
   ],
   "homepage": "http://www.sho.com/sho/penny-dreadful/home",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Penny Dreadful.svg",
+      "license": "Public domain",
+      "author": "Showtime (TV network)",
+      "width": 504,
+      "height": 156
+    },
+    {
+      "kind": "logo",
+      "file": "Penny Dreadful Logo.png",
+      "license": "Public domain",
+      "author": "TheVampire",
+      "width": 1200,
+      "height": 90
+    }
+  ],
   "external_ids": {
     "imdb": "tt2628232",
     "tmdb": "54671",
@@ -1394,6 +1412,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Penny Dreadful Logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Penny Dreadful.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بيني دريدفول (مسلسل)",
       "retrieved": "2026-12-06"
@@ -1532,6 +1560,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

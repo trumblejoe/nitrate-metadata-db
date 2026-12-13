@@ -25,6 +25,16 @@
   "gender": "male",
   "birth_date": "1976-07-27",
   "birth_place": "Oregon City",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Eddie Guzelian.webp",
+      "license": "CC BY 4.0",
+      "author": "Arturo Otoya",
+      "width": 350,
+      "height": 484
+    }
+  ],
   "external_ids": {
     "imdb": "nm0349966",
     "tmdb": "111449",
@@ -35,6 +45,11 @@
       "source": "wikidata",
       "id": "Q11856524",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Eddie Guzelian.webp",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -55,6 +70,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

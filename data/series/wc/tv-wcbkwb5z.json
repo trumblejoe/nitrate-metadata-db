@@ -111,6 +111,16 @@
   ],
   "runtime_minutes": 74,
   "homepage": "https://www.hbo.com/westworld",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Westworld Logo.svg",
+      "license": "Public domain",
+      "author": "Logo: HBO Channel (YouTube) Vector tracing: Oliver.Kamer",
+      "width": 360,
+      "height": 360
+    }
+  ],
   "external_ids": {
     "imdb": "tt0475784",
     "tmdb": "63247",
@@ -2928,6 +2938,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Westworld Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "وست وورلد (مسلسل)",
       "retrieved": "2026-12-06"
@@ -3086,6 +3101,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

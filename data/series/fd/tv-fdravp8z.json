@@ -101,6 +101,16 @@
     "fantasy",
     "adventure"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Star Wars Ahsoka Logo.png",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 823,
+      "height": 241
+    }
+  ],
   "external_ids": {
     "imdb": "tt13622776",
     "tmdb": "114461",
@@ -251,6 +261,11 @@
       "source": "wikidata",
       "id": "Q104153367",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Star Wars Ahsoka Logo.png",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -408,6 +423,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

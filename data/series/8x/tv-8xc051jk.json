@@ -197,6 +197,16 @@
   ],
   "runtime_minutes": 44,
   "homepage": "https://intl.startrek.com/shows/star-trek-enterprise",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Enterprise title.svg",
+      "license": "Public domain",
+      "author": "de:Benutzer:Frank Murmann",
+      "width": 800,
+      "height": 200
+    }
+  ],
   "external_ids": {
     "imdb": "tt0244365",
     "tmdb": "314",
@@ -11876,6 +11886,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Enterprise title.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ستار تريك إنتربرايز",
       "retrieved": "2026-12-06"
@@ -12044,6 +12059,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

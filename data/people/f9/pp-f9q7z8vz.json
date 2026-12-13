@@ -26,6 +26,16 @@
   "gender": "male",
   "birth_date": "1970-11-02",
   "birth_place": "South Korea",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Yoon Seo-Hyun from acrofan.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "acrofan.com",
+      "width": 193,
+      "height": 303
+    }
+  ],
   "external_ids": {
     "imdb": "nm5479345",
     "tmdb": "2283189",
@@ -36,6 +46,11 @@
       "source": "wikidata",
       "id": "Q12610286",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Yoon Seo-Hyun from acrofan.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -56,6 +71,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

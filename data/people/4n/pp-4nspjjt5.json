@@ -52,6 +52,16 @@
   "biography": {
     "en": "John Frederick Milius (; born April 11, 1944) is an American filmmaker. He is considered a major figure of the New Hollywood era."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "JohnMiliusWikiProfile.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JeanMilius",
+      "width": 3500,
+      "height": 2280
+    }
+  ],
   "external_ids": {
     "imdb": "nm0587518",
     "tmdb": "8328",
@@ -62,6 +72,11 @@
       "source": "wikidata",
       "id": "Q83859",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:JohnMiliusWikiProfile.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -90,6 +105,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

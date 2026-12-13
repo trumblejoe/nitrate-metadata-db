@@ -159,6 +159,16 @@
     "science_fiction"
   ],
   "homepage": "http://www.gundamofficial.com/www_uc/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "1st GUNDAM title logo jp color.png",
+      "license": "Public domain",
+      "author": "SUNRISE",
+      "width": 334,
+      "height": 283
+    }
+  ],
   "external_ids": {
     "anidb": "715",
     "imdb": "tt0159172",
@@ -1633,6 +1643,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:1st GUNDAM title logo jp color.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "موبايل سوت كاندام",
       "retrieved": "2026-12-06"
@@ -1784,6 +1799,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

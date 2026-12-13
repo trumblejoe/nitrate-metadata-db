@@ -105,6 +105,24 @@
   ],
   "runtime_minutes": 23,
   "homepage": "https://www.sonypictures.com/tv/shows/seinfeld/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Seinfeld logo.svg",
+      "license": "Public domain",
+      "author": "Trademark owned by Castle Rock Entertainment and Sony Pictures .",
+      "width": 220,
+      "height": 95
+    },
+    {
+      "kind": "logo",
+      "file": "شعار مسلسل ساينفيلد.svg",
+      "license": "Public domain",
+      "author": "Netflix / Castle Rock Entertainment / Sony Pictures",
+      "width": 400,
+      "height": 185
+    }
+  ],
   "external_ids": {
     "imdb": "tt0098904",
     "tmdb": "1400",
@@ -15197,6 +15215,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Seinfeld logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:شعار مسلسل ساينفيلد.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ساينفيلد",
       "retrieved": "2026-12-07"
@@ -15350,6 +15378,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

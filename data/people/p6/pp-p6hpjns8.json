@@ -19,6 +19,16 @@
   "gender": "male",
   "birth_date": "1967",
   "birth_place": "New York City",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "DeVotchKaSpaceland-NickSings.jpg",
+      "license": "Public domain",
+      "author": "Haylie Cook",
+      "width": 682,
+      "height": 1060
+    }
+  ],
   "external_ids": {
     "imdb": "nm2943572",
     "tmdb": "1031656",
@@ -28,6 +38,11 @@
     {
       "source": "wikidata",
       "id": "Q55529018",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:DeVotchKaSpaceland-NickSings.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -49,6 +64,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

@@ -70,6 +70,12 @@
     "comedy"
   ],
   "homepage": "https://www.violentnightmovie.com/",
+  "content_ratings": {
+    "GB": "15",
+    "IE": "16",
+    "JP": "R15+",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt32432428",
     "tmdb": "1078446",
@@ -199,6 +205,18 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
       "source": "wikidata"
     },
     "countries": {

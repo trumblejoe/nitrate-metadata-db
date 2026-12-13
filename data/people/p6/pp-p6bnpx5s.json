@@ -16,6 +16,16 @@
     "zh": "阿德里安·霍夫"
   },
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Adrian Hough Fandomcon San Jose 2026 02.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jesse Kornblum",
+      "width": 4000,
+      "height": 6000
+    }
+  ],
   "external_ids": {
     "imdb": "nm0396406",
     "tmdb": "11828",
@@ -26,6 +36,11 @@
       "source": "wikidata",
       "id": "Q24951338",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Adrian Hough Fandomcon San Jose 2026 02.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -40,6 +55,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

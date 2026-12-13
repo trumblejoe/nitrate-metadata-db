@@ -8,6 +8,16 @@
   "gender": "male",
   "birth_date": "2004-06-08",
   "birth_place": "Hackney",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Araloyin Oshunremi on the Green Carpet at the 2025 Zurich Film Festival 01.jpg",
+      "license": "CC BY 4.0",
+      "author": "Quejaytee",
+      "width": 3369,
+      "height": 5053
+    }
+  ],
   "external_ids": {
     "imdb": "nm11051080",
     "tmdb": "3478936",
@@ -18,6 +28,11 @@
       "source": "wikidata",
       "id": "Q111889944",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Araloyin Oshunremi on the Green Carpet at the 2025 Zurich Film Festival 01.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -38,6 +53,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

@@ -92,6 +92,19 @@
     "action"
   ],
   "runtime_minutes": 45,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Charlie's Angels (original television series) logo.svg",
+      "license": "Public domain",
+      "author": "Sony Pictures Television",
+      "width": 1037,
+      "height": 295
+    }
+  ],
+  "content_ratings": {
+    "DK": "11"
+  },
   "external_ids": {
     "imdb": "tt0073972",
     "tmdb": "3382",
@@ -6157,6 +6170,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Charlie's Angels (original television series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ملائكة تشارلي",
       "retrieved": "2026-12-06"
@@ -6286,6 +6304,9 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -6312,6 +6333,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

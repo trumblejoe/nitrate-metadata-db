@@ -89,6 +89,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "http://www.e4.com/misfits/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Misfits logo.png",
+      "license": "Public domain",
+      "author": "Kesiah",
+      "width": 459,
+      "height": 333
+    }
+  ],
   "external_ids": {
     "imdb": "tt1548850",
     "tmdb": "31295",
@@ -1990,6 +2000,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Misfits logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "غير أكفاء (مسلسل)",
       "retrieved": "2026-12-06"
@@ -2128,6 +2143,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -144,6 +144,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "https://www.usanetwork.com/suits/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Logo Suits.svg",
+      "license": "Public domain",
+      "author": "USA Network - American cable television channel",
+      "width": 600,
+      "height": 180
+    }
+  ],
   "external_ids": {
     "imdb": "tt1632701",
     "tmdb": "37680",
@@ -8998,6 +9008,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Logo Suits.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "سوتس",
       "retrieved": "2026-12-06"
@@ -9161,6 +9176,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -24,6 +24,16 @@
   },
   "birth_date": "1961-11-22",
   "birth_place": "Saint-Quentin",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Guillaume Laurant Cabourg 2013.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Georges Biard",
+      "width": 507,
+      "height": 732
+    }
+  ],
   "external_ids": {
     "imdb": "nm0491011",
     "tmdb": "2420",
@@ -34,6 +44,11 @@
       "source": "wikidata",
       "id": "Q1915951",
       "retrieved": "2026-12-06"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Guillaume Laurant Cabourg 2013.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -51,6 +66,9 @@
     },
     "external_ids.wikidata": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

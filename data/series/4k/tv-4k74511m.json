@@ -230,6 +230,16 @@
     "fantasy"
   ],
   "runtime_minutes": 42,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Charmed (1996) logo.svg",
+      "license": "Public domain",
+      "author": "Spelling Television",
+      "width": 1200,
+      "height": 932
+    }
+  ],
   "external_ids": {
     "imdb": "tt0158552",
     "tmdb": "1981",
@@ -11381,6 +11391,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Charmed (1996) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "المسحورات",
       "retrieved": "2026-12-06"
@@ -11586,6 +11601,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

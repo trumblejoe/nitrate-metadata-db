@@ -102,6 +102,16 @@
   ],
   "runtime_minutes": 60,
   "homepage": "http://www.hbo.com/content/true-detective",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "True Detective Logo 2014.png",
+      "license": "CC BY-SA 3.0",
+      "author": "HBO Home Entertainment",
+      "width": 1226,
+      "height": 140
+    }
+  ],
   "external_ids": {
     "imdb": "tt2356777",
     "tmdb": "46648",
@@ -2188,6 +2198,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:True Detective Logo 2014.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "محقق فذ",
       "retrieved": "2026-12-06"
@@ -2336,6 +2351,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

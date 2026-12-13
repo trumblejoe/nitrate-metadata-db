@@ -21,6 +21,16 @@
   "gender": "male",
   "birth_date": "1993-01-14",
   "birth_place": "Burbank",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Matthew Scott Timmons.jpg",
+      "license": "Public domain",
+      "author": "Jimbomonkey",
+      "width": 600,
+      "height": 920
+    }
+  ],
   "external_ids": {
     "imdb": "nm2348729",
     "tmdb": "221217",
@@ -31,6 +41,11 @@
       "source": "wikidata",
       "id": "Q1569047",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Matthew Scott Timmons.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -51,6 +66,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

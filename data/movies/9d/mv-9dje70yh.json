@@ -108,6 +108,27 @@
     "thriller"
   ],
   "homepage": "https://godzilla-minuszero.toho-movie.jp/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "GodzillaMinusZerologo.png",
+      "license": "Public domain",
+      "author": "Tōhō",
+      "width": 1629,
+      "height": 905
+    }
+  ],
+  "content_ratings": {
+    "BR": "16",
+    "DE": "12",
+    "FR": "12",
+    "GB": "15",
+    "HU": "16",
+    "IE": "15A",
+    "JP": "G",
+    "MX": "B-15",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt34384661",
     "tmdb": "1381071",
@@ -182,6 +203,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:GodzillaMinusZerologo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "غودزيلا ناقص صفر",
       "retrieved": "2026-12-12"
@@ -251,6 +277,33 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -271,6 +324,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

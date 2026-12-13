@@ -65,6 +65,16 @@
   "biography": {
     "en": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+      "license": "Public domain",
+      "author": "Daniel Torok",
+      "width": 1536,
+      "height": 2048
+    }
+  ],
   "external_ids": {
     "imdb": "nm0874339",
     "tmdb": "33663",
@@ -75,6 +85,11 @@
       "source": "wikidata",
       "id": "Q22686",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -103,6 +118,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

@@ -79,6 +79,16 @@
   "biography": {
     "en": "Jennifer Love Hewitt (born February 21, 1979) is an American actress, singer, producer and director. Hewitt began her career as a child, appearing in national television commercials before joining the cast of the Disney Channel series Kids Incorporated (1989–1991), which won her a Young Artist Award. After appearing in the film Sister Act 2: Back in the Habit (1993), she had a career breakthrough with the Fox teen drama Party of Five (1995–1999) and became known as a scream queen for her role as Julie James in the horror film I Know What You Did Last Summer (1997) and two of its three sequels."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Jennifer Love Hewitt (cropped).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "lukeford.net",
+      "width": 300,
+      "height": 400
+    }
+  ],
   "external_ids": {
     "imdb": "nm0001349",
     "tmdb": "33259",
@@ -89,6 +99,11 @@
       "source": "wikidata",
       "id": "Q175104",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Jennifer Love Hewitt (cropped).jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -117,6 +132,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

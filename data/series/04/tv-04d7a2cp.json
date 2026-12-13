@@ -225,6 +225,16 @@
     "fantasy"
   ],
   "homepage": "http://www.thomasandfriends.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "토마스와친구들영어로고.png",
+      "license": "Public domain",
+      "author": "Gullane (Thomas) Limited",
+      "width": 2048,
+      "height": 1045
+    }
+  ],
   "external_ids": {
     "imdb": "tt0086815",
     "tmdb": "2304",
@@ -273,6 +283,9 @@
         "en": "Emily's New Coaches",
         "it": "Le nuove carrozze di Emily"
       },
+      "overview": {
+        "en": "The only new coaches Emily can find are Annie and Clarabel. Thomas notices her with them and demands them back. The other engines are also angry with her, though Emily doesn't understand why. Meanwhile, Thomas collects new coaches and glumly thinks they're for himself. He heads straight for a section of track where two lines cross each other, where Oliver has broken down, and Emily has to save the both of them."
+      },
       "external_ids": {
         "imdb": "tt1220494",
         "wikidata": "Q23305862"
@@ -284,6 +297,11 @@
         }
       ],
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "379986",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q23305862",
@@ -299,6 +317,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -324,9 +345,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "6458",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q501663",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:토마스와친구들영어로고.png",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -492,6 +523,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -19,6 +19,16 @@
   ],
   "gender": "male",
   "birth_place": "Fresno",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Stephen Sandoval (7600935084).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Gage Skidmore from Peoria, AZ, United States of America",
+      "width": 4752,
+      "height": 3168
+    }
+  ],
   "external_ids": {
     "imdb": "nm1776046",
     "tmdb": "1219054",
@@ -29,6 +39,11 @@
       "source": "wikidata",
       "id": "Q47514985",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Stephen Sandoval (7600935084).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -46,6 +61,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

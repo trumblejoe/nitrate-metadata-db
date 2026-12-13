@@ -17,6 +17,16 @@
   "gender": "male",
   "birth_date": "1968",
   "birth_place": "Naples",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Stefano Bises Funweek.it 2025.png",
+      "license": "CC BY 3.0",
+      "author": "Funweek.it",
+      "width": 480,
+      "height": 480
+    }
+  ],
   "external_ids": {
     "imdb": "nm1836999",
     "tmdb": "1924599",
@@ -27,6 +37,11 @@
       "source": "wikidata",
       "id": "Q56120038",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Stefano Bises Funweek.it 2025.png",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -47,6 +62,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

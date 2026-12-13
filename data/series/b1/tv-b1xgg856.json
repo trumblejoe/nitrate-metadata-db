@@ -118,6 +118,16 @@
     "comedy"
   ],
   "homepage": "https://www.warnerbros.com/tv/top-cat",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Top Cat (Hanna-Barbera Production) logo.svg",
+      "license": "Public domain",
+      "author": "Hanna-Barbera",
+      "width": 307,
+      "height": 132
+    }
+  ],
   "external_ids": {
     "imdb": "tt0054572",
     "tmdb": "4232",
@@ -1046,6 +1056,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Top Cat (Hanna-Barbera Production) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "توب كات",
       "retrieved": "2026-12-07"
@@ -1164,6 +1179,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

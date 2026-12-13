@@ -90,6 +90,16 @@
   "genres": [
     "comedy"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "How I Met Your Father (Hulu logo).svg",
+      "license": "Public domain",
+      "author": "20th Television/Disney",
+      "width": 370,
+      "height": 279
+    }
+  ],
   "external_ids": {
     "imdb": "tt14500082",
     "tmdb": "124010",
@@ -1561,6 +1571,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:How I Met Your Father (Hulu logo).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "كيف قابلت أباك",
       "retrieved": "2026-12-07"
@@ -1681,6 +1696,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

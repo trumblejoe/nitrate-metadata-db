@@ -155,6 +155,16 @@
     "comedy"
   ],
   "runtime_minutes": 22,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Ren & Stimpy Show Logo.png",
+      "license": "Public domain",
+      "author": "Tuxxybrown",
+      "width": 700,
+      "height": 417
+    }
+  ],
   "external_ids": {
     "imdb": "tt0101178",
     "tmdb": "504",
@@ -3227,6 +3237,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Ren & Stimpy Show Logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "رن وستمبي",
       "retrieved": "2026-12-07"
@@ -3372,6 +3387,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

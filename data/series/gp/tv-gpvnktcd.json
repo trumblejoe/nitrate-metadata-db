@@ -98,6 +98,16 @@
     "drama"
   ],
   "runtime_minutes": 40,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Drop Dead Diva text logo.png",
+      "license": "Public domain",
+      "author": "Lifetime",
+      "width": 342,
+      "height": 139
+    }
+  ],
   "external_ids": {
     "imdb": "tt1280822",
     "tmdb": "18520",
@@ -3729,6 +3739,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Drop Dead Diva text logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "دروب ديد ديفا",
       "retrieved": "2026-12-07"
@@ -3854,6 +3869,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

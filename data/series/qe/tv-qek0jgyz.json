@@ -149,6 +149,16 @@
     "children"
   ],
   "runtime_minutes": 22,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Disney The Emperor's New School logo.png",
+      "license": "Public domain",
+      "author": "Disney Television Animation",
+      "width": 1344,
+      "height": 756
+    }
+  ],
   "external_ids": {
     "imdb": "tt0465327",
     "tmdb": "4623",
@@ -2493,6 +2503,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Disney The Emperor's New School logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "مدرسة الإمبراطور الجديدة",
       "retrieved": "2026-12-07"
@@ -2653,6 +2668,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

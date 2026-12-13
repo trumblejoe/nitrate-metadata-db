@@ -44,6 +44,10 @@
     "drama",
     "history"
   ],
+  "content_ratings": {
+    "IE": "15A",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt15095848",
     "tmdb": "1050981",
@@ -162,6 +166,12 @@
     }
   ],
   "provenance": {
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },

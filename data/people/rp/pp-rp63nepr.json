@@ -21,6 +21,16 @@
   ],
   "gender": "female",
   "birth_date": "1955-05",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Downton Abbey- A New Era Premiere 159A3135 (52082984891).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "UKinUSA from Washington, D.C., USA",
+      "width": 4000,
+      "height": 2667
+    }
+  ],
   "external_ids": {
     "imdb": "nm0873983",
     "tmdb": "1252498",
@@ -31,6 +41,11 @@
       "source": "wikidata",
       "id": "Q50350250",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Downton Abbey- A New Era Premiere 159A3135 (52082984891).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -48,6 +63,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

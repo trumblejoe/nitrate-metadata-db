@@ -101,6 +101,16 @@
   ],
   "runtime_minutes": 37,
   "homepage": "https://www.hbomax.com/shows/3507a932-eace-46ea-bfe1-638ae819fa12",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "AKOTSK TV logo.png",
+      "license": "Public domain",
+      "author": "HBO",
+      "width": 1649,
+      "height": 300
+    }
+  ],
   "external_ids": {
     "imdb": "tt27497448",
     "tmdb": "224372",
@@ -991,6 +1001,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:AKOTSK TV logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "فارس من الممالك السبع (مسلسل)",
       "retrieved": "2026-12-06"
@@ -1129,6 +1144,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

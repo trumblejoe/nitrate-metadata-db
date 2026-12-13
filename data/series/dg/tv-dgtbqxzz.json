@@ -97,6 +97,16 @@
     "comedy"
   ],
   "homepage": "http://www.nick.com/nicky-ricky-dicky-and-dawn/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Nicky, Ricky, Dicky & Dawn logo.png",
+      "license": "Public domain",
+      "author": "Viacom",
+      "width": 448,
+      "height": 544
+    }
+  ],
   "external_ids": {
     "imdb": "tt3596176",
     "tmdb": "61854",
@@ -3834,6 +3844,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Nicky, Ricky, Dicky & Dawn logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "نيكي ريكي ديكي ودون",
       "retrieved": "2026-12-07"
@@ -3952,6 +3967,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -15,6 +15,16 @@
     "sv": "Tine Roggeman"
   },
   "gender": "female",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Tine Roggeman (2024).png",
+      "license": "CC0",
+      "author": "Joost Pauwels",
+      "width": 1212,
+      "height": 1649
+    }
+  ],
   "external_ids": {
     "imdb": "nm5382581",
     "tmdb": "2022108",
@@ -24,6 +34,11 @@
     {
       "source": "wikidata",
       "id": "Q52501563",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Tine Roggeman (2024).png",
       "retrieved": "2026-12-12"
     }
   ],
@@ -39,6 +54,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

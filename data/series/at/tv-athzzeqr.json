@@ -121,6 +121,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "https://abc.com/shows/my-so-called-life",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "My So-Called Life.svg",
+      "license": "Public domain",
+      "author": "ABC Entertainment",
+      "width": 1200,
+      "height": 648
+    }
+  ],
   "external_ids": {
     "imdb": "tt0108872",
     "tmdb": "1101",
@@ -763,6 +773,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:My So-Called Life.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:de",
       "id": "Willkommen im Leben",
       "retrieved": "2026-12-07"
@@ -881,6 +896,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

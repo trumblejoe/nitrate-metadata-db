@@ -213,6 +213,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "https://shows.disney.com/ducktales",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "DuckTales (1987 TV series) logo.svg",
+      "license": "Public domain",
+      "author": "Original: The Walt Disney Company   Vector: TilmannR",
+      "width": 1080,
+      "height": 484
+    }
+  ],
   "external_ids": {
     "imdb": "tt0092345",
     "tmdb": "720",
@@ -6746,6 +6756,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:DuckTales (1987 TV series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "قصص بطوطية",
       "retrieved": "2026-12-06"
@@ -6909,6 +6924,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

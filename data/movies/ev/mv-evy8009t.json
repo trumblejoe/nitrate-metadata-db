@@ -169,6 +169,25 @@
     "adventure",
     "comedy"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Toy Story logo.svg",
+      "license": "Public domain",
+      "author": "Pixar",
+      "width": 300,
+      "height": 219
+    }
+  ],
+  "content_ratings": {
+    "DE": "0",
+    "ES": "A",
+    "FR": "U",
+    "JP": "G",
+    "MX": "AA",
+    "NL": "6",
+    "US": "G"
+  },
   "external_ids": {
     "imdb": "tt0114709",
     "tmdb": "862",
@@ -231,6 +250,11 @@
       "retrieved": "2026-12-06"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Toy Story logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:de",
       "id": "Toy Story",
       "retrieved": "2026-12-06"
@@ -275,6 +299,27 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -292,6 +337,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

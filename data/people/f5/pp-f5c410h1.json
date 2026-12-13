@@ -34,6 +34,16 @@
   "gender": "female",
   "birth_date": "1952-09-15",
   "birth_place": "Kübekháza",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Bordán Irén (3).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Rózsavölgyi Gyöngyi magyar fotográfus, fotóriporter.",
+      "width": 1296,
+      "height": 2005
+    }
+  ],
   "external_ids": {
     "imdb": "nm0096273",
     "tmdb": "1097146",
@@ -44,6 +54,11 @@
       "source": "wikidata",
       "id": "Q834791",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Bordán Irén (3).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -64,6 +79,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

@@ -132,6 +132,16 @@
   ],
   "runtime_minutes": 50,
   "homepage": "http://marvel.com/tv/show/228/marvels_jessica_jones",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "JJONES.jpg",
+      "license": "Public domain",
+      "author": "NETFLIX",
+      "width": 248,
+      "height": 190
+    }
+  ],
   "external_ids": {
     "imdb": "tt2357547",
     "tmdb": "38472",
@@ -3201,6 +3211,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:JJONES.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "جيسيكا جونز (مسلسل)",
       "retrieved": "2026-12-06"
@@ -3364,6 +3379,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

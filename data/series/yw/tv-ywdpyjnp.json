@@ -151,6 +151,16 @@
     "soap"
   ],
   "runtime_minutes": 40,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "90210 (logo).svg",
+      "license": "Public domain",
+      "author": "SVG version: Jimmy",
+      "width": 1063,
+      "height": 301
+    }
+  ],
   "external_ids": {
     "imdb": "tt1225901",
     "tmdb": "5917",
@@ -6575,6 +6585,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:90210 (logo).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "90210 (مسلسل)",
       "retrieved": "2026-12-07"
@@ -6730,6 +6745,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

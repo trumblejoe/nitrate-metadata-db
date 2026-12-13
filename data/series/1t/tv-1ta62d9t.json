@@ -94,6 +94,16 @@
     "thriller"
   ],
   "homepage": "https://www.fxnetworks.com/shows/the-americans",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Americans (Amblin Television series) logo.svg",
+      "license": "Public domain",
+      "author": "Amblin Television",
+      "width": 800,
+      "height": 138
+    }
+  ],
   "external_ids": {
     "imdb": "tt2149175",
     "tmdb": "46533",
@@ -4713,6 +4723,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Americans (Amblin Television series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الأمريكيون (مسلسل)",
       "retrieved": "2026-12-06"
@@ -4856,6 +4871,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

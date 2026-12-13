@@ -20,6 +20,16 @@
   },
   "gender": "male",
   "birth_date": "1963-06-25",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Bruno Georis.jpg",
+      "license": "CC0",
+      "author": "Joost Pauwels",
+      "width": 947,
+      "height": 1323
+    }
+  ],
   "external_ids": {
     "imdb": "nm0313813",
     "tmdb": "1187448",
@@ -29,6 +39,11 @@
     {
       "source": "wikidata",
       "id": "Q65115561",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Bruno Georis.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -47,6 +62,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

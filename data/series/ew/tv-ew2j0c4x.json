@@ -141,6 +141,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://tvplex.go.com/touchstone/homeimprovement/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Home Improvement (TV series logo).svg",
+      "license": "Public domain",
+      "author": "The Walt Disney Company",
+      "width": 406,
+      "height": 204
+    }
+  ],
   "external_ids": {
     "imdb": "tt0101120",
     "tmdb": "1558",
@@ -10086,6 +10096,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Home Improvement (TV series logo).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "تحسين المنزل (مسلسل)",
       "retrieved": "2026-12-07"
@@ -10214,6 +10229,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

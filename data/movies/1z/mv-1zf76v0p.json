@@ -185,6 +185,22 @@
     "war",
     "action"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Braveheart.svg",
+      "license": "Public domain",
+      "author": "Diseñadores publicitarios",
+      "width": 355,
+      "height": 51
+    }
+  ],
+  "content_ratings": {
+    "DE": "16",
+    "DK": "16",
+    "FR": "U",
+    "NL": "16"
+  },
   "external_ids": {
     "imdb": "tt0112573",
     "tmdb": "197",
@@ -327,6 +343,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Braveheart.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "قلب شجاع (فلم)",
       "retrieved": "2026-12-12"
@@ -466,6 +487,18 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -483,6 +516,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

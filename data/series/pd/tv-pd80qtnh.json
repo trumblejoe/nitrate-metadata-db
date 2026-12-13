@@ -105,6 +105,16 @@
     "comedy"
   ],
   "homepage": "https://dragonballdaima.com/en/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Dragon Ball Daima Logo.png",
+      "license": "Public domain",
+      "author": "Bird Studio/Shueisha, Toei Animation",
+      "width": 627,
+      "height": 247
+    }
+  ],
   "external_ids": {
     "anidb": "18238",
     "imdb": "tt29485149",
@@ -804,6 +814,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Dragon Ball Daima Logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "دراغون بول دايما",
       "retrieved": "2026-12-07"
@@ -930,6 +945,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

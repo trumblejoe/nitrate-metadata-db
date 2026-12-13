@@ -75,6 +75,19 @@
     "drama"
   ],
   "homepage": "https://www.hbo.com/the-new-pope",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The New Pope.jpg",
+      "license": "Public domain",
+      "author": "HBO/Sky/Canal+",
+      "width": 1802,
+      "height": 1013
+    }
+  ],
+  "content_ratings": {
+    "NL": "12"
+  },
   "external_ids": {
     "imdb": "tt7157248",
     "tmdb": "88408",
@@ -502,6 +515,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The New Pope.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "البابا الجديد",
       "retrieved": "2026-12-07"
@@ -591,6 +609,9 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -620,6 +641,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

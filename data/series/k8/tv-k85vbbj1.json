@@ -89,6 +89,16 @@
     "comedy"
   ],
   "homepage": "http://www.channel4.com/programmes/the-it-crowd",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Theitcrowd 1.svg",
+      "license": "Public domain",
+      "author": "Channel 4",
+      "width": 625,
+      "height": 116
+    }
+  ],
   "external_ids": {
     "imdb": "tt0487831",
     "tmdb": "2490",
@@ -1803,6 +1813,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Theitcrowd 1.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ذا آي تي كراود (مسلسل بريطاني)",
       "retrieved": "2026-12-07"
@@ -1936,6 +1951,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -95,6 +95,16 @@
   ],
   "runtime_minutes": 28,
   "homepage": "http://www.hbo.com/entourage/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Entourage 2004 logo.svg",
+      "license": "Public domain",
+      "author": "Uploaded to Commons by Xeworlebi , self created",
+      "width": 1000,
+      "height": 207
+    }
+  ],
   "external_ids": {
     "imdb": "tt0387199",
     "tmdb": "1940",
@@ -6209,6 +6219,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Entourage 2004 logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أنتوراج (مسلسل)",
       "retrieved": "2026-12-06"
@@ -6357,6 +6372,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

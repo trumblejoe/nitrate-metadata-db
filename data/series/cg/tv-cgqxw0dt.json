@@ -77,6 +77,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://www.cbs.com/shows/csi-cyber",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "CSI Cyber logo.svg",
+      "license": "Public domain",
+      "author": "WikiPhoenix",
+      "width": 300,
+      "height": 130
+    }
+  ],
   "external_ids": {
     "imdb": "tt3560060",
     "tmdb": "61811",
@@ -1179,6 +1189,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:CSI Cyber logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "سي إس آي: سايبر",
       "retrieved": "2026-12-06"
@@ -1317,6 +1332,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

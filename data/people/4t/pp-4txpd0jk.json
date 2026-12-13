@@ -18,6 +18,16 @@
   },
   "gender": "female",
   "birth_place": "Anchorage",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Eileen Grubba.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Stoneyjim",
+      "width": 214,
+      "height": 308
+    }
+  ],
   "external_ids": {
     "imdb": "nm0344190",
     "tmdb": "183709",
@@ -28,6 +38,11 @@
       "source": "wikidata",
       "id": "Q5349376",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Eileen Grubba.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -45,6 +60,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

@@ -23,7 +23,224 @@
     "tvmaze": "83153",
     "wikidata": "Q142319455"
   },
+  "episodes": [
+    {
+      "id": "ep-t9yjr5tp",
+      "overview": {
+        "en": "Tom's 15-year-old daughter Jess has started a relationship with schoolmate Ollie. When he meets the boy's mum Beth in a chance encounter, a spark is lit between the two married people and both their families' lives are turned upside down."
+      },
+      "aired": "2026-10-25",
+      "runtime_minutes": 48,
+      "external_ids": {
+        "tvmaze": "3788469"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3788469",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-dj488y8k",
+      "overview": {
+        "en": "The tension sizzles as Tom and Beth are forced together to help Ollie and Jess, while Hannah demands consequences for the teens' betrayal, but that might threaten her marriage."
+      },
+      "aired": "2026-10-25",
+      "runtime_minutes": 46,
+      "external_ids": {
+        "tvmaze": "3788470"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3788470",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-jn8effhk",
+      "overview": {
+        "en": "Tom and Beth take their affair to the next level on a weekend away, but the time alone results in the reminder of a painful truth for Tom."
+      },
+      "aired": "2026-10-25",
+      "runtime_minutes": 45,
+      "external_ids": {
+        "tvmaze": "3788471"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3788471",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-50n13x0t",
+      "overview": {
+        "en": "The pressure of supporting Neil through his trial causes Beth to unravel. Tom's consumed with the guilt of betraying his family, but it leads to more deception."
+      },
+      "aired": "2026-10-25",
+      "runtime_minutes": 46,
+      "external_ids": {
+        "tvmaze": "3788472"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3788472",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-b716jjyn",
+      "overview": {
+        "en": "The teens' bad behaviour causes Hannah to reveal her painful past, while Beth decides to confront hers. The weight of choice looms over Beth and Tom."
+      },
+      "aired": "2026-10-25",
+      "runtime_minutes": 46,
+      "external_ids": {
+        "tvmaze": "3788473"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3788473",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-33gwq4e9",
+      "overview": {
+        "en": "Jess' bombshell explodes everyone's lives. Tom and Beth's fantasy bubble is burst and they're faced with the consequences of their actions, but what does the future hold?"
+      },
+      "aired": "2026-10-25",
+      "runtime_minutes": 51,
+      "external_ids": {
+        "tvmaze": "3788474"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3788474",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    }
+  ],
+  "orderings": {
+    "aired": {
+      "type": "aired",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-t9yjr5tp",
+            "ep-dj488y8k",
+            "ep-jn8effhk",
+            "ep-50n13x0t",
+            "ep-b716jjyn",
+            "ep-33gwq4e9"
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
+    {
+      "source": "tvmaze",
+      "id": "83153",
+      "retrieved": "2026-12-12"
+    },
     {
       "source": "wikidata",
       "id": "Q142319455",
@@ -61,6 +278,9 @@
     },
     "networks": {
       "source": "wikidata"
+    },
+    "orderings.aired": {
+      "source": "tvmaze"
     },
     "original_language": {
       "source": "wikidata"

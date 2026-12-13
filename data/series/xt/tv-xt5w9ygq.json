@@ -78,6 +78,16 @@
     "horror"
   ],
   "homepage": "http://www.fxnetworks.com/shows/legion",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Legion TV series logo.jpg",
+      "license": "Public domain",
+      "author": "the distributor of the TV series, 20th Television , the publisher, or the graphic artist.",
+      "width": 1400,
+      "height": 700
+    }
+  ],
   "external_ids": {
     "imdb": "tt5114356",
     "tmdb": "67195",
@@ -1843,6 +1853,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Legion TV series logo.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ليجون (مسلسل)",
       "retrieved": "2026-12-06"
@@ -1971,6 +1986,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

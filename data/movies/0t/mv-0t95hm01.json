@@ -182,6 +182,16 @@
     "children"
   ],
   "homepage": "http://movies.disney.com/inside-out",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Inside Out (2015 film) Logo.svg",
+      "license": "Public domain",
+      "author": "Pixar",
+      "width": 300,
+      "height": 242
+    }
+  ],
   "collection": {
     "name": {
       "ar": "قلبا وقالبا",
@@ -203,6 +213,21 @@
       "tmdb": "1022790",
       "wikidata": "Q113956747"
     }
+  },
+  "content_ratings": {
+    "BR": "L",
+    "DE": "0",
+    "DK": "7",
+    "ES": "A",
+    "FR": "U",
+    "GB": "U",
+    "HU": "6",
+    "IE": "G",
+    "JP": "G",
+    "MX": "AA",
+    "NL": "AL",
+    "RO": "AG",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt2096673",
@@ -267,6 +292,11 @@
     {
       "source": "wikidata",
       "id": "Q6144664",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Inside Out (2015 film) Logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -412,6 +442,45 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -432,6 +501,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

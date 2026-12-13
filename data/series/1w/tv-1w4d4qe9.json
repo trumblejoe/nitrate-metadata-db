@@ -120,6 +120,16 @@
     "drama"
   ],
   "runtime_minutes": 45,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Secret Life of the American Teenager (ABC Family television series) logo.svg",
+      "license": "Public domain",
+      "author": "ProdCo Original American Teenager Inc./Brendavision!",
+      "width": 1200,
+      "height": 312
+    }
+  ],
   "external_ids": {
     "imdb": "tt1179817",
     "tmdb": "5721",
@@ -6068,6 +6078,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Secret Life of the American Teenager (ABC Family television series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الحياة السرية لمراهقة أمريكية",
       "retrieved": "2026-12-07"
@@ -6188,6 +6203,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

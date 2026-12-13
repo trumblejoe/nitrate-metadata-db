@@ -14,6 +14,16 @@
   "gender": "male",
   "birth_date": "1981-06-18",
   "birth_place": "Laval",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Vincent C au Zénith St-Eustache.jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser",
+      "width": 602,
+      "height": 1423
+    }
+  ],
   "external_ids": {
     "imdb": "nm8018839",
     "wikidata": "Q17580389"
@@ -22,6 +32,11 @@
     {
       "source": "wikidata",
       "id": "Q17580389",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Vincent C au Zénith St-Eustache.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -40,6 +55,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

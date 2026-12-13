@@ -86,6 +86,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://www.nbc.com/Chuck",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Chuck 2007 logo.svg",
+      "license": "Public domain",
+      "author": "Uploaded to Commons by Xeworlebi , self created",
+      "width": 1000,
+      "height": 359
+    }
+  ],
   "external_ids": {
     "imdb": "tt0934814",
     "tmdb": "1404",
@@ -6604,6 +6614,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Chuck 2007 logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "تشاك",
       "retrieved": "2026-12-06"
@@ -6762,6 +6777,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

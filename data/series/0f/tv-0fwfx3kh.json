@@ -185,6 +185,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://stargate.mgm.com/view/series/2/index.html",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Stargate Atlantis 2004 logo.svg",
+      "license": "Public domain",
+      "author": "Uploaded to Commons by Xeworlebi , self created",
+      "width": 1000,
+      "height": 259
+    }
+  ],
   "external_ids": {
     "imdb": "tt0374455",
     "tmdb": "2290",
@@ -8126,6 +8136,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Stargate Atlantis 2004 logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ستارغيت أتلانتس (مسلسل)",
       "retrieved": "2026-12-06"
@@ -8264,6 +8279,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

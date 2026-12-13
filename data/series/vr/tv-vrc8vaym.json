@@ -101,6 +101,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://abc.go.com/shows/roseanne/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Roseanne (Carsey Werner Television series) logo.svg",
+      "license": "Public domain",
+      "author": "Carsey Werner Television",
+      "width": 555,
+      "height": 117
+    }
+  ],
   "external_ids": {
     "imdb": "tt0094540",
     "tmdb": "2706",
@@ -13598,6 +13608,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Roseanne (Carsey Werner Television series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "روزان (مسلسل)",
       "retrieved": "2026-12-07"
@@ -13746,6 +13761,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

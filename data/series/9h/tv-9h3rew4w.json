@@ -101,6 +101,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://www.cwtv.com/shows/dynasty/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Dynasty (2017 TV series) wordmark.svg",
+      "license": "Public domain",
+      "author": "The CW / CBS Television Studios (original wordmark)",
+      "width": 512,
+      "height": 89
+    }
+  ],
   "external_ids": {
     "imdb": "tt6128300",
     "tmdb": "72002",
@@ -3353,6 +3363,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Dynasty (2017 TV series) wordmark.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "سلالة (2017)",
       "retrieved": "2026-12-07"
@@ -3526,6 +3541,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -94,6 +94,16 @@
     "comedy"
   ],
   "homepage": "http://www.hbo.com/curb-your-enthusiasm/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Curb Your Enthusiasm.png",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 1593,
+      "height": 463
+    }
+  ],
   "external_ids": {
     "imdb": "tt0264235",
     "tmdb": "4546",
@@ -8266,6 +8276,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Curb Your Enthusiasm.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "اكبح حماسك (مسلسل)",
       "retrieved": "2026-12-07"
@@ -8419,6 +8434,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

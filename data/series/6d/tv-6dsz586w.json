@@ -85,6 +85,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://movies.disney.com/gargoyles",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Gargoyles 1994 logo.svg",
+      "license": "Public domain",
+      "author": "Uploaded to Commons by Xeworlebi , self created",
+      "width": 1000,
+      "height": 412
+    }
+  ],
   "external_ids": {
     "imdb": "tt0108783",
     "tmdb": "1719",
@@ -3881,6 +3891,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Gargoyles 1994 logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الكراغل",
       "retrieved": "2026-12-07"
@@ -4014,6 +4029,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

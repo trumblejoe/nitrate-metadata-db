@@ -42,6 +42,16 @@
   "gender": "male",
   "birth_date": "1978-02-08",
   "birth_place": "Saint Petersburg",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "17-03-15 2662 PopovIlya foto.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kantasonic",
+      "width": 1156,
+      "height": 877
+    }
+  ],
   "external_ids": {
     "imdb": "nm2378356",
     "tmdb": "1240131",
@@ -52,6 +62,11 @@
       "source": "wikidata",
       "id": "Q28500348",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:17-03-15 2662 PopovIlya foto.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -72,6 +87,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

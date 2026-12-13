@@ -99,6 +99,16 @@
     "comedy"
   ],
   "homepage": "http://www.hbo.com/veep",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Veep Logo.svg",
+      "license": "Public domain",
+      "author": "HBO",
+      "width": 1200,
+      "height": 323
+    }
+  ],
   "external_ids": {
     "imdb": "tt1759761",
     "tmdb": "2947",
@@ -4325,6 +4335,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Veep Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "نائبة الرئيس (مسلسل)",
       "retrieved": "2026-12-07"
@@ -4468,6 +4483,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

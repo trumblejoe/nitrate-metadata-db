@@ -84,6 +84,16 @@
     "drama"
   ],
   "homepage": "http://www.fxnetworks.com/shows/atlanta/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Atlanta logo tv.png",
+      "license": "Public domain",
+      "author": "EnzoSan97",
+      "width": 531,
+      "height": 133
+    }
+  ],
   "external_ids": {
     "imdb": "tt4288182",
     "tmdb": "65495",
@@ -2614,6 +2624,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Atlanta logo tv.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أتلانتا (مسلسل)",
       "retrieved": "2026-12-06"
@@ -2757,6 +2772,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

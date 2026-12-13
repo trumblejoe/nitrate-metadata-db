@@ -25,6 +25,16 @@
   "gender": "female",
   "birth_date": "1990-04-06",
   "birth_place": "Dublin",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Tatjana Nardone Medici smile1.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Bromurina",
+      "width": 482,
+      "height": 566
+    }
+  ],
   "external_ids": {
     "imdb": "nm4734885",
     "tmdb": "1514082",
@@ -34,6 +44,11 @@
     {
       "source": "wikidata",
       "id": "Q27835163",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Tatjana Nardone Medici smile1.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -55,6 +70,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

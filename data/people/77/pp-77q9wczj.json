@@ -33,6 +33,16 @@
   "gender": "female",
   "birth_date": "1988-07-16",
   "birth_place": "Incheon",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "180505 홍윤화 02.jpg",
+      "license": "CC BY 4.0",
+      "author": "enter6",
+      "width": 505,
+      "height": 375
+    }
+  ],
   "external_ids": {
     "imdb": "nm8622314",
     "tmdb": "1252866",
@@ -43,6 +53,11 @@
       "source": "wikidata",
       "id": "Q11217296",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:180505 홍윤화 02.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -63,6 +78,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

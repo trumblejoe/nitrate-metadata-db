@@ -15,6 +15,16 @@
   "gender": "male",
   "birth_date": "1972-10-14",
   "birth_place": "Halifax",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Nels Lennarson portrait at TIFF 2026.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "K6ka",
+      "width": 2995,
+      "height": 4493
+    }
+  ],
   "external_ids": {
     "imdb": "nm0501971",
     "tmdb": "63564",
@@ -24,6 +34,11 @@
     {
       "source": "wikidata",
       "id": "Q91783846",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Nels Lennarson portrait at TIFF 2026.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -45,6 +60,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

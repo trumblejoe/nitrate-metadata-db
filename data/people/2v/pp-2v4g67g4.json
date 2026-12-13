@@ -20,6 +20,16 @@
   "biography": {
     "en": "Vadim Petrov (24 May 1932 – 7 December 2020) was a Czech composer of Russian descent."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "VPetrov.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Vadim Petrov",
+      "width": 500,
+      "height": 750
+    }
+  ],
   "external_ids": {
     "imdb": "nm0678196",
     "tmdb": "1458291",
@@ -30,6 +40,11 @@
       "source": "wikidata",
       "id": "Q2507196",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:VPetrov.JPG",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +76,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

@@ -114,6 +114,16 @@
     "drama"
   ],
   "runtime_minutes": 42,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Roswell (1999 20th Television series) logo.svg",
+      "license": "Public domain",
+      "author": "20th Television",
+      "width": 636,
+      "height": 113
+    }
+  ],
   "external_ids": {
     "imdb": "tt0201391",
     "tmdb": "4624",
@@ -2936,6 +2946,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Roswell (1999 20th Television series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "روزويل (مسلسل)",
       "retrieved": "2026-12-06"
@@ -3076,6 +3091,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

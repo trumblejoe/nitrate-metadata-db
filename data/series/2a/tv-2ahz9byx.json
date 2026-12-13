@@ -138,6 +138,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://www.adultswim.com/videos/rick-and-morty/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Rick and Morty.svg",
+      "license": "Public domain",
+      "author": "Adult Swim",
+      "width": 938,
+      "height": 286
+    }
+  ],
   "external_ids": {
     "imdb": "tt2861424",
     "tmdb": "60625",
@@ -8033,6 +8043,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Rick and Morty.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ريك ومورتي",
       "retrieved": "2026-12-07"
@@ -8201,6 +8216,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

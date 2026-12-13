@@ -28,6 +28,16 @@
   "gender": "male",
   "birth_date": "1968-10-08",
   "birth_place": "Cali",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Lucho Velasco Premios India Catalina 2022.jpg",
+      "license": "CC BY 3.0",
+      "author": "Maritza Ariza Periodista",
+      "width": 575,
+      "height": 778
+    }
+  ],
   "external_ids": {
     "imdb": "nm0892769",
     "wikidata": "Q22032514"
@@ -37,6 +47,11 @@
       "source": "wikidata",
       "id": "Q22032514",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Lucho Velasco Premios India Catalina 2022.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -54,6 +69,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

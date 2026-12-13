@@ -104,6 +104,16 @@
     "comedy"
   ],
   "runtime_minutes": 30,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "All in the Family (official television logo).svg",
+      "license": "Public domain",
+      "author": "CBS",
+      "width": 1125,
+      "height": 664
+    }
+  ],
   "external_ids": {
     "imdb": "tt0066626",
     "tmdb": "1922",
@@ -9969,6 +9979,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:All in the Family (official television logo).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "كل من بالأسرة",
       "retrieved": "2026-12-07"
@@ -10104,6 +10119,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

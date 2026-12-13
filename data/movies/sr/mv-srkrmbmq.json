@@ -111,6 +111,22 @@
       "key": "HvW_N5p1q44"
     }
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "You Can See Everything logo 2026.png",
+      "license": "Public domain",
+      "author": "A24",
+      "width": 345,
+      "height": 97
+    }
+  ],
+  "content_ratings": {
+    "GB": "15",
+    "HU": "16",
+    "IE": "15A",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt45368240",
     "tmdb": "1765072",
@@ -162,6 +178,11 @@
     {
       "source": "wikidata",
       "id": "Q141336617",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:You Can See Everything logo 2026.png",
       "retrieved": "2026-12-12"
     },
     {
@@ -251,6 +272,18 @@
     }
   ],
   "provenance": {
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -271,6 +304,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

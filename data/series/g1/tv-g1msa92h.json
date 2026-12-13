@@ -164,6 +164,16 @@
     "drama"
   ],
   "homepage": "https://www.hbo.com/the-last-of-us",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Last of Us vertical logo.svg",
+      "license": "Public domain",
+      "author": "Naughty Dog , Sony Interactive Entertainment",
+      "width": 512,
+      "height": 954
+    }
+  ],
   "external_ids": {
     "imdb": "tt3581920",
     "tmdb": "100088",
@@ -2137,6 +2147,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Last of Us vertical logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ما تبقى منا (مسلسل)",
       "retrieved": "2026-12-06"
@@ -2305,6 +2320,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

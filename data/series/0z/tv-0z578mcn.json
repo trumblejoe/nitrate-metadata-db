@@ -177,6 +177,16 @@
   ],
   "runtime_minutes": 23,
   "homepage": "http://www.nick.com/hey-arnold/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "HeyArnold neuer schriftzug.jpg",
+      "license": "Public domain",
+      "author": "Viacom International Inc.",
+      "width": 646,
+      "height": 223
+    }
+  ],
   "external_ids": {
     "imdb": "tt0115200",
     "tmdb": "537",
@@ -1756,12 +1766,20 @@
         "en": "Eating Contest / Rhonda's Glasses",
         "hu": "A zabaverseny / Rhonda szemüvege"
       },
+      "overview": {
+        "en": "Arnold competes in an eating contest; Rhonda gets glasses"
+      },
       "aired": "1997-11-19",
       "external_ids": {
         "imdb": "tt0600759",
         "wikidata": "Q114531807"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "382228",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114531807",
@@ -1778,6 +1796,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         },
@@ -1792,12 +1813,20 @@
         "en": "Helga's Boyfriend / Crush on Teacher",
         "hu": "Helga udvarlója / A szerelmes tanárnő"
       },
+      "overview": {
+        "en": "Helga hires Stinky to make Arnold jealous; Arnold has a crush on a substitute teacher"
+      },
       "aired": "1997-01-08",
       "external_ids": {
         "imdb": "tt0600775",
         "wikidata": "Q114481335"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "382229",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114481335",
@@ -1814,6 +1843,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         },
@@ -1828,12 +1860,20 @@
         "en": "Hall Monitor / Harold's Bar Mitzvah",
         "hu": "A folyosófelügyelő / Harold Bar Mitzvója"
       },
+      "overview": {
+        "en": "Phoebe becomes a hall monitor; Harold's bar mitzvah approaches"
+      },
       "aired": "1997-01-13",
       "external_ids": {
         "imdb": "tt0600768",
         "wikidata": "Q114503631"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "382230",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114503631",
@@ -1850,6 +1890,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         },
@@ -1864,12 +1907,20 @@
         "en": "Coach Wittenberg / Four-Eyed Jack",
         "hu": "Ki az igazi edző? / Négyszemű Jack"
       },
+      "overview": {
+        "en": "Bowlers Arnold and Gerald ask basketball coach Wittenberg for pointers; Arnold and Gerald go on a ghost hunt in the boarding house"
+      },
       "aired": "1997-01-22",
       "external_ids": {
         "imdb": "tt0600750",
         "wikidata": "Q114478311"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "382231",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114478311",
@@ -1885,6 +1936,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -1947,12 +2001,20 @@
         "en": "Tour de Pond / Teachers Strike",
         "hu": "Csónakverseny / Tanári sztrájk"
       },
+      "overview": {
+        "en": "Arnold and Gerald enter a toy-boat race; children settle a strike"
+      },
       "aired": "1997-01-27",
       "external_ids": {
         "imdb": "tt0600809",
         "wikidata": "Q114513490"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "382233",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114513490",
@@ -1968,6 +2030,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -2333,12 +2398,20 @@
         "en": "Grandpa's Birthday / Road Trip",
         "hu": "Nagypapa születésnapja / Helgáék utaznak"
       },
+      "overview": {
+        "en": "At 81, Grandpa prepares to die; penniless Helga and Miriam break down on the road"
+      },
       "aired": "1998-11-09",
       "external_ids": {
         "imdb": "tt0600765",
         "wikidata": "Q114499341"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "382241",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114499341",
@@ -2354,6 +2427,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -2463,12 +2539,20 @@
         "en": "Arnold Betrays Iggy / Helga and the Nanny",
         "hu": "A nyuszipizsama / Helga és a dada"
       },
+      "overview": {
+        "en": "Cool Iggy sleeps in bunny pajamas; Helga declares war on a practically perfect nanny"
+      },
       "aired": "1998-09-23",
       "external_ids": {
         "imdb": "tt0600735",
         "wikidata": "Q114519073"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "382244",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114519073",
@@ -2484,6 +2568,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -2546,12 +2633,20 @@
         "en": "Best Man / Cool Party",
         "hu": "Arnold násznagy lesz / Buli csak menőknek"
       },
+      "overview": {
+        "en": "The coach asks Arnold to be his best man; Rhonda has a party"
+      },
       "aired": "1998-10-28",
       "external_ids": {
         "imdb": "tt0600747",
         "wikidata": "Q114509448"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "382246",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114509448",
@@ -2567,6 +2662,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -2723,12 +2821,20 @@
         "en": "Phoebe Takes the Fall / The Pig War",
         "hu": "Phoebe-t legyőzik / Malacháború"
       },
+      "overview": {
+        "en": "Phoebe agrees to let Helga win an academic competition; Arnold's pig stars in a battle re-enactment"
+      },
       "aired": "1998-10-26",
       "external_ids": {
         "imdb": "tt0600808",
         "wikidata": "Q114486868"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "382250",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114486868",
@@ -2744,6 +2850,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -4499,9 +4608,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "6482",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q832054",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:HeyArnold neuer schriftzug.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -4647,6 +4766,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

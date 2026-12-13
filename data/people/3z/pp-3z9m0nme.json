@@ -29,6 +29,16 @@
   "gender": "male",
   "birth_date": "1972-05-15",
   "birth_place": "Portugalete",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Málaga Film Festival 2026 - Ibón Cormenzana - 1.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Pedro J Pacheco",
+      "width": 2229,
+      "height": 3343
+    }
+  ],
   "external_ids": {
     "imdb": "nm1028742",
     "tmdb": "1128094",
@@ -38,6 +48,11 @@
     {
       "source": "wikidata",
       "id": "Q55687206",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Málaga Film Festival 2026 - Ibón Cormenzana - 1.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -59,6 +74,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

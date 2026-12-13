@@ -8,6 +8,16 @@
     "ru": "Рашми Рустаги"
   },
   "gender": "female",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Rashmi Rustagi BraveMaker 2026 05.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jesse Kornblum",
+      "width": 3841,
+      "height": 3560
+    }
+  ],
   "external_ids": {
     "imdb": "nm1884949",
     "tmdb": "86157",
@@ -17,6 +27,11 @@
     {
       "source": "wikidata",
       "id": "Q66124453",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Rashmi Rustagi BraveMaker 2026 05.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -32,6 +47,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

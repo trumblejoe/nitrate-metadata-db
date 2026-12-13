@@ -130,6 +130,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://www.usanetwork.com/series/monk",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Logo Monk.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 660,
+      "height": 175
+    }
+  ],
   "external_ids": {
     "imdb": "tt0312172",
     "tmdb": "1695",
@@ -6925,6 +6935,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Logo Monk.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "مونك",
       "retrieved": "2026-12-06"
@@ -7088,6 +7103,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -94,6 +94,32 @@
   ],
   "runtime_minutes": 42,
   "homepage": "https://www.cbs.com/shows/madam-secretary/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Madam Secretary (TV series) logo.svg",
+      "license": "Public domain",
+      "author": "Paramount",
+      "width": 589,
+      "height": 145
+    },
+    {
+      "kind": "logo",
+      "file": "Madam Secretary (TV series) logo (2).svg",
+      "license": "Public domain",
+      "author": "CBS Network",
+      "width": 292,
+      "height": 122
+    },
+    {
+      "kind": "logo",
+      "file": "Madam Secretary (TV series) logo (3).svg",
+      "license": "Public domain",
+      "author": "CBS Network",
+      "width": 516,
+      "height": 159
+    }
+  ],
   "external_ids": {
     "imdb": "tt3501074",
     "tmdb": "61378",
@@ -6777,6 +6803,21 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Madam Secretary (TV series) logo (2).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Madam Secretary (TV series) logo (3).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Madam Secretary (TV series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "سيدتي الأمين",
       "retrieved": "2026-12-06"
@@ -6920,6 +6961,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

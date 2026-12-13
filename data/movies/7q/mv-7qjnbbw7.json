@@ -55,6 +55,11 @@
   "genres": [
     "crime"
   ],
+  "content_ratings": {
+    "HU": "16",
+    "NL": "6",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt36482679",
     "tmdb": "1458099",
@@ -245,6 +250,15 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
       "source": "wikidata"
     },
     "countries": {

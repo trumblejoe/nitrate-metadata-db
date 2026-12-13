@@ -94,6 +94,16 @@
   ],
   "runtime_minutes": 23,
   "homepage": "http://www.samuraichamploo.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Samurai-Champloo-Logo-Red.png",
+      "license": "CC BY-SA 4.0",
+      "author": "onewaytrigger",
+      "width": 800,
+      "height": 310
+    }
+  ],
   "external_ids": {
     "anidb": "1543",
     "imdb": "tt0423731",
@@ -991,6 +1001,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Samurai-Champloo-Logo-Red.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ساموراي تشامبلو",
       "retrieved": "2026-12-06"
@@ -1132,6 +1147,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

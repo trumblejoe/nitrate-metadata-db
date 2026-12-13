@@ -95,6 +95,16 @@
     "drama",
     "adventure"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Lockeandkeylogoru.png",
+      "license": "CC BY 4.0",
+      "author": "Circle of Confusion",
+      "width": 841,
+      "height": 195
+    }
+  ],
   "external_ids": {
     "imdb": "tt3007572",
     "tmdb": "86423",
@@ -1443,6 +1453,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Lockeandkeylogoru.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "لوك أند كي",
       "retrieved": "2026-12-07"
@@ -1558,6 +1573,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

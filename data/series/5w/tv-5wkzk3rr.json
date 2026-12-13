@@ -71,6 +71,16 @@
     "crime"
   ],
   "homepage": "http://www.sho.com/sho/ray-donovan/home",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Ray Donovan - Logo.svg",
+      "license": "Public domain",
+      "author": "SVG: Depthfield Logo: Showtime",
+      "width": 246,
+      "height": 42
+    }
+  ],
   "external_ids": {
     "imdb": "tt2249007",
     "tmdb": "1423",
@@ -2290,6 +2300,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Ray Donovan - Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "راي دونوفان",
       "retrieved": "2026-12-06"
@@ -2430,6 +2445,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

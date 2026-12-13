@@ -253,6 +253,24 @@
   ],
   "runtime_minutes": 22,
   "homepage": "https://www.carseywerner.com/show/that-70s-show/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "That '70s Show (Carsey-Werner Television) logo.svg",
+      "license": "Public domain",
+      "author": "Carsey-Werner Television",
+      "width": 290,
+      "height": 240
+    },
+    {
+      "kind": "logo",
+      "file": "That '70s Show (Fox.com) logo.svg",
+      "license": "Public domain",
+      "author": "Carsey-Werner Television / Fox Television",
+      "width": 161,
+      "height": 140
+    }
+  ],
   "external_ids": {
     "imdb": "tt0165598",
     "tmdb": "52",
@@ -18676,6 +18694,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:That '70s Show (Carsey-Werner Television) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:That '70s Show (Fox.com) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "عرض السبعينات ذاك",
       "retrieved": "2026-12-07"
@@ -18834,6 +18862,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

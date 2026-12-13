@@ -73,6 +73,24 @@
     "drama",
     "fantasy"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "I am not okay with this.png",
+      "license": "Public domain",
+      "author": "Jfikwknwk",
+      "width": 1280,
+      "height": 176
+    },
+    {
+      "kind": "logo",
+      "file": "I Am Not Okay with This logo.png",
+      "license": "Public domain",
+      "author": "Netflix",
+      "width": 1280,
+      "height": 176
+    }
+  ],
   "external_ids": {
     "imdb": "tt9446688",
     "tmdb": "90260",
@@ -507,6 +525,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:I Am Not Okay with This logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:I am not okay with this.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:de",
       "id": "I Am Not Okay With This",
       "retrieved": "2026-12-07"
@@ -622,6 +650,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

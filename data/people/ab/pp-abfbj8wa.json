@@ -11,6 +11,16 @@
   ],
   "gender": "male",
   "birth_date": "1965-09-21",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Ole Boisen Crop̙ - Cykelmyggen Egon.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Toxophilus",
+      "width": 614,
+      "height": 666
+    }
+  ],
   "external_ids": {
     "imdb": "nm0092314",
     "tmdb": "1236183",
@@ -21,6 +31,11 @@
       "source": "wikidata",
       "id": "Q12330060",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Ole Boisen Crop̙ - Cykelmyggen Egon.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -38,6 +53,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ru": {
       "source": "wikidata"

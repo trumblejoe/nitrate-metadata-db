@@ -98,6 +98,11 @@
     "science_fiction",
     "adventure"
   ],
+  "content_ratings": {
+    "DE": "12",
+    "NL": "6",
+    "US": "PG"
+  },
   "external_ids": {
     "imdb": "tt0092106",
     "tmdb": "1857",
@@ -235,6 +240,15 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
       "source": "wikidata"
     },
     "countries": {

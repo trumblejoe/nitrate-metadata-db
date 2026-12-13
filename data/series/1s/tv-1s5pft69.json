@@ -91,6 +91,16 @@
     "drama"
   ],
   "homepage": "http://www.paramountnetwork.com/shows/yellowstone",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Yellowstone (Paramount Global TV series) logo.svg",
+      "license": "Public domain",
+      "author": "Paramount Global",
+      "width": 580,
+      "height": 49
+    }
+  ],
   "external_ids": {
     "imdb": "tt4236770",
     "tmdb": "73586",
@@ -3413,6 +3423,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Yellowstone (Paramount Global TV series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "يلوستون (مسلسل تلفزيوني)",
       "retrieved": "2026-12-06"
@@ -3546,6 +3561,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

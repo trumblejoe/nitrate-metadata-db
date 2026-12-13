@@ -108,6 +108,16 @@
     "history"
   ],
   "runtime_minutes": 57,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Umbrella Academy logo.svg",
+      "license": "Public domain",
+      "author": "Netflix",
+      "width": 278,
+      "height": 157
+    }
+  ],
   "external_ids": {
     "imdb": "tt1312171",
     "tmdb": "75006",
@@ -2478,6 +2488,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Umbrella Academy logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أكاديمية المظلة (مسلسل)",
       "retrieved": "2026-12-06"
@@ -2628,6 +2643,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

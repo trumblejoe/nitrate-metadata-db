@@ -66,6 +66,16 @@
     "comedy",
     "fantasy"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Netflix Kaos (logo).png",
+      "license": "Public domain",
+      "author": "Netflix",
+      "width": 1080,
+      "height": 330
+    }
+  ],
   "external_ids": {
     "imdb": "tt8550732",
     "tmdb": "102621",
@@ -388,6 +398,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Netflix Kaos (logo).png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Kaos",
       "retrieved": "2026-12-07"
@@ -493,6 +508,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -7,6 +7,16 @@
   },
   "gender": "male",
   "birth_date": "2011-06-28",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Stuttgart 2025 - ComicCon - Robert Timothy Smith - by-RaBoe 010.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Raboe001",
+      "width": 3423,
+      "height": 2282
+    }
+  ],
   "external_ids": {
     "imdb": "nm9672853",
     "tmdb": "3103725",
@@ -17,6 +27,11 @@
       "source": "wikidata",
       "id": "Q124719081",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Stuttgart 2025 - ComicCon - Robert Timothy Smith - by-RaBoe 010.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -34,6 +49,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

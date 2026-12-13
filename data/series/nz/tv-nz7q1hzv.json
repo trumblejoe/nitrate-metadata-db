@@ -123,6 +123,16 @@
     "horror"
   ],
   "runtime_minutes": 360,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Wednesday - Netflix TV series logo.svg",
+      "license": "Public domain",
+      "author": "Netflix",
+      "width": 1147,
+      "height": 294
+    }
+  ],
   "external_ids": {
     "imdb": "tt13443470",
     "tmdb": "119051",
@@ -1387,6 +1397,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Wednesday - Netflix TV series logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "وينزداي آدامز (مسلسل)",
       "retrieved": "2026-12-06"
@@ -1552,6 +1567,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

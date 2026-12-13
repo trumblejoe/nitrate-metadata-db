@@ -120,6 +120,16 @@
   ],
   "runtime_minutes": 23,
   "homepage": "http://www.nick.com/shows/thundermans/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Thundermans logo.png",
+      "license": "Public domain",
+      "author": "Viacom/Nickelodeon",
+      "width": 800,
+      "height": 239
+    }
+  ],
   "external_ids": {
     "imdb": "tt2712516",
     "tmdb": "58981",
@@ -4561,6 +4571,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Thundermans logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "عائلة ثندرمان",
       "retrieved": "2026-12-07"
@@ -4709,6 +4724,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

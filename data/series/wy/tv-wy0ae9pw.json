@@ -102,6 +102,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://www.cbs.com/shows/elementary",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Elementary (2012 TV series) logo.svg",
+      "license": "Public domain",
+      "author": "CBS Broadcasting Inc.",
+      "width": 1356,
+      "height": 183
+    }
+  ],
   "external_ids": {
     "imdb": "tt2191671",
     "tmdb": "1415",
@@ -8629,6 +8639,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Elementary (2012 TV series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ابتدائي (مسلسل)",
       "retrieved": "2026-12-06"
@@ -8777,6 +8792,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

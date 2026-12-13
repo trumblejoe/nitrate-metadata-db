@@ -69,6 +69,16 @@
     "drama",
     "history"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Crown logo.png",
+      "license": "Public domain",
+      "author": "Netflix, graphic designer of the TV series",
+      "width": 1279,
+      "height": 124
+    }
+  ],
   "external_ids": {
     "imdb": "tt4786824",
     "tmdb": "65494",
@@ -4264,6 +4274,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Crown logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "التاج (مسلسل)",
       "retrieved": "2026-12-06"
@@ -4426,6 +4441,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

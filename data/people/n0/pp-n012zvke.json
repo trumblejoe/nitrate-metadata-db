@@ -45,6 +45,16 @@
   "biography": {
     "en": "Michael Ontkean (born January 24, 1946) is a Canadian retired actor."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Michael Ontkean.jpg",
+      "license": "Public domain",
+      "author": "ABC Television",
+      "width": 211,
+      "height": 285
+    }
+  ],
   "external_ids": {
     "imdb": "nm0648920",
     "tmdb": "6678",
@@ -55,6 +65,11 @@
       "source": "wikidata",
       "id": "Q1343162",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Michael Ontkean.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -83,6 +98,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

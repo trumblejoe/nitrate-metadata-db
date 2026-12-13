@@ -125,6 +125,16 @@
     "adventure"
   ],
   "homepage": "https://www.dreamworks.com/movies/shrek",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Shrek logo.svg",
+      "license": "Public domain",
+      "author": "DreamWorks Animation",
+      "width": 2294,
+      "height": 660
+    }
+  ],
   "collection": {
     "name": {
       "ar": "شريك",
@@ -147,6 +157,13 @@
       "tmdb": "2150",
       "wikidata": "Q61946928"
     }
+  },
+  "content_ratings": {
+    "DK": "A",
+    "FR": "U",
+    "GB": "U",
+    "NL": "6",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt0126029",
@@ -223,6 +240,11 @@
     {
       "source": "wikidata",
       "id": "Q483815",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Shrek logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -368,6 +390,21 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -388,6 +425,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

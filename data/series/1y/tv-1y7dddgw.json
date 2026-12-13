@@ -84,6 +84,16 @@
     "science_fiction"
   ],
   "homepage": "https://www.marvel.com/tv-shows/ironheart/1",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Ironheart Logo.svg",
+      "license": "CC BY-SA 4.0",
+      "author": "Josephzbazin",
+      "width": 512,
+      "height": 155
+    }
+  ],
   "external_ids": {
     "imdb": "tt13623126",
     "tmdb": "114471",
@@ -451,6 +461,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Ironheart Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "آيرون هارت (مسلسل قصير)",
       "retrieved": "2026-12-06"
@@ -604,6 +619,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

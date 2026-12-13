@@ -76,6 +76,16 @@
   "biography": {
     "en": "Randy Randall Rudy Quaid (born October 1, 1950) is an American actor."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Randy Quaid.jpg",
+      "license": "CC BY 2.0",
+      "author": "James Jeffrey",
+      "width": 3865,
+      "height": 2403
+    }
+  ],
   "external_ids": {
     "imdb": "nm0001642",
     "tmdb": "1811",
@@ -85,6 +95,11 @@
     {
       "source": "wikidata",
       "id": "Q316647",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Randy Quaid.jpg",
       "retrieved": "2026-12-12"
     },
     {
@@ -114,6 +129,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

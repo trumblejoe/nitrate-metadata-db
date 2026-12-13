@@ -132,6 +132,16 @@
     "drama"
   ],
   "runtime_minutes": 44,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Orville logo.svg",
+      "license": "Public domain",
+      "author": "Rmkane",
+      "width": 1000,
+      "height": 140
+    }
+  ],
   "external_ids": {
     "imdb": "tt5691552",
     "tmdb": "71738",
@@ -2478,6 +2488,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Orville logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أورفيل (سلسلة)",
       "retrieved": "2026-12-06"
@@ -2623,6 +2638,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

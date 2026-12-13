@@ -96,6 +96,16 @@
     "musical"
   ],
   "runtime_minutes": 22,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Looney Tunes Show logo.svg",
+      "license": "Public domain",
+      "author": "Warner Bros. Entertainment Inc.",
+      "width": 7799,
+      "height": 4050
+    }
+  ],
   "external_ids": {
     "imdb": "tt1726839",
     "tmdb": "32605",
@@ -2431,6 +2441,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Looney Tunes Show logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "عرض لوني تونز",
       "retrieved": "2026-12-12"
@@ -2551,6 +2566,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

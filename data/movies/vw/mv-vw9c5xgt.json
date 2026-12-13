@@ -80,6 +80,10 @@
     "romance",
     "drama"
   ],
+  "content_ratings": {
+    "DE": "12",
+    "FR": "U"
+  },
   "external_ids": {
     "imdb": "tt0084469",
     "tmdb": "23942",
@@ -212,6 +216,12 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
       "source": "wikidata"
     },
     "countries": {

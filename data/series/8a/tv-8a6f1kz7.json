@@ -77,6 +77,16 @@
     "drama"
   ],
   "homepage": "http://www.fxnetworks.com/shows/american-crime-story/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "American Crime Story (FX Productions) text logo.svg",
+      "license": "Public domain",
+      "author": "Fox 21 Television Studios and FX Productions.",
+      "width": 3200,
+      "height": 501
+    }
+  ],
   "external_ids": {
     "imdb": "tt2788432",
     "tmdb": "64513",
@@ -1545,6 +1555,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:American Crime Story (FX Productions) text logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "قصة جريمة أمريكية",
       "retrieved": "2026-12-06"
@@ -1683,6 +1698,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

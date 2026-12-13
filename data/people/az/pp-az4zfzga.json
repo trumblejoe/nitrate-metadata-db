@@ -22,6 +22,16 @@
   },
   "birth_date": "2003",
   "birth_place": "Berlin",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Ellaleee.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JOE06E",
+      "width": 1482,
+      "height": 1482
+    }
+  ],
   "external_ids": {
     "imdb": "nm8601780",
     "tmdb": "1900309",
@@ -32,6 +42,11 @@
       "source": "wikidata",
       "id": "Q46005228",
       "retrieved": "2026-12-06"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Ellaleee.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -49,6 +64,9 @@
     },
     "external_ids.wikidata": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

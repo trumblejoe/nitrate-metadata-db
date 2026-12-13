@@ -66,6 +66,10 @@
   "genres": [
     "drama"
   ],
+  "content_ratings": {
+    "ES": "12",
+    "IE": "15A"
+  },
   "external_ids": {
     "imdb": "tt33451014",
     "tmdb": "1074074",
@@ -188,6 +192,12 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
       "source": "wikidata"
     },
     "countries": {

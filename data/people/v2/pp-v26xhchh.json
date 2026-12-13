@@ -30,6 +30,16 @@
   "biography": {
     "en": "Joe Wong (born 1980) is an American multi-instrumentalist, singer, composer, and podcaster based in Los Angeles, California. He is currently the host of The Trap Set, a weekly podcast and radio show about the lives of musicians."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Joe Wong.jpg",
+      "license": "CC BY 1.0",
+      "author": "Jagjaguwar Records Cropped by Prisoner of Zenda",
+      "width": 960,
+      "height": 720
+    }
+  ],
   "external_ids": {
     "imdb": "nm2331720",
     "tmdb": "937823",
@@ -40,6 +50,11 @@
       "source": "wikidata",
       "id": "Q17183538",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Joe Wong.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -68,6 +83,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

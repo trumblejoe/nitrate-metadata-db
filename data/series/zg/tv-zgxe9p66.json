@@ -99,6 +99,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://abc.go.com/shows/designated-survivor",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Designated Survivor (ABC Studios) 3D logo.svg",
+      "license": "Public domain",
+      "author": "Kinberg Genre The Mark Gordon Company Baer Bones ABC Studios (seasons 1–2)",
+      "width": 1077,
+      "height": 187
+    }
+  ],
   "external_ids": {
     "imdb": "tt5296406",
     "tmdb": "67026",
@@ -3633,6 +3643,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Designated Survivor (ABC Studios) 3D logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الناجي المعين",
       "retrieved": "2026-12-06"
@@ -3776,6 +3791,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

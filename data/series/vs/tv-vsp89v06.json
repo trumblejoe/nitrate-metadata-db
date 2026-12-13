@@ -101,6 +101,16 @@
     "drama"
   ],
   "homepage": "https://disneyplusoriginals.disney.com/show/high-school-musical-the-musical-the-series",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "HSM The Musical The Series logo.png",
+      "license": "Public domain",
+      "author": "Disney Channel",
+      "width": 1600,
+      "height": 850
+    }
+  ],
   "external_ids": {
     "imdb": "tt8510382",
     "tmdb": "85801",
@@ -1801,6 +1811,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:HSM The Musical The Series logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "هاي سكول ميوزيكال: ذا ميوزيكال: ذا سيريس",
       "retrieved": "2026-12-07"
@@ -1929,6 +1944,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

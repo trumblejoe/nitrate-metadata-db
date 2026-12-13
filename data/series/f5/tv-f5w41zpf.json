@@ -109,6 +109,16 @@
   ],
   "runtime_minutes": 43,
   "homepage": "http://www.fox.com/lucifer/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Lucifer (DC Entertainment) logo.svg",
+      "license": "Public domain",
+      "author": "DC Entertainment",
+      "width": 1200,
+      "height": 316
+    }
+  ],
   "external_ids": {
     "imdb": "tt4052886",
     "tmdb": "63174",
@@ -6606,6 +6616,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Lucifer (DC Entertainment) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "لوسيفر (مسلسل)",
       "retrieved": "2026-12-06"
@@ -6759,6 +6774,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

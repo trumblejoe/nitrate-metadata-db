@@ -27,6 +27,16 @@
   "gender": "male",
   "birth_date": "1959-12-08",
   "birth_place": "London",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Michaelblakeymusician.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Michael Blakey",
+      "width": 1120,
+      "height": 1398
+    }
+  ],
   "external_ids": {
     "imdb": "nm3219778",
     "tmdb": "1116912",
@@ -37,6 +47,11 @@
       "source": "wikidata",
       "id": "Q6828691",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Michaelblakeymusician.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -57,6 +72,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

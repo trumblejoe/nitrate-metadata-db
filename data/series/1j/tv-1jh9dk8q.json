@@ -116,6 +116,16 @@
     "comedy"
   ],
   "runtime_minutes": 44,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Freaks and Geeks (Amblin television series logo).svg",
+      "license": "Public domain",
+      "author": "Amblin Partners",
+      "width": 1125,
+      "height": 278
+    }
+  ],
   "external_ids": {
     "imdb": "tt0193676",
     "tmdb": "2382",
@@ -829,6 +839,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Freaks and Geeks (Amblin television series logo).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:da",
       "id": "Freaks and Geeks",
       "retrieved": "2026-12-06"
@@ -949,6 +964,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

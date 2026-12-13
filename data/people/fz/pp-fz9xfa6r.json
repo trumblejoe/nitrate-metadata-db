@@ -30,6 +30,16 @@
   "biography": {
     "en": "Georg John (born Georg Jacobsohn; 23 July 1879 – 18 November 1941) was a German stage and film actor."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Georg John.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Luetgemeyer",
+      "width": 402,
+      "height": 600
+    }
+  ],
   "external_ids": {
     "imdb": "nm0313308",
     "tmdb": "29129",
@@ -40,6 +50,11 @@
       "source": "wikidata",
       "id": "Q99035",
       "retrieved": "2026-12-06"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Georg John.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -68,6 +83,9 @@
     },
     "external_ids.wikidata": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

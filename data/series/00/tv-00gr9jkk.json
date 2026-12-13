@@ -106,6 +106,16 @@
     "fantasy"
   ],
   "runtime_minutes": 30,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Disney's House of Mouse logo.svg",
+      "license": "Public domain",
+      "author": "Disney Enterprises, Inc.",
+      "width": 276,
+      "height": 202
+    }
+  ],
   "external_ids": {
     "imdb": "tt0272388",
     "tmdb": "2467",
@@ -2519,6 +2529,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Disney's House of Mouse logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "دار الفار",
       "retrieved": "2026-12-07"
@@ -2649,6 +2664,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

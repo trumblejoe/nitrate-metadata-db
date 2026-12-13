@@ -110,6 +110,16 @@
   ],
   "runtime_minutes": 43,
   "homepage": "https://abc.com/shows/the-rookie/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Rookie (American Broadcasting Company television series logo).svg",
+      "license": "Public domain",
+      "author": "Lionsgate Television",
+      "width": 933,
+      "height": 312
+    }
+  ],
   "external_ids": {
     "imdb": "tt7587890",
     "tmdb": "79744",
@@ -9343,6 +9353,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Rookie (American Broadcasting Company television series logo).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الشرطي المبتدئ (مسلسل)",
       "retrieved": "2026-12-06"
@@ -9486,6 +9501,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

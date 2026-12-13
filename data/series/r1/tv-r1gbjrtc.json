@@ -94,6 +94,16 @@
     "comedy"
   ],
   "runtime_minutes": 22,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Step by Step (Miller-Boyett sitcom) logo.svg",
+      "license": "Public domain",
+      "author": "Miller-Boyett Productions",
+      "width": 1044,
+      "height": 318
+    }
+  ],
   "external_ids": {
     "imdb": "tt0101205",
     "tmdb": "2617",
@@ -7330,6 +7340,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Step by Step (Miller-Boyett sitcom) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "خطوة بخطوة (مسلسل)",
       "retrieved": "2026-12-07"
@@ -7440,6 +7455,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

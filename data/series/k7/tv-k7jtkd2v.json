@@ -127,6 +127,16 @@
   ],
   "runtime_minutes": 47,
   "homepage": "https://www.channel4.com/programmes/skins",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Skinsschermata.jpg",
+      "license": "Public domain",
+      "author": "Breruz",
+      "width": 395,
+      "height": 224
+    }
+  ],
   "external_ids": {
     "imdb": "tt0840196",
     "tmdb": "900",
@@ -3398,6 +3408,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Skinsschermata.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بشرات (مسلسل بريطاني)",
       "retrieved": "2026-12-06"
@@ -3546,6 +3561,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

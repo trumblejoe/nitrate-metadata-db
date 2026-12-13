@@ -115,6 +115,16 @@
   ],
   "runtime_minutes": 41,
   "homepage": "http://abcfamily.go.com/abcfamily/path/section_Shows+Kyle-XY/page_Detail",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Kyle XY.png",
+      "license": "Public domain",
+      "author": "selbst erstellt",
+      "width": 1054,
+      "height": 214
+    }
+  ],
   "external_ids": {
     "imdb": "tt0756509",
     "tmdb": "219",
@@ -2171,6 +2181,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Kyle XY.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "كايل إكس واي",
       "retrieved": "2026-12-06"
@@ -2304,6 +2319,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

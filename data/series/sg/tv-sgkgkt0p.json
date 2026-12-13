@@ -99,6 +99,16 @@
     "science_fiction"
   ],
   "homepage": "https://darli-fra.jp/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Darling in the Franxx logo.svg",
+      "license": "Public domain",
+      "author": "™/®ダーリン・イン・ザ・フランキス製作委員会",
+      "width": 512,
+      "height": 129
+    }
+  ],
   "external_ids": {
     "anidb": "13259",
     "imdb": "tt7865090",
@@ -930,6 +940,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Darling in the Franxx logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "دارلينغ إن ذا فرانكس",
       "retrieved": "2026-12-07"
@@ -1061,6 +1076,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

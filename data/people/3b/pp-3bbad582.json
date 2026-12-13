@@ -19,6 +19,16 @@
   "biography": {
     "en": "Robby the Robot is a fictional character who first appeared in the 1956 film Forbidden Planet. He made a number of subsequent appearances in science fiction films and television programs, which has given him the distinction as \"the hardest working robot in Hollywood\"."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Robby the Robot.png",
+      "license": "Public domain",
+      "author": "Metro-Goldwyn-Mayer",
+      "width": 567,
+      "height": 1178
+    }
+  ],
   "external_ids": {
     "imdb": "nm1119475",
     "tmdb": "5853896",
@@ -29,6 +39,11 @@
       "source": "wikidata",
       "id": "Q2277376",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Robby the Robot.png",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -54,6 +69,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

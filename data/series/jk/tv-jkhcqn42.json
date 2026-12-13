@@ -198,6 +198,19 @@
   ],
   "runtime_minutes": 60,
   "homepage": "https://www.hbo.com/band-of-brothers",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Band of Brothers – Wir waren wie Brüder.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 439,
+      "height": 131
+    }
+  ],
+  "content_ratings": {
+    "DK": "15"
+  },
   "external_ids": {
     "imdb": "tt0185906",
     "tmdb": "4613",
@@ -375,11 +388,425 @@
       "role": "producer"
     }
   ],
+  "episodes": [
+    {
+      "id": "ep-6w42c4x0",
+      "title": {
+        "en": "Part One: Currahee"
+      },
+      "overview": {
+        "en": "Easy Company undergoes training at Camp Toccoa."
+      },
+      "aired": "2001-09-09",
+      "runtime_minutes": 70,
+      "external_ids": {
+        "tvmaze": "42790"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "42790",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-z00chefb",
+      "title": {
+        "en": "Part Two: Day of Days"
+      },
+      "overview": {
+        "en": "Easy Company lands in Normandy."
+      },
+      "aired": "2001-09-09",
+      "runtime_minutes": 49,
+      "external_ids": {
+        "tvmaze": "42791"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "42791",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-q6c3ksqa",
+      "title": {
+        "en": "Part Three: Carentan"
+      },
+      "overview": {
+        "en": "Easy Company fights in the Battle of Carentan."
+      },
+      "aired": "2001-09-16",
+      "runtime_minutes": 62,
+      "external_ids": {
+        "tvmaze": "42792"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "42792",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-sd14jher",
+      "title": {
+        "en": "Part Four: Replacements"
+      },
+      "overview": {
+        "en": "Replacements join Easy Company. The company parachutes into the Netherlands as part of Operation Market Garden."
+      },
+      "aired": "2001-09-23",
+      "runtime_minutes": 57,
+      "external_ids": {
+        "tvmaze": "42793"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "42793",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-7mxrkg62",
+      "title": {
+        "en": "Part Five: Crossroads"
+      },
+      "overview": {
+        "en": "Winters writes a report on the challenge of an unexpected resistance to a German attack."
+      },
+      "aired": "2001-09-30",
+      "runtime_minutes": 53,
+      "external_ids": {
+        "tvmaze": "42794"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "42794",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-1cmfpsb0",
+      "title": {
+        "en": "Part Six: Bastogne"
+      },
+      "overview": {
+        "en": "In the dead of winter, in the forest outside of Bastogne, Belgium, the men of Easy Company struggle to hold the line alone while fending off frostbite and hunger, having arrived with no winter clothes and little supplies and ammunition. Medic Eugene Roe is overwhelmed, on edge and close to combat exhaustion when he finds friendship with a Belgian nurse. Easy Co. spends a miserable Christmas in the trenches, and receives the news that the German army's demand for surrender was met with Gen. McAuliffe's defiant answer: \"Nuts!\""
+      },
+      "aired": "2001-10-07",
+      "runtime_minutes": 60,
+      "external_ids": {
+        "tvmaze": "42795"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "42795",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-4kbynt3r",
+      "title": {
+        "en": "Part Seven: The Breaking Point"
+      },
+      "overview": {
+        "en": "Having thwarted the Germans at Bastogne, the exhausted Easy Co. must now take the nearby town of Foy from the enemy. Several are killed and wounded in fierce shelling, compounded by the incompetence of their commander, Lt. Dike, about whom Winters can do nothing. Easy takes Foy, but at an enormous cost."
+      },
+      "aired": "2001-10-14",
+      "runtime_minutes": 60,
+      "external_ids": {
+        "tvmaze": "42796"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "42796",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-xxjvthhe",
+      "title": {
+        "en": "Part Eight: The Last Patrol"
+      },
+      "overview": {
+        "en": "Easy Co. arrives in the Alsacian town of Haguenau near the German border, and are ordered to send a patrol across the river to take enemy prisoners. Lt. Jones, fresh from West Point and eager for combat experience, volunteers to lead. While successful, the mission costs another paratrooper's life, prompting Winters to ignore the order to send a second patrol the next night."
+      },
+      "aired": "2001-10-21",
+      "runtime_minutes": 60,
+      "external_ids": {
+        "tvmaze": "42797"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "42797",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-vga63t0m",
+      "title": {
+        "en": "Part Nine: Why We Fight"
+      },
+      "overview": {
+        "en": "Easy Co. finally enters Germany, to surprisingly little resistance, and has a chance to relax for the first time in a long time. A patrol in a nearby forest discovers an abandoned Nazi concentration camp, still filled with emaciated prisoners. The local citizenry, unbelievably disavowing knowledge of its existence, is made to clean it up, as the news arrives that Hitler is dead."
+      },
+      "aired": "2001-10-28",
+      "runtime_minutes": 60,
+      "external_ids": {
+        "tvmaze": "42798"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "42798",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-rwfxpk55",
+      "title": {
+        "en": "Part Ten: Points"
+      },
+      "overview": {
+        "en": "Once home to the top officers of the Third Reich, Easy Co. enters the Bavarian town of Berchtesgaden, and captures \"Eagle's Nest,\" Hitler's mountaintop fortress. Facing imminent deployment to the Pacific Theater, the men compare their \"points\" to see who has earned enough to go home. However, the Japanese surrender ends the war. A closing vignette tells what happened to the men of Easy Company after they returned home."
+      },
+      "aired": "2001-11-04",
+      "runtime_minutes": 60,
+      "external_ids": {
+        "tvmaze": "42799"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "42799",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    }
+  ],
+  "orderings": {
+    "aired": {
+      "type": "aired",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-6w42c4x0",
+            "ep-z00chefb",
+            "ep-q6c3ksqa",
+            "ep-sd14jher",
+            "ep-7mxrkg62",
+            "ep-1cmfpsb0",
+            "ep-4kbynt3r",
+            "ep-xxjvthhe",
+            "ep-vga63t0m",
+            "ep-rwfxpk55"
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
+    {
+      "source": "tvmaze",
+      "id": "465",
+      "retrieved": "2026-12-12"
+    },
     {
       "source": "wikidata",
       "id": "Q208048",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Band of Brothers – Wir waren wie Brüder.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -516,6 +943,9 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -546,11 +976,17 @@
     "homepage": {
       "source": "wikidata"
     },
+    "images": {
+      "source": "wikimedia-commons"
+    },
     "last_aired": {
       "source": "wikidata"
     },
     "networks": {
       "source": "wikidata"
+    },
+    "orderings.aired": {
+      "source": "tvmaze"
     },
     "original_language": {
       "source": "wikidata"

@@ -46,6 +46,16 @@
   "biography": {
     "en": "John Archer (born Ralph Bowman; May 8, 1915 – December 3, 1999) was an American actor."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "John-archer-1-sized.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Cathy Estes Sparks",
+      "width": 240,
+      "height": 293
+    }
+  ],
   "external_ids": {
     "imdb": "nm0001893",
     "tmdb": "78793",
@@ -56,6 +66,11 @@
       "source": "wikidata",
       "id": "Q3180926",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:John-archer-1-sized.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -87,6 +102,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

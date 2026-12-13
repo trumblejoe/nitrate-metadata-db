@@ -146,6 +146,16 @@
     "adventure"
   ],
   "homepage": "https://www.marvel.com/movies/iron-man",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Iron Man - 2008 movie logo.svg",
+      "license": "Public domain",
+      "author": "Versedi",
+      "width": 243,
+      "height": 81
+    }
+  ],
   "collection": {
     "name": {
       "ar": "عالم مارفل السينمائي",
@@ -182,6 +192,20 @@
     "external_ids": {
       "wikidata": "Q642878"
     }
+  },
+  "content_ratings": {
+    "BR": "12",
+    "DE": "12",
+    "DK": "11",
+    "ES": "7",
+    "FR": "U",
+    "GB": "12A",
+    "IE": "12A",
+    "JP": "G",
+    "KR": "12",
+    "MX": "B",
+    "NL": "12",
+    "US": "PG-13"
   },
   "external_ids": {
     "imdb": "tt0371746",
@@ -329,6 +353,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Iron Man - 2008 movie logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الرجل الحديدي (فلم)",
       "retrieved": "2026-12-12"
@@ -471,6 +500,42 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -491,6 +556,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

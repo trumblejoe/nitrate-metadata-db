@@ -113,6 +113,24 @@
     "comedy"
   ],
   "runtime_minutes": 22,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Disney Darkwing Duck - franchise logo.svg",
+      "license": "Public domain",
+      "author": "Disney Television Animation",
+      "width": 749,
+      "height": 315
+    },
+    {
+      "kind": "logo",
+      "file": "Disney's Darkwing Duck official logo.svg",
+      "license": "Public domain",
+      "author": "Walt Disney Television",
+      "width": 947,
+      "height": 404
+    }
+  ],
   "external_ids": {
     "imdb": "tt0101076",
     "tmdb": "3319",
@@ -4551,6 +4569,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Disney Darkwing Duck - franchise logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Disney's Darkwing Duck official logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "البط السري",
       "retrieved": "2026-12-07"
@@ -4681,6 +4709,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

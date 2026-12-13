@@ -35,6 +35,16 @@
   "biography": {
     "en": "John Swihart is an American musical composer for film and television. He is perhaps best known for his score to Napoleon Dynamite, Youth in Revolt, Employee of the Month, and his music for the TV shows How I Met Your Mother, and Go On."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "JohnSwihart.jpg",
+      "license": "CC BY 3.0",
+      "author": "Johnswihart",
+      "width": 1280,
+      "height": 850
+    }
+  ],
   "external_ids": {
     "imdb": "nm1067825",
     "tmdb": "41674",
@@ -45,6 +55,11 @@
       "source": "wikidata",
       "id": "Q1701863",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:JohnSwihart.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -70,6 +85,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

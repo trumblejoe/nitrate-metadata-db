@@ -218,6 +218,16 @@
     "fantasy"
   ],
   "homepage": "https://movies.disney.com/101-dalmatians-1961",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "101 Dalmatians Logo.svg",
+      "license": "Public domain",
+      "author": "Disney",
+      "width": 98,
+      "height": 54
+    }
+  ],
   "collection": {
     "name": {
       "ar": "أفلام استديوهات والت ديزني للرسوم المتحركة",
@@ -235,6 +245,17 @@
     "external_ids": {
       "wikidata": "Q56070713"
     }
+  },
+  "content_ratings": {
+    "DE": "0",
+    "DK": "A",
+    "FR": "U",
+    "GB": "U",
+    "JP": "G",
+    "KR": "ALL",
+    "MX": "A",
+    "NL": "AL",
+    "US": "G"
   },
   "external_ids": {
     "imdb": "tt0055254",
@@ -275,6 +296,11 @@
     {
       "source": "wikidata",
       "id": "Q165512",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:101 Dalmatians Logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -420,6 +446,33 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -440,6 +493,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

@@ -87,6 +87,16 @@
   ],
   "runtime_minutes": 21,
   "homepage": "http://disneychannel.disney.com/dog-with-a-blog",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Logo de Dod whit a Blog.png",
+      "license": "Public domain",
+      "author": "Jorge Horan",
+      "width": 782,
+      "height": 683
+    }
+  ],
   "external_ids": {
     "imdb": "tt2222135",
     "tmdb": "43775",
@@ -3504,6 +3514,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Logo de Dod whit a Blog.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Pes a jeho blog",
       "retrieved": "2026-12-07"
@@ -3647,6 +3662,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

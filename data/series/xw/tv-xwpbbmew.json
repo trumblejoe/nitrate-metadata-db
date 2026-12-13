@@ -131,6 +131,16 @@
     "thriller"
   ],
   "homepage": "https://shingeki.tv",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Attack on Titan logo.svg",
+      "license": "Public domain",
+      "author": "™/®Hajime Isayama, Kodansha",
+      "width": 512,
+      "height": 149
+    }
+  ],
   "external_ids": {
     "anidb": "9541",
     "imdb": "tt2560140",
@@ -5297,6 +5307,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Attack on Titan logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:el",
       "id": "Attack on Titan (τηλεοπτική σειρά)",
       "retrieved": "2026-12-07"
@@ -5408,6 +5423,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

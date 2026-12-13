@@ -117,6 +117,24 @@
   ],
   "runtime_minutes": 27,
   "homepage": "http://www.sho.com/site/californication/home.do",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Californication.svg",
+      "license": "Public domain",
+      "author": "The original uploader was Al Houser at French Wikipedia .",
+      "width": 1541,
+      "height": 467
+    },
+    {
+      "kind": "logo",
+      "file": "Californication - official logo.svg",
+      "license": "Public domain",
+      "author": "Showtime Networks",
+      "width": 1033,
+      "height": 226
+    }
+  ],
   "external_ids": {
     "imdb": "tt0904208",
     "tmdb": "1215",
@@ -6158,6 +6176,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Californication - official logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Californication.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "كاليفورنيكيشن",
       "retrieved": "2026-12-06"
@@ -6306,6 +6334,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

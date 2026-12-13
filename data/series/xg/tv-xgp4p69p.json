@@ -108,6 +108,16 @@
   "genres": [
     "children"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Thomas & Friends; All Engines Go! logo.png",
+      "license": "Public domain",
+      "author": "Henric Henricson",
+      "width": 372,
+      "height": 265
+    }
+  ],
   "external_ids": {
     "imdb": "tt14556544",
     "tmdb": "138523",
@@ -4635,6 +4645,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Thomas & Friends; All Engines Go! logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Lokomotiva Tomáš: Všechny vláčky vpřed",
       "retrieved": "2026-12-07"
@@ -4730,6 +4745,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

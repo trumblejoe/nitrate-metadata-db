@@ -199,6 +199,16 @@
     "horror",
     "drama"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Vampire-diaries-logo 261 130.png",
+      "license": "Public domain",
+      "author": "Pro Sieben",
+      "width": 261,
+      "height": 130
+    }
+  ],
   "external_ids": {
     "imdb": "tt1405406",
     "tmdb": "18165",
@@ -14258,6 +14268,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Vampire-diaries-logo 261 130.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "يوميات مصاص دماء",
       "retrieved": "2026-12-06"
@@ -14428,6 +14443,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

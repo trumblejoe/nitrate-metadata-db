@@ -111,6 +111,16 @@
   ],
   "runtime_minutes": 30,
   "homepage": "https://www.hbo.com/silicon-valley",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Silicon Valley.svg",
+      "license": "Public domain",
+      "author": "HBO",
+      "width": 512,
+      "height": 255
+    }
+  ],
   "external_ids": {
     "imdb": "tt2575988",
     "tmdb": "60573",
@@ -3379,6 +3389,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Silicon Valley.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "وادي السيليكون (مسلسل)",
       "retrieved": "2026-12-07"
@@ -3522,6 +3537,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

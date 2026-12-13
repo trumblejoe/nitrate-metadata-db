@@ -180,6 +180,16 @@
     "action"
   ],
   "homepage": "https://mondomedia.com/channel/HappyTreeFriends",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Happy Tree Friends Logo.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 2000,
+      "height": 1965
+    }
+  ],
   "external_ids": {
     "imdb": "tt0770762",
     "tmdb": "1126",
@@ -4425,6 +4435,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Happy Tree Friends Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أصدقاء الشجرة السعداء",
       "retrieved": "2026-12-06"
@@ -4593,6 +4608,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -188,6 +188,16 @@
   ],
   "runtime_minutes": 41,
   "homepage": "http://www.the-oc.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The OC logo.svg",
+      "license": "Public domain",
+      "author": "Warner Bros. Entertainment Inc.",
+      "width": 512,
+      "height": 276
+    }
+  ],
   "external_ids": {
     "imdb": "tt0362359",
     "tmdb": "2673",
@@ -5309,6 +5319,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The OC logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ذا أو سي (مسلسل)",
       "retrieved": "2026-12-07"
@@ -5477,6 +5492,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

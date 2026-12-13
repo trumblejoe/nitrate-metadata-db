@@ -86,6 +86,16 @@
     "drama"
   ],
   "runtime_minutes": 40,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "4400-logo.svg",
+      "license": "Public domain",
+      "author": "4400 – Die Rückkehrer",
+      "width": 208,
+      "height": 88
+    }
+  ],
   "external_ids": {
     "imdb": "tt0389564",
     "tmdb": "1481",
@@ -2992,6 +3002,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:4400-logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ذا 4400",
       "retrieved": "2026-12-06"
@@ -3137,6 +3152,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

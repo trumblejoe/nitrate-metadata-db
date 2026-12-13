@@ -133,6 +133,16 @@
     "thriller"
   ],
   "homepage": "http://www.gankutsuou.com",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Gankutsuou - The Count of Monte Cristo logo.png",
+      "license": "Public domain",
+      "author": "Gonzo",
+      "width": 589,
+      "height": 144
+    }
+  ],
   "external_ids": {
     "anidb": "1868",
     "imdb": "tt0437719",
@@ -954,6 +964,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Gankutsuou - The Count of Monte Cristo logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "غانكوتسو: الكونت دي مونت كريستو",
       "retrieved": "2026-12-07"
@@ -1077,6 +1092,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

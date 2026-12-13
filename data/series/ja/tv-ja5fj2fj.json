@@ -21,6 +21,16 @@
     "NBC"
   ],
   "homepage": "https://www.nbc.com/newlyweds",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Newlyweds (2026 TV series) logo.png",
+      "license": "Public domain",
+      "author": "Universal Television",
+      "width": 1768,
+      "height": 315
+    }
+  ],
   "external_ids": {
     "imdb": "tt39469996",
     "tmdb": "322267",
@@ -174,8 +184,16 @@
       "title": {
         "en": "Christmas Miracles"
       },
+      "overview": {
+        "en": "Jeanie sets out to give James the Christmas he never had, but their first holiday together doesn't go quite as planned."
+      },
       "aired": "2026-12-04",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3788380",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of Newlyweds episodes",
@@ -185,6 +203,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -212,8 +233,18 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "91789",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q141595916",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Newlyweds (2026 TV series) logo.png",
       "retrieved": "2026-12-12"
     },
     {
@@ -256,6 +287,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

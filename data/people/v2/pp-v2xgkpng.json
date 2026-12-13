@@ -29,6 +29,16 @@
   "gender": "male",
   "birth_date": "1974-10-21",
   "birth_place": "Saint Petersburg",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Сергей Александрович Васильев 1.jpg",
+      "license": "CC BY 4.0",
+      "author": "Эта фотография принадлежит Васильеву С.А.",
+      "width": 801,
+      "height": 1200
+    }
+  ],
   "external_ids": {
     "imdb": "nm2772844",
     "tmdb": "1628930",
@@ -39,6 +49,11 @@
       "source": "wikidata",
       "id": "Q109469248",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Сергей Александрович Васильев 1.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -59,6 +74,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

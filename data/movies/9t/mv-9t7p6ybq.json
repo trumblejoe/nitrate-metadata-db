@@ -75,6 +75,13 @@
     "thriller"
   ],
   "homepage": "https://www.neonrated.com/film/her-private-hell",
+  "content_ratings": {
+    "FR": "12",
+    "GB": "18",
+    "HU": "16",
+    "IE": "16",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt36629665",
     "tmdb": "1469342",
@@ -202,6 +209,21 @@
     }
   ],
   "provenance": {
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },

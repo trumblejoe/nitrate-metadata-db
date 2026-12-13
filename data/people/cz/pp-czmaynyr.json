@@ -20,6 +20,16 @@
   ],
   "gender": "female",
   "birth_place": "Philadelphia",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Christine Nangle 2015 Peabody Awards.jpg",
+      "license": "CC BY 2.0",
+      "author": "Peabody Awards",
+      "width": 1182,
+      "height": 1485
+    }
+  ],
   "external_ids": {
     "imdb": "nm3652881",
     "tmdb": "1267188",
@@ -30,6 +40,11 @@
       "source": "wikidata",
       "id": "Q104531993",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Christine Nangle 2015 Peabody Awards.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -47,6 +62,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

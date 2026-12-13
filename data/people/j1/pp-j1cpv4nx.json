@@ -21,6 +21,16 @@
   "gender": "male",
   "birth_date": "1978-04-22",
   "birth_place": "Santa Cruz",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Manu Intiraymi 2014-07-23 19-11.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "User:Chefinchen",
+      "width": 371,
+      "height": 409
+    }
+  ],
   "external_ids": {
     "imdb": "nm0409430",
     "tmdb": "179510",
@@ -31,6 +41,11 @@
       "source": "wikidata",
       "id": "Q1891371",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Manu Intiraymi 2014-07-23 19-11.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -51,6 +66,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

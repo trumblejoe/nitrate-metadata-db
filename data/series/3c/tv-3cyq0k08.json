@@ -109,6 +109,16 @@
   "genres": [
     "action"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Wonder Woman (1975 TV series) logo.svg",
+      "license": "Public domain",
+      "author": "Warner Bros. Television",
+      "width": 731,
+      "height": 146
+    }
+  ],
   "external_ids": {
     "imdb": "tt0074074",
     "tmdb": "4331",
@@ -218,7 +228,8 @@
         "it": "Wonder Woman"
       },
       "overview": {
-        "de": "Wonder Woman (Originaltitel: The New Original Wonder Woman) ist ein US-amerikanischer Fernsehfilm aus dem Jahr 1975. Die Grundlage bildete die DC-Comicfigur Wonder Woman. Er diente als Pilotfilm für die nachfolgende Fernsehserie Wonder Woman."
+        "de": "Wonder Woman (Originaltitel: The New Original Wonder Woman) ist ein US-amerikanischer Fernsehfilm aus dem Jahr 1975. Die Grundlage bildete die DC-Comicfigur Wonder Woman. Er diente als Pilotfilm für die nachfolgende Fernsehserie Wonder Woman.",
+        "en": "Princess Diana volunteers to return Steve Trevor to Washington, D.C. after he crashes his airplane on Paradise Island and remains in a coma. Upon arriving in Washington D.C., she establishes the secret identity of Diana Prince and begins working for Steve Trevor."
       },
       "external_ids": {
         "imdb": "tt0073449",
@@ -231,6 +242,11 @@
         }
       ],
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "111802",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q52721526",
@@ -254,6 +270,9 @@
         },
         "overview.de": {
           "source": "wikipedia:de"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -585,11 +604,19 @@
         "en": "Last of the Two Dollar Bills",
         "it": "Le ultime banconote da due dollari"
       },
+      "overview": {
+        "en": "Diana uncovers a Nazi plot to place an agent in the U.S. Bureau of Printing and flood the American economy with counterfeit money."
+      },
       "external_ids": {
         "imdb": "tt0750246",
         "wikidata": "Q52721543"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "111750",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q52721543",
@@ -602,6 +629,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -740,11 +770,19 @@
         "en": "The Bushwackers",
         "it": "I guerriglieri"
       },
+      "overview": {
+        "en": "Wonder Woman goes to Texas where she is confronted by a dangerous ring of pistol packing rustlers."
+      },
       "external_ids": {
         "imdb": "tt0750262",
         "wikidata": "Q52721556"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "111754",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q52721556",
@@ -757,6 +795,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -3300,9 +3341,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "1341",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q1247495",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Wonder Woman (1975 TV series) logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:cs",
@@ -3450,6 +3501,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

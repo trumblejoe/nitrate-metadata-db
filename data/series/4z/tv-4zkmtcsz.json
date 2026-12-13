@@ -148,6 +148,16 @@
     "soap"
   ],
   "runtime_minutes": 41,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "One Tree Hill (TV series) logo.svg",
+      "license": "Public domain",
+      "author": "Tollin/Robbins Productions",
+      "width": 843,
+      "height": 102
+    }
+  ],
   "external_ids": {
     "imdb": "tt0368530",
     "tmdb": "269",
@@ -13256,6 +13266,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:One Tree Hill (TV series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "تل الشجرة الواحدة (مسلسل)",
       "retrieved": "2026-12-07"
@@ -13406,6 +13421,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

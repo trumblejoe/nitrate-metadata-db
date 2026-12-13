@@ -236,6 +236,16 @@
   ],
   "runtime_minutes": 24,
   "homepage": "https://www.banijaykidsandfamilydistribution.com/programmes/7282",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Totally Spies! logo.png",
+      "license": "Public domain",
+      "author": "Marathon, Mystery Animation, Stéphane Berry",
+      "width": 1014,
+      "height": 540
+    }
+  ],
   "external_ids": {
     "imdb": "tt0283226",
     "tmdb": "2808",
@@ -6015,6 +6025,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Totally Spies! logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الجاسوسات",
       "retrieved": "2026-12-07"
@@ -6183,6 +6198,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

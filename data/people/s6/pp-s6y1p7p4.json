@@ -30,6 +30,16 @@
   "gender": "female",
   "birth_date": "1995-05-22",
   "birth_place": "Berlin",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Gizem Emre-2740.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Harald Krichel",
+      "width": 5285,
+      "height": 5285
+    }
+  ],
   "external_ids": {
     "imdb": "nm5801924",
     "tmdb": "1471280",
@@ -40,6 +50,11 @@
       "source": "wikidata",
       "id": "Q17353105",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Gizem Emre-2740.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -60,6 +75,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

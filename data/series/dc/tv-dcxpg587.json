@@ -99,6 +99,16 @@
     "animation"
   ],
   "homepage": "https://www.amazon.com/gp/video/detail/B08WJN83XZ/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Invincible title card.jpg",
+      "license": "Public domain",
+      "author": "Amazon Prime",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
   "external_ids": {
     "imdb": "tt6741278",
     "tmdb": "95557",
@@ -1249,6 +1259,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Invincible title card.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "المنيع (مسلسل)",
       "retrieved": "2026-12-07"
@@ -1397,6 +1412,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

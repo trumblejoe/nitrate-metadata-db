@@ -20,6 +20,16 @@
   },
   "birth_date": "1977-12-22",
   "birth_place": "Munich",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Max Wiedemann 2012.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Usien",
+      "width": 857,
+      "height": 2126
+    }
+  ],
   "external_ids": {
     "imdb": "nm0927270",
     "tmdb": "8208",
@@ -30,6 +40,11 @@
       "source": "wikidata",
       "id": "Q1300333",
       "retrieved": "2026-12-06"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Max Wiedemann 2012.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -47,6 +62,9 @@
     },
     "external_ids.wikidata": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

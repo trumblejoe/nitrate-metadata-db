@@ -215,6 +215,16 @@
       "key": "5O_8QkJ9puY"
     }
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Terminator (logo).svg",
+      "license": "Public domain",
+      "author": "Vectorized by Amberrock",
+      "width": 423,
+      "height": 88
+    }
+  ],
   "collection": {
     "name": {
       "de": "Terminator",
@@ -233,6 +243,19 @@
     "external_ids": {
       "wikidata": "Q98063049"
     }
+  },
+  "content_ratings": {
+    "BR": "14",
+    "DE": "16",
+    "FR": "U",
+    "GB": "15",
+    "JP": "PG12",
+    "KR": "19",
+    "MX": "B",
+    "NL": "16",
+    "NZ": "M",
+    "RO": "N-15",
+    "US": "R"
   },
   "external_ids": {
     "imdb": "tt0088247",
@@ -330,6 +353,11 @@
     {
       "source": "wikidata",
       "id": "Q162255",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:The Terminator (logo).svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -475,6 +503,39 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.NZ": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -492,6 +553,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

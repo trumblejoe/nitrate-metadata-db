@@ -133,6 +133,16 @@
     "drama"
   ],
   "runtime_minutes": 60,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "STARSKY & HUTCH (1975 TV series) logo.svg",
+      "license": "Public domain",
+      "author": "SONY PICTURES ENTERTAINMENT",
+      "width": 1000,
+      "height": 288
+    }
+  ],
   "external_ids": {
     "imdb": "tt0072567",
     "tmdb": "1532",
@@ -5333,6 +5343,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:STARSKY & HUTCH (1975 TV series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ستارسكي وهاتش",
       "retrieved": "2026-12-06"
@@ -5468,6 +5483,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

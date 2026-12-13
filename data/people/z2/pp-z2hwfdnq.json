@@ -21,6 +21,16 @@
   "gender": "male",
   "birth_date": "1988-10-18",
   "birth_place": "Novocherkassk",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "2021. Звезды над Донбассом DSC 1306.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Andrey Butko",
+      "width": 3264,
+      "height": 4928
+    }
+  ],
   "external_ids": {
     "wikidata": "Q135102784"
   },
@@ -29,6 +39,11 @@
       "source": "wikidata",
       "id": "Q135102784",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:2021. Звезды над Донбассом DSC 1306.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -43,6 +58,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

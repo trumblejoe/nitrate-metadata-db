@@ -66,6 +66,16 @@
   "genres": [
     "drama"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Look Back film (Japanese) logo.svg",
+      "license": "Public domain",
+      "author": "™/®Tatsuki Fujimoto/Shueisha, K2 Pictures",
+      "width": 350,
+      "height": 102
+    }
+  ],
   "external_ids": {
     "imdb": "tt39094466",
     "tmdb": "1591675",
@@ -89,6 +99,11 @@
     {
       "source": "wikidata",
       "id": "Q137190293",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Look Back film (Japanese) logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -178,6 +193,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

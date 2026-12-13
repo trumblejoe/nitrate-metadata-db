@@ -53,6 +53,10 @@
     "comedy",
     "drama"
   ],
+  "content_ratings": {
+    "ES": "12",
+    "HU": "12"
+  },
   "external_ids": {
     "imdb": "tt35854741",
     "tmdb": "1437703",
@@ -108,6 +112,12 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
       "source": "wikidata"
     },
     "countries": {

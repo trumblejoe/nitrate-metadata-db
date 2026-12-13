@@ -18,6 +18,16 @@
   "gender": "female",
   "birth_date": "1993",
   "birth_place": "Dresden",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "MJK 33364 Marlene Tanczik (Medienboard-Party 2019).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Martin Kraft",
+      "width": 2929,
+      "height": 4394
+    }
+  ],
   "external_ids": {
     "imdb": "nm8607281",
     "tmdb": "1947799",
@@ -27,6 +37,11 @@
     {
       "source": "wikidata",
       "id": "Q59782849",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:MJK 33364 Marlene Tanczik (Medienboard-Party 2019).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -48,6 +63,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

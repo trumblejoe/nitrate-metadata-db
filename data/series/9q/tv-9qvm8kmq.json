@@ -83,6 +83,16 @@
     "drama"
   ],
   "homepage": "https://www.fxnetworks.com/shows/the-bear",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Bear Title Card.jpg",
+      "license": "Public domain",
+      "author": "FX / FX Networks / Hulu / Disney Television Studios / FXP",
+      "width": 2208,
+      "height": 1242
+    }
+  ],
   "external_ids": {
     "imdb": "tt14452776",
     "tmdb": "136315",
@@ -3331,6 +3341,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Bear Title Card.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ذا بير",
       "retrieved": "2026-12-06"
@@ -3474,6 +3489,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

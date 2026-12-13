@@ -120,7 +120,224 @@
       "role": "writer"
     }
   ],
+  "episodes": [
+    {
+      "id": "ep-m6c8anj8",
+      "overview": {
+        "en": "Puppet master Wilhelmine von Sagan invites the four victorious powers to a secret meeting."
+      },
+      "aired": "2026-11-18",
+      "runtime_minutes": 48,
+      "external_ids": {
+        "tvmaze": "3706848"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3706848",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-3npd89wd",
+      "overview": {
+        "en": "At the grand opening ball, not everyone sticks to the rules. Chaos creates news opportunities."
+      },
+      "aired": "2026-11-18",
+      "runtime_minutes": 57,
+      "external_ids": {
+        "tvmaze": "3824043"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3824043",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-y8y69dng",
+      "overview": {
+        "en": "A rumour compels Talleyrand to act rashly and the Sagan sisters to join forces."
+      },
+      "aired": "2026-11-18",
+      "runtime_minutes": 55,
+      "external_ids": {
+        "tvmaze": "3824044"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3824044",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-94qt4bm0",
+      "overview": {
+        "en": "Katharina sabotages her own game when she can't resist temptation."
+      },
+      "aired": "2026-11-18",
+      "runtime_minutes": 53,
+      "external_ids": {
+        "tvmaze": "3824045"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3824045",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-fcz7adkc",
+      "overview": {
+        "en": "For the sake of peace, Emperor Franz plays his trump card: Make Love, Not War."
+      },
+      "aired": "2026-11-18",
+      "runtime_minutes": 50,
+      "external_ids": {
+        "tvmaze": "3824046"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3824046",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-02vwpb2p",
+      "overview": {
+        "en": "Tsar Alexander takes revenge on Metternich for his diplomatic defeat."
+      },
+      "aired": "2026-11-18",
+      "runtime_minutes": 57,
+      "external_ids": {
+        "tvmaze": "3824047"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3824047",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    }
+  ],
+  "orderings": {
+    "aired": {
+      "type": "aired",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-m6c8anj8",
+            "ep-3npd89wd",
+            "ep-y8y69dng",
+            "ep-94qt4bm0",
+            "ep-fcz7adkc",
+            "ep-02vwpb2p"
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
+    {
+      "source": "tvmaze",
+      "id": "75517",
+      "retrieved": "2026-12-12"
+    },
     {
       "source": "wikidata",
       "id": "Q125314909",
@@ -161,6 +378,9 @@
     },
     "networks": {
       "source": "wikidata"
+    },
+    "orderings.aired": {
+      "source": "tvmaze"
     },
     "original_language": {
       "source": "wikidata"

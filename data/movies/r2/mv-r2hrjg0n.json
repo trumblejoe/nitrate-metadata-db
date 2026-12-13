@@ -41,6 +41,9 @@
     "action",
     "comedy"
   ],
+  "content_ratings": {
+    "US": "PG"
+  },
   "external_ids": {
     "imdb": "tt16995302",
     "tmdb": "1137888",
@@ -170,6 +173,9 @@
     }
   ],
   "provenance": {
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },

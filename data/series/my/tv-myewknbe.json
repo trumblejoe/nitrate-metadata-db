@@ -117,6 +117,16 @@
     "adventure"
   ],
   "homepage": "https://www.starwars.com/series/star-wars-skeleton-crew",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Skeleton Crew Logo.png",
+      "license": "Public domain",
+      "author": "The Walt Disney Company",
+      "width": 1811,
+      "height": 700
+    }
+  ],
   "external_ids": {
     "imdb": "tt20600980",
     "tmdb": "202879",
@@ -740,6 +750,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Skeleton Crew Logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "حرب النجوم: طاقم الهيكل العظمي",
       "retrieved": "2026-12-06"
@@ -893,6 +908,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

@@ -27,6 +27,16 @@
   "gender": "male",
   "birth_date": "1947-02-11",
   "birth_place": "São Paulo",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Edwin Luisi.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Braswiki",
+      "width": 978,
+      "height": 1043
+    }
+  ],
   "external_ids": {
     "imdb": "nm0525402",
     "tmdb": "1486226",
@@ -36,6 +46,11 @@
     {
       "source": "wikidata",
       "id": "Q691317",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Edwin Luisi.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -57,6 +72,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

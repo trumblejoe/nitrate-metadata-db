@@ -111,6 +111,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://www.tbs.com/shows/cougar-town/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Cougar Town 2009 logo.svg",
+      "license": "Public domain",
+      "author": "Uploaded to Commons by Xeworlebi , self created",
+      "width": 678,
+      "height": 192
+    }
+  ],
   "external_ids": {
     "imdb": "tt1441109",
     "tmdb": "18202",
@@ -4495,6 +4505,9 @@
         "en": "You Tell Me",
         "it": "Tutti hanno un caveau"
       },
+      "overview": {
+        "en": "Confused by her mixed feelings for Travis, Laurie resorts to destroying things. But when her anger gets out of control, newly appointed mayor Andy has to step in. Jules starts hanging out with her therapist after discovering that her friends have been keeping secrets. And Bobby has a fling with the girl of his dreams while enjoying a vacation at a retail store."
+      },
       "aired": "2013-03-12",
       "external_ids": {
         "imdb": "tt2586816",
@@ -4507,6 +4520,11 @@
         }
       ],
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "31356",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q51258945",
@@ -4530,6 +4548,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -6676,9 +6697,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "319",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q575696",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Cougar Town 2009 logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:cs",
@@ -6814,6 +6845,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

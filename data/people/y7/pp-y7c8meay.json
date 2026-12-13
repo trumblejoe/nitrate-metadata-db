@@ -9,6 +9,16 @@
   },
   "gender": "female",
   "birth_date": "1972-03-17",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Til (ingen verdens) nytte - Lisbeth Wulff.jpg",
+      "license": "CC BY 3.0",
+      "author": "Gudmund Thai",
+      "width": 626,
+      "height": 833
+    }
+  ],
   "external_ids": {
     "imdb": "nm1295570",
     "tmdb": "562622",
@@ -19,6 +29,11 @@
       "source": "wikidata",
       "id": "Q12324627",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Til (ingen verdens) nytte - Lisbeth Wulff.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -36,6 +51,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

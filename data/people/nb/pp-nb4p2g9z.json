@@ -19,6 +19,16 @@
   "gender": "male",
   "birth_date": "1960-10-02",
   "birth_place": "Ottawa",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Steve Coulter Photo Op Superstar Comic Con Savannah 2025.jpg",
+      "license": "CC BY 4.0",
+      "author": "Super Festivals from Ft. Lauderdale, USA",
+      "width": 1011,
+      "height": 1349
+    }
+  ],
   "external_ids": {
     "imdb": "nm0183548",
     "tmdb": "80619",
@@ -29,6 +39,11 @@
       "source": "wikidata",
       "id": "Q16298556",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Steve Coulter Photo Op Superstar Comic Con Savannah 2025.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -49,6 +64,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

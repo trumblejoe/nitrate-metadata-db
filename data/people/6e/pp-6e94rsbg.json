@@ -23,6 +23,16 @@
   ],
   "gender": "male",
   "birth_date": "1990-01-29",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "39th Tokyo International Film Festival - Ryūtarō Nakagawa.png",
+      "license": "CC BY 4.0",
+      "author": "BuzzFeed Japan",
+      "width": 692,
+      "height": 914
+    }
+  ],
   "external_ids": {
     "imdb": "nm5370875",
     "tmdb": "1406394",
@@ -32,6 +42,11 @@
     {
       "source": "wikidata",
       "id": "Q27150917",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:39th Tokyo International Film Festival - Ryūtarō Nakagawa.png",
       "retrieved": "2026-12-12"
     }
   ],
@@ -50,6 +65,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

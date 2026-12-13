@@ -12,6 +12,16 @@
   "gender": "male",
   "birth_date": "1964-09-20",
   "birth_place": "United States",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Matthew Gross Image.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "ArshiaNav",
+      "width": 3709,
+      "height": 5090
+    }
+  ],
   "external_ids": {
     "imdb": "nm0343445",
     "tmdb": "38938",
@@ -22,6 +32,11 @@
       "source": "wikidata",
       "id": "Q22110414",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Matthew Gross Image.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -42,6 +57,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

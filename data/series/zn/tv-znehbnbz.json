@@ -82,6 +82,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "https://abc.com/shows/911",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "9-1-1 (Ryan Murphy Television series) logo.svg",
+      "license": "Public domain",
+      "author": "20th Television",
+      "width": 310,
+      "height": 129
+    }
+  ],
   "external_ids": {
     "imdb": "tt7235466",
     "tmdb": "75219",
@@ -4536,8 +4546,16 @@
       "title": {
         "en": "Imposter Syndrome"
       },
+      "overview": {
+        "en": "Buck and Eddie's friendship is at odds following their argument over Theo. Meanwhile, the 118 races to the scene of an accident that has been complicated by a good Samaritan."
+      },
       "aired": "2026-11-05",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3789614",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of 9-1-1 episodes",
@@ -4547,6 +4565,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -4580,8 +4601,16 @@
       "title": {
         "en": "Et Tu?"
       },
+      "overview": {
+        "en": "The 118 races to defuse a potentially catastrophic situation on the streets of Los Angeles as Athena is called in for questioning following the death of Detective Ben Hooks."
+      },
       "aired": "2026-11-19",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3791818",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of 9-1-1 episodes",
@@ -4591,6 +4620,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -4797,9 +4829,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "28152",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q30611820",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:9-1-1 (Ryan Murphy Television series) logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -4950,6 +4992,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

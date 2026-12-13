@@ -79,6 +79,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "https://www.syfy.com/haven/about",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Haven (Syfy TV series).svg",
+      "license": "Public domain",
+      "author": "Big Motion Pictures Productions Entertainment One Television Piller/Segan/Shepherd Universal Networks International Canwest Global (season 1) Shaw Media (seasons 2–5)",
+      "width": 766,
+      "height": 272
+    }
+  ],
   "external_ids": {
     "imdb": "tt1519931",
     "tmdb": "33001",
@@ -4303,6 +4313,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Haven (Syfy TV series).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:de",
       "id": "Haven (Fernsehserie)",
       "retrieved": "2026-12-07"
@@ -4416,6 +4431,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

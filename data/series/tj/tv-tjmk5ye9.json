@@ -75,6 +75,16 @@
   "genres": [
     "drama"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Pitt Max series logo.svg",
+      "license": "Public domain",
+      "author": "Original: The Pitt   Vector: BlueCamille",
+      "width": 527,
+      "height": 183
+    }
+  ],
   "external_ids": {
     "imdb": "tt31938062",
     "tmdb": "250307",
@@ -1584,6 +1594,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Pitt Max series logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ذا بت",
       "retrieved": "2026-12-07"
@@ -1719,6 +1734,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

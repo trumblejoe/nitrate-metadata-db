@@ -99,6 +99,16 @@
   ],
   "runtime_minutes": 5,
   "homepage": "https://www.marvel.com/tv-shows/i-am-groot/1",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "I Am Groot Logo.svg",
+      "license": "CC BY-SA 4.0",
+      "author": "Josephzbazin",
+      "width": 512,
+      "height": 327
+    }
+  ],
   "external_ids": {
     "imdb": "tt13623148",
     "tmdb": "232125",
@@ -432,6 +442,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:I Am Groot Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أنا غروت",
       "retrieved": "2026-12-07"
@@ -585,6 +600,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

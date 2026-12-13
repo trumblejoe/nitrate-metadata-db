@@ -89,6 +89,16 @@
   ],
   "runtime_minutes": 21,
   "homepage": "http://www.nbc.com/My_Name_Is_Earl/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "My Name is Earl (20th Century Fox Television) logo.svg",
+      "license": "Public domain",
+      "author": "20th Century Fox Television",
+      "width": 363,
+      "height": 218
+    }
+  ],
   "external_ids": {
     "imdb": "tt0460091",
     "tmdb": "2317",
@@ -5296,6 +5306,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:My Name is Earl (20th Century Fox Television) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "اسمي إيرل",
       "retrieved": "2026-12-07"
@@ -5439,6 +5454,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

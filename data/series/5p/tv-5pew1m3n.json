@@ -82,6 +82,16 @@
     "drama"
   ],
   "homepage": "https://www.nbc.com/manifest",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Manifest (Jeff Rake Productions TV series) text logo.webp",
+      "license": "Public domain",
+      "author": "Jeff Rake Productions",
+      "width": 520,
+      "height": 59
+    }
+  ],
   "external_ids": {
     "imdb": "tt8421350",
     "tmdb": "79696",
@@ -833,12 +843,20 @@
         "zh": "進場淨空",
         "zh-Hant": "進場淨空"
       },
+      "overview": {
+        "en": "Still reeling from the shocking outcome of Cal's calling, Michaela digs deeper into her connection with a mysterious stranger. After a close call with Major's henchmen, Ben finds himself facing a terrifying new threat that is growing exponentially. Meanwhile Saanvi has new data to mine, and she's more than happy to dig into it until the threat arrives at her doorstep as well."
+      },
       "aired": "2019-01-28",
       "runtime_minutes": 43,
       "external_ids": {
         "wikidata": "Q138005324"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1580458",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q138005324",
@@ -856,6 +874,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "runtime_minutes": {
           "source": "wikidata"
@@ -3462,9 +3483,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "31365",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q53406553",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Manifest (Jeff Rake Productions TV series) text logo.webp",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -3600,6 +3631,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

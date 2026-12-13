@@ -34,6 +34,10 @@
     "action"
   ],
   "homepage": "https://thebeast.movie/",
+  "content_ratings": {
+    "ES": "18",
+    "HU": "16"
+  },
   "external_ids": {
     "imdb": "tt29256561",
     "tmdb": "1185344",
@@ -84,6 +88,12 @@
     }
   ],
   "provenance": {
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },

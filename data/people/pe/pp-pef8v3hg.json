@@ -22,6 +22,16 @@
   "gender": "male",
   "birth_date": "1976-06-14",
   "birth_place": "Paris",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "DanLevy04.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Manuguf",
+      "width": 2160,
+      "height": 3056
+    }
+  ],
   "external_ids": {
     "imdb": "nm1776887",
     "tmdb": "66867",
@@ -31,6 +41,11 @@
     {
       "source": "wikidata",
       "id": "Q3013131",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:DanLevy04.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -52,6 +67,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

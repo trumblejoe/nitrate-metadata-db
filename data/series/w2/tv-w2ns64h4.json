@@ -245,6 +245,16 @@
     "comedy"
   ],
   "runtime_minutes": 22,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Os padrinhos mágicos logo.png",
+      "license": "CC BY-SA 4.0",
+      "author": "GuilhermeLL",
+      "width": 201,
+      "height": 106
+    }
+  ],
   "external_ids": {
     "imdb": "tt0235918",
     "tmdb": "4630",
@@ -10170,6 +10180,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Os padrinhos mágicos logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الوالدان السحريان",
       "retrieved": "2026-12-07"
@@ -10330,6 +10345,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

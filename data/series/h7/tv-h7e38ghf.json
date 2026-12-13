@@ -100,6 +100,16 @@
     "science_fiction"
   ],
   "homepage": "http://www.cartoonnetwork.com/ben-10/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Ben 10 reboot logo.png",
+      "license": "Public domain",
+      "author": "Cartoon Network",
+      "width": 234,
+      "height": 237
+    }
+  ],
   "external_ids": {
     "imdb": "tt6148376",
     "tmdb": "68295",
@@ -8388,6 +8398,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Ben 10 reboot logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بن 10 (مسلسل 2016)",
       "retrieved": "2026-12-07"
@@ -8521,6 +8536,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

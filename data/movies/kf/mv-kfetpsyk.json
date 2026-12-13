@@ -76,6 +76,10 @@
     "biography",
     "drama"
   ],
+  "content_ratings": {
+    "HU": "16",
+    "IE": "15A"
+  },
   "external_ids": {
     "imdb": "tt37363222",
     "tmdb": "1599230",
@@ -239,6 +243,12 @@
     }
   ],
   "provenance": {
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },

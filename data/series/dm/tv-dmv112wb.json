@@ -82,6 +82,24 @@
     "comedy"
   ],
   "homepage": "http://www.fxnetworks.com/shows/originals/angermanagement/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Anger Management.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 642,
+      "height": 332
+    },
+    {
+      "kind": "logo",
+      "file": "Anger Management (Revolution Studios TV series).svg",
+      "license": "Public domain",
+      "author": "Many production studios, like Lionsgate TV and Revolution Studios",
+      "width": 253,
+      "height": 96
+    }
+  ],
   "external_ids": {
     "imdb": "tt1986770",
     "tmdb": "42878",
@@ -5309,6 +5327,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Anger Management (Revolution Studios TV series).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Anger Management.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Kurz sebeovládání",
       "retrieved": "2026-12-07"
@@ -5437,6 +5465,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

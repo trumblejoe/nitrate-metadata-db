@@ -101,6 +101,10 @@
     "fantasy"
   ],
   "runtime_minutes": 425,
+  "content_ratings": {
+    "DE": "12",
+    "NL": "12"
+  },
   "external_ids": {
     "imdb": "tt0207275",
     "tmdb": "40546",
@@ -217,7 +221,221 @@
       "role": "composer"
     }
   ],
+  "episodes": [
+    {
+      "id": "ep-yf666t8q",
+      "title": {
+        "en": "Part One"
+      },
+      "overview": {
+        "en": "Virginia and Tony go on with their normal Manhattan lives while Relish the Troll wreaks havoc in Snow White's kingdom. Tony and Virginia land in the 4th kingdom and start their 10 kingdoms-encompassing fantastical journey."
+      },
+      "aired": "2000-02-27",
+      "runtime_minutes": 120,
+      "external_ids": {
+        "tvmaze": "101311"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "101311",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-z3nwcv5g",
+      "title": {
+        "en": "Part Two"
+      },
+      "overview": {
+        "en": "Wolf, realizing his love for Virginia, decides to free her from the Trolls who have abducted her. Tony, too, must figure out a plan to escape prison."
+      },
+      "aired": "2000-03-05",
+      "runtime_minutes": 120,
+      "external_ids": {
+        "tvmaze": "101313"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "101313",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-5zy3vdmg",
+      "title": {
+        "en": "Part Three"
+      },
+      "overview": {
+        "en": "Virginia has been captured again and Tony and Wolf need to find a magic axe that will break a curse on her. Magic birds also help them to find the Hunstman and Acorn the Dwarf. However, they need to leave for Little Lamb Village looking for the mirror."
+      },
+      "aired": "2000-03-12",
+      "runtime_minutes": 120,
+      "external_ids": {
+        "tvmaze": "101315"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "101315",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-803ec8xh",
+      "title": {
+        "en": "Part Four"
+      },
+      "overview": {
+        "en": "In Kissing Town, everyone gambles so that they can buy back the Mirror. Wolf wins big but spends the winnings on useless presents for Virginia, and the Huntsman finally outbids him. Wolf then tries to come up with a plan to save the Prince."
+      },
+      "aired": "2000-03-19",
+      "runtime_minutes": 120,
+      "external_ids": {
+        "tvmaze": "101317"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "101317",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-m6qngbj8",
+      "title": {
+        "en": "Part Five"
+      },
+      "overview": {
+        "en": "Virginia and Tony are captured and the Evil Queen plans to kill all the guests. But right then, Queen Cinderella arrives and decides to question the fake Wendell. Can she save the day?"
+      },
+      "aired": "2000-03-26",
+      "runtime_minutes": 120,
+      "external_ids": {
+        "tvmaze": "101319"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "101319",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    }
+  ],
+  "orderings": {
+    "aired": {
+      "type": "aired",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-yf666t8q",
+            "ep-z3nwcv5g",
+            "ep-5zy3vdmg",
+            "ep-803ec8xh",
+            "ep-m6qngbj8"
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
+    {
+      "source": "tvmaze",
+      "id": "1051",
+      "retrieved": "2026-12-12"
+    },
     {
       "source": "wikidata",
       "id": "Q890343",
@@ -308,6 +526,12 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -340,6 +564,9 @@
     },
     "networks": {
       "source": "wikidata"
+    },
+    "orderings.aired": {
+      "source": "tvmaze"
     },
     "original_language": {
       "source": "wikidata"

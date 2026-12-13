@@ -135,6 +135,16 @@
     "adventure"
   ],
   "homepage": "https://winxclub.com/en",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Winx Club Nickelodeon Logo.svg",
+      "license": "Public domain",
+      "author": "Viacom",
+      "width": 950,
+      "height": 750
+    }
+  ],
   "external_ids": {
     "imdb": "tt0421482",
     "tmdb": "1848",
@@ -6937,6 +6947,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Winx Club Nickelodeon Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "نادي وينكس",
       "retrieved": "2026-12-07"
@@ -7105,6 +7120,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -52,6 +52,16 @@
   "biography": {
     "en": "Ben Mezrich ( MEZ-rik; born February 7, 1969) is an American author."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Ben Mezrich 2011.jpg",
+      "license": "CC BY 2.0",
+      "author": "Dan Moyle",
+      "width": 713,
+      "height": 853
+    }
+  ],
   "external_ids": {
     "imdb": "nm0583826",
     "tmdb": "54418",
@@ -62,6 +72,11 @@
       "source": "wikidata",
       "id": "Q2481000",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Ben Mezrich 2011.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -90,6 +105,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

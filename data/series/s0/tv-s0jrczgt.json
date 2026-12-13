@@ -107,6 +107,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://pbskids.org/wildkratts/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Logo de Wild Kratts.svg",
+      "license": "Public domain",
+      "author": "Shrekiolous",
+      "width": 512,
+      "height": 502
+    }
+  ],
   "external_ids": {
     "imdb": "tt1807859",
     "tmdb": "35094",
@@ -5682,6 +5692,9 @@
       "title": {
         "en": "Mystery of the North Pole Penguins?"
       },
+      "overview": {
+        "en": "The Wild Kratts help stranded penguins in the Arctic."
+      },
       "aired": "2017-07-25",
       "external_ids": {
         "imdb": "tt7950218",
@@ -5703,6 +5716,11 @@
       ],
       "sources": [
         {
+          "source": "tvmaze",
+          "id": "1245799",
+          "retrieved": "2026-12-12"
+        },
+        {
           "source": "wikidata",
           "id": "Q114459963",
           "retrieved": "2026-12-07"
@@ -5721,6 +5739,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5730,6 +5751,9 @@
       "id": "ep-0z0v512n",
       "title": {
         "en": "Temple of Tigers"
+      },
+      "overview": {
+        "en": "The Kratts search for the tiger, the world's most powerful wildcat."
       },
       "aired": "2017-07-27",
       "external_ids": {
@@ -5752,6 +5776,11 @@
       ],
       "sources": [
         {
+          "source": "tvmaze",
+          "id": "1245800",
+          "retrieved": "2026-12-12"
+        },
+        {
           "source": "wikidata",
           "id": "Q114466083",
           "retrieved": "2026-12-07"
@@ -5769,6 +5798,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -6319,6 +6351,9 @@
       "title": {
         "en": "The Fourth Bald Eagle"
       },
+      "overview": {
+        "en": "The Kratts are adventuring with bald eagles in Alaska, meanwhile Gourmand is trying to cook bald eagle eggs."
+      },
       "aired": "2019-01-21",
       "external_ids": {
         "imdb": "tt9502410",
@@ -6340,6 +6375,11 @@
       ],
       "sources": [
         {
+          "source": "tvmaze",
+          "id": "1595473",
+          "retrieved": "2026-12-12"
+        },
+        {
           "source": "wikidata",
           "id": "Q114508905",
           "retrieved": "2026-12-07"
@@ -6358,6 +6398,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -6367,6 +6410,9 @@
       "id": "ep-z9m52m0m",
       "title": {
         "en": "The Erminator"
+      },
+      "overview": {
+        "en": "Martin encounters an ermine and learns what it takes to survive in a very harsh environment."
       },
       "aired": "2019-01-22",
       "external_ids": {
@@ -6389,6 +6435,11 @@
       ],
       "sources": [
         {
+          "source": "tvmaze",
+          "id": "1595474",
+          "retrieved": "2026-12-12"
+        },
+        {
           "source": "wikidata",
           "id": "Q114545723",
           "retrieved": "2026-12-07"
@@ -6407,6 +6458,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -6416,6 +6470,9 @@
       "id": "ep-a5h81155",
       "title": {
         "en": "Hercules - The Giant Beetle"
+      },
+      "overview": {
+        "en": "While on a mission to investigate the exoskeletons of the Atlas and Hercules beetles, the Hercules beetle is accidentally enlarged. Now the Wild Kratts are faced with a new mission to shrink the giant beetle!"
       },
       "aired": "2019-01-23",
       "external_ids": {
@@ -6438,6 +6495,11 @@
       ],
       "sources": [
         {
+          "source": "tvmaze",
+          "id": "1596198",
+          "retrieved": "2026-12-12"
+        },
+        {
           "source": "wikidata",
           "id": "Q114480719",
           "retrieved": "2026-12-07"
@@ -6455,6 +6517,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -6599,9 +6664,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "9188",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q2875960",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Logo de Wild Kratts.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -6702,6 +6777,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

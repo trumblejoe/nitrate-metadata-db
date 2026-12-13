@@ -24,6 +24,16 @@
   "biography": {
     "en": "Jeff McCracken (born September 12, 1952) is an American actor, director, producer, and artist."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Artist in NYC.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mrjeffmcc",
+      "width": 144,
+      "height": 230
+    }
+  ],
   "external_ids": {
     "imdb": "nm0566841",
     "tmdb": "1212081",
@@ -34,6 +44,11 @@
       "source": "wikidata",
       "id": "Q6174464",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Artist in NYC.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -62,6 +77,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

@@ -82,6 +82,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://www.cbs.com/primetime/mike_and_molly/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Mike-and-molly-13.jpg",
+      "license": "Public domain",
+      "author": "Warner Bros Television",
+      "width": 1440,
+      "height": 1080
+    }
+  ],
   "external_ids": {
     "imdb": "tt1608180",
     "tmdb": "32709",
@@ -8284,6 +8294,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Mike-and-molly-13.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "مايك ومولي",
       "retrieved": "2026-12-12"
@@ -8412,6 +8427,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -181,6 +181,16 @@
       "key": "NdvqHc56lE0"
     }
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Dune part three title with orange awesome background.jpg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 768,
+      "height": 413
+    }
+  ],
   "collection": {
     "name": {
       "ar": "كثيب",
@@ -199,6 +209,13 @@
       "tmdb": "726871",
       "wikidata": "Q109300883"
     }
+  },
+  "content_ratings": {
+    "BR": "14",
+    "HU": "16",
+    "IE": "12A",
+    "MX": "B",
+    "US": "PG-13"
   },
   "external_ids": {
     "imdb": "tt31378509",
@@ -259,6 +276,11 @@
     {
       "source": "wikidata",
       "id": "Q124714245",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Dune part three title with orange awesome background.jpg",
       "retrieved": "2026-12-12"
     },
     {
@@ -379,6 +401,21 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -396,6 +433,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

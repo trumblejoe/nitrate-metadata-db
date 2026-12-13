@@ -36,6 +36,10 @@
     "history",
     "sport"
   ],
+  "content_ratings": {
+    "HU": "16",
+    "IE": "15A"
+  },
   "external_ids": {
     "imdb": "tt30135000",
     "tmdb": "1447885",
@@ -183,6 +187,12 @@
     }
   ],
   "provenance": {
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },

@@ -78,6 +78,24 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://www.nbc.com/chicago-med",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Chicago-Med Logo.svg",
+      "license": "Public domain",
+      "author": "NBC",
+      "width": 1200,
+      "height": 781
+    },
+    {
+      "kind": "logo",
+      "file": "Chicago-Med Logo (2).svg",
+      "license": "Public domain",
+      "author": "NBCUniversal Media, LLC",
+      "width": 1200,
+      "height": 196
+    }
+  ],
   "external_ids": {
     "imdb": "tt4655480",
     "tmdb": "62650",
@@ -10826,7 +10844,15 @@
       "title": {
         "en": "Last Christmas I Gave You My Heart..."
       },
+      "overview": {
+        "en": "Archer helps a neglected vet. Goodwin enlists the expertise of a familiar face when a young patient's medical condition rapidly deteriorates. An unexpected event puts life-saving care in jeopardy."
+      },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3806423",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of Chicago Med episodes",
@@ -10834,6 +10860,9 @@
         }
       ],
       "provenance": {
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikipedia:en"
         }
@@ -11129,9 +11158,24 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "2246",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q19848860",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Chicago-Med Logo (2).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Chicago-Med Logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -11272,6 +11316,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

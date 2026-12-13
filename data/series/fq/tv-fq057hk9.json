@@ -156,6 +156,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://www.nbc.com/Heroes",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Heroes (NBC television series) logo.svg",
+      "license": "Public domain",
+      "author": "Universal Television",
+      "width": 409,
+      "height": 92
+    }
+  ],
   "external_ids": {
     "imdb": "tt0813715",
     "tmdb": "1639",
@@ -6427,6 +6437,7 @@
         "zh-Hant": "跳下、推下、墜落"
       },
       "overview": {
+        "en": "Peter uses his abilities for good, but he is soon called upon to aid an old friend. While the heroes adjust to their new surroundings, a mysterious carnival clan, led by ringleader Samuel sets their sights on familiar faces.",
         "es": "Jump, Push, Fall es una extensión del primer episodio de la cuarta temporada de Héroes: Orientation. Además de que se transmitió el mismo día del estreno de la temporada, y no ser confirmado como el segundo episodio oficial."
       },
       "aired": "2009-09-21",
@@ -6434,6 +6445,11 @@
         "wikidata": "Q6457601"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "10800",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q6457601",
@@ -6451,6 +6467,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "overview.es": {
           "source": "wikipedia:es"
@@ -8510,9 +8529,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "134",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q83401",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Heroes (NBC television series) logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -8688,6 +8717,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

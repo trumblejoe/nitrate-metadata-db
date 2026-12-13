@@ -99,6 +99,24 @@
     "comedy"
   ],
   "homepage": "https://abc.com/shows/modern-family",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Modern Family Title.svg",
+      "license": "Public domain",
+      "author": "Modern Family",
+      "width": 445,
+      "height": 90
+    },
+    {
+      "kind": "logo",
+      "file": "شعار مسلسل مودرن فاميلي.png",
+      "license": "Public domain",
+      "author": "ديزني+",
+      "width": 251,
+      "height": 156
+    }
+  ],
   "external_ids": {
     "imdb": "tt1442437",
     "tmdb": "1421",
@@ -16474,6 +16492,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Modern Family Title.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:شعار مسلسل مودرن فاميلي.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "مودرن فاميلي",
       "retrieved": "2026-12-07"
@@ -16642,6 +16670,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -33,6 +33,16 @@
   "gender": "male",
   "birth_date": "1968-11-23",
   "birth_place": "Hamburg",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "4541Nicolas König.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Udo Grimberg",
+      "width": 2944,
+      "height": 3872
+    }
+  ],
   "external_ids": {
     "imdb": "nm0477909",
     "tmdb": "22702",
@@ -43,6 +53,11 @@
       "source": "wikidata",
       "id": "Q22575",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:4541Nicolas König.JPG",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -63,6 +78,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

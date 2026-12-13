@@ -4,6 +4,16 @@
     "en": "Princess Daazhraii Johnson"
   },
   "gender": "female",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Princess Daazhraii Johnson at SIFF 2026 02.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Joe Peacock",
+      "width": 4613,
+      "height": 6315
+    }
+  ],
   "external_ids": {
     "imdb": "nm2037338",
     "tmdb": "116231",
@@ -13,6 +23,11 @@
     {
       "source": "wikidata",
       "id": "Q139893790",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Princess Daazhraii Johnson at SIFF 2026 02.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -28,6 +43,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

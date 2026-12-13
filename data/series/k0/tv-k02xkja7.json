@@ -73,6 +73,16 @@
     "thriller"
   ],
   "homepage": "https://www.hbomax.com/raised-by-wolves",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Raised by Wolves logotype.png",
+      "license": "Public domain",
+      "author": "Aaron Guzikowski",
+      "width": 8000,
+      "height": 4380
+    }
+  ],
   "external_ids": {
     "imdb": "tt9170108",
     "tmdb": "85723",
@@ -508,8 +518,16 @@
       "title": {
         "en": "Seven"
       },
+      "overview": {
+        "en": "While the collective is tasked with hunting down the serpent, Mother is left to reconcile complicated emotions. Convinced that it will aid his cause, Marcus sets out to find the creature before the atheists do."
+      },
       "aired": "2022-02-03",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2268214",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "Raised by Wolves (American TV series)",
@@ -519,6 +537,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -530,8 +551,16 @@
       "title": {
         "en": "Good Creatures"
       },
+      "overview": {
+        "en": "Upon learning that the serpent is nonviolent, Mother fiercely protects it, while Father busies himself with the regeneration of a new android. Endowed with mysterious new powers, Marcus grows his congregation."
+      },
       "aired": "2022-02-10",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2268215",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "Raised by Wolves (American TV series)",
@@ -541,6 +570,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -552,8 +584,16 @@
       "title": {
         "en": "Control"
       },
+      "overview": {
+        "en": "After the Trust uses the children to strike back against Marcus, Mother takes matters into her own hands, and Father has a breakthrough."
+      },
       "aired": "2022-02-17",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2268216",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "Raised by Wolves (American TV series)",
@@ -563,6 +603,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -602,8 +645,16 @@
       "title": {
         "en": "The Tree"
       },
+      "overview": {
+        "en": "While Mother is distracted by the imminent birth of Tempest's baby, Sue and Paul make plans to free Marcus and plant the tree – but are met with a horrifying discovery"
+      },
       "aired": "2022-03-03",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2270846",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "Raised by Wolves (American TV series)",
@@ -613,6 +664,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -624,8 +678,16 @@
       "title": {
         "en": "Feeding"
       },
+      "overview": {
+        "en": "A reeling Marcus and Paul join forces with Mother to disarm the newly weaponized serpent before it wreaks unimaginable havoc."
+      },
       "aired": "2022-03-10",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2286182",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "Raised by Wolves (American TV series)",
@@ -635,6 +697,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -707,9 +772,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "39013",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q60747802",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Raised by Wolves logotype.png",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -842,6 +917,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

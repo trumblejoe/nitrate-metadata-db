@@ -177,6 +177,16 @@
     "drama",
     "thriller"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "13 Reasons Why.png",
+      "license": "Public domain",
+      "author": "Netflix",
+      "width": 999,
+      "height": 93
+    }
+  ],
   "external_ids": {
     "imdb": "tt1837492",
     "tmdb": "66788",
@@ -2950,6 +2960,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:13 Reasons Why.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ثلاثة عشر سببا (مسلسل)",
       "retrieved": "2026-12-06"
@@ -3115,6 +3130,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

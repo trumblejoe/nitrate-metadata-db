@@ -86,6 +86,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "https://www.fxnetworks.com/shows/archer",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Archer 2009 logo.svg",
+      "license": "Public domain",
+      "author": "Uploaded to Commons by Xeworlebi , self created",
+      "width": 1000,
+      "height": 189
+    }
+  ],
   "external_ids": {
     "imdb": "tt1486217",
     "tmdb": "10283",
@@ -7100,6 +7110,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Archer 2009 logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "آرشر (مسلسل)",
       "retrieved": "2026-12-07"
@@ -7238,6 +7253,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

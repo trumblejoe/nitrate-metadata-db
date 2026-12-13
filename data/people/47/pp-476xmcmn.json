@@ -20,6 +20,16 @@
   "gender": "male",
   "birth_date": "1956",
   "birth_place": "England",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Jerome Blake at Brussels Comic Con 2019 (46875083834).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Miguel Discart",
+      "width": 3492,
+      "height": 4895
+    }
+  ],
   "external_ids": {
     "imdb": "nm0086592",
     "tmdb": "589398",
@@ -29,6 +39,11 @@
     {
       "source": "wikidata",
       "id": "Q3177404",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Jerome Blake at Brussels Comic Con 2019 (46875083834).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -50,6 +65,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

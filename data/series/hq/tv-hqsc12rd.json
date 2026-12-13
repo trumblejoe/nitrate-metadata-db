@@ -243,6 +243,16 @@
     "crime",
     "drama"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Csi miami logo.svg",
+      "license": "Public domain",
+      "author": "Snaevar",
+      "width": 190,
+      "height": 81
+    }
+  ],
   "external_ids": {
     "imdb": "tt0313043",
     "tmdb": "1620",
@@ -15364,6 +15374,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Csi miami logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "سي إس آي: ميامي",
       "retrieved": "2026-12-06"
@@ -15524,6 +15539,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

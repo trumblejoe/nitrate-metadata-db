@@ -75,6 +75,16 @@
     "comedy"
   ],
   "homepage": "https://abc.com/shows/abbott-elementary",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Abbott Elementary logo.svg",
+      "license": "Public domain",
+      "author": "20th Television and Warner Bros. Entertainment",
+      "width": 1000,
+      "height": 441
+    }
+  ],
   "external_ids": {
     "imdb": "tt14218830",
     "tmdb": "125935",
@@ -3223,8 +3233,16 @@
       "title": {
         "en": "One Hundred"
       },
+      "overview": {
+        "en": "The Abbott Elementary staff chaperones the step team on a memorable trip to Disneyland Resort."
+      },
       "aired": "2026-12-02",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3796394",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "Abbott Elementary season 6",
@@ -3234,6 +3252,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -3245,8 +3266,16 @@
       "title": {
         "en": "Parents"
       },
+      "overview": {
+        "en": "Jacob's parents visit for the holidays, while Barbara contends with some of her students falling behind."
+      },
       "aired": "2026-12-09",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3797469",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "Abbott Elementary season 6",
@@ -3256,6 +3285,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -3998,8 +4030,18 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "55350",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q107072019",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Abbott Elementary logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -4141,6 +4183,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

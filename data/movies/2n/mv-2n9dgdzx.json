@@ -89,6 +89,14 @@
     "drama",
     "romance"
   ],
+  "content_ratings": {
+    "DE": "12",
+    "GB": "15",
+    "IE": "15A",
+    "JP": "R15+",
+    "KR": "Restricted Screening",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt37803364",
     "tmdb": "1483525",
@@ -224,6 +232,24 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
       "source": "wikidata"
     },
     "countries": {

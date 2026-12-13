@@ -127,6 +127,16 @@
     "comedy"
   ],
   "homepage": "http://www.annoyingorange.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Annoying Orange logo.svg",
+      "license": "Public domain",
+      "author": "Dane Boe (presumido)",
+      "width": 410,
+      "height": 157
+    }
+  ],
   "external_ids": {
     "imdb": "tt1715368",
     "tmdb": "106768",
@@ -5903,6 +5913,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Annoying Orange logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "البرتقالة المزعجة",
       "retrieved": "2026-12-07"
@@ -6051,6 +6066,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

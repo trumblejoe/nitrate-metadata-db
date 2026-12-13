@@ -100,6 +100,16 @@
     "drama"
   ],
   "homepage": "https://thesandman.com",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Sandman logo.png",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 320,
+      "height": 320
+    }
+  ],
   "external_ids": {
     "imdb": "tt1751634",
     "tmdb": "90802",
@@ -1143,6 +1153,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Sandman logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "رجل الرمل (مسلسل)",
       "retrieved": "2026-12-06"
@@ -1291,6 +1306,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

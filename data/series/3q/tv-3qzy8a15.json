@@ -163,6 +163,24 @@
     "adventure"
   ],
   "runtime_minutes": 42,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Supernatural (Warner Bros. Television) logo.svg",
+      "license": "Public domain",
+      "author": "Warner Bros. Television",
+      "width": 1110,
+      "height": 95
+    },
+    {
+      "kind": "logo",
+      "file": "Supernatural (Warner Bros. Television) logo.webp",
+      "license": "Public domain",
+      "author": "Warner Bros. Television",
+      "width": 1110,
+      "height": 95
+    }
+  ],
   "external_ids": {
     "imdb": "tt0460681",
     "tmdb": "1622",
@@ -21740,6 +21758,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Supernatural (Warner Bros. Television) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Supernatural (Warner Bros. Television) logo.webp",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "خارق للطبيعة (مسلسل)",
       "retrieved": "2026-12-06"
@@ -21900,6 +21928,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

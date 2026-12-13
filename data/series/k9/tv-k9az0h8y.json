@@ -125,6 +125,16 @@
     "fantasy",
     "adventure"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Harry Potter TV series logo.png",
+      "license": "Public domain",
+      "author": "HBO Max",
+      "width": 1000,
+      "height": 480
+    }
+  ],
   "external_ids": {
     "imdb": "tt13918446",
     "tmdb": "224377",
@@ -377,6 +387,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Harry Potter TV series logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "هاري بوتر (مسلسل)",
       "retrieved": "2026-12-06"
@@ -527,6 +542,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

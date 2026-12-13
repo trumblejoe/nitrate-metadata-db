@@ -81,6 +81,16 @@
     "drama"
   ],
   "runtime_minutes": 43,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Rookie Blue.svg",
+      "license": "Public domain",
+      "author": "13thstreet.de",
+      "width": 1056,
+      "height": 191
+    }
+  ],
   "external_ids": {
     "imdb": "tt1442065",
     "tmdb": "31585",
@@ -3828,6 +3838,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Rookie Blue.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:da",
       "id": "Rookie Blue",
       "retrieved": "2026-12-12"
@@ -3948,6 +3963,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

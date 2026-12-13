@@ -19,6 +19,16 @@
   "gender": "male",
   "birth_date": "1976",
   "birth_place": "Bern",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Stefan Brunner, Drehbuchautor und Regisseur.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "InaKel",
+      "width": 4000,
+      "height": 2661
+    }
+  ],
   "external_ids": {
     "imdb": "nm1917922",
     "tmdb": "1490346",
@@ -28,6 +38,11 @@
     {
       "source": "wikidata",
       "id": "Q99395245",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Stefan Brunner, Drehbuchautor und Regisseur.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -49,6 +64,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

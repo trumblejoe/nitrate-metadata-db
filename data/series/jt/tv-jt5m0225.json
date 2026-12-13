@@ -118,6 +118,16 @@
     "comedy",
     "thriller"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Pluribus Logo.svg",
+      "license": "Public domain",
+      "author": "Apple Inc.",
+      "width": 7323,
+      "height": 1257
+    }
+  ],
   "external_ids": {
     "imdb": "tt22202452",
     "tmdb": "225171",
@@ -762,6 +772,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Pluribus Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بلوريبوس",
       "retrieved": "2026-12-06"
@@ -897,6 +912,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

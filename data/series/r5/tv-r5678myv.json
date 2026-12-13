@@ -96,6 +96,16 @@
   ],
   "runtime_minutes": 57,
   "homepage": "https://www.sho.com/shameless",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Shameless (John Wells Productions TV series) logo.svg",
+      "license": "Public domain",
+      "author": "John Wells Production",
+      "width": 1448,
+      "height": 256
+    }
+  ],
   "external_ids": {
     "imdb": "tt1586680",
     "tmdb": "34307",
@@ -8313,6 +8323,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Shameless (John Wells Productions TV series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بلا خجل (مسلسل أمريكي)",
       "retrieved": "2026-12-06"
@@ -8461,6 +8476,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

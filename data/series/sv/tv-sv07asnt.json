@@ -155,6 +155,24 @@
     "comedy"
   ],
   "runtime_minutes": 45,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Moonlighting (ABC TV Series) logo.svg",
+      "license": "Public domain",
+      "author": "ABC / Picturemaker Productions / Circle M Productions",
+      "width": 2177,
+      "height": 256
+    },
+    {
+      "kind": "logo",
+      "file": "Moonlightinglogo.svg",
+      "license": "CC0",
+      "author": "Supertoni123",
+      "width": 512,
+      "height": 288
+    }
+  ],
   "external_ids": {
     "imdb": "tt0088571",
     "tmdb": "1998",
@@ -3417,6 +3435,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Moonlighting (ABC TV Series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Moonlightinglogo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ضوء القمر (مسلسل)",
       "retrieved": "2026-12-06"
@@ -3557,6 +3585,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

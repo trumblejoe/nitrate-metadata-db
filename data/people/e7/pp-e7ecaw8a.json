@@ -12,6 +12,16 @@
   "gender": "male",
   "birth_date": "1981",
   "birth_place": "Helsinki",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Jasper Pääkkönen, Lena Olin, Lasse Hallström and Andrei Alén at THE FREYAS in Helsinki, Finland, 2026 (cropped; Alén).jpg",
+      "license": "CC BY 4.0",
+      "author": "Diana Ringo",
+      "width": 1397,
+      "height": 1932
+    }
+  ],
   "external_ids": {
     "imdb": "nm4347894",
     "tmdb": "1130006",
@@ -21,6 +31,11 @@
     {
       "source": "wikidata",
       "id": "Q48333114",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Jasper Pääkkönen, Lena Olin, Lasse Hallström and Andrei Alén at THE FREYAS in Helsinki, Finland, 2026 (cropped; Alén).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -42,6 +57,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

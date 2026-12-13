@@ -208,6 +208,16 @@
     "family"
   ],
   "homepage": "https://frozen.disney.com",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Frozen Logo Black.svg",
+      "license": "Public domain",
+      "author": "amazon",
+      "width": 270,
+      "height": 97
+    }
+  ],
   "collection": {
     "name": {
       "ar": "أفلام استديوهات والت ديزني للرسوم المتحركة",
@@ -225,6 +235,21 @@
     "external_ids": {
       "wikidata": "Q56070713"
     }
+  },
+  "content_ratings": {
+    "BR": "L",
+    "DE": "0",
+    "DK": "7",
+    "ES": "A",
+    "FR": "U",
+    "GB": "PG",
+    "HU": "6",
+    "IE": "G",
+    "JP": "G",
+    "MX": "AA",
+    "NL": "6",
+    "RO": "AG",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt2294629",
@@ -269,6 +294,11 @@
     {
       "source": "wikidata",
       "id": "Q246283",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Frozen Logo Black.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -414,6 +444,45 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -434,6 +503,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

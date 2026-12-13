@@ -76,6 +76,10 @@
     "children"
   ],
   "runtime_minutes": 150,
+  "content_ratings": {
+    "DE": "6",
+    "DK": "7"
+  },
   "external_ids": {
     "imdb": "tt0164993",
     "wikidata": "Q660237"
@@ -256,6 +260,12 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
       "source": "wikidata"
     },
     "countries": {

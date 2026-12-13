@@ -70,6 +70,16 @@
   "biography": {
     "en": "Caitlyn Marie Jenner (born William Bruce Jenner; October 28, 1949) is an American media personality and retired Olympic gold medal-winning decathlete."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Caitlyn Jenner.jpeg",
+      "license": "Public domain",
+      "author": "US Mission to the UN",
+      "width": 630,
+      "height": 633
+    }
+  ],
   "external_ids": {
     "imdb": "nm0421063",
     "tmdb": "181465",
@@ -80,6 +90,11 @@
       "source": "wikidata",
       "id": "Q365144",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Caitlyn Jenner.jpeg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -108,6 +123,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

@@ -115,6 +115,16 @@
   ],
   "runtime_minutes": 60,
   "homepage": "http://www.bbc.co.uk/programmes/b045fz8r",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Peaky Blinders Logo.png",
+      "license": "Public domain",
+      "author": "Netflix",
+      "width": 1000,
+      "height": 566
+    }
+  ],
   "external_ids": {
     "imdb": "tt2442560",
     "tmdb": "60574",
@@ -2243,6 +2253,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Peaky Blinders Logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بيكي بلايندرز (مسلسل)",
       "retrieved": "2026-12-06"
@@ -2406,6 +2421,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

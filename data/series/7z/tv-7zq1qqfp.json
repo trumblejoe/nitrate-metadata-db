@@ -99,6 +99,16 @@
     "comedy",
     "drama"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Heartstopper.png",
+      "license": "Public domain",
+      "author": "Netflix",
+      "width": 918,
+      "height": 205
+    }
+  ],
   "external_ids": {
     "imdb": "tt10638036",
     "tmdb": "124834",
@@ -988,6 +998,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Heartstopper.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "هارت ستوبر",
       "retrieved": "2026-12-06"
@@ -1148,6 +1163,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

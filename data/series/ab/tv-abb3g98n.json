@@ -279,6 +279,16 @@
     "drama"
   ],
   "runtime_minutes": 45,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Buffy the vampire slayer.svg",
+      "license": "Public domain",
+      "author": "Snaevar",
+      "width": 210,
+      "height": 140
+    }
+  ],
   "external_ids": {
     "imdb": "tt0118276",
     "tmdb": "95",
@@ -14750,6 +14760,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Buffy the vampire slayer.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بافي قاتلة مصاصي الدماء",
       "retrieved": "2026-12-06"
@@ -14945,6 +14960,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

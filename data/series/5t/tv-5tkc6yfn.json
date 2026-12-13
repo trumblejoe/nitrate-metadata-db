@@ -87,6 +87,9 @@
     "drama",
     "sport"
   ],
+  "content_ratings": {
+    "BR": "16"
+  },
   "external_ids": {
     "imdb": "tt10048342",
     "tmdb": "87739",
@@ -911,6 +914,9 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.BR": {
       "source": "wikidata"
     },
     "countries": {

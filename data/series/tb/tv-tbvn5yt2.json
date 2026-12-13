@@ -123,6 +123,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "https://www.nbc.com/the-office",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Office US logo.svg",
+      "license": "Public domain",
+      "author": "Jo9100",
+      "width": 500,
+      "height": 85
+    }
+  ],
   "external_ids": {
     "imdb": "tt0386676",
     "tmdb": "2316",
@@ -13751,6 +13761,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Office US logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "المكتب (مسلسل أمريكي)",
       "retrieved": "2026-12-07"
@@ -13919,6 +13934,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

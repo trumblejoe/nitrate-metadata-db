@@ -121,6 +121,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "https://www.adultswim.com/videos/samurai-jack/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Samurai Jack logo.png",
+      "license": "Public domain",
+      "author": "Adult Swim",
+      "width": 473,
+      "height": 135
+    }
+  ],
   "external_ids": {
     "imdb": "tt0278238",
     "tmdb": "2723",
@@ -2923,6 +2933,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Samurai Jack logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ساموراي جاك",
       "retrieved": "2026-12-06"
@@ -3076,6 +3091,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -102,6 +102,16 @@
     "thriller"
   ],
   "homepage": "https://ondisneyplus.disney.com/show/the-acolyte",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Star Wars The Acolyte logo.png",
+      "license": "Public domain",
+      "author": "unknown user",
+      "width": 455,
+      "height": 128
+    }
+  ],
   "external_ids": {
     "imdb": "tt12262202",
     "tmdb": "114479",
@@ -428,6 +438,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Star Wars The Acolyte logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ذا أكوليت",
       "retrieved": "2026-12-06"
@@ -581,6 +596,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

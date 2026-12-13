@@ -126,6 +126,19 @@
   ],
   "runtime_minutes": 42,
   "homepage": "https://freeform.go.com/shows/pretty-little-liars-the-perfectionists",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Pretty Little Liars Logo.png",
+      "license": "Public domain",
+      "author": "ABC Family",
+      "width": 3024,
+      "height": 926
+    }
+  ],
+  "content_ratings": {
+    "NL": "12"
+  },
   "external_ids": {
     "imdb": "tt1578873",
     "tmdb": "31917",
@@ -8828,6 +8841,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Pretty Little Liars Logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الكاذبات الصغيرات الجميلات (مسلسل)",
       "retrieved": "2026-12-06"
@@ -8967,6 +8985,9 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -8996,6 +9017,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

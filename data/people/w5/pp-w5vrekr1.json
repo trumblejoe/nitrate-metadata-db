@@ -9,6 +9,16 @@
     "ru": "Генри Алонсо Майерс"
   },
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Henry Alonso Myers at 53rd Saturn Awards 2026.jpg",
+      "license": "CC BY 4.0",
+      "author": "Kevin Paul",
+      "width": 1600,
+      "height": 2000
+    }
+  ],
   "external_ids": {
     "imdb": "nm0969782",
     "tmdb": "1223901",
@@ -19,6 +29,11 @@
       "source": "wikidata",
       "id": "Q28338592",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Henry Alonso Myers at 53rd Saturn Awards 2026.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -33,6 +48,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

@@ -105,6 +105,24 @@
     "musical"
   ],
   "homepage": "https://d23.com/a-to-z/pinocchio-film/",
+  "images": [
+    {
+      "kind": "poster",
+      "file": "Pinotxo - Japó (1951).jpg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 960,
+      "height": 1374
+    },
+    {
+      "kind": "logo",
+      "file": "Pinocchio Logo.jpg",
+      "license": "Public domain",
+      "author": "Not applicable; contains no original authorship",
+      "width": 354,
+      "height": 157
+    }
+  ],
   "collection": {
     "name": {
       "ar": "أفلام استديوهات والت ديزني للرسوم المتحركة",
@@ -122,6 +140,16 @@
     "external_ids": {
       "wikidata": "Q56070713"
     }
+  },
+  "content_ratings": {
+    "DE": "0",
+    "FR": "U",
+    "GB": "U",
+    "JP": "G",
+    "KR": "ALL",
+    "MX": "AA",
+    "NL": "6",
+    "US": "G"
   },
   "external_ids": {
     "imdb": "tt0032910",
@@ -202,6 +230,16 @@
     {
       "source": "wikidata",
       "id": "Q4341553",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Pinocchio Logo.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Pinotxo - Japó (1951).jpg",
       "retrieved": "2026-12-12"
     },
     {
@@ -347,6 +385,30 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -367,6 +429,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

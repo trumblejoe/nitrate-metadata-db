@@ -127,6 +127,24 @@
     "crime",
     "drama"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Silence of the Lambs.png",
+      "license": "Public domain",
+      "author": "Mavelus",
+      "width": 3209,
+      "height": 583
+    }
+  ],
+  "content_ratings": {
+    "DE": "16",
+    "FR": "16",
+    "JP": "PG12",
+    "NL": "16",
+    "NZ": "R16",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt0102926",
     "tmdb": "274",
@@ -247,6 +265,11 @@
     {
       "source": "wikidata",
       "id": "Q133654",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:The Silence of the Lambs.png",
       "retrieved": "2026-12-12"
     },
     {
@@ -384,6 +407,24 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.NZ": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -401,6 +442,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

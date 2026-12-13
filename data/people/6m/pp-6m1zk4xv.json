@@ -23,6 +23,16 @@
   "gender": "male",
   "birth_date": "1975",
   "birth_place": "Noia",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Fotografía de Ramon Campos en el foro Iberseries & Platino Industria 2024.jpg",
+      "license": "CC BY 4.0",
+      "author": "Alicia Mingo Álvarez",
+      "width": 562,
+      "height": 862
+    }
+  ],
   "external_ids": {
     "imdb": "nm1202178",
     "tmdb": "1261462",
@@ -33,6 +43,11 @@
       "source": "wikidata",
       "id": "Q28949692",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Fotografía de Ramon Campos en el foro Iberseries & Platino Industria 2024.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -53,6 +68,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

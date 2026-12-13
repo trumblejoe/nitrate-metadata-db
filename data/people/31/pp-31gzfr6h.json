@@ -28,6 +28,16 @@
   "gender": "male",
   "birth_date": "1983-03-19",
   "birth_place": "Busan",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "'유니버셜 웍스' 포토월 배정남.jpg",
+      "license": "CC BY 3.0",
+      "author": "디스패치",
+      "width": 463,
+      "height": 395
+    }
+  ],
   "external_ids": {
     "imdb": "nm4986946",
     "tmdb": "2055923",
@@ -38,6 +48,11 @@
       "source": "wikidata",
       "id": "Q16178124",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:'유니버셜 웍스' 포토월 배정남.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -58,6 +73,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

@@ -17,6 +17,16 @@
   "gender": "male",
   "birth_date": "1990-02-05",
   "birth_place": "Heist-op-den-Berg",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Pieter verelst-1590519641.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Johannes Vande Voorde",
+      "width": 476,
+      "height": 629
+    }
+  ],
   "external_ids": {
     "imdb": "nm5431500",
     "wikidata": "Q19587862"
@@ -25,6 +35,11 @@
     {
       "source": "wikidata",
       "id": "Q19587862",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Pieter verelst-1590519641.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -43,6 +58,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

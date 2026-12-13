@@ -5,6 +5,16 @@
     "nl": "Jack Begert"
   },
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Jack Begert at the 2025 Sundance Film Festival.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Bryan Berlin",
+      "width": 2667,
+      "height": 4000
+    }
+  ],
   "external_ids": {
     "wikidata": "Q131840532"
   },
@@ -12,6 +22,11 @@
     {
       "source": "wikidata",
       "id": "Q131840532",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Jack Begert at the 2025 Sundance Film Festival.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -21,6 +36,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

@@ -17,6 +17,16 @@
   "gender": "female",
   "birth_date": "1978-11-14",
   "birth_place": "Mexico City",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Gaby Ramírez, actriz y conductora de televisión mexicana.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Gaby Ramírez",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
   "external_ids": {
     "imdb": "nm1452709",
     "tmdb": "970653",
@@ -27,6 +37,11 @@
       "source": "wikidata",
       "id": "Q141936527",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Gaby Ramírez, actriz y conductora de televisión mexicana.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -47,6 +62,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

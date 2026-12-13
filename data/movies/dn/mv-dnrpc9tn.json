@@ -178,6 +178,16 @@
     "adventure"
   ],
   "homepage": "https://www.wizardingworld.com/discover/films/harry-potter-and-the-prisoner-of-azkaban",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Harry-potter-and-the-prisoner-of-azkaban-logo.svg",
+      "license": "CC BY-SA 4.0",
+      "author": "Cygomezm",
+      "width": 863,
+      "height": 360
+    }
+  ],
   "collection": {
     "name": {
       "ar": "هاري بوتر",
@@ -214,6 +224,18 @@
       "tmdb": "1241",
       "wikidata": "Q216930"
     }
+  },
+  "content_ratings": {
+    "BR": "10",
+    "DE": "12",
+    "DK": "11",
+    "FR": "U",
+    "JP": "G",
+    "KR": "ALL",
+    "MX": "A",
+    "NL": "9",
+    "RO": "AG",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt0304141",
@@ -354,6 +376,11 @@
     {
       "source": "wikidata",
       "id": "Q102448",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Harry-potter-and-the-prisoner-of-azkaban-logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -499,6 +526,36 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -519,6 +576,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

@@ -19,6 +19,32 @@
   "gender": "male",
   "birth_date": "2001-04-05",
   "birth_place": "Punta Alta",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Cristian Rojas RedCarpet.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Teatropa",
+      "width": 3024,
+      "height": 3768
+    },
+    {
+      "kind": "photo",
+      "file": "Cristian Rojas Foto Estudio.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Teatropa",
+      "width": 1568,
+      "height": 1959
+    },
+    {
+      "kind": "photo",
+      "file": "Cristian Rojas Premios Ídolo.jpg",
+      "license": "CC0",
+      "author": "Premiosidolo",
+      "width": 3545,
+      "height": 6302
+    }
+  ],
   "external_ids": {
     "imdb": "nm5005021",
     "wikidata": "Q91954792"
@@ -28,6 +54,21 @@
       "source": "wikidata",
       "id": "Q91954792",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Cristian Rojas Foto Estudio.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Cristian Rojas Premios Ídolo.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Cristian Rojas RedCarpet.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -45,6 +86,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

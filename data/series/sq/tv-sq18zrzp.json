@@ -81,6 +81,16 @@
     "comedy"
   ],
   "homepage": "http://www.bbcamerica.com/shows/killing-eve",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Killing Eve logo.svg",
+      "license": "Public domain",
+      "author": "Original: Killing Eve / BBC America   Vector: SINGmeAsadSONG",
+      "width": 512,
+      "height": 286
+    }
+  ],
   "external_ids": {
     "imdb": "tt7016936",
     "tmdb": "72750",
@@ -1957,6 +1967,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Killing Eve logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "قتل إيف",
       "retrieved": "2026-12-06"
@@ -2085,6 +2100,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

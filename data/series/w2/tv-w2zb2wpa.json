@@ -120,6 +120,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "http://www.foxhome.com/ally/index_frames.html",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Ally McBeal text logo.svg",
+      "license": "Public domain",
+      "author": "David E. Kelley production.",
+      "width": 800,
+      "height": 140
+    }
+  ],
   "external_ids": {
     "imdb": "tt0118254",
     "tmdb": "1480",
@@ -5659,6 +5669,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Ally McBeal text logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "آلي مكبيل (مسلسل)",
       "retrieved": "2026-12-06"
@@ -5807,6 +5822,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

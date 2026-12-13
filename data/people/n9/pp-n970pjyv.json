@@ -6,6 +6,16 @@
   },
   "gender": "male",
   "birth_date": "1986-01-02",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Sundance awards 2026 - The Incomer - Louis Paxton (02).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Sarah K Joyce",
+      "width": 4984,
+      "height": 7472
+    }
+  ],
   "external_ids": {
     "imdb": "nm3312929",
     "tmdb": "1703687",
@@ -15,6 +25,11 @@
     {
       "source": "wikidata",
       "id": "Q133163333",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Sundance awards 2026 - The Incomer - Louis Paxton (02).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -33,6 +48,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

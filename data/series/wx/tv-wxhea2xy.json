@@ -95,6 +95,16 @@
   ],
   "runtime_minutes": 60,
   "homepage": "http://www.bbc.co.uk/hustle/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Huste Title Card.svg",
+      "license": "Public domain",
+      "author": "Warner",
+      "width": 720,
+      "height": 404
+    }
+  ],
   "external_ids": {
     "imdb": "tt0379632",
     "tmdb": "3764",
@@ -1249,6 +1259,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Huste Title Card.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Podfukáři",
       "retrieved": "2026-12-07"
@@ -1382,6 +1397,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

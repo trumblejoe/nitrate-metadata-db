@@ -113,6 +113,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "http://www.cbc.ca/murdochmysteries/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Murdoch Mysteries.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 596,
+      "height": 169
+    }
+  ],
   "external_ids": {
     "imdb": "tt1091909",
     "tmdb": "12786",
@@ -133,12 +143,20 @@
       "title": {
         "en": "Power"
       },
+      "overview": {
+        "en": "There is disagreement whether Toronto should continue with Edison's DC system or Nikola Tesla's AC system, differences that seemingly result in murder. While the electrocution of a young woman leads Murdoch to a war between these rival electricity suppliers, Crabtree finds himself attracted to a suspect."
+      },
       "aired": "2008-01-20",
       "external_ids": {
         "imdb": "tt1154370",
         "wikidata": "Q80026251"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56829",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026251",
@@ -154,6 +172,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -202,12 +223,20 @@
         "de": "Ausgeknockt",
         "en": "The Knockdown"
       },
+      "overview": {
+        "en": "Black professional boxer Amos Robinson is supposed to throw a fight to a local Toronto favorite but knocks him out instead and is murdered before the night is out."
+      },
       "aired": "2008-02-03",
       "external_ids": {
         "imdb": "tt1057235",
         "wikidata": "Q80026257"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56831",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026257",
@@ -224,6 +253,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -238,12 +270,20 @@
         "de": "Geisterstunde",
         "en": "Elementary, My Dear Murdoch"
       },
+      "overview": {
+        "en": "Arthur Conan Doyle is visiting Toronto to give a lecture on spiritualism and offers to help Murdoch solve the murder of a member of a spiritualist society."
+      },
       "aired": "2008-02-10",
       "external_ids": {
         "imdb": "tt1182128",
         "wikidata": "Q80026262"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56832",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026262",
@@ -259,6 +299,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -310,12 +353,20 @@
         "de": "Bluthunde",
         "en": "Let Loose the Dogs"
       },
+      "overview": {
+        "en": "One of the conspirators running a fixed dog fighting competition is murdered and the drunkard who is the prime suspect happens to be Murdoch's estranged father."
+      },
       "aired": "2008-02-24",
       "external_ids": {
         "imdb": "tt1183032",
         "wikidata": "Q80026269"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56834",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026269",
@@ -332,6 +383,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -346,12 +400,20 @@
         "de": "Theaterdonner",
         "en": "Body Double"
       },
+      "overview": {
+        "en": "When a skeletal corpse falls to the stage during a performance, Murdoch discovers not only a sinister murder plot, but Brackenreid's secret love for the theatre."
+      },
       "aired": "2008-03-02",
       "external_ids": {
         "imdb": "tt1200922",
         "wikidata": "Q80026272"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56835",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026272",
@@ -368,6 +430,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -382,12 +447,20 @@
         "de": "Stille Wasser",
         "en": "Still Waters"
       },
+      "overview": {
+        "en": "The affluent and influential young man who recently replaced one of the rowers for the 1896 Olympic rowing team is found drowned in the river."
+      },
       "aired": "2008-03-09",
       "external_ids": {
         "imdb": "tt1104430",
         "wikidata": "Q80026275"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56836",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026275",
@@ -404,6 +477,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -418,12 +494,20 @@
         "de": "Der Bauchredner",
         "en": "Belly Speaker"
       },
+      "overview": {
+        "en": "When a drunken, philandering wastrel is found dead in his room, having had varnish forced down in his throat, his estranged disturbed ventriloquist son is found in a wardrobe."
+      },
       "aired": "2008-03-16",
       "external_ids": {
         "imdb": "tt1203177",
         "wikidata": "Q80026281"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56837",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026281",
@@ -440,6 +524,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -454,12 +541,20 @@
         "de": "Verlorenes Glück",
         "en": "Child's Play"
       },
+      "overview": {
+        "en": "Howard Rookwood is murdered in the horse stables of his glue factory; but who would want to kill a humanitarian involved with placing troubled English youth in foster homes?"
+      },
       "aired": "2008-03-23",
       "external_ids": {
         "imdb": "tt1207894",
         "wikidata": "Q80026283"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56838",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026283",
@@ -476,6 +571,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -490,12 +588,20 @@
         "de": "Der Sensenmann",
         "en": "Bad Medicine"
       },
+      "overview": {
+        "en": "After a physician researching brain abnormalities is murdered with a crossbow, Murdoch traces the hooded killer to the patients of his institute."
+      },
       "aired": "2008-03-31",
       "external_ids": {
         "imdb": "tt1211111",
         "wikidata": "Q80026287"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56839",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026287",
@@ -512,6 +618,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -526,12 +635,20 @@
         "de": "Die Bruderschaft",
         "en": "The Prince and the Rebel"
       },
+      "overview": {
+        "en": "Prince Alfred, grandson of Queen Victoria, is visiting Toronto and Murdoch is assigned to protect the reckless playboy a from Fenian conspiracy."
+      },
       "aired": "2008-04-06",
       "external_ids": {
         "imdb": "tt1214506",
         "wikidata": "Q80026290"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56840",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026290",
@@ -548,6 +665,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -562,12 +682,20 @@
         "de": "Folge dem Geld",
         "en": "The Annoying Red Planet"
       },
+      "overview": {
+        "en": "Murdoch investigates the hanging of a farmer found in a freshly plowed field with no footprints around it. Crabtree suspects extraterrestrial involvement."
+      },
       "aired": "2008-04-13",
       "external_ids": {
         "imdb": "tt1218468",
         "wikidata": "Q80026296"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56841",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026296",
@@ -584,6 +712,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -598,12 +729,20 @@
         "de": "Wilder Westen",
         "en": "Mild Mild West"
       },
+      "overview": {
+        "en": "When the traveling Buffalo Bill Cody's Western Extravaganza settles in Toronto, murders happen. Inspector Murdoch must investigate the crimes while his boss becomes enamored with Annie Oakley."
+      },
       "aired": "2009-02-10",
       "external_ids": {
         "imdb": "tt1379506",
         "wikidata": "Q80026301"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56842",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026301",
@@ -620,6 +759,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -634,12 +776,20 @@
         "de": "Schlangen und Leitern",
         "en": "Snakes and Ladders"
       },
+      "overview": {
+        "en": "Murdoch finds himself teamed with a Scotland Yard Investigator who thinks the serial killer they're pursuing may be none other than Jack the Ripper. Murdoch invites Dr. Ogden to an up-coming ball, and to prepare for it, dancing lessons are the order of the day."
+      },
       "aired": "2009-02-10",
       "external_ids": {
         "imdb": "tt1379509",
         "wikidata": "Q80026305"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56843",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026305",
@@ -656,6 +806,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -670,12 +823,20 @@
         "de": "Bis auf die Knochen",
         "en": "Dinosaur Fever"
       },
+      "overview": {
+        "en": "A geologist turned paleontologist has found a rare femur from an Albertosaurus, but when he unveils it, a mummified body is found in the mouth of another dinosaur skeleton."
+      },
       "aired": "2009-02-17",
       "external_ids": {
         "imdb": "tt1376285",
         "wikidata": "Q80026312"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56844",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026312",
@@ -692,6 +853,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -706,12 +870,20 @@
         "de": "Illusionen",
         "en": "Houdini Whodunit"
       },
+      "overview": {
+        "en": "A youthful Harry Houdini becomes the chief suspect when the bank adjoining his theater is robbed and a guard is murdered. But, he ultimately helps Murdoch find the culprit. Meanwhile, Dr. Ogden's sister comes to visit and soon becomes attracted to Murdoch."
+      },
       "aired": "2009-02-24",
       "external_ids": {
         "imdb": "tt1379503",
         "wikidata": "Q80026315"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56845",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026315",
@@ -728,6 +900,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -742,12 +917,20 @@
         "de": "Die grüne Fee",
         "en": "The Green Muse"
       },
+      "overview": {
+        "en": "When a very popular prostitute specializing in kinky sex is found garroted and the bordello survives an arson attempt, Murdoch looks at her clients for a suspect. Also, the romance between Inspector Murdoch and Dr. Ogden heats up."
+      },
       "aired": "2009-03-03",
       "external_ids": {
         "imdb": "tt1379510",
         "wikidata": "Q80026318"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56846",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026318",
@@ -764,6 +947,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -778,12 +964,20 @@
         "de": "Schattenwelt",
         "en": "Shades of Grey"
       },
+      "overview": {
+        "en": "A young woman's body is found in a drainage ditch, clad in only a bracelet, showing signs of having undergone an abortion, and totally drained of blood."
+      },
       "aired": "2009-03-10",
       "external_ids": {
         "imdb": "tt1379508",
         "wikidata": "Q80026324"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56847",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026324",
@@ -800,6 +994,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -813,12 +1010,20 @@
       "title": {
         "en": "Big Murderer on Campus"
       },
+      "overview": {
+        "en": "A university professor from England is shot in the head through his window, either looking at a comet or peeping at a beautiful coed."
+      },
       "aired": "2009-03-17",
       "external_ids": {
         "imdb": "tt1379501",
         "wikidata": "Q80026331"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56848",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026331",
@@ -835,6 +1040,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -845,12 +1053,20 @@
       "title": {
         "en": "I, Murdoch"
       },
+      "overview": {
+        "en": "A young boy witnesses what sounds like a robot and men with guns near the creek where he is fishing, but no one at the precinct quite believes him."
+      },
       "aired": "2009-03-24",
       "external_ids": {
         "imdb": "tt1379504",
         "wikidata": "Q80026334"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56849",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026334",
@@ -867,6 +1083,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -877,12 +1096,20 @@
       "title": {
         "en": "Convalescence"
       },
+      "overview": {
+        "en": "After the owner of a French restaurant is found with his own pickled finger in his mouth, Crabtree fills in for an injured Murdoch to solve the crime."
+      },
       "aired": "2009-03-31",
       "external_ids": {
         "imdb": "tt1379502",
         "wikidata": "Q80026336"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56850",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026336",
@@ -899,6 +1126,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -909,12 +1139,20 @@
       "title": {
         "en": "Murdoch.com"
       },
+      "overview": {
+        "en": "A mysterious on-line predator romances other telegraphers, bilks them out of money, and ultimately murders one of his dalliances."
+      },
       "aired": "2009-04-07",
       "external_ids": {
         "imdb": "tt1379507",
         "wikidata": "Q80026338"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56851",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026338",
@@ -931,6 +1169,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -941,12 +1182,20 @@
       "title": {
         "en": "Let Us Ask the Maiden"
       },
+      "overview": {
+        "en": "When a young Jewish man dies suddenly during prayers, Dr. Ogden suspects arsenic poisoning and concludes that others may be falling victim to a poisoner."
+      },
       "aired": "2009-04-14",
       "external_ids": {
         "imdb": "tt1379505",
         "wikidata": "Q80026340"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56852",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026340",
@@ -963,6 +1212,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -973,12 +1225,20 @@
       "title": {
         "en": "Werewolves"
       },
+      "overview": {
+        "en": "Savage murder, seemingly at the jaws of a wild beast, occurs among six men who participated in a hunting trip. This leads Murdoch into the mysterious world of North American shamanism and lycanthropy. While searching for a rational explanation, Murdoch is forced to choose between Enid and Dr. Ogden."
+      },
       "aired": "2009-04-21",
       "external_ids": {
         "imdb": "tt1379511",
         "wikidata": "Q80026343"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56853",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026343",
@@ -995,6 +1255,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1006,12 +1269,20 @@
         "de": "Anything You Can Do…",
         "en": "Anything You Can Do..."
       },
+      "overview": {
+        "en": "While investigating a murder, Murdoch finds himself teamed with a North-West Mounted Policeman from British Columbia whose methods and mannerisms are strikingly similar to this own -- perhaps too similar? The Mountie believes the Toronto homicide is related to a case he is investigating. Murdoch hopes to rekindle his relationship with Dr. Ogden -- but is it too late?"
+      },
       "aired": "2009-04-28",
       "external_ids": {
         "imdb": "tt1379500",
         "wikidata": "Q80026346"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56854",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026346",
@@ -1028,6 +1299,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -1041,12 +1315,20 @@
       "title": {
         "en": "The Murdoch Identity"
       },
+      "overview": {
+        "en": "Murdoch finds himself an amnesiac in Britain with professional killers trying to find out what he knows about a planned assassination."
+      },
       "aired": "2010-02-16",
       "external_ids": {
         "imdb": "tt1605970",
         "wikidata": "Q80026349"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56855",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026349",
@@ -1063,6 +1345,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1073,12 +1358,20 @@
       "title": {
         "en": "The Great Wall"
       },
+      "overview": {
+        "en": "Murdoch is assigned to an adjacent station house when one of their officers is found murdered in Toronto's Chinatown. His theories on the crime come under question."
+      },
       "aired": "2010-02-23",
       "external_ids": {
         "imdb": "tt1607319",
         "wikidata": "Q80026354"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56856",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026354",
@@ -1095,6 +1388,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1107,12 +1403,20 @@
         "fr": "Victor, Victoria",
         "it": "Pregiudizi"
       },
+      "overview": {
+        "en": "Detective Murdoch enters the secretive world of the Freemasons when a new member is poisoned during his initiation ceremony. Things take a strange turn when Doctor Ogden reveals to Murdoch, Crabtree and Inspector Brackenreid that the young accountant really wasn't the man everyone thought."
+      },
       "aired": "2010-03-02",
       "external_ids": {
         "imdb": "tt1609344",
         "wikidata": "Q80026356"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56857",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026356",
@@ -1128,6 +1432,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -1145,12 +1452,20 @@
       "title": {
         "en": "Rich Boy, Poor Boy"
       },
+      "overview": {
+        "en": "Tragedy strikes close to home when Brackenreid's son Bobby suddenly disappears while playing with a friend on a sunny afternoon in bustling Allen Gardens."
+      },
       "aired": "2010-03-09",
       "external_ids": {
         "imdb": "tt1614741",
         "wikidata": "Q80026360"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56858",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026360",
@@ -1167,6 +1482,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1177,12 +1495,20 @@
       "title": {
         "en": "Me, Myself and Murdoch"
       },
+      "overview": {
+        "en": "A clearly disturbed young woman possessed of four personalities takes an ax to her abusive father possibly because of trauma suffered seventeen years earlier. A family celebration of Alexander Reynolds' 60th birthday is dampened when he's found dead from an ax plunged into his chest. Murdoch is called in and soon discovers the victim was universally despised by his kin. Reynolds' family instantly falls under suspicion, but the field of suspects narrows considerably when daughter Charlotte Reynolds appears in a blood-soaked dress and confesses to killing her father. A clearly disturbed young woman possessed of four personalities possibly killed her abusive father due to trauma suffered seventeen years earlier."
+      },
       "aired": "2010-03-16",
       "external_ids": {
         "imdb": "tt1618682",
         "wikidata": "Q80026366"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56859",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026366",
@@ -1199,6 +1525,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1209,12 +1538,20 @@
       "title": {
         "en": "This One Goes to Eleven"
       },
+      "overview": {
+        "en": "When a famous Rembrandt nude is stolen while it is in transit on a moving elevator, Murdoch, who was present during the theft, finds himself asking how, not who."
+      },
       "aired": "2010-03-23",
       "external_ids": {
         "imdb": "tt1618683",
         "wikidata": "Q80026368"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56860",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026368",
@@ -1231,6 +1568,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1241,12 +1581,20 @@
       "title": {
         "en": "Blood and Circuses"
       },
+      "overview": {
+        "en": "When a traveling circus comes to town, a series of murders, starting with the beautiful tiger trainer, take center ring with Murdoch and Brackenreid."
+      },
       "aired": "2010-03-30",
       "external_ids": {
         "imdb": "tt1618235",
         "wikidata": "Q80026371"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56861",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026371",
@@ -1263,6 +1611,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1273,12 +1624,20 @@
       "title": {
         "en": "Future Imperfect"
       },
+      "overview": {
+        "en": "When Murdoch finds himself invited to a meeting of the local eugenics society, which is committed to research on genetic engineering, a dog shows up with a severed arm."
+      },
       "aired": "2010-04-06",
       "external_ids": {
         "imdb": "tt1622894",
         "wikidata": "Q80026374"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56862",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026374",
@@ -1295,6 +1654,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1305,12 +1667,20 @@
       "title": {
         "en": "Love and Human Remains"
       },
+      "overview": {
+        "en": "Two murdered but well-preserved bodies are found after a shed is torn down, and it's discovered that one of them had fought in the War of 1812."
+      },
       "aired": "2010-04-13",
       "external_ids": {
         "imdb": "tt1629067",
         "wikidata": "Q80026376"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56863",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026376",
@@ -1327,6 +1697,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1337,12 +1710,20 @@
       "title": {
         "en": "The Curse of Beaton Manor"
       },
+      "overview": {
+        "en": "Murdoch investigates the suicides of heirs to a great manor house and family fortune, but evidence begins to mount that it might be murder."
+      },
       "aired": "2010-04-20",
       "external_ids": {
         "imdb": "tt1631124",
         "wikidata": "Q80026382"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56864",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026382",
@@ -1359,6 +1740,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1369,12 +1753,20 @@
       "title": {
         "en": "Hangman"
       },
+      "overview": {
+        "en": "Detective Murdoch investigates a bizarre case when a convicted murderer apparently manages to survive the hangman's noose."
+      },
       "aired": "2010-04-27",
       "external_ids": {
         "imdb": "tt1631603",
         "wikidata": "Q80026387"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56865",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026387",
@@ -1391,6 +1783,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1401,12 +1796,20 @@
       "title": {
         "en": "In the Altogether"
       },
+      "overview": {
+        "en": "A model who poses for naughty postcard photos but moonlights as a prostitute is found strangled in the park. It is discovered that she was blackmailing her clients."
+      },
       "aired": "2010-05-04",
       "external_ids": {
         "imdb": "tt1631604",
         "wikidata": "Q80026392"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56866",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026392",
@@ -1423,6 +1826,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1433,12 +1839,20 @@
       "title": {
         "en": "The Tesla Effect"
       },
+      "overview": {
+        "en": "When Murdoch discovers that a victim has been cooked, he enlists the aid of Nicholas Tesla in tracking down a weaponized early version of a microwave."
+      },
       "aired": "2010-05-11",
       "external_ids": {
         "imdb": "tt1631605",
         "wikidata": "Q80026397"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56867",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026397",
@@ -1455,6 +1869,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1465,12 +1882,20 @@
       "title": {
         "en": "All Tattered and Torn"
       },
+      "overview": {
+        "en": "Murdoch struggles to work with the new coroner and clashes openly when a cement block found near the water contains the remains of not one but three men."
+      },
       "aired": "2011-02-15",
       "external_ids": {
         "imdb": "tt1804086",
         "wikidata": "Q80026400"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56868",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026400",
@@ -1487,6 +1912,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1497,12 +1925,20 @@
       "title": {
         "en": "Kommando"
       },
+      "overview": {
+        "en": "Members of a squad of Canadian soldiers who recently were deployed to South Africa are stricken with a mysterious illness and others are being murdered."
+      },
       "aired": "2011-02-22",
       "external_ids": {
         "imdb": "tt1720728",
         "wikidata": "Q80026404"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56869",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026404",
@@ -1519,6 +1955,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1529,12 +1968,20 @@
       "title": {
         "en": "Buffalo Shuffle"
       },
+      "overview": {
+        "en": "Despite an unsolved break-in at the station house, Murdoch announces he's taking a vacation. His holiday turns out to be a trip in response to a telegram from Dr. Ogden requesting his help in Buffalo to solve what she thinks is a murder at The Children's Hospital. Murdoch agrees to go - thoughts of rekindling their relationship in the back of his mind. The case involves a 14-year-old terminally ill boy, Ben Wilkie, who has died under what Ogden feels are mysterious circumstances, not his cancer."
+      },
       "aired": "2011-03-01",
       "external_ids": {
         "imdb": "tt1804089",
         "wikidata": "Q80026410"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56870",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026410",
@@ -1551,6 +1998,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1561,12 +2011,20 @@
       "title": {
         "en": "Downstairs, Upstairs"
       },
+      "overview": {
+        "en": "Dark secrets surface at the Jenkins household when Murdoch questions the family and servants of murdered patriarch Percival Jenkins."
+      },
       "aired": "2011-03-08",
       "external_ids": {
         "imdb": "tt1804090",
         "wikidata": "Q80026415"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56871",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026415",
@@ -1583,6 +2041,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1593,12 +2054,20 @@
       "title": {
         "en": "Monsieur Murdoch"
       },
+      "overview": {
+        "en": "Murdoch investigates a case involving a young French woman who arrived in Toronto to visit her sister and then vanished without a trace. He is assisted by Detective Marcel Guillaume, recently arrived from Paris. Note: Guillaume is the real-life inspiration for author Georges Simenon's main character, Inspector Maigret."
+      },
       "aired": "2011-03-15",
       "external_ids": {
         "imdb": "tt1804091",
         "wikidata": "Q80026421"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56872",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026421",
@@ -1615,6 +2084,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1625,12 +2097,20 @@
       "title": {
         "en": "Dead End Street"
       },
+      "overview": {
+        "en": "While visiting a fair, Murdoch is fascinated by a perfect scale replica of a quiet Toronto street. His curiosity is further piqued when he discovers a model of a man holding a rifle inside one of the houses and proceeds to investigate a murder no one is sure actually happened."
+      },
       "aired": "2011-03-22",
       "external_ids": {
         "imdb": "tt1804092",
         "wikidata": "Q80026425"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56873",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026425",
@@ -1647,6 +2127,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1657,12 +2140,20 @@
       "title": {
         "en": "Confederate Treasure"
       },
+      "overview": {
+        "en": "A body found at a construction site leads Murdoch into the past and a conspiracy dating back to the American Civil War."
+      },
       "aired": "2011-03-29",
       "external_ids": {
         "imdb": "tt1804093",
         "wikidata": "Q80026428"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56874",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026428",
@@ -1679,6 +2170,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1689,12 +2183,20 @@
       "title": {
         "en": "Dial M for Murdoch"
       },
+      "overview": {
+        "en": "A telephone operator with ambitions to be a detective believes she's heard a woman strangled on an open line but Inspector Brackenreid is reluctant to believe her."
+      },
       "aired": "2011-04-05",
       "external_ids": {
         "imdb": "tt1804094",
         "wikidata": "Q80026431"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56875",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026431",
@@ -1711,6 +2213,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1721,12 +2226,20 @@
       "title": {
         "en": "The Black Hand"
       },
+      "overview": {
+        "en": "While investigating a lethal gunshot on a trolley that no one seems to have heard, Mudoch finds that the disappearance his old girlfriend Anna Fulford may be linked."
+      },
       "aired": "2011-04-12",
       "external_ids": {
         "imdb": "tt1804095",
         "wikidata": "Q80026437"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56876",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026437",
@@ -1743,6 +2256,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1753,12 +2269,20 @@
       "title": {
         "en": "Voices"
       },
+      "overview": {
+        "en": "When a convent tries to bury one of its most venerated members in the churchyard, another body is found in the plot. Murdoch is reunited with his sister."
+      },
       "aired": "2011-04-19",
       "external_ids": {
         "imdb": "tt1804087",
         "wikidata": "Q80026440"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56877",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026440",
@@ -1775,6 +2299,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1785,12 +2312,20 @@
       "title": {
         "en": "Bloodlust"
       },
+      "overview": {
+        "en": "The murder of a young student a an exclusive girls' school leads Murdoch to conclude that someone posing as a vampire is preying on several of the young girls."
+      },
       "aired": "2011-04-26",
       "external_ids": {
         "imdb": "tt1782881",
         "wikidata": "Q80026447"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56878",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026447",
@@ -1807,6 +2342,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1817,12 +2355,20 @@
       "title": {
         "en": "The Kissing Bandit"
       },
+      "overview": {
+        "en": "A Robin Hood-like bank robber with a flair for style kisses pretty female bank employees before donating the money he steals to a local orphanage."
+      },
       "aired": "2011-05-03",
       "external_ids": {
         "imdb": "tt1804088",
         "wikidata": "Q80026450"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56879",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026450",
@@ -1839,6 +2385,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1849,12 +2398,20 @@
       "title": {
         "en": "Murdoch in Wonderland"
       },
+      "overview": {
+        "en": "A man is found murdered at a Lewis Carroll-themed costume party. All clues point to the guest dressed as the Mad Hatter."
+      },
       "aired": "2011-05-10",
       "external_ids": {
         "imdb": "tt1774045",
         "wikidata": "Q80026456"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56880",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026456",
@@ -1871,6 +2428,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1881,12 +2441,20 @@
       "title": {
         "en": "Murdoch of the Klondike"
       },
+      "overview": {
+        "en": "On suspension for interfering in an investigation and on the run for surreptitiously freeing a murderer to make amends, Detective William Murdoch leaves Toronto for the Klondike Gold Rush, intent on a life beyond policing. While there he stumbles upon a murder investigation and soon realizes his days as a detective are not behind him."
+      },
       "aired": "2012-02-28",
       "external_ids": {
         "imdb": "tt2198843",
         "wikidata": "Q80026463"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56881",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026463",
@@ -1903,6 +2471,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1913,12 +2484,20 @@
       "title": {
         "en": "Back and to the Left"
       },
+      "overview": {
+        "en": "Detective Murdoch must tread carefully when he pursues a Catholic suspect in the murder of an Alderman, killed during the attempted assassination of the city's Protestant Mayor."
+      },
       "aired": "2012-03-06",
       "external_ids": {
         "imdb": "tt2198837",
         "wikidata": "Q80026468"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56882",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026468",
@@ -1935,6 +2514,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1945,12 +2527,20 @@
       "title": {
         "en": "Evil Eye of Egypt"
       },
+      "overview": {
+        "en": "When Detective Murdoch investigates a series of deaths linked to an exhibition of Egyptian antiquities, Constable Crabtree is convinced a mummy's curse is to blame."
+      },
       "aired": "2012-03-13",
       "external_ids": {
         "imdb": "tt2198839",
         "wikidata": "Q80026475"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56883",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026475",
@@ -1967,6 +2557,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -1977,12 +2570,20 @@
       "title": {
         "en": "War on Terror"
       },
+      "overview": {
+        "en": "While investigating an explosion, Detective Murdoch infiltrates an anarchist group lead by American labour organizer Emma Goldman."
+      },
       "aired": "2012-03-20",
       "external_ids": {
         "imdb": "tt2198845",
         "wikidata": "Q80026479"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56884",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026479",
@@ -1999,6 +2600,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2009,12 +2613,20 @@
       "title": {
         "en": "Murdoch at the Opera"
       },
+      "overview": {
+        "en": "When Elvira Cummings, a young opera singer, is poisoned during a rehearsal of La bohème, Detective Murdoch suspects the intended victim was Madame Rosa Hamilton, the diva who stormed off stage moments before her protégé collapsed."
+      },
       "aired": "2012-03-27",
       "external_ids": {
         "imdb": "tt2198841",
         "wikidata": "Q80026482"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56885",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026482",
@@ -2031,6 +2643,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2041,12 +2656,20 @@
       "title": {
         "en": "Who Killed the Electric Carriage?"
       },
+      "overview": {
+        "en": "Detective Murdoch suspects the ambitious inventor of an electric vehicle murdered an associate who stood in the way of his plans to compete with Henry Ford."
+      },
       "aired": "2012-04-03",
       "external_ids": {
         "imdb": "tt2198847",
         "wikidata": "Q80026489"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56886",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026489",
@@ -2063,6 +2686,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2073,12 +2699,20 @@
       "title": {
         "en": "Stroll on the Wild Side (Part 1)"
       },
+      "overview": {
+        "en": "Detective Murdoch's investigation into the disappearance of a quiet librarian leads to a reunion with former love Anna Fulford and the discovery of a seamy underworld."
+      },
       "aired": "2012-04-10",
       "external_ids": {
         "imdb": "tt2138647",
         "wikidata": "Q80026493"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56887",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026493",
@@ -2095,6 +2729,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2105,12 +2742,20 @@
       "title": {
         "en": "Stroll on the Wild Side (Part 2)"
       },
+      "overview": {
+        "en": "After saving his lover Anna from the Black Hand, Detective Murdoch bargains for her life. During his investigation into the murder of a shy librarian with a secret life, he encounters another young woman behaving seductively."
+      },
       "aired": "2012-04-17",
       "external_ids": {
         "imdb": "tt2138649",
         "wikidata": "Q80026499"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56888",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026499",
@@ -2127,6 +2772,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2137,12 +2785,20 @@
       "title": {
         "en": "Invention Convention"
       },
+      "overview": {
+        "en": "After a ruthless inventor is killed at a convention, Murdoch's investigation is assisted by his idol, Alexander Graham Bell."
+      },
       "aired": "2012-04-24",
       "external_ids": {
         "imdb": "tt2203157",
         "wikidata": "Q80026504"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56889",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026504",
@@ -2159,6 +2815,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2169,12 +2828,20 @@
       "title": {
         "en": "Staircase to Heaven"
       },
+      "overview": {
+        "en": "After a high stakes card game involving Dr. Grace ends with the death of a player, Murdoch is shocked to learn the true cost of their wagers is the opportunity to die."
+      },
       "aired": "2012-05-01",
       "external_ids": {
         "imdb": "tt2129478",
         "wikidata": "Q80026510"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56890",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026510",
@@ -2191,6 +2858,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2201,12 +2871,20 @@
       "title": {
         "en": "Murdoch in Toyland"
       },
+      "overview": {
+        "en": "Detective Murdoch is taunted by a deranged criminal who leaves talking dolls with macabre personal messages at each crime scene."
+      },
       "aired": "2012-05-08",
       "external_ids": {
         "imdb": "tt2203155",
         "wikidata": "Q80026514"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56891",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026514",
@@ -2223,6 +2901,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2233,12 +2914,20 @@
       "title": {
         "en": "Murdoch Night in Canada"
       },
+      "overview": {
+        "en": "Toronto's hockey championship fortunes rest on Murdoch's shoulders when he investigates the death of the team captain."
+      },
       "aired": "2012-05-15",
       "external_ids": {
         "imdb": "tt2174779",
         "wikidata": "Q80026516"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56892",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026516",
@@ -2255,6 +2944,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2265,12 +2957,20 @@
       "title": {
         "en": "Twentieth Century Murdoch"
       },
+      "overview": {
+        "en": "Murdoch investigates the claims of a man who says his time travels to the future provided him with information that allowed him to stop crimes, while the New Year's Eve Policeman's Ball offers exciting personal possibilities for the 20th century."
+      },
       "aired": "2012-05-22",
       "external_ids": {
         "imdb": "tt2102885",
         "wikidata": "Q80026521"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56893",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026521",
@@ -2287,6 +2987,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2297,12 +3000,20 @@
       "title": {
         "en": "Murdoch Air"
       },
+      "overview": {
+        "en": "When a flying machine crashes, killing a man on the ground, Murdoch's investigation uncovers high-level conspiracy and sabotage in the race to achieve the first human-controlled flight."
+      },
       "aired": "2013-01-07",
       "external_ids": {
         "imdb": "tt2201638",
         "wikidata": "Q80026524"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56894",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026524",
@@ -2319,6 +3030,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2329,12 +3043,20 @@
       "title": {
         "en": "Winston's Lost Night"
       },
+      "overview": {
+        "en": "After a veteran of a brutal North African battle is slain by a sword, Detective Murdoch's prime suspect is the victim's fellow soldier, who is none other than Winston Churchill."
+      },
       "aired": "2013-01-14",
       "external_ids": {
         "imdb": "tt2313782",
         "wikidata": "Q80026527"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56895",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026527",
@@ -2351,6 +3073,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2361,12 +3086,20 @@
       "title": {
         "en": "Murdoch on the Corner"
       },
+      "overview": {
+        "en": "After a series of seemingly random murders, Murdoch rigs a film camera with a timer on a downtown street corner in order to capture the killer."
+      },
       "aired": "2013-01-21",
       "external_ids": {
         "imdb": "tt2199080",
         "wikidata": "Q80026532"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56897",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026532",
@@ -2383,6 +3116,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2393,12 +3129,20 @@
       "title": {
         "en": "A Study in Sherlock"
       },
+      "overview": {
+        "en": "When Murdoch pursues a murderous gang of armed robbers, his prime suspect is a man claiming to be Sherlock Holmes."
+      },
       "aired": "2013-01-28",
       "external_ids": {
         "imdb": "tt2473728",
         "wikidata": "Q80026537"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56896",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026537",
@@ -2415,6 +3159,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2425,12 +3172,20 @@
       "title": {
         "en": "Murdoch Au Naturel"
       },
+      "overview": {
+        "en": "Murdoch enlists some revealing detective work while investigating a murder at a nudist community."
+      },
       "aired": "2013-02-04",
       "external_ids": {
         "imdb": "tt2621810",
         "wikidata": "Q80026539"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56898",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026539",
@@ -2447,6 +3202,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2457,12 +3215,20 @@
       "title": {
         "en": "Murdoch and the Cloud of Doom"
       },
+      "overview": {
+        "en": "When an anonymous madman threatens the citizens of Toronto with a deadly toxic gas, Murdoch must race against the clock to stop him."
+      },
       "aired": "2013-02-11",
       "external_ids": {
         "imdb": "tt2133741",
         "wikidata": "Q80026545"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56899",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026545",
@@ -2479,6 +3245,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2489,12 +3258,20 @@
       "title": {
         "en": "The Ghost of Queen's Park"
       },
+      "overview": {
+        "en": "While investigating the death of a politician, rumoured to have been killed by a vengeful ghost, Crabtree's theories of the paranormal conflict with Murdoch's scientific beliefs."
+      },
       "aired": "2013-02-25",
       "external_ids": {
         "imdb": "tt2393128",
         "wikidata": "Q80026551"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56900",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026551",
@@ -2511,6 +3288,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2521,12 +3301,20 @@
       "title": {
         "en": "Murdoch in Ladies Wear"
       },
+      "overview": {
+        "en": "Murdoch investigates the murder of an Eaton's department store manager who was disliked by the shop girls."
+      },
       "aired": "2013-03-04",
       "external_ids": {
         "imdb": "tt2537292",
         "wikidata": "Q80026552"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56901",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026552",
@@ -2543,6 +3331,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2553,12 +3344,20 @@
       "title": {
         "en": "Victoria Cross"
       },
+      "overview": {
+        "en": "An uncooperative witness impedes Murdoch's investigation into a pawnbroker's murder, and Brackenreid faces resistance while looking into the prison death of an old army buddy."
+      },
       "aired": "2013-03-11",
       "external_ids": {
         "imdb": "tt2699442",
         "wikidata": "Q80026556"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56902",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026556",
@@ -2575,6 +3374,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2585,12 +3387,20 @@
       "title": {
         "en": "Twisted Sisters"
       },
+      "overview": {
+        "en": "A series of violent drowning deaths of university-educated unmarried career women leads Murdoch to suspect sexist and racist motives."
+      },
       "aired": "2013-03-18",
       "external_ids": {
         "imdb": "tt2473726",
         "wikidata": "Q80026561"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56903",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026561",
@@ -2607,6 +3417,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2617,12 +3430,20 @@
       "title": {
         "en": "Lovers in a Murderous Time"
       },
+      "overview": {
+        "en": "Detective Murdoch and Julia find themselves at odds when a delusional woman becomes the prime suspect in the violent stabbing of her gambling fiancé."
+      },
       "aired": "2013-03-25",
       "external_ids": {
         "imdb": "tt2437714",
         "wikidata": "Q80026563"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56904",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026563",
@@ -2639,6 +3460,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2649,12 +3473,20 @@
       "title": {
         "en": "Crime & Punishment"
       },
+      "overview": {
+        "en": "Detective Murdoch and his methods are compromised when one of his colleagues is implicated in a suspicious murder."
+      },
       "aired": "2013-04-08",
       "external_ids": {
         "imdb": "tt2759428",
         "wikidata": "Q80026566"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56905",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026566",
@@ -2671,6 +3503,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2681,12 +3516,20 @@
       "title": {
         "en": "The Murdoch Trap"
       },
+      "overview": {
+        "en": "With his colleague sentenced to hang for murder, Detective Murdoch races to exonerate them and steps into a trap set by the real killer."
+      },
       "aired": "2013-04-15",
       "external_ids": {
         "imdb": "tt2417068",
         "wikidata": "Q80026569"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56906",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026569",
@@ -2703,6 +3546,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2713,12 +3559,20 @@
       "title": {
         "en": "Murdoch Ahoy"
       },
+      "overview": {
+        "en": "Murdoch investigates the disappearance of a ship magnate's daughter and the discovery of a body aboard a ship on its inaugural Victoria Day voyage."
+      },
       "aired": "2013-09-30",
       "external_ids": {
         "imdb": "tt2853738",
         "wikidata": "Q80026574"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56907",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026574",
@@ -2735,6 +3589,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2745,12 +3602,20 @@
       "title": {
         "en": "Tour de Murdoch"
       },
+      "overview": {
+        "en": "When a competitor dies during a bicycle race, Murdoch suspects he was killed by large doses of a mysterious stimulant."
+      },
       "aired": "2013-10-07",
       "external_ids": {
         "imdb": "tt3095642",
         "wikidata": "Q80026576"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56908",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026576",
@@ -2767,6 +3632,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2777,12 +3645,20 @@
       "title": {
         "en": "The Filmed Adventures of Detective William Murdoch"
       },
+      "overview": {
+        "en": "After a man is shot in a movie house, Thomas Edison becomes a suspect and Murdoch is drawn into the behind-the-scenes drama of James Pendrick's filmmaking venture."
+      },
       "aired": "2013-10-14",
       "external_ids": {
         "imdb": "tt3196304",
         "wikidata": "Q80026580"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56909",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026580",
@@ -2799,6 +3675,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2809,12 +3688,20 @@
       "title": {
         "en": "The Return of Sherlock"
       },
+      "overview": {
+        "en": "Murdoch finds his investigation into a nanny's disappearance assisted by the man who considers himself the real Sherlock Holmes."
+      },
       "aired": "2013-10-21",
       "external_ids": {
         "imdb": "tt2989548",
         "wikidata": "Q80026585"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56910",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026585",
@@ -2831,6 +3718,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2841,12 +3731,20 @@
       "title": {
         "en": "Murdoch of the Living Dead"
       },
+      "overview": {
+        "en": "Murdoch's prime suspect in a woman's murder is her husband, who appears to have returned from the dead."
+      },
       "aired": "2013-10-28",
       "external_ids": {
         "imdb": "tt2934610",
         "wikidata": "Q80026592"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56911",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026592",
@@ -2863,6 +3761,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2873,12 +3774,20 @@
       "title": {
         "en": "Murdochophobia"
       },
+      "overview": {
+        "en": "Detective Murdoch investigates the death of one of Dr. Julia Ogden's phobia patients, but can Murdoch overcome his own phobia to solve the case?"
+      },
       "aired": "2013-11-04",
       "external_ids": {
         "imdb": "tt2995026",
         "wikidata": "Q80026594"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56912",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026594",
@@ -2895,6 +3804,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2905,12 +3817,20 @@
       "title": {
         "en": "Loch Ness Murdoch"
       },
+      "overview": {
+        "en": "A summer heat wave finds much of Toronto taking refuge at the beach, but when a body marked by a large bite washes ashore, rumours of a sea monster quickly spread across the city."
+      },
       "aired": "2013-11-18",
       "external_ids": {
         "imdb": "tt2995030",
         "wikidata": "Q80026597"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56913",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026597",
@@ -2927,6 +3847,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2937,12 +3860,20 @@
       "title": {
         "en": "Republic of Murdoch"
       },
+      "overview": {
+        "en": "A dead body and a piece of parchment lead Murdoch and Crabtree to follow a suspect named Jacob Doyle to his home in Newfoundland."
+      },
       "aired": "2013-11-25",
       "external_ids": {
         "imdb": "tt3254054",
         "wikidata": "Q80026600"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56914",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026600",
@@ -2959,6 +3890,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -2969,12 +3903,20 @@
       "title": {
         "en": "Midnight Train to Kingston"
       },
+      "overview": {
+        "en": "Detective Murdoch accompanies convicted murderer James Gillies to his hanging."
+      },
       "aired": "2013-12-02",
       "external_ids": {
         "imdb": "tt3254056",
         "wikidata": "Q80026603"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56915",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026603",
@@ -2991,6 +3933,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3001,12 +3946,20 @@
       "title": {
         "en": "Murdoch in Ragtime"
       },
+      "overview": {
+        "en": "When the lead singer of a travelling ragtime group turns up dead, Detective Murdoch looks to the group's complicated past for answers."
+      },
       "aired": "2014-01-06",
       "external_ids": {
         "imdb": "tt3122452",
         "wikidata": "Q80026605"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56916",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026605",
@@ -3023,6 +3976,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3033,12 +3989,20 @@
       "title": {
         "en": "Journey to the Centre of Toronto"
       },
+      "overview": {
+        "en": "Murdoch investigates a rash of tunneling robberies that Crabtree is convinced were perpetrated by a species of mole people."
+      },
       "aired": "2014-01-13",
       "external_ids": {
         "imdb": "tt3122462",
         "wikidata": "Q80026608"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56917",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026608",
@@ -3055,6 +4019,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3065,12 +4032,20 @@
       "title": {
         "en": "Unfinished Business"
       },
+      "overview": {
+        "en": "After a dying man confesses a murder in what appears to be an open and shut case, Murdoch finds a body but suspects the real killer might still be alive."
+      },
       "aired": "2014-01-20",
       "external_ids": {
         "imdb": "tt3411208",
         "wikidata": "Q80026612"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56918",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026612",
@@ -3087,6 +4062,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3097,12 +4075,20 @@
       "title": {
         "en": "The Murdoch Sting"
       },
+      "overview": {
+        "en": "When a suspect from Murdoch's past pulls a deadly con, he orchestrates an elaborate sting so she won't get away with murder again."
+      },
       "aired": "2014-01-27",
       "external_ids": {
         "imdb": "tt3254106",
         "wikidata": "Q80026614"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56919",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026614",
@@ -3119,6 +4105,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3129,12 +4118,20 @@
       "title": {
         "en": "Friday the 13th, 1901"
       },
+      "overview": {
+        "en": "Julia and Emily attend a bachelorette party on a secluded, perhaps haunted island."
+      },
       "aired": "2014-03-03",
       "external_ids": {
         "imdb": "tt3499226",
         "wikidata": "Q80026617"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56920",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026617",
@@ -3151,6 +4148,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3161,12 +4161,20 @@
       "title": {
         "en": "The Spy Who Came Up to the Cold"
       },
+      "overview": {
+        "en": "The assassination of U.S. President McKinley in Buffalo prompts a roundup of Canada's anarchists, landing Murdoch in the middle of a web of international espionage and intrigue."
+      },
       "aired": "2014-03-10",
       "external_ids": {
         "imdb": "tt3527576",
         "wikidata": "Q80026619"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56921",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026619",
@@ -3183,6 +4191,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3193,12 +4204,20 @@
       "title": {
         "en": "Kung Fu Crabtree"
       },
+      "overview": {
+        "en": "When a Chinese dignitary visiting Toronto is poisoned, Crabtree teams up with the prime suspect – who he believes to be innocent – in order to track down the real killer."
+      },
       "aired": "2014-03-24",
       "external_ids": {
         "imdb": "tt3552934",
         "wikidata": "Q80026622"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56922",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026622",
@@ -3215,6 +4234,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3225,12 +4247,20 @@
       "title": {
         "en": "Blast of Silence"
       },
+      "overview": {
+        "en": "When an anti-progress zealot straps a bomb to a factory owner, Murdoch risks his own life to defuse it."
+      },
       "aired": "2014-03-31",
       "external_ids": {
         "imdb": "tt3576078",
         "wikidata": "Q80026625"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56923",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026625",
@@ -3247,6 +4277,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3257,12 +4290,20 @@
       "title": {
         "en": "The Death of Dr. Ogden"
       },
+      "overview": {
+        "en": "When Julia Ogden's father passes away, she uncovers an unexpected truth behind his death - and his life."
+      },
       "aired": "2014-04-07",
       "external_ids": {
         "imdb": "tt3590970",
         "wikidata": "Q80026629"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56924",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026629",
@@ -3279,6 +4320,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3289,12 +4333,20 @@
       "title": {
         "en": "On the Waterfront (Part 1)"
       },
+      "overview": {
+        "en": "Murdoch suspects the brutal murder of a waterfront merchant might be linked to the vicious assault on Inspector Brackenreid."
+      },
       "aired": "2014-10-06",
       "external_ids": {
         "imdb": "tt3669546",
         "wikidata": "Q80026632"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56925",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026632",
@@ -3311,6 +4363,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3321,12 +4376,20 @@
       "title": {
         "en": "On the Waterfront (Part 2)"
       },
+      "overview": {
+        "en": "Murdoch and the constabulary confront more violence on the waterfront in their quest to bring Brackenreid's attackers to justice."
+      },
       "aired": "2014-10-13",
       "external_ids": {
         "imdb": "tt4015600",
         "wikidata": "Q80026636"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56926",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026636",
@@ -3343,6 +4406,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3353,12 +4419,20 @@
       "title": {
         "en": "Glory Days"
       },
+      "overview": {
+        "en": "Murdoch joins forces with legendary lawman Bat Masterson to hunt for Butch Cassidy and the Sundance Kid."
+      },
       "aired": "2014-10-20",
       "external_ids": {
         "imdb": "tt3904398",
         "wikidata": "Q80026639"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56927",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026639",
@@ -3375,6 +4449,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3385,12 +4462,20 @@
       "title": {
         "en": "Holy Matrimony, Murdoch!"
       },
+      "overview": {
+        "en": "As their wedding day approaches, Murdoch and Ogden intervene in the trial of a woman accused of killing her husband."
+      },
       "aired": "2014-11-03",
       "external_ids": {
         "imdb": "tt4134958",
         "wikidata": "Q80026645"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56928",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026645",
@@ -3407,6 +4492,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3417,12 +4505,20 @@
       "title": {
         "en": "Murdoch Takes Manhattan"
       },
+      "overview": {
+        "en": "During their honeymoon in New York, Murdoch and Ogden uncover a deadly conspiracy threatening U.S. President Teddy Roosevelt."
+      },
       "aired": "2014-11-10",
       "external_ids": {
         "imdb": "tt3912908",
         "wikidata": "Q80026648"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56929",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026648",
@@ -3439,6 +4535,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3449,12 +4548,20 @@
       "title": {
         "en": "The Murdoch Appreciation Society"
       },
+      "overview": {
+        "en": "Murdoch discovers he's being followed by a group of detective admirers, while Ogden's work with the suffragette movement leads her to consider a run for political office."
+      },
       "aired": "2014-11-17",
       "external_ids": {
         "imdb": "tt4176802",
         "wikidata": "Q80026652"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56930",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026652",
@@ -3471,6 +4578,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3481,12 +4591,20 @@
       "title": {
         "en": "What Lies Buried"
       },
+      "overview": {
+        "en": "After the skeleton of a murdered police officer is found in the station house basement, Murdoch's investigation leads him to suspect his own colleagues."
+      },
       "aired": "2014-11-24",
       "external_ids": {
         "imdb": "tt4177654",
         "wikidata": "Q80026655"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56931",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026655",
@@ -3503,6 +4621,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3513,12 +4634,20 @@
       "title": {
         "en": "High Voltage"
       },
+      "overview": {
+        "en": "The electrocution of a man leads Murdoch back to inventor Thomas Edison."
+      },
       "aired": "2014-12-01",
       "external_ids": {
         "imdb": "tt3920530",
         "wikidata": "Q80026658"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56932",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026658",
@@ -3535,6 +4664,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3545,12 +4677,20 @@
       "title": {
         "en": "The Keystone Constables"
       },
+      "overview": {
+        "en": "When a vaudeville comedian is murdered, Crabtree and Higgins go undercover to investigate the other performers, including W.C. Fields."
+      },
       "aired": "2014-12-08",
       "external_ids": {
         "imdb": "tt3920536",
         "wikidata": "Q80026664"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "56933",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026664",
@@ -3567,6 +4707,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3577,12 +4720,20 @@
       "title": {
         "en": "Murdoch and the Temple of Death"
       },
+      "overview": {
+        "en": "Murdoch and Crabtree explore a mysterious temple that may house ancient treasure - and deadly consequences for anyone who dares to hunt for it."
+      },
       "aired": "2015-01-12",
       "external_ids": {
         "imdb": "tt4054278",
         "wikidata": "Q80026667"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "57623",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026667",
@@ -3599,6 +4750,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3609,12 +4763,20 @@
       "title": {
         "en": "All That Glitters"
       },
+      "overview": {
+        "en": "Murdoch and Crabtree follow the silver boom to Northern Ontario to investigate the murder of a land surveyor."
+      },
       "aired": "2015-01-19",
       "external_ids": {
         "imdb": "tt4336832",
         "wikidata": "Q80026670"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "122738",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026670",
@@ -3631,6 +4793,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3641,12 +4806,20 @@
       "title": {
         "en": "The Devil Wears Whalebone"
       },
+      "overview": {
+        "en": "Murdoch discovers that fashion is murder when a model is killed during a protest at a designer corset show."
+      },
       "aired": "2015-01-26",
       "external_ids": {
         "imdb": "tt4054280",
         "wikidata": "Q80026673"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "122739",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026673",
@@ -3663,6 +4836,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3673,12 +4849,20 @@
       "title": {
         "en": "The Incurables"
       },
+      "overview": {
+        "en": "Dr. Ogden's life is threatened by a group of deeply troubled and violent inmates at the asylum, including Eva Pearce, Mrs. Lynd and Rose Maxwell."
+      },
       "aired": "2015-02-09",
       "external_ids": {
         "imdb": "tt4381238",
         "wikidata": "Q80026676"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "128830",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026676",
@@ -3695,6 +4879,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3705,12 +4892,20 @@
       "title": {
         "en": "Toronto's Girl Problem"
       },
+      "overview": {
+        "en": "Working with Brackenreid's nephew, Murdoch and the team discover a murdered woman may be connected to a gang of female jewel thieves."
+      },
       "aired": "2015-02-16",
       "external_ids": {
         "imdb": "tt4097148",
         "wikidata": "Q80026681"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "139243",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026681",
@@ -3727,6 +4922,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3737,12 +4935,20 @@
       "title": {
         "en": "Shipwreck"
       },
+      "overview": {
+        "en": "Murdoch revisits his past when a murder investigation at a church reunites him with the priest who mentored him as a young altar boy."
+      },
       "aired": "2015-02-23",
       "external_ids": {
         "imdb": "tt4446542",
         "wikidata": "Q80026684"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "139244",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026684",
@@ -3759,6 +4965,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3769,12 +4978,20 @@
       "title": {
         "en": "CrabtreeMania"
       },
+      "overview": {
+        "en": "Leading his first murder investigation, Crabtree uncovers deception and fraud when a wrestler dies after a match."
+      },
       "aired": "2015-03-16",
       "external_ids": {
         "imdb": "tt4077218",
         "wikidata": "Q80026687"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "143017",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026687",
@@ -3791,6 +5008,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3801,12 +5021,20 @@
       "title": {
         "en": "Election Day"
       },
+      "overview": {
+        "en": "Dr. Ogden and the suffragettes face a setback on Election Day, while Murdoch investigates a murder with implications for national security."
+      },
       "aired": "2015-03-23",
       "external_ids": {
         "imdb": "tt4151722",
         "wikidata": "Q80026690"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "184070",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026690",
@@ -3823,6 +5051,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3833,12 +5064,20 @@
       "title": {
         "en": "Artful Detective"
       },
+      "overview": {
+        "en": "While pursuing a sequential killer who collects macabre trophies from his victims, Murdoch becomes a target."
+      },
       "aired": "2015-03-30",
       "external_ids": {
         "imdb": "tt4238094",
         "wikidata": "Q80026695"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "184071",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026695",
@@ -3855,6 +5094,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3865,12 +5107,20 @@
       "title": {
         "en": "Nolo Contendere"
       },
+      "overview": {
+        "en": "As Crabtree serves hard time for the murder of his sweetheart's abusive husband, Murdoch investigates the stabbing of an inmate who might be connected to the case."
+      },
       "aired": "2015-10-05",
       "external_ids": {
         "imdb": "tt4503088",
         "wikidata": "Q80026698"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "184072",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026698",
@@ -3887,6 +5137,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3897,12 +5150,20 @@
       "title": {
         "en": "Marked Twain"
       },
+      "overview": {
+        "en": "When Mark Twain stirs up controversy during a speaking engagement in Toronto, Murdoch and his team must protect the esteemed American writer."
+      },
       "aired": "2015-10-12",
       "external_ids": {
         "imdb": "tt5085478",
         "wikidata": "Q80026700"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "314684",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026700",
@@ -3919,6 +5180,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3929,12 +5193,20 @@
       "title": {
         "en": "Double Life"
       },
+      "overview": {
+        "en": "Murdoch and his colleagues investigate the murder of a young suffragette."
+      },
       "aired": "2015-10-26",
       "external_ids": {
         "imdb": "tt5073928",
         "wikidata": "Q80026701"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "355675",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026701",
@@ -3951,6 +5223,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3961,12 +5236,20 @@
       "title": {
         "en": "Barenaked Ladies"
       },
+      "overview": {
+        "en": "The macabre discovery of statues made from the bodies of naked women leads Murdoch to suspect a sequential killer who knew the victims."
+      },
       "aired": "2015-11-02",
       "external_ids": {
         "imdb": "tt5169906",
         "wikidata": "Q80026705"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "355676",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026705",
@@ -3983,6 +5266,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -3993,12 +5279,20 @@
       "title": {
         "en": "24 Hours Til Doomsday"
       },
+      "overview": {
+        "en": "Murdoch's investigation into a secret space program that could incite war between the U.S. and Canada leads him to an old friend."
+      },
       "aired": "2015-11-09",
       "external_ids": {
         "imdb": "tt5073938",
         "wikidata": "Q80026707"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "422990",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026707",
@@ -4015,6 +5309,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4025,12 +5322,20 @@
       "title": {
         "en": "The Local Option"
       },
+      "overview": {
+        "en": "Murdoch investigates the poisoning of an anti-temperance politician."
+      },
       "aired": "2015-11-16",
       "external_ids": {
         "imdb": "tt5172356",
         "wikidata": "Q80026711"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "426529",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026711",
@@ -4047,6 +5352,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4057,12 +5365,20 @@
       "title": {
         "en": "Summer of '75"
       },
+      "overview": {
+        "en": "When a childhood friend from wilderness camp alerts Murdoch to imminent danger, they travel to Algonquin Park to investigate a 30-year-old murder."
+      },
       "aired": "2015-11-23",
       "external_ids": {
         "imdb": "tt5172358",
         "wikidata": "Q80026713"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "439081",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026713",
@@ -4079,6 +5395,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4089,12 +5408,20 @@
       "title": {
         "en": "Pipe Dreamzzz"
       },
+      "overview": {
+        "en": "After a student dies mysteriously in a professor's opium den, Crabtree helps Ogden and Rebecca James investigate in the morgue."
+      },
       "aired": "2015-11-30",
       "external_ids": {
         "imdb": "tt5090800",
         "wikidata": "Q80026716"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "472403",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026716",
@@ -4111,6 +5438,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4121,12 +5451,20 @@
       "title": {
         "en": "Raised on Robbery"
       },
+      "overview": {
+        "en": "While at the bank for a loan on a special mother and baby promotion day, Murdoch finds himself in the midst of a bank heist that puts his reputation at risk."
+      },
       "aired": "2016-01-11",
       "external_ids": {
         "imdb": "tt5015128",
         "wikidata": "Q80026720"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "557354",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026720",
@@ -4143,6 +5481,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4153,12 +5494,20 @@
       "title": {
         "en": "The Big Chill"
       },
+      "overview": {
+        "en": "Murdoch believes that an Arctic explorer is withholding information about a crew member's death."
+      },
       "aired": "2016-01-18",
       "external_ids": {
         "imdb": "tt4952550",
         "wikidata": "Q80026726"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "567311",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026726",
@@ -4175,6 +5524,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4185,12 +5537,20 @@
       "title": {
         "en": "A Case of the Yips"
       },
+      "overview": {
+        "en": "During the investigation of the murder of a golfer, Murdoch becomes obsessed with the game."
+      },
       "aired": "2016-01-28",
       "external_ids": {
         "imdb": "tt5334974",
         "wikidata": "Q80026729"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "568511",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026729",
@@ -4207,6 +5567,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4217,12 +5580,20 @@
       "title": {
         "en": "Unlucky in Love"
       },
+      "overview": {
+        "en": "Murdoch investigates the death of an groom; Crabtree meets Lucy Maud Montgomery at a writing class."
+      },
       "aired": "2016-02-01",
       "external_ids": {
         "imdb": "tt5266354",
         "wikidata": "Q80026732"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "578233",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026732",
@@ -4239,6 +5610,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4249,12 +5623,20 @@
       "title": {
         "en": "Colour Blinded"
       },
+      "overview": {
+        "en": "The new chief inspector pressures Murdoch to make an arrest when a man is murdered in a church."
+      },
       "aired": "2016-02-08",
       "external_ids": {
         "imdb": "tt5270012",
         "wikidata": "Q80026736"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "589327",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026736",
@@ -4271,6 +5653,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4280,6 +5665,9 @@
       "id": "ep-e4qaw5ct",
       "title": {
         "en": "Wild Child"
+      },
+      "overview": {
+        "en": "Murdoch investigates a murder linked to a feral young woman."
       },
       "aired": "2016-02-22",
       "external_ids": {
@@ -4293,6 +5681,11 @@
         }
       ],
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "608870",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026740",
@@ -4312,6 +5705,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4322,12 +5718,20 @@
       "title": {
         "en": "House of Industry"
       },
+      "overview": {
+        "en": "Murdoch goes under cover to investigate the murder of a reporter who was investigating a workhouse."
+      },
       "aired": "2016-02-29",
       "external_ids": {
         "imdb": "tt5457680",
         "wikidata": "Q80026743"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "617835",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026743",
@@ -4344,6 +5748,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4354,12 +5761,20 @@
       "title": {
         "en": "Bloody Hell"
       },
+      "overview": {
+        "en": "Murdoch and Brackenreid risk their careers to investigate police corruption."
+      },
       "aired": "2016-03-07",
       "external_ids": {
         "imdb": "tt5497324",
         "wikidata": "Q80026745"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "617836",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026745",
@@ -4376,6 +5791,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4386,12 +5804,20 @@
       "title": {
         "en": "From Buffalo with Love"
       },
+      "overview": {
+        "en": "Murdoch and Brackenreid investigate a shooting in Buffalo."
+      },
       "aired": "2016-03-14",
       "external_ids": {
         "imdb": "tt5497336",
         "wikidata": "Q80026750"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "617837",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026750",
@@ -4408,6 +5834,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4418,12 +5847,20 @@
       "title": {
         "en": "Cometh the Archer"
       },
+      "overview": {
+        "en": "The return of an adversary threatens the lives of Murdoch and Ogden."
+      },
       "aired": "2016-03-21",
       "external_ids": {
         "imdb": "tt5497344",
         "wikidata": "Q80026753"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "620320",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026753",
@@ -4440,6 +5877,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4450,12 +5890,20 @@
       "title": {
         "en": "Great Balls of Fire (Part 1)"
       },
+      "overview": {
+        "en": "A debutante is murdered; Murdoch suspects rivals for a bachelor's affections."
+      },
       "aired": "2016-10-10",
       "external_ids": {
         "imdb": "tt5939094",
         "wikidata": "Q80026757"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "905522",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026757",
@@ -4472,6 +5920,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4482,12 +5933,20 @@
       "title": {
         "en": "Great Balls of Fire (Part 2)"
       },
+      "overview": {
+        "en": "A massive fire complicates a double homicide investigation."
+      },
       "aired": "2016-10-17",
       "external_ids": {
         "imdb": "tt5939092",
         "wikidata": "Q80026761"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "936162",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026761",
@@ -4504,6 +5963,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4514,12 +5976,20 @@
       "title": {
         "en": "A Study in Pink"
       },
+      "overview": {
+        "en": "After Murdoch discovers his childhood friend turned private investigator Freddie Pink might be implicated in a murder, he enlists his latest invention to find the truth."
+      },
       "aired": "2016-10-24",
       "external_ids": {
         "imdb": "tt5939096",
         "wikidata": "Q80026764"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "942323",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026764",
@@ -4536,6 +6006,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4546,12 +6019,20 @@
       "title": {
         "en": "Concocting a Killer"
       },
+      "overview": {
+        "en": "Murdoch and Ogden face the possibility that they sent an innocent man to prison after the reopening of a murder case."
+      },
       "aired": "2016-10-31",
       "external_ids": {
         "imdb": "tt5939098",
         "wikidata": "Q80026768"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "942324",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026768",
@@ -4568,6 +6049,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4578,12 +6062,20 @@
       "title": {
         "en": "Jagged Little Pill"
       },
+      "overview": {
+        "en": "Murdoch and Ogden investigate the poisoning of a businessman; Rebecca James has suspicions about a fellow medical student's suicide."
+      },
       "aired": "2016-11-07",
       "external_ids": {
         "imdb": "tt5939100",
         "wikidata": "Q80026772"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "958661",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026772",
@@ -4600,6 +6092,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4610,12 +6105,20 @@
       "title": {
         "en": "Bend It Like Brakenreid"
       },
+      "overview": {
+        "en": "While Murdoch investigates a football player's death, Brackenreid gets caught up in the team's Olympic quest."
+      },
       "aired": "2016-11-14",
       "external_ids": {
         "imdb": "tt5939102",
         "wikidata": "Q80026775"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "962489",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026775",
@@ -4632,6 +6135,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4642,12 +6148,20 @@
       "title": {
         "en": "Painted Ladies"
       },
+      "overview": {
+        "en": "Murdoch suspects a connection between dead men found with lipstick smudges on their faces and Crabtree's burlesque dancer sweetheart."
+      },
       "aired": "2016-11-21",
       "external_ids": {
         "imdb": "tt5939108",
         "wikidata": "Q80026779"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "970286",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026779",
@@ -4664,6 +6178,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4674,12 +6191,20 @@
       "title": {
         "en": "Weekend at Murdoch's"
       },
+      "overview": {
+        "en": "To catch a killer, Murdoch and Crabtree pretend a murdered witness is still alive."
+      },
       "aired": "2016-11-28",
       "external_ids": {
         "imdb": "tt5939106",
         "wikidata": "Q80026783"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "976093",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026783",
@@ -4696,6 +6221,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4706,12 +6234,20 @@
       "title": {
         "en": "Excitable Chap"
       },
+      "overview": {
+        "en": "Murdoch strives to apprehend a lecherous costumed criminal known as The Lurker, whose amorous encounters have escalated to murder."
+      },
       "aired": "2016-12-05",
       "external_ids": {
         "imdb": "tt5939112",
         "wikidata": "Q80026787"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "981371",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026787",
@@ -4728,6 +6264,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4738,12 +6277,20 @@
       "title": {
         "en": "The Devil Inside"
       },
+      "overview": {
+        "en": "Murdoch and Ogden contend with a killer who claims he's possessed by the devil."
+      },
       "aired": "2017-01-09",
       "external_ids": {
         "imdb": "tt5939116",
         "wikidata": "Q80026790"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1015071",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026790",
@@ -4760,6 +6307,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4770,12 +6320,20 @@
       "title": {
         "en": "A Murdog Mystery"
       },
+      "overview": {
+        "en": "While investigating the death of a championship show dog, Murdoch discovers a hidden affection for canine companions."
+      },
       "aired": "2017-01-16",
       "external_ids": {
         "imdb": "tt5939118",
         "wikidata": "Q80026793"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1018646",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026793",
@@ -4792,6 +6350,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4802,12 +6363,20 @@
       "title": {
         "en": "The Missing"
       },
+      "overview": {
+        "en": "Twenty years after a child was kidnapped, Murdoch investigates the identity of a man now claiming to be the wealthy heir."
+      },
       "aired": "2017-01-23",
       "external_ids": {
         "imdb": "tt6413616",
         "wikidata": "Q80026799"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1022207",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026799",
@@ -4824,6 +6393,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4834,12 +6406,20 @@
       "title": {
         "en": "Mr. Murdoch's Neighbourhood"
       },
+      "overview": {
+        "en": "William and Julia study human decomposition and find more than they can imagine."
+      },
       "aired": "2017-02-06",
       "external_ids": {
         "imdb": "tt6413620",
         "wikidata": "Q80026804"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1035971",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026804",
@@ -4856,6 +6436,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4866,12 +6449,20 @@
       "title": {
         "en": "From Murdoch to Eternity"
       },
+      "overview": {
+        "en": "Murdoch creates a tonic which restores youth but Crabtree worries about his pursuit of a partnership."
+      },
       "aired": "2017-02-13",
       "external_ids": {
         "imdb": "tt6413622",
         "wikidata": "Q80026811"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1040832",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026811",
@@ -4888,6 +6479,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4898,12 +6492,20 @@
       "title": {
         "en": "Hades Hath No Fury"
       },
+      "overview": {
+        "en": "An explosion involving the mysterious woman Watts has been investigating leads Murdoch to a surreptitious community."
+      },
       "aired": "2017-02-20",
       "external_ids": {
         "imdb": "tt6413624",
         "wikidata": "Q80026815"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1046841",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026815",
@@ -4920,6 +6522,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4930,12 +6535,20 @@
       "title": {
         "en": "Master Lovecraft"
       },
+      "overview": {
+        "en": "Murdoch investigates a group of death-obsessed teens after the discovery of a young girl's body."
+      },
       "aired": "2017-02-27",
       "external_ids": {
         "imdb": "tt6413626",
         "wikidata": "Q80026822"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1051438",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026822",
@@ -4952,6 +6565,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4962,12 +6578,20 @@
       "title": {
         "en": "Hot Wheels of Thunder"
       },
+      "overview": {
+        "en": "Murdoch enters the world of competitive roller-skating to investigate a death."
+      },
       "aired": "2017-03-13",
       "external_ids": {
         "imdb": "tt6413628",
         "wikidata": "Q80026825"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1071687",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026825",
@@ -4984,6 +6608,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -4994,12 +6621,20 @@
       "title": {
         "en": "Hell to Pay"
       },
+      "overview": {
+        "en": "In the season finale, the team gets caught up in a conspiracy and is in danger when a dancer asks Murdoch for help."
+      },
       "aired": "2017-03-20",
       "external_ids": {
         "imdb": "tt6413630",
         "wikidata": "Q80026831"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1077793",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026831",
@@ -5016,6 +6651,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5026,12 +6664,20 @@
       "title": {
         "en": "Up from Ashes"
       },
+      "overview": {
+        "en": "A jailed Murdoch must prove his innocence amid police and government corruption after the constables are ambushed, Ogden is kidnapped, and Brackenreid goes missing."
+      },
       "aired": "2017-09-25",
       "external_ids": {
         "imdb": "tt7275372",
         "wikidata": "Q80026838"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1275989",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026838",
@@ -5048,6 +6694,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5058,12 +6707,20 @@
       "title": {
         "en": "Merlot Mysteries"
       },
+      "overview": {
+        "en": "Murdoch and Watts discover fraud after a wine connoisseur is poisoned."
+      },
       "aired": "2017-10-02",
       "external_ids": {
         "imdb": "tt6991050",
         "wikidata": "Q80026841"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1298969",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026841",
@@ -5080,6 +6737,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5090,12 +6750,20 @@
       "title": {
         "en": "8 Footsteps"
       },
+      "overview": {
+        "en": "A recording device made by Alexander Graham Bell assists in the investigation of a murder at a dinner honoring Helen Keller."
+      },
       "aired": "2017-10-09",
       "external_ids": {
         "imdb": "tt7309434",
         "wikidata": "Q80026844"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1298970",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026844",
@@ -5112,6 +6780,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5122,12 +6793,20 @@
       "title": {
         "en": "The Canadian Patient"
       },
+      "overview": {
+        "en": "Murdoch investigates a surgeon performing cutting-edge organ transplants."
+      },
       "aired": "2017-10-16",
       "external_ids": {
         "imdb": "tt7453066",
         "wikidata": "Q80026845"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1304416",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026845",
@@ -5144,6 +6823,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5154,12 +6836,20 @@
       "title": {
         "en": "Dr. Osler Regrets"
       },
+      "overview": {
+        "en": "Murdoch suspects that a sequential killer is behind a number of murders staged to look like suicides."
+      },
       "aired": "2017-10-23",
       "external_ids": {
         "imdb": "tt7441002",
         "wikidata": "Q80026849"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1315159",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026849",
@@ -5176,6 +6866,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5186,12 +6879,20 @@
       "title": {
         "en": "21 Murdoch Street"
       },
+      "overview": {
+        "en": "In an attempt to solve a murder, Crabtree and Constable Brackenreid go under cover at a boys school."
+      },
       "aired": "2017-11-06",
       "external_ids": {
         "imdb": "tt7493446",
         "wikidata": "Q80026852"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1334498",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026852",
@@ -5208,6 +6909,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5218,12 +6922,20 @@
       "title": {
         "en": "The Accident"
       },
+      "overview": {
+        "en": "Murdoch investigates a car accident and uncovers sinister motives."
+      },
       "aired": "2017-11-13",
       "external_ids": {
         "imdb": "tt7494446",
         "wikidata": "Q80026855"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1327533",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026855",
@@ -5240,6 +6952,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5250,12 +6965,20 @@
       "title": {
         "en": "Brakenreid Boudoir"
       },
+      "overview": {
+        "en": "Brackenreid begins painting again and gets the attention of a wealthy patron while investigating an artist's murder."
+      },
       "aired": "2017-12-04",
       "external_ids": {
         "imdb": "tt7497402",
         "wikidata": "Q80026858"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1351705",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026858",
@@ -5272,6 +6995,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5282,12 +7008,20 @@
       "title": {
         "en": "The Talking Dead"
       },
+      "overview": {
+        "en": "When two obituaries are published before two men's deaths, Murdoch must work to keep them, as well as others, alive before their predicted demise."
+      },
       "aired": "2017-12-11",
       "external_ids": {
         "imdb": "tt7444778",
         "wikidata": "Q80026863"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1353822",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026863",
@@ -5304,6 +7038,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5314,12 +7051,20 @@
       "title": {
         "en": "F.L.A.S.H.!"
       },
+      "overview": {
+        "en": "Murdoch investigates a death which may have been caused by a high-speed travel device."
+      },
       "aired": "2018-01-08",
       "external_ids": {
         "imdb": "tt7239734",
         "wikidata": "Q80026866"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1372311",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026866",
@@ -5336,6 +7081,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5346,12 +7094,20 @@
       "title": {
         "en": "Biffers and Blockers"
       },
+      "overview": {
+        "en": "While investigating the violent death of a cricket player, Murdoch and Brackenreid encounter unsportsmanlike behaviour."
+      },
       "aired": "2018-01-15",
       "external_ids": {
         "imdb": "tt7631522",
         "wikidata": "Q80026870"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1375173",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026870",
@@ -5368,6 +7124,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5378,12 +7137,20 @@
       "title": {
         "en": "Mary Wept"
       },
+      "overview": {
+        "en": "A statue of the Virgin Mary at Murdoch's church begins weeping."
+      },
       "aired": "2018-01-22",
       "external_ids": {
         "imdb": "tt7476402",
         "wikidata": "Q80026873"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1376245",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026873",
@@ -5400,6 +7167,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5410,12 +7180,20 @@
       "title": {
         "en": "Crabtree à la Carte"
       },
+      "overview": {
+        "en": "When the judge of a cooking contest is poisoned, Murdoch realizes that other competitors also tasted the tainted ingredient, including Crabtree and Margaret Brackenreid."
+      },
       "aired": "2018-01-29",
       "external_ids": {
         "imdb": "tt7752234",
         "wikidata": "Q80026876"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1379983",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026876",
@@ -5432,6 +7210,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5442,12 +7223,20 @@
       "title": {
         "en": "The Great White Moose"
       },
+      "overview": {
+        "en": "When Theodore Roosevelt sneaks into Canada for a hunting trip, Murdoch discovers the American president is the quarry."
+      },
       "aired": "2018-02-05",
       "external_ids": {
         "imdb": "tt7846608",
         "wikidata": "Q80026881"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1402342",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026881",
@@ -5464,6 +7253,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5474,12 +7266,20 @@
       "title": {
         "en": "Murdoch Schmurdoch"
       },
+      "overview": {
+        "en": "As Murdoch investigates a murder with connections to vaudeville entertainers Harry and Al Jolson, Watts unravels a mystery about his own family."
+      },
       "aired": "2018-02-26",
       "external_ids": {
         "imdb": "tt7935944",
         "wikidata": "Q80026884"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1404964",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026884",
@@ -5496,6 +7296,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5506,12 +7309,20 @@
       "title": {
         "en": "Game of Kings"
       },
+      "overview": {
+        "en": "Murdoch and Brackenreid send Crabtree undercover at a chess tournament to unravel the murder of a Russian master."
+      },
       "aired": "2018-03-05",
       "external_ids": {
         "imdb": "tt8031046",
         "wikidata": "Q80026887"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1413026",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026887",
@@ -5528,6 +7339,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5538,12 +7352,20 @@
       "title": {
         "en": "Shadows Are Falling"
       },
+      "overview": {
+        "en": "Murdoch and Ogden put aside a personal matter when Nate Desmond is charged with murder."
+      },
       "aired": "2018-03-12",
       "external_ids": {
         "imdb": "tt7986310",
         "wikidata": "Q80026890"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1413027",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026890",
@@ -5560,6 +7382,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5570,12 +7395,20 @@
       "title": {
         "en": "Free Falling"
       },
+      "overview": {
+        "en": "An argument leads Murdoch to help a man looking for his missing wife, Crabtree contemplates his future with Nina, and the team from Station House No. 4 works on a grisly murder case."
+      },
       "aired": "2018-03-19",
       "external_ids": {
         "imdb": "tt8031050",
         "wikidata": "Q80026893"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1413028",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026893",
@@ -5592,6 +7425,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5602,12 +7438,20 @@
       "title": {
         "en": "Murdoch Mystery Mansion"
       },
+      "overview": {
+        "en": "After being designed by architect Frank Lloyd Wright, Murdoch and Ogden's house is rocked by an explosion that claims a man's life. Guest starring Downton Abbey's Sophie McShera."
+      },
       "aired": "2018-09-24",
       "external_ids": {
         "imdb": "tt8844822",
         "wikidata": "Q80026898"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1485609",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026898",
@@ -5624,6 +7468,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5634,12 +7481,20 @@
       "title": {
         "en": "Operation: Murder"
       },
+      "overview": {
+        "en": "Ogden enlists Murdoch to investigate possible sabotage in the operating room after a patient dies during a routine medical procedure."
+      },
       "aired": "2018-10-01",
       "external_ids": {
         "imdb": "tt8636694",
         "wikidata": "Q80026900"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1529389",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026900",
@@ -5656,6 +7511,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5666,12 +7524,20 @@
       "title": {
         "en": "My Big Fat Mimico Wedding"
       },
+      "overview": {
+        "en": "Murdoch, Ogden, Crabtree and Brackenreid attend Higgins' and Ruth Newsome's wedding, but a guest repeatedly tries to kill the groom."
+      },
       "aired": "2018-10-08",
       "external_ids": {
         "imdb": "tt9032612",
         "wikidata": "Q80026905"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1533538",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026905",
@@ -5688,6 +7554,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5698,12 +7567,20 @@
       "title": {
         "en": "Murdoch Without Borders"
       },
+      "overview": {
+        "en": "Anti-immigrant laws lead to the arrests of Greek men, and Brackenreid regrets releasing his carpenter when he's suspected of murder."
+      },
       "aired": "2018-10-15",
       "external_ids": {
         "imdb": "tt8825164",
         "wikidata": "Q80026911"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1537476",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026911",
@@ -5720,6 +7597,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5730,12 +7610,20 @@
       "title": {
         "en": "The Spy Who Loved Murdoch"
       },
+      "overview": {
+        "en": "When Murdoch impersonates a dead French diplomat to save a treaty, political and sexual intrigue complicate matters."
+      },
       "aired": "2018-10-22",
       "external_ids": {
         "imdb": "tt8807506",
         "wikidata": "Q80026913"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1540574",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026913",
@@ -5752,6 +7640,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5762,12 +7653,20 @@
       "title": {
         "en": "Sir. Sir? Sir!!!"
       },
+      "overview": {
+        "en": "Murdoch investigates an astronomical phenomenon with a strange impact on his colleagues' behaviour and dire implications for Toronto. UFOs. A strange substance? Disorderly drunks!!! Higgins is in for one crazy night."
+      },
       "aired": "2018-10-29",
       "external_ids": {
         "imdb": "tt9099100",
         "wikidata": "Q80026918"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1544598",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026918",
@@ -5784,6 +7683,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5794,12 +7696,20 @@
       "title": {
         "en": "Brother's Keeper"
       },
+      "overview": {
+        "en": "When Watts kills a man in self-defense and Murdoch uncovers the victim's criminal past, questions surround Watts' story."
+      },
       "aired": "2018-11-05",
       "external_ids": {
         "imdb": "tt9099116",
         "wikidata": "Q80026921"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1549167",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026921",
@@ -5816,6 +7726,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5826,12 +7739,20 @@
       "title": {
         "en": "Drowning in Money"
       },
+      "overview": {
+        "en": "When a wealthy, high society couple are found drowned in their pool in an apparent double suicide, Murdoch suspects murder."
+      },
       "aired": "2018-11-12",
       "external_ids": {
         "imdb": "tt8610126",
         "wikidata": "Q80026923"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1551631",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026923",
@@ -5848,6 +7769,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5858,12 +7782,20 @@
       "title": {
         "en": "Secrets and Lies"
       },
+      "overview": {
+        "en": "Brackenreid puts his life in danger when he goes on a solo mission to search for a missing woman."
+      },
       "aired": "2018-11-26",
       "external_ids": {
         "imdb": "tt8755272",
         "wikidata": "Q80026925"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1562742",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026925",
@@ -5880,6 +7812,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5890,12 +7825,20 @@
       "title": {
         "en": "Pirates of the Great Lakes"
       },
+      "overview": {
+        "en": "As Murdoch helps an Italian detective recover a shipload of stolen antiquities, Brackenreid considers shipping out."
+      },
       "aired": "2019-01-07",
       "external_ids": {
         "imdb": "tt9124570",
         "wikidata": "Q80026927"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1581010",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026927",
@@ -5912,6 +7855,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5922,12 +7868,20 @@
       "title": {
         "en": "Annabella Cinderella"
       },
+      "overview": {
+        "en": "Crabtree and John are transporting a convicted axe murderer to prison when she escapes to exact revenge on those who testified against her."
+      },
       "aired": "2019-01-14",
       "external_ids": {
         "imdb": "tt9015450",
         "wikidata": "Q80026930"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1583940",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026930",
@@ -5944,6 +7898,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5954,12 +7911,20 @@
       "title": {
         "en": "Six of the Best"
       },
+      "overview": {
+        "en": "Murdoch's distressing childhood memories are evoked while investigating the death of an orphan under the care of the same Jesuit priest who taught him."
+      },
       "aired": "2019-01-21",
       "external_ids": {
         "imdb": "tt9099126",
         "wikidata": "Q80026932"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1584915",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026932",
@@ -5976,6 +7941,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5986,12 +7954,20 @@
       "title": {
         "en": "Murdoch and the Undetectable Man"
       },
+      "overview": {
+        "en": "When a man dabbling with invisibility is inexplicably killed, Murdoch turns to inventor Nikola Tesla for help conducting the investigation."
+      },
       "aired": "2019-01-28",
       "external_ids": {
         "imdb": "tt9004598",
         "wikidata": "Q80026933"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1589500",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026933",
@@ -6008,6 +7984,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -6018,12 +7997,20 @@
       "title": {
         "en": "Sins of the Father"
       },
+      "overview": {
+        "en": "Murdoch uncovers a surprising personal history as he launches an investigation into the death of man who died in a fire that was deliberately set."
+      },
       "aired": "2019-02-04",
       "external_ids": {
         "imdb": "tt9377636",
         "wikidata": "Q80026937"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1593878",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026937",
@@ -6040,6 +8027,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -6050,12 +8040,20 @@
       "title": {
         "en": "One Minute to Murder"
       },
+      "overview": {
+        "en": "When a man is electrocuted during a typing contest with Crabtree and Louise Cherry, Murdoch suspects the reporter was the intended target."
+      },
       "aired": "2019-02-11",
       "external_ids": {
         "imdb": "tt9247496",
         "wikidata": "Q80026941"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1596962",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026941",
@@ -6072,6 +8070,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -6082,12 +8083,20 @@
       "title": {
         "en": "Manual for Murder"
       },
+      "overview": {
+        "en": "After the release of Murdoch and Ogden's book, a series of copycat murders begin to take place."
+      },
       "aired": "2019-02-18",
       "external_ids": {
         "imdb": "tt9590986",
         "wikidata": "Q80026943"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1601418",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026943",
@@ -6104,6 +8113,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -6114,12 +8126,20 @@
       "title": {
         "en": "Darkness Before the Dawn (Part 1)"
       },
+      "overview": {
+        "en": "As Murdoch seeks a promotion, a constable is shot in a botched raid on an opium den led by Watts."
+      },
       "aired": "2019-02-25",
       "external_ids": {
         "imdb": "tt9591080",
         "wikidata": "Q80026945"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1606360",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026945",
@@ -6136,6 +8156,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -6146,12 +8169,20 @@
       "title": {
         "en": "Darkness Before the Dawn (Part 2)"
       },
+      "overview": {
+        "en": "Murdoch suspects John is being framed for murder by Inspector McWorthy and Brackenreid goes after the corrupt copper."
+      },
       "aired": "2019-03-04",
       "external_ids": {
         "imdb": "tt9591090",
         "wikidata": "Q80026947"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1610107",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026947",
@@ -6168,6 +8199,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -6178,12 +8212,20 @@
       "title": {
         "en": "Troublemakers"
       },
+      "overview": {
+        "en": "Murdoch investigates an explosion at a suffrage rally attended by Dr. Talbot and Julia when a man dies."
+      },
       "aired": "2019-09-16",
       "external_ids": {
         "imdb": "tt10140448",
         "wikidata": "Q80026950"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1684182",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026950",
@@ -6200,6 +8242,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -6210,12 +8255,20 @@
       "title": {
         "en": "Bad Pennies"
       },
+      "overview": {
+        "en": "When a dockworker is shot, Murdoch pursues an elusive witness and learns anti-union thugs may be involved."
+      },
       "aired": "2019-09-23",
       "external_ids": {
         "imdb": "tt10528942",
         "wikidata": "Q80026952"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1716748",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026952",
@@ -6232,6 +8285,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -6242,12 +8298,20 @@
       "title": {
         "en": "Forever Young"
       },
+      "overview": {
+        "en": "Murdoch investigates the bizarre murder of a young woman who disappeared a decade earlier yet somehow hasn't aged a day."
+      },
       "aired": "2019-09-30",
       "external_ids": {
         "imdb": "tt10409146",
         "wikidata": "Q80026954"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1716749",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026954",
@@ -6264,6 +8328,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -6274,12 +8341,20 @@
       "title": {
         "en": "Prodigal Father"
       },
+      "overview": {
+        "en": "A death at an investment event leads Crabtree to the father he never knew and Murdoch to suspect he may be culpable."
+      },
       "aired": "2019-10-14",
       "external_ids": {
         "imdb": "tt10528938",
         "wikidata": "Q80026955"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1720557",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026955",
@@ -6296,6 +8371,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -6306,12 +8384,20 @@
       "title": {
         "en": "Murdoch and the Cursed Caves"
       },
+      "overview": {
+        "en": "An adventure in the woods turns scary when Murdoch, Ogden, Higgins and Ruth are stalked by a beast that killed two men."
+      },
       "aired": "2019-10-28",
       "external_ids": {
         "imdb": "tt10528936",
         "wikidata": "Q80026957"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1721072",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026957",
@@ -6328,6 +8414,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -6338,12 +8427,20 @@
       "title": {
         "en": "The Philately Fatality"
       },
+      "overview": {
+        "en": "When a stamp enthusiast is murdered, Murdoch wonders if the murder is linked to the man's stamp collection or his collection of lovers."
+      },
       "aired": "2019-11-04",
       "external_ids": {
         "imdb": "tt10525782",
         "wikidata": "Q80026964"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1721073",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026964",
@@ -6360,6 +8457,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -6370,12 +8470,20 @@
       "title": {
         "en": "Toronto the Bad"
       },
+      "overview": {
+        "en": "While moonlighting as a cab driver, Higgins finds a dead passenger in the backseat."
+      },
       "aired": "2019-11-11",
       "external_ids": {
         "imdb": "tt10525402",
         "wikidata": "Q80026969"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1721074",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026969",
@@ -6392,6 +8500,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -6402,12 +8513,20 @@
       "title": {
         "en": "The Final Curtain"
       },
+      "overview": {
+        "en": "An actor is killed during a play featuring John Brackenreid and attended by Murdoch, Ogden, Crabtree and John's parents."
+      },
       "aired": "2019-11-18",
       "external_ids": {
         "imdb": "tt10525772",
         "wikidata": "Q80026974"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1721075",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026974",
@@ -6424,6 +8543,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -6434,12 +8556,20 @@
       "title": {
         "en": "The Killing Dose"
       },
+      "overview": {
+        "en": "After a young woman is critically injured from a fall, Murdoch and Ogden suspect her family had a hand in it."
+      },
       "aired": "2019-11-25",
       "external_ids": {
         "imdb": "tt10525762",
         "wikidata": "Q80026978"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1753324",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q80026978",
@@ -6455,6 +8585,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -6731,9 +8864,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "593",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q1326701",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Murdoch Mysteries.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:cs",
@@ -6849,6 +8992,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

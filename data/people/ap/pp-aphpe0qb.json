@@ -24,6 +24,16 @@
   "gender": "male",
   "birth_date": "1968-10-30",
   "birth_place": "Vienna",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Baha 03.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Superfund Gruppe von Investmentgesellschaften, Christian Baha",
+      "width": 4368,
+      "height": 2912
+    }
+  ],
   "external_ids": {
     "imdb": "nm3415485",
     "tmdb": "930996",
@@ -33,6 +43,11 @@
     {
       "source": "wikidata",
       "id": "Q1078868",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Baha 03.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -54,6 +69,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

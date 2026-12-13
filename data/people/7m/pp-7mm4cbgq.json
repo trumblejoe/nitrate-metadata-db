@@ -20,6 +20,16 @@
   "gender": "male",
   "birth_date": "1978-10-08",
   "birth_place": "Hollywood",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Edrock.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Upandrising",
+      "width": 184,
+      "height": 250
+    }
+  ],
   "external_ids": {
     "imdb": "nm2263449",
     "tmdb": "552271",
@@ -29,6 +39,11 @@
     {
       "source": "wikidata",
       "id": "Q5336101",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Edrock.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -50,6 +65,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

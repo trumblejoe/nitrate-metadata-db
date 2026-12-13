@@ -151,6 +151,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://movies.disney.com/x-men",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "X-Men - The Animated Series - logo.svg",
+      "license": "Public domain",
+      "author": "Saban Entertainment & Marvel Animation",
+      "width": 717,
+      "height": 379
+    }
+  ],
   "external_ids": {
     "imdb": "tt0103584",
     "tmdb": "4574",
@@ -2542,6 +2552,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:X-Men - The Animated Series - logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "X-Men (animovaný seriál)",
       "retrieved": "2026-12-07"
@@ -2685,6 +2700,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

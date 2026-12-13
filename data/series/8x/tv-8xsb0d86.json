@@ -89,6 +89,16 @@
     "crime",
     "mystery"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Lupin Series logo only letters.svg",
+      "license": "Public domain",
+      "author": "Adruki",
+      "width": 512,
+      "height": 206
+    }
+  ],
   "external_ids": {
     "imdb": "tt2531336",
     "tmdb": "96677",
@@ -1323,6 +1333,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Lupin Series logo only letters.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "لوبين (مسلسل)",
       "retrieved": "2026-12-06"
@@ -1453,6 +1468,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

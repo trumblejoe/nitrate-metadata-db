@@ -132,6 +132,16 @@
     "history"
   ],
   "runtime_minutes": 50,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Thetudors-logo.svg",
+      "license": "Public domain",
+      "author": "The Tudors",
+      "width": 1304,
+      "height": 738
+    }
+  ],
   "external_ids": {
     "imdb": "tt0758790",
     "tmdb": "2942",
@@ -2586,6 +2596,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Thetudors-logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أسرة تيودور (مسلسل)",
       "retrieved": "2026-12-06"
@@ -2726,6 +2741,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

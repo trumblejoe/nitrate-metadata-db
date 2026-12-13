@@ -18,6 +18,16 @@
   ],
   "gender": "female",
   "birth_date": "1996-09-13",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "39th Tokyo International Film Festival - Misato Morita.png",
+      "license": "CC BY 4.0",
+      "author": "Kotaro Manabe (photographer) / BuzzFeed Japan",
+      "width": 364,
+      "height": 589
+    }
+  ],
   "external_ids": {
     "imdb": "nm5979067",
     "tmdb": "2460109",
@@ -27,6 +37,11 @@
     {
       "source": "wikidata",
       "id": "Q67498337",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:39th Tokyo International Film Festival - Misato Morita.png",
       "retrieved": "2026-12-12"
     }
   ],
@@ -45,6 +60,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

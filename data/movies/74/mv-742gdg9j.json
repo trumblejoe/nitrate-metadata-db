@@ -183,6 +183,24 @@
     "adventure"
   ],
   "homepage": "https://www.lionsgate.com/movies/apocalypse-now",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Apocalypse Now logo.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 2000,
+      "height": 779
+    }
+  ],
+  "content_ratings": {
+    "DE": "16",
+    "DK": "16",
+    "FR": "U",
+    "JP": "PG12",
+    "NL": "16",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt0078788",
     "tmdb": "28",
@@ -321,6 +339,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Apocalypse Now logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "القيامة الآن (فلم)",
       "retrieved": "2026-12-12"
@@ -455,6 +478,24 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -475,6 +516,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

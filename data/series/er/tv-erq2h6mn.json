@@ -95,6 +95,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://disneyxd.disney.com/gravity-falls",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Gravity Falls logo.svg",
+      "license": "Public domain",
+      "author": "Disney Television Animation (source), OfficialAntarctica (derivative)",
+      "width": 1511,
+      "height": 903
+    }
+  ],
   "external_ids": {
     "imdb": "tt1865718",
     "tmdb": "40075",
@@ -3462,6 +3472,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Gravity Falls logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "غرافيتي فولز",
       "retrieved": "2026-12-07"
@@ -3630,6 +3645,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

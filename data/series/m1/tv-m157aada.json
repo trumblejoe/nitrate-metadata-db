@@ -131,6 +131,16 @@
   ],
   "runtime_minutes": 44,
   "homepage": "http://Babylon5.WarnerBros.com",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Babylon 5 1994 logo (2).svg",
+      "license": "Public domain",
+      "author": "Warner Bros. Television",
+      "width": 710,
+      "height": 285
+    }
+  ],
   "external_ids": {
     "imdb": "tt0105946",
     "tmdb": "3137",
@@ -8781,6 +8791,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Babylon 5 1994 logo (2).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Babylon 5",
       "retrieved": "2026-12-06"
@@ -8929,6 +8944,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

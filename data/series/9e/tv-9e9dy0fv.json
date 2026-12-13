@@ -113,6 +113,16 @@
     "comedy"
   ],
   "runtime_minutes": 25,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Gilligan's Island text logo.svg",
+      "license": "Public domain",
+      "author": "Turner Entertainment Co.",
+      "width": 1092,
+      "height": 626
+    }
+  ],
   "external_ids": {
     "imdb": "tt0057751",
     "tmdb": "1921",
@@ -4724,6 +4734,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Gilligan's Island text logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Gilligan's Island",
       "retrieved": "2026-12-07"
@@ -4839,6 +4854,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

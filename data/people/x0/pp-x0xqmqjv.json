@@ -18,6 +18,16 @@
   "gender": "male",
   "birth_date": "1957-05-19",
   "birth_place": "Darien",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Tom Gammill by Gage Skidmore.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Gage Skidmore",
+      "width": 2160,
+      "height": 2742
+    }
+  ],
   "external_ids": {
     "imdb": "nm0303991",
     "tmdb": "1216670",
@@ -28,6 +38,11 @@
       "source": "wikidata",
       "id": "Q20991601",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Tom Gammill by Gage Skidmore.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -48,6 +63,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

@@ -9,6 +9,16 @@
   },
   "gender": "female",
   "birth_date": "1974-06-20",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "58th Karlovy Vary International Film Festival, Waves 04.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jan Beránek",
+      "width": 4022,
+      "height": 6024
+    }
+  ],
   "external_ids": {
     "imdb": "nm1818390",
     "tmdb": "1366232",
@@ -18,6 +28,11 @@
     {
       "source": "wikidata",
       "id": "Q95686774",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:58th Karlovy Vary International Film Festival, Waves 04.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -36,6 +51,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

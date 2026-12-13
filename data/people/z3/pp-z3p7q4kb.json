@@ -18,6 +18,16 @@
   "gender": "male",
   "birth_date": "1975-05-06",
   "birth_place": "Chieri",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Tendance live show-saint lô-21 juin 2009-la chanson du dimanche-13.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Crochet.david ( talk )",
+      "width": 2304,
+      "height": 3456
+    }
+  ],
   "external_ids": {
     "imdb": "nm1415190",
     "tmdb": "225890",
@@ -27,6 +37,11 @@
     {
       "source": "wikidata",
       "id": "Q15136777",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Tendance live show-saint lô-21 juin 2009-la chanson du dimanche-13.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -48,6 +63,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

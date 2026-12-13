@@ -109,6 +109,9 @@
     "war"
   ],
   "runtime_minutes": 180,
+  "content_ratings": {
+    "NL": "12"
+  },
   "external_ids": {
     "imdb": "tt0118414",
     "tmdb": "9687",
@@ -234,7 +237,92 @@
       "role": "producer"
     }
   ],
+  "episodes": [
+    {
+      "id": "ep-p5cx815w",
+      "overview": {
+        "en": "Homer's engaging tale recounts the journey of Odysseus, king of Ithaca & mastermind of the Greek victory in the Trojan War. Surviving ten years of challenges sent by the angry gods, he makes his way home to his kingdom, loyal wife & son with something more valuable than the spoils of war: wisdom."
+      },
+      "aired": "1997-05-18",
+      "runtime_minutes": 100,
+      "external_ids": {
+        "tvmaze": "837126"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "837126",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-9w2edf9v",
+      "overview": {
+        "en": "Homer's engaging tale recounts the journey of Odysseus, king of Ithaca & mastermind of the Greek victory in the Trojan War. Surviving ten years of challenges sent by the angry gods, he makes his way home to his kingdom, loyal wife & son with something more valuable than the spoils of war: wisdom."
+      },
+      "aired": "1997-05-19",
+      "runtime_minutes": 100,
+      "external_ids": {
+        "tvmaze": "837127"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "837127",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    }
+  ],
+  "orderings": {
+    "aired": {
+      "type": "aired",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-p5cx815w",
+            "ep-9w2edf9v"
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
+    {
+      "source": "tvmaze",
+      "id": "18409",
+      "retrieved": "2026-12-12"
+    },
     {
       "source": "wikidata",
       "id": "Q697203",
@@ -320,6 +408,9 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -352,6 +443,9 @@
     },
     "networks": {
       "source": "wikidata"
+    },
+    "orderings.aired": {
+      "source": "tvmaze"
     },
     "original_language": {
       "source": "wikidata"

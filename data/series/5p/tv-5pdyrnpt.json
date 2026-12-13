@@ -100,6 +100,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "https://www.marvel.com/tv-shows/secret-invasion/1",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Secret Invasion TV logo.jpg",
+      "license": "Public domain",
+      "author": "Marvel Studios",
+      "width": 1200,
+      "height": 1200
+    }
+  ],
   "external_ids": {
     "imdb": "tt13157618",
     "tmdb": "114472",
@@ -578,6 +588,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Secret Invasion TV logo.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الغزو السري",
       "retrieved": "2026-12-06"
@@ -736,6 +751,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

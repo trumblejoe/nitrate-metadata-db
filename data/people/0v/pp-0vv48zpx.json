@@ -14,6 +14,16 @@
   "gender": "female",
   "birth_date": "1994-09-13",
   "birth_place": "La Paz",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Samantha Siqueiros Pronovias 2024.jpg",
+      "license": "CC BY 3.0",
+      "author": "michele giannantonio",
+      "width": 395,
+      "height": 577
+    }
+  ],
   "external_ids": {
     "wikidata": "Q47581322"
   },
@@ -22,6 +32,11 @@
       "source": "wikidata",
       "id": "Q47581322",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Samantha Siqueiros Pronovias 2024.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -36,6 +51,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

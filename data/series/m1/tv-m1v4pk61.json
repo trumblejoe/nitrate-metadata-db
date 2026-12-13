@@ -86,6 +86,16 @@
     "comedy"
   ],
   "runtime_minutes": 26,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Monsters at Work logo.svg",
+      "license": "Public domain",
+      "author": "The Walt Disney Company",
+      "width": 3759,
+      "height": 1609
+    }
+  ],
   "external_ids": {
     "imdb": "tt8610082",
     "tmdb": "90461",
@@ -949,6 +959,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Monsters at Work logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "المرعبين في العمل",
       "retrieved": "2026-12-07"
@@ -1058,6 +1073,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

@@ -75,6 +75,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "http://www.fox.com/sleepy-hollow/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Sleepy Hollow (TV series).svg",
+      "license": "Public domain",
+      "author": "20th Century Fox Television",
+      "width": 305,
+      "height": 111
+    }
+  ],
   "external_ids": {
     "imdb": "tt2647544",
     "tmdb": "50825",
@@ -2865,6 +2875,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Sleepy Hollow (TV series).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Ospalá díra (seriál)",
       "retrieved": "2026-12-07"
@@ -2998,6 +3013,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

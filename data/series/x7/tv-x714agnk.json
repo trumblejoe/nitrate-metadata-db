@@ -198,6 +198,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "http://macgyverglobal.com",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "MacGyver.svg",
+      "license": "CC BY-SA 4.0",
+      "author": "TheHuntsmanMovie",
+      "width": 3840,
+      "height": 802
+    }
+  ],
   "external_ids": {
     "imdb": "tt0088559",
     "tmdb": "2875",
@@ -13096,6 +13106,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:MacGyver.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ماكجيفر (مسلسل 1985)",
       "retrieved": "2026-12-06"
@@ -13259,6 +13274,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -92,6 +92,24 @@
     "fantasy"
   ],
   "runtime_minutes": 42,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Supergirl (Arrowverse television series) logo.svg",
+      "license": "Public domain",
+      "author": "DC Entertainment",
+      "width": 1018,
+      "height": 586
+    },
+    {
+      "kind": "logo",
+      "file": "Supergirl (Arrowverse television series) text logo.svg",
+      "license": "Public domain",
+      "author": "DC Entertainment",
+      "width": 970,
+      "height": 112
+    }
+  ],
   "external_ids": {
     "imdb": "tt4016454",
     "tmdb": "62688",
@@ -12508,6 +12526,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Supergirl (Arrowverse television series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Supergirl (Arrowverse television series) text logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "سوبرغيرل (مسلسل)",
       "retrieved": "2026-12-06"
@@ -12658,6 +12686,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

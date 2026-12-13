@@ -98,6 +98,16 @@
     "drama"
   ],
   "runtime_minutes": 42,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Expanse logo.png",
+      "license": "Public domain",
+      "author": "Alcon Entertainment",
+      "width": 793,
+      "height": 232
+    }
+  ],
   "external_ids": {
     "imdb": "tt3230854",
     "tmdb": "63639",
@@ -3746,6 +3756,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Expanse logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ذا إكسبانس (مسلسل تلفزيوني)",
       "retrieved": "2026-12-06"
@@ -3886,6 +3901,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

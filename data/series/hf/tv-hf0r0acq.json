@@ -114,6 +114,16 @@
     "drama",
     "crime"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Orange is the new Black Logo.svg",
+      "license": "Public domain",
+      "author": "Netflix company, Jenji Kohan (Producer), Jordan Jacobs (Art Director)",
+      "width": 1600,
+      "height": 645
+    }
+  ],
   "external_ids": {
     "imdb": "tt2372162",
     "tmdb": "1424",
@@ -5735,6 +5745,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Orange is the new Black Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "البرتقالي هو الأسود الجديد (مسلسل)",
       "retrieved": "2026-12-06"
@@ -5890,6 +5905,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

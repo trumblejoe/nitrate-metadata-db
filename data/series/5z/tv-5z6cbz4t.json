@@ -118,6 +118,16 @@
   ],
   "runtime_minutes": 11,
   "homepage": "http://disneychannel.disney.com/fish-hooks",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Fish Hooks logo.png",
+      "license": "Public domain",
+      "author": "Disney",
+      "width": 300,
+      "height": 320
+    }
+  ],
   "external_ids": {
     "imdb": "tt1725902",
     "tmdb": "31499",
@@ -5066,6 +5076,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Fish Hooks logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "مدرسة الأسماك",
       "retrieved": "2026-12-07"
@@ -5199,6 +5214,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

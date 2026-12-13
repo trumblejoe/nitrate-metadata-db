@@ -34,6 +34,16 @@
     "Netflix"
   ],
   "runtime_minutes": 45,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Body (2026 TV series) logo.png",
+      "license": "Public domain",
+      "author": "Netflix",
+      "width": 380,
+      "height": 134
+    }
+  ],
   "external_ids": {
     "imdb": "tt8014982",
     "tmdb": "291507",
@@ -352,6 +362,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Body (2026 TV series) logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الجسد (مسلسل)",
       "retrieved": "2026-12-12"
@@ -421,6 +436,9 @@
     },
     "first_aired": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

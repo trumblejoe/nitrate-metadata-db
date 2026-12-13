@@ -164,6 +164,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "https://abc.go.com/shows/ugly-betty",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Ugly Betty - ABC Studios official logo.svg",
+      "license": "Public domain",
+      "author": "ABC Studios",
+      "width": 728,
+      "height": 359
+    }
+  ],
   "external_ids": {
     "imdb": "tt0805669",
     "tmdb": "4626",
@@ -353,6 +363,9 @@
         "en": "The Box and the Bunny",
         "it": "Intrighi e... coniglietti"
       },
+      "overview": {
+        "en": "Betty loses a book, which is the complete new edition of the magazine and is containing un-retouched photos of a popular actress. She has to find the book before the photos get out to the rest of the press. Meanwhile, Wilhelmina plots to use the snafu to bring Daniel down and Bradford Meade secretively inquires about Fey Sommers' final effects."
+      },
       "aired": "2006-10-05",
       "external_ids": {
         "imdb": "tt0865854",
@@ -369,6 +382,11 @@
         }
       ],
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "71010",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q7719584",
@@ -388,6 +406,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -406,6 +427,9 @@
         "en": "Queens for a Day",
         "it": "Dal Queens con furore"
       },
+      "overview": {
+        "en": "Betty uses her Queens connections to lure big time photographer Vincent Bianchi to shoot for the magazine. When Bianchi insists that Betty meet him at a posh restaurant, she gets a makeover but things don't quite turn out as planned. In the mean time, Bradford tries to get his hands on Fey Sommers' death car and Wilhelmina primps for a big date."
+      },
       "aired": "2006-10-12",
       "external_ids": {
         "imdb": "tt0855660",
@@ -422,6 +446,11 @@
         }
       ],
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "71011",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q7270833",
@@ -440,6 +469,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -5528,9 +5560,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "796",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q276528",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Ugly Betty - ABC Studios official logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -5681,6 +5723,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -4,6 +4,16 @@
     "en": "Mitchell Cole"
   },
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Mitchell Cole at SXSW 2025 02.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Rosiestep",
+      "width": 4672,
+      "height": 7008
+    }
+  ],
   "external_ids": {
     "imdb": "nm10619411",
     "wikidata": "Q133450220"
@@ -12,6 +22,11 @@
     {
       "source": "wikidata",
       "id": "Q133450220",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Mitchell Cole at SXSW 2025 02.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -24,6 +39,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

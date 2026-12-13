@@ -103,6 +103,16 @@
   ],
   "runtime_minutes": 30,
   "homepage": "https://www.hbo.com/last-week-tonight-with-john-oliver",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Last Week Tonight.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author (converted to SVG by Srđan )",
+      "width": 280,
+      "height": 215
+    }
+  ],
   "external_ids": {
     "imdb": "tt3530232",
     "tmdb": "60694",
@@ -835,6 +845,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Last Week Tonight.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الأسبوع الماضي هذا المساء مع جون أوليفر",
       "retrieved": "2026-12-07"
@@ -963,6 +978,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

@@ -96,6 +96,25 @@
       "key": "5fHXyqQOKL8"
     }
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Primetime Movie Logo.png",
+      "license": "Public domain",
+      "author": "Dam0812",
+      "width": 541,
+      "height": 228
+    }
+  ],
+  "content_ratings": {
+    "DE": "12",
+    "FR": "12",
+    "GB": "15",
+    "HU": "18",
+    "IE": "16",
+    "JP": "PG12",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt34206385",
     "tmdb": "1375441",
@@ -191,6 +210,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Primetime Movie Logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "وقت الذروة (فلم 2026)",
       "retrieved": "2026-12-12"
@@ -280,6 +304,27 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -297,6 +342,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

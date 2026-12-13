@@ -99,6 +99,16 @@
     "history"
   ],
   "runtime_minutes": 45,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Quantum Leap (TV series) titlecard.jpg",
+      "license": "Public domain",
+      "author": "Belisarius Productions (?)",
+      "width": 720,
+      "height": 278
+    }
+  ],
   "external_ids": {
     "imdb": "tt0096684",
     "tmdb": "4018",
@@ -141,6 +151,7 @@
         "ru": "Генезис"
       },
       "overview": {
+        "en": "Although the Project Quantum Leap (PQL) isn't ready yet, Sam doesn't listen to supercomputer Ziggy and hops into the Accelerator and leaps. As Tom Stratton, an Air Force test pilot, Sam finds his memory Swiss cheesed, with only enough left to know that he is not where or when he belongs. Al explains that the Project has gone \"a little caca\" and that the only way Sam can leap out is by flying the X-2 to Mach 3. Instead, Sam leaps after saving his wife and child, only to find that rather than leaping home, he's leapt into Ken Fox, a minor league baseball player in Texas, at the end of the 1968 season, where he must make the winning play in order to leap. Leap Details: Tom Stratton, September 13, 1956, Edwards Air Force Base, Blockfield, California / Tim Fox, Summer 1968, Waco, Texas",
         "ru": "Генезис (англ. Genesis) — пилотный эпизод научно-фантастического телесериала «Квантовый скачок». Длится вдвое больше, чем все остальные серии сериала. Изначально эпизод был объявлен как обычный двухчасовой телефильм «Квантовый скачок». Когда его повторили перед стартом второго сезона, NBC объявило его как 90-минутный и дала заголовок Генезис. Когда повторы продемонстрировали на USA Network и на Sci-Fi Channel, это название было оставлено. Однако вышедшие после VHS и DVD имели заголовки The Pilot Episode (пилотный эпизод)."
       },
       "aired": "1989-03-26",
@@ -199,6 +210,11 @@
       ],
       "sources": [
         {
+          "source": "tvmaze",
+          "id": "63390",
+          "retrieved": "2026-12-12"
+        },
+        {
           "source": "wikidata",
           "id": "Q4135244",
           "retrieved": "2026-12-07"
@@ -221,6 +237,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "overview.ru": {
           "source": "wikipedia:ru"
@@ -4005,9 +4024,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "717",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q230506",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Quantum Leap (TV series) titlecard.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:de",
@@ -4165,6 +4194,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

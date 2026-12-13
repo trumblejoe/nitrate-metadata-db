@@ -123,6 +123,24 @@
   ],
   "runtime_minutes": 22,
   "homepage": "https://www.smurf.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Smurfs Logo.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 400,
+      "height": 185
+    },
+    {
+      "kind": "logo",
+      "file": "Die schlümpfe logo.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 1625,
+      "height": 313
+    }
+  ],
   "external_ids": {
     "imdb": "tt0081933",
     "tmdb": "5687",
@@ -8307,6 +8325,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Die schlümpfe logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:The Smurfs Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "السنافر (مسلسل)",
       "retrieved": "2026-12-07"
@@ -8460,6 +8488,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -17,6 +17,16 @@
   "gender": "female",
   "birth_date": "1975",
   "birth_place": "Bilbao",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Leire Apellaniz (cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "DONOSTIA KULTURA",
+      "width": 318,
+      "height": 424
+    }
+  ],
   "external_ids": {
     "imdb": "nm2138449",
     "wikidata": "Q26834121"
@@ -25,6 +35,11 @@
     {
       "source": "wikidata",
       "id": "Q26834121",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Leire Apellaniz (cropped).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -43,6 +58,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

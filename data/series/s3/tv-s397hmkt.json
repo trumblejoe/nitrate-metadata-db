@@ -96,6 +96,16 @@
     "soap"
   ],
   "runtime_minutes": 45,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Revenge logo 2013-04-9 16-16.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "User:Russellsayerwilliams",
+      "width": 960,
+      "height": 294
+    }
+  ],
   "external_ids": {
     "imdb": "tt1837642",
     "tmdb": "39358",
@@ -4990,6 +5000,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Revenge logo 2013-04-9 16-16.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الانتقام (مسلسل)",
       "retrieved": "2026-12-07"
@@ -5135,6 +5150,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

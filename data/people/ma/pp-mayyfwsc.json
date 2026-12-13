@@ -6,6 +6,16 @@
     "ru": "МакКензи Дональдсон"
   },
   "gender": "female",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "2026 Toronto International Film Festival - \"YAGA\" Premiere 07.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Gabriel Hutchinson",
+      "width": 2857,
+      "height": 4000
+    }
+  ],
   "external_ids": {
     "imdb": "nm0232131",
     "tmdb": "1807849",
@@ -16,6 +26,11 @@
       "source": "wikidata",
       "id": "Q107603087",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:2026 Toronto International Film Festival - \"YAGA\" Premiere 07.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -30,6 +45,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

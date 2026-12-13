@@ -19,6 +19,16 @@
   "gender": "male",
   "birth_date": "1974-06-23",
   "birth_place": "Brooklyn",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Make img.jpeg",
+      "license": "Public domain",
+      "author": "No machine-readable author provided. BakerSmith~commonswiki assumed (based on copyright claims).",
+      "width": 200,
+      "height": 300
+    }
+  ],
   "external_ids": {
     "imdb": "nm2348807",
     "tmdb": "120723",
@@ -29,6 +39,11 @@
       "source": "wikidata",
       "id": "Q5488124",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Make img.jpeg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -49,6 +64,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

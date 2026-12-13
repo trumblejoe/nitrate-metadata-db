@@ -127,6 +127,16 @@
     "science_fiction"
   ],
   "homepage": "https://www.starwars.com/series/star-wars-the-bad-batch",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Star Wars - The Bad Batch.svg",
+      "license": "Public domain",
+      "author": "Lucasfilm",
+      "width": 502,
+      "height": 308
+    }
+  ],
   "external_ids": {
     "imdb": "tt12708542",
     "tmdb": "105971",
@@ -1546,6 +1556,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Star Wars - The Bad Batch.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Star Wars: Vadná várka",
       "retrieved": "2026-12-06"
@@ -1704,6 +1719,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

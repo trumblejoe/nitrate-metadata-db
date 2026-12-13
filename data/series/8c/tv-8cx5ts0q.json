@@ -231,6 +231,40 @@
     "comedy",
     "fantasy"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Powerpuff Girls logo.svg",
+      "license": "Public domain",
+      "author": "The Cartoon Network, Inc.",
+      "width": 3567,
+      "height": 993
+    },
+    {
+      "kind": "logo",
+      "file": "شعار فتيات القوة.png",
+      "license": "Public domain",
+      "author": "Netflix",
+      "width": 1280,
+      "height": 410
+    },
+    {
+      "kind": "logo",
+      "file": "Le Superchicche logo.png",
+      "license": "Public domain",
+      "author": "Cartoon Network",
+      "width": 739,
+      "height": 248
+    },
+    {
+      "kind": "logo",
+      "file": "The powerpuff girls hebrew logo.png",
+      "license": "CC BY-SA 4.0",
+      "author": "Yuvalarchive",
+      "width": 372,
+      "height": 237
+    }
+  ],
   "external_ids": {
     "imdb": "tt0175058",
     "tmdb": "607",
@@ -4119,6 +4153,26 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Le Superchicche logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:The Powerpuff Girls logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:The powerpuff girls hebrew logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:شعار فتيات القوة.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "فتيات القوة",
       "retrieved": "2026-12-07"
@@ -4279,6 +4333,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

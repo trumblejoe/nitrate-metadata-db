@@ -318,6 +318,32 @@
     "fantasy"
   ],
   "homepage": "http://www.starwars.com/explore/the-movies/episode-ii",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Sw-ep2-logo.png",
+      "license": "Public domain",
+      "author": "Lucasfilm & 20th Century Fox",
+      "width": 800,
+      "height": 310
+    },
+    {
+      "kind": "logo",
+      "file": "Star Wars, épisode II - L'Attaque des clones logo.jpg",
+      "license": "Public domain",
+      "author": "Lucasfilm",
+      "width": 387,
+      "height": 136
+    },
+    {
+      "kind": "logo",
+      "file": "Star wars ep 2 de.svg",
+      "license": "Public domain",
+      "author": "Star Wars: Episode II – Attack of the Clones",
+      "width": 286,
+      "height": 100
+    }
+  ],
   "collection": {
     "name": {
       "ar": "حرب النجوم",
@@ -344,6 +370,18 @@
       "tmdb": "10",
       "wikidata": "Q22092344"
     }
+  },
+  "content_ratings": {
+    "BR": "14",
+    "DE": "12",
+    "DK": "11",
+    "FR": "U",
+    "GB": "PG",
+    "JP": "G",
+    "KR": "ALL",
+    "MX": "A",
+    "NL": "12",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt0121765",
@@ -476,6 +514,21 @@
     {
       "source": "wikidata",
       "id": "Q181069",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Star Wars, épisode II - L'Attaque des clones logo.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Star wars ep 2 de.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Sw-ep2-logo.png",
       "retrieved": "2026-12-12"
     },
     {
@@ -621,6 +674,36 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -641,6 +724,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

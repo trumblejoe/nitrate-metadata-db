@@ -35,6 +35,9 @@
   "genres": [
     "drama"
   ],
+  "content_ratings": {
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt13652154",
     "tmdb": "1241052",
@@ -116,6 +119,9 @@
     }
   ],
   "provenance": {
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },

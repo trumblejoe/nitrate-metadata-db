@@ -89,6 +89,24 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://www.teletoon.com/en/tv/scoobyDooMysteryInc",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Scooby-Doo! Mystery Incorporated title.png",
+      "license": "Public domain",
+      "author": "Hanna-Barbera Productions",
+      "width": 360,
+      "height": 181
+    },
+    {
+      "kind": "logo",
+      "file": "شعار سكوبي دو! شركة حل الألغاز.png",
+      "license": "Public domain",
+      "author": "Netflix",
+      "width": 1280,
+      "height": 492
+    }
+  ],
   "external_ids": {
     "imdb": "tt1660055",
     "tmdb": "18123",
@@ -2175,6 +2193,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Scooby-Doo! Mystery Incorporated title.png",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:شعار سكوبي دو! شركة حل الألغاز.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "سكوبي دو! شركة حل الألغاز",
       "retrieved": "2026-12-07"
@@ -2303,6 +2331,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

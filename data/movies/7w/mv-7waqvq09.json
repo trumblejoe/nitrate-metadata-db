@@ -86,6 +86,14 @@
   "genres": [
     "crime"
   ],
+  "content_ratings": {
+    "BR": "16",
+    "DE": "12",
+    "GB": "15",
+    "HU": "16",
+    "IE": "15A",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt35866986",
     "tmdb": "1437511",
@@ -210,6 +218,24 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
       "source": "wikidata"
     },
     "countries": {

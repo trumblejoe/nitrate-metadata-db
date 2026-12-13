@@ -81,6 +81,16 @@
     "adventure"
   ],
   "homepage": "https://www.starz.com/series/blacksails/episodes",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "BlackSails.png",
+      "license": "Public domain",
+      "author": "TheVampire",
+      "width": 306,
+      "height": 44
+    }
+  ],
   "external_ids": {
     "imdb": "tt2375692",
     "tmdb": "47665",
@@ -2282,6 +2292,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:BlackSails.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الأشرعة السوداء",
       "retrieved": "2026-12-06"
@@ -2420,6 +2435,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

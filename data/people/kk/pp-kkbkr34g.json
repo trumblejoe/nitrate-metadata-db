@@ -31,6 +31,16 @@
   "gender": "male",
   "birth_date": "1961-04-19",
   "birth_place": "Antwerp",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Serge Falck.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Franz Johann Morgenbesser",
+      "width": 1221,
+      "height": 1600
+    }
+  ],
   "external_ids": {
     "imdb": "nm0265908",
     "tmdb": "224162",
@@ -41,6 +51,11 @@
       "source": "wikidata",
       "id": "Q85283",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Serge Falck.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -61,6 +76,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

@@ -6,6 +6,16 @@
     "sv": "Peter Gamble"
   },
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Peter Gamble at TIFF 2026 01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Gabriel Hutchinson",
+      "width": 2857,
+      "height": 4000
+    }
+  ],
   "external_ids": {
     "imdb": "nm1578482",
     "tmdb": "1572538",
@@ -15,6 +25,11 @@
     {
       "source": "wikidata",
       "id": "Q139820656",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Peter Gamble at TIFF 2026 01.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -30,6 +45,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

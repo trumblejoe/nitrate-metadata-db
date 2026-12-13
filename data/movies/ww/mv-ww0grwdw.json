@@ -86,6 +86,26 @@
       "key": "OGO4Mqvo3jI"
     }
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Logo Clayface movie (2026).png",
+      "license": "CC0",
+      "author": "Hyperman1er",
+      "width": 2172,
+      "height": 724
+    }
+  ],
+  "content_ratings": {
+    "BR": "18",
+    "DE": "16",
+    "GB": "18",
+    "IE": "16",
+    "JP": "R15+",
+    "KR": "Restricted Screening",
+    "MX": "C",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt34890576",
     "tmdb": "1400940",
@@ -134,6 +154,11 @@
     {
       "source": "wikidata",
       "id": "Q131460936",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Logo Clayface movie (2026).png",
       "retrieved": "2026-12-12"
     },
     {
@@ -246,6 +271,30 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -266,6 +315,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

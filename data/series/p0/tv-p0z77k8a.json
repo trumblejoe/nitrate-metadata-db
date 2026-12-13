@@ -70,6 +70,24 @@
     "history"
   ],
   "homepage": "http://www.cinemax.com/the-knick/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Knick Banner.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 650,
+      "height": 210
+    },
+    {
+      "kind": "logo",
+      "file": "Theknick.svg",
+      "license": "Public domain",
+      "author": "RanZag (vectorization)",
+      "width": 512,
+      "height": 167
+    }
+  ],
   "external_ids": {
     "imdb": "tt2937900",
     "tmdb": "61014",
@@ -1501,6 +1519,16 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Knick Banner.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Theknick.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الموهبة (مسلسل)",
       "retrieved": "2026-12-12"
@@ -1629,6 +1657,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

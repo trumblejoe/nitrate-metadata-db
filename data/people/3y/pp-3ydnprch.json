@@ -21,6 +21,16 @@
   "gender": "male",
   "birth_date": "1991-07-11",
   "birth_place": "Bordeaux",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Gauthier Battoue.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Emeric de la Cour",
+      "width": 2308,
+      "height": 3077
+    }
+  ],
   "external_ids": {
     "imdb": "nm3153293",
     "tmdb": "1309535",
@@ -31,6 +41,11 @@
       "source": "wikidata",
       "id": "Q3099473",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Gauthier Battoue.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -51,6 +66,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

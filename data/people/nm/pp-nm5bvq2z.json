@@ -32,6 +32,16 @@
   "gender": "female",
   "birth_date": "1950-01-10",
   "birth_place": "San Francisco",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Bonnie Hellman Brown 2025 (cropped).jpg",
+      "license": "CC BY 4.0",
+      "author": "Everwest",
+      "width": 1418,
+      "height": 1889
+    }
+  ],
   "external_ids": {
     "imdb": "nm0375461",
     "tmdb": "102570",
@@ -42,6 +52,11 @@
       "source": "wikidata",
       "id": "Q4942359",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Bonnie Hellman Brown 2025 (cropped).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -62,6 +77,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

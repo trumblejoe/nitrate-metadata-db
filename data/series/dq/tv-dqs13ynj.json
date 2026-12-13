@@ -69,6 +69,24 @@
   "genres": [
     "drama"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Hollywood (Ryan Murphy miniseries) logo.svg",
+      "license": "Public domain",
+      "author": "Ryan Murphy Television",
+      "width": 668,
+      "height": 106
+    },
+    {
+      "kind": "logo",
+      "file": "Hollywood - Netflix series title card logo.svg",
+      "license": "Public domain",
+      "author": "Ryan Murphy Television",
+      "width": 1200,
+      "height": 168
+    }
+  ],
   "external_ids": {
     "imdb": "tt9827854",
     "tmdb": "87050",
@@ -394,6 +412,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Hollywood (Ryan Murphy miniseries) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Hollywood - Netflix series title card logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "هوليوود (مسلسل قصير)",
       "retrieved": "2026-12-07"
@@ -519,6 +547,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

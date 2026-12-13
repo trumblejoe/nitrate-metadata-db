@@ -43,6 +43,16 @@
   "gender": "male",
   "birth_date": "1978-02-03",
   "birth_place": "Tampa",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Adrian R'Mante 2023.png",
+      "license": "CC BY 3.0",
+      "author": "Hair By Dr. Max, Restoration Center",
+      "width": 708,
+      "height": 885
+    }
+  ],
   "external_ids": {
     "imdb": "nm0704590",
     "tmdb": "1224351",
@@ -53,6 +63,11 @@
       "source": "wikidata",
       "id": "Q374124",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Adrian R'Mante 2023.png",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -73,6 +88,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

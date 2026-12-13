@@ -80,6 +80,12 @@
     "romance",
     "comedy"
   ],
+  "content_ratings": {
+    "GB": "15",
+    "HU": "16",
+    "IE": "15A",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt29611136",
     "tmdb": "1195803",
@@ -245,6 +251,18 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
       "source": "wikidata"
     },
     "countries": {

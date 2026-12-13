@@ -49,6 +49,16 @@
   "gender": "male",
   "birth_date": "1967-03-29",
   "birth_place": "Issy-les-Moulineaux",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Passe Partout.jpg",
+      "license": "Public domain",
+      "author": "Bmarceau",
+      "width": 667,
+      "height": 1000
+    }
+  ],
   "external_ids": {
     "imdb": "nm0990429",
     "tmdb": "1568295",
@@ -58,6 +68,11 @@
     {
       "source": "wikidata",
       "id": "Q2847344",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Passe Partout.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -79,6 +94,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

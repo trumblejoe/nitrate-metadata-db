@@ -51,6 +51,16 @@
   "biography": {
     "en": "Paul Haslinger is an Austrian musician and composer. He lives and works in Los Angeles, California."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Paul Haslinger.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Haslinger Inc.",
+      "width": 600,
+      "height": 902
+    }
+  ],
   "external_ids": {
     "imdb": "nm0368248",
     "tmdb": "2214",
@@ -61,6 +71,11 @@
       "source": "wikidata",
       "id": "Q78957",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Paul Haslinger.JPG",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -89,6 +104,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

@@ -114,6 +114,16 @@
   ],
   "runtime_minutes": 43,
   "homepage": "https://abc.com/shows/castle",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Castle (American Broadcasting Company television series) logo.svg",
+      "license": "Public domain",
+      "author": "ABC Studios",
+      "width": 400,
+      "height": 265
+    }
+  ],
   "external_ids": {
     "imdb": "tt1219024",
     "tmdb": "1419",
@@ -13104,6 +13114,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Castle (American Broadcasting Company television series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "كاسل (مسلسل)",
       "retrieved": "2026-12-06"
@@ -13257,6 +13272,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -10,6 +10,16 @@
   },
   "gender": "male",
   "birth_date": "1971-11-18",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "MatthewSchofield2014.png",
+      "license": "CC BY 3.0",
+      "author": "Griffith University",
+      "width": 786,
+      "height": 828
+    }
+  ],
   "external_ids": {
     "imdb": "nm2856539",
     "tmdb": "1447342",
@@ -20,6 +30,11 @@
       "source": "wikidata",
       "id": "Q16933495",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:MatthewSchofield2014.png",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -37,6 +52,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

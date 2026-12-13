@@ -6,6 +6,16 @@
     "fr": "Eya Bouteraa"
   },
   "gender": "female",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Eya Bouteraa at Berlinale 2026.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Elena Ternovaja",
+      "width": 2276,
+      "height": 3076
+    }
+  ],
   "external_ids": {
     "imdb": "nm13781996",
     "wikidata": "Q138299338"
@@ -14,6 +24,11 @@
     {
       "source": "wikidata",
       "id": "Q138299338",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Eya Bouteraa at Berlinale 2026.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -26,6 +41,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

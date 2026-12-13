@@ -92,6 +92,16 @@
   ],
   "runtime_minutes": 44,
   "homepage": "http://www.syfy.com/12monkeys",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "12 Monkeys ( Fernsehserie ) Vector Logo.svg",
+      "license": "Public domain",
+      "author": "GFXChunkie",
+      "width": 512,
+      "height": 94
+    }
+  ],
   "external_ids": {
     "imdb": "tt3148266",
     "tmdb": "60948",
@@ -2294,6 +2304,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:12 Monkeys ( Fernsehserie ) Vector Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "12 قردا (مسلسل)",
       "retrieved": "2026-12-07"
@@ -2417,6 +2432,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

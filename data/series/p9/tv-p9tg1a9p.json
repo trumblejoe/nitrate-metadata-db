@@ -134,6 +134,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "https://disneyplusoriginals.disney.com/show/the-mandalorian",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Mandalorian.svg",
+      "license": "Public domain",
+      "author": "Vilnisr",
+      "width": 760,
+      "height": 190
+    }
+  ],
   "external_ids": {
     "imdb": "tt8111088",
     "tmdb": "82856",
@@ -3828,6 +3838,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Mandalorian.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الماندلوري",
       "retrieved": "2026-12-06"
@@ -3996,6 +4011,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

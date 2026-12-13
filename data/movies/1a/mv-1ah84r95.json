@@ -77,6 +77,11 @@
     "drama",
     "history"
   ],
+  "content_ratings": {
+    "DE": "12",
+    "FR": "U",
+    "HU": "16"
+  },
   "external_ids": {
     "imdb": "tt25399154",
     "tmdb": "1176962",
@@ -180,6 +185,15 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
       "source": "wikidata"
     },
     "countries": {

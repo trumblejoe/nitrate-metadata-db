@@ -118,6 +118,10 @@
   "genres": [
     "action"
   ],
+  "content_ratings": {
+    "IE": "12A",
+    "US": "PG-13"
+  },
   "external_ids": {
     "imdb": "tt38686316",
     "tmdb": "1562642",
@@ -242,6 +246,12 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
       "source": "wikidata"
     },
     "countries": {

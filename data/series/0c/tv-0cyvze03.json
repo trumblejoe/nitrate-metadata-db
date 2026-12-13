@@ -179,6 +179,16 @@
   ],
   "runtime_minutes": 48,
   "homepage": "https://www.paramountplus.com/shows/star_trek/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Star Trek TOS Logo.svg",
+      "license": "Public domain",
+      "author": "Alexey Gomankov",
+      "width": 512,
+      "height": 154
+    }
+  ],
   "external_ids": {
     "imdb": "tt0060028",
     "tmdb": "253",
@@ -14557,6 +14567,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Star Trek TOS Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ستار تريك: السلسلة الأصلية",
       "retrieved": "2026-12-06"
@@ -14715,6 +14730,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

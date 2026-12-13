@@ -279,6 +279,16 @@
     "drama",
     "action"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Il buono, il brutto, il cattivo.png",
+      "license": "Public domain",
+      "author": "United Artists",
+      "width": 3990,
+      "height": 1710
+    }
+  ],
   "collection": {
     "name": {
       "ar": "ثلاثية الدولارات",
@@ -305,6 +315,18 @@
     "external_ids": {
       "wikidata": "Q370180"
     }
+  },
+  "content_ratings": {
+    "BR": "14",
+    "DE": "16",
+    "DK": "16",
+    "FR": "U",
+    "GB": "15",
+    "JP": "G",
+    "KR": "12",
+    "MX": "C",
+    "NL": "12",
+    "US": "R"
   },
   "external_ids": {
     "imdb": "tt0060196",
@@ -457,6 +479,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Il buono, il brutto, il cattivo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الطيب والشرير والقبيح",
       "retrieved": "2026-12-12"
@@ -599,6 +626,36 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -616,6 +673,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

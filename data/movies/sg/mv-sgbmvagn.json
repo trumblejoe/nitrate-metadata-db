@@ -186,6 +186,16 @@
     "drama"
   ],
   "homepage": "http://www.brokebackmountain.com",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Brokeback Mountain logo.svg",
+      "license": "Public domain",
+      "author": "Focus Features / River Road Entertainment",
+      "width": 3439,
+      "height": 650
+    }
+  ],
   "collection": {
     "name": {
       "ar": "أفضل 100 فيلم في القرن الحادي والعشرين حسب هيئة الإذاعة البريطانية",
@@ -211,6 +221,16 @@
     "external_ids": {
       "wikidata": "Q26705935"
     }
+  },
+  "content_ratings": {
+    "BR": "14",
+    "DE": "12",
+    "DK": "11",
+    "ES": "12",
+    "FR": "U",
+    "KR": "15",
+    "NL": "12",
+    "US": "R"
   },
   "external_ids": {
     "imdb": "tt0388795",
@@ -303,6 +323,11 @@
     {
       "source": "wikidata",
       "id": "Q160618",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Brokeback Mountain logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -443,6 +468,30 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -463,6 +512,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

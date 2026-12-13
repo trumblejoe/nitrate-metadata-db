@@ -104,6 +104,16 @@
     "fantasy"
   ],
   "homepage": "http://www.toei-anim.co.jp/tv/dragon/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Dragonball Anime-Serie Original-Logo.svg",
+      "license": "Public domain",
+      "author": "Toei Animation",
+      "width": 320,
+      "height": 240
+    }
+  ],
   "external_ids": {
     "anidb": "231",
     "imdb": "tt0088509",
@@ -3706,6 +3716,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Dragonball Anime-Serie Original-Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:da",
       "id": "Dragon Ball (anime)",
       "retrieved": "2026-12-06"
@@ -3837,6 +3852,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

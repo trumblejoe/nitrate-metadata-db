@@ -18,6 +18,16 @@
   "gender": "male",
   "birth_date": "1990-01-27",
   "birth_place": "Moscow",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Daniel Donskoy bei den Internationalen Filmfestspielen Berlin 2026-1907.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Harald Krichel",
+      "width": 3759,
+      "height": 5012
+    }
+  ],
   "external_ids": {
     "imdb": "nm6838237",
     "tmdb": "1824198",
@@ -27,6 +37,11 @@
     {
       "source": "wikidata",
       "id": "Q28858358",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Daniel Donskoy bei den Internationalen Filmfestspielen Berlin 2026-1907.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -48,6 +63,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

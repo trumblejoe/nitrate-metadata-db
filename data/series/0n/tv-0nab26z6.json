@@ -196,6 +196,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://www.cartoonnetwork.com/tv_shows/fosters/index.html",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Foster's Home for Imaginary Friends logo.svg",
+      "license": "Public domain",
+      "author": "Cartoon Network, A Time Warner Company.",
+      "width": 220,
+      "height": 220
+    }
+  ],
   "external_ids": {
     "imdb": "tt0419326",
     "tmdb": "1720",
@@ -4260,6 +4270,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Foster's Home for Imaginary Friends logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "منزل فوستر للأصدقاء الخياليين",
       "retrieved": "2026-12-07"
@@ -4413,6 +4428,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -28,6 +28,16 @@
   "gender": "female",
   "birth_date": "1978-11-18",
   "birth_place": "Los Angeles",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Yvonne Delarosa,.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Hispanic Lifestyle",
+      "width": 1368,
+      "height": 1824
+    }
+  ],
   "external_ids": {
     "imdb": "nm1486330",
     "tmdb": "589199",
@@ -38,6 +48,11 @@
       "source": "wikidata",
       "id": "Q8062439",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Yvonne Delarosa,.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -58,6 +73,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

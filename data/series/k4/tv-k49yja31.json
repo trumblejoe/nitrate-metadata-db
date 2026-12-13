@@ -101,6 +101,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "https://www.nbc.com/the-good-place",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Good Place title card.svg",
+      "license": "Public domain",
+      "author": "Universal Television / NBC",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
   "external_ids": {
     "imdb": "tt4955642",
     "tmdb": "66573",
@@ -4155,6 +4165,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Good Place title card.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "المكان الجيد",
       "retrieved": "2026-12-06"
@@ -4298,6 +4313,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

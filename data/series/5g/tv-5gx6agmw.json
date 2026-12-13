@@ -68,6 +68,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://www.usanetwork.com/series/burnnotice/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Burn Notice logo.svg",
+      "license": "Public domain",
+      "author": "USA Network",
+      "width": 512,
+      "height": 320
+    }
+  ],
   "external_ids": {
     "imdb": "tt0810788",
     "tmdb": "2919",
@@ -6032,6 +6042,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Burn Notice logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Status: Nežádoucí",
       "retrieved": "2026-12-06"
@@ -6167,6 +6182,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

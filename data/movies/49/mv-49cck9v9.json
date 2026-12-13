@@ -175,6 +175,16 @@
     "adventure"
   ],
   "homepage": "https://www.marvel.com/movies/avengers-infinity-war",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Avengers-infinity-war-logo.svg",
+      "license": "Public domain",
+      "author": "John Roberti",
+      "width": 512,
+      "height": 204
+    }
+  ],
   "collection": {
     "name": {
       "ar": "عالم مارفل السينمائي",
@@ -211,6 +221,20 @@
     "external_ids": {
       "wikidata": "Q642878"
     }
+  },
+  "content_ratings": {
+    "BR": "12",
+    "DE": "12",
+    "DK": "11",
+    "ES": "12",
+    "FR": "U",
+    "GB": "12",
+    "HU": "16",
+    "IE": "12A",
+    "MX": "B",
+    "NL": "12",
+    "RO": "AP-12",
+    "US": "PG-13"
   },
   "external_ids": {
     "imdb": "tt4154756",
@@ -347,6 +371,11 @@
     {
       "source": "wikidata",
       "id": "Q23780914",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Avengers-infinity-war-logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -492,6 +521,42 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -512,6 +577,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

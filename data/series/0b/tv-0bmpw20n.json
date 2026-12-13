@@ -96,6 +96,16 @@
     "thriller"
   ],
   "homepage": "http://www.nbc.com/blindspot",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Blindspot logo.png",
+      "license": "Public domain",
+      "author": "NBC, Warner Bros. Television",
+      "width": 637,
+      "height": 80
+    }
+  ],
   "external_ids": {
     "imdb": "tt4474344",
     "tmdb": "62710",
@@ -5024,6 +5034,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Blindspot logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "نقطة عمياء",
       "retrieved": "2026-12-06"
@@ -5177,6 +5192,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

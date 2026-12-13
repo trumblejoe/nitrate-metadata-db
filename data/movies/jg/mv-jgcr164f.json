@@ -134,6 +134,16 @@
     "fantasy"
   ],
   "homepage": "https://movies.disney.com/beauty-and-the-beast",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Thebeautyandthebeast-logo.svg",
+      "license": "Public domain",
+      "author": "disney",
+      "width": 481,
+      "height": 105
+    }
+  ],
   "collection": {
     "name": {
       "ar": "أفلام استديوهات والت ديزني للرسوم المتحركة",
@@ -151,6 +161,17 @@
     "external_ids": {
       "wikidata": "Q56070713"
     }
+  },
+  "content_ratings": {
+    "DE": "0",
+    "FR": "U",
+    "GB": "U",
+    "JP": "G",
+    "KR": "ALL",
+    "MX": "AA",
+    "NL": "6",
+    "RO": "AG",
+    "US": "G"
   },
   "external_ids": {
     "imdb": "tt0101414",
@@ -187,6 +208,11 @@
     {
       "source": "wikidata",
       "id": "Q179673",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Thebeautyandthebeast-logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -332,6 +358,33 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -352,6 +405,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

@@ -23,6 +23,16 @@
   "gender": "male",
   "birth_date": "1960-11-21",
   "birth_place": "Roztoky",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Marek Beneš (2022) III.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jindřich Nosek (NoJin)",
+      "width": 1024,
+      "height": 1280
+    }
+  ],
   "external_ids": {
     "imdb": "nm2365242",
     "tmdb": "1672600",
@@ -33,6 +43,11 @@
       "source": "wikidata",
       "id": "Q11768012",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Marek Beneš (2022) III.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -53,6 +68,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

@@ -125,6 +125,32 @@
     "travel",
     "thriller"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Interstellar-logo.jpg",
+      "license": "CC0",
+      "author": "Super Galaxy II",
+      "width": 645,
+      "height": 430
+    }
+  ],
+  "content_ratings": {
+    "BR": "10",
+    "DE": "12",
+    "DK": "11",
+    "ES": "12",
+    "FR": "U",
+    "GB": "12A",
+    "HU": "12",
+    "IE": "12A",
+    "JP": "G",
+    "KR": "12",
+    "MX": "B",
+    "NL": "12",
+    "RO": "AG",
+    "US": "PG-13"
+  },
   "external_ids": {
     "imdb": "tt0816692",
     "tmdb": "157336",
@@ -267,6 +293,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Interstellar-logo.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بين النجوم (فلم)",
       "retrieved": "2026-12-12"
@@ -406,6 +437,48 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -423,6 +496,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

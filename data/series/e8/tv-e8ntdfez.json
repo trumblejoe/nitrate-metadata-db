@@ -150,6 +150,16 @@
     "drama"
   ],
   "runtime_minutes": 42,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Ghost Whisperer Logo (2).svg",
+      "license": "Public domain",
+      "author": "CBS Studios, Inc",
+      "width": 562,
+      "height": 158
+    }
+  ],
   "external_ids": {
     "imdb": "tt0460644",
     "tmdb": "1606",
@@ -6888,6 +6898,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Ghost Whisperer Logo (2).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "شبح هامس (مسلسل)",
       "retrieved": "2026-12-06"
@@ -7048,6 +7063,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

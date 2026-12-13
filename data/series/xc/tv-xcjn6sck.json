@@ -123,6 +123,16 @@
     "action"
   ],
   "runtime_minutes": 43,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Jericho (2006 CBS network TV series).svg",
+      "license": "Public domain",
+      "author": "CBS Studios",
+      "width": 931,
+      "height": 302
+    }
+  ],
   "external_ids": {
     "imdb": "tt0805663",
     "tmdb": "365",
@@ -2140,6 +2150,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Jericho (2006 CBS network TV series).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "جيريكو (مسلسل)",
       "retrieved": "2026-12-06"
@@ -2280,6 +2295,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

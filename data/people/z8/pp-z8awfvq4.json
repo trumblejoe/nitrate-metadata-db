@@ -29,6 +29,16 @@
   "biography": {
     "en": "Paolo Rossi (born 22 June 1953) is an Italian actor, writer, comedian, singer-songwriter and television personality."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Paolo Rossi.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Iaconianni family",
+      "width": 400,
+      "height": 600
+    }
+  ],
   "external_ids": {
     "imdb": "nm0744279",
     "tmdb": "227847",
@@ -38,6 +48,11 @@
     {
       "source": "wikidata",
       "id": "Q3894434",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Paolo Rossi.jpg",
       "retrieved": "2026-12-12"
     },
     {
@@ -67,6 +82,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

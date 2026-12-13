@@ -104,6 +104,16 @@
     "drama"
   ],
   "homepage": "https://d23.com/disney-a-to-z/bambi-film/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Bambi Logo Black.svg",
+      "license": "Public domain",
+      "author": "The Walt Disney Company",
+      "width": 116,
+      "height": 58
+    }
+  ],
   "collection": {
     "name": {
       "ar": "أفلام استديوهات والت ديزني للرسوم المتحركة",
@@ -121,6 +131,17 @@
     "external_ids": {
       "wikidata": "Q56070713"
     }
+  },
+  "content_ratings": {
+    "DE": "0",
+    "FR": "U",
+    "GB": "U",
+    "JP": "G",
+    "KR": "ALL",
+    "MX": "AA",
+    "NL": "6",
+    "RO": "AG",
+    "US": "G"
   },
   "external_ids": {
     "imdb": "tt0034492",
@@ -181,6 +202,11 @@
     {
       "source": "wikidata",
       "id": "Q43051",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Bambi Logo Black.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -326,6 +352,33 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -346,6 +399,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

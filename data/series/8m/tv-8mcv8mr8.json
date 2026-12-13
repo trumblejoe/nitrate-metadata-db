@@ -127,6 +127,16 @@
   ],
   "runtime_minutes": 25,
   "homepage": "http://www.mash4077.co.uk/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "MASH.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 800,
+      "height": 250
+    }
+  ],
   "external_ids": {
     "imdb": "tt0068098",
     "tmdb": "918",
@@ -14612,6 +14622,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:MASH.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ماش (مسلسل)",
       "retrieved": "2026-12-06"
@@ -14740,6 +14755,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

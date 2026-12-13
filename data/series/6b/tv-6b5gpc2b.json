@@ -144,6 +144,16 @@
   ],
   "runtime_minutes": 43,
   "homepage": "https://abc.go.com/shows/marvels-agents-of-shield/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Marvel's Agents of S.H.I.E.L.D..svg",
+      "license": "Public domain",
+      "author": "SVG: Depthfield Logo: ABC",
+      "width": 246,
+      "height": 65
+    }
+  ],
   "external_ids": {
     "imdb": "tt2364582",
     "tmdb": "1403",
@@ -9092,6 +9102,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Marvel's Agents of S.H.I.E.L.D..svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "عملاء شيلد",
       "retrieved": "2026-12-06"
@@ -9295,6 +9310,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

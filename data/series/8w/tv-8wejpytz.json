@@ -83,6 +83,16 @@
   ],
   "runtime_minutes": 43,
   "homepage": "http://www.tnt.tv/title/0,,612019,00.html",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The closer serie.jpg",
+      "license": "Public domain",
+      "author": "TNT",
+      "width": 206,
+      "height": 66
+    }
+  ],
   "external_ids": {
     "imdb": "tt0458253",
     "tmdb": "1450",
@@ -6517,6 +6527,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The closer serie.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Closer (seriál)",
       "retrieved": "2026-12-06"
@@ -6650,6 +6665,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

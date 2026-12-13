@@ -14,6 +14,16 @@
   "gender": "female",
   "birth_date": "1991-09-15",
   "birth_place": "Toronto",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Gia Sandhu at a CFC event in L.A. 2018 (40065285435).jpg",
+      "license": "CC BY 2.0",
+      "author": "Canadian Film Centre from Toronto, Canada",
+      "width": 656,
+      "height": 954
+    }
+  ],
   "external_ids": {
     "imdb": "nm3983569",
     "tmdb": "1808387",
@@ -24,6 +34,11 @@
       "source": "wikidata",
       "id": "Q65921999",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Gia Sandhu at a CFC event in L.A. 2018 (40065285435).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -44,6 +59,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

@@ -7,6 +7,16 @@
   "birth_date": "1940-09-24",
   "death_date": "2025-06-20",
   "birth_place": "Trappes",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Jean Pierre Mitrecey les cles du Fort.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Perceval369",
+      "width": 4288,
+      "height": 2848
+    }
+  ],
   "external_ids": {
     "imdb": "nm1190361",
     "wikidata": "Q135012522"
@@ -15,6 +25,11 @@
     {
       "source": "wikidata",
       "id": "Q135012522",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Jean Pierre Mitrecey les cles du Fort.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -36,6 +51,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

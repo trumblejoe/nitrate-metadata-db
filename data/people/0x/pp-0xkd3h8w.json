@@ -22,6 +22,16 @@
     "vi": "John J. Sakmar"
   },
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "John J. Sakmar accepts the Peabody Award, May 2003 (2).jpg",
+      "license": "CC BY 2.0",
+      "author": "Peabody Awards",
+      "width": 2000,
+      "height": 3008
+    }
+  ],
   "external_ids": {
     "imdb": "nm0757218",
     "tmdb": "1366427",
@@ -32,6 +42,11 @@
       "source": "wikidata",
       "id": "Q98413110",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:John J. Sakmar accepts the Peabody Award, May 2003 (2).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -46,6 +61,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

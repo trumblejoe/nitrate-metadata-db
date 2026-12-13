@@ -88,6 +88,16 @@
     "comedy"
   ],
   "homepage": "https://www.freeform.com/shows/melissa-joey",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Melissa & Joey logo1.png",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 700,
+      "height": 234
+    }
+  ],
   "external_ids": {
     "imdb": "tt1597420",
     "tmdb": "31936",
@@ -6203,6 +6213,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Melissa & Joey logo1.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Melissa a Joey",
       "retrieved": "2026-12-12"
@@ -6326,6 +6341,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

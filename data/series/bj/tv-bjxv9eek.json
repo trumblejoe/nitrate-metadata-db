@@ -70,6 +70,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "http://www.nbc.com/revolution",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Revolution logo.svg",
+      "license": "Public domain",
+      "author": "NBC",
+      "width": 400,
+      "height": 54
+    }
+  ],
   "external_ids": {
     "imdb": "tt2070791",
     "tmdb": "1410",
@@ -2732,6 +2742,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Revolution logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ريفلوشن",
       "retrieved": "2026-12-07"
@@ -2862,6 +2877,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

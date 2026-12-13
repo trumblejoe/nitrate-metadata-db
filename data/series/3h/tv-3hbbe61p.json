@@ -79,6 +79,16 @@
     "comedy"
   ],
   "runtime_minutes": 22,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Mom Logo.png",
+      "license": "Public domain",
+      "author": "Returndates",
+      "width": 800,
+      "height": 310
+    }
+  ],
   "external_ids": {
     "imdb": "tt2660806",
     "tmdb": "49011",
@@ -8414,6 +8424,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Mom Logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أم (مسلسل)",
       "retrieved": "2026-12-07"
@@ -8554,6 +8569,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -162,6 +162,9 @@
     "adventure"
   ],
   "runtime_minutes": 180,
+  "content_ratings": {
+    "NL": "12"
+  },
   "external_ids": {
     "imdb": "tt0099864",
     "tmdb": "19614",
@@ -281,7 +284,104 @@
       "role": "composer"
     }
   ],
+  "episodes": [
+    {
+      "id": "ep-6cfb0gvw",
+      "title": {
+        "en": "Part 1"
+      },
+      "overview": {
+        "en": "Strange disappearances start occurring again and Mike Hanlon who still lives in Derry Maine calls a group of old friends together from his childhood who were known as the \"Losers Club\" to help fight It."
+      },
+      "aired": "1990-11-18",
+      "runtime_minutes": 90,
+      "external_ids": {
+        "tvmaze": "239698"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "239698",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-3y173ahv",
+      "title": {
+        "en": "Part 2"
+      },
+      "overview": {
+        "en": "Pennywise intensifies his efforts to stop the returned \"Losers Club\" members, the returnees remember more of their past and prepare for what is to come."
+      },
+      "aired": "1990-11-18",
+      "runtime_minutes": 90,
+      "external_ids": {
+        "tvmaze": "239699"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "239699",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    }
+  ],
+  "orderings": {
+    "aired": {
+      "type": "aired",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-6cfb0gvw",
+            "ep-3y173ahv"
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
+    {
+      "source": "tvmaze",
+      "id": "3722",
+      "retrieved": "2026-12-12"
+    },
     {
       "source": "wikidata",
       "id": "Q1131225",
@@ -387,6 +487,9 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -419,6 +522,9 @@
     },
     "networks": {
       "source": "wikidata"
+    },
+    "orderings.aired": {
+      "source": "tvmaze"
     },
     "original_language": {
       "source": "wikidata"

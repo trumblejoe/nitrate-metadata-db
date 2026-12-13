@@ -27,6 +27,16 @@
   "gender": "male",
   "birth_date": "1969-02-19",
   "birth_place": "Freital",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "2018-10-22 TV, ARD, Cast -Rote Rosen- Staffel 16 IMG 1999 LR10 by Stepro.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Steffen Prößdorf",
+      "width": 2581,
+      "height": 3872
+    }
+  ],
   "external_ids": {
     "imdb": "nm0586715",
     "tmdb": "585718",
@@ -37,6 +47,11 @@
       "source": "wikidata",
       "id": "Q98492",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:2018-10-22 TV, ARD, Cast -Rote Rosen- Staffel 16 IMG 1999 LR10 by Stepro.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -57,6 +72,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

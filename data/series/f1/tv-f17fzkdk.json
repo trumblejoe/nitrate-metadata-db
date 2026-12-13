@@ -84,6 +84,16 @@
     "drama"
   ],
   "runtime_minutes": 42,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Reacher series title card.png",
+      "license": "Public domain",
+      "author": "Amazon Prime Video",
+      "width": 680,
+      "height": 382
+    }
+  ],
   "external_ids": {
     "imdb": "tt9288030",
     "tmdb": "108978",
@@ -1562,6 +1572,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Reacher series title card.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ريتشر (مسلسل)",
       "retrieved": "2026-12-06"
@@ -1692,6 +1707,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

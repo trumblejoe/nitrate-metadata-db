@@ -160,6 +160,25 @@
     "drama",
     "action"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Saving-private-ryan-logo.svg",
+      "license": "Public domain",
+      "author": "Cygomezm",
+      "width": 1641,
+      "height": 195
+    }
+  ],
+  "content_ratings": {
+    "DE": "16",
+    "DK": "15",
+    "FR": "U",
+    "JP": "PG12",
+    "MX": "B",
+    "NL": "16",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt0120815",
     "tmdb": "857",
@@ -301,6 +320,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Saving-private-ryan-logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "إنقاذ الجندي رايان",
       "retrieved": "2026-12-12"
@@ -435,6 +459,27 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -452,6 +497,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

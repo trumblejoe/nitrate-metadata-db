@@ -107,6 +107,16 @@
   ],
   "runtime_minutes": 61,
   "homepage": "https://www.fxnetworks.com/shows/shogun/viewers-guide",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Logo Shōgun 2024 TV series.jpg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 610,
+      "height": 153
+    }
+  ],
   "external_ids": {
     "imdb": "tt2788316",
     "tmdb": "126308",
@@ -1121,6 +1131,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Logo Shōgun 2024 TV series.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "شوغون (مسلسل تلفزيوني 2024)",
       "retrieved": "2026-12-06"
@@ -1259,6 +1274,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

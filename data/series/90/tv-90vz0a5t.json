@@ -69,6 +69,16 @@
   ],
   "runtime_minutes": 24,
   "homepage": "http://www.nickjr.com/ni-hao-kai-lan",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Neues Ni hao, Kai-lan Logo.jpg",
+      "license": "Public domain",
+      "author": "Nickelodeon",
+      "width": 150,
+      "height": 92
+    }
+  ],
   "external_ids": {
     "imdb": "tt0934701",
     "tmdb": "14826",
@@ -1346,6 +1356,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Neues Ni hao, Kai-lan Logo.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:de",
       "id": "Ni hao, Kai-lan",
       "retrieved": "2026-12-12"
@@ -1471,6 +1486,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -33,6 +33,16 @@
   "biography": {
     "en": "Douglas Mackinnon is a Scottish film and television director from Portree, Isle of Skye."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Douglas Mackinnon.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Rhododendrites",
+      "width": 587,
+      "height": 880
+    }
+  ],
   "external_ids": {
     "imdb": "nm0533559",
     "tmdb": "152111",
@@ -43,6 +53,11 @@
       "source": "wikidata",
       "id": "Q5301772",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Douglas Mackinnon.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -68,6 +83,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

@@ -49,6 +49,16 @@
   "biography": {
     "en": "Richard Starzak, previously known as Richard \"Golly\" Goleszowski, is an English animator, screenwriter, and film director."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Richard Goleszowski.jpg",
+      "license": "CC BY 2.0",
+      "author": "tiny_packages",
+      "width": 600,
+      "height": 800
+    }
+  ],
   "external_ids": {
     "imdb": "nm0326450",
     "tmdb": "1244465",
@@ -59,6 +69,11 @@
       "source": "wikidata",
       "id": "Q7325977",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Richard Goleszowski.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -87,6 +102,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

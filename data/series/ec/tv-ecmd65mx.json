@@ -92,6 +92,16 @@
     "history"
   ],
   "homepage": "https://www.amazon.com/dp/B06WPB59TM",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Marvelous Mrs. Maisel.svg",
+      "license": "Public domain",
+      "author": "Amazon Studios",
+      "width": 190,
+      "height": 155
+    }
+  ],
   "external_ids": {
     "imdb": "tt5788792",
     "tmdb": "70796",
@@ -2814,6 +2824,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Marvelous Mrs. Maisel.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "السيدة مايزل الرائعة",
       "retrieved": "2026-12-06"
@@ -2947,6 +2962,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

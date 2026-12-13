@@ -33,6 +33,16 @@
   "gender": "female",
   "birth_date": "1997-04-25",
   "birth_place": "Gwangmyeong",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "170204 보너스베이비 - 음악중심 팬미팅 Bonusbaby - Music Core fanmeeting (15P) (8).jpg",
+      "license": "CC BY 4.0",
+      "author": "denoppa",
+      "width": 4020,
+      "height": 3540
+    }
+  ],
   "external_ids": {
     "imdb": "nm12677409",
     "tmdb": "3330331",
@@ -42,6 +52,11 @@
     {
       "source": "wikidata",
       "id": "Q47672191",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:170204 보너스베이비 - 음악중심 팬미팅 Bonusbaby - Music Core fanmeeting (15P) (8).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -63,6 +78,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

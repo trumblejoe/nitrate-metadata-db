@@ -111,6 +111,11 @@
     "fantasy",
     "comedy"
   ],
+  "content_ratings": {
+    "HU": "12",
+    "IE": "G",
+    "US": "PG"
+  },
   "external_ids": {
     "imdb": "tt38077943",
     "tmdb": "1538497",
@@ -245,6 +250,15 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
       "source": "wikidata"
     },
     "countries": {

@@ -101,6 +101,16 @@
     "drama",
     "comedy"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "SexEducation.svg",
+      "license": "Public domain",
+      "author": "BoogerD",
+      "width": 512,
+      "height": 82
+    }
+  ],
   "external_ids": {
     "imdb": "tt7767422",
     "tmdb": "81356",
@@ -1857,6 +1867,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:SexEducation.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "التربية الجنسية (مسلسل تلفزيوني)",
       "retrieved": "2026-12-06"
@@ -2017,6 +2032,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

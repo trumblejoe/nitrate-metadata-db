@@ -127,6 +127,16 @@
     "animation"
   ],
   "homepage": "https://www.avatar.com/movies/avatar",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Avatar logo.png",
+      "license": "Public domain",
+      "author": "20th Century Fox",
+      "width": 2112,
+      "height": 594
+    }
+  ],
   "collection": {
     "name": {
       "ar": "سلسلة أفلام أفاتار",
@@ -151,6 +161,21 @@
       "tmdb": "87096",
       "wikidata": "Q29387886"
     }
+  },
+  "content_ratings": {
+    "BR": "12",
+    "DE": "12",
+    "DK": "11",
+    "ES": "7",
+    "FR": "U",
+    "GB": "12A",
+    "HU": "16",
+    "IE": "12A",
+    "JP": "G",
+    "MX": "B",
+    "NL": "12",
+    "RO": "AP-12",
+    "US": "PG-13"
   },
   "external_ids": {
     "imdb": "tt0499549",
@@ -275,6 +300,11 @@
     {
       "source": "wikidata",
       "id": "Q24871",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Avatar logo.png",
       "retrieved": "2026-12-12"
     },
     {
@@ -420,6 +450,45 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -440,6 +509,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

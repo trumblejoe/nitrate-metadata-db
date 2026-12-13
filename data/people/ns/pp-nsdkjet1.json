@@ -17,6 +17,16 @@
   "gender": "male",
   "birth_date": "1988-10-07",
   "birth_place": "Algeciras",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Ángel Gómez Hernández.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Diodatifilm",
+      "width": 832,
+      "height": 554
+    }
+  ],
   "external_ids": {
     "imdb": "nm3026803",
     "tmdb": "1720199",
@@ -26,6 +36,11 @@
     {
       "source": "wikidata",
       "id": "Q97670921",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Ángel Gómez Hernández.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -47,6 +62,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

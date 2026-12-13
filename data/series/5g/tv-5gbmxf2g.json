@@ -78,6 +78,32 @@
   ],
   "runtime_minutes": 45,
   "homepage": "https://thechosen.tv",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Chosen - logo.jpg",
+      "license": "Public domain",
+      "author": "The Chosen press photos (press.thechosen.tv)",
+      "width": 2015,
+      "height": 662
+    },
+    {
+      "kind": "logo",
+      "file": "The Chosen logo-sl.png",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 417,
+      "height": 77
+    },
+    {
+      "kind": "logo",
+      "file": "The Chosen logo-hr.png",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 347,
+      "height": 70
+    }
+  ],
   "external_ids": {
     "imdb": "tt9471404",
     "tmdb": "85077",
@@ -1667,6 +1693,21 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Chosen - logo.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:The Chosen logo-hr.png",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:The Chosen logo-sl.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "المختار (مسلسل تلفزيوني)",
       "retrieved": "2026-12-12"
@@ -1779,6 +1820,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "orderings.aired": {
       "source": "wikipedia:en"

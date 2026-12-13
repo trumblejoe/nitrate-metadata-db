@@ -124,6 +124,16 @@
     "drama"
   ],
   "runtime_minutes": 45,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Hercule - The Legendary Journeys (Universal Television series) logo.svg",
+      "license": "Public domain",
+      "author": "Universal Television",
+      "width": 893,
+      "height": 464
+    }
+  ],
   "external_ids": {
     "imdb": "tt0111999",
     "tmdb": "4615",
@@ -6671,6 +6681,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Hercule - The Legendary Journeys (Universal Television series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "هرقل: الرحلات الأسطورية (مسلسل)",
       "retrieved": "2026-12-07"
@@ -6801,6 +6816,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

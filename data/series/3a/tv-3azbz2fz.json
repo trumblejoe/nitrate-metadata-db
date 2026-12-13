@@ -129,6 +129,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://batmantas.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Batman- The Animated Series logo.svg",
+      "license": "Public domain",
+      "author": "DC Entertainment",
+      "width": 1138,
+      "height": 393
+    }
+  ],
   "external_ids": {
     "imdb": "tt0103359",
     "tmdb": "2098",
@@ -686,6 +696,9 @@
         "de": "Gefährliche Klauen – Teil 2",
         "en": "The Cat and the Claw: Part 2"
       },
+      "overview": {
+        "en": "The leader of the Red Claw group (known herself only as Red Claw) attacks a military train and steals a viral plague, which she intends to release in Gotham if she isn't paid a ransom. Can Batman and Catwoman put aside their differences and work together to stop Red Claw before it is too late?"
+      },
       "aired": "1992-09-12",
       "external_ids": {
         "imdb": "tt0519627",
@@ -707,6 +720,11 @@
       ],
       "sources": [
         {
+          "source": "tvmaze",
+          "id": "66789",
+          "retrieved": "2026-12-12"
+        },
+        {
           "source": "wikidata",
           "id": "Q31332745",
           "retrieved": "2026-12-07"
@@ -724,6 +742,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -3807,12 +3828,20 @@
         "de": "In Batmans Schatten – Teil 1",
         "en": "Shadow of the Bat: Part 1"
       },
+      "overview": {
+        "en": "When Commissioner Gordon is framed for taking bribes from Rupert Thorne, his daughter Barbara pleads with Batman to show up at a rally being put on in the commissioner's behalf. But when Batman disappears after finding the person behind the frame-up, Barbara takes the law into her own hands as Batgirl."
+      },
       "aired": "1993-09-13",
       "external_ids": {
         "imdb": "tt0519620",
         "wikidata": "Q31334614"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "66842",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q31334614",
@@ -3829,6 +3858,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -3843,12 +3875,20 @@
         "de": "In Batmans Schatten – Teil 2",
         "en": "Shadow of the Bat: Part 2"
       },
+      "overview": {
+        "en": "Robin discovers that Gil Mason is in league with the underworld and goes to investigate him. He encounters Batgirl along the way, and go their separate ways to stop Mason. They then meet again to learn that Gil is working with Two-Face to take out Gordon, and have Batman (as Matches Malone) captured."
+      },
       "aired": "1993-09-14",
       "external_ids": {
         "imdb": "tt0519621",
         "wikidata": "Q31334664"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "66843",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q31334664",
@@ -3865,6 +3905,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -3879,12 +3922,20 @@
         "de": "Verloren im Schlamm",
         "en": "Mudslide"
       },
+      "overview": {
+        "en": "Clayface is falling apart, literally. His clay-like body is disintegrating. Fortunately, a scientist he knew from his movie star days is working on a remedy. However, Hagen is forced to steal money to pay for the expensive components of the remedy. That is, until one of his targets is Wayne Biomedical Labs..."
+      },
       "aired": "1993-09-15",
       "external_ids": {
         "imdb": "tt0519604",
         "wikidata": "Q31334405"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "66844",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q31334405",
@@ -3901,6 +3952,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -3915,12 +3969,20 @@
         "de": "Die Sorgenpüppchen",
         "en": "The Worry Men"
       },
+      "overview": {
+        "en": "Wealthy socialite Veronica Vreeland returns from Central America, bringing tiny handmade dolls for all her friends. According to native legend, once placed under a pillow, the dolls do the sleeper's worrying for them. Unknown to Veronica or her guests, each of the dolls was made by the Mad Hatter, and contains a tiny microchip which plants hypnotic suggestions inside the sleepers' brains."
+      },
       "aired": "1993-09-16",
       "external_ids": {
         "imdb": "tt0519641",
         "wikidata": "Q31335125"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "66845",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q31335125",
@@ -3937,6 +3999,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -3951,12 +4016,20 @@
         "de": "Arzt der Unterwelt",
         "en": "Paging the Crime Doctor"
       },
+      "overview": {
+        "en": "Dr. Matthew Thorne, losing his medical license and forced into becoming the crime doctor by his younger brother, crime boss Rupert Thorne, must perform delicate surgery on Rupert. He can't do it alone, and kidnaps Dr. Leslie Thompkins to assist. Batman discovers Leslie's disappearance, and rushes to track her down - and has an additional interest in Matthew, because he was a medical school classmate of Bruce Wayne's father Thomas."
+      },
       "aired": "1993-09-17",
       "external_ids": {
         "imdb": "tt0519610",
         "wikidata": "Q31334471"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "66846",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q31334471",
@@ -3972,6 +4045,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -4319,9 +4395,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "757",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q673517",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Batman- The Animated Series logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -4467,6 +4553,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

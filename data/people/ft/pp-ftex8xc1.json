@@ -16,6 +16,16 @@
     "sv": "Jan Matthys"
   },
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Jan matthys 675.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Michiel Hendryckx",
+      "width": 6423,
+      "height": 4260
+    }
+  ],
   "external_ids": {
     "imdb": "nm1573573",
     "tmdb": "1426310",
@@ -25,6 +35,11 @@
     {
       "source": "wikidata",
       "id": "Q2323645",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Jan matthys 675.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -40,6 +55,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

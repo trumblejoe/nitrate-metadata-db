@@ -159,6 +159,16 @@
     "science_fiction"
   ],
   "runtime_minutes": 45,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Knight Rider.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 800,
+      "height": 200
+    }
+  ],
   "external_ids": {
     "imdb": "tt0083437",
     "tmdb": "2384",
@@ -4659,6 +4669,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Knight Rider.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "السائق نايت (مسلسل)",
       "retrieved": "2026-12-06"
@@ -4814,6 +4829,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

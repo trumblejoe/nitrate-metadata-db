@@ -5,6 +5,16 @@
   },
   "gender": "male",
   "birth_place": "Texas",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Brian Mertes.jpeg",
+      "license": "CC BY-SA 3.0",
+      "author": "Francisco Peralta Torrejon",
+      "width": 1583,
+      "height": 2004
+    }
+  ],
   "external_ids": {
     "wikidata": "Q14325592"
   },
@@ -13,6 +23,11 @@
       "source": "wikidata",
       "id": "Q14325592",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Brian Mertes.jpeg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -24,6 +39,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

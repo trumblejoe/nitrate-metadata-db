@@ -37,6 +37,16 @@
   "gender": "male",
   "birth_date": "1944-08-31",
   "birth_place": "Tanneberg",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Dietmar Huhn (cropped).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "9EkieraM1",
+      "width": 1951,
+      "height": 2684
+    }
+  ],
   "external_ids": {
     "imdb": "nm0401147",
     "wikidata": "Q84400"
@@ -46,6 +56,11 @@
       "source": "wikidata",
       "id": "Q84400",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Dietmar Huhn (cropped).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -63,6 +78,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

@@ -9,6 +9,16 @@
     "ru": "Кевин Фостер"
   },
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Kevin Foster (54976765658).jpg",
+      "license": "CC BY 4.0",
+      "author": "John Manard for Galaxy Con",
+      "width": 724,
+      "height": 966
+    }
+  ],
   "external_ids": {
     "imdb": "nm1080555",
     "tmdb": "95698",
@@ -18,6 +28,11 @@
     {
       "source": "wikidata",
       "id": "Q23750145",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Kevin Foster (54976765658).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -33,6 +48,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

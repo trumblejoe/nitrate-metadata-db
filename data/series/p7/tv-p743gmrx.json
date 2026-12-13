@@ -112,6 +112,16 @@
     "fantasy"
   ],
   "runtime_minutes": 59,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Chilling Adventures of Sabrina Logo.svg",
+      "license": "Public domain",
+      "author": "Netflix",
+      "width": 1000,
+      "height": 292
+    }
+  ],
   "external_ids": {
     "imdb": "tt7569592",
     "tmdb": "79242",
@@ -2211,6 +2221,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Chilling Adventures of Sabrina Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "مغامرات صابرينا المخيفة (مسلسل)",
       "retrieved": "2026-12-06"
@@ -2351,6 +2366,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

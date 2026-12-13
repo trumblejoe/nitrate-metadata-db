@@ -168,6 +168,32 @@
       "key": "LKFuXETZUsI"
     }
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Moana.svg",
+      "license": "Public domain",
+      "author": "Disney Enterprises, Inc.",
+      "width": 3000,
+      "height": 739
+    },
+    {
+      "kind": "logo",
+      "file": "Vaiana.png",
+      "license": "Public domain",
+      "author": "Walt Disney Animation Studios",
+      "width": 676,
+      "height": 191
+    },
+    {
+      "kind": "logo",
+      "file": "شعار فيلم موانا.svg",
+      "license": "Public domain",
+      "author": "Disney",
+      "width": 400,
+      "height": 204
+    }
+  ],
   "collection": {
     "name": {
       "ar": "أفلام استديوهات والت ديزني للرسوم المتحركة",
@@ -185,6 +211,22 @@
     "external_ids": {
       "wikidata": "Q56070713"
     }
+  },
+  "content_ratings": {
+    "BR": "L",
+    "DE": "0",
+    "DK": "7",
+    "ES": "A",
+    "FR": "U",
+    "GB": "PG",
+    "HU": "6",
+    "IE": "PG",
+    "JP": "G",
+    "KR": "ALL",
+    "MX": "A",
+    "NL": "6",
+    "RO": "AG",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt3521164",
@@ -265,6 +307,21 @@
     {
       "source": "wikidata",
       "id": "Q18647981",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Moana.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Vaiana.png",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:شعار فيلم موانا.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -410,6 +467,48 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -427,6 +526,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

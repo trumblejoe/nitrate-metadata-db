@@ -102,6 +102,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "https://intl.startrek.com/shows/star-trek-picard",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Star Trek Picard logo.svg",
+      "license": "Public domain",
+      "author": "Vilnisr",
+      "width": 732,
+      "height": 283
+    }
+  ],
   "external_ids": {
     "imdb": "tt8806524",
     "tmdb": "85949",
@@ -4163,6 +4173,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Star Trek Picard logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ستار تريك: بيكارد",
       "retrieved": "2026-12-06"
@@ -4296,6 +4311,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

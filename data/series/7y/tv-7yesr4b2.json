@@ -71,6 +71,20 @@
   ],
   "runtime_minutes": 25,
   "homepage": "http://mousou.asmik-ace.co.jp/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Paranoia Agent logo.png",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 800,
+      "height": 179
+    }
+  ],
+  "content_ratings": {
+    "DE": "16",
+    "GB": "18"
+  },
   "external_ids": {
     "anidb": "1265",
     "imdb": "tt0433722",
@@ -535,6 +549,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Paranoia Agent logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "وكيل جنون العظمة",
       "retrieved": "2026-12-12"
@@ -624,6 +643,12 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -656,6 +681,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

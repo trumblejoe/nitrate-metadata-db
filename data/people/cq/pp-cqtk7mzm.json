@@ -24,6 +24,16 @@
   "gender": "female",
   "birth_date": "1978",
   "birth_place": "Eibar",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Bidehuts- 10 urte (27401142489).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "DONOSTIA KULTURA",
+      "width": 2048,
+      "height": 1365
+    }
+  ],
   "external_ids": {
     "imdb": "nm5813626",
     "wikidata": "Q30156174"
@@ -32,6 +42,11 @@
     {
       "source": "wikidata",
       "id": "Q30156174",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Bidehuts- 10 urte (27401142489).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -50,6 +65,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

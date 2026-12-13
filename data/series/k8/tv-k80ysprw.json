@@ -77,6 +77,16 @@
   "genres": [
     "comedy"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "RussianDoll.svg",
+      "license": "Public domain",
+      "author": "BoogerD",
+      "width": 388,
+      "height": 217
+    }
+  ],
   "external_ids": {
     "imdb": "tt7520794",
     "tmdb": "84977",
@@ -856,6 +866,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:RussianDoll.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:de",
       "id": "Matrjoschka (Fernsehserie)",
       "retrieved": "2026-12-07"
@@ -971,6 +986,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

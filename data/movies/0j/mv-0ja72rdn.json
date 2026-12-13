@@ -341,6 +341,16 @@
     "adventure",
     "fantasy"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Star-wars-episode-i---the-phantom-menace.png",
+      "license": "Public domain",
+      "author": "Star Wars",
+      "width": 800,
+      "height": 310
+    }
+  ],
   "collection": {
     "name": {
       "ar": "حرب النجوم",
@@ -367,6 +377,21 @@
       "tmdb": "10",
       "wikidata": "Q22092344"
     }
+  },
+  "content_ratings": {
+    "BR": "L",
+    "DE": "6",
+    "DK": "11",
+    "ES": "A",
+    "FR": "U",
+    "GB": "U",
+    "IE": "PG",
+    "JP": "G",
+    "KR": "ALL",
+    "MX": "AA",
+    "NL": "12",
+    "RO": "AP-12",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt0120915",
@@ -490,6 +515,11 @@
     {
       "source": "wikidata",
       "id": "Q165713",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Star-wars-episode-i---the-phantom-menace.png",
       "retrieved": "2026-12-12"
     },
     {
@@ -635,6 +665,45 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -652,6 +721,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

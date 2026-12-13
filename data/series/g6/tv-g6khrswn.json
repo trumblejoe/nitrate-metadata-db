@@ -179,6 +179,16 @@
     "adventure"
   ],
   "runtime_minutes": 30,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Lion King's Timon & Pumbaa logo.svg",
+      "license": "Public domain",
+      "author": "Walt Disney Television Animation",
+      "width": 1614,
+      "height": 256
+    }
+  ],
   "external_ids": {
     "imdb": "tt0112197",
     "tmdb": "4429",
@@ -3967,6 +3977,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Lion King's Timon & Pumbaa logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "تيمون وبومبا (مسلسل كرتوني)",
       "retrieved": "2026-12-07"
@@ -4102,6 +4117,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

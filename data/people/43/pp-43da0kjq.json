@@ -43,6 +43,16 @@
   "biography": {
     "en": "Mark Johnson (born December 27, 1945) is an American film and television producer. He won the Academy Award for Best Picture for producing the 1988 film Rain Man."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Mark Johnson - The Natural.jpg",
+      "license": "CC BY 4.0",
+      "author": "Kevin Paul",
+      "width": 1600,
+      "height": 2000
+    }
+  ],
   "external_ids": {
     "imdb": "nm0425741",
     "tmdb": "5162",
@@ -53,6 +63,11 @@
       "source": "wikidata",
       "id": "Q1279758",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Mark Johnson - The Natural.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -81,6 +96,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

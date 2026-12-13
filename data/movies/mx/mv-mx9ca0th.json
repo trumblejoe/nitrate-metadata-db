@@ -50,6 +50,9 @@
   "genres": [
     "family"
   ],
+  "content_ratings": {
+    "FR": "U"
+  },
   "external_ids": {
     "imdb": "tt36639956",
     "tmdb": "947493",
@@ -103,6 +106,9 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
       "source": "wikidata"
     },
     "countries": {

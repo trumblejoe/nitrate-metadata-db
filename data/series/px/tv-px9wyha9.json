@@ -325,6 +325,16 @@
     "drama"
   ],
   "homepage": "https://www.doctorwho.tv/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Doctor Who (2020) logo.svg",
+      "license": "Public domain",
+      "author": "BBC",
+      "width": 605,
+      "height": 88
+    }
+  ],
   "external_ids": {
     "tmdb": "121",
     "tvdb": "76107",
@@ -59356,6 +59366,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Doctor Who (2020) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "دكتور هو",
       "retrieved": "2026-12-06"
@@ -59518,6 +59533,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

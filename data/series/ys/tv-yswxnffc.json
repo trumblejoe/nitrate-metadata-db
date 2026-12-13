@@ -102,6 +102,16 @@
   "genres": [
     "horror"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "شعار كلنا موتى.png",
+      "license": "Public domain",
+      "author": "Netflix",
+      "width": 693,
+      "height": 211
+    }
+  ],
   "external_ids": {
     "imdb": "tt14169960",
     "tmdb": "99966",
@@ -478,6 +488,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:شعار كلنا موتى.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "كلنا موتى",
       "retrieved": "2026-12-06"
@@ -623,6 +638,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

@@ -145,6 +145,26 @@
     }
   ],
   "homepage": "http://www.miramax.com/movie/pulp-fiction",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Pulp Fiction Logo.svg",
+      "license": "CC0",
+      "author": "Mrmw",
+      "width": 1000,
+      "height": 443
+    }
+  ],
+  "content_ratings": {
+    "DE": "16",
+    "DK": "16",
+    "ES": "18",
+    "FR": "12",
+    "GB": "18",
+    "JP": "PG12",
+    "NL": "16",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt0110912",
     "tmdb": "680",
@@ -258,6 +278,11 @@
     {
       "source": "wikidata",
       "id": "Q104123",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Pulp Fiction Logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -400,6 +425,30 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -420,6 +469,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

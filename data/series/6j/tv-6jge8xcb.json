@@ -90,6 +90,16 @@
   ],
   "runtime_minutes": 50,
   "homepage": "http://www.hbo.com/deadwood/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "DW text only logo.png",
+      "license": "Public domain",
+      "author": "Undefined",
+      "width": 350,
+      "height": 80
+    }
+  ],
   "external_ids": {
     "imdb": "tt0348914",
     "tmdb": "1406",
@@ -2466,6 +2476,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:DW text only logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Deadwood (seriál)",
       "retrieved": "2026-12-06"
@@ -2604,6 +2619,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -143,6 +143,16 @@
     "adventure"
   ],
   "runtime_minutes": 23,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Disney Goof Troop - original logo.svg",
+      "license": "Public domain",
+      "author": "Disney Television Animation",
+      "width": 413,
+      "height": 255
+    }
+  ],
   "external_ids": {
     "imdb": "tt0103428",
     "tmdb": "2235",
@@ -2760,6 +2770,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Disney Goof Troop - original logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بندق والأصدقاء",
       "retrieved": "2026-12-07"
@@ -2890,6 +2905,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

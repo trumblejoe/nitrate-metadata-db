@@ -119,6 +119,26 @@
     "history"
   ],
   "homepage": "http://www.titanicmovie.com",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Titanic.png",
+      "license": "Public domain",
+      "author": "20th Century Fox",
+      "width": 1344,
+      "height": 378
+    }
+  ],
+  "content_ratings": {
+    "DE": "12",
+    "DK": "11",
+    "ES": "12",
+    "FR": "U",
+    "GB": "12",
+    "JP": "G",
+    "NL": "12",
+    "US": "PG-13"
+  },
   "external_ids": {
     "imdb": "tt0120338",
     "tmdb": "597",
@@ -250,6 +270,11 @@
     {
       "source": "wikidata",
       "id": "Q44578",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Titanic.png",
       "retrieved": "2026-12-12"
     },
     {
@@ -392,6 +417,30 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -412,6 +461,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

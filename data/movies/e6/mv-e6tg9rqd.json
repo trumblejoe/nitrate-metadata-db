@@ -470,6 +470,24 @@
     "romance",
     "drama"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Le Fabuleux Destin d'Amélie Poulain logo.svg",
+      "license": "Public domain",
+      "author": "Claudie Ossard Productions / Reproduction : Kilyann Le Hen",
+      "width": 938,
+      "height": 282
+    }
+  ],
+  "content_ratings": {
+    "DE": "6",
+    "DK": "7",
+    "FR": "U",
+    "GB": "15",
+    "NL": "12",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt0211915",
     "tmdb": "194",
@@ -585,6 +603,11 @@
       "retrieved": "2026-12-06"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Le Fabuleux Destin d'Amélie Poulain logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:de",
       "id": "Die fabelhafte Welt der Amélie",
       "retrieved": "2026-12-06"
@@ -629,6 +652,24 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -646,6 +687,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

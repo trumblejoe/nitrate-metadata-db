@@ -167,6 +167,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://www.syfy.com/battlestar-galactica",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Battlestar Galactia-logo-black.svg",
+      "license": "CC BY-SA 4.0",
+      "author": "jwooden93",
+      "width": 512,
+      "height": 122
+    }
+  ],
   "external_ids": {
     "imdb": "tt0407362",
     "tmdb": "1972",
@@ -7602,6 +7612,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Battlestar Galactia-logo-black.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "باتلستار غالاكتيكا",
       "retrieved": "2026-12-06"
@@ -7760,6 +7775,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

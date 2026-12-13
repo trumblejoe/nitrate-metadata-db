@@ -28,6 +28,16 @@
   "gender": "male",
   "birth_date": "1958-09-02",
   "birth_place": "São Paulo",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Victor Fasano.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Cristian Janke",
+      "width": 768,
+      "height": 1024
+    }
+  ],
   "external_ids": {
     "imdb": "nm0268656",
     "tmdb": "1241047",
@@ -38,6 +48,11 @@
       "source": "wikidata",
       "id": "Q9369244",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Victor Fasano.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -58,6 +73,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

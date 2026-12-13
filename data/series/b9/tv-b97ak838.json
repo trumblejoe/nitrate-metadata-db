@@ -86,6 +86,16 @@
     "biography"
   ],
   "runtime_minutes": 50,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Narcoslogo.jpg",
+      "license": "Public domain",
+      "author": "Netflix",
+      "width": 590,
+      "height": 232
+    }
+  ],
   "external_ids": {
     "imdb": "tt2707408",
     "tmdb": "63351",
@@ -2548,6 +2558,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Narcoslogo.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ناركوس",
       "retrieved": "2026-12-06"
@@ -2698,6 +2713,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

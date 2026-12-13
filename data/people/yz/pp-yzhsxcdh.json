@@ -18,6 +18,16 @@
   "gender": "female",
   "birth_date": "1981-04-04",
   "birth_place": "Bucharest",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Teodora Ana Mihai (2021).jpg",
+      "license": "CC0",
+      "author": "Joost Pauwels",
+      "width": 1008,
+      "height": 1388
+    }
+  ],
   "external_ids": {
     "imdb": "nm0586118",
     "tmdb": "1360770",
@@ -27,6 +37,11 @@
     {
       "source": "wikidata",
       "id": "Q84082917",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Teodora Ana Mihai (2021).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -48,6 +63,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

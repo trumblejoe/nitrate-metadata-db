@@ -7,6 +7,16 @@
     "nl": "Max Deacon"
   },
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Max Deacon (13924577786).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Gage Skidmore from Peoria, AZ, United States of America",
+      "width": 5616,
+      "height": 3744
+    }
+  ],
   "external_ids": {
     "wikidata": "Q95838836"
   },
@@ -15,6 +25,11 @@
       "source": "wikidata",
       "id": "Q95838836",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Max Deacon (13924577786).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -23,6 +38,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

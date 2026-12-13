@@ -62,6 +62,16 @@
   "biography": {
     "en": "Jeff Pinkner is an American television and movie writer and producer."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Jeff Pinkner by Gage Skidmore.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Gage Skidmore",
+      "width": 1968,
+      "height": 2344
+    }
+  ],
   "external_ids": {
     "imdb": "nm0684374",
     "tmdb": "168309",
@@ -72,6 +82,11 @@
       "source": "wikidata",
       "id": "Q3267145",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Jeff Pinkner by Gage Skidmore.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -100,6 +115,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

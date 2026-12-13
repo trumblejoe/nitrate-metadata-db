@@ -163,6 +163,16 @@
   ],
   "runtime_minutes": 21,
   "homepage": "https://www.starwars.com/series/star-wars-the-clone-wars",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Star Wars The Clone Wars.svg",
+      "license": "Public domain",
+      "author": "Originally created by Lucasfilm Ltd. employees; converted to SVG by Nayayen ; modified by Mr. Starfleet Command",
+      "width": 512,
+      "height": 355
+    }
+  ],
   "external_ids": {
     "imdb": "tt0458290",
     "tmdb": "4194",
@@ -7293,6 +7303,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Star Wars The Clone Wars.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "حرب النجوم: حرب المستنسخين (مسلسل تلفزيوني 2008)",
       "retrieved": "2026-12-07"
@@ -7456,6 +7471,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

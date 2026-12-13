@@ -107,6 +107,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "http://www.legendoftheseeker.com",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Legend of the Seeker Logo.png",
+      "license": "Public domain",
+      "author": "The original uploader was Isderion at German Wikipedia .",
+      "width": 512,
+      "height": 289
+    }
+  ],
   "external_ids": {
     "imdb": "tt0844653",
     "tmdb": "7704",
@@ -1185,6 +1195,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Legend of the Seeker Logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أسطورة الباحث",
       "retrieved": "2026-12-07"
@@ -1313,6 +1328,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

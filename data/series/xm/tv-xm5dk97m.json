@@ -60,6 +60,16 @@
     "fantasy",
     "horror"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Helstrom.png",
+      "license": "Public domain",
+      "author": "Original: Marvel Studios   Vector: Balara86",
+      "width": 1980,
+      "height": 325
+    }
+  ],
   "external_ids": {
     "imdb": "tt10266874",
     "tmdb": "88987",
@@ -384,6 +394,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Helstrom.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "هيلستروم",
       "retrieved": "2026-12-07"
@@ -498,6 +513,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

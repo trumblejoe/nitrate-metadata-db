@@ -204,6 +204,16 @@
     "children"
   ],
   "homepage": "http://miraculousladybug.com",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Miraculous (franchise logo).png",
+      "license": "Public domain",
+      "author": "ZAG Inc./Miraculous Corp.",
+      "width": 1555,
+      "height": 665
+    }
+  ],
   "external_ids": {
     "imdb": "tt2580046",
     "tmdb": "65334",
@@ -10286,6 +10296,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Miraculous (franchise logo).png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ميراكيلوس: مغامرات الدعسوقة والقط الأسود",
       "retrieved": "2026-12-07"
@@ -10469,6 +10484,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

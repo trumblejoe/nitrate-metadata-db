@@ -18,6 +18,16 @@
   },
   "gender": "female",
   "birth_date": "1956",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "영화 '허스토리' 언론시사회 이용녀.jpg",
+      "license": "CC BY 3.0",
+      "author": "dispatchsns",
+      "width": 372,
+      "height": 414
+    }
+  ],
   "external_ids": {
     "imdb": "nm1079857",
     "tmdb": "557743",
@@ -28,6 +38,11 @@
       "source": "wikidata",
       "id": "Q24856592",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:영화 '허스토리' 언론시사회 이용녀.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -45,6 +60,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

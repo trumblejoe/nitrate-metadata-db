@@ -131,6 +131,24 @@
     "romance"
   ],
   "runtime_minutes": 42,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Once Upon a Time (TV series) - blue logo.svg",
+      "license": "Public domain",
+      "author": "ABC Signature",
+      "width": 1049,
+      "height": 316
+    },
+    {
+      "kind": "logo",
+      "file": "Once Upon a Time (TV series) Logo.svg",
+      "license": "Public domain",
+      "author": "ABC Signature",
+      "width": 386,
+      "height": 126
+    }
+  ],
   "external_ids": {
     "imdb": "tt1843230",
     "tmdb": "39272",
@@ -6495,6 +6513,9 @@
         "fr": "La Sœur parfaite 2/2",
         "it": "Frammenti di specchio (2ª parte)"
       },
+      "overview": {
+        "en": "Emma isolates herself from loved ones to protect them as her powers grow uncontrollable, and she seeks help from Mr. Gold. Meanwhile, in the Arendelle of the past, the Snow Queen struggles to ignite a rivalry between Anna and Elsa."
+      },
       "aired": "2014-11-16",
       "external_ids": {
         "imdb": "tt4589038",
@@ -6507,6 +6528,11 @@
         }
       ],
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "40888",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q50574233",
@@ -6525,6 +6551,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -7407,6 +7436,9 @@
         "it": "Operazione mangusta (1ª parte)",
         "ja": "悪役たちのハッピーエンド"
       },
+      "overview": {
+        "en": "In Part 1 of the two-part fourth-season finale, the Author aligns with Gold and no one can stop them as they turn the tables on both the heroes and the villains. Henry then realizes he has the daunting task of helping his family and restoring the balance of good and evil."
+      },
       "aired": "2015-05-10",
       "external_ids": {
         "imdb": "tt4282650",
@@ -7419,6 +7451,11 @@
         }
       ],
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "152768",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q50574512",
@@ -7437,6 +7474,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -7464,6 +7504,9 @@
         "it": "Operazione mangusta (2ª parte)",
         "ja": "闇の行方"
       },
+      "overview": {
+        "en": "In the conclusion of the two-part fourth-season finale, the Author aligns with Gold and no one can stop them as they turn the tables on both the heroes and the villains. Henry then realizes he has the daunting task of helping his family and restoring the balance of good and evil."
+      },
       "aired": "2015-05-10",
       "external_ids": {
         "imdb": "tt4500028",
@@ -7476,6 +7519,11 @@
         }
       ],
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "152769",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q50574524",
@@ -7494,6 +7542,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -12351,9 +12402,24 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "111",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q23673",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Once Upon a Time (TV series) - blue logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Once Upon a Time (TV series) Logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -12521,6 +12587,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

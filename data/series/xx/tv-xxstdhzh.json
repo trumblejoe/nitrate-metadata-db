@@ -140,6 +140,16 @@
   ],
   "runtime_minutes": 44,
   "homepage": "https://www.amc.com/twdu/the-walking-dead",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Walking Dead (Fernsehserie) logo.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 1024,
+      "height": 238
+    }
+  ],
   "external_ids": {
     "imdb": "tt1520211",
     "tmdb": "1402",
@@ -18750,6 +18760,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Walking Dead (Fernsehserie) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الموتى السائرون",
       "retrieved": "2026-12-06"
@@ -18923,6 +18938,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

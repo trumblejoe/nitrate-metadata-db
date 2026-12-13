@@ -254,6 +254,16 @@
     "action"
   ],
   "runtime_minutes": 44,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Stargate SG-1.svg",
+      "license": "Public domain",
+      "author": "Gordon Murphy",
+      "width": 176,
+      "height": 60
+    }
+  ],
   "external_ids": {
     "imdb": "tt0118480",
     "tmdb": "4629",
@@ -21175,6 +21185,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Stargate SG-1.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ستارغيت إس جي 1 (مسلسل)",
       "retrieved": "2026-12-06"
@@ -21325,6 +21340,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

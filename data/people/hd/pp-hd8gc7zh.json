@@ -14,6 +14,16 @@
   },
   "gender": "female",
   "birth_date": "1982-12-29",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Dana Ledoux Miller - Moana 2.jpg",
+      "license": "CC BY 4.0",
+      "author": "Kevin Paul",
+      "width": 1600,
+      "height": 2000
+    }
+  ],
   "external_ids": {
     "imdb": "nm2834849",
     "tmdb": "1513971",
@@ -24,6 +34,11 @@
       "source": "wikidata",
       "id": "Q21694269",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Dana Ledoux Miller - Moana 2.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -41,6 +56,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

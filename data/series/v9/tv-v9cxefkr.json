@@ -96,6 +96,16 @@
     "thriller"
   ],
   "runtime_minutes": 48,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Prisoner Logo Line2.svg",
+      "license": "CC BY-SA 4.0",
+      "author": "Londonclanger",
+      "width": 1108,
+      "height": 283
+    }
+  ],
   "external_ids": {
     "imdb": "tt0061287",
     "tmdb": "894",
@@ -1244,6 +1254,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Prisoner Logo Line2.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:da",
       "id": "The Prisoner",
       "retrieved": "2026-12-07"
@@ -1349,6 +1364,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

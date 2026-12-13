@@ -31,6 +31,16 @@
   "biography": {
     "en": "Ned Bellamy (born May 7, 1957) is an American actor."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Ned Bellamy.jpg",
+      "license": "CC BY 2.0",
+      "author": "Ivan Bessedin",
+      "width": 1024,
+      "height": 926
+    }
+  ],
   "external_ids": {
     "imdb": "nm0068709",
     "tmdb": "2141",
@@ -41,6 +51,11 @@
       "source": "wikidata",
       "id": "Q1139190",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Ned Bellamy.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -69,6 +84,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

@@ -193,6 +193,28 @@
     "history",
     "thriller"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Godfather logo.svg",
+      "license": "Public domain",
+      "author": "Paramount Pictures (1972)",
+      "width": 365,
+      "height": 272
+    }
+  ],
+  "content_ratings": {
+    "BR": "14",
+    "DE": "16",
+    "ES": "16",
+    "FR": "12",
+    "GB": "15",
+    "JP": "G",
+    "KR": "Restricted Screening",
+    "MX": "B-15",
+    "NL": "16",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt0068646",
     "tmdb": "238",
@@ -327,6 +349,11 @@
       "retrieved": "2026-12-06"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Godfather logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:de",
       "id": "Der Pate (Film)",
       "retrieved": "2026-12-06"
@@ -371,6 +398,36 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -388,6 +445,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

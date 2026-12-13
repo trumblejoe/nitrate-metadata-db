@@ -95,6 +95,16 @@
     "history"
   ],
   "homepage": "http://www.hbo.com/boardwalk-empire",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Boardwalk Empire logo 2010.jpg",
+      "license": "Public domain",
+      "author": "Annito74",
+      "width": 332,
+      "height": 168
+    }
+  ],
   "external_ids": {
     "imdb": "tt0979432",
     "tmdb": "1621",
@@ -4242,6 +4252,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Boardwalk Empire logo 2010.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "إمبراطورية الممر",
       "retrieved": "2026-12-06"
@@ -4395,6 +4410,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

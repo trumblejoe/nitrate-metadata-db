@@ -80,6 +80,16 @@
   "biography": {
     "en": "John Christopher Depp II (born June 9, 1963) is an American actor, musician, and filmmaker. Known for portraying eccentric and unconventional characters in gothic and dark fantasy films, his work as a leading man has grossed over $10.8 billion worldwide. His accolades include an Actor Award and a Golden Globe Award, as well as nominations for three Academy Awards and two British Academy Film Awards."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Johnny Depp 2020.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Harald Krichel",
+      "width": 400,
+      "height": 550
+    }
+  ],
   "external_ids": {
     "imdb": "nm0000136",
     "tmdb": "85",
@@ -90,6 +100,11 @@
       "source": "wikidata",
       "id": "Q37175",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Johnny Depp 2020.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -118,6 +133,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

@@ -28,6 +28,16 @@
   "gender": "male",
   "birth_date": "1980-01-10",
   "birth_place": "Vienna",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "MJK 70295 Matthias Stein (Freud, Berlinale 2020).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Martin Kraft",
+      "width": 3883,
+      "height": 5824
+    }
+  ],
   "external_ids": {
     "imdb": "nm1695098",
     "tmdb": "1184430",
@@ -37,6 +47,11 @@
     {
       "source": "wikidata",
       "id": "Q22340334",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:MJK 70295 Matthias Stein (Freud, Berlinale 2020).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -58,6 +73,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

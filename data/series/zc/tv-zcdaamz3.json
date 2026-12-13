@@ -147,6 +147,24 @@
     "action"
   ],
   "homepage": "https://www.nickanimation.com/content/avatar-the-last-air-bender/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Avatar The Last Airbender logo 2012.svg",
+      "license": "Public domain",
+      "author": "Roberti",
+      "width": 300,
+      "height": 132
+    },
+    {
+      "kind": "logo",
+      "file": "Avatar The Last Airbender logo.svg",
+      "license": "Public domain",
+      "author": "Viacom International Inc.",
+      "width": 300,
+      "height": 128
+    }
+  ],
   "external_ids": {
     "imdb": "tt0417299",
     "tmdb": "246",
@@ -5987,6 +6005,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Avatar The Last Airbender logo 2012.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Avatar The Last Airbender logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "آفاتار: أسطورة أنج",
       "retrieved": "2026-12-07"
@@ -6160,6 +6188,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

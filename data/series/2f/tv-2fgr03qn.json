@@ -199,6 +199,16 @@
     "comedy"
   ],
   "runtime_minutes": 24,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Drake & Josh.svg",
+      "license": "Public domain",
+      "author": "Nick Digital (Nickelodeon)",
+      "width": 669,
+      "height": 282
+    }
+  ],
   "external_ids": {
     "imdb": "tt0363328",
     "tmdb": "2038",
@@ -3516,6 +3526,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Drake & Josh.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "دريك أند جوش",
       "retrieved": "2026-12-07"
@@ -3661,6 +3676,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

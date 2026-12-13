@@ -120,6 +120,24 @@
     "drama"
   ],
   "homepage": "http://www.tv-tokyo.co.jp/anime/yugioh2000/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Yu-Gi-Oh! (Logo).jpg",
+      "license": "Public domain",
+      "author": "© Kazuki Takahashi © Studio Gallop © TV Tokyo",
+      "width": 1452,
+      "height": 512
+    },
+    {
+      "kind": "logo",
+      "file": "DuelMonstersJPlogo.png",
+      "license": "Public domain",
+      "author": "KongHemma",
+      "width": 1366,
+      "height": 768
+    }
+  ],
   "external_ids": {
     "anidb": "2061",
     "imdb": "tt0247902",
@@ -7735,6 +7753,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:DuelMonstersJPlogo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Yu-Gi-Oh! (Logo).jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "يوغي يو!",
       "retrieved": "2026-12-07"
@@ -7851,6 +7879,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

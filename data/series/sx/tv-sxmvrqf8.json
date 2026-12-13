@@ -104,6 +104,16 @@
     "comedy",
     "drama"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Dead to Me (TV series) logo.svg",
+      "license": "Public domain",
+      "author": "Netflix, Inc.",
+      "width": 969,
+      "height": 679
+    }
+  ],
   "external_ids": {
     "imdb": "tt8064302",
     "tmdb": "81357",
@@ -1884,6 +1894,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Dead to Me (TV series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ميت بالنسبة لي (مسلسل تلفزيوني)",
       "retrieved": "2026-12-07"
@@ -2004,6 +2019,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

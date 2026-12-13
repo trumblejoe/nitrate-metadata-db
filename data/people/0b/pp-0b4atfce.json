@@ -48,6 +48,16 @@
   "biography": {
     "en": "Mary Alice Smith (December 3, 1936 – July 27, 2022), known professionally as Mary Alice, was an American television, film and stage actress. Alice was known for her roles as Leticia \"Lettie\" Bostic on the sitcom A Different World (1987–1989) and Effie Williams in the 1976 musical drama Sparkle, and won an Emmy Award for Outstanding Supporting Actress for her recurring role on the series I'll Fly Away. Alice also performed on the stage, and received a Tony Award for Best Featured Actress in a Play for her appearance in the 1987 production of August Wilson's Fences."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "MaryAlice.jpg",
+      "license": "CC BY 2.0",
+      "author": "Alan Light",
+      "width": 805,
+      "height": 1131
+    }
+  ],
   "external_ids": {
     "imdb": "nm0019569",
     "tmdb": "9572",
@@ -58,6 +68,11 @@
       "source": "wikidata",
       "id": "Q271051",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:MaryAlice.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -89,6 +104,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

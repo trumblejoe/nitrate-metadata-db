@@ -132,6 +132,12 @@
     "drama"
   ],
   "homepage": "http://abeautifulmind.com",
+  "content_ratings": {
+    "DE": "12",
+    "DK": "11",
+    "FR": "U",
+    "NL": "12"
+  },
   "external_ids": {
     "imdb": "tt0268978",
     "tmdb": "453",
@@ -391,6 +397,18 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
       "source": "wikidata"
     },
     "countries": {

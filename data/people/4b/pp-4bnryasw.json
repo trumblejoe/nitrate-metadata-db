@@ -3,6 +3,16 @@
   "name": {
     "en": "Joey Clift"
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Joey Clift at SIFF 2025.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Imaginary Alley Cat",
+      "width": 3000,
+      "height": 2001
+    }
+  ],
   "external_ids": {
     "imdb": "nm4187787",
     "wikidata": "Q117251332"
@@ -12,6 +22,11 @@
       "source": "wikidata",
       "id": "Q117251332",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Joey Clift at SIFF 2025.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -20,6 +35,9 @@
     },
     "external_ids.wikidata": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

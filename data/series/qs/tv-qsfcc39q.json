@@ -122,6 +122,16 @@
   ],
   "runtime_minutes": 20,
   "homepage": "http://www.batmanbeyond.com/HTML/index.html",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Batman Beyond (logo).svg",
+      "license": "Public domain",
+      "author": "Warner Bros. Animation",
+      "width": 960,
+      "height": 420
+    }
+  ],
   "external_ids": {
     "imdb": "tt0147746",
     "tmdb": "513",
@@ -2542,6 +2552,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Batman Beyond (logo).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "باتمان بيوند",
       "retrieved": "2026-12-07"
@@ -2685,6 +2700,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

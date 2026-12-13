@@ -7,6 +7,16 @@
     "it": "Aurora Malianni"
   },
   "gender": "female",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Aurora Malianni Letture Metropolitane 2026.png",
+      "license": "CC BY 4.0",
+      "author": "Letture Metropolitane",
+      "width": 975,
+      "height": 975
+    }
+  ],
   "external_ids": {
     "imdb": "nm13945203",
     "tmdb": "3678093",
@@ -16,6 +26,11 @@
     {
       "source": "wikidata",
       "id": "Q113529092",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Aurora Malianni Letture Metropolitane 2026.png",
       "retrieved": "2026-12-12"
     }
   ],
@@ -31,6 +46,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

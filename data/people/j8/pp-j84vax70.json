@@ -23,6 +23,16 @@
   },
   "birth_date": "1999-09-12",
   "birth_place": "Berlin",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Nele Trebs August 2011.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "TheCaedmon",
+      "width": 1351,
+      "height": 1093
+    }
+  ],
   "external_ids": {
     "imdb": "nm3047077",
     "tmdb": "224697",
@@ -33,6 +43,11 @@
       "source": "wikidata",
       "id": "Q1975382",
       "retrieved": "2026-12-06"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Nele Trebs August 2011.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -50,6 +65,9 @@
     },
     "external_ids.wikidata": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

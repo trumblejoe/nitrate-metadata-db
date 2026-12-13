@@ -121,6 +121,24 @@
   ],
   "runtime_minutes": 50,
   "homepage": "http://marvel.com/tv/show/216/marvels_daredevil",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Daredevil Logo.svg",
+      "license": "Public domain",
+      "author": "Oliver.kamer",
+      "width": 671,
+      "height": 313
+    },
+    {
+      "kind": "logo",
+      "file": "Daredevil Logo.jpg",
+      "license": "Public domain",
+      "author": "Marvel Studios / Netflix",
+      "width": 940,
+      "height": 529
+    }
+  ],
   "external_ids": {
     "imdb": "tt3322312",
     "tmdb": "61889",
@@ -2129,6 +2147,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Daredevil Logo.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Daredevil Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ديرديفل (مسلسل)",
       "retrieved": "2026-12-06"
@@ -2292,6 +2320,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

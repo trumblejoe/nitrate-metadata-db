@@ -101,6 +101,16 @@
     "drama"
   ],
   "runtime_minutes": 45,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "NYPD Blue text logo.svg",
+      "license": "Public domain",
+      "author": "Steven Bochco Production,",
+      "width": 173,
+      "height": 46
+    }
+  ],
   "external_ids": {
     "imdb": "tt0106079",
     "tmdb": "194",
@@ -16317,6 +16327,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:NYPD Blue text logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "إن واي بي دي بلو",
       "retrieved": "2026-12-06"
@@ -16447,6 +16462,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

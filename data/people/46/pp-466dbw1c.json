@@ -43,6 +43,16 @@
   "biography": {
     "en": "Ian Raymond Ogilvy (born 30 September 1943) is an English actor, playwright and novelist."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Ian Ogilvy.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Original uploader was Ianogilvy at en.wikipedia",
+      "width": 1713,
+      "height": 2010
+    }
+  ],
   "external_ids": {
     "imdb": "nm0644707",
     "tmdb": "51755",
@@ -53,6 +63,11 @@
       "source": "wikidata",
       "id": "Q1647123",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Ian Ogilvy.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -81,6 +96,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

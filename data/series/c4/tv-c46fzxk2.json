@@ -96,6 +96,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "http://www.fox.com/gotham/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Gotham (DC Entertainment Television series) logo.svg",
+      "license": "Public domain",
+      "author": "DC Entertainment",
+      "width": 1400,
+      "height": 209
+    }
+  ],
   "external_ids": {
     "imdb": "tt3749900",
     "tmdb": "60708",
@@ -7013,6 +7023,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Gotham (DC Entertainment Television series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "غوثام (مسلسل)",
       "retrieved": "2026-12-06"
@@ -7171,6 +7186,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

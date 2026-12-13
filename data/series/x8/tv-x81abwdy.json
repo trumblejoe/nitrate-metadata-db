@@ -159,6 +159,16 @@
     "drama"
   ],
   "runtime_minutes": 44,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Gossip Girl (2007) logo.svg",
+      "license": "Public domain",
+      "author": "Gossip Girl / The CW Vectorized by: SINGmeAsadSONG",
+      "width": 512,
+      "height": 208
+    }
+  ],
   "external_ids": {
     "imdb": "tt0397442",
     "tmdb": "1395",
@@ -8134,6 +8144,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Gossip Girl (2007) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "فتاة النميمة (مسلسل)",
       "retrieved": "2026-12-06"
@@ -8299,6 +8314,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -204,6 +204,16 @@
   ],
   "runtime_minutes": 25,
   "homepage": "http://www.sunrise-inc.co.jp/my-hime/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Logo Mai Hime.png",
+      "license": "Public domain",
+      "author": "SUNRISE",
+      "width": 405,
+      "height": 178
+    }
+  ],
   "external_ids": {
     "anidb": "1554",
     "imdb": "tt0824043",
@@ -1105,6 +1115,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Logo Mai Hime.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Mai-HiME",
       "retrieved": "2026-12-07"
@@ -1236,6 +1251,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

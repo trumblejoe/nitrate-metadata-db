@@ -17,6 +17,16 @@
   },
   "gender": "male",
   "birth_place": "Ilomantsi",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Nightborn Movie cast at Berlin Film Festival 2026, (P1230705).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User:Celestinesucess",
+      "width": 3444,
+      "height": 3456
+    }
+  ],
   "external_ids": {
     "imdb": "nm5463358",
     "tmdb": "1532135",
@@ -26,6 +36,11 @@
     {
       "source": "wikidata",
       "id": "Q110193728",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Nightborn Movie cast at Berlin Film Festival 2026, (P1230705).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -44,6 +59,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

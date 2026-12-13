@@ -23,6 +23,16 @@
   "birth_date": "1958-07-14",
   "death_date": "2020-04-18",
   "birth_place": "Kiel",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Leon Boden.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Sven Wolter - mediaeclipse.de/photo",
+      "width": 800,
+      "height": 532
+    }
+  ],
   "external_ids": {
     "imdb": "nm0090862",
     "tmdb": "18062",
@@ -33,6 +43,11 @@
       "source": "wikidata",
       "id": "Q1551166",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Leon Boden.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -56,6 +71,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

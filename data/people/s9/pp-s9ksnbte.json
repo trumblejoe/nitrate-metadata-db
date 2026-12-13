@@ -20,6 +20,24 @@
   "gender": "male",
   "birth_date": "1945-02-27",
   "birth_place": "Bad Ischl",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Al Cook-9383 (15757318646).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Franz Johann Morgenbesser from Vienna, Austria",
+      "width": 800,
+      "height": 1200
+    },
+    {
+      "kind": "photo",
+      "file": "Al Cook at Berlinale 2026-1.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Elena Ternovaja",
+      "width": 1385,
+      "height": 1873
+    }
+  ],
   "external_ids": {
     "wikidata": "Q2636047"
   },
@@ -27,6 +45,16 @@
     {
       "source": "wikidata",
       "id": "Q2636047",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Al Cook at Berlinale 2026-1.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Al Cook-9383 (15757318646).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -42,6 +70,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

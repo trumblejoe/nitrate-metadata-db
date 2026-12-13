@@ -241,7 +241,224 @@
       "role": "producer"
     }
   ],
+  "episodes": [
+    {
+      "id": "ep-5r727269",
+      "overview": {
+        "en": "The arrival of Mr Bingley causes great excitement within the Bennet family. One of her five daughters, Mrs Bennet feels, is sure to capture the heart of the young aristocrat."
+      },
+      "aired": "1995-09-24",
+      "runtime_minutes": 53,
+      "external_ids": {
+        "tvmaze": "183982"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "183982",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-0841azmf",
+      "overview": {
+        "en": "Mr. Bennet's estranged cousin, Mr. Collins, writes to announce his imminent visit to Longbourn, the house he will inherit on Mr. Bennet's death. Mrs. Bennet has high hopes that he will propose to one of her daughters and expects also that Jane will soon be engaged to Mr. Bingley."
+      },
+      "aired": "1995-10-01",
+      "runtime_minutes": 53,
+      "external_ids": {
+        "tvmaze": "183983"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "183983",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-v3z73dc5",
+      "overview": {
+        "en": "Elizabeth receives an astounding piece of news and Jane's sweet nature is put to the test when she hears that Bingley and his sisters have left Netherfield Park."
+      },
+      "aired": "1995-10-08",
+      "runtime_minutes": 53,
+      "external_ids": {
+        "tvmaze": "183984"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "183984",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-pf00gy1p",
+      "overview": {
+        "en": "Rejected by Elizabeth, Darcy returns to Rosings Park and writes to her, revealing the truth about Wickham's character."
+      },
+      "aired": "1995-10-15",
+      "runtime_minutes": 52,
+      "external_ids": {
+        "tvmaze": "183985"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "183985",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-7q44tk9c",
+      "overview": {
+        "en": "Darcy is pleased to introduce Elizabeth to his sister, Georgiana, and to welcome her, and her aunt and uncle, to Pemberley."
+      },
+      "aired": "1995-10-22",
+      "runtime_minutes": 49,
+      "external_ids": {
+        "tvmaze": "183986"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "183986",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-qmdz1j23",
+      "overview": {
+        "en": "There is great excitement in the neighbourhood when Bingley returns to Netherfield, bringing Darcy with him."
+      },
+      "aired": "1995-10-29",
+      "runtime_minutes": 50,
+      "external_ids": {
+        "tvmaze": "183987"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "183987",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    }
+  ],
+  "orderings": {
+    "aired": {
+      "type": "aired",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-5r727269",
+            "ep-0841azmf",
+            "ep-v3z73dc5",
+            "ep-pf00gy1p",
+            "ep-7q44tk9c",
+            "ep-qmdz1j23"
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
+    {
+      "source": "tvmaze",
+      "id": "2355",
+      "retrieved": "2026-12-12"
+    },
     {
       "source": "wikidata",
       "id": "Q855673",
@@ -397,6 +614,9 @@
     },
     "networks": {
       "source": "wikidata"
+    },
+    "orderings.aired": {
+      "source": "tvmaze"
     },
     "original_language": {
       "source": "wikidata"

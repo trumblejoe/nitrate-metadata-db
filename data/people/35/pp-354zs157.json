@@ -26,6 +26,16 @@
   "biography": {
     "en": "Toby Wilkins is a British film director. He has directed two feature films, Splinter and The Grudge 3, and several award-winning short films."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "TobyWilkins.png",
+      "license": "CC BY-SA 2.0",
+      "author": "numberstumper",
+      "width": 2048,
+      "height": 1536
+    }
+  ],
   "external_ids": {
     "imdb": "nm0929317",
     "tmdb": "82939",
@@ -36,6 +46,11 @@
       "source": "wikidata",
       "id": "Q532705",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:TobyWilkins.png",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -64,6 +79,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

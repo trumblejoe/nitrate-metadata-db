@@ -40,6 +40,16 @@
   "biography": {
     "en": "Smith Cho is an American actress and realtor of Korean descent. She has appeared in movies, on television and in commercials."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "KoreAm 2008-11 Cover.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "KoreAm",
+      "width": 140,
+      "height": 185
+    }
+  ],
   "external_ids": {
     "imdb": "nm1703159",
     "tmdb": "129142",
@@ -49,6 +59,11 @@
     {
       "source": "wikidata",
       "id": "Q444390",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:KoreAm 2008-11 Cover.jpg",
       "retrieved": "2026-12-12"
     },
     {
@@ -78,6 +93,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

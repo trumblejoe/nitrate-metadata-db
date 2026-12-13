@@ -24,6 +24,16 @@
   "gender": "male",
   "birth_date": "1954",
   "birth_place": "Morbihan",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Le père fouras alias yann le gac.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Donatien le clodo",
+      "width": 828,
+      "height": 1061
+    }
+  ],
   "external_ids": {
     "imdb": "nm1224273",
     "tmdb": "2725320",
@@ -33,6 +43,11 @@
     {
       "source": "wikidata",
       "id": "Q3571660",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Le père fouras alias yann le gac.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -54,6 +69,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

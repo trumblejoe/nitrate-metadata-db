@@ -100,6 +100,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "https://abc.go.com/shows/scandal",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Scandal (Shondaland TV series) logo.svg",
+      "license": "Public domain",
+      "author": "Shondaland",
+      "width": 1072,
+      "height": 200
+    }
+  ],
   "external_ids": {
     "imdb": "tt1837576",
     "tmdb": "39269",
@@ -7075,6 +7085,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Scandal (Shondaland TV series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "فضيحة (مسلسل)",
       "retrieved": "2026-12-06"
@@ -7233,6 +7248,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

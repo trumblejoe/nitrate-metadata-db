@@ -124,6 +124,16 @@
     "comedy"
   ],
   "runtime_minutes": 20,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Everybody Hates Chris Logo.png",
+      "license": "Public domain",
+      "author": "The original uploader was Wellerson Matheus at Portuguese Wikipedia .",
+      "width": 172,
+      "height": 105
+    }
+  ],
   "external_ids": {
     "imdb": "tt0460637",
     "tmdb": "252",
@@ -4458,6 +4468,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Everybody Hates Chris Logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "كل شخص يكره كريس",
       "retrieved": "2026-12-07"
@@ -4588,6 +4603,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

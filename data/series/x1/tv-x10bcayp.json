@@ -155,6 +155,16 @@
     "action"
   ],
   "runtime_minutes": 41,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Angel (Mutant Enemy television series) logo.svg",
+      "license": "Public domain",
+      "author": "20th Century Fox Television",
+      "width": 625,
+      "height": 126
+    }
+  ],
   "external_ids": {
     "imdb": "tt0162065",
     "tmdb": "2426",
@@ -10750,6 +10760,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Angel (Mutant Enemy television series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "آنجل",
       "retrieved": "2026-12-06"
@@ -10900,6 +10915,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -38,6 +38,16 @@
   "biography": {
     "en": "Lorraine Ashbourne (born 7 January 1961) is an English actress."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Lorraine Ashbourne (cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Christopher William Adach from London, UK",
+      "width": 308,
+      "height": 562
+    }
+  ],
   "external_ids": {
     "imdb": "nm0038690",
     "tmdb": "78329",
@@ -48,6 +58,11 @@
       "source": "wikidata",
       "id": "Q6681583",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Lorraine Ashbourne (cropped).jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -76,6 +91,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

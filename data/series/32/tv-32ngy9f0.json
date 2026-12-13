@@ -156,6 +156,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://www.cartoonnetwork.com/tv_shows/ben10af/index.html",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Ben 10 Alien Force logo.svg",
+      "license": "Public domain",
+      "author": "Cartoon network",
+      "width": 272,
+      "height": 368
+    }
+  ],
   "external_ids": {
     "imdb": "tt1192169",
     "tmdb": "6040",
@@ -2407,6 +2417,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Ben 10 Alien Force logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بن 10: إليين فورس",
       "retrieved": "2026-12-07"
@@ -2575,6 +2590,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

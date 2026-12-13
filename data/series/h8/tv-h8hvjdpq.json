@@ -156,6 +156,16 @@
   ],
   "runtime_minutes": 23,
   "homepage": "http://disneychannel.disney.com/ant-farm",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "A.N.T.Farm.png",
+      "license": "Public domain",
+      "author": "Walt Disney Company",
+      "width": 248,
+      "height": 132
+    }
+  ],
   "external_ids": {
     "imdb": "tt1772752",
     "tmdb": "34573",
@@ -4193,6 +4203,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:A.N.T.Farm.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Farma R.A.K.",
       "retrieved": "2026-12-07"
@@ -4336,6 +4351,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

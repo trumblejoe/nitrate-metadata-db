@@ -93,6 +93,16 @@
     "adventure",
     "drama"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Disenchantment.png",
+      "license": "CC BY-SA 4.0",
+      "author": "Jemand 2.0",
+      "width": 800,
+      "height": 310
+    }
+  ],
   "external_ids": {
     "imdb": "tt5363918",
     "tmdb": "73021",
@@ -2458,6 +2468,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Disenchantment.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ديسنشانتمنت (مسلسل)",
       "retrieved": "2026-12-07"
@@ -2613,6 +2628,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

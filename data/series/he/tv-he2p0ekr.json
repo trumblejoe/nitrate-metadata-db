@@ -96,6 +96,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "http://www.fox.com/terranova",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Terra Nova (Amblin Television series) official logo (2).svg",
+      "license": "Public domain",
+      "author": "Amblin Television",
+      "width": 587,
+      "height": 58
+    }
+  ],
   "external_ids": {
     "imdb": "tt1641349",
     "tmdb": "32754",
@@ -547,6 +557,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Terra Nova (Amblin Television series) official logo (2).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "تيرا نوفا (مسلسل)",
       "retrieved": "2026-12-06"
@@ -690,6 +705,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

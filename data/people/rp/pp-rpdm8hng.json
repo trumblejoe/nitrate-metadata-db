@@ -16,6 +16,16 @@
     "sv": "Brandon McKnight"
   },
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Brandon McKnight at the 2019 CFC Annual Gala & Auction (40243906083).jpg",
+      "license": "CC BY 2.0",
+      "author": "Canadian Film Centre from Toronto, Canada",
+      "width": 260,
+      "height": 410
+    }
+  ],
   "external_ids": {
     "imdb": "nm6475012",
     "tmdb": "1887800",
@@ -26,6 +36,11 @@
       "source": "wikidata",
       "id": "Q91809939",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Brandon McKnight at the 2019 CFC Annual Gala & Auction (40243906083).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -40,6 +55,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

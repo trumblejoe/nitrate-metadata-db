@@ -234,6 +234,16 @@
   ],
   "runtime_minutes": 25,
   "homepage": "https://www.mrbean.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Mrbeanlogo.png",
+      "license": "Public domain",
+      "author": "Tiger Aspect Productions",
+      "width": 291,
+      "height": 149
+    }
+  ],
   "external_ids": {
     "imdb": "tt0096657",
     "tmdb": "4327",
@@ -324,11 +334,581 @@
       "role": "composer"
     }
   ],
+  "episodes": [
+    {
+      "id": "ep-6yt74fxj",
+      "title": {
+        "en": "Mr. Bean"
+      },
+      "overview": {
+        "en": "Mr. Bean takes an exam, sunbathes and goes to church with Richard Briers - driving badly all the way!"
+      },
+      "aired": "1990-01-01",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "151268"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "151268",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-0x1cfyz7",
+      "title": {
+        "en": "The Return of Mr. Bean"
+      },
+      "overview": {
+        "en": "In this edition, Mr. Bean visits a department store and gets carried away."
+      },
+      "aired": "1990-11-05",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "151269"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "151269",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-zjjd7xwj",
+      "title": {
+        "en": "The Curse of Mr. Bean"
+      },
+      "overview": {
+        "en": "Mr. Bean demonstrates diving and sandwich-making."
+      },
+      "aired": "1990-12-30",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "151270"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "151270",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-3qjqpxr0",
+      "title": {
+        "en": "Mr. Bean Goes to Town"
+      },
+      "overview": {
+        "en": "In this escapade, Mr. Bean buys a TV and a new camera, has an itchy foot and goes on a date."
+      },
+      "aired": "1991-10-15",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "151271"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "151271",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-m9hp537a",
+      "title": {
+        "en": "The Trouble with Mr. Bean"
+      },
+      "overview": {
+        "en": "Thanks to some ingenious driving, Mr. Bean gets to an appointment with the dentist after oversleeping. He also has trouble in the park with a bothersome wasp, and meets a child with a remote-controlled boat."
+      },
+      "aired": "1992-01-01",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "151272"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "151272",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-tmdn994g",
+      "title": {
+        "en": "Mr. Bean Rides Again"
+      },
+      "overview": {
+        "en": "Mr. Bean comes to the aid of a heart-attack victim, fails miserably to post a letter and flies off on holiday."
+      },
+      "aired": "1992-02-17",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "151273"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "151273",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-djn57k0c",
+      "title": {
+        "en": "Merry Christmas Mr. Bean"
+      },
+      "overview": {
+        "en": "Mr. Bean wreaks havoc at Harrods when he goes Christmas shopping, then has trouble stuffing a turkey on Christmas Day."
+      },
+      "aired": "1992-12-29",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "151274"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "151274",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-0p7cwydh",
+      "title": {
+        "en": "Mr. Bean in Room 426"
+      },
+      "overview": {
+        "en": "Mr. Bean books into a hotel room and makes himself well and truly at home. In typical fashion he manages to lock himself out in a state of undress. Fortunately, help comes from an unexpected saviour."
+      },
+      "aired": "1993-02-17",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "151275"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "151275",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-9vk93peg",
+      "title": {
+        "en": "Do-It-Yourself Mr. Bean"
+      },
+      "overview": {
+        "en": "Mr. Bean catches a bargain in the New Year's Day sales, devises an unusual method of transporting his shopping home and wreaks havoc by doing a spot of decorating."
+      },
+      "aired": "1994-01-10",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "151276"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "151276",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-myyegfwa",
+      "title": {
+        "en": "Mind the Baby, Mr. Bean"
+      },
+      "overview": {
+        "en": "Mr Bean at the funfair with a baby..."
+      },
+      "aired": "1994-04-25",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "151277"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "151277",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-80wfkap2",
+      "title": {
+        "en": "Back to School Mr. Bean"
+      },
+      "overview": {
+        "en": "Mr. Bean visits a local school's open day, trying out some painting, a spot of judo, and goods from the cake stall."
+      },
+      "aired": "1994-10-26",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "151278"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "151278",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-2erx98yx",
+      "title": {
+        "en": "Tee Off, Mr. Bean"
+      },
+      "overview": {
+        "en": "Mr. Bean misplaces his trousers at the laundromat; Mr. Bean is challenged at the Krazy Golf Course."
+      },
+      "aired": "1995-09-20",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "151279"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "151279",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-5bq61s2g",
+      "title": {
+        "en": "Goodnight, Mr. Bean"
+      },
+      "overview": {
+        "en": "More mayhem with hapless bumbler Mr. Bean as he thinks up some unusual methods to help him sleep."
+      },
+      "aired": "1995-10-31",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "151280"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "151280",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-2athmrtw",
+      "title": {
+        "en": "Hair by Mr. Bean of London"
+      },
+      "overview": {
+        "en": "The blunderingly inept master of disaster goes for a haircut, but ends up styling the other customers' hair before causing chaos at a school fun day."
+      },
+      "aired": "1995-11-15",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "151281"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "151281",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    }
+  ],
+  "orderings": {
+    "aired": {
+      "type": "aired",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-6yt74fxj",
+            "ep-0x1cfyz7",
+            "ep-zjjd7xwj",
+            "ep-3qjqpxr0",
+            "ep-m9hp537a",
+            "ep-tmdn994g",
+            "ep-djn57k0c",
+            "ep-0p7cwydh",
+            "ep-9vk93peg",
+            "ep-myyegfwa",
+            "ep-80wfkap2",
+            "ep-2erx98yx",
+            "ep-5bq61s2g",
+            "ep-2athmrtw"
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
+    {
+      "source": "tvmaze",
+      "id": "1719",
+      "retrieved": "2026-12-12"
+    },
     {
       "source": "wikidata",
       "id": "Q484020",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Mrbeanlogo.png",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -500,11 +1080,17 @@
     "homepage": {
       "source": "wikidata"
     },
+    "images": {
+      "source": "wikimedia-commons"
+    },
     "last_aired": {
       "source": "wikidata"
     },
     "networks": {
       "source": "wikidata"
+    },
+    "orderings.aired": {
+      "source": "tvmaze"
     },
     "original_language": {
       "source": "wikidata"

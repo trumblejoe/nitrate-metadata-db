@@ -97,6 +97,16 @@
     "mystery"
   ],
   "homepage": "http://psycho-pass.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Psycho-Pass logo.svg",
+      "license": "Public domain",
+      "author": "™/®Production I.G./Gen Urobochi",
+      "width": 538,
+      "height": 114
+    }
+  ],
   "external_ids": {
     "anidb": "9127",
     "imdb": "tt2379308",
@@ -1250,6 +1260,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Psycho-Pass logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "سايكو-باس",
       "retrieved": "2026-12-06"
@@ -1391,6 +1406,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "orderings.aired": {
       "source": "wikipedia:en"

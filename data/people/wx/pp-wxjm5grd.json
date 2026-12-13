@@ -15,6 +15,16 @@
   "gender": "male",
   "birth_date": "1968-04-05",
   "birth_place": "Lac-Saint-Joseph",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Patrice Godin (Salon du livre Montréal 2015).jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser",
+      "width": 1552,
+      "height": 2592
+    }
+  ],
   "external_ids": {
     "imdb": "nm0324077",
     "tmdb": "1177678",
@@ -24,6 +34,11 @@
     {
       "source": "wikidata",
       "id": "Q3368947",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Patrice Godin (Salon du livre Montréal 2015).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -45,6 +60,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

@@ -134,6 +134,27 @@
     "thriller"
   ],
   "homepage": "https://www.20thcenturystudios.com/movies/fight-club",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Fight Club logo1.png",
+      "license": "CC BY-SA 4.0",
+      "author": "Kky",
+      "width": 868,
+      "height": 192
+    }
+  ],
+  "content_ratings": {
+    "BR": "18",
+    "DE": "18",
+    "DK": "15",
+    "FR": "16",
+    "GB": "18",
+    "JP": "R15+",
+    "MX": "C",
+    "NL": "16",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt0137523",
     "tmdb": "550",
@@ -254,6 +275,11 @@
     {
       "source": "wikidata",
       "id": "Q190050",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Fight Club logo1.png",
       "retrieved": "2026-12-12"
     },
     {
@@ -391,6 +417,33 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -411,6 +464,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

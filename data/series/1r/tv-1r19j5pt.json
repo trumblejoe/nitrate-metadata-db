@@ -119,6 +119,16 @@
     "children"
   ],
   "runtime_minutes": 22,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Little Mermaid (Official TV Series Logo).svg",
+      "license": "Public domain",
+      "author": "Walt Disney Television Animation",
+      "width": 1075,
+      "height": 523
+    }
+  ],
   "external_ids": {
     "imdb": "tt0103477",
     "tmdb": "2675",
@@ -1527,6 +1537,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Little Mermaid (Official TV Series Logo).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "حورية البحر (مسلسل تلفزيوني)",
       "retrieved": "2026-12-07"
@@ -1652,6 +1667,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

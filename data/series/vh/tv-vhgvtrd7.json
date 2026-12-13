@@ -108,6 +108,24 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://abc.go.com/primetime/bostonlegal/index?pn=index",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Boston Legal - ABC television series logo.svg",
+      "license": "Public domain",
+      "author": "David E. Kelley Productions",
+      "width": 1318,
+      "height": 100
+    },
+    {
+      "kind": "logo",
+      "file": "Boston Legal - ABC television series logo.webp",
+      "license": "Public domain",
+      "author": "David E. Kelley Productions",
+      "width": 264,
+      "height": 191
+    }
+  ],
   "external_ids": {
     "imdb": "tt0402711",
     "tmdb": "4598",
@@ -6436,6 +6454,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Boston Legal - ABC television series logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Boston Legal - ABC television series logo.webp",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بوسطن ليغال",
       "retrieved": "2026-12-06"
@@ -6574,6 +6602,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

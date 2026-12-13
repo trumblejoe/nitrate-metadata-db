@@ -80,6 +80,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "https://www.cwtv.com/shows/batwoman/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Batwoman (Arrowverse series) logo.svg",
+      "license": "Public domain",
+      "author": "DC Entertainment",
+      "width": 584,
+      "height": 110
+    }
+  ],
   "external_ids": {
     "imdb": "tt8712204",
     "tmdb": "89247",
@@ -3370,6 +3380,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Batwoman (Arrowverse series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "باتوومان",
       "retrieved": "2026-12-06"
@@ -3520,6 +3535,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

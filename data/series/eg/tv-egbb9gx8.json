@@ -143,6 +143,16 @@
     "drama"
   ],
   "runtime_minutes": 45,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Elite Netflix Logo 01.svg",
+      "license": "CC0",
+      "author": "Mrmw",
+      "width": 400,
+      "height": 150
+    }
+  ],
   "external_ids": {
     "imdb": "tt7134908",
     "tmdb": "76669",
@@ -2176,6 +2186,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Elite Netflix Logo 01.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "النخبة (مسلسل)",
       "retrieved": "2026-12-06"
@@ -2306,6 +2321,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

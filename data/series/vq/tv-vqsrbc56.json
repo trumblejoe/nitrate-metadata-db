@@ -81,6 +81,23 @@
     }
   ],
   "homepage": "https://www.hbo.com/the-penguin",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Penguin (TV series) logo.png",
+      "license": "Public domain",
+      "author": "Warner Bros. Entertainment",
+      "width": 403,
+      "height": 156
+    },
+    {
+      "kind": "logo",
+      "file": "The Penguin (TV series) logo.svg",
+      "license": "Public domain",
+      "width": 900,
+      "height": 271
+    }
+  ],
   "external_ids": {
     "imdb": "tt15435876",
     "tmdb": "194764",
@@ -763,6 +780,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Penguin (TV series) logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:The Penguin (TV series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "البطريق (مسلسل)",
       "retrieved": "2026-12-06"
@@ -891,6 +918,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

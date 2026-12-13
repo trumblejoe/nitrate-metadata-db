@@ -99,6 +99,16 @@
   ],
   "runtime_minutes": 43,
   "homepage": "http://www.bbcamerica.com/orphan-black/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Orphan Black logo.png",
+      "license": "CC BY-SA 3.0",
+      "author": "Ewilkie",
+      "width": 300,
+      "height": 50
+    }
+  ],
   "external_ids": {
     "imdb": "tt2234222",
     "tmdb": "56296",
@@ -3511,6 +3521,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Orphan Black logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "سواد اليتم",
       "retrieved": "2026-12-06"
@@ -3664,6 +3679,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -87,6 +87,16 @@
     "action"
   ],
   "runtime_minutes": 48,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Mission Impossible (1966 TV series) logo.svg",
+      "license": "Public domain",
+      "author": "Paramount Television",
+      "width": 1004,
+      "height": 362
+    }
+  ],
   "external_ids": {
     "imdb": "tt0060009",
     "tmdb": "4357",
@@ -5159,6 +5169,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Mission Impossible (1966 TV series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ميشين إمبوسيبول (مسلسل)",
       "retrieved": "2026-12-06"
@@ -5339,6 +5354,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

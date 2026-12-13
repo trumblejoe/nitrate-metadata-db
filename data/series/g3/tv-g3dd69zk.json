@@ -177,6 +177,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "https://web.archive.org/web/20000620005555/http://www.animaniacs.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Animaniacs 1993 logo.svg",
+      "license": "Public domain",
+      "author": "w:Amblin Entertainment",
+      "width": 982,
+      "height": 373
+    }
+  ],
   "external_ids": {
     "imdb": "tt0105941",
     "tmdb": "82",
@@ -4291,6 +4301,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Animaniacs 1993 logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الضاحكون",
       "retrieved": "2026-12-07"
@@ -4459,6 +4474,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

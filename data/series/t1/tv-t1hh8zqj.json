@@ -150,6 +150,16 @@
     "adventure"
   ],
   "runtime_minutes": 42,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "DC's Legends of Tomorrow (production logo).svg",
+      "license": "Public domain",
+      "author": "Marc Guggenheim",
+      "width": 436,
+      "height": 156
+    }
+  ],
   "external_ids": {
     "imdb": "tt4532368",
     "tmdb": "62643",
@@ -10015,6 +10025,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:DC's Legends of Tomorrow (production logo).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أساطير الغد (مسلسل)",
       "retrieved": "2026-12-06"
@@ -10210,6 +10225,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

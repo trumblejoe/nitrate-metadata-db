@@ -87,6 +87,24 @@
     "comedy"
   ],
   "runtime_minutes": 24,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "I Love Lucy title.svg",
+      "license": "Public domain",
+      "author": "Desilu Productions SVG conversion by JBarta",
+      "width": 676,
+      "height": 525
+    },
+    {
+      "kind": "logo",
+      "file": "I Love Lucy (CBS television series logo).svg",
+      "license": "Public domain",
+      "author": "CBS Broadcasting Inc.",
+      "width": 375,
+      "height": 296
+    }
+  ],
   "external_ids": {
     "imdb": "tt0043208",
     "tmdb": "2730",
@@ -8233,6 +8251,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:I Love Lucy (CBS television series logo).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:I Love Lucy title.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أنا أحب لوسي",
       "retrieved": "2026-12-07"
@@ -8373,6 +8401,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

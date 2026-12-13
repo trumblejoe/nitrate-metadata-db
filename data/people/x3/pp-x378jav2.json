@@ -21,6 +21,16 @@
   "gender": "male",
   "birth_date": "1968-10-27",
   "birth_place": "Rome",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Francesco Artibani - Lucca Comics & Games 2018 01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Niccolò Caranti",
+      "width": 1676,
+      "height": 2351
+    }
+  ],
   "external_ids": {
     "imdb": "nm2862831",
     "wikidata": "Q3749577"
@@ -30,6 +40,11 @@
       "source": "wikidata",
       "id": "Q3749577",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Francesco Artibani - Lucca Comics & Games 2018 01.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -47,6 +62,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

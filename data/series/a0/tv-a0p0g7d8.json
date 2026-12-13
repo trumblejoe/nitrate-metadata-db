@@ -121,6 +121,16 @@
     "adventure"
   ],
   "runtime_minutes": 22,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Dora the Explorer logo.svg",
+      "license": "Public domain",
+      "author": "Skydance",
+      "width": 300,
+      "height": 169
+    }
+  ],
   "external_ids": {
     "imdb": "tt0235917",
     "tmdb": "79",
@@ -269,12 +279,20 @@
       "title": {
         "en": "Rojo, the Fire Truck"
       },
+      "overview": {
+        "en": "Rojo, the fire truck invites Dora and Boots to accomplish his first rescue mission: saving a kitten stuck in a big tree."
+      },
       "aired": "2002-03-19",
       "external_ids": {
         "imdb": "tt1166854",
         "wikidata": "Q114552424"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "382640",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114552424",
@@ -290,6 +308,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -946,12 +967,20 @@
       "title": {
         "en": "Super Spies"
       },
+      "overview": {
+        "en": "Dora and Boots are on a secret mission to stop Swiper from swiping Isa's cupcakes by using spy goggles, rocket sneakers, and a spy rope."
+      },
       "aired": "2003-04-24",
       "external_ids": {
         "imdb": "tt1191357",
         "wikidata": "Q114501568"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "382656",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114501568",
@@ -967,6 +996,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -1150,12 +1182,20 @@
       "title": {
         "en": "Whose Birthday Is It?"
       },
+      "overview": {
+        "en": "Dora and Boots have to figure out whose birthday it is when they see a mysterious Birthday Balloon fly by on its way to Play Park. They come along with all of their friends and follow it there to learn who's having the birthday party."
+      },
       "aired": "2003-05-26",
       "external_ids": {
         "imdb": "tt1172314",
         "wikidata": "Q114479882"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "382661",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114479882",
@@ -1171,6 +1211,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -5680,12 +5723,20 @@
       "title": {
         "en": "Dora's and Sparky's Riding Adventure!"
       },
+      "overview": {
+        "en": "After Dora helps Sparky the horse feel better, she needs to take him back to the barn. She will need the viewer's help to avoid prickly bushes, falling rocks and Swiper too."
+      },
       "aired": "2013-10-02",
       "external_ids": {
         "imdb": "tt3202618",
         "wikidata": "Q114549007"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "382766",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114549007",
@@ -5702,6 +5753,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -5712,12 +5766,20 @@
       "title": {
         "en": "Dora's Rainforest Talent Show"
       },
+      "overview": {
+        "en": "It's the day of the Rainforest Talent Show, and Benny is going to tell jokes, but first, Dora must rescue him, as his hot air balloon is stuck in a tree, and get him to the show before show time."
+      },
       "aired": "2013-10-28",
       "external_ids": {
         "imdb": "tt5741758",
         "wikidata": "Q114523285"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "382767",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114523285",
@@ -5733,6 +5795,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -6041,12 +6106,20 @@
       "title": {
         "en": "Dora's Night Light Adventure"
       },
+      "overview": {
+        "en": "Dora and Boots rush to take Dora's Night Light to the Library before it gets too dark for the little chickens' special story time."
+      },
       "aired": "2019-07-14",
       "external_ids": {
         "imdb": "tt5256842",
         "wikidata": "Q114537691"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "518134",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114537691",
@@ -6063,6 +6136,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -6073,12 +6149,20 @@
       "title": {
         "en": "Dora's Fairy Godmother Rescue"
       },
+      "overview": {
+        "en": "Dora and Boots need to help the Fairy Godmother fix her magic wand, so she can get her puppy back!"
+      },
       "aired": "2019-07-21",
       "external_ids": {
         "imdb": "tt10675412",
         "wikidata": "Q114530344"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "518129",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114530344",
@@ -6095,6 +6179,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -6105,12 +6192,20 @@
       "title": {
         "en": "Dora's Animalito Adventure"
       },
+      "overview": {
+        "en": "Dora, Boots, and Diego set out to rescue their bunny, turtle and butterfly animalito friends and bring them back home to their Copal Tree."
+      },
       "aired": "2019-07-28",
       "external_ids": {
         "imdb": "tt5480380",
         "wikidata": "Q114530518"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "518133",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114530518",
@@ -6127,6 +6222,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -6137,12 +6235,20 @@
       "title": {
         "en": "Dora and the Very Sleepy Bear"
       },
+      "overview": {
+        "en": "Dora and Boots try to keep a very sleepy Baby Bear awake long enough to get her home for her winter nap."
+      },
       "aired": "2019-08-04",
       "external_ids": {
         "imdb": "tt5217302",
         "wikidata": "Q114538592"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "382774",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114538592",
@@ -6158,6 +6264,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -6448,9 +6557,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "6489",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q331031",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Dora the Explorer logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -6618,6 +6737,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

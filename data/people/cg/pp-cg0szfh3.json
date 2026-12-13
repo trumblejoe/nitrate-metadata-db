@@ -7,6 +7,16 @@
   },
   "gender": "female",
   "birth_date": "2010-04-21",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Stuttgart 2025 - ComicCon - Kyriana Kratter - by-RaBoe 005.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Raboe001",
+      "width": 5568,
+      "height": 3712
+    }
+  ],
   "external_ids": {
     "imdb": "nm10424249",
     "tmdb": "4122756",
@@ -17,6 +27,11 @@
       "source": "wikidata",
       "id": "Q124719087",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Stuttgart 2025 - ComicCon - Kyriana Kratter - by-RaBoe 005.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -34,6 +49,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

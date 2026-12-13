@@ -100,6 +100,16 @@
     "comedy"
   ],
   "homepage": "https://gem.cbc.ca/schitts-creek",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Schitt's Creek logo.svg",
+      "license": "Public domain",
+      "author": "Not A Real Company Productions",
+      "width": 1894,
+      "height": 1084
+    }
+  ],
   "external_ids": {
     "imdb": "tt3526078",
     "tmdb": "61662",
@@ -4690,6 +4700,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Schitt's Creek logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "شيت كريك",
       "retrieved": "2026-12-07"
@@ -4833,6 +4848,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

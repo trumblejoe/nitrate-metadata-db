@@ -40,6 +40,16 @@
   "gender": "male",
   "birth_date": "1980-12-11",
   "birth_place": "Frankfurt",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Trystan Pütter at the 2025 Berlin International Film Festival-2188.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Harald Krichel",
+      "width": 5362,
+      "height": 5362
+    }
+  ],
   "external_ids": {
     "imdb": "nm2012595",
     "tmdb": "1339195",
@@ -49,6 +59,11 @@
     {
       "source": "wikidata",
       "id": "Q11956074",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Trystan Pütter at the 2025 Berlin International Film Festival-2188.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -70,6 +85,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

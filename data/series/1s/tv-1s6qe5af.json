@@ -102,6 +102,16 @@
     "drama"
   ],
   "homepage": "https://www.cwtv.com/shows/superman-and-lois/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Superman & Lois (The CW Network series) logo.svg",
+      "license": "Public domain",
+      "author": "DC Entertainment",
+      "width": 1070,
+      "height": 485
+    }
+  ],
   "external_ids": {
     "imdb": "tt11192306",
     "tmdb": "95057",
@@ -1683,6 +1693,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Superman & Lois (The CW Network series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "سوبرمان ولويس",
       "retrieved": "2026-12-06"
@@ -1841,6 +1856,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

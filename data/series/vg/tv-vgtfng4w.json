@@ -154,6 +154,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://abc.go.com/shows/lost",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Lost letters.jpg",
+      "license": "Public domain",
+      "author": "Lost creators",
+      "width": 1281,
+      "height": 724
+    }
+  ],
   "external_ids": {
     "imdb": "tt0411008",
     "tmdb": "4607",
@@ -14034,6 +14044,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Lost letters.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "لوست (مسلسل)",
       "retrieved": "2026-12-06"
@@ -14207,6 +14222,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

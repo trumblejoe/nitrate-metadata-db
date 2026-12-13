@@ -126,6 +126,16 @@
   ],
   "runtime_minutes": 23,
   "homepage": "http://samandcat.nick.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Sam&Cat logo.png",
+      "license": "Public domain",
+      "author": "Sam & Cat",
+      "width": 500,
+      "height": 175
+    }
+  ],
   "external_ids": {
     "imdb": "tt2487090",
     "tmdb": "45666",
@@ -2349,6 +2359,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Sam&Cat logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "سام وكات",
       "retrieved": "2026-12-07"
@@ -2497,6 +2512,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

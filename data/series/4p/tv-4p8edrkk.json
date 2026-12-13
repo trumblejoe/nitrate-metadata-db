@@ -67,6 +67,19 @@
     "fantasy"
   ],
   "runtime_minutes": 45,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Once Upon a Time in Wonderland (ABC Studios) logo.svg",
+      "license": "Public domain",
+      "author": "ABC Studios",
+      "width": 364,
+      "height": 180
+    }
+  ],
+  "content_ratings": {
+    "NL": "12"
+  },
   "external_ids": {
     "imdb": "tt2802008",
     "tmdb": "57754",
@@ -1018,6 +1031,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Once Upon a Time in Wonderland (ABC Studios) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Once Upon a Time in Wonderland",
       "retrieved": "2026-12-07"
@@ -1107,6 +1125,9 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -1133,6 +1154,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

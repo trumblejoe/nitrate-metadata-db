@@ -19,6 +19,16 @@
   "biography": {
     "en": "Andrew \"Andy\" Cohen (born March 16, 1965) is a three-time Emmy nominated independent filmmaker whose recent films received three Academy Awards nominations spanning both scripted and documentary genres: The Apprentice in 2025 for Best Actor (Sebastian Stan), Best Supporting Actor (Jeremy Strong) and To Kill A Tiger in 2024 for Best Feature Documentary."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "AndyCohenImage.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Andy Cohen",
+      "width": 557,
+      "height": 640
+    }
+  ],
   "external_ids": {
     "imdb": "nm0169214",
     "tmdb": "1601883",
@@ -28,6 +38,11 @@
     {
       "source": "wikidata",
       "id": "Q66830548",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:AndyCohenImage.jpg",
       "retrieved": "2026-12-12"
     },
     {
@@ -57,6 +72,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

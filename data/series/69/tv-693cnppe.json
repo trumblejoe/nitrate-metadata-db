@@ -188,6 +188,16 @@
     "comedy"
   ],
   "runtime_minutes": 22,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "That's So Raven logo.svg",
+      "license": "Public domain",
+      "author": "©Disney",
+      "width": 4275,
+      "height": 3028
+    }
+  ],
   "external_ids": {
     "imdb": "tt0300865",
     "tmdb": "4602",
@@ -4734,6 +4744,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:That's So Raven logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ذاتس سو رايفن",
       "retrieved": "2026-12-07"
@@ -4869,6 +4884,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

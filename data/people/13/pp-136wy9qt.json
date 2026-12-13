@@ -29,6 +29,16 @@
   "gender": "female",
   "birth_date": "1954-07-05",
   "birth_place": "Chicago",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Katherine Borowitz (2008).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rubenstein",
+      "width": 207,
+      "height": 280
+    }
+  ],
   "external_ids": {
     "imdb": "nm0097274",
     "tmdb": "171379",
@@ -39,6 +49,11 @@
       "source": "wikidata",
       "id": "Q5958562",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Katherine Borowitz (2008).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -59,6 +74,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

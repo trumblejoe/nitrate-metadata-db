@@ -40,6 +40,16 @@
   "biography": {
     "en": "Bertrand Burgalat (born July 1963) is a French musician, composer and producer."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "BertrandBurgalat.jpg",
+      "license": "CC BY 2.0",
+      "author": "bitonio",
+      "width": 600,
+      "height": 900
+    }
+  ],
   "external_ids": {
     "imdb": "nm0121126",
     "tmdb": "1070105",
@@ -49,6 +59,11 @@
     {
       "source": "wikidata",
       "id": "Q432354",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:BertrandBurgalat.jpg",
       "retrieved": "2026-12-12"
     },
     {
@@ -78,6 +93,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

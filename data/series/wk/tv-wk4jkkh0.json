@@ -84,6 +84,16 @@
     "drama"
   ],
   "runtime_minutes": 41,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Pushing Daisies.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 640,
+      "height": 243
+    }
+  ],
   "external_ids": {
     "imdb": "tt0925266",
     "tmdb": "5639",
@@ -1512,6 +1522,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Pushing Daisies.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بوشنغ ديزيز",
       "retrieved": "2026-12-07"
@@ -1652,6 +1667,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

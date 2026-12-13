@@ -104,6 +104,16 @@
     "fantasy"
   ],
   "runtime_minutes": 40,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "TheOriginalsLogo.png",
+      "license": "Public domain",
+      "author": "TheVampire",
+      "width": 6426,
+      "height": 1788
+    }
+  ],
   "external_ids": {
     "imdb": "tt2632424",
     "tmdb": "46896",
@@ -5620,6 +5630,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:TheOriginalsLogo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الأصليون",
       "retrieved": "2026-12-06"
@@ -5765,6 +5780,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -214,6 +214,16 @@
     "drama"
   ],
   "runtime_minutes": 44,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Beverly Hills 90210 (logo).svg",
+      "license": "Public domain",
+      "author": "Spelling Television",
+      "width": 1000,
+      "height": 919
+    }
+  ],
   "external_ids": {
     "imdb": "tt0098749",
     "tmdb": "2025",
@@ -20250,6 +20260,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Beverly Hills 90210 (logo).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بيفرلي هيلز 90210",
       "retrieved": "2026-12-06"
@@ -20400,6 +20415,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

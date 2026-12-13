@@ -74,6 +74,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://www.fox.com/scream-queens",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Scream Queens logo.png",
+      "license": "Public domain",
+      "author": "FOX, 20th Century Fox Television",
+      "width": 367,
+      "height": 210
+    }
+  ],
   "external_ids": {
     "imdb": "tt4145384",
     "tmdb": "62046",
@@ -1640,6 +1650,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Scream Queens logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ملكات الصراخ",
       "retrieved": "2026-12-06"
@@ -1780,6 +1795,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

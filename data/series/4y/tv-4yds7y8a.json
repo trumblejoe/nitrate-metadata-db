@@ -138,6 +138,16 @@
   ],
   "runtime_minutes": 50,
   "homepage": "https://www.bbc.co.uk/programmes/b006m8ln",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Torchwoodtitle.svg",
+      "license": "Public domain",
+      "author": "Infanf",
+      "width": 468,
+      "height": 258
+    }
+  ],
   "external_ids": {
     "imdb": "tt0485301",
     "tmdb": "424",
@@ -4703,6 +4713,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Torchwoodtitle.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Torchwood",
       "retrieved": "2026-12-06"
@@ -4851,6 +4866,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

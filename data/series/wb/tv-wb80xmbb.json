@@ -92,6 +92,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://www.tnt.tv/series/leverage/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Leverage logo.svg",
+      "license": "Public domain",
+      "author": "Vilnisr",
+      "width": 400,
+      "height": 106
+    }
+  ],
   "external_ids": {
     "imdb": "tt1103987",
     "tmdb": "7482",
@@ -3900,6 +3910,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Leverage logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:da",
       "id": "Leverage",
       "retrieved": "2026-12-07"
@@ -4028,6 +4043,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

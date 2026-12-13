@@ -90,6 +90,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://disneychannel.disney.com/girl-meets-world",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Disney's Girl Meets World logo.svg",
+      "license": "Public domain",
+      "author": "Disney",
+      "width": 547,
+      "height": 424
+    }
+  ],
   "external_ids": {
     "imdb": "tt2543796",
     "tmdb": "46028",
@@ -3431,6 +3441,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Disney's Girl Meets World logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Riley ve velkém světě",
       "retrieved": "2026-12-07"
@@ -3564,6 +3579,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

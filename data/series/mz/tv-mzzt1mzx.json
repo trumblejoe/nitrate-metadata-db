@@ -79,6 +79,16 @@
     "comedy",
     "drama"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Awkward title.png",
+      "license": "Public domain",
+      "author": "MTV",
+      "width": 1280,
+      "height": 720
+    }
+  ],
   "external_ids": {
     "imdb": "tt1663676",
     "tmdb": "39859",
@@ -1255,8 +1265,16 @@
       "title": {
         "en": "Old Jenna"
       },
+      "overview": {
+        "en": "Jenna rekindles an old flame."
+      },
       "aired": "2013-12-03",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "29164",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of Awkward episodes",
@@ -1266,6 +1284,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -2446,12 +2467,20 @@
       "title": {
         "en": "I'm the Kind of Girl Who Found Her Voice in College"
       },
+      "overview": {
+        "en": "A transformed Jenna returns home from her first year of college, but her newfound confidence is rattled when she realizes she's not the only one who's changed."
+      },
       "aired": "2016-03-15",
       "external_ids": {
         "imdb": "tt5210314",
         "wikidata": "Q142400893"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "616425",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q142400893",
@@ -2472,6 +2501,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -3084,8 +3116,18 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "282",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q203837",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Awkward title.png",
       "retrieved": "2026-12-12"
     },
     {
@@ -3229,6 +3271,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

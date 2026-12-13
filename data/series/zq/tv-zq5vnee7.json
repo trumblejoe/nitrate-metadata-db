@@ -75,6 +75,16 @@
     "drama"
   ],
   "homepage": "https://www.canalrcn.com/enfermeras/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Logo-produccion.png",
+      "license": "CC BY-SA 4.0",
+      "author": "canal RCN",
+      "width": 4134,
+      "height": 548
+    }
+  ],
   "external_ids": {
     "imdb": "tt11434706",
     "tmdb": "122623",
@@ -10017,6 +10027,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Logo-produccion.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الممرضات",
       "retrieved": "2026-12-06"
@@ -10172,6 +10187,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

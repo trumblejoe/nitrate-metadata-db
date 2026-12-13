@@ -150,6 +150,16 @@
     "crime"
   ],
   "runtime_minutes": 44,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Cold case logo.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 660,
+      "height": 330
+    }
+  ],
   "external_ids": {
     "imdb": "tt0368479",
     "tmdb": "2171",
@@ -15400,6 +15410,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Cold case logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "كولد كيس",
       "retrieved": "2026-12-06"
@@ -15540,6 +15555,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

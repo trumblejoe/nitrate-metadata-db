@@ -147,6 +147,16 @@
   ],
   "runtime_minutes": 55,
   "homepage": "https://www.hbo.com/true-blood",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "True Blood 2008 logo.svg",
+      "license": "Public domain",
+      "author": "Uploaded to Commons by Xeworlebi , self created",
+      "width": 1000,
+      "height": 266
+    }
+  ],
   "external_ids": {
     "imdb": "tt0844441",
     "tmdb": "10545",
@@ -6425,6 +6435,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:True Blood 2008 logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "دم حقيقي",
       "retrieved": "2026-12-06"
@@ -6593,6 +6608,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

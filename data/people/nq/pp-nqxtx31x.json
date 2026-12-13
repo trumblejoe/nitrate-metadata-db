@@ -23,6 +23,16 @@
   "gender": "male",
   "birth_date": "1996-10-15",
   "birth_place": "Córdoba",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Agustin Bernasconi.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Keimilove",
+      "width": 225,
+      "height": 225
+    }
+  ],
   "external_ids": {
     "imdb": "nm5762153",
     "tmdb": "1376657",
@@ -33,6 +43,11 @@
       "source": "wikidata",
       "id": "Q24037847",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Agustin Bernasconi.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -53,6 +68,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

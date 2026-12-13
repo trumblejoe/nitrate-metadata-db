@@ -83,6 +83,16 @@
   ],
   "runtime_minutes": 43,
   "homepage": "http://abc.go.com/shows/quantico",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Quantico (TV series) logo.webp",
+      "license": "Public domain",
+      "author": "American Broadcasting Company",
+      "width": 550,
+      "height": 47
+    }
+  ],
   "external_ids": {
     "imdb": "tt4428122",
     "tmdb": "62816",
@@ -3076,6 +3086,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Quantico (TV series) logo.webp",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "كوانتيكو (مسلسل)",
       "retrieved": "2026-12-06"
@@ -3229,6 +3244,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

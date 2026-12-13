@@ -8,6 +8,16 @@
   "gender": "male",
   "birth_date": "2002-12-27",
   "birth_place": "Englewood",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Harrison Cone at the 2024 Toronto International Film Festival (cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevin Payravi",
+      "width": 2842,
+      "height": 4013
+    }
+  ],
   "external_ids": {
     "imdb": "nm8921629",
     "tmdb": "2588012",
@@ -17,6 +27,11 @@
     {
       "source": "wikidata",
       "id": "Q111539116",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Harrison Cone at the 2024 Toronto International Film Festival (cropped).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -38,6 +53,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

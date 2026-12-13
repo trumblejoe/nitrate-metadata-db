@@ -78,6 +78,13 @@
   "genres": [
     "drama"
   ],
+  "content_ratings": {
+    "ES": "16",
+    "FR": "U",
+    "HU": "18",
+    "IE": "15A",
+    "JP": "PG12"
+  },
   "external_ids": {
     "imdb": "tt35715953",
     "tmdb": "1283320",
@@ -159,6 +166,21 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
       "source": "wikidata"
     },
     "countries": {

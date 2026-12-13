@@ -139,6 +139,16 @@
     "science_fiction"
   ],
   "runtime_minutes": 30,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "He-Man and the Masters of the Universe (Filmation animated series) logo.svg",
+      "license": "Public domain",
+      "author": "Filmation",
+      "width": 1076,
+      "height": 597
+    }
+  ],
   "external_ids": {
     "imdb": "tt0126158",
     "tmdb": "931",
@@ -6572,6 +6582,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:He-Man and the Masters of the Universe (Filmation animated series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:da",
       "id": "He-Man and the Masters of the Universe",
       "retrieved": "2026-12-07"
@@ -6687,6 +6702,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -253,6 +253,29 @@
     "mystery",
     "science_fiction"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "2001 A Space Odyssey (logo).png",
+      "license": "Public domain",
+      "author": "Warner Bros.",
+      "width": 1639,
+      "height": 144
+    }
+  ],
+  "content_ratings": {
+    "BR": "10",
+    "DE": "12",
+    "DK": "A",
+    "FR": "U",
+    "GB": "U",
+    "JP": "G",
+    "KR": "12",
+    "MX": "B",
+    "NL": "6",
+    "RO": "AG",
+    "US": "G"
+  },
   "external_ids": {
     "imdb": "tt0062622",
     "tmdb": "62",
@@ -379,6 +402,11 @@
     {
       "source": "wikidata",
       "id": "Q103474",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:2001 A Space Odyssey (logo).png",
       "retrieved": "2026-12-12"
     },
     {
@@ -521,6 +549,39 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -538,6 +599,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

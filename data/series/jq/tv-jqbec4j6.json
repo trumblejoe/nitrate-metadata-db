@@ -114,6 +114,16 @@
   ],
   "runtime_minutes": 64,
   "homepage": "https://www.netflix.com/blackmirror",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Black Mirror (British TV series) logo.svg",
+      "license": "Public domain",
+      "author": "Zeppotron (2011–2013) House of Tomorrow (2014–2019) Broke & Bones (2023–present)",
+      "width": 532,
+      "height": 113
+    }
+  ],
   "external_ids": {
     "imdb": "tt2085059",
     "tmdb": "42009",
@@ -6706,6 +6716,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Black Mirror (British TV series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "المرآة السوداء (مسلسل)",
       "retrieved": "2026-12-06"
@@ -6869,6 +6884,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

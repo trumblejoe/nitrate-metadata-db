@@ -75,6 +75,16 @@
     "comedy"
   ],
   "homepage": "http://freeform.go.com/shows/young-hungry",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Young & Hungry logo.png",
+      "license": "Public domain",
+      "author": "Logopedia",
+      "width": 457,
+      "height": 218
+    }
+  ],
   "external_ids": {
     "imdb": "tt2084712",
     "tmdb": "60888",
@@ -2298,6 +2308,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Young & Hungry logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "شابة وجائعة",
       "retrieved": "2026-12-07"
@@ -2431,6 +2446,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

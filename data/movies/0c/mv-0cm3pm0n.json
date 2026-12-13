@@ -57,6 +57,11 @@
     "family",
     "adventure"
   ],
+  "content_ratings": {
+    "ES": "A",
+    "HU": "6",
+    "IE": "G"
+  },
   "external_ids": {
     "imdb": "tt36164852",
     "tmdb": "1187326",
@@ -109,6 +114,15 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
       "source": "wikidata"
     },
     "countries": {

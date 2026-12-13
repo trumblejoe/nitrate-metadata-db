@@ -94,6 +94,16 @@
     "comedy"
   ],
   "homepage": "http://www.mtv.com/shows/beavis_and_butthead/series.jhtml",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Beavis and Butthead Current Logo.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 400,
+      "height": 217
+    }
+  ],
   "external_ids": {
     "imdb": "tt0105950",
     "tmdb": "13943",
@@ -5473,6 +5483,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Beavis and Butthead Current Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بيفيز وبوت-هيد",
       "retrieved": "2026-12-07"
@@ -5631,6 +5646,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

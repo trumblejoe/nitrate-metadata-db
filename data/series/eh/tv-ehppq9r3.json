@@ -119,6 +119,16 @@
   ],
   "runtime_minutes": 30,
   "homepage": "https://www.warnerbros.com/tv/friends",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Friends logo.svg",
+      "license": "Public domain",
+      "author": "National Broadcasting Company (NBC)",
+      "width": 1186,
+      "height": 196
+    }
+  ],
   "external_ids": {
     "imdb": "tt0108778",
     "tmdb": "1668",
@@ -31474,6 +31484,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Friends logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أصدقاء (مسلسل أمريكي)",
       "retrieved": "2026-12-07"
@@ -31647,6 +31662,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

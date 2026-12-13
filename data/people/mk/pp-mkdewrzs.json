@@ -6,6 +6,16 @@
     "ru": "Элиот Лоренс"
   },
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Eliot Laurence \"VOICE AWARDS-2015\" (21416045688) (cropped).jpg",
+      "license": "Public domain",
+      "author": "SAMHSA from Rockville",
+      "width": 221,
+      "height": 314
+    }
+  ],
   "external_ids": {
     "imdb": "nm2436744",
     "tmdb": "1461681",
@@ -16,6 +26,11 @@
       "source": "wikidata",
       "id": "Q115922170",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Eliot Laurence \"VOICE AWARDS-2015\" (21416045688) (cropped).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -30,6 +45,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

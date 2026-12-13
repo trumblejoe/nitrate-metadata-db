@@ -22,6 +22,16 @@
   "biography": {
     "en": "John Gretton \"Jocko\" Willink Jr. (born September 8, 1971) is an American author, podcaster, and retired United States Navy SEALs officer. He is also on the board of directors for the Major League Soccer club San Diego FC."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Jocko-Willink-SEAL.jpg",
+      "license": "Public domain",
+      "author": "U.S. Navy",
+      "width": 200,
+      "height": 250
+    }
+  ],
   "external_ids": {
     "imdb": "nm6163323",
     "tmdb": "4137457",
@@ -31,6 +41,11 @@
     {
       "source": "wikidata",
       "id": "Q22935809",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Jocko-Willink-SEAL.jpg",
       "retrieved": "2026-12-12"
     },
     {
@@ -60,6 +75,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

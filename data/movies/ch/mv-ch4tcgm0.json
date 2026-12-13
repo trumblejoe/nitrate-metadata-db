@@ -201,6 +201,25 @@
     }
   ],
   "homepage": "https://www.warnerbros.com/blade-runner",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Blade Runner box.svg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jialxv",
+      "width": 200,
+      "height": 100
+    }
+  ],
+  "content_ratings": {
+    "DE": "16",
+    "DK": "15",
+    "ES": "12",
+    "FR": "U",
+    "GB": "15",
+    "NL": "12",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt0083658",
     "tmdb": "78",
@@ -305,6 +324,11 @@
     {
       "source": "wikidata",
       "id": "Q184843",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Blade Runner box.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -447,6 +471,27 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -467,6 +512,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

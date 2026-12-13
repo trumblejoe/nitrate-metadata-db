@@ -181,7 +181,134 @@
       "role": "producer"
     }
   ],
+  "episodes": [
+    {
+      "id": "ep-5khpsxyp",
+      "aired": "1983-03-27",
+      "runtime_minutes": 60,
+      "external_ids": {
+        "tvmaze": "583670"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "583670",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-321r3zsg",
+      "aired": "1983-03-28",
+      "runtime_minutes": 60,
+      "external_ids": {
+        "tvmaze": "583671"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "583671",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-v127njeq",
+      "aired": "1983-03-29",
+      "runtime_minutes": 60,
+      "external_ids": {
+        "tvmaze": "583672"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "583672",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-j8ns88sj",
+      "aired": "1983-03-30",
+      "runtime_minutes": 60,
+      "external_ids": {
+        "tvmaze": "583673"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "583673",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    }
+  ],
+  "orderings": {
+    "aired": {
+      "type": "aired",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-5khpsxyp",
+            "ep-321r3zsg",
+            "ep-v127njeq",
+            "ep-j8ns88sj"
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
+    {
+      "source": "tvmaze",
+      "id": "12175",
+      "retrieved": "2026-12-12"
+    },
     {
       "source": "wikidata",
       "id": "Q9262969",
@@ -299,6 +426,9 @@
     },
     "networks": {
       "source": "wikidata"
+    },
+    "orderings.aired": {
+      "source": "tvmaze"
     },
     "original_language": {
       "source": "wikidata"

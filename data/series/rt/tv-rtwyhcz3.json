@@ -158,6 +158,24 @@
   ],
   "runtime_minutes": 42,
   "homepage": "http://www.fox.com/house/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Dr.House.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 496,
+      "height": 142
+    },
+    {
+      "kind": "logo",
+      "file": "House logo.svg",
+      "license": "Public domain",
+      "author": "Usuario:House",
+      "width": 1000,
+      "height": 200
+    }
+  ],
   "external_ids": {
     "imdb": "tt0412142",
     "tmdb": "1408",
@@ -17554,6 +17572,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Dr.House.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:House logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "هاوس (مسلسل)",
       "retrieved": "2026-12-06"
@@ -17762,6 +17790,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

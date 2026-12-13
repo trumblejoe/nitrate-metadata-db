@@ -78,6 +78,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://www.nbc.com/superstore",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Superstore (Universal Television sitcom).svg",
+      "license": "Public domain",
+      "author": "Universal Television",
+      "width": 1200,
+      "height": 376
+    }
+  ],
   "external_ids": {
     "imdb": "tt4477976",
     "tmdb": "62649",
@@ -7683,6 +7693,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Superstore (Universal Television sitcom).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "متجر كبير (مسلسل تلفزيوني)",
       "retrieved": "2026-12-07"
@@ -7826,6 +7841,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

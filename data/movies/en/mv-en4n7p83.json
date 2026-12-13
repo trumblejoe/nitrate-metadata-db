@@ -144,6 +144,16 @@
       "key": "eOrNdBpGMv8"
     }
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Marvel's The Avengers logo.svg",
+      "license": "Public domain",
+      "author": "Marvel Studios , Walt Disney Pictures",
+      "width": 1621,
+      "height": 576
+    }
+  ],
   "collection": {
     "name": {
       "ar": "عالم مارفل السينمائي",
@@ -180,6 +190,22 @@
     "external_ids": {
       "wikidata": "Q642878"
     }
+  },
+  "content_ratings": {
+    "BR": "12",
+    "DE": "12",
+    "DK": "11",
+    "ES": "7",
+    "FR": "U",
+    "GB": "12",
+    "HU": "12",
+    "IE": "12A",
+    "JP": "G",
+    "KR": "12",
+    "MX": "B",
+    "NL": "12",
+    "RO": "AP-12",
+    "US": "PG-13"
   },
   "external_ids": {
     "imdb": "tt0848228",
@@ -312,6 +338,11 @@
     {
       "source": "wikidata",
       "id": "Q182218",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Marvel's The Avengers logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -457,6 +488,48 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -477,6 +550,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

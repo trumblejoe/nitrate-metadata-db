@@ -32,6 +32,16 @@
   "biography": {
     "en": "Tony Gardner (born 10 January 1964) is an English actor, comedian and doctor."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Tony Gardner.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Paul Bailey",
+      "width": 640,
+      "height": 425
+    }
+  ],
   "external_ids": {
     "imdb": "nm0307122",
     "tmdb": "195331",
@@ -42,6 +52,11 @@
       "source": "wikidata",
       "id": "Q732033",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Tony Gardner.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -70,6 +85,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

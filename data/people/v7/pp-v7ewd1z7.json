@@ -14,6 +14,16 @@
   },
   "gender": "female",
   "birth_date": "1949-10-11",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Comic-Con 1982 panel discussion 003 (cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Alan Light",
+      "width": 198,
+      "height": 295
+    }
+  ],
   "external_ids": {
     "imdb": "nm1406396",
     "tmdb": "1219717",
@@ -24,6 +34,11 @@
       "source": "wikidata",
       "id": "Q7489909",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Comic-Con 1982 panel discussion 003 (cropped).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -41,6 +56,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

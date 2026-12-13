@@ -29,6 +29,16 @@
   "gender": "male",
   "birth_date": "1970-04-20",
   "birth_place": "Nizhnekamsk",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Shaihinurov.jpg",
+      "license": "CC BY 3.0",
+      "author": "Алексей Балакин",
+      "width": 601,
+      "height": 480
+    }
+  ],
   "external_ids": {
     "wikidata": "Q4519523"
   },
@@ -37,6 +47,11 @@
       "source": "wikidata",
       "id": "Q4519523",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Shaihinurov.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -51,6 +66,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

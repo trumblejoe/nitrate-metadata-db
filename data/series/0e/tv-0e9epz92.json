@@ -106,6 +106,16 @@
   ],
   "runtime_minutes": 54,
   "homepage": "https://www.amc.com/shows/fear-the-walking-dead--1002242",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Fear the Walking Dead-Logo.svg",
+      "license": "Public domain",
+      "author": "User:Naelsis",
+      "width": 401,
+      "height": 444
+    }
+  ],
   "external_ids": {
     "imdb": "tt3743822",
     "tmdb": "62286",
@@ -7686,6 +7696,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Fear the Walking Dead-Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "اخشوا الموتى السائرون (مسلسل)",
       "retrieved": "2026-12-06"
@@ -7839,6 +7854,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

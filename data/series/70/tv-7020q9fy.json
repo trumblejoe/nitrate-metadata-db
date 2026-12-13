@@ -107,6 +107,16 @@
   ],
   "runtime_minutes": 44,
   "homepage": "http://www.nbc.com/Las_Vegas/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Las Vegas (DreamWorks Television series) logo.svg",
+      "license": "Public domain",
+      "author": "Amblin Television",
+      "width": 400,
+      "height": 119
+    }
+  ],
   "external_ids": {
     "imdb": "tt0364828",
     "tmdb": "2389",
@@ -6440,6 +6450,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Las Vegas (DreamWorks Television series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "لاس فيغاس (مسلسل)",
       "retrieved": "2026-12-07"
@@ -6568,6 +6583,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

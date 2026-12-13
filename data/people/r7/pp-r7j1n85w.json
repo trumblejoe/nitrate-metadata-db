@@ -15,6 +15,16 @@
   "gender": "female",
   "birth_date": "1976-07-15",
   "birth_place": "Quebec City",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Montreuil - Salon du livre jeunesse 2011 - India Desjardins - 001.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Thesupermat",
+      "width": 3168,
+      "height": 4752
+    }
+  ],
   "external_ids": {
     "wikidata": "Q3150062"
   },
@@ -22,6 +32,11 @@
     {
       "source": "wikidata",
       "id": "Q3150062",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Montreuil - Salon du livre jeunesse 2011 - India Desjardins - 001.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -37,6 +52,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

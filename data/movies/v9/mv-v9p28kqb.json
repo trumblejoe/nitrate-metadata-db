@@ -155,6 +155,24 @@
     "children"
   ],
   "homepage": "http://www.warnerbros.com/harry-potter-and-sorcerers-stone",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Harry-potter-and-the-sorcerers-stone-logo.svg",
+      "license": "CC BY-SA 4.0",
+      "author": "Cygomezm",
+      "width": 1125,
+      "height": 844
+    },
+    {
+      "kind": "logo",
+      "file": "شعار هاري بوتر وحجر الفيلسوف.png",
+      "license": "Public domain",
+      "author": "Netflix",
+      "width": 1202,
+      "height": 544
+    }
+  ],
   "collection": {
     "name": {
       "ar": "هاري بوتر",
@@ -191,6 +209,20 @@
       "tmdb": "1241",
       "wikidata": "Q216930"
     }
+  },
+  "content_ratings": {
+    "BR": "10",
+    "DE": "6",
+    "DK": "11",
+    "ES": "A",
+    "FR": "U",
+    "GB": "PG",
+    "JP": "G",
+    "KR": "ALL",
+    "MX": "A",
+    "NL": "9",
+    "RO": "AG",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt0241527",
@@ -323,6 +355,16 @@
     {
       "source": "wikidata",
       "id": "Q102438",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Harry-potter-and-the-sorcerers-stone-logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:شعار هاري بوتر وحجر الفيلسوف.png",
       "retrieved": "2026-12-12"
     },
     {
@@ -468,6 +510,42 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -488,6 +566,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

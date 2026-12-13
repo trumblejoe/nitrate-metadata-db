@@ -80,6 +80,16 @@
   "biography": {
     "en": "Samuel Leroy Jackson (born December 21, 1948) is an American actor and film producer. He is one of the most widely recognized actors of his generation. The films in which he has appeared have collectively grossed more than $27 billion worldwide, making him the highest-grossing actor of all time. Jackson has received an Academy Honorary Award, a BAFTA Award, and Cannes Film Festival and Berlin Film Festival Best Actor prizes, as well as nominations for an Actor Award, four Golden Globe Awards, a Emmy Award, and two Tony Awards."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "SamuelLJackson.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Philip Romano",
+      "width": 4000,
+      "height": 6000
+    }
+  ],
   "external_ids": {
     "imdb": "nm0000168",
     "tmdb": "2231",
@@ -90,6 +100,11 @@
       "source": "wikidata",
       "id": "Q172678",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:SamuelLJackson.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -118,6 +133,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

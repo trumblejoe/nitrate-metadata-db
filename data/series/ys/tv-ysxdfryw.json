@@ -108,6 +108,16 @@
     "family"
   ],
   "runtime_minutes": 24,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Full House (Miller-Boyett sitcom) logo.svg",
+      "license": "Public domain",
+      "author": "Miller-Boyett production",
+      "width": 626,
+      "height": 540
+    }
+  ],
   "external_ids": {
     "imdb": "tt0092359",
     "tmdb": "4313",
@@ -9361,6 +9371,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Full House (Miller-Boyett sitcom) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "فول هاوس",
       "retrieved": "2026-12-07"
@@ -9546,6 +9561,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

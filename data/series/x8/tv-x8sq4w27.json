@@ -93,6 +93,16 @@
   ],
   "runtime_minutes": 43,
   "homepage": "http://www.usanetwork.com/series/covertaffairs/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Covert Affairs 2010 logo.svg",
+      "license": "Public domain",
+      "author": "Uploaded to Commons by Xeworlebi , self created",
+      "width": 1000,
+      "height": 290
+    }
+  ],
   "external_ids": {
     "imdb": "tt1495708",
     "tmdb": "31631",
@@ -3811,6 +3821,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Covert Affairs 2010 logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:de",
       "id": "Covert Affairs",
       "retrieved": "2026-12-12"
@@ -3924,6 +3939,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

@@ -97,6 +97,24 @@
     "comedy"
   ],
   "runtime_minutes": 48,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Severance logo.svg",
+      "license": "Public domain",
+      "author": "Apple Inc.",
+      "width": 512,
+      "height": 85
+    },
+    {
+      "kind": "logo",
+      "file": "Cắt Rời Ký Ức - Severance.svg",
+      "license": "Public domain",
+      "author": "Apple Inc.",
+      "width": 400,
+      "height": 106
+    }
+  ],
   "external_ids": {
     "imdb": "tt11280740",
     "tmdb": "95396",
@@ -1845,6 +1863,16 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Cắt Rời Ký Ức - Severance.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Severance logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الشطر (مسلسل)",
       "retrieved": "2026-12-12"
@@ -1985,6 +2013,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

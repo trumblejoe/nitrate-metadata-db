@@ -33,6 +33,16 @@
   ],
   "gender": "male",
   "birth_date": "1993-01-08",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Nutthasit Kotimanuswanich in Game of Teens (cropped).png",
+      "license": "CC BY 3.0",
+      "author": "Nadao Bangkok Co., Ltd.",
+      "width": 805,
+      "height": 1075
+    }
+  ],
   "external_ids": {
     "imdb": "nm6483271",
     "tmdb": "1628120",
@@ -43,6 +53,11 @@
       "source": "wikidata",
       "id": "Q28058494",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Nutthasit Kotimanuswanich in Game of Teens (cropped).png",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -60,6 +75,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

@@ -13,6 +13,16 @@
     "sv": "David Amann"
   },
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "David Amann by Gage Skidmore.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Gage Skidmore",
+      "width": 2484,
+      "height": 3006
+    }
+  ],
   "external_ids": {
     "imdb": "nm0023897",
     "tmdb": "1224179",
@@ -23,6 +33,11 @@
       "source": "wikidata",
       "id": "Q23001708",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:David Amann by Gage Skidmore.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -37,6 +52,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

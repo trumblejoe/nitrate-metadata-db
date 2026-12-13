@@ -14,6 +14,16 @@
   "gender": "male",
   "birth_date": "1968-05-27",
   "birth_place": "Calgary",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Fargo - et lite stykke Norge - NMD 2015 (16798117894).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Thor Brødreskift / Nordiske Mediedager",
+      "width": 4256,
+      "height": 2832
+    }
+  ],
   "external_ids": {
     "imdb": "nm0642956",
     "tmdb": "304528",
@@ -24,6 +34,11 @@
       "source": "wikidata",
       "id": "Q59678515",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Fargo - et lite stykke Norge - NMD 2015 (16798117894).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -44,6 +59,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

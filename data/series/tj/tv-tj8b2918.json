@@ -143,6 +143,16 @@
     "comedy"
   ],
   "runtime_minutes": 11,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Love Death & Robots logo.jpg",
+      "license": "Public domain",
+      "author": "TM della NETFLIX",
+      "width": 259,
+      "height": 299
+    }
+  ],
   "external_ids": {
     "imdb": "tt9561862",
     "tmdb": "86831",
@@ -2622,6 +2632,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Love Death & Robots logo.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "حب، موت وروبوتات",
       "retrieved": "2026-12-06"
@@ -2742,6 +2757,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

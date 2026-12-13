@@ -128,6 +128,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "https://spectrumoriginals.com/madaboutyou/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Mad About You (1992 television series logo).svg",
+      "license": "Public domain",
+      "author": "NBC & Sony Pictures Television",
+      "width": 311,
+      "height": 87
+    }
+  ],
   "external_ids": {
     "imdb": "tt0103484",
     "tmdb": "500",
@@ -8530,6 +8540,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Mad About You (1992 television series logo).svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "متيم بك",
       "retrieved": "2026-12-07"
@@ -8668,6 +8683,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

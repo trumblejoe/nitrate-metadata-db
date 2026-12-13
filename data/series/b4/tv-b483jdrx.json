@@ -75,6 +75,16 @@
   ],
   "runtime_minutes": 29,
   "homepage": "https://www.reddwarf.co.uk/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Red Dwarf - Series 1 logo.png",
+      "license": "Public domain",
+      "author": "User:Pasicles",
+      "width": 800,
+      "height": 600
+    }
+  ],
   "external_ids": {
     "imdb": "tt0094535",
     "tmdb": "326",
@@ -5317,6 +5327,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Red Dwarf - Series 1 logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ريد دوارف",
       "retrieved": "2026-12-06"
@@ -5440,6 +5455,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

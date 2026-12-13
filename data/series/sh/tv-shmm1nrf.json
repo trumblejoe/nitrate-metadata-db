@@ -109,6 +109,16 @@
     "comedy"
   ],
   "runtime_minutes": 26,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Only Murders in the Building (20th Television) logo.svg",
+      "license": "Public domain",
+      "author": "Rhode Island Ave. Productions Another Hoffman Story Productions 40 Share Productions 20th Television",
+      "width": 684,
+      "height": 333
+    }
+  ],
   "external_ids": {
     "imdb": "tt11691774",
     "tmdb": "107113",
@@ -2273,8 +2283,16 @@
     },
     {
       "id": "ep-p3awx75m",
+      "overview": {
+        "en": "Our trio is forced to reckon with the fact that Cinda Canning called upon them to solve her murder. Returning to where she so hastily departed – London – the trio look for evidence whilst meeting an eccentric cast of residents in a whole new building… as danger lurks just outside their doorstep."
+      },
       "aired": "2026-12-08",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3714462",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of Only Murders in the Building episodes",
@@ -2284,13 +2302,24 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         }
       }
     },
     {
       "id": "ep-s0m1r6s7",
+      "overview": {
+        "en": "After a disturbing discovery and a disastrous prison visit, the trio dig deeper into Cinda Canning's final investigation. As clues pull them from the tabloids to a royal estate, the trio begin to question everything they thought they knew about the case… and realize they may not be the only ones searching for answers."
+      },
       "aired": "2026-12-08",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3714463",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of Only Murders in the Building episodes",
@@ -2300,13 +2329,24 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         }
       }
     },
     {
       "id": "ep-c8c6a6nb",
+      "overview": {
+        "en": "The trio trace a mysterious gift to the infamous House of Haxton. As they descend into London's distinctive world of fashion, they encounter a legendary British designer and a fresh trail of clues that suggest two murder cases may be more connected than they first believed."
+      },
       "aired": "2026-12-15",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3714464",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of Only Murders in the Building episodes",
@@ -2316,13 +2356,24 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         }
       }
     },
     {
       "id": "ep-83s1j0r3",
+      "overview": {
+        "en": "With Gemma's trial underway, Charles, Oliver, and Mabel race to uncover evidence that could free her. Their investigation draws them closer to an elite tennis star, where unlikely partnerships, public personas, and carefully choreographed relationships make it harder than ever to separate truth from performance on the grass courts."
+      },
       "aired": "2026-12-15",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3714468",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of Only Murders in the Building episodes",
@@ -2332,6 +2383,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         }
       }
     },
@@ -2531,9 +2585,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "48830",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q104007235",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Only Murders in the Building (20th Television) logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -2681,6 +2745,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

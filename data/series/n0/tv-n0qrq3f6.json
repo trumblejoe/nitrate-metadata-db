@@ -79,6 +79,16 @@
   ],
   "runtime_minutes": 24,
   "homepage": "https://www.hildatheseries.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Hilda logo.svg",
+      "license": "Public domain",
+      "author": "Original: Hilda / Netflix   Vector: SINGmeAsadSONG",
+      "width": 512,
+      "height": 161
+    }
+  ],
   "external_ids": {
     "imdb": "tt6385540",
     "tmdb": "82456",
@@ -1146,6 +1156,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Hilda logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "هيلدا الشجاعة",
       "retrieved": "2026-12-07"
@@ -1266,6 +1281,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

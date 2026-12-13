@@ -226,6 +226,28 @@
       "source": "wikidata"
     }
   ],
+  "images": [
+    {
+      "kind": "poster",
+      "file": "1927 Boris Bilinski (1900-1948) Plakat für den Film Metropolis, Staatliche Museen zu Berlin.jpg",
+      "license": "Public domain",
+      "author": "Boris Konstantinovitch Bilinsky (1900–1948)",
+      "width": 1460,
+      "height": 1080
+    },
+    {
+      "kind": "logo",
+      "file": "Metropolis1927-logo.svg",
+      "license": "Public domain",
+      "author": "metropolis / fritz lang",
+      "width": 228,
+      "height": 108
+    }
+  ],
+  "content_ratings": {
+    "DK": "12",
+    "FR": "U"
+  },
   "external_ids": {
     "imdb": "tt0017136",
     "tmdb": "19",
@@ -359,6 +381,16 @@
       "retrieved": "2026-12-06"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:1927 Boris Bilinski (1900-1948) Plakat für den Film Metropolis, Staatliche Museen zu Berlin.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Metropolis1927-logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:de",
       "id": "Metropolis (Film)",
       "retrieved": "2026-12-06"
@@ -403,6 +435,12 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
     "credits": {
       "source": "wikidata"
     },
@@ -417,6 +455,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

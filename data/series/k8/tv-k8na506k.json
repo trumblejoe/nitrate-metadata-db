@@ -162,6 +162,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://www.cartoonnetwork.com/tv_shows/titans/index.html",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "TeenTitansLogo.jpg",
+      "license": "Public domain",
+      "author": "Warner Bros. Entertainment",
+      "width": 183,
+      "height": 165
+    }
+  ],
   "external_ids": {
     "imdb": "tt0343314",
     "tmdb": "604",
@@ -3300,6 +3310,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:TeenTitansLogo.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "مراهقو التايتنز",
       "retrieved": "2026-12-07"
@@ -3463,6 +3478,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

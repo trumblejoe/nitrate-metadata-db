@@ -16,6 +16,16 @@
   "gender": "female",
   "birth_date": "2003-05-16",
   "birth_place": "California",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Ariana Molkara at the TIFF premiere of September Of Shiraz.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Tabercil",
+      "width": 3050,
+      "height": 4385
+    }
+  ],
   "external_ids": {
     "imdb": "nm6112263",
     "tmdb": "1393238",
@@ -26,6 +36,11 @@
       "source": "wikidata",
       "id": "Q62076115",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Ariana Molkara at the TIFF premiere of September Of Shiraz.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -46,6 +61,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

@@ -163,6 +163,24 @@
     "crime"
   ],
   "runtime_minutes": 25,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Batman (20th Century Fox Television) text logo.svg",
+      "license": "Public domain",
+      "author": "Greenway Productions / 20th Century Fox Television",
+      "width": 400,
+      "height": 185
+    },
+    {
+      "kind": "logo",
+      "file": "Batman (20th Century Fox Television) red text logo.svg",
+      "license": "Public domain",
+      "author": "Greenway Productions / 20th Century Fox Television",
+      "width": 928,
+      "height": 304
+    }
+  ],
   "external_ids": {
     "imdb": "tt0059968",
     "tmdb": "2287",
@@ -3916,6 +3934,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Batman (20th Century Fox Television) red text logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Batman (20th Century Fox Television) text logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "باتمان (مسلسل)",
       "retrieved": "2026-12-06"
@@ -4056,6 +4084,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

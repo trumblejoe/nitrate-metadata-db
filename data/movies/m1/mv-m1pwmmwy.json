@@ -302,6 +302,16 @@
       "key": "2ttNiy81HxQ"
     }
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Terminator 2 Judgement Day (logo).png",
+      "license": "CC BY-SA 4.0",
+      "author": "Lightstorm",
+      "width": 790,
+      "height": 175
+    }
+  ],
   "collection": {
     "name": {
       "de": "Terminator",
@@ -320,6 +330,18 @@
     "external_ids": {
       "wikidata": "Q98063049"
     }
+  },
+  "content_ratings": {
+    "BR": "14",
+    "DE": "16",
+    "DK": "16",
+    "FR": "12",
+    "GB": "15",
+    "JP": "PG12",
+    "KR": "15",
+    "MX": "B-15",
+    "NL": "16",
+    "US": "R"
   },
   "external_ids": {
     "imdb": "tt0103064",
@@ -440,6 +462,11 @@
     {
       "source": "wikidata",
       "id": "Q170564",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Terminator 2 Judgement Day (logo).png",
       "retrieved": "2026-12-12"
     },
     {
@@ -585,6 +612,36 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -602,6 +659,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

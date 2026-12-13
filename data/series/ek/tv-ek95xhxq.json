@@ -149,6 +149,24 @@
     "romance"
   ],
   "runtime_minutes": 70,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Fan of La casa de papel 2.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tomáš Hrabec",
+      "width": 1667,
+      "height": 2500
+    },
+    {
+      "kind": "logo",
+      "file": "La casa de papel 2.jpg",
+      "license": "Public domain",
+      "author": "Renizues09",
+      "width": 1280,
+      "height": 720
+    }
+  ],
   "external_ids": {
     "imdb": "tt6468322",
     "tmdb": "71446",
@@ -2883,6 +2901,16 @@
       "retrieved": "2026-12-06"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Fan of La casa de papel 2.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:La casa de papel 2.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "البروفيسور (مسلسل)",
       "retrieved": "2026-12-06"
@@ -3053,6 +3081,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

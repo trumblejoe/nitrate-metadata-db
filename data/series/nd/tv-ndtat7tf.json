@@ -124,6 +124,24 @@
     "history"
   ],
   "homepage": "https://www.raiplay.it/programmi/imedici/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Medici (TV series) logo.svg",
+      "license": "Public domain",
+      "author": "Lux Vide Big Light Productions Rai Fiction",
+      "width": 374,
+      "height": 88
+    },
+    {
+      "kind": "logo",
+      "file": "I Medici (serie televisiva) logo testuale.svg",
+      "license": "Public domain",
+      "author": "Lux Vide Big Light Productions Rai Fiction",
+      "width": 1055,
+      "height": 213
+    }
+  ],
   "external_ids": {
     "imdb": "tt5057130",
     "tmdb": "66761",
@@ -976,6 +994,16 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:I Medici (serie televisiva) logo testuale.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Medici (TV series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "مديشي (مسلسل)",
       "retrieved": "2026-12-12"
@@ -1099,6 +1127,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

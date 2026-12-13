@@ -102,6 +102,24 @@
     "comedy"
   ],
   "runtime_minutes": 30,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Growing Pains (Warner Bros. TV series) logo.svg",
+      "license": "Public domain",
+      "author": "Warner Bros. Television Studios",
+      "width": 400,
+      "height": 236
+    },
+    {
+      "kind": "logo",
+      "file": "Growing Pains (Warner Bros. TV series) title screen logo.svg",
+      "license": "Public domain",
+      "author": "Warner Bros. Television Studios",
+      "width": 1100,
+      "height": 589
+    }
+  ],
   "external_ids": {
     "imdb": "tt0088527",
     "tmdb": "54",
@@ -8253,6 +8271,16 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Growing Pains (Warner Bros. TV series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Growing Pains (Warner Bros. TV series) title screen logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "آلام النمو",
       "retrieved": "2026-12-07"
@@ -8373,6 +8401,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

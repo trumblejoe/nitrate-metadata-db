@@ -25,6 +25,16 @@
   "gender": "male",
   "birth_date": "1969-02-24",
   "birth_place": "Berlin",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Dirk Borchardt (22876506314) (cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Jens Best from Mallorca, Baleares/España",
+      "width": 1148,
+      "height": 1583
+    }
+  ],
   "external_ids": {
     "imdb": "nm0096011",
     "tmdb": "10246",
@@ -35,6 +45,11 @@
       "source": "wikidata",
       "id": "Q1227782",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Dirk Borchardt (22876506314) (cropped).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -55,6 +70,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

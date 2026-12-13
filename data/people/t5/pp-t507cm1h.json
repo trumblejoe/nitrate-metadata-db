@@ -17,6 +17,16 @@
   ],
   "gender": "female",
   "birth_place": "Islington",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Flora Nicholson-60768.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Harald Krichel",
+      "width": 3215,
+      "height": 3215
+    }
+  ],
   "external_ids": {
     "imdb": "nm2929459",
     "tmdb": "1256710",
@@ -27,6 +37,11 @@
       "source": "wikidata",
       "id": "Q18030471",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Flora Nicholson-60768.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -44,6 +59,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

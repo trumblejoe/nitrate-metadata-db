@@ -82,6 +82,16 @@
     "drama",
     "romance"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Riverdale (CW Network television series) logo.svg",
+      "license": "Public domain",
+      "author": "The CW, Warner Bros. Television, CBS Television Studios, Archie Comics, Berlanti Productions",
+      "width": 583,
+      "height": 87
+    }
+  ],
   "external_ids": {
     "imdb": "tt5420376",
     "tmdb": "69050",
@@ -9576,6 +9586,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Riverdale (CW Network television series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ريفرديل (مسلسل)",
       "retrieved": "2026-12-06"
@@ -9728,6 +9743,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

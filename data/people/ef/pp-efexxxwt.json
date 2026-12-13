@@ -13,6 +13,16 @@
   "gender": "female",
   "birth_date": "1980-11-01",
   "birth_place": "Quebec City",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Véronique Côté au théâtre Denise-Pelletier.jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser",
+      "width": 213,
+      "height": 227
+    }
+  ],
   "external_ids": {
     "wikidata": "Q55722978"
   },
@@ -20,6 +30,11 @@
     {
       "source": "wikidata",
       "id": "Q55722978",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Véronique Côté au théâtre Denise-Pelletier.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -35,6 +50,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

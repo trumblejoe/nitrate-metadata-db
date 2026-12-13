@@ -87,6 +87,16 @@
     "horror"
   ],
   "runtime_minutes": 36,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Title screen for the Netflix series, Kingdom.png",
+      "license": "Public domain",
+      "author": "Netflix",
+      "width": 424,
+      "height": 235
+    }
+  ],
   "external_ids": {
     "imdb": "tt6611916",
     "tmdb": "70593",
@@ -581,6 +591,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Title screen for the Netflix series, Kingdom.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "المملكة (مسلسل كوري)",
       "retrieved": "2026-12-06"
@@ -701,6 +716,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

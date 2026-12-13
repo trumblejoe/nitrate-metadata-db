@@ -169,6 +169,16 @@
   ],
   "runtime_minutes": 43,
   "homepage": "http://www.fox.com/the-x-files",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The X-Files logo.svg",
+      "license": "Public domain",
+      "author": "Fox Broadcasting Company",
+      "width": 780,
+      "height": 365
+    }
+  ],
   "external_ids": {
     "imdb": "tt0106179",
     "tmdb": "4087",
@@ -25060,6 +25070,9 @@
         "en": "Nothing Important Happened Today",
         "it": "Niente da segnalare (prima parte)"
       },
+      "overview": {
+        "en": "Agent Doggett investigates the death of an EPA official after his car is forced off a bridge by a woman he picked up. He asks for assistance on the case from Scully, who has returned to her teaching position at the FBI Academy in Quantico."
+      },
       "aired": "2001-11-11",
       "external_ids": {
         "imdb": "tt0751167",
@@ -25085,6 +25098,11 @@
       ],
       "sources": [
         {
+          "source": "tvmaze",
+          "id": "40602",
+          "retrieved": "2026-12-12"
+        },
+        {
           "source": "wikidata",
           "id": "Q50280116",
           "retrieved": "2026-12-06"
@@ -25102,6 +25120,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -25123,6 +25144,7 @@
         "uk": "Нічого особливого сьогодні не сталося II (Цілком таємно)"
       },
       "overview": {
+        "en": "Doggett catches up with Shannon McMahon, the woman who the EPA official picked up. She claims to be a super solider and that the people she has killed were preparing the water supply and she wants Doggett to expose the truth.",
         "uk": "Нічого особливого сьогодні не сталося II (англ. Nothing Important Happened Today II) — 2-й епізод дев'ятого сезону серіалу «Цілком таємно». Епізод належить до «міфології серіалу» і надає змогу краще із нею ознайомитися. Прем'єра в мережі «Фокс» відбулася 18 листопада 2001 року."
       },
       "aired": "2001-11-18",
@@ -25150,6 +25172,11 @@
       ],
       "sources": [
         {
+          "source": "tvmaze",
+          "id": "40603",
+          "retrieved": "2026-12-12"
+        },
+        {
           "source": "wikidata",
           "id": "Q50280114",
           "retrieved": "2026-12-06"
@@ -25172,6 +25199,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "overview.uk": {
           "source": "wikipedia:uk"
@@ -27165,6 +27195,9 @@
         "es": "The Truth I",
         "it": "La verità (prima parte)"
       },
+      "overview": {
+        "en": "After not knowing Fox Mulder's whereabouts for the last year, A.D. Skinner and Agent Scully learn he is being held for the murder of a military man he couldn't possibly have killed: Knowle Rohrer, one of the government's secret super soldiers. With Skinner acting as Mulder's defence, people who Mulder has dealings with during his last nine years as an FBI agent testify on his behalf. But the military tribunal isn't interested in the truth. When an unexpected person comes to Mulder's rescue, Mulder refuses to slip north over the border to safety. Instead, he heads southwest to the Anasazi ruins of New Mexico seeking a mysterious wise man whom the Indians call The Keeper of the Truth."
+      },
       "aired": "2002-05-19",
       "external_ids": {
         "wikidata": "Q50280249"
@@ -27181,6 +27214,11 @@
       ],
       "sources": [
         {
+          "source": "tvmaze",
+          "id": "40620",
+          "retrieved": "2026-12-12"
+        },
+        {
           "source": "wikidata",
           "id": "Q50280249",
           "retrieved": "2026-12-06"
@@ -27195,6 +27233,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -27218,6 +27259,9 @@
         "es": "The Truth II",
         "it": "La verità (seconda parte)"
       },
+      "overview": {
+        "en": "After not knowing Fox Mulder's whereabouts for the last year, A.D. Skinner and Agent Scully learn he is being held for the murder of a military man he couldn't possibly have killed: Knowle Rohrer, one of the government's secret super soldiers. With Skinner acting as Mulder's defence, people who Mulder has dealings with during his last nine years as an FBI agent testify on his behalf. But the military tribunal isn't interested in the truth. When an unexpected person comes to Mulder's rescue, Mulder refuses to slip north over the border to safety. Instead, he heads southwest to the Anasazi ruins of New Mexico seeking a mysterious wise man whom the Indians call The Keeper of the Truth."
+      },
       "aired": "2002-05-19",
       "external_ids": {
         "wikidata": "Q50280253"
@@ -27234,6 +27278,11 @@
       ],
       "sources": [
         {
+          "source": "tvmaze",
+          "id": "40621",
+          "retrieved": "2026-12-12"
+        },
+        {
           "source": "wikidata",
           "id": "Q50280253",
           "retrieved": "2026-12-06"
@@ -27248,6 +27297,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -29534,9 +29586,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "430",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q2744",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:The X-Files logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -29707,6 +29769,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

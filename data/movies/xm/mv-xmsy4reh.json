@@ -95,6 +95,19 @@
     "adventure",
     "children"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Bad Cat logo.jpg",
+      "license": "Public domain",
+      "author": "anima istanbul",
+      "width": 1920,
+      "height": 648
+    }
+  ],
+  "content_ratings": {
+    "DE": "12"
+  },
   "external_ids": {
     "imdb": "tt4695548",
     "tmdb": "355066",
@@ -114,6 +127,11 @@
     {
       "source": "wikidata",
       "id": "Q11252497",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Bad Cat logo.jpg",
       "retrieved": "2026-12-12"
     },
     {
@@ -251,6 +269,9 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -268,6 +289,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

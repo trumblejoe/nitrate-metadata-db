@@ -30,6 +30,16 @@
   "gender": "male",
   "birth_date": "1982-02-19",
   "birth_place": "Osaka Prefecture",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Yokohama International Film Festival 2023 Abe Shinnosuke (53090639441).jpg",
+      "license": "CC BY 2.0",
+      "author": "Dick Thomas Johnson from Tokyo, Japan",
+      "width": 4000,
+      "height": 6000
+    }
+  ],
   "external_ids": {
     "imdb": "nm1912546",
     "tmdb": "1039311",
@@ -40,6 +50,11 @@
       "source": "wikidata",
       "id": "Q11657954",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Yokohama International Film Festival 2023 Abe Shinnosuke (53090639441).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -60,6 +75,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

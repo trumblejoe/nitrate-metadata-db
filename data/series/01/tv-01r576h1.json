@@ -132,6 +132,16 @@
   ],
   "runtime_minutes": 30,
   "homepage": "https://www.freshtvinc.com/tdi-1",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Total Drama Island (2007).png",
+      "license": "Public domain",
+      "author": "Fresh TV",
+      "width": 290,
+      "height": 170
+    }
+  ],
   "external_ids": {
     "imdb": "tt1173427",
     "tmdb": "6618",
@@ -1129,6 +1139,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Total Drama Island (2007).png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:da",
       "id": "Total Drama Island",
       "retrieved": "2026-12-07"
@@ -1267,6 +1282,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

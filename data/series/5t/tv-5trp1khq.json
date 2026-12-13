@@ -239,6 +239,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "https://shows.disney.com/wizards-of-waverly-place",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Disney Wizards of Waverly Place - text logo.svg",
+      "license": "Public domain",
+      "author": "Disney Channel",
+      "width": 1992,
+      "height": 762
+    }
+  ],
   "external_ids": {
     "imdb": "tt0799922",
     "tmdb": "3498",
@@ -7603,6 +7613,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Disney Wizards of Waverly Place - text logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ويزردز أوف ويفرلي بليس",
       "retrieved": "2026-12-07"
@@ -7771,6 +7786,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

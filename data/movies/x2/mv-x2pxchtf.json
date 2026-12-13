@@ -136,6 +136,31 @@
     "drama",
     "martial_arts"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Everything everywhere all at once logo.jpg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "content_ratings": {
+    "BR": "14",
+    "DE": "16",
+    "ES": "12",
+    "FR": "U",
+    "GB": "15",
+    "HU": "16",
+    "IE": "16",
+    "JP": "G",
+    "MX": "B",
+    "NL": "12",
+    "NZ": "R13",
+    "RO": "N-15",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt6710474",
     "tmdb": "545611",
@@ -261,6 +286,11 @@
       "retrieved": "2026-12-06"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Everything everywhere all at once logo.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:de",
       "id": "Everything Everywhere All at Once",
       "retrieved": "2026-12-06"
@@ -305,6 +335,45 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.NZ": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -322,6 +391,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

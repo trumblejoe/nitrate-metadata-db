@@ -88,6 +88,11 @@
     "thriller",
     "drama"
   ],
+  "content_ratings": {
+    "FR": "U",
+    "HU": "12",
+    "JP": "PG12"
+  },
   "external_ids": {
     "imdb": "tt27587485",
     "tmdb": "1251621",
@@ -280,6 +285,15 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
       "source": "wikidata"
     },
     "countries": {

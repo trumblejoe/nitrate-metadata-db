@@ -27,6 +27,16 @@
   "gender": "female",
   "birth_date": "1970-10-20",
   "birth_place": "Solihull",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Nikky Smedley.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Smuleolingo",
+      "width": 298,
+      "height": 452
+    }
+  ],
   "external_ids": {
     "imdb": "nm0806760",
     "tmdb": "1226430",
@@ -37,6 +47,11 @@
       "source": "wikidata",
       "id": "Q20974104",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Nikky Smedley.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -57,6 +72,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

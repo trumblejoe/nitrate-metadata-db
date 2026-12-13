@@ -104,6 +104,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://www.fox.com/new-girl/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "NewGirl-Logo.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 579,
+      "height": 228
+    }
+  ],
   "external_ids": {
     "imdb": "tt1826940",
     "tmdb": "1420",
@@ -8564,6 +8574,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:NewGirl-Logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الفتاة الجديدة",
       "retrieved": "2026-12-07"
@@ -8717,6 +8732,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

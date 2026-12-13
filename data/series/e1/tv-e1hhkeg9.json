@@ -118,6 +118,16 @@
     "adventure"
   ],
   "runtime_minutes": 30,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Wild Thornberrys logo.svg",
+      "license": "Public domain",
+      "author": "Viacom International Inc.",
+      "width": 1378,
+      "height": 506
+    }
+  ],
   "external_ids": {
     "imdb": "tt0167743",
     "tmdb": "2408",
@@ -4297,6 +4307,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Wild Thornberrys logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "عائلة ثورنبيري",
       "retrieved": "2026-12-06"
@@ -4427,6 +4442,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

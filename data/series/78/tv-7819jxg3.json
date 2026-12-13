@@ -143,6 +143,16 @@
     "crime"
   ],
   "homepage": "https://www.nbc.com/brooklyn-nine-nine",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Brooklyn Nine-Nine Logo.png",
+      "license": "Public domain",
+      "author": "Fox",
+      "width": 534,
+      "height": 298
+    }
+  ],
   "external_ids": {
     "imdb": "tt2467372",
     "tmdb": "48891",
@@ -11992,6 +12002,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Brooklyn Nine-Nine Logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بروكلين ناين-ناين",
       "retrieved": "2026-12-07"
@@ -12150,6 +12165,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

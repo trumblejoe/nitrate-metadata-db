@@ -101,6 +101,16 @@
     "fantasy"
   ],
   "runtime_minutes": 42,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Secret Circle logo.svg",
+      "license": "Public domain",
+      "author": "Outerbanks Entertainment Alloy Entertainment CBS Television Studios Bonanza Productions",
+      "width": 523,
+      "height": 140
+    }
+  ],
   "external_ids": {
     "imdb": "tt1837654",
     "tmdb": "37664",
@@ -1479,6 +1489,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Secret Circle logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الدائرة السرية (مسلسل)",
       "retrieved": "2026-12-07"
@@ -1619,6 +1634,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

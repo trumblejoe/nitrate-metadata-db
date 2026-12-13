@@ -140,6 +140,16 @@
   ],
   "runtime_minutes": 60,
   "homepage": "http://www.fxnetworks.com/shows/originals/soa",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Logo-de-la-serie-sons-of-anarchy.jpg",
+      "license": "Public domain",
+      "author": "FX",
+      "width": 930,
+      "height": 697
+    }
+  ],
   "external_ids": {
     "imdb": "tt1124373",
     "tmdb": "1409",
@@ -4802,6 +4812,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Logo-de-la-serie-sons-of-anarchy.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أبناء الفوضى",
       "retrieved": "2026-12-06"
@@ -4945,6 +4960,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

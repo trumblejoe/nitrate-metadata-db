@@ -53,6 +53,16 @@
   "gender": "female",
   "birth_date": "1979-12-29",
   "birth_place": "Kyiv",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Kateryna Kisten 2018.png",
+      "license": "CC BY 3.0",
+      "author": "Babyphotostar",
+      "width": 520,
+      "height": 629
+    }
+  ],
   "external_ids": {
     "imdb": "nm3558580",
     "tmdb": "1722872",
@@ -63,6 +73,11 @@
       "source": "wikidata",
       "id": "Q4222310",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Kateryna Kisten 2018.png",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -83,6 +98,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

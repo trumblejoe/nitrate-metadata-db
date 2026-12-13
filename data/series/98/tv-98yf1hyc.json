@@ -74,6 +74,16 @@
     "crime"
   ],
   "homepage": "https://www.hbo.com/barry",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Barry logo.svg",
+      "license": "Public domain",
+      "author": "Alec Berg Inc., Hanarply, and/or HBO",
+      "width": 800,
+      "height": 310
+    }
+  ],
   "external_ids": {
     "imdb": "tt5348176",
     "tmdb": "73107",
@@ -2206,6 +2216,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Barry logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "باري (مسلسل)",
       "retrieved": "2026-12-07"
@@ -2334,6 +2349,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

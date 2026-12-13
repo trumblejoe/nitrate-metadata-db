@@ -20,6 +20,16 @@
   "gender": "female",
   "birth_date": "1992-05-03",
   "birth_place": "Medellín",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Mariana Gómez Premios India Catalina 2023 (0'13).jpg",
+      "license": "CC BY 3.0",
+      "author": "Maritza Ariza Periodista",
+      "width": 367,
+      "height": 503
+    }
+  ],
   "external_ids": {
     "wikidata": "Q57901764"
   },
@@ -28,6 +38,11 @@
       "source": "wikidata",
       "id": "Q57901764",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Mariana Gómez Premios India Catalina 2023 (0'13).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -42,6 +57,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

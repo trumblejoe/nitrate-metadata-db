@@ -26,6 +26,16 @@
   "gender": "female",
   "birth_date": "1974-02-15",
   "birth_place": "Buenos Aires",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Flor Benítez (cropped).png",
+      "license": "CC BY 3.0",
+      "author": "NotimexTV",
+      "width": 103,
+      "height": 253
+    }
+  ],
   "external_ids": {
     "imdb": "nm3977776",
     "tmdb": "2156652",
@@ -36,6 +46,11 @@
       "source": "wikidata",
       "id": "Q5576523",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Flor Benítez (cropped).png",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -56,6 +71,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

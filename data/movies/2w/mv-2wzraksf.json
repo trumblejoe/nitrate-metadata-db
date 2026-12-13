@@ -356,6 +356,16 @@
     "fantasy"
   ],
   "homepage": "http://www.starwars.com/explore/the-movies/episode-v",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Theempirestrikesback-logo2.svg",
+      "license": "Public domain",
+      "author": "george lucas",
+      "width": 221,
+      "height": 152
+    }
+  ],
   "collection": {
     "name": {
       "ar": "حرب النجوم",
@@ -382,6 +392,17 @@
       "tmdb": "10",
       "wikidata": "Q22092344"
     }
+  },
+  "content_ratings": {
+    "BR": "12",
+    "DE": "12",
+    "DK": "12",
+    "FR": "U",
+    "JP": "G",
+    "MX": "AA",
+    "NL": "12",
+    "RO": "AG",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt0080684",
@@ -515,6 +536,11 @@
     {
       "source": "wikidata",
       "id": "Q181795",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Theempirestrikesback-logo2.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -660,6 +686,33 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -680,6 +733,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

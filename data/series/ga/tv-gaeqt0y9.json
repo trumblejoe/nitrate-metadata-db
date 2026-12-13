@@ -77,6 +77,16 @@
   ],
   "runtime_minutes": 60,
   "homepage": "https://www.bbc.co.uk/programmes/b00s8jk0",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Luther Logo.jpg",
+      "license": "Public domain",
+      "author": "BBC One",
+      "width": 400,
+      "height": 151
+    }
+  ],
   "external_ids": {
     "imdb": "tt1474684",
     "tmdb": "1426",
@@ -714,6 +724,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Luther Logo.jpg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "لوثر (مسلسل)",
       "retrieved": "2026-12-07"
@@ -842,6 +857,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

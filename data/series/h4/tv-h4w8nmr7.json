@@ -159,6 +159,16 @@
     "drama"
   ],
   "homepage": "https://www.hulu.com/the-handmaids-tale",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Handmaid's Tale red text logo.svg",
+      "license": "Public domain",
+      "author": "MGM Television",
+      "width": 1074,
+      "height": 155
+    }
+  ],
   "external_ids": {
     "imdb": "tt5834204",
     "tmdb": "69478",
@@ -3523,6 +3533,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Handmaid's Tale red text logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "حكاية أمة (مسلسل)",
       "retrieved": "2026-12-06"
@@ -3681,6 +3696,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

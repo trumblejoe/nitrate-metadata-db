@@ -96,6 +96,16 @@
     "drama"
   ],
   "runtime_minutes": 45,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Under the Dome (Amblin Television) logo.svg",
+      "license": "Public domain",
+      "author": "Amblin Television",
+      "width": 1102,
+      "height": 565
+    }
+  ],
   "external_ids": {
     "imdb": "tt1553656",
     "tmdb": "46331",
@@ -2959,6 +2969,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Under the Dome (Amblin Television) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "تحت القبة (مسلسل)",
       "retrieved": "2026-12-06"
@@ -3114,6 +3129,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

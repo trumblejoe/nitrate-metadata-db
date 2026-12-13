@@ -29,6 +29,16 @@
   "biography": {
     "en": "Mark Kirkland (born 1956 or 1957) is an American animation director. He has directed 84 episodes of The Simpsons since 1990."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Mark Kirkland.jpg",
+      "license": "CC BY 2.5",
+      "author": "Phillip Hatten",
+      "width": 1120,
+      "height": 1680
+    }
+  ],
   "external_ids": {
     "imdb": "nm0456658",
     "tmdb": "1223614",
@@ -39,6 +49,11 @@
       "source": "wikidata",
       "id": "Q2748620",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Mark Kirkland.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -67,6 +82,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

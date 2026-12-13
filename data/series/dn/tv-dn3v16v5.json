@@ -126,6 +126,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "http://www.cbs.com/medium/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Medium (CBS Network television series) logo.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 1087,
+      "height": 141
+    }
+  ],
   "external_ids": {
     "imdb": "tt0412175",
     "tmdb": "36",
@@ -7903,6 +7913,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Medium (CBS Network television series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Médium (seriál, 2005)",
       "retrieved": "2026-12-06"
@@ -8036,6 +8051,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

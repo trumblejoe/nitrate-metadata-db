@@ -14,6 +14,16 @@
   "gender": "female",
   "birth_date": "1989-05-15",
   "birth_place": "Istanbul",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Ceren TASCI.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Bahar dagli",
+      "width": 4320,
+      "height": 6480
+    }
+  ],
   "external_ids": {
     "imdb": "nm8805150",
     "tmdb": "2072067",
@@ -24,6 +34,11 @@
       "source": "wikidata",
       "id": "Q85576897",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Ceren TASCI.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -44,6 +59,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

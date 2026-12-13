@@ -152,6 +152,16 @@
   ],
   "runtime_minutes": 24,
   "homepage": "http://www.geneon-ent.co.jp/rondorobe/anime/lain/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Serial Experiments Lain official logo.svg",
+      "license": "Public domain",
+      "author": "™/®Triangle Staff/Pioneer LDC/NBCUniversal Entertainment Japan",
+      "width": 1448,
+      "height": 482
+    }
+  ],
   "external_ids": {
     "anidb": "99",
     "imdb": "tt0500092",
@@ -992,6 +1002,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Serial Experiments Lain official logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "سيريال اكسبيرمنت لاين",
       "retrieved": "2026-12-06"
@@ -1138,6 +1153,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

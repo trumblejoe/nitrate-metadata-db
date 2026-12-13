@@ -81,6 +81,16 @@
   "biography": {
     "en": "Stanley Kubrick (July 26, 1928 – March 7, 1999) was an American filmmaker and photographer. A prominent figure of the New Hollywood era, Kubrick is regarded as one of the greatest and most influential filmmakers. His films spanned a number of genres and gained recognition for their attention to detail, innovative cinematography, extensive set design, and dark humor."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Stanley Kubrick (1949 portrait by Phillip Harrington - cropped).jpg",
+      "license": "Public domain",
+      "author": "Phillip A. Harrington, an American photographer and staffer for Look magazine between 1949–1971",
+      "width": 1426,
+      "height": 1140
+    }
+  ],
   "external_ids": {
     "imdb": "nm0000040",
     "tmdb": "240",
@@ -90,6 +100,11 @@
     {
       "source": "wikidata",
       "id": "Q2001",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Stanley Kubrick (1949 portrait by Phillip Harrington - cropped).jpg",
       "retrieved": "2026-12-12"
     },
     {
@@ -122,6 +137,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

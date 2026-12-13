@@ -102,6 +102,16 @@
   ],
   "runtime_minutes": 40,
   "homepage": "https://www.marvel.com/tv-shows/wandavision/1",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "WandaVision wordmark logo.svg",
+      "license": "Public domain",
+      "author": "Original: elissabat.ae / Marvel Studios   Vector: SINGmeAsadSONG",
+      "width": 512,
+      "height": 85
+    }
+  ],
   "external_ids": {
     "imdb": "tt9140560",
     "tmdb": "85271",
@@ -1428,6 +1438,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:WandaVision wordmark logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "واندا فيجن",
       "retrieved": "2026-12-06"
@@ -1596,6 +1611,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

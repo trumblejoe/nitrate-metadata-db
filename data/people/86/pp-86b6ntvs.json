@@ -6,6 +6,16 @@
   "gender": "male",
   "birth_date": "1945-04-10",
   "birth_place": "Frederiksberg",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Nis Bank-Mikkelsen.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mogens Engelund",
+      "width": 1200,
+      "height": 857
+    }
+  ],
   "external_ids": {
     "imdb": "nm0052051",
     "tmdb": "73093",
@@ -16,6 +26,11 @@
       "source": "wikidata",
       "id": "Q1406018",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Nis Bank-Mikkelsen.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -36,6 +51,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ru": {
       "source": "wikidata"

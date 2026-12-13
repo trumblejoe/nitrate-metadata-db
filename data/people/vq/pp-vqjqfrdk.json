@@ -22,6 +22,16 @@
     "vi": "Jill Blankenship"
   },
   "gender": "female",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Jill Blankenship (51986445447).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Gage Skidmore from Surprise, AZ, United States of America",
+      "width": 4857,
+      "height": 3238
+    }
+  ],
   "external_ids": {
     "imdb": "nm6669558",
     "tmdb": "1370846",
@@ -32,6 +42,11 @@
       "source": "wikidata",
       "id": "Q91118080",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Jill Blankenship (51986445447).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -46,6 +61,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

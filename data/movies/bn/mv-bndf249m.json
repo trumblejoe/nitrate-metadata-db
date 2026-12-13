@@ -79,6 +79,16 @@
     "comedy",
     "drama"
   ],
+  "content_ratings": {
+    "BR": "16",
+    "GB": "15",
+    "HU": "16",
+    "IE": "15A",
+    "JP": "R15+",
+    "KR": "15",
+    "NL": "16",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt15799564",
     "tmdb": "891621",
@@ -317,6 +327,30 @@
     }
   ],
   "provenance": {
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },

@@ -138,6 +138,16 @@
   ],
   "runtime_minutes": 30,
   "homepage": "https://www.bbc.co.uk/cbbc/shows/the-sarah-jane-adventures",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Sarah Jane Adventures logo.svg",
+      "license": "Public domain",
+      "author": "BBC One",
+      "width": 381,
+      "height": 300
+    }
+  ],
   "external_ids": {
     "imdb": "tt0862620",
     "tmdb": "203",
@@ -191,8 +201,16 @@
       "title": {
         "en": "Revenge of the Slitheen"
       },
+      "overview": {
+        "en": "Sarah Jane, Maria, Luke and Clyde discover the monstrous Slitheen are hiding in a school."
+      },
       "aired": "2007-09-24",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "94446",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of The Sarah Jane Adventures serials",
@@ -202,6 +220,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -285,8 +306,16 @@
       "title": {
         "en": "The Last Sontaran"
       },
+      "overview": {
+        "en": "Sarah Jane investigates alien lights and encounters an enemy from the past. Maria faces a big decision."
+      },
       "aired": "2008-09-29",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "94456",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of The Sarah Jane Adventures serials",
@@ -296,6 +325,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikipedia:en"
@@ -1419,9 +1451,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "970",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q32816",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:The Sarah Jane Adventures logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -1562,6 +1604,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

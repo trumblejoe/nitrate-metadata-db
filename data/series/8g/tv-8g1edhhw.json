@@ -122,6 +122,16 @@
   ],
   "runtime_minutes": 25,
   "homepage": "http://www.3rdrock.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "3rd Rock from the Sun (The Carsey-Werner Co sitcom) logo.svg",
+      "license": "Public domain",
+      "author": "The Carsey-Werner Company",
+      "width": 1200,
+      "height": 700
+    }
+  ],
   "external_ids": {
     "imdb": "tt0115082",
     "tmdb": "155",
@@ -9139,6 +9149,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:3rd Rock from the Sun (The Carsey-Werner Co sitcom) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ثالث كوكب بعد الشمس (مسلسل)",
       "retrieved": "2026-12-07"
@@ -9267,6 +9282,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

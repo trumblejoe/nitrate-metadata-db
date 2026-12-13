@@ -109,6 +109,16 @@
   ],
   "runtime_minutes": 42,
   "homepage": "https://www.cwtv.com/shows/the-100/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The 100 (CBS Studios television series) logo.svg",
+      "license": "Public domain",
+      "author": "CBS Studios",
+      "width": 588,
+      "height": 337
+    }
+  ],
   "external_ids": {
     "imdb": "tt2661044",
     "tmdb": "48866",
@@ -7315,6 +7325,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The 100 (CBS Studios television series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "المئة",
       "retrieved": "2026-12-06"
@@ -7473,6 +7488,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

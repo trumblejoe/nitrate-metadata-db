@@ -100,6 +100,16 @@
     "fantasy"
   ],
   "runtime_minutes": 40,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Legacies-Logo.png",
+      "license": "Public domain",
+      "author": "TheVampire",
+      "width": 800,
+      "height": 310
+    }
+  ],
   "external_ids": {
     "imdb": "tt8103070",
     "tmdb": "79460",
@@ -3185,6 +3195,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Legacies-Logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ليجاسيز (مسلسل تلفزيوني)",
       "retrieved": "2026-12-06"
@@ -3335,6 +3350,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

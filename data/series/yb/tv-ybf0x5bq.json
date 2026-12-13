@@ -136,6 +136,16 @@
   ],
   "runtime_minutes": 50,
   "homepage": "https://bettercallsaul.amc.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Better Call Saul - Logo 2.svg",
+      "license": "Public domain",
+      "author": "SVG: STVN Logo: AMC",
+      "width": 244,
+      "height": 36
+    }
+  ],
   "external_ids": {
     "imdb": "tt3032476",
     "tmdb": "60059",
@@ -7087,6 +7097,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Better Call Saul - Logo 2.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "من الأفضل الاتصال بسول",
       "retrieved": "2026-12-06"
@@ -7250,6 +7265,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

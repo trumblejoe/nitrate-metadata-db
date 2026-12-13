@@ -115,6 +115,16 @@
     "drama"
   ],
   "runtime_minutes": 43,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Good Wife Logo.png",
+      "license": "Public domain",
+      "author": "Renamed5615",
+      "width": 2250,
+      "height": 520
+    }
+  ],
   "external_ids": {
     "imdb": "tt1442462",
     "tmdb": "1435",
@@ -9939,6 +9949,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Good Wife Logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الزوجة الجيدة",
       "retrieved": "2026-12-06"
@@ -10079,6 +10094,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

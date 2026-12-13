@@ -122,6 +122,16 @@
     "travel"
   ],
   "homepage": "https://www.backtothefuture.com/movies/backtothefuture1",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Back-to-the-future-logo.svg",
+      "license": "Public domain",
+      "author": "back to the future",
+      "width": 1000,
+      "height": 445
+    }
+  ],
   "collection": {
     "name": {
       "ar": "عودة إلى المستقبل",
@@ -155,6 +165,17 @@
       "tmdb": "264",
       "wikidata": "Q91558"
     }
+  },
+  "content_ratings": {
+    "BR": "12",
+    "DE": "12",
+    "DK": "A",
+    "ES": "A",
+    "FR": "U",
+    "GB": "PG",
+    "JP": "PG12",
+    "NL": "12",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt0088763",
@@ -277,6 +298,11 @@
     {
       "source": "wikidata",
       "id": "Q91540",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Back-to-the-future-logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -422,6 +448,33 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -442,6 +495,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

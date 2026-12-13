@@ -144,6 +144,16 @@
   ],
   "runtime_minutes": 24,
   "homepage": "https://www.nick.com/shows/loud-house",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Loud House logo.svg",
+      "license": "Public domain",
+      "author": "Viacom International Inc.",
+      "width": 1000,
+      "height": 877
+    }
+  ],
   "external_ids": {
     "imdb": "tt4859164",
     "tmdb": "68073",
@@ -2067,11 +2077,19 @@
         "de": "Der Praktikanten-Schreck",
         "en": "Intern for the Worse"
       },
+      "overview": {
+        "en": "When Lincoln and Clyde both get an internship at Flip's, they compete to win the title of manager."
+      },
       "aired": "2016-11-09",
       "external_ids": {
         "wikidata": "Q114473587"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "978675",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114473587",
@@ -2084,6 +2102,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2099,11 +2120,19 @@
         "de": "Alter Knochen, junger Hund",
         "en": "The Old and the Restless"
       },
+      "overview": {
+        "en": "After seeing how tame Pop Pop has gotten in his advanced age, Lincoln takes him out for a day to remember."
+      },
       "aired": "2016-11-10",
       "external_ids": {
         "wikidata": "Q114508513"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "978676",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114508513",
@@ -2116,6 +2145,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2131,12 +2163,20 @@
         "de": "Weihnachten bei den Louds",
         "en": "11 Louds a Leapin'"
       },
+      "overview": {
+        "en": "The Louds are getting ready for Christmas when the unthinkable happens to Lincoln - his sled goes in the neighbor's yard! Lincoln and Clyde attempt to pull off a sled-rescue-mission and end up finding secrets about Mr. Grouse."
+      },
       "aired": "2016-11-25",
       "external_ids": {
         "imdb": "tt6195998",
         "wikidata": "Q114511783"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "991371",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114511783",
@@ -2153,6 +2193,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -2167,11 +2210,19 @@
         "de": "Die Spa-Sause",
         "en": "Suite and Sour"
       },
+      "overview": {
+        "en": "After Mom and Dad win a trip to a resort, they decide to take the kids - but only because they promised to behave."
+      },
       "aired": "2017-01-09",
       "external_ids": {
         "wikidata": "Q114500217"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1019677",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114500217",
@@ -2184,6 +2235,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2199,11 +2253,19 @@
         "de": "Das Baby-Training",
         "en": "Baby Steps"
       },
+      "overview": {
+        "en": "When Clyde thinks his parents are having another baby he goes to Lincoln for help on how to be a great big brother."
+      },
       "aired": "2017-01-10",
       "external_ids": {
         "wikidata": "Q114481293"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1019678",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114481293",
@@ -2216,6 +2278,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2231,11 +2296,19 @@
         "de": "Familien-Zwist",
         "en": "Brawl in the Family"
       },
+      "overview": {
+        "en": "When Lori and Leni both buy the same dress, a fight breaks out leading to Defcon five in the Loud house."
+      },
       "aired": "2017-01-11",
       "external_ids": {
         "wikidata": "Q114501192"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1019679",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114501192",
@@ -2248,6 +2321,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2263,11 +2339,19 @@
         "de": "Eine ganz normale Untote",
         "en": "Back in Black"
       },
+      "overview": {
+        "en": "When Lucy gets a crush on a \"regular and normal\" boy, her sisters give her a makeover."
+      },
       "aired": "2017-01-12",
       "external_ids": {
         "wikidata": "Q114546052"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1019680",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114546052",
@@ -2280,6 +2364,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2295,11 +2382,19 @@
         "de": "Bitte recht freundlich",
         "en": "The Whole Picture"
       },
+      "overview": {
+        "en": "When Lincoln accidentally erases his childhood photos, he & Clyde try to recreate them before Lincoln forgets."
+      },
       "aired": "2017-02-21",
       "external_ids": {
         "wikidata": "Q114532344"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1060412",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114532344",
@@ -2312,6 +2407,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2327,11 +2425,19 @@
         "de": "Keine Chance für Einbrecher",
         "en": "Lock 'n' Loud"
       },
+      "overview": {
+        "en": "After Dad gets upset with the kids for never locking the front door, the kids take home security to the next level."
+      },
       "aired": "2017-02-22",
       "external_ids": {
         "wikidata": "Q114502356"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1060414",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114502356",
@@ -2344,6 +2450,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2359,11 +2468,19 @@
         "de": "Ohne Van und aber",
         "en": "Vantastic Voyage"
       },
+      "overview": {
+        "en": "Sick of their family van always falling apart, the kids decide to try and trick Dad into buying a cool new van."
+      },
       "aired": "2017-02-23",
       "external_ids": {
         "wikidata": "Q114510488"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1060416",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114510488",
@@ -2376,6 +2493,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2391,11 +2511,19 @@
         "de": "Die Verwandlung der Lisa Loud",
         "en": "Making the Grade"
       },
+      "overview": {
+        "en": "When Lincoln's four-year-old sister, Lisa, gets put into his 5th grade class, his social standing is at stake!"
+      },
       "aired": "2017-02-24",
       "external_ids": {
         "wikidata": "Q114552378"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1060417",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114552378",
@@ -2408,6 +2536,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2423,11 +2554,19 @@
         "de": "Der Unglücksrabe",
         "en": "No Such Luck"
       },
+      "overview": {
+        "en": "The sisters think Lincoln is bad luck so they ban him from attending their activities."
+      },
       "aired": "2017-03-13",
       "external_ids": {
         "wikidata": "Q114489280"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1084904",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114489280",
@@ -2440,6 +2579,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2455,11 +2597,19 @@
         "de": "Die Frosch-Befreiung",
         "en": "Frog Wild"
       },
+      "overview": {
+        "en": "When Lincoln finds out his class is dissecting frogs, he and Lana embark on a mission to rescue them."
+      },
       "aired": "2017-03-14",
       "external_ids": {
         "wikidata": "Q114541968"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1084905",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114541968",
@@ -2472,6 +2622,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2487,11 +2640,19 @@
         "de": "Die Bluebell-Schwestern",
         "en": "Patching Things Up"
       },
+      "overview": {
+        "en": "Lola and Lana try out for Bluebell Scouts but discover one of them might be more suited for it."
+      },
       "aired": "2017-03-15",
       "external_ids": {
         "wikidata": "Q114475652"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1084906",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114475652",
@@ -2504,6 +2665,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2519,11 +2683,19 @@
         "de": "Bobby geht fremd",
         "en": "Cheater by the Dozen"
       },
+      "overview": {
+        "en": "When Lincoln and Clyde think Bobby is cheating on Lori they follow him around town gathering evidence."
+      },
       "aired": "2017-03-16",
       "external_ids": {
         "wikidata": "Q114539222"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1084907",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114539222",
@@ -2536,6 +2708,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2551,11 +2726,19 @@
         "de": "Die Ferien-Liste",
         "en": "Kick the Bucket List"
       },
+      "overview": {
+        "en": "Lincoln and Clyde's spring break plans are put in jeopardy when they only have one day to complete their list."
+      },
       "aired": "2017-04-10",
       "external_ids": {
         "wikidata": "Q114552362"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1116663",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114552362",
@@ -2568,6 +2751,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2583,11 +2769,19 @@
         "de": "Die Party-Crasher",
         "en": "Party Down"
       },
+      "overview": {
+        "en": "Lori throws a sophisticated party, but it backfires when her guests don't like what she's planned."
+      },
       "aired": "2017-04-11",
       "external_ids": {
         "wikidata": "Q114487562"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1116664",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114487562",
@@ -2600,6 +2794,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2615,11 +2812,19 @@
         "de": "Der Essens-Aufstand",
         "en": "Fed Up"
       },
+      "overview": {
+        "en": "Tired of monotonous meals, the kids make a plan to sabotage dinner so they can have pizza."
+      },
       "aired": "2017-04-12",
       "external_ids": {
         "wikidata": "Q114494779"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1116665",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114494779",
@@ -2632,6 +2837,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2647,11 +2855,19 @@
         "de": "Der Eierschalen-Schreck",
         "en": "Shell Shock"
       },
+      "overview": {
+        "en": "Lincoln and Ronnie Anne have to take care of an egg baby, but Lincoln doesn't trust her with the fragile egg."
+      },
       "aired": "2017-04-13",
       "external_ids": {
         "wikidata": "Q114530473"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1116666",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114530473",
@@ -2664,6 +2880,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2679,11 +2898,19 @@
         "de": "Die Comic-Helden",
         "en": "Pulp Friction"
       },
+      "overview": {
+        "en": "Lincoln and Clyde submit an Ace Savvy comic to a meet-the-creator contest, but are foiled by a surprising nemesis."
+      },
       "aired": "2017-04-14",
       "external_ids": {
         "wikidata": "Q114459267"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1127663",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114459267",
@@ -2696,6 +2923,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2711,11 +2941,19 @@
         "de": "Das Haustier-Komplott",
         "en": "Pets Peeved"
       },
+      "overview": {
+        "en": "When Lana brings home a new pet, who the kids adore, the four original Loud pets scheme to get rid of him."
+      },
       "aired": "2017-05-15",
       "external_ids": {
         "wikidata": "Q114547502"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1148811",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114547502",
@@ -2728,6 +2966,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2743,11 +2984,19 @@
         "de": "Bitte lächeln",
         "en": "Out of the Picture"
       },
+      "overview": {
+        "en": "Afraid they'll be forgotten, Lincoln and Clyde want to make a splash in the yearbook and crash group photos."
+      },
       "aired": "2017-05-16",
       "external_ids": {
         "wikidata": "Q114483464"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1148812",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114483464",
@@ -2760,6 +3009,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2775,11 +3027,19 @@
         "de": "Der Zimmertausch",
         "en": "Room with a Feud"
       },
+      "overview": {
+        "en": "Seeing his sisters fight with their roommates, Lincoln suggests a room shuffle based on a compatibility test."
+      },
       "aired": "2017-05-17",
       "external_ids": {
         "wikidata": "Q114461017"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1148813",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114461017",
@@ -2792,6 +3052,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2807,11 +3070,19 @@
         "de": "Fauler Zauber",
         "en": "Spell It Out"
       },
+      "overview": {
+        "en": "Tired of her siblings walking all over her, Lucy turns to a spell book once to teach her siblings a lesson."
+      },
       "aired": "2017-05-18",
       "external_ids": {
         "wikidata": "Q114460078"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1148814",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114460078",
@@ -2824,6 +3095,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2839,11 +3113,19 @@
         "de": "Familien-Chaos",
         "en": "The Loudest Mission: Relative Chaos"
       },
+      "overview": {
+        "en": "Ronnie Anne and Bobby visit their crazy, chaotic extended family. Bobby fits in great but Ronnie Anne struggles with the smothering nature of their relatives. Little do they know, their mother has a secret motive."
+      },
       "aired": "2017-05-29",
       "external_ids": {
         "wikidata": "Q114525777"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1178550",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114525777",
@@ -2856,6 +3138,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2871,11 +3156,19 @@
         "de": "Die Spaß-Therapie",
         "en": "Back Out There"
       },
+      "overview": {
+        "en": "Clyde, worried that Lincoln is hung up on Ronnie Anne, tries to cure his post-breakup blues."
+      },
       "aired": "2017-06-12",
       "external_ids": {
         "wikidata": "Q114533521"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1178551",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114533521",
@@ -2888,6 +3181,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2903,11 +3199,19 @@
         "de": "Das Streiche-Paradies",
         "en": "Fool's Paradise"
       },
+      "overview": {
+        "en": "With prankster Luan away at camp for April Fool's Day, the Louds think they should be safe."
+      },
       "aired": "2017-06-13",
       "external_ids": {
         "wikidata": "Q114485455"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1178552",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114485455",
@@ -2920,6 +3224,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -2935,11 +3242,19 @@
         "de": "Lilys erstes Schimpfwort",
         "en": "Potty Mouth"
       },
+      "overview": {
+        "en": "When the kids hear Lily curse, they're worried they have been a bad influence on her."
+      },
       "aired": "2017-06-14",
       "external_ids": {
         "wikidata": "Q114495660"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1178553",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114495660",
@@ -2952,6 +3267,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -3010,12 +3328,20 @@
         "de": "Schluss mit dem Spuk / Die Garagen-Verbannung",
         "en": "ARGGH! You for Real? / Garage Banned"
       },
+      "overview": {
+        "en": "Lincoln and Clyde find out that ARGGH! is coming to town and decide to go to the taping."
+      },
       "aired": "2017-07-24",
       "external_ids": {
         "imdb": "tt7165618",
         "wikidata": "Q114544385"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1221333",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114544385",
@@ -3032,6 +3358,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -3046,11 +3375,19 @@
         "de": "Dads neuer Job",
         "en": "Job Insecurity"
       },
+      "overview": {
+        "en": "Tired of her siblings, Lori moves to the garage, but quickly finds it's more than she bargained for."
+      },
       "aired": "2017-07-25",
       "external_ids": {
         "wikidata": "Q114549052"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1250236",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114549052",
@@ -3063,6 +3400,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -3078,11 +3418,19 @@
         "de": "Wo die Liebe hinfällt",
         "en": "Change of Heart"
       },
+      "overview": {
+        "en": "The kids discover Dad isn't at his old job anymore and worry it might be their fault."
+      },
       "aired": "2017-07-26",
       "external_ids": {
         "wikidata": "Q114543845"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1207618",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114543845",
@@ -3095,6 +3443,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -3110,11 +3461,19 @@
         "de": "Der Gesundheits-Trip",
         "en": "Health Kicked"
       },
+      "overview": {
+        "en": "Clyde, desperate to learn how to act normal around Lori, enlists Leni's help."
+      },
       "aired": "2017-07-27",
       "external_ids": {
         "wikidata": "Q114545222"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1221334",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114545222",
@@ -3127,6 +3486,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -3142,11 +3504,19 @@
         "de": "Lynn gewinnt immer",
         "en": "Lynner Takes All"
       },
+      "overview": {
+        "en": "Worried that Mom and Dad are hurting their health from not being active, the kids encourage them to exercise."
+      },
       "aired": "2017-07-28",
       "external_ids": {
         "wikidata": "Q114511456"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1221335",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114511456",
@@ -3159,6 +3529,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -3206,11 +3579,19 @@
         "de": "Der Meister der Überzeugung",
         "en": "Yes Man"
       },
+      "overview": {
+        "en": "When Mom and Dad meet an impressive family they worry their kids aren't doing enough to ensure successful futures."
+      },
       "aired": "2017-09-19",
       "external_ids": {
         "wikidata": "Q114501259"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1311079",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114501259",
@@ -3223,6 +3604,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -3238,11 +3622,19 @@
         "de": "Freund oder Feind?",
         "en": "Friend or Faux?"
       },
+      "overview": {
+        "en": "The sisters enlist the \"Master of Convincing\" (AKA Lincoln) to teach them how to ask Mom and Dad for money."
+      },
       "aired": "2017-09-20",
       "external_ids": {
         "wikidata": "Q114482836"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1311080",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114482836",
@@ -3255,6 +3647,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -3270,11 +3665,19 @@
         "de": "Die Spaß-Krise",
         "en": "No Laughing Matter"
       },
+      "overview": {
+        "en": "Lisa gets her report card and finds she's failed \"social skills\". To bring up her grade, she must make a friend."
+      },
       "aired": "2017-09-21",
       "external_ids": {
         "wikidata": "Q114546918"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1311081",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114546918",
@@ -3287,6 +3690,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -3370,11 +3776,19 @@
         "de": "Die Leseratten",
         "en": "Read Aloud"
       },
+      "overview": {
+        "en": "Knowing Leni's history of spoiling surprises, the kids don't tell her about Mom's upcoming party."
+      },
       "aired": "2017-10-17",
       "external_ids": {
         "wikidata": "Q114525453"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1321716",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114525453",
@@ -3387,6 +3801,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -3402,11 +3819,19 @@
         "de": "Vertauschte Babys",
         "en": "Not a Loud"
       },
+      "overview": {
+        "en": "The family embarks on a reading challenge at the library, but Lola refuses to participate."
+      },
       "aired": "2017-10-18",
       "external_ids": {
         "wikidata": "Q114509341"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1321717",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114509341",
@@ -3419,6 +3844,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -4897,12 +5325,20 @@
         "de": "Freundschaft mit den Casagrandes",
         "en": "Friended! with the Casagrandes"
       },
+      "overview": {
+        "en": "Ronnie Anne makes friends with Sid, a girl whose family wants to rent the apartment upstairs. When it looks like another couple might get it first, the girls resort to sabotage to try and dissuade them."
+      },
       "aired": "2019-05-27",
       "external_ids": {
         "imdb": "tt10323120",
         "wikidata": "Q114473616"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1655808",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114473616",
@@ -4919,6 +5355,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -4933,11 +5372,19 @@
         "de": "Die Energiesparer",
         "en": "Power Play with the Casagrandes"
       },
+      "overview": {
+        "en": "When a high utility bill threatens Hector and Rosa's annual trip, Ronnie Anne spearheads an effort to lower usage."
+      },
       "aired": "2019-06-10",
       "external_ids": {
         "wikidata": "Q114516679"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1662307",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114516679",
@@ -4950,6 +5397,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -4965,11 +5415,19 @@
         "de": "Der geheime Raum",
         "en": "Room for Improvement with the Casagrandes"
       },
+      "overview": {
+        "en": "Desperate for their own space, Ronnie Anne and Sid find a hidden room and try to keep it from the other tenants."
+      },
       "aired": "2019-06-11",
       "external_ids": {
         "wikidata": "Q114551844"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1662308",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114551844",
@@ -4982,6 +5440,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -4997,11 +5458,19 @@
         "de": "Das große Vorbild",
         "en": "Roll Model with the Casagrandes"
       },
+      "overview": {
+        "en": "When Carl witnesses Ronnie Anne save a dog, he becomes obsessed with being just like his newfound hero."
+      },
       "aired": "2019-06-12",
       "external_ids": {
         "wikidata": "Q114489560"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1662309",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114489560",
@@ -5014,6 +5483,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -5029,11 +5501,19 @@
         "de": "Serien-Fieber",
         "en": "No Show with the Casagrandes"
       },
+      "overview": {
+        "en": "Ronnie Anne secretly starts watching her family's favorite telenovela after refusing to watch it with them."
+      },
       "aired": "2019-06-13",
       "external_ids": {
         "wikidata": "Q114507655"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1662310",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114507655",
@@ -5046,6 +5526,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -5061,11 +5544,19 @@
         "de": "Lampenfieber",
         "en": "Face the Music with the Casagrandes"
       },
+      "overview": {
+        "en": "When Ronnie Anne discovers that each family member will perform at Hector's birthday, she turns to Sid for help."
+      },
       "aired": "2019-06-17",
       "external_ids": {
         "wikidata": "Q114544536"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1662311",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114544536",
@@ -5078,6 +5569,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -5093,11 +5587,19 @@
         "de": "Die Streiche-Schlacht",
         "en": "Pranks for the Memories with the Casagrandes"
       },
+      "overview": {
+        "en": "Ronnie Anne's attempts to bond with her cool older cousin Carlota lead to a prank war against the boy cousins."
+      },
       "aired": "2019-06-18",
       "external_ids": {
         "wikidata": "Q114552377"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1662312",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114552377",
@@ -5110,6 +5612,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -5125,11 +5630,19 @@
         "de": "Der Laden-Kampf",
         "en": "Store Wars with the Casagrandes"
       },
+      "overview": {
+        "en": "When a fancy grocery store opens on the block, Bobby rallies the family to do everything they can to compete."
+      },
       "aired": "2019-06-19",
       "external_ids": {
         "wikidata": "Q114537912"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1662313",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114537912",
@@ -5142,6 +5655,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -5157,11 +5673,19 @@
         "de": "Wrestling-Fieber",
         "en": "Lucha Fever with the Casagrandes"
       },
+      "overview": {
+        "en": "Ronnie Anne fakes being sick to watch a Lucha Libre match, which proves to be more difficult than anticipated."
+      },
       "aired": "2019-06-20",
       "external_ids": {
         "wikidata": "Q114508759"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1662314",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114508759",
@@ -5174,6 +5698,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -5189,11 +5716,19 @@
         "de": "Gestrandet",
         "en": "Washed Up"
       },
+      "overview": {
+        "en": "The Louds rent a boat for a relaxing day trip on the lake, but the family ends up marooned on a desert island."
+      },
       "aired": "2019-07-15",
       "external_ids": {
         "wikidata": "Q114464204"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1675719",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114464204",
@@ -5206,6 +5741,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -5221,11 +5759,19 @@
         "de": "Der Rezepte-Diebstahl",
         "en": "Recipe for Disaster"
       },
+      "overview": {
+        "en": "Lincoln and Clyde (as Ace and Jack) investigate when they discover a frozen food company using Dad's recipes. Guest Star: Philece Sampler"
+      },
       "aired": "2019-07-16",
       "external_ids": {
         "wikidata": "Q114535335"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1675735",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114535335",
@@ -5238,6 +5784,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -5253,11 +5802,19 @@
         "de": "Geschenkestress",
         "en": "Present Tense"
       },
+      "overview": {
+        "en": "Convinced that their scrapbook isn't good enough for Dad's birthday, the Loud kids seek out the perfect gift."
+      },
       "aired": "2019-07-17",
       "external_ids": {
         "wikidata": "Q114498853"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1675739",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114498853",
@@ -5270,6 +5827,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -5285,11 +5845,19 @@
         "de": "Eiszeit",
         "en": "Any Given Sundae"
       },
+      "overview": {
+        "en": "Lily hears the parents mention ice cream if the kids are good, so she uses baby smarts to avert sibling disasters."
+      },
       "aired": "2019-07-18",
       "external_ids": {
         "wikidata": "Q114494378"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1675744",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114494378",
@@ -5302,6 +5870,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -5317,12 +5888,20 @@
         "de": "Das Freundschafts-Grab / Chefin auf Zeit",
         "en": "A Grave Mistake / Leader of the Rack"
       },
+      "overview": {
+        "en": "Lucy faces off against her friend Haiku to become the new president of the Young Morticians' Club at school."
+      },
       "aired": "2019-09-02",
       "external_ids": {
         "imdb": "tt10850916",
         "wikidata": "Q114511090"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1702445",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114511090",
@@ -5338,6 +5917,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -6253,12 +6835,20 @@
         "de": "Alles auf Neu!",
         "en": "Schooled!"
       },
+      "overview": {
+        "en": "Lincoln tries to swap middle school classes after being separated from the gang, but ends up being transferred to Canada. Lori doesn't fit in on any of the college dorm floors. Mom and Dad rush to potty train Lily for preschool."
+      },
       "aired": "2020-09-11",
       "external_ids": {
         "imdb": "tt12999402",
         "wikidata": "Q114492694"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1921311",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114492694",
@@ -6275,6 +6865,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.de": {
           "source": "wikidata"
         },
@@ -6289,12 +6882,20 @@
         "de": "Ein neuer Boss im Haus / Teuflische Nachbarn",
         "en": "The Boss Maybe / Family Bonding"
       },
+      "overview": {
+        "en": "Now the oldest in the house, Leni struggles to follow in Lori's footsteps as the family's babysitter."
+      },
       "aired": "2020-09-18",
       "external_ids": {
         "imdb": "tt12999408",
         "wikidata": "Q114510697"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1921312",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114510697",
@@ -6310,6 +6911,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -7265,12 +7869,20 @@
         "de": "Der Meisterkoch / Der Doppel-Moppel-Eisbecher",
         "en": "Don't Escar-go / Double Trouble"
       },
+      "overview": {
+        "en": "When Clyde has an opportunity to study cooking in France, the gang tries to keep him closer to home."
+      },
       "aired": "2022-03-11",
       "external_ids": {
         "imdb": "tt16195916",
         "wikidata": "Q114528433"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2306943",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q114528433",
@@ -7286,6 +7898,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.de": {
           "source": "wikidata"
@@ -8348,11 +8963,19 @@
       "title": {
         "en": "Waking History"
       },
+      "overview": {
+        "en": "Eager to uncover secrets from the past, Lisa uses her technology to wake up a frozen caveman."
+      },
       "aired": "2023-05-17",
       "external_ids": {
         "wikidata": "Q123996180"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2539479",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q123996180",
@@ -8366,6 +8989,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -8376,11 +9002,19 @@
       "title": {
         "en": "Pranks Fore Nothing"
       },
+      "overview": {
+        "en": "To win the prank war between Fairway University and their rival Par College, Lori recruits the help of Luan."
+      },
       "aired": "2023-05-18",
       "external_ids": {
         "wikidata": "Q123996194"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2539480",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q123996194",
@@ -8394,6 +9028,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -8404,11 +9041,19 @@
       "title": {
         "en": "Child's Play"
       },
+      "overview": {
+        "en": "Luna and the Moon Goats try to become a kiddie band in order to raise enough money for new equipment."
+      },
       "aired": "2023-05-22",
       "external_ids": {
         "wikidata": "Q123996209"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2541273",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q123996209",
@@ -8422,6 +9067,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -8432,11 +9080,19 @@
       "title": {
         "en": "Force of Habits"
       },
+      "overview": {
+        "en": "When Leni mentions an annoying habit of her new boyfriend Gavin, Lori and Luna start to notice their partners' habits."
+      },
       "aired": "2023-05-23",
       "external_ids": {
         "wikidata": "Q123996222"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2541274",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q123996222",
@@ -8450,6 +9106,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -8460,11 +9119,19 @@
       "title": {
         "en": "Candy Crushed"
       },
+      "overview": {
+        "en": "Lola struggles to dampen her sweet tooth when mom challenges her to go an entire week without added sugar."
+      },
       "aired": "2023-05-24",
       "external_ids": {
         "wikidata": "Q123996238"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2541275",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q123996238",
@@ -8478,6 +9145,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -8488,11 +9158,19 @@
       "title": {
         "en": "Master of Delusion"
       },
+      "overview": {
+        "en": "Lincoln strives to impress the Amazing Brailster when he's chosen to be his assistant at the Illusion Chateau."
+      },
       "aired": "2023-05-25",
       "external_ids": {
         "wikidata": "Q123996249"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2541276",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q123996249",
@@ -8505,6 +9183,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -9244,11 +9925,19 @@
       "title": {
         "en": "Riddle School"
       },
+      "overview": {
+        "en": "When Lily accidentally trades Eunice away, she must get her back before Lola gets home."
+      },
       "aired": "2024-06-05",
       "external_ids": {
         "wikidata": "Q125972242"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2881813",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q125972242",
@@ -9261,6 +9950,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -9412,11 +10104,19 @@
       "title": {
         "en": "Only Mime Will Tell"
       },
+      "overview": {
+        "en": "For her try-out for the Varsity Mime Team, Luan must be silent for an entire day."
+      },
       "aired": "2024-06-17",
       "external_ids": {
         "wikidata": "Q126363859"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2902831",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q126363859",
@@ -9430,6 +10130,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -9440,11 +10143,19 @@
       "title": {
         "en": "The Winning Spirit"
       },
+      "overview": {
+        "en": "Afraid of failing her PE exam again, Lucy recruits the Morticians Club to help her pass."
+      },
       "aired": "2024-06-18",
       "external_ids": {
         "wikidata": "Q126363863"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2902832",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q126363863",
@@ -9458,6 +10169,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -9468,11 +10182,19 @@
       "title": {
         "en": "InTODDnito"
       },
+      "overview": {
+        "en": "When Darcy's birthday party falls on the same day as one of Lisa's hero scientist's talks, Lisa sends Todd in her place to the party."
+      },
       "aired": "2024-06-19",
       "external_ids": {
         "wikidata": "Q126363876"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2902833",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q126363876",
@@ -9486,6 +10208,9 @@
         "external_ids.wikidata": {
           "source": "wikidata"
         },
+        "overview.en": {
+          "source": "tvmaze"
+        },
         "title.en": {
           "source": "wikidata"
         }
@@ -9496,11 +10221,19 @@
       "title": {
         "en": "Weather or Not"
       },
+      "overview": {
+        "en": "Flip sees a lucrative business opportunity when he discovers Nacho has the ability to predict the weather."
+      },
       "aired": "2024-06-20",
       "external_ids": {
         "wikidata": "Q126363888"
       },
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "2902834",
+          "retrieved": "2026-12-12"
+        },
         {
           "source": "wikidata",
           "id": "Q126363888",
@@ -9513,6 +10246,9 @@
         },
         "external_ids.wikidata": {
           "source": "wikidata"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         },
         "title.en": {
           "source": "wikidata"
@@ -11015,9 +11751,19 @@
   },
   "sources": [
     {
+      "source": "tvmaze",
+      "id": "6405",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikidata",
       "id": "Q20642692",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:The Loud House logo.svg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:ar",
@@ -11193,6 +11939,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "networks": {
       "source": "wikidata"

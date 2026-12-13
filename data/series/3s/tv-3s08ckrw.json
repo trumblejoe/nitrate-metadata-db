@@ -81,6 +81,16 @@
     "drama"
   ],
   "homepage": "https://www.fxnetworks.com/shows/pose",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Pose (Ryan Murphy TV series) logo.svg",
+      "license": "Public domain",
+      "author": "Ryan Murphy Television",
+      "width": 1200,
+      "height": 412
+    }
+  ],
   "external_ids": {
     "imdb": "tt7562112",
     "tmdb": "79084",
@@ -1056,6 +1066,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Pose (Ryan Murphy TV series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "يشير إلى",
       "retrieved": "2026-12-07"
@@ -1184,6 +1199,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

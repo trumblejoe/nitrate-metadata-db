@@ -88,6 +88,16 @@
     "romance"
   ],
   "homepage": "https://www.bbc.co.uk/programmes/p089g8rs",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Normal People.svg",
+      "license": "Public domain",
+      "author": "BBC Three / Hulu / Element Pictures",
+      "width": 512,
+      "height": 146
+    }
+  ],
   "external_ids": {
     "imdb": "tt9059760",
     "tmdb": "89905",
@@ -482,6 +492,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Normal People.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "أناس عاديون (مسلسل)",
       "retrieved": "2026-12-06"
@@ -610,6 +625,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

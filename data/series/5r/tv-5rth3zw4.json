@@ -152,6 +152,16 @@
   ],
   "runtime_minutes": 22,
   "homepage": "http://www.cbs.com/primetime/raymond.html",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Everybody Loves Raymond logo.svg",
+      "license": "Public domain",
+      "author": "CBS Television Distribution",
+      "width": 1260,
+      "height": 512
+    }
+  ],
   "external_ids": {
     "imdb": "tt0115167",
     "tmdb": "2140",
@@ -13002,6 +13012,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Everybody Loves Raymond logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "الجميع يحب رايموند (مسلسل)",
       "retrieved": "2026-12-07"
@@ -13145,6 +13160,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

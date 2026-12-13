@@ -189,6 +189,23 @@
     "drama"
   ],
   "homepage": "https://www.warnerbros.com/movies/300",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "300 Logo.svg",
+      "license": "Public domain",
+      "author": "Warner Bros. Pictures / Legendary Pictures",
+      "width": 18221,
+      "height": 10766
+    }
+  ],
+  "content_ratings": {
+    "DE": "16",
+    "DK": "15",
+    "FR": "12",
+    "NL": "16",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt0416449",
     "tmdb": "1271",
@@ -319,6 +336,11 @@
     {
       "source": "wikidata",
       "id": "Q131390",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:300 Logo.svg",
       "retrieved": "2026-12-12"
     },
     {
@@ -461,6 +483,21 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -481,6 +518,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

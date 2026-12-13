@@ -38,6 +38,16 @@
   "gender": "male",
   "birth_date": "1957-06-22",
   "birth_place": "Zaporizhzhia",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "G.Vasilyev 2017.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Evva2207",
+      "width": 3412,
+      "height": 4556
+    }
+  ],
   "external_ids": {
     "wikidata": "Q4104588"
   },
@@ -46,6 +56,11 @@
       "source": "wikidata",
       "id": "Q4104588",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:G.Vasilyev 2017.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -60,6 +75,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

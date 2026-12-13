@@ -18,6 +18,16 @@
     }
   ],
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "David Greaves, director, at the world premiere of Once Upon a Time in Harlem during the 2026 Sundance Film Festival.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "LaShawnda Jones",
+      "width": 3945,
+      "height": 4000
+    }
+  ],
   "external_ids": {
     "imdb": "nm1057443",
     "wikidata": "Q137587979"
@@ -26,6 +36,11 @@
     {
       "source": "wikidata",
       "id": "Q137587979",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:David Greaves, director, at the world premiere of Once Upon a Time in Harlem during the 2026 Sundance Film Festival.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -38,6 +53,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

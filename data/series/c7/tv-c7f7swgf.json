@@ -87,6 +87,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "https://www.freeform.com/show/c9a40fb7-e5b2-4f97-9207-4c0abc0e63b3",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Switch at Birth (ABC Family television series) logo.svg",
+      "license": "Public domain",
+      "author": "ABC Family",
+      "width": 963,
+      "height": 344
+    }
+  ],
   "external_ids": {
     "imdb": "tt1758772",
     "tmdb": "37632",
@@ -6206,6 +6216,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Switch at Birth (ABC Family television series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "بدلتا عند الولادة (مسلسل تلفزيوني)",
       "retrieved": "2026-12-07"
@@ -6344,6 +6359,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

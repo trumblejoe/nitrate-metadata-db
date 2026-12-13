@@ -90,6 +90,16 @@
     "comedy"
   ],
   "runtime_minutes": 30,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Steven Spielberg Presents Tiny Toon Adventures logo.svg",
+      "license": "Public domain",
+      "author": "Amblin Televison & Warner Bros. Animation",
+      "width": 300,
+      "height": 181
+    }
+  ],
   "external_ids": {
     "imdb": "tt0098929",
     "tmdb": "1830",
@@ -4569,6 +4579,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Steven Spielberg Presents Tiny Toon Adventures logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "تايني تون",
       "retrieved": "2026-12-07"
@@ -4714,6 +4729,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

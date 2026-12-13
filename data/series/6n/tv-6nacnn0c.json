@@ -283,6 +283,16 @@
   ],
   "runtime_minutes": 43,
   "homepage": "https://www.cbs.com/primetime/csi_ny/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "CSI NY.svg",
+      "license": "Public domain",
+      "author": "The original uploader was Wikijunkie at German Wikipedia .",
+      "width": 567,
+      "height": 137
+    }
+  ],
   "external_ids": {
     "imdb": "tt0395843",
     "tmdb": "2458",
@@ -10704,6 +10714,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:CSI NY.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "سي إس آي: نيويورك",
       "retrieved": "2026-12-06"
@@ -10862,6 +10877,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

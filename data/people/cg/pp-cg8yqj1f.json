@@ -13,6 +13,16 @@
   },
   "gender": "female",
   "birth_place": "United States",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Laurie McCarthy (14770334365) (cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Gage Skidmore from Peoria, AZ, United States of America",
+      "width": 4493,
+      "height": 2995
+    }
+  ],
   "external_ids": {
     "imdb": "nm0565220",
     "tmdb": "1181350",
@@ -23,6 +33,11 @@
       "source": "wikidata",
       "id": "Q66439776",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Laurie McCarthy (14770334365) (cropped).jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -40,6 +55,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

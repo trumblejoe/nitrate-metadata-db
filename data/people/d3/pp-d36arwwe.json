@@ -29,6 +29,16 @@
   "gender": "female",
   "birth_date": "2009-02-24",
   "birth_place": "Cheonan",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "2017 KBS연기대상 레드카펫 이한서 (1).png",
+      "license": "CC BY 3.0",
+      "author": "뉴스인스타",
+      "width": 377,
+      "height": 412
+    }
+  ],
   "external_ids": {
     "imdb": "nm8117817",
     "tmdb": "2159391",
@@ -39,6 +49,11 @@
       "source": "wikidata",
       "id": "Q28515795",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:2017 KBS연기대상 레드카펫 이한서 (1).png",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -59,6 +74,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

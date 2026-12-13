@@ -14,6 +14,16 @@
   "gender": "male",
   "birth_date": "1978-06-05",
   "birth_place": "Louny",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "58th Karlovy Vary International Film Festival, Waves 09 (cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jan Beránek",
+      "width": 2413,
+      "height": 3218
+    }
+  ],
   "external_ids": {
     "imdb": "nm2001941",
     "tmdb": "1179809",
@@ -23,6 +33,11 @@
     {
       "source": "wikidata",
       "id": "Q14806833",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:58th Karlovy Vary International Film Festival, Waves 09 (cropped).jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -44,6 +59,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

@@ -96,6 +96,16 @@
   ],
   "runtime_minutes": 45,
   "homepage": "https://www.batesmotel.com",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Bates Motel (Universal Television series) logo.svg",
+      "license": "Public domain",
+      "author": "Universal Television",
+      "width": 1236,
+      "height": 582
+    }
+  ],
   "external_ids": {
     "imdb": "tt2188671",
     "tmdb": "46786",
@@ -3328,6 +3338,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Bates Motel (Universal Television series) logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "نزل بيتس (مسلسل)",
       "retrieved": "2026-12-06"
@@ -3476,6 +3491,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"

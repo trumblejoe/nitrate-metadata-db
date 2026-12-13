@@ -22,6 +22,16 @@
   "gender": "female",
   "birth_date": "1965-08-09",
   "birth_place": "Vienna",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "20160318 Dancing Stars 9036.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Ailura",
+      "width": 1767,
+      "height": 2655
+    }
+  ],
   "external_ids": {
     "imdb": "nm0678854",
     "tmdb": "1334662",
@@ -32,6 +42,11 @@
       "source": "wikidata",
       "id": "Q84707",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:20160318 Dancing Stars 9036.jpg",
+      "retrieved": "2026-12-12"
     }
   ],
   "provenance": {
@@ -52,6 +67,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

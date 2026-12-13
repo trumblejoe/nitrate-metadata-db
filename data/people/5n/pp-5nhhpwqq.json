@@ -10,6 +10,16 @@
     }
   ],
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Chucky WonderCon 2024 28.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Chris Roth",
+      "width": 3446,
+      "height": 2300
+    }
+  ],
   "external_ids": {
     "imdb": "nm10893920",
     "tmdb": "3489398",
@@ -19,6 +29,11 @@
     {
       "source": "wikidata",
       "id": "Q124708989",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Chucky WonderCon 2024 28.jpg",
       "retrieved": "2026-12-12"
     }
   ],
@@ -34,6 +49,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

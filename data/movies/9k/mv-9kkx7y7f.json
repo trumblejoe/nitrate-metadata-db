@@ -167,6 +167,31 @@
     "drama",
     "history"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Schindlers List logo.png",
+      "license": "Public domain",
+      "author": "DaftClub",
+      "width": 526,
+      "height": 115
+    }
+  ],
+  "content_ratings": {
+    "BR": "16",
+    "DE": "12",
+    "DK": "16",
+    "ES": "16",
+    "FR": "U",
+    "GB": "15",
+    "HU": "16",
+    "JP": "R15+",
+    "KR": "15",
+    "MX": "B-15",
+    "NL": "12",
+    "RO": "AG",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt0108052",
     "tmdb": "424",
@@ -309,6 +334,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Schindlers List logo.png",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "قائمة شندلر (فلم)",
       "retrieved": "2026-12-12"
@@ -448,6 +478,45 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -465,6 +534,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

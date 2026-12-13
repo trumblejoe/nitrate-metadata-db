@@ -24,6 +24,16 @@
   "biography": {
     "en": "Mimi Pond is an American cartoonist, comics artist, illustrator, humorist, and writer."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Mimi Pond.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Rolf Lindby",
+      "width": 2250,
+      "height": 3200
+    }
+  ],
   "external_ids": {
     "imdb": "nm0690347",
     "tmdb": "1216652",
@@ -34,6 +44,11 @@
       "source": "wikidata",
       "id": "Q3178504",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Mimi Pond.jpg",
+      "retrieved": "2026-12-12"
     },
     {
       "source": "wikipedia:en",
@@ -59,6 +74,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

@@ -122,6 +122,16 @@
   ],
   "runtime_minutes": 60,
   "homepage": "https://www.hbo.com/the-wire",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Wire logo.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 1024,
+      "height": 373
+    }
+  ],
   "external_ids": {
     "imdb": "tt0306414",
     "tmdb": "1438",
@@ -4638,6 +4648,11 @@
       "retrieved": "2026-12-07"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:The Wire logo.svg",
+      "retrieved": "2026-12-12"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "ذا واير (مسلسل)",
       "retrieved": "2026-12-06"
@@ -4791,6 +4806,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "last_aired": {
       "source": "wikidata"
