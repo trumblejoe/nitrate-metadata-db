@@ -1,0 +1,51 @@
+{
+  "id": "pp-xx6bq1bc",
+  "name": {
+    "id": "Paul Grimstad"
+  },
+  "gender": "male",
+  "birth_date": "1973",
+  "biography": {
+    "en": "Paul Grimstad is an American writer, musician, academic and actor. He is currently Senior Lecturer in the Humanities Program at Yale University."
+  },
+  "external_ids": {
+    "imdb": "nm2563293",
+    "tmdb": "239580",
+    "wikidata": "Q133596666"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q133596666",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Paul Grimstad",
+      "retrieved": "2026-12-13"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.id": {
+      "source": "wikidata"
+    }
+  }
+}
