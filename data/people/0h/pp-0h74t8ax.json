@@ -32,6 +32,7 @@
   ],
   "gender": "female",
   "birth_date": "1975-08-15",
+  "birth_place": "Petaling Jaya",
   "biography": {
     "en": "Adele Lim is a Malaysian screenwriter, producer, and director. After an early career in television, she achieved wider recognition for co-writing Crazy Rich Asians (2018), which was notably the first film by a major Hollywood studio to feature a majority cast of Asian descent in a modern setting since 1993's The Joy Luck Club."
   },
@@ -54,7 +55,7 @@
     {
       "source": "wikidata",
       "id": "Q56209288",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-13"
     },
     {
       "source": "wikimedia-commons",
@@ -72,6 +73,9 @@
       "source": "wikipedia:en"
     },
     "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
       "source": "wikidata"
     },
     "external_ids.imdb": {
