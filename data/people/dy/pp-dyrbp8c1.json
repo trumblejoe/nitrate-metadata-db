@@ -22,6 +22,13 @@
     "tr": "Clotilde Mollet",
     "zh": "可洛蒂德·莫勒"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "克洛蒂德·莫勒"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1963-04-09",
   "birth_place": "Paris",
   "biography": {
@@ -46,7 +53,7 @@
     {
       "source": "wikidata",
       "id": "Q2979699",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-13"
     },
     {
       "source": "wikimedia-commons",
@@ -76,6 +83,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "images": {
@@ -139,6 +149,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
