@@ -1,0 +1,602 @@
+{
+  "id": "mv-e9adkh59",
+  "title": {
+    "ar": "هروب الدجاج",
+    "cs": "Slepičí úlet",
+    "da": "Flugten fra Hønsegården",
+    "de": "Chicken Run – Hennen rennen",
+    "el": "Οι Κότες το`Σκασαν",
+    "en": "Chicken Run",
+    "fi": "Kananlento",
+    "he": "מרד התרנגולים",
+    "hi": "चिकन भागो",
+    "hu": "Csibefutam",
+    "it": "Galline in fuga",
+    "ja": "チキンラン",
+    "ko": "치킨 런",
+    "nb": "Flukten fra hønsegården",
+    "pl": "Uciekające kurczaki",
+    "pt": "A Fuga das Galinhas",
+    "ru": "Побег из курятника",
+    "sv": "Flykten från hönsgården",
+    "th": "ชิคเก้น รัน วิ่ง...สู้...กระต๊ากสนั่นโลก",
+    "tr": "Tavuklar Firarda",
+    "uk": "Втеча з курника",
+    "vi": "Phi đội gà bay",
+    "zh": "咪走雞",
+    "zh-Hant": "咪走雞"
+  },
+  "original_language": "en",
+  "aliases": [
+    {
+      "lang": "es",
+      "title": "Chicken Run: evasion en la granja"
+    },
+    {
+      "lang": "es",
+      "title": "Chicken Run: evasión en la granja"
+    },
+    {
+      "lang": "es",
+      "title": "Chicken Run Evasion en la Granja"
+    },
+    {
+      "lang": "fr",
+      "title": "Poulets en fuite"
+    },
+    {
+      "lang": "de",
+      "title": "Chicken Run - Hennen rennen"
+    },
+    {
+      "lang": "de",
+      "title": "Hennen rennen"
+    },
+    {
+      "lang": "pt",
+      "title": "Chicken run"
+    },
+    {
+      "lang": "ru",
+      "title": "Chicken run"
+    },
+    {
+      "lang": "ru",
+      "title": "Куриный побег"
+    },
+    {
+      "lang": "ar",
+      "title": "تشيكن رن"
+    },
+    {
+      "lang": "th",
+      "title": "วิ่งสูกระต๊ากสนั่นโลก"
+    },
+    {
+      "lang": "vi",
+      "title": "Chicken run"
+    },
+    {
+      "lang": "ko",
+      "title": "치킨런"
+    },
+    {
+      "lang": "zh",
+      "title": "落跑雞"
+    }
+  ],
+  "overview": {
+    "ar": "هروب الدجاج (الإنجليزية: Chicken Run تشيكن رن) هو فيلم رسوم متحركة بريطاني من إنتاج عام 2000 صدر عن إستديوهات أردمان للرسوم المتحركة التي قامت بإنتاج فيلم والاس وغروميت: لعنة الأرنب المستذئب الذي فاز بجائزة الأوسكار للعام 2005.",
+    "cs": "Slepičí úlet (v anglickém originále Chicken Run) je stop motion animovaný film z roku 2000 od DreamWorks Pictures. Film režírovali Nick Park a Peter Lord.",
+    "da": "Flugten fra Hønsegården (engelsk: Chicken Run) er en britisk-amerikansk stop-motion animationsfilm fra 2000 instrueret af Nick Park. Filmen fik gode anmeldelser og har en rating på 97% på Rotten Tomatoes på baggrund af 157 anmeldelser, og har 88/100 på MetaCritic. Den indspillede for over $224 mio. mod et budget på $40 mio. og modtog flere filmpriser og var bl.a. nomineret til to BAFTAs.",
+    "de": "Chicken Run – Hennen rennen ist ein britischer Knetanimationsfilm aus dem Jahr 2000. Er wurde von Aardman Animations in Zusammenarbeit mit DreamWorks Pictures produziert.",
+    "el": "Οι Κότες το 'Σκασαν (πρωτότυπος αγγλικός τίτλος: Chicken Run) είναι ταινία κινουμένων σχεδίων stop-motion του 2000 σε παραγωγή από τις Pathé, Aardman Animations, και DreamWorks Animation. Σκηνοθετήθηκε από τους Πίτερ Λορντ και Νικ Παρκ από σενάριο του Κάρεϊ Κιρκπάτρικ. Πρωταγωνιστούν οι φωνές των Τζούλια Σαγουάλα, Μελ Γκίμπσον, Τόνι Χέιγκαρθ, Μιράντα Ρίτσαρντσον, Φιλ Ντάνιελς, Λιν Φέργκιουσον, Τίμοθι Σπολ, Ιμέλντα Στόντον, και Μπέντζαμιν Γουίτροου.",
+    "en": "Chicken Run is a 2000 stop motion animated adventure comedy film directed by Peter Lord and Nick Park and written by Karey Kirkpatrick from an original story by Lord and Park. Produced by Aardman Features in collaboration with Pathé and DreamWorks Animation, it is Aardman's first feature-length film. The film stars the voices of Julia Sawalha, Mel Gibson, Tony Haygarth, Miranda Richardson, Phil Daniels, Lynn Ferguson, Timothy Spall, Imelda Staunton, and Benjamin Whitrow. Set in the countryside of Yorkshire, the film centres on a group of British anthropomorphic chickens in an oppressive egg farm who see an American rooster named Rocky Rhodes as their only hope for escape.",
+    "es": "Chicken Run (titulada Pollitos en fuga en Hispanoamérica, y Chicken Run: Evasión en la granja en España) es una película británica-estadounidense de comedia de aventuras y animación en stop motion del año 2000 hecha por los estudios Aardman Animations (mismo estudio productor de Wallace y Gromit) y dirigida por Peter Lord y Nick Park. Fue el primer largometraje de Aardman Animations y la primera producida en asociación con DreamWorks Animation, que cofinanció y distribuyó la película. Ambientada en Yorkshire, Inglaterra en 1954, la película narra las aventuras de un grupo de gallinas en su eterno intento por escapar de una granja, hasta que dentro de sus camino encuentran con un torpe gallo llamado Rocky que les promete ayudarlas a escapar.",
+    "fi": "Kananlento (engl. Chicken Run) on vuonna 2000 ensi-iltansa saanut vaha-animaatio. Elokuvan ovat ohjanneet Peter Lord ja Nick Park. Ääninäyttelijöinä ovat muun muassa Mel Gibson ja Julia Sawalha.",
+    "fr": "Chicken Run, ou Poulets en fuite au Québec, est un film d'animation en volume franco-américano-britannique réalisé par Nick Park et Peter Lord sur un scénario signé par Karey Kirkpatrick basé sur une histoire originale de Nick Park et de Peter Lord. Il est sorti en 2000.",
+    "he": "מרד התרנגולים (באנגלית: Chicken Run) הוא סרט קומדיה משפחתית בריטי בסטופ מושן של ארדמן אנימציות ודרימוורקס אנימציות מ-2000. הסרט בוים על ידי פיטר לורד וניק פארק, נכתב על ידי קארי קירקפטריק והופק על ידי פיטר לורד, ניק פארק ודוד ספרוקסטון.",
+    "hi": "चिकन भागो (अंग्रेज़ी: Chicken Run) 2000 की एक एनिमेटेड साहसिक कॉमेडी फिल्म है। यह फिल्म ड्रीमवर्क्स ऐनिमेशन और आर्डमैन एनिमेशन द्वारा बनाया गई है, और ड्रीमवर्क्स पिक्चर्स द्वारा वितरित की गई है। फ़िल्म पीटर लॉर्ड और निक पार्क द्वारा निर्देशित और केरी किर्कपैट्रिक द्वारा लिखी गई है।",
+    "hu": "A Csibefutam (eredeti cím: Chicken Run) 2000-ben bemutatott amerikai–brit gyurmafilm, amely a 4. DreamWorks-film. Az animációs játékfilm rendezői Peter Lord és Nick Park, producerei Peter Lord, Nick Park és David Sproxton. A forgatókönyvet Karey Kirkpatrick írta, a zenéjét Harry Gregson-Williams és John Powell szerezte. A mozifilm a DreamWorks Animation, az Aardman Animations és a Pathé gyártásában készült, és ugyancsak a DreamWorks Pictures forgalmazásában jelent meg. Műfaja drámai kalandos filmvígjáték.",
+    "id": "Chicken Run adalah film animasi Britania Raya tahun 2000 yang dibuat oleh studio Aardman Animations (yang juga memproduksi film pemenang Oscar Wallace and Gromit). Chicken Run menceritakan kisah sekelompok ayam yang berusaha melarikan diri sebelum pemilik mereka, Mr. Tweedy dan istrinya, menjadikan mereka pai ayam.",
+    "it": "Galline in fuga (Chicken Run) è un film d'animazione in stop-motion del 2000 prodotto e diretto da Peter Lord e Nick Park.",
+    "ja": "『チキンラン』（Chicken Run）は、2000年にアードマン・アニメーションズのニック・パークがドリームワークスの元で制作したストップモーション・アニメーション映画。",
+    "ko": "《치킨 런》(영어: Chicken Run)은 2000년 개봉된 영국과 미국의 애니메이션 영화이다. 아드먼 애니메이션의 첫 장편 영화인 이 영화는 피터 로드와 닉 파크가 감독하고 캐리 커크패트릭이 각본을 맡았으며 로드와 파크의 원작을 바탕으로 했다. 영화에는 줄리아 사왈라, 멜 깁슨, 토니 헤이가스, 미란다 리처드슨, 필 다니엘스, 린 퍼거슨, 티모시 스폴, 이멜다 스턴튼 및 벤저민 위트로가 성우로 출연한다. 요크셔 시골을 배경으로 하는 이 줄거리는 주인이 닭 파이를 만들고 싶어 할 때 농장에서 탈출할 수 있는 유일한 희망으로 로키 로즈(Rocky Rhodes)라는 이름의 미국 수탉을 보는 영국의 의인화된 닭 그룹에 중점을 두고 있다.",
+    "nb": "Flukten fra hønsegården er en britisk-amerikansk Oscar-nominert stop-motion-animasjonsfilm fra 2000.",
+    "nl": "Chicken Run is een Britse animatiefilm uit 2000 geregisseerd door Peter Lord en Nick Park. De stemmen worden ingesproken door onder anderen Phil Daniels, Lynn Ferguson en Mel Gibson.",
+    "pl": "Uciekające kurczaki (ang. Chicken Run) – brytyjski pełnometrażowy film stop motion z 2000 roku, produkcji Aardman Animations, w reżyserii Nicka Parka i Petera Lorda. W 2022 r. ogłoszono kontynuację filmu pod nazwą „Chicken Run: Dawn of the Nugget”, której premierę przewidziano na 2023 r. w serwisie streamingowym Netflix",
+    "pt": "Chicken Run (bra/prt: A Fuga das Galinhas) é um filme de comédia feito com animação em stop motion de 2000 produzido pelo estúdio britânico Aardman Animations (sendo o primeiro longa metragem do estúdio) em parceria com o estúdio americano DreamWorks Animation. Foi dirigido por Peter Lord e Nick Park a partir de um roteiro de Karey Kirkpatrick e de uma história de Lord e Park.",
+    "ru": "«Побе́г из куря́тника» (англ. Chicken Run) — приключенческий пластилиновый мультфильм 2000 года, созданный студиями Pathé и Aardman Animations в сотрудничестве с DreamWorks Animation. Занимает 1-е место в списке самых кассовых кукольных мультфильмов.",
+    "sv": "Flykten från hönsgården (engelska: Chicken Run) är en brittisk-amerikansk stop motion-animerad film från 2000 i regi av Peter Lord och Nick Park. Filmen är inspirerad av ett flertal klassiska filmer, däribland Den stora flykten. Filmen är animerad av Aardman Animations och inledde studions samarbete med amerikanska DreamWorks.",
+    "th": "ชิคเก้น รัน วิ่ง...สู้...กระต๊ากสนั่นโลก (อังกฤษ: Chicken Run) เป็นภาพยนตร์แอนิเมชันจากสหราชอาณาจักร ที่ทำในรูปแบบสตอปโมชัน ทำโดยสตูดิโอที่ชื่อว่า อาร์ดแมน แอนิเมชันส์ สตูดิโอส์",
+    "tr": "Tavuklar Firarda (özgün adı: Chicken Run), 2000 yılı ABD yapımı stop-motion animasyon aile-macera filmidir. DreamWorks Animation ve Pathé Pictures tarafından üretilmiş olup yine DreamWorks Animation ve Pathé tarafından dağıtılmıştır. Peter Lord ve Nick Park senaryosunu yazdıkları filmi yine kendileri yönetmiştir. 23 Haziran 2000(ABD) tarihinde vizyona girmiş, dünya çapında toplam 224.834.564 $ hasılata ulaşmıştır. Devam filmi olan Tavuklar Firarda: Kurtarma Operasyonu 15 Aralık 2023'te Netflix tarafından yayınlandı.",
+    "uk": "«Втеча з курника» (англ. «Chicken Run») — мультфільм в жанрі пластилінової анімації. Знятий у 2000 році в США на студії «Aardman Animations»; тривалість — 84 хв, режисери: Пітер Лорд, Нік Парк.",
+    "vi": "Phi đội gà bay (tựa gốc tiếng Anh: Chicken Run) là một bộ phim hoạt hình được sản xuất ở xưởng phim Aardman Animations năm 2000 (xưởng phim này đã sản xuất loạt phim hoạt hình ngắn đã được giải Oscar như phim Wallace and Gromit). Trong tiếng Anh, cụm từ Chicken Run còn có nghĩa là \"trại gà\".",
+    "zh": "《咪走雞》（英語：Chicken Run）是一部2000年定格动画冒險喜劇電影，由百代、阿德曼动画公司與梦工厂动画公司製作。同時也是阿德曼動畫的第一部長篇電影。該電影由彼得·洛德和尼克·帕克執導，劇本由凱里·柯克帕特里克編寫，並根據洛德和帕克的原創故事改編。配音陣容包括茱莉亚·莎华拉、梅尔·吉布森、托尼·海加斯、米兰达·理查森、蒂莫西·斯波、菲尔·丹尼尔斯、珍妮·霍洛克斯、琳·弗格森、伊美黛·史道頓和本傑明·維特羅。故事背景設定在20世紀50年代的約克郡，一群英國雞群與名叫洛基·羅茲（Rocky Rhodes）的美國公雞解釋，當主人想把牠們變成雞肉餡餅時，牠們將展開逃離農場的計畫。"
+  },
+  "premise": {
+    "fr": "Ginger est une poule pondeuse dans le poulailler d'une ferme en pleine campagne britannique. L'endroit comporte plusieurs baraquements en bois, enclos par un grillage surmonté de fil de fer barbelé. Il est géré par le couple Tweedy, dont la femme est méchante et acariâtre et le mari faible et poltron, mais qui peut toutefois se montrer d'une grande méchanceté envers ses poules. Ginger y vit avec ses semblables ainsi qu'avec Poulard, vieux coq radoteur et ancien membre de la RAF. Lassée de son absence de liberté, de sa vie monotone et du risque de finir dans l'assiette des propriétaires, l'énergique et volontaire Ginger essaye régulièrement de s'enfuir, mais se fait rattraper à chaque fois. Son objectif est de faire évader toutes ses congénères. Mais M. Tweedy, paranoïaque, commence peu à peu à se douter de quelque chose, même s'il est régulièrement brimé par sa femme qui trouve ridicule que son mari s'imagine que des poules puissent fomenter un quelconque plan d'évasion."
+  },
+  "release_dates": [
+    {
+      "country": "US",
+      "date": "2000-06-21",
+      "type": "premiere"
+    },
+    {
+      "country": "GB",
+      "date": "2000-06-30",
+      "type": "theatrical"
+    },
+    {
+      "country": "DE",
+      "date": "2000-08-10",
+      "type": "theatrical"
+    }
+  ],
+  "runtime_minutes": 81,
+  "countries": [
+    "GB",
+    "US"
+  ],
+  "studios": [
+    "Aardman Animations",
+    "DreamWorks",
+    "Pathé"
+  ],
+  "genres": [
+    "fantasy",
+    "children",
+    "family",
+    "comedy"
+  ],
+  "homepage": "https://www.dreamworks.com/movies/chicken-run",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Chicken Run Logo.png",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 588,
+      "height": 290
+    }
+  ],
+  "collection": {
+    "name": {
+      "ar": "أفلام الرسوم المتحركة لدريم ووركس أنيميشن",
+      "da": "DreamWorks Animation feature films",
+      "de": "Spielfilme von DreamWorks Animation",
+      "en": "DreamWorks Animation feature films",
+      "nb": "DreamWorks Animation feature films",
+      "ru": "полнометражные фильмы DreamWorks Animation",
+      "sv": "DreamWorks Animation feature films"
+    },
+    "external_ids": {
+      "wikidata": "Q26196748"
+    }
+  },
+  "content_ratings": {
+    "DE": "6",
+    "DK": "7",
+    "FR": "U",
+    "GB": "PG",
+    "NL": "6",
+    "US": "G"
+  },
+  "external_ids": {
+    "imdb": "tt0120630",
+    "tmdb": "7443",
+    "wikidata": "Q156401"
+  },
+  "credits": [
+    {
+      "person": "pp-qjfx0fby",
+      "role": "director"
+    },
+    {
+      "person": "pp-89s8g4q7",
+      "role": "director"
+    },
+    {
+      "person": "pp-vryrz916",
+      "role": "writer"
+    },
+    {
+      "person": "pp-bjmpcm4p",
+      "role": "writer"
+    },
+    {
+      "person": "pp-wtmrk1dy",
+      "role": "writer"
+    },
+    {
+      "person": "pp-89s8g4q7",
+      "role": "writer"
+    },
+    {
+      "person": "pp-g2x0ya2x",
+      "role": "composer"
+    },
+    {
+      "person": "pp-hh02yrw1",
+      "role": "composer"
+    },
+    {
+      "person": "pp-89s8g4q7",
+      "role": "producer"
+    },
+    {
+      "person": "pp-0bdjc5hw",
+      "role": "producer"
+    },
+    {
+      "person": "pp-qjfx0fby",
+      "role": "producer"
+    }
+  ],
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q156401",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Chicken Run Logo.png",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:ar",
+      "id": "هروب الدجاج",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:cs",
+      "id": "Slepičí úlet",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:da",
+      "id": "Flugten fra Hønsegården",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:de",
+      "id": "Chicken Run – Hennen rennen",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:el",
+      "id": "Οι Κότες το 'Σκασαν",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Chicken Run",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:es",
+      "id": "Chicken Run",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:fi",
+      "id": "Kananlento",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:fr",
+      "id": "Chicken Run",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:he",
+      "id": "מרד התרנגולים",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:hi",
+      "id": "चिकन भागो",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:hu",
+      "id": "Csibefutam",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:id",
+      "id": "Chicken Run",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:it",
+      "id": "Galline in fuga",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:ja",
+      "id": "チキンラン",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:ko",
+      "id": "치킨 런",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:nl",
+      "id": "Chicken Run",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:no",
+      "id": "Flukten fra hønsegården",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:pl",
+      "id": "Uciekające kurczaki",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:pt",
+      "id": "A Fuga das Galinhas",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:ru",
+      "id": "Побег из курятника",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:sv",
+      "id": "Flykten från hönsgården",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:th",
+      "id": "ชิคเก้น รัน วิ่ง...สู้...กระต๊ากสนั่นโลก",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:tr",
+      "id": "Tavuklar Firarda",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:uk",
+      "id": "Втеча з курника",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:vi",
+      "id": "Phi đội gà bay",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:zh",
+      "id": "小鸡快跑",
+      "retrieved": "2026-12-13"
+    }
+  ],
+  "provenance": {
+    "aliases": {
+      "source": "wikidata"
+    },
+    "collection": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
+    "countries": {
+      "source": "wikidata"
+    },
+    "credits": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "genres": {
+      "source": "wikidata"
+    },
+    "homepage": {
+      "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
+    },
+    "original_language": {
+      "source": "wikidata"
+    },
+    "overview.ar": {
+      "source": "wikipedia:ar"
+    },
+    "overview.cs": {
+      "source": "wikipedia:cs"
+    },
+    "overview.da": {
+      "source": "wikipedia:da"
+    },
+    "overview.de": {
+      "source": "wikipedia:de"
+    },
+    "overview.el": {
+      "source": "wikipedia:el"
+    },
+    "overview.en": {
+      "source": "wikipedia:en"
+    },
+    "overview.es": {
+      "source": "wikipedia:es"
+    },
+    "overview.fi": {
+      "source": "wikipedia:fi"
+    },
+    "overview.fr": {
+      "source": "wikipedia:fr"
+    },
+    "overview.he": {
+      "source": "wikipedia:he"
+    },
+    "overview.hi": {
+      "source": "wikipedia:hi"
+    },
+    "overview.hu": {
+      "source": "wikipedia:hu"
+    },
+    "overview.id": {
+      "source": "wikipedia:id"
+    },
+    "overview.it": {
+      "source": "wikipedia:it"
+    },
+    "overview.ja": {
+      "source": "wikipedia:ja"
+    },
+    "overview.ko": {
+      "source": "wikipedia:ko"
+    },
+    "overview.nb": {
+      "source": "wikipedia:no"
+    },
+    "overview.nl": {
+      "source": "wikipedia:nl"
+    },
+    "overview.pl": {
+      "source": "wikipedia:pl"
+    },
+    "overview.pt": {
+      "source": "wikipedia:pt"
+    },
+    "overview.ru": {
+      "source": "wikipedia:ru"
+    },
+    "overview.sv": {
+      "source": "wikipedia:sv"
+    },
+    "overview.th": {
+      "source": "wikipedia:th"
+    },
+    "overview.tr": {
+      "source": "wikipedia:tr"
+    },
+    "overview.uk": {
+      "source": "wikipedia:uk"
+    },
+    "overview.vi": {
+      "source": "wikipedia:vi"
+    },
+    "overview.zh": {
+      "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "release_dates": {
+      "source": "wikidata"
+    },
+    "runtime_minutes": {
+      "source": "wikidata"
+    },
+    "studios": {
+      "source": "wikidata"
+    },
+    "title.ar": {
+      "source": "wikidata"
+    },
+    "title.cs": {
+      "source": "wikidata"
+    },
+    "title.da": {
+      "source": "wikidata"
+    },
+    "title.de": {
+      "source": "wikidata"
+    },
+    "title.el": {
+      "source": "wikidata"
+    },
+    "title.en": {
+      "source": "wikidata"
+    },
+    "title.fi": {
+      "source": "wikidata"
+    },
+    "title.he": {
+      "source": "wikidata"
+    },
+    "title.hi": {
+      "source": "wikidata"
+    },
+    "title.hu": {
+      "source": "wikidata"
+    },
+    "title.it": {
+      "source": "wikidata"
+    },
+    "title.ja": {
+      "source": "wikidata"
+    },
+    "title.ko": {
+      "source": "wikidata"
+    },
+    "title.nb": {
+      "source": "wikidata"
+    },
+    "title.pl": {
+      "source": "wikidata"
+    },
+    "title.pt": {
+      "source": "wikidata"
+    },
+    "title.ru": {
+      "source": "wikidata"
+    },
+    "title.sv": {
+      "source": "wikidata"
+    },
+    "title.th": {
+      "source": "wikidata"
+    },
+    "title.tr": {
+      "source": "wikidata"
+    },
+    "title.uk": {
+      "source": "wikidata"
+    },
+    "title.vi": {
+      "source": "wikidata"
+    },
+    "title.zh": {
+      "source": "wikidata"
+    },
+    "title.zh-Hant": {
+      "source": "wikidata"
+    }
+  }
+}
