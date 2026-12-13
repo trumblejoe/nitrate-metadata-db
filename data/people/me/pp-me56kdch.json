@@ -1,0 +1,51 @@
+{
+  "id": "pp-me56kdch",
+  "name": {
+    "en": "Sarah Streicher"
+  },
+  "gender": "female",
+  "birth_place": "Toledo",
+  "biography": {
+    "en": "Sarah Margaret Streicher is an American screenwriter, playwright, and producer. She is known as the creator, writer, and executive producer of the Amazon Prime Video drama series The Wilds (2020–2022). Her other credits include co-writing the Pixar animated feature film Turning Red (2022)."
+  },
+  "external_ids": {
+    "imdb": "nm4927551",
+    "tmdb": "2862027",
+    "wikidata": "Q135646471"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q135646471",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Sarah Streicher",
+      "retrieved": "2026-12-13"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
