@@ -19,6 +19,13 @@
     "sv": "José Luis Torrijo",
     "tr": "José Luis Torrijo"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Jose Luis Torrijo"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1967-02-09",
   "birth_place": "San Sebastián",
   "biography": {
@@ -43,7 +50,7 @@
     {
       "source": "wikidata",
       "id": "Q5552280",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-13"
     },
     {
       "source": "wikimedia-commons",
@@ -73,6 +80,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "images": {
@@ -127,6 +137,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
