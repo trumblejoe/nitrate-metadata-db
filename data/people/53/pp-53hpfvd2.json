@@ -61,8 +61,18 @@
   "birth_date": "1951-09-05",
   "birth_place": "Coraopolis",
   "biography": {
-    "en": "Michael John Douglas (born September 5, 1951), known professionally as Michael Keaton, is an American actor, filmmaker, and producer. His accolades include a Primetime Emmy Award and two Golden Globe Awards, in addition to nominations for an Academy Award and a BAFTA Award. In 2016, Keaton received a star on the Hollywood Walk of Fame and was named Officer of Order of Arts and Letters in France."
+    "en": "Michael John Douglas (born September 5, 1951), professionally known as Michael Keaton, is an American actor, director, filmmaker and producer. His accolades include a Primetime Emmy Award and two Golden Globe Awards, in addition to nominations for an Academy Award and a BAFTA Award. In 2016, Keaton received a star on the Hollywood Walk of Fame and was named Officer of Order of Arts and Letters in France."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Michael Keaton-63916.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Harald Krichel",
+      "width": 2474,
+      "height": 3298
+    }
+  ],
   "external_ids": {
     "imdb": "nm0000474",
     "tmdb": "2232",
@@ -75,9 +85,14 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Michael Keaton-63916.jpg",
+      "retrieved": "2026-12-13"
+    },
+    {
       "source": "wikipedia:en",
       "id": "Michael Keaton",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-13"
     }
   ],
   "provenance": {
@@ -101,6 +116,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"
