@@ -7,6 +7,16 @@
   "gender": "male",
   "birth_date": "1947-07-04",
   "birth_place": "Denmark",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Claus Bue at World Santa Claus Congress 2016 01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Leif Jørgensen",
+      "width": 1920,
+      "height": 2560
+    }
+  ],
   "external_ids": {
     "imdb": "nm0119100",
     "tmdb": "202573",
@@ -17,6 +27,11 @@
       "source": "wikidata",
       "id": "Q1098466",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Claus Bue at World Santa Claus Congress 2016 01.jpg",
+      "retrieved": "2026-12-13"
     }
   ],
   "provenance": {
@@ -37,6 +52,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.he": {
       "source": "wikidata"
