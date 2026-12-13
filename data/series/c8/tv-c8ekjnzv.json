@@ -1,0 +1,149 @@
+{
+  "id": "tv-c8ekjnzv",
+  "title": {
+    "en": "Sekiro: No Defeat",
+    "ja": "SEKIRO: NO DEFEAT",
+    "ru": "Сэкиро: Без поражений"
+  },
+  "original_language": "ja",
+  "overview": {
+    "en": "Sekiro: No Defeat is an upcoming Japanese anime television series animated by Qzil.la, produced by Arch and directed by Kenichi Kutsuna. It is based on the video game Sekiro: Shadows Die Twice and is set to premiere in January 2027.",
+    "ja": "『SEKIRO: SHADOWS DIE TWICE』（セキロ：シャドウズ ダイ トゥワイス）は、2019年3月22日にPS4、Xbox One、Windowsで発売されたアクションアドベンチャーゲーム。開発および販売はフロム・ソフトウェア。海外での販売はアクティビジョンが担当する。キャッチコピーは「隻腕の狼、戦国に忍ぶ」。略称は「SEKIRO」、「隻狼」。",
+    "ru": "«Сэкиро: Без поражений» (англ. Sekiro: No Defeat) — будущий японский аниме-сериал, созданный студией Qzil.la под руководством режиссёра Кэнъити Куцуны. Сериал был спродюсирован студией Arch, он основан на компьютерной игре Sekiro: Shadows Die Twice и должен выйти в январе 2027 года. В отличие от полнометражной версии, выпущенной 4 сентября, в нём будет множество дополнительных сцен."
+  },
+  "countries": [
+    "JP"
+  ],
+  "homepage": "https://sekiro-anime.jp/tv",
+  "external_ids": {
+    "anidb": "19532",
+    "imdb": "tt37968925",
+    "tmdb": "298754",
+    "tvdb": "466791",
+    "tvmaze": "86669",
+    "wikidata": "Q135909068"
+  },
+  "credits": [
+    {
+      "person": "pp-5gvq15ze",
+      "role": "director"
+    }
+  ],
+  "episodes": [
+    {
+      "id": "ep-g59f0yc5",
+      "aired": "2027-01-08",
+      "external_ids": {
+        "tvmaze": "3771159"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3771159",
+          "retrieved": "2026-12-13"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        }
+      }
+    }
+  ],
+  "orderings": {
+    "aired": {
+      "type": "aired",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-g59f0yc5"
+          ]
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "source": "tvmaze",
+      "id": "86669",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikidata",
+      "id": "Q135909068",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Sekiro: No Defeat",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:ja",
+      "id": "SEKIRO: NO DEFEAT",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:ru",
+      "id": "Сэкиро: Без поражений",
+      "retrieved": "2026-12-13"
+    }
+  ],
+  "provenance": {
+    "countries": {
+      "source": "wikidata"
+    },
+    "credits": {
+      "source": "wikidata"
+    },
+    "external_ids.anidb": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tvdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tvmaze": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "homepage": {
+      "source": "wikidata"
+    },
+    "orderings.aired": {
+      "source": "tvmaze"
+    },
+    "original_language": {
+      "source": "wikidata"
+    },
+    "overview.en": {
+      "source": "wikipedia:en"
+    },
+    "overview.ja": {
+      "source": "wikipedia:ja"
+    },
+    "overview.ru": {
+      "source": "wikipedia:ru"
+    },
+    "title.en": {
+      "source": "wikidata"
+    },
+    "title.ja": {
+      "source": "wikidata"
+    },
+    "title.ru": {
+      "source": "wikidata"
+    }
+  }
+}
