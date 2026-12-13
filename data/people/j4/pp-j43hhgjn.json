@@ -50,8 +50,18 @@
   "birth_date": "1958-07-14",
   "birth_place": "Baldwin",
   "biography": {
-    "en": "Scott Rudin (born July 14, 1958) is an American film, television and theatre producer. His films include the Academy Award Best Picture-winning No Country for Old Men, as well as Uncut Gems, Lady Bird, Fences, The Girl with the Dragon Tattoo, The Social Network, South Park: Bigger, Longer & Uncut, School of Rock, Zoolander, The Truman Show, Clueless, The Addams Family, and eight Wes Anderson films. On Broadway, he has won 17 Tony Awards for shows such as The Book of Mormon, Hello, Dolly!, The Humans, A View from the Bridge, Fences and Passion."
+    "en": "Scott Rudin (born July 14, 1958) is an American film, television and theatre producer. His films include the Academy Award Best Picture-winning No Country for Old Men, as well as Uncut Gems, Lady Bird, Fences, The Girl with the Dragon Tattoo, The Social Network, South Park: Bigger, Longer & Uncut, School of Rock, Zoolander, The Truman Show, Clueless, The Addams Family, and eight Wes Anderson films. On Broadway, he has won 19 Tony Awards for shows such as The Book of Mormon, Hello, Dolly!, The Humans, A View from the Bridge, Fences and Passion."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Scott Rudin (Baldwin High School yearbook, 1975).jpg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 596,
+      "height": 809
+    }
+  ],
   "external_ids": {
     "imdb": "nm0748784",
     "tmdb": "2997",
@@ -64,9 +74,14 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Scott Rudin (Baldwin High School yearbook, 1975).jpg",
+      "retrieved": "2026-12-13"
+    },
+    {
       "source": "wikipedia:en",
       "id": "Scott Rudin",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-13"
     }
   ],
   "provenance": {
@@ -90,6 +105,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"
