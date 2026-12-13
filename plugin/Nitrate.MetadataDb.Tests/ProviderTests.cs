@@ -57,7 +57,7 @@ public class ProviderTests
         Assert.Equal(["https://www.youtube.com/watch?v=aBcDeFgHiJk"], s.RemoteTrailers.Select(t => t.Url));
         Assert.Equal(["Island", "Isolation"], s.Tags);
         Assert.Equal(["United Kingdom"], s.ProductionLocations);
-        Assert.Equal("15", s.OfficialRating);
+        Assert.Equal("GB-15", s.OfficialRating); // with its country, so Jellyfin reads it from Britain's table
         Assert.Equal(TimeSpan.FromMinutes(45).Ticks, s.RunTimeTicks);
         Assert.Equal(Example.Series, s.ProviderIds[Names.ProviderIdKey]);
         Assert.Equal("999001", s.ProviderIds["Tvdb"]);

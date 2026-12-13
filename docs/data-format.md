@@ -34,7 +34,7 @@ Unknown fields are errors, so a typo never silently loses data.
 | Country | ISO 3166-1 alpha-2, upper case: `US`, `GB`. |
 | Genre | An id from `data/genres.json`. Add a genre there (with an English name) before using it. |
 | Tags | A list of tags from `data/tags.json`; see [Tags](#tags). |
-| `content_ratings` | Country to rating: `{"US": "TV-MA", "GB": "15"}`. |
+| `content_ratings` | Country to rating: `{"US": "TV-MA", "GB": "15"}`, written as Jellyfin's rating table for that country writes it (`Emby.Server.Implementations/Localization/Ratings/<country>.json`: `"DE": "16"`, `"RO": "AP-12"`), so parental controls can read it. The plugin hands a rating other than the US one to Jellyfin with its country (`DE-16`). |
 | `external_ids` | Ids in other databases, used **only for matching** (see below). |
 
 ### External ids

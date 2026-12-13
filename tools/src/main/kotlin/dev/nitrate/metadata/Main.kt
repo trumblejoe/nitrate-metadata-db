@@ -17,6 +17,8 @@ private val USAGE = """Nitrate Metadata DB tools
   nmdb format [repo]         rewrite every data file in its canonical form
   nmdb build [repo] [out]    validate, then build the SQLite database, its .gz and manifest
                              into out (default build/release)
+  nmdb fill-ratings           add the content ratings Wikidata records (16 countries) to series and
+                             movies that have none, without importing them again
   nmdb fill-images            add the posters, logos and photos Wikidata names on Wikimedia Commons
                              to entries that have none, without importing them again
   nmdb fill-premises [--wikipedia=en,es]
@@ -77,6 +79,7 @@ fun main(args: Array<String>) {
         "format" -> exitProcess(runFormat(root))
         "fill-premises" -> exitProcess(runFillPremises(args.drop(1)))
         "fill-images" -> exitProcess(runFillImages())
+        "fill-ratings" -> exitProcess(runFillRatings())
         "patch" -> exitProcess(runPatch(args.getOrNull(1), args.getOrNull(2)))
         "build" -> exitProcess(runBuild(root, args.getOrNull(2)?.let { Path(it) } ?: root.resolve("build/release")))
         "new-id" -> exitProcess(runNewId(args.getOrNull(1)))
@@ -398,6 +401,13 @@ private fun runImport(all: List<String>): Int {
     }
     println("Checking the result:")
     return runValidate(root)
+}
+
+private fun runFillRatings(): Int {
+    val report = fillRatings(Path("."))
+    println("Content ratings from Wikidata added to ${report.filled} entries (${report.ratings} ratings).")
+    println("Checking the result:")
+    return runValidate(Path("."))
 }
 
 private fun runFillImages(): Int {

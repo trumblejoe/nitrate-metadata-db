@@ -278,8 +278,21 @@ internal static class Lookup
     internal static long? Ticks(int? minutes) => minutes is { } m ? TimeSpan.FromMinutes(m).Ticks : null;
 
     /// <summary>The content rating for the library's country, else the United States', else none.</summary>
-    internal static string? Rating(IReadOnlyDictionary<string, string> ratings, string? country) =>
-        (country is not null && ratings.TryGetValue(country.ToUpperInvariant(), out var r)) ? r : ratings.GetValueOrDefault("US");
+    /// <summary>
+    /// The rating for the library's country, else the US one, as Jellyfin reads it: a US rating as it
+    /// is ("PG-13"), any other with its country ("DE-16"), so Jellyfin looks it up in that country's table.
+    /// </summary>
+    internal static string? Rating(IReadOnlyDictionary<string, string> ratings, string? country)
+    {
+        var code = country?.ToUpperInvariant();
+        if (code is null || !ratings.TryGetValue(code, out var rating))
+        {
+            code = "US";
+            rating = ratings.GetValueOrDefault(code);
+        }
+
+        return rating is null ? null : code == "US" ? rating : code + "-" + rating;
+    }
 
     /// <summary>Country codes as English country names, which is how Jellyfin stores production locations.</summary>
     internal static string[] Countries(IEnumerable<string> codes) => codes.Select(code =>

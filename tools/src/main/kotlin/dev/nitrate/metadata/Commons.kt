@@ -24,7 +24,7 @@ class Commons(private val http: Http) {
     internal fun files(names: Collection<String>): Map<String, CommonsFile> {
         names.filter { it !in cache }.distinct().chunked(50).forEach { chunk ->
             val url = "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5" +
-                "&prop=imageinfo&iiprop=extmetadata|size&iiextmetadatafilter=LicenseShortName|Artist|AttributionRequired" +
+                "&prop=imageinfo&iiprop=extmetadata%7Csize&iiextmetadatafilter=LicenseShortName%7CArtist%7CAttributionRequired" +
                 "&titles=" + URLEncoder.encode(chunk.joinToString("|") { "File:$it" }, Charsets.UTF_8)
             val body = http.get(url) ?: return@forEach
             val query = DataJson.parseToJsonElement(body).jsonObject["query"]?.jsonObject ?: return@forEach
@@ -45,9 +45,13 @@ class Commons(private val http: Http) {
         val meta = info["extmetadata"]?.jsonObject ?: return null
         fun value(key: String) = meta[key]?.jsonObject?.get("value")?.jsonPrimitive?.content
         val license = commonsLicense(value("LicenseShortName")) ?: return null
+        val free = license == "CC0" || license == "Public domain"
+        // A long "author" is usually a note on why the file is free, not a name: a free file needs no credit,
+        // and a name is cut at a word.
         val author = value("Artist")?.let(::withoutMarkup)?.takeIf { it.isNotEmpty() }
+            ?.let { if (it.length <= MAX_AUTHOR) it else if (free) null else it.take(MAX_AUTHOR).substringBeforeLast(' ').trimEnd(',', ';', ' ') }
         // A license that asks for credit needs someone to credit.
-        if (author == null && license != "CC0" && license != "Public domain") return null
+        if (author == null && !free) return null
         return CommonsFile(license, author, info["width"]?.jsonPrimitive?.content?.toIntOrNull(), info["height"]?.jsonPrimitive?.content?.toIntOrNull())
     }
 
@@ -66,10 +70,12 @@ internal fun commonsLicense(name: String?): String? {
     return "CC ${m.groupValues[1].uppercase()} ${m.groupValues[2]}".takeIf { it in ALLOWED_IMAGE_LICENSES }
 }
 
+private const val MAX_AUTHOR = 200
+
 /** Commons' author field without its links and markup, as plain text. */
 internal fun withoutMarkup(html: String): String? =
     plainText(html.replace(Regex("<[^>]*>"), " ").replace("&amp;", "&").replace("&quot;", "\"").replace("&#039;", "'")
-        .replace("&lt;", "<").replace("&gt;", ">").replace("&nbsp;", " ").replace(Regex("\\s+"), " ").trim())?.take(200)
+        .replace("&lt;", "<").replace("&gt;", ">").replace("&nbsp;", " ").replace(Regex("\\s+"), " ").trim())
 
 /** The pictures Wikidata names on [e] of the [kinds] wanted, with what Commons says about them, best first. */
 internal fun imagesOf(e: WdEntity, commons: Commons, kinds: Map<String, ImageKind>): List<Image> {

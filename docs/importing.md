@@ -4,7 +4,7 @@
 
 | Source | License | What it gives |
 | --- | --- | --- |
-| [Wikidata](https://www.wikidata.org) | CC0 | Titles in many languages, original language, dates, countries, networks and production companies, genres, runtimes, official websites, trailers (YouTube videos marked as trailers), posters, logos and people's photos on Wikimedia Commons (the file names; see below), film series, ids in other databases, cast and crew (with their other names and gender), episode lists with seasons |
+| [Wikidata](https://www.wikidata.org) | CC0 | Titles in many languages, original language, dates, countries, networks and production companies, genres, runtimes, official websites, trailers (YouTube videos marked as trailers), posters, logos and people's photos on Wikimedia Commons (the file names; see below), content ratings in 16 countries (`Ratings.kt`: the US, Britain, Germany, France, Spain, the Netherlands, Japan, Brazil, South Korea, Mexico, Denmark, India, New Zealand, Ireland, Hungary and Romania, as Jellyfin's words for them), film series, ids in other databases, cast and crew (with their other names and gender), episode lists with seasons |
 | [Wikipedia](https://www.wikipedia.org) | CC BY-SA 4.0 | Summaries: the first paragraph of each article, as overviews (and English biographies for people). Premises: the premise section of series and film articles (Premise or Synopsis in English, the same headings in Spanish, French, Portuguese, Italian, German and Dutch), or for an English series without one, the first paragraph of its Overview or Plot section; never a film's Plot, which retells the whole story. English episode lists ("List of … episodes", or for series without one, the article of each season Wikidata lists, as for The Amazing Race): episode summaries, titles and air dates, and the numbering of seasons Wikidata has incomplete |
 
 ```bash
@@ -102,6 +102,14 @@ Imports take the poster (P3383) and logo (P154) Wikidata names for a series or m
 
 adds pictures to entries already in `data/` that have none, without importing them again (locked entries are left alone), then validates.
 
+## Content ratings
+
+```bash
+./gradlew :tools:run --args="fill-ratings"
+```
+
+adds the ratings Wikidata records to series and movies already in `data/` that have none, without importing them again (locked entries are left alone), then validates. Wikidata records a rating board's decision as an item (MPA's "PG-13"); `Ratings.kt` maps each one to the word Jellyfin's rating table for that country uses. Ratings with no current equivalent (the US "GP", Britain's "A" and "AA", France's "warning") are left out. Wikidata has far more ratings for films than for series.
+
 ## Anime
 
 ```bash
@@ -120,5 +128,5 @@ The importer makes one request at a time, pauses between them, and waits as long
 - **TVmaze** (CC BY-SA 4.0), which would fill episode lists Wikidata lacks, such as reality and panel shows. Not added yet; see `docs/design.md`.
 - Episode lists in other Wikipedia editions.
 - Wikidata from its download (see above).
-- Artwork other than Commons' (see above), content ratings, and tags other than the two styles above.
+- Artwork other than Commons' (see above), ratings in countries Wikidata has no property for (Australia, Canada), and tags other than the two styles above.
 - The Japan Media Arts Database (free reuse): Japanese episode titles, air dates and staff for anime, matched by Wikidata's Media Arts Database ids (P7886). Planned; see `docs/backlog.md`.

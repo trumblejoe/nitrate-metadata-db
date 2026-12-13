@@ -63,3 +63,18 @@ public class ImageProviderTests
         Assert.Equal("photo: Alice Example 2019.jpg (CC BY 2.0, John Bauld)", images.Value);
     }
 }
+
+public class RatingTests
+{
+    [Fact]
+    public void TheLibrarysCountryWinsThenTheUsAndOthersCarryTheirCountry()
+    {
+        var ratings = new Dictionary<string, string> { ["US"] = "PG-13", ["DE"] = "12", ["RO"] = "AP-12" };
+        Assert.Equal("DE-12", Lookup.Rating(ratings, "de"));
+        Assert.Equal("RO-AP-12", Lookup.Rating(ratings, "RO"));
+        Assert.Equal("PG-13", Lookup.Rating(ratings, "US"));
+        Assert.Equal("PG-13", Lookup.Rating(ratings, "FR"));
+        Assert.Equal("PG-13", Lookup.Rating(ratings, null));
+        Assert.Null(Lookup.Rating(new Dictionary<string, string> { ["DE"] = "12" }, "FR"));
+    }
+}
