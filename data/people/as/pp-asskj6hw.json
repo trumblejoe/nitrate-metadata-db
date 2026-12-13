@@ -79,6 +79,16 @@
   "biography": {
     "en": "Sir Tom Stoppard (; born Tomáš Sträussler; 3 July 1937 – 29 November 2025) was a British playwright and screenwriter. He wrote for film, radio, stage, and television, finding prominence with plays. His work covered the themes of human rights, censorship, and political freedom, often delving into the deeper philosophical bases of society. Stoppard, a playwright of the Royal National Theatre, was one of the most internationally performed dramatists of his generation and was critically compared with William Shakespeare and George Bernard Shaw. He was knighted for his contribution to theatre in 1997 and awarded the Order of Merit in 2000."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Tom Stoppard.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Philip Romano",
+      "width": 4000,
+      "height": 6000
+    }
+  ],
   "external_ids": {
     "imdb": "nm0001779",
     "tmdb": "372",
@@ -89,6 +99,11 @@
       "source": "wikidata",
       "id": "Q294773",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Tom Stoppard.jpg",
+      "retrieved": "2026-12-13"
     },
     {
       "source": "wikipedia:en",
@@ -120,6 +135,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"
