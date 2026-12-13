@@ -1,0 +1,749 @@
+{
+  "id": "tv-1a45tbkf",
+  "title": {
+    "ar": "التاكسي الغريب",
+    "de": "Odd Taxi",
+    "en": "Odd Taxi",
+    "es": "Odd Taxi",
+    "fr": "Odd Taxi",
+    "id": "Odd Taxi",
+    "it": "Odd Taxi",
+    "ja": "オッドタクシー",
+    "ko": "오드 택시",
+    "pl": "Odd Taxi",
+    "pt": "Odd Taxi",
+    "ru": "Необычное такси",
+    "th": "อ็อด แท็กซี่",
+    "uk": "Odd Taxi",
+    "zh": "奇巧計程車",
+    "zh-Hant": "奇巧計程車"
+  },
+  "original_language": "ja",
+  "aliases": [
+    {
+      "lang": "es",
+      "title": "ODDTAXI"
+    },
+    {
+      "lang": "ja",
+      "title": "ODD TAXI"
+    }
+  ],
+  "overview": {
+    "ar": "التاكسي الغريب (الإنجليزية: Odd Taxi) هو مانغا ومسلسل أنمي ياباني من إنتاج أو إل إم عرض على قناة آي تي-إكس وتلفزيون طوكيو في 6 أبريل حتى 29 يونيو 2021.",
+    "en": "Odd Taxi (Japanese: オッドタクシー, Hepburn: Oddo Takushī ) (stylized as ODDTAXI) is a Japanese anime television series produced by OLM and P.I.C.S. It was broadcast on TV Tokyo and AT-X from April to June 2021. Set in a world of anthropomorphic animals, it tells the story of walrus taxi driver Hiroshi Odokawa, who converses with his passengers and learns about various mysteries and oddities occurring in Tokyo. These conversations get him involved in the strange disappearance of a schoolgirl, and that leads to him being followed by both the police and the yakuza.",
+    "es": "Odd Taxi (オッドタクシー, Oddo Takushī?) es un anime de misterio, coproducido por los estudios P.I.C.S. y OLM. La historia está ambientada en una Tokio habitada por animales antropomórficos y su protagonista es Hiroshi Odokawa, un taxista cuya vida cambia tras la extraña desaparición de una joven estudiante.",
+    "fr": "Odd Taxi (オッドタクシー, Oddo Takushī) est une série d'animation japonaise originale produite par les studios OLM et P.I.C.S.. La série est diffusée du 6 avril 2021 au 29 juin 2021 sur TV Tokyo et AT-X.",
+    "id": "Odd Taxi, atau ODDTAXI (Jepang: オッドタクシー, Hepburn: Oddo Takushī), adalah seri anime dan manga Jepang. Diproduksi oleh OLM dan PICS, lalu ditayangkan di TV Tokyo dan AT-X untuk wilayah Jepang dari April hingga Juni 2021. Berlatar di dunia yang dihuni oleh hewan-hewan antropomorfik, kisah ini mengikuti seorang sopir taksi berwujud walrus bernama Hiroshi Odokawa, yang kerap berbincang dengan para penumpangnya dan mengetahui berbagai misteri serta keanehan yang terjadi di Tokyo. Percakapan-percakapan tersebut membuatnya terlibat dalam kasus hilangnya seorang siswi sekolah, yang kemudian menyebabkan ia dibuntuti oleh pihak kepolisian maupun yakuza.",
+    "it": "Odd Taxi (オッドタクシー?, Oddo Takushī) è una serie televisiva anime ideata da Kazuya Konomoto e diretta da Baku Kinoshita. È stata trasmessa dal 6 aprile al 29 giugno 2021 su TV Tokyo e AT-X.",
+    "ja": "『オッドタクシー』（ODDTAXI）は、P.I.C.SとOLMの共同制作による日本のテレビアニメ作品。2021年4月から6月までテレビ東京ほかにて放送された。",
+    "ko": "《오드 택시》(일본어: オッドタクシー, ODDTAXI)은 P.I.C.S과 OLM에서 제작한 일본의 애니메이션이다. 2021년 4월부터 6월까지 TV 도쿄 계열에서 방영되었다.",
+    "pl": "Odd Taxi (jap. オッドタクシー Oddo takushī) – telewizyjny serial anime wyprodukowany przez studia OLM i P.I.C.S, emitowany w stacjach TV Tokyo i AT-X od kwietnia do czerwca 2021. Premiera filmu, zatytułowanego Odd Taxi: In the Woods, odbyła się w kwietniu 2022.",
+    "pt": "Odd Taxi (オッドタクシー, Oddo Takushī) é uma série de anime japonês e mangá produzido pela P.I.C.S. e OLM. O anime foi ao ar na TV Tokyo e AT-X no Japão de 6 de abril a 29 de junho de 2021.",
+    "ru": "Odd Taxi (яп. オッドタクシー Оддо такуси:, «Необычное такси», стилизованное название: ODDTAXI) — оригинальный аниме-сериал совместного производства студий OLM и P.I.C.S. Его трансляция проходила с апреля по июнь 2021 года на телеканалах TV Tokyo и AT-X. За три месяца до премьеры сценарий аниме-сериала был адаптирован в формат манги, публикация которой проходила с января 2021 года по июль 2022 года в сервисе цифровой манги Superior Dalpana издательства Shogakukan. В апреле 2022 года состоялась премьера полнометражного аниме-фильма под названием Odd Taxi: In the Woods (в переводе с англ. — «Необычное такси: В чаще»).",
+    "th": "อ็อดแท็กซี่ (ญี่ปุ่น: オッドタクシー; เฮปเบิร์น: Oddo Takushī) เป็นซีรีส์อนิเมะโทรทัศน์ญี่ปุ่น มีฉากเป็นโลกของสัตว์ที่เป็นมานุษยรูปนิยม เล่าเรื่องราวของวอลรัสคนขับรถแท็กซี่ชื่อโอโดคาวะ ผู้มักสนทนากับลูกค้าที่ใช้บริการและได้รู้เรื่องราวแปลกประหลาดและลึกลับจำนวนมากที่เกิดขึ้นในกรุงโตเกียว รวมถึงคดีการหายตัวไปอย่างแปลกประหลาดของนักเรียนหญิง ทำให้โอโดกาวะต้องถูกติดตามจากทั้งตำรวจและยากูซ่า",
+    "uk": "Odd Taxi (яп. オッドタクシー, Oddo Takushī) (стилізована назва ODDTAXI) — японський аніме-серіал 2021 року. Події серіалу розгортаються з точки зору антрофоморфних персонажів, головним з яких є морж Хіроші Одокава, що завдяки своїй роботі таксистом дізнається про різні таємниці та дивацтва, що відбуваються в Токіо, зокрема про дивне зникнення школярки, через яке його переслідують поліція та якудза.",
+    "zh": "《奇巧計程車》（日語：オッドタクシー）是日本原創電視動畫，由P.I.C.S.和OLM合作製作，此元和津也編劇。2021年1月15日，首次公佈關於本作的資訊。電視動畫於2021年4月6日首播。續篇動畫電影《電影版 奇巧計程車：撲朔謎林》（日語：映画 オッドタクシー イン・ザ・ウッズ）於2022年4月1日上映。本作的劇情和腳色設定上參考勞勃狄尼洛主演、馬丁史柯西斯執導的《計程車司機》。"
+  },
+  "premise": {
+    "en": "Set in a world of anthropomorphic animals, Odd Taxi tells the story of Hiroshi Odokawa, a 41-year-old walrus taxi driver whose parents abandoned him in elementary school, leaving him generally asocial. However, he usually has conversations with other animal inhabitants who ride in his taxi on their respective journeys around Tokyo, where the series is set. Odokawa's conversations with these people unravel into a series of mysteries and acts of violence, including that of a missing high school girl. Because of the case of the missing girl, the police have been tracking leads back to him, and now he is being followed by both the police and the yakuza.",
+    "fr": "L'histoire se déroule dans un monde peuplé d'animaux anthropomorphes.\n\nOn y suit Odokawa, un chauffeur de taxi morse de 41 ans qui est fermé sur lui-même et n'a pas de famille. Mais il a l'habitude d'avoir des conversations avec les clients qui prennent son taxi pour rentrer chez eux. Odokawa ayant de nombreuses conversations avec diverses personnes le conduisent petit à petit à obtenir des informations à propos d'une fille disparue quelques jours auparavant."
+  },
+  "status": "ended",
+  "first_aired": "2021-04-06",
+  "last_aired": "2021-06-29",
+  "countries": [
+    "JP"
+  ],
+  "networks": [
+    "TV Tokyo"
+  ],
+  "studios": [
+    "P.I.C.S.",
+    "OLM, Inc."
+  ],
+  "homepage": "https://oddtaxi.jp/",
+  "external_ids": {
+    "anidb": "15989",
+    "imdb": "tt14134550",
+    "tmdb": "116727",
+    "tvdb": "397208",
+    "tvmaze": "53962",
+    "wikidata": "Q105965081"
+  },
+  "credits": [
+    {
+      "person": "pp-cv70w0c3",
+      "role": "director"
+    },
+    {
+      "person": "pp-hb7dvje1",
+      "role": "writer"
+    }
+  ],
+  "episodes": [
+    {
+      "id": "ep-43t6qcd4",
+      "title": {
+        "en": "The Eccentric Driver",
+        "ja": "変わり者の運転手"
+      },
+      "overview": {
+        "en": "At night, walrus taxi driver Hiroshi Odokawa picks up dwarf hippopotamus college student Taichi Kabasawa, who posts a selfie with Odokawa in hopes of going viral on social media. Momentarily being pulled over by identical twin meerkat cops Kenshiro and Koshiro Daimon, Odokawa tells them that he has not seen a gelada baboon gangster named Dobu. At Nerima, Odokawa drops off Kabasawa, who accidentally leaves his cellphone in the taxi. The viral selfie post caught an image of Dobu in the background. At home, Odokawa talks to someone living in his closet, but they do not respond. The next morning, Odokawa visits the clinic to see gorilla doctor Ayumu Goriki and alpaca nurse Miho Shirakawa. As Odokawa approaches his taxi, Kenshiro confiscates an SD card from the dashcam, suspecting Odokawa of kidnapping a high schoolgirl. In an izakaya, white gibbon janitor Eiji Kakihana lies about his annual income on a dating app. Goriki, Kakihana and kangaroo izakaya owner Taeko Harada have a discussion about Dobu. Soon after, Goriki is alerted that some medications were stolen from the clinic. Shirakawa hitches a ride in Odokawa's taxi, while Kenshiro gives the SD card to Dobu in exchange for a bribe."
+      },
+      "aired": "2021-04-06",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Odd Taxi",
+          "retrieved": "2026-12-13"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        },
+        "title.ja": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-ntvsgxjx",
+      "title": {
+        "en": "How To Spend a Long Night",
+        "ja": "長い夜の過ごし方"
+      },
+      "overview": {
+        "en": "At a sauna, Kakihana learns that Odokawa and Shirakawa traded phone numbers at the end of the ride. Kakihana receives a match on the dating app with calico cat Shiho Ichimura. At a debut concert venue, toy poodle Rui Nikaidо, the lead singer of the new idol group called Mystery Kiss, confides in her skunk superfan Shun Imai that Mystery Kiss has trouble gaining popularity. Imai is surprised that Ichimura and black cat Yuki Mitsuya, who are the backup singers of Mystery Kiss, were contractually obligated to wear masks for the debut concert. Red fox manager Fuyuki Yamamoto then tells Ichimura and Mitsuya to sell leftover merchandise outside the venue. Despite spending money on lottery tickets in hopes of buying Mystery Kiss CD albums, Imai hitches a ride with Odokawa, who is eventually haggled into giving Imai a ride to Shinjuku. Imai asks for Odokawa's lucky numbers before leaving. Odokawa then picks up wild boar Kensuke Shibagaki and horse Atsuya Baba, the manzai comedy duo called Homosapiens. Baba receives a call to appear on a daytime food show without Shibagaki. After dropping off Shibagaki and Baba at the NHK, Odokawa is soon held at gunpoint when Dobu enters the taxi."
+      },
+      "aired": "2021-04-13",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Odd Taxi",
+          "retrieved": "2026-12-13"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        },
+        "title.ja": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-a8163vgc",
+      "title": {
+        "en": "Beware of Borrowed Plumes",
+        "ja": "付け焼き刃に御用心"
+      },
+      "overview": {
+        "en": "Back at the sauna, Kakihana overhears tapir yakuza boss Shigeru Kuroda talking on the phone with Dobu about the missing girl case. Odokawa secretly sends a distress signal in his taxi. After Dobu admits to having the dashcam SD card, Odokawa learns that porcupine gangster Haruhito Yano has spread false rumors about Dobu. Kenshiro and Koshiro pull over the taxi, but only Kenshiro gets out of the cop car and dismisses both Odokawa and Dobu. Agreeing to cooperate when Dobu threatens to harm Shirakawa, Odokawa drops off Dobu at Shinjuku, where Dobu buries his revolver. Running late for his date with Shirakawa at the park, Odokawa swerves his taxi in front of puma video game developer Hajime Tanaka in the streets. At the park, Odokawa and Shirakawa watch the sunrise together and talk about capoeira. After dropping off Shirakawa at the clinic, Odokawa meets with Kakihana at the izakaya, soon learning that Kakihana inputted false information in his profile on the dating app. Shirakawa contacts Odokawa, saying that Goriki has gone missing. Kakihana meets with Ichimura at a bus stop in Arakawa, unaware that he is being tailed by Yamamoto and polar bear gangster Togo Sekiguchi."
+      },
+      "aired": "2021-04-20",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Odd Taxi",
+          "retrieved": "2026-12-13"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        },
+        "title.ja": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-q7mb2p5d",
+      "title": {
+        "en": "Tanaka's Revolution",
+        "ja": "田中革命"
+      },
+      "overview": {
+        "en": "Tanaka recalls when he collected novelty erasers to fit in with his classmates during third grade sixteen years ago. He received a male gray cockatiel as a gift from his father. Later on, he used his father's credit card to purchase a rare eraser resembling mandrill rakugo performer Donraku Shofutei, eventually bidding ¥100,000 in an online auction. However, the eraser never arrived at his home, and his classmates moved on to playing soccer. When he started working at a video game company four years ago, Tanaka got addicted to the mobile game Zooden. He eventually spent ¥5,000,000 to collect super rare species. Upon finally acquiring the ultra rare dodo, Tanaka's celebration is short-lived when Odokawa swerved his taxi in front of Tanaka, who consequently drops his cellphone into a ditch. After getting his cellphone repaired and his data backup restored, Tanaka discovers that Zooden did not register the dodo before his data crashed. Wandering home, Tanaka falls into despair, heading to the park in order to bury his now-dead cockatiel. He finds Dobu's revolver buried in the dirt. After passing by Shibagaki in the streets the next day, a vengeful Tanaka soon sees Odokawa driving by in his taxi."
+      },
+      "aired": "2021-04-27",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Odd Taxi",
+          "retrieved": "2026-12-13"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        },
+        "title.ja": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-pkkqeds6",
+      "title": {
+        "en": "Don't Call Me an Idol",
+        "ja": "アイドルなんて呼ばないで"
+      },
+      "overview": {
+        "en": "Yamamoto hails Odokawa's taxi, taking Mitsuya and Ichimura separately to a studio in Sasazuka. Mitsuya likes fried chicken, while Ichimura likes bath bombs. As Odokawa then takes Yamamoto to his agency office in Kamimeguro, Odokawa lets slip that he dropped off another girl near the agency office two weeks ago. Outside the agency office, Odokawa refuses to sell his dashcam data to Yamamoto. Meanwhile, Tanaka trails Odokawa in another taxi to his house, unbeknownst to Odokawa. Later at night, Goriki tells Odokawa that he is planning to temporarily close his clinic in fear of being blamed for the missing medications even if Shirakawa is the culprit. Afterwards, Dobu confirms that Shirakawa was paying off her debt by selling him the stolen medications. Odokawa returns the favor by mentioning that Yamamoto wanted to buy the dashcam data. Kakihana goes out on a date with Ichimura at a fancy restaurant. While scrolling through her cellphone, Ichimura discovers a photo of Imai supposedly winning ¥1,000,000,000 from the lottery, as well as a viral video of Kabasawa swearing to hunt down Dobu. As Kakihana pays for the meal in cash, his dropped receipt reveals a loan totaling ¥100,000."
+      },
+      "aired": "2021-05-04",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Odd Taxi",
+          "retrieved": "2026-12-13"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        },
+        "title.ja": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-ff9qfs1v",
+      "title": {
+        "en": "Let Me Hear You Say, \"What the Hell?\"",
+        "ja": "なんでやねんが聞きたいよ"
+      },
+      "overview": {
+        "en": "Since Odokawa's lucky numbers enabled Imai to win the lottery, Imai decides to return the favor by treating Odokawa at a cabaret club where he works part-time. Although Odokawa feels socially awkward, he is forced to flee in the restroom when Tanaka shows up wearing a skull mask and holding the revolver. Also working part-time there, Shibagaki risks his life while managing to distract Tanaka. At the park, Odokawa begrudgingly learns that Shirakawa initially approached him in hopes of using his taxi in a crime scene getaway when Dobu plans a future bank robbery, as well as the fact that she still owes Dobu ¥3,000,000 in extortionate interest after being indebted to him for four years. The next day, Dobu shows Odokawa a viral video of Kabasawa accusing Dobu for the shooting incident at the cabaret club. Offering to restore Goriki's clinic and find Tanaka if Odokawa will help catch Kabasawa, Dobu agrees on Odokawa's condition to give Shirakawa debt relief. Revealed to be secretly dating Nikaidо, Baba has a packed schedule of television appearances and has trouble finding time to practice his comedy routine with Shibagaki."
+      },
+      "aired": "2021-05-11",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Odd Taxi",
+          "retrieved": "2026-12-13"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        },
+        "title.ja": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-6frwvqva",
+      "title": {
+        "en": "Trick or Treat",
+        "ja": "トリック・オア・トリート"
+      },
+      "overview": {
+        "en": "Unable to find Kabasawa, Odokawa return home to a bullet shot through his window into a wall. Odokawa brings Koshiro to his house and shows the recovered cartridge. Koshiro learns that Kenshiro is in cahoots with Dobu, who is rivals with Yano working for Kuroda, while Kabasawa's viral videos, Tanaka's shooting incident, Shirakawa's medication theft and Goriki's clinic shutdown all revolve around this. Before Koshiro can inspect Odokawa's bedroom, he gets dispatched to deal with an unidentified female body found at the mouth of the Sumida River. After learning that Shirakawa formerly collaborated with Dobu, Goriki asks her to help him treat Odokawa. Kakihana meets with Ichimura at a construction site, only to be captured by Yamamoto and Sekiguchi. In Shibuya, Odokawa accidentally bumps into Yano riding a scooter. At a diner, Odokawa meets with Dobu wearing a skull mask. Mystery Kiss performs during a Halloween festival. Spotting a man wearing a skull mask, Odokawa and Dobu discover that he is not Tanaka. Wearing a clown mask, Kabasawa makes a video recording on his cellphone and flees from Odokawa and Dobu. Revealed to be working with Sekiguchi, Yano prepares to torture Kakihana in a warehouse at Shibaura Wharf."
+      },
+      "aired": "2021-05-18",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Odd Taxi",
+          "retrieved": "2026-12-13"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        },
+        "title.ja": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-pqk0z61s",
+      "title": {
+        "en": "Bless you"
+      },
+      "overview": {
+        "en": "After torturing Kakihana, Yano realizes that Kakihana is drowning in debt. Odokawa is contacted by Yamamoto requesting to take him and Ichimura to the warehouse at Shibaura Wharf. Initiating Dobu's plan, Odokawa offers to sell the dashcam data for ¥1,000,000,000 before dropping off Yamamoto and Ichimura. As Yamamoto informs Sekiguchi that Ichimura wants out on the badger games, Ichimura tells Kakihana that she never enjoyed spending time with him. Goriki invites Odokawa to hang out at the izakaya, trying to uncover the source of Odokawa's apparent synesthesia. As Yamamoto tells Sekiguchi that Imai has ¥1,000,000,000 and may spend it on Mystery Kiss, Yano suspects that Dobu is somehow involved and plans to make use of Kakihana. Later on, Odokawa secretly makes an audio recording of Dobu planning to rob Imai when he withdraws his lottery winning from the bank, as well as the fact that Kenshiro is in cahoots with Dobu. After sending the audio recording to Koshiro, Odokawa tries to convince Imai to edit his social media post saying that he pretended to win the lottery. When Imai mentions that things are finally starting to turn around, Odokawa realizes that Kakihana has been kidnapped."
+      },
+      "aired": "2021-05-25",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Odd Taxi",
+          "retrieved": "2026-12-13"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-cz4naz98",
+      "title": {
+        "en": "The Hero's Melancholy",
+        "ja": "ヒーローの憂鬱"
+      },
+      "overview": {
+        "en": "After having listened to the audio recording, Koshiro tells Odokawa that it is outside his jurisdiction to arrest Kenshiro. Elsewhere, Kabasawa is sleeping with rabbit freelancer Reina, who follows Kabasawa on social media. As Kabasawa has regrets about being an internet celebrity, he receives a message from Odokawa to meet Dobu at Shibaura Wharf. While driving Dobu to Shibaura Wharf, Odokawa is soon shot at by Tanaka driving a white van. Odokawa manages to lose Tanaka and heads towards Shibaura Wharf. As Odokawa and Dobu approach the warehouse, Dobu fights Sekiguchi while Odokawa rescues Kakihana. After being shot in the leg by an unseen figure, Dobu subdues Kabasawa when he shows up to take the credit. Kabasawa is forced to shut down his social media as payback for stirring an online mob against Dobu. The next day, Goriki meets Odokawa's pug landlady. She mentions that Odokawa has been supported throughout childhood by a mysterious foundation who compensated for his rent and basic necessities, but Odokawa insisted on returning the extra money when he started working as a taxi driver. Goriki then learns that both of Odokawa's parents are dead."
+      },
+      "aired": "2021-06-01",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Odd Taxi",
+          "retrieved": "2026-12-13"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        },
+        "title.ja": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-9srr6qdk",
+      "title": {
+        "en": "We Have No Tomorrow",
+        "ja": "俺たちに明日はない"
+      },
+      "overview": {
+        "en": "When Homosapiens loses a comedy competition, Shibagaki refuses to team up with giraffe high schoolboy Satoshi Nagashima, who is an obsessive fan of Homosapiens. After seeing a social media post of Imai holding a fake lottery ticket, Yano quickly sees through the ruse as the lottery ticket was poorly edited. Meanwhile, Odokawa tries to loop Yamamoto into taking down Yano. Yamamoto uses a belt in an attempt to strangle Odokawa, who is saved when Shirakawa timely arrives and performs capoeira on Yamamoto. With Yamamoto now defeated, he agrees to help take down Yano in exchange for the protection of Mystery Kiss. Odokawa eventually finds a GPS device hidden in the back seat of the taxi. At the sauna, Odokawa meets Kuroda, who believes that Odokawa is probably not the culprit behind the missing girl case. Sekiguchi manages to pinpoint the whereabouts of Imai from his recent social media posts. Dobu tells Odokawa the stages of the bank robbery plan, code-named \"Odd Taxi\". The next day, Odokawa relays his own twists of this plan to Yamamoto and Imai individually. As the news reports that the dead body has been identified as Mitsuya, Odokawa mutters that it is not her."
+      },
+      "aired": "2021-06-08",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Odd Taxi",
+          "retrieved": "2026-12-13"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        },
+        "title.ja": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-atd2pfmj",
+      "title": {
+        "en": "If We Could Go Back to That Day",
+        "ja": "あの日に戻れたら"
+      },
+      "overview": {
+        "en": "In the past, after Mystery Kiss was formed, Nikaido exchanged contact info with Baba on a train. When Mystery Kiss rehearsed in front of a pig producer, he wanted Mitsuya to be the lead singer. Nikaido called Mitsuya to meet at Yamamoto's agency office, but Nikaido arrived there only to find Mitsuya already dead. Yano and Sekiguchi were called in to help Nikaido and Yamamoto dispose of Mitsuya's body into Shibaura Wharf and file a missing person report. Yamamoto then introduced Sakura Wadagaki, resembling Mitsuya, as a new member of Mystery Kiss. Despite the missing person report being quietly withdrawn, there was a loose end with Odokawa's dashcam data. In the present, Dobu tells Odokawa that the bank robbery might get foiled. Baba abruptly decides to break ties with Shibagaki right before the comedy competition's loser bracket. Goriki learns that Odokawa's parents crashed their van into Takeshiba Wharf in a forced double suicide, while Odokawa escaped on his own in critical condition. During a press conference, Yamamoto admits that Wadagaki replaced Mitsuya when the latter went missing, revealing that Mitsuya was Shofutei's daughter. Kenshiro talks with Odokawa about Koshiro. Yano and Sekiguchi escort Imai to the bank in a black van, while Dobu watches nearby from another black van."
+      },
+      "aired": "2021-06-15",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Odd Taxi",
+          "retrieved": "2026-12-13"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        },
+        "title.ja": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-916b6t1f",
+      "title": {
+        "en": "Not Enough",
+        "ja": "たりないふたり"
+      },
+      "overview": {
+        "en": "Yano and Sekiguchi unknowingly receive nine out of ten suitcases of counterfeit money before Dobu receives the nine suitcases of genuine money shortly after. During the comedy competition's loser bracket, Homosapiens performs an onstage comedy routine, but Shibagaki soon breaks down in front of Baba. At a bridge near Hinode Wharf, Kenshiro pulls over Yano and Sekiguchi, while releasing Imai. Just as Yano discovers the nine suitcases of counterfeit money, Dobu speeds off in his van, having taken the tenth suitcase of genuine money. Dobu meets with Odokawa, who drives to a parking lot in Shimbashi in order to collect the other nine suitcases of genuine money. Odokawa and Dobu spot Tanaka holding the revolver, though Tanaka assumably used up all six bullets. As Tanaka demands for an apology from Odokawa, the rare eraser falls out of Odokawa's coat pocket. Discovering that Dobu was behind the online auction scam and was ranked first on Zooden, Tanaka shoots Dobu's abdomen before running off in panic. Odokawa abandons Dobu and prepares to leave the nine suitcases of genuine money in Dobu's van for Imai. After having hijacked Kenshiro's cop car, Yano and Sekiguchi engage in a car chase against Odokawa."
+      },
+      "aired": "2021-06-22",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Odd Taxi",
+          "retrieved": "2026-12-13"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        },
+        "title.ja": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-t0ez72zx",
+      "title": {
+        "en": "Where To?",
+        "ja": "どちらまで？"
+      },
+      "overview": {
+        "en": "Being an introvert during childhood and having an affinity to zoo animals, Odokawa woke up in a hospital after his parents committed a double suicide. He suffered from a mental condition called visual agnosia caused by executive dysfunction, imagining everyone as anthropomorphic zoo animals. The car chase, which was reported on the news, ends with Odokawa driving off the bridge and plummeting into the river. The other main characters, who have their own struggles, witness this event. Shirakawa saves Odokawa from drowning in the river. Odokawa sees everyone as humans when he regains consciousness in an ambulance and is taken to the hospital. Koshiro was the one who previously shot Dobu in the leg. Nikaido is arrested as a murder suspect, while Yamamoto, Yano and Sekiguchi are arrested as accomplices. Imai gives Odokawa ¥100,000,000 recovered from the trunk of the taxi. At the sauna, Odokawa gives the money to Kuroda, who has been supporting orphans. Odokawa arrives home and learns that a real cat was living in his closet. The other main characters are seen turning over a new leaf. Revealed to be the one who actually murdered Mitsuya, Wadagaki enters Odokawa's taxi, hoping to tie up loose ends."
+      },
+      "aired": "2021-06-29",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "Odd Taxi",
+          "retrieved": "2026-12-13"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        },
+        "title.ja": {
+          "source": "wikipedia:en"
+        }
+      }
+    }
+  ],
+  "orderings": {
+    "aired": {
+      "type": "aired",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-43t6qcd4",
+            "ep-ntvsgxjx",
+            "ep-a8163vgc",
+            "ep-q7mb2p5d",
+            "ep-pkkqeds6",
+            "ep-ff9qfs1v",
+            "ep-6frwvqva",
+            "ep-pqk0z61s",
+            "ep-cz4naz98",
+            "ep-9srr6qdk",
+            "ep-atd2pfmj",
+            "ep-916b6t1f",
+            "ep-t0ez72zx"
+          ]
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q105965081",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:ar",
+      "id": "التاكسي الغريب",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Odd Taxi",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:es",
+      "id": "Odd Taxi",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:fr",
+      "id": "Odd Taxi",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:id",
+      "id": "Odd Taxi",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:it",
+      "id": "Odd Taxi",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:ja",
+      "id": "オッドタクシー",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:ko",
+      "id": "오드 택시",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:pl",
+      "id": "Odd Taxi",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:pt",
+      "id": "Odd Taxi",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:ru",
+      "id": "Odd Taxi",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:th",
+      "id": "อ็อดแท็กซี่",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:uk",
+      "id": "Odd Taxi",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:zh",
+      "id": "奇巧計程車",
+      "retrieved": "2026-12-13"
+    }
+  ],
+  "provenance": {
+    "aliases": {
+      "source": "wikidata"
+    },
+    "countries": {
+      "source": "wikidata"
+    },
+    "credits": {
+      "source": "wikidata"
+    },
+    "external_ids.anidb": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tvdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tvmaze": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "first_aired": {
+      "source": "wikidata"
+    },
+    "homepage": {
+      "source": "wikidata"
+    },
+    "last_aired": {
+      "source": "wikidata"
+    },
+    "networks": {
+      "source": "wikidata"
+    },
+    "orderings.aired": {
+      "source": "wikipedia:en"
+    },
+    "original_language": {
+      "source": "wikidata"
+    },
+    "overview.ar": {
+      "source": "wikipedia:ar"
+    },
+    "overview.en": {
+      "source": "wikipedia:en"
+    },
+    "overview.es": {
+      "source": "wikipedia:es"
+    },
+    "overview.fr": {
+      "source": "wikipedia:fr"
+    },
+    "overview.id": {
+      "source": "wikipedia:id"
+    },
+    "overview.it": {
+      "source": "wikipedia:it"
+    },
+    "overview.ja": {
+      "source": "wikipedia:ja"
+    },
+    "overview.ko": {
+      "source": "wikipedia:ko"
+    },
+    "overview.pl": {
+      "source": "wikipedia:pl"
+    },
+    "overview.pt": {
+      "source": "wikipedia:pt"
+    },
+    "overview.ru": {
+      "source": "wikipedia:ru"
+    },
+    "overview.th": {
+      "source": "wikipedia:th"
+    },
+    "overview.uk": {
+      "source": "wikipedia:uk"
+    },
+    "overview.zh": {
+      "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "status": {
+      "source": "wikidata"
+    },
+    "studios": {
+      "source": "wikidata"
+    },
+    "title.ar": {
+      "source": "wikidata"
+    },
+    "title.de": {
+      "source": "wikidata"
+    },
+    "title.en": {
+      "source": "wikidata"
+    },
+    "title.es": {
+      "source": "wikidata"
+    },
+    "title.fr": {
+      "source": "wikidata"
+    },
+    "title.id": {
+      "source": "wikidata"
+    },
+    "title.it": {
+      "source": "wikidata"
+    },
+    "title.ja": {
+      "source": "wikidata"
+    },
+    "title.ko": {
+      "source": "wikidata"
+    },
+    "title.pl": {
+      "source": "wikidata"
+    },
+    "title.pt": {
+      "source": "wikidata"
+    },
+    "title.ru": {
+      "source": "wikidata"
+    },
+    "title.th": {
+      "source": "wikidata"
+    },
+    "title.uk": {
+      "source": "wikidata"
+    },
+    "title.zh": {
+      "source": "wikidata"
+    },
+    "title.zh-Hant": {
+      "source": "wikidata"
+    }
+  }
+}
