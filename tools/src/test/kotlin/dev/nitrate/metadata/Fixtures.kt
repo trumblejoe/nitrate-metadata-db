@@ -29,6 +29,7 @@ internal val tags = listOf(
 internal val sources = listOf(
     Source("wikidata", "Wikidata", "CC0-1.0", "https://www.wikidata.org", "https://www.wikidata.org/wiki/Wikidata:Licensing", "2026-12-06", "Includes data from Wikidata (CC0)."),
     Source("wikipedia", "Wikipedia", "CC-BY-SA-4.0", "https://www.wikipedia.org", "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use", "2026-12-06", "Includes text from Wikipedia.", languageEditions = true),
+    Source("tvmaze", "TVmaze", "CC-BY-SA-4.0", "https://www.tvmaze.com", "https://www.tvmaze.com/api", "2026-12-12", "Includes episode data from TVmaze."),
 )
 
 internal val EXAMPLE_SERIES = Series(

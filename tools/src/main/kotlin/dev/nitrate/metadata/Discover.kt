@@ -95,3 +95,42 @@ internal fun queueAiring(list: Path, queue: Path, airing: List<Pair<String, Stri
     queue.writeText((lines + "$relative 0 update").joinToString("\n") + "\n")
     return true
 }
+
+/**
+ * Today's slice of the entries here to import again, so every entry in turn catches up with the
+ * sources and the importer: [series] series and [movies] movies a day, taken in id order and rotated by
+ * date, so the whole database goes round every few weeks without keeping any state. (An entry's
+ * `retrieved` date can't say when it was last checked: it moves only when a value changed.) Series
+ * still running are left to the airing refresh, and locked entries out.
+ */
+internal fun refreshSlice(db: Database, today: LocalDate, series: Int, movies: Int): List<Triple<QueueKind, String, String>> {
+    val airing = airingSeries(db, today).map { it.first }.toSet()
+    fun <T> slice(entries: Collection<T>, kind: QueueKind, size: Int, id: (T) -> String, ids: (T) -> Map<String, String>, title: (T) -> Map<String, String>): List<Triple<QueueKind, String, String>> {
+        val all = entries.filter { id(it) !in db.governance.lockedIds }.sortedBy(id)
+            .mapNotNull { e -> ids(e)[WIKIDATA]?.takeIf { it !in airing }?.let { Triple(kind, it, title(e)["en"] ?: title(e).values.firstOrNull() ?: id(e)) } }
+        if (size <= 0 || all.isEmpty()) return emptyList()
+        val slices = (all.size + size - 1) / size
+        val k = Math.floorMod(today.toEpochDay(), slices.toLong()).toInt()
+        return all.drop(k * size).take(size)
+    }
+    return slice(db.series.values, QueueKind.SERIES, series, { it.id }, { it.externalIds }, { it.title }) +
+        slice(db.movies.values, QueueKind.MOVIE, movies, { it.id }, { it.externalIds }, { it.title })
+}
+
+/**
+ * Writes [entries] to [list] and queues it with `update` at the end of [queue], unless the queue still
+ * has a line for that list (the last slice isn't done). Returns whether it was queued.
+ */
+internal fun queueRefresh(list: Path, queue: Path, entries: List<Triple<QueueKind, String, String>>): Boolean {
+    if (entries.isEmpty()) return false
+    val relative = "imports/${list.fileName}"
+    val lines = (if (queue.exists()) queue.readText() else "").lines().dropLastWhile { it.isEmpty() }
+    if (lines.any { it.substringBefore('#').trim().split(Regex("\\s+")).firstOrNull() == relative }) return false
+    list.writeText(
+        "# Today's slice of the entries here, imported again so they catch up with the sources and the importer.\n" +
+            "# Rewritten by `nmdb discover refresh` (the Discover workflow) whenever the last slice is done.\n" +
+            entries.joinToString("") { (kind, item, name) -> "${kind.word} ${item.padEnd(11)} # ${name.replace('\n', ' ')}\n" },
+    )
+    queue.writeText((lines + "$relative 0 update").joinToString("\n") + "\n")
+    return true
+}

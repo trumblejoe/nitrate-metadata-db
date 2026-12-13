@@ -17,6 +17,8 @@ private val USAGE = """Nitrate Metadata DB tools
   nmdb format [repo]         rewrite every data file in its canonical form
   nmdb build [repo] [out]    validate, then build the SQLite database, its .gz and manifest
                              into out (default build/release)
+  nmdb fill-tvmaze            add TVmaze's episodes to series that have none, and its summaries to
+                             episodes that have none, without importing them again
   nmdb fill-ratings           add the content ratings Wikidata records (16 countries) to series and
                              movies that have none, without importing them again
   nmdb fill-images            add the posters, logos and photos Wikidata names on Wikimedia Commons
@@ -65,6 +67,10 @@ private val USAGE = """Nitrate Metadata DB tools
                              the best-known titles of any year (imports/discovered-<kind>.txt)
   nmdb discover airing       queue the series here that are still running to be imported again
                              (imports/airing.txt, with update), unless the last refresh is queued
+  nmdb discover refresh [--series=100] [--movies=200]
+                             queue today's slice of the entries here (in id order, rotating by date)
+                             to be imported again (imports/refresh.txt, with update), unless the last
+                             slice is queued
   nmdb remove-source <source> [repo]
                              take out everything that came from a source (wikidata,
                              wikipedia, wikipedia:en, ...), keeping what contributors added
@@ -80,6 +86,7 @@ fun main(args: Array<String>) {
         "fill-premises" -> exitProcess(runFillPremises(args.drop(1)))
         "fill-images" -> exitProcess(runFillImages())
         "fill-ratings" -> exitProcess(runFillRatings())
+        "fill-tvmaze" -> exitProcess(runFillTvMaze())
         "patch" -> exitProcess(runPatch(args.getOrNull(1), args.getOrNull(2)))
         "build" -> exitProcess(runBuild(root, args.getOrNull(2)?.let { Path(it) } ?: root.resolve("build/release")))
         "new-id" -> exitProcess(runNewId(args.getOrNull(1)))
@@ -325,8 +332,14 @@ private fun runDiscover(args: List<String>): Int {
         println(if (queued) "${airing.size} running series queued to be imported again" else "airing: nothing queued (the last refresh is still queued, or nothing is running)")
         return 0
     }
+    if (args.firstOrNull() == "refresh") {
+        val stale = refreshSlice(validate(root).database, today, opt("series", 100, 0..2000), opt("movies", 200, 0..5000))
+        val queued = queueRefresh(root.resolve("imports/refresh.txt"), queue, stale)
+        println(if (queued) "${stale.size} older entries queued to be imported again" else "refresh: nothing queued (the last slice is still queued)")
+        return 0
+    }
     val kind = QueueKind.entries.firstOrNull { it.word == args.firstOrNull() } ?: run {
-        println("discover series|movie [--days=60] [--new=200] [--min-wikipedias=2] [--backfill=50] | discover airing")
+        println("discover series|movie [--days=60] [--new=200] [--min-wikipedias=2] [--backfill=50] | discover airing | discover refresh [--series=100] [--movies=200]")
         return 2
     }
     val known = whereKnown(root).keys
@@ -401,6 +414,13 @@ private fun runImport(all: List<String>): Int {
     }
     println("Checking the result:")
     return runValidate(root)
+}
+
+private fun runFillTvMaze(): Int {
+    val r = fillTvMaze(Path("."))
+    println("From TVmaze: ${r.episodesAdded} episodes for ${r.seriesBuilt} series that had none, ${r.summariesAdded} summaries for episodes of ${r.seriesSummarised} series.")
+    println("Checking the result:")
+    return runValidate(Path("."))
 }
 
 private fun runFillRatings(): Int {

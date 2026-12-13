@@ -65,4 +65,31 @@ class DiscoverTest {
         assertTrue(queueAiring(list, queue, listOf("Q9" to "Nine")))
         assertEquals(listOf("Q9"), listItems(list.readText()))
     }
+
+    @Test
+    fun `entries are refreshed a slice a day, going round the whole database, leaving running and locked ones out`() {
+        val db = Database(emptyList(), emptyList(), emptyList(), listOf(
+            series("tv-a", "Q1", SeriesStatus.ENDED, "2010-01-01"),
+            series("tv-b", "Q2", SeriesStatus.ENDED, "2010-01-01"),
+            series("tv-c", "Q3", SeriesStatus.ENDED, "2010-01-01"),
+            series("tv-running", "Q4", SeriesStatus.CONTINUING),
+        ).associateBy { it.id }, mapOf("mv-x" to movie.copy(id = "mv-x", externalIds = mapOf(WIKIDATA to "Q9"))), emptyMap())
+        val day = LocalDate.parse("2026-12-11")
+        // Three ended series, two a day: two slices, alternating.
+        val seen = (0L..3L).map { refreshSlice(db, day.plusDays(it), series = 2, movies = 5).map { t -> t.second } }
+        assertEquals(seen[0], seen[2])
+        assertEquals(setOf("Q1", "Q2", "Q3", "Q9"), (seen[0] + seen[1]).toSet())
+        assertTrue(seen.none { "Q4" in it })
+
+        val dir = Files.createTempDirectory("nmdb-refresh")
+        val list = dir.resolve("refresh.txt")
+        val queue = dir.resolve("queue.txt")
+        queue.writeText("# Queue\n")
+        val slice = refreshSlice(db, day, series = 3, movies = 5)
+        assertTrue(queueRefresh(list, queue, slice))
+        assertEquals(listOf("Q1", "Q2", "Q3", "Q9"), listItems(list.readText()))
+        assertTrue(list.readText().contains("movie Q9"))
+        assertEquals("# Queue\nimports/refresh.txt 0 update\n", queue.readText())
+        assertFalse(queueRefresh(list, queue, slice), "not again while queued")
+    }
 }

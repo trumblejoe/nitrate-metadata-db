@@ -5,7 +5,10 @@ name: Discover
 #   share of the best-known older ones (backfill, best known first, working down over time),
 #   onto imports/discovered-series.txt and imports/discovered-movie.txt;
 # - every Monday, the series here that are still running, imported again (imports/airing.txt,
-#   with update) so new episodes and seasons arrive; skipped while the last refresh is queued.
+#   with update) so new episodes and seasons arrive; skipped while the last refresh is queued;
+# - every day, a slice of 100 series and 200 films here (in id order, rotating by date), imported
+#   again with update (imports/refresh.txt), so every entry catches up with the sources and the
+#   importer in turn; skipped while the last slice is queued.
 # Anything already here or on an import list is left out. The run then starts the Import workflow
 # (new entries go ahead of re-imports; a push with the workflow's own token starts nothing itself).
 # Run workflow to do it now, with other numbers or with the airing refresh.
@@ -75,8 +78,9 @@ jobs:
             $nmdb discover series "--new=$NEW" "--backfill=$SERIES_BACKFILL" | tee -a "$out"
             $nmdb discover movie "--new=$NEW" "--backfill=$MOVIE_BACKFILL" | tee -a "$out"
             if [ "$AIRING" = true ]; then $nmdb discover airing | tee -a "$out"; fi
+            $nmdb discover refresh --series=100 --movies=200 | tee -a "$out"
             git add imports
-            git commit -q -m "Discover: $(grep -E 'entries added|running series' "$out" | paste -sd ';' -)" || { echo "Nothing new to queue."; break; }
+            git commit -q -m "Discover: $(grep -E 'entries added|running series|older entries' "$out" | paste -sd ';' -)" || { echo "Nothing new to queue."; break; }
             if git push -q origin HEAD:main; then
               gh workflow run import.yml --repo "$GITHUB_REPOSITORY" --ref main
               break

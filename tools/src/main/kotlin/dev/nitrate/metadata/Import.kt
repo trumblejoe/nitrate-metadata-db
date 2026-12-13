@@ -106,6 +106,7 @@ class Importer(
     private val wikidata = Wikidata(http, LABEL_LANGUAGES.keys)
     private val wikipedia = Wikipedia(http, episodeLists)
     private val commons = Commons(http)
+    private val tvMaze = TvMaze(http)
     private val today = LocalDate.now(ZoneOffset.UTC).toString()
     private val data = root.resolve("data")
     private val existing = validate(root).database
@@ -267,7 +268,7 @@ class Importer(
             credits = credits(e, p, cast = true, guests = false, "P170" to Role.CREATOR, "P57" to Role.DIRECTOR, "P58" to Role.WRITER, "P86" to Role.COMPOSER, "P162" to Role.PRODUCER),
             episodes = uniqueEpisodeIds(freshEpisodes, old?.id ?: seriesId, item, name),
             orderings = orderings,
-        ).let { it.copy(sources = p.records, provenance = p.provenance) }
+        ).let { it.copy(sources = p.records, provenance = p.provenance) }.let { withTvMaze(it, old) }
         if (fresh.lastAired == null && lastAired != null) note("$item ($name): end date before start date on Wikidata, left out")
 
         if (dryRun) {
@@ -766,6 +767,22 @@ class Importer(
             .mapNotNull { (it.value as? WdValue.Str)?.value?.trim() }
             .firstOrNull { it.length <= MAX_URL && HOMEPAGE.matches(it) && unsafeText(it, linksAllowed = true) == null }
             ?.also { p.wd("homepage") }
+
+    /**
+     * What TVmaze adds (TvMaze.kt): the episodes of a series that neither Wikipedia nor an earlier
+     * import gave any, and summaries for episodes Wikipedia has none for.
+     */
+    private fun withTvMaze(fresh: Series, old: Series?): Series {
+        val show = fresh.externalIds[TVMAZE] ?: return fresh
+        val record = EntrySource(TVMAZE, show, today.toString())
+        return when {
+            fresh.episodes.isEmpty() && old?.episodes.isNullOrEmpty() ->
+                tvMaze.episodes(show)?.let { episodesFromTvMaze(fresh, it, record) } ?: fresh
+            fresh.episodes.any { "en" !in it.overview } ->
+                tvMaze.episodes(show)?.let { summariesFromTvMaze(fresh, it, record).first } ?: fresh
+            else -> fresh
+        }
+    }
 
     /** Pictures Wikidata names, with their license and author from Commons. */
     private fun images(e: WdEntity, p: Recorder, kinds: Map<String, ImageKind>): List<Image> =
