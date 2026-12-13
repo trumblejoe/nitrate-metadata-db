@@ -63,6 +63,16 @@
   "biography": {
     "en": "Dana Brunetti (born June 11, 1973) is an American media executive, film producer and entrepreneur."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Dana.png",
+      "license": "CC BY-SA 3.0",
+      "author": "Andrew P. Alderete",
+      "width": 200,
+      "height": 249
+    }
+  ],
   "external_ids": {
     "imdb": "nm0116232",
     "tmdb": "54417",
@@ -73,6 +83,11 @@
       "source": "wikidata",
       "id": "Q1159206",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Dana.png",
+      "retrieved": "2026-12-13"
     },
     {
       "source": "wikipedia:en",
@@ -101,6 +116,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"
