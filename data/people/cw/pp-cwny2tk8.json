@@ -1,0 +1,55 @@
+{
+  "id": "pp-cwny2tk8",
+  "name": {
+    "en": "Kagiso Kuypers",
+    "nl": "Kagiso Kuypers"
+  },
+  "gender": "male",
+  "birth_date": "1992",
+  "biography": {
+    "en": "Blood Diamond is a 2006 American war drama film directed and co-produced by Edward Zwick and starring Leonardo DiCaprio, Jennifer Connelly and Djimon Hounsou. The title refers to blood diamonds, which are diamonds mined in war zones and sold to finance conflicts, thereby profiting warlords and diamond companies around the world."
+  },
+  "external_ids": {
+    "imdb": "nm2218894",
+    "tmdb": "16742",
+    "wikidata": "Q108885956"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q108885956",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Kagiso Kuypers",
+      "retrieved": "2026-12-13"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.nl": {
+      "source": "wikidata"
+    }
+  }
+}
