@@ -76,6 +76,9 @@
     "vi": "Deadpool là một bộ phim siêu anh hùng của Mỹ năm 2016 dựa trên nhân vật cùng tên của Marvel Comics. Được phát hành bởi 20th Century Fox, đây là phần phim phụ trong loạt phim X-Men và là phần thứ tám nói chung. Do Tim Miller đạo diễn từ kịch bản của Rhett Reese và Paul Wernick, phim có sự tham gia của Ryan Reynolds trong vai chính cùng với Morena Baccarin, Ed Skrein, T.J. Miller, Gina Carano và Brianna Hildebrand. Trong phim, Wade Wilson đi săn người đàn ông đã cho mình khả năng đột biến và ngoại hình đầy sẹo, trở thành phản anh hùng Deadpool.",
     "zh": "《死侍》（英語：Deadpool，香港译《死侍：不死现身》，新加坡、台湾译《恶棍英雄：死侍》）是一部2016年美國超級英雄電影，改編自漫威漫畫旗下的反英雄角色死侍，本片為X戰警系列電影的第八部作品，由提姆·米勒執導，雷特·瑞斯和保羅·韋尼克撰寫劇本，並由萊恩·雷諾斯、莫蓮娜·芭卡琳、布莉安娜·海德布蘭德、T·J·米勒、艾德·斯克林、史提芬·卡皮契、萊斯莉·奧加姆斯和吉娜·卡拉諾主演。电影讲述韦德·威尔逊在他人迫害下毁容的同时意外取得异变超能力，变成话特別多而且经常打破第四面墙的反英雄。"
   },
+  "premise": {
+    "fr": "Le convoi d'Ajax est attaqué par Deadpool. Il commence par éliminer les gardes à l'intérieur d'une voiture, avant de s'en prendre au reste du convoi. Après une longue escarmouche, où il est contraint de n'utiliser que les douze balles qu'il a sur lui, Deadpool capture Ajax (dont le véritable nom est Francis, ce que Deadpool ne cesse de lui rappeler). Après l'intervention du X-Man Colossus et de sa stagiaire, Negasonic, pour empêcher Deadpool de causer plus de panique et le rallier à la cause du Professeur X, Ajax parvient à s'échapper en retirant le sabre de son épaule. Il apprend par la même occasion la véritable identité de Deadpool : Wade Wilson."
+  },
   "release_dates": [
     {
       "country": "FR",
@@ -108,6 +111,16 @@
     "comedy"
   ],
   "homepage": "http://www.foxmovies.com/movies/deadpool",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Deadpool logo.jpg",
+      "license": "Public domain",
+      "author": "20th Century Fox",
+      "width": 1189,
+      "height": 251
+    }
+  ],
   "collection": {
     "name": {
       "ar": "إكس-من",
@@ -145,6 +158,21 @@
       "tmdb": "748",
       "wikidata": "Q2006869"
     }
+  },
+  "content_ratings": {
+    "BR": "16",
+    "DE": "16",
+    "DK": "15",
+    "ES": "18",
+    "FR": "12",
+    "GB": "15",
+    "HU": "16",
+    "IE": "16",
+    "JP": "R15+",
+    "MX": "B-15",
+    "NL": "16",
+    "RO": "N-15",
+    "US": "R"
   },
   "external_ids": {
     "imdb": "tt1431045",
@@ -263,7 +291,12 @@
     {
       "source": "wikidata",
       "id": "Q19347291",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Deadpool logo.jpg",
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ar",
@@ -308,7 +341,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Deadpool (film)",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:he",
@@ -408,6 +441,45 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -428,6 +500,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -512,6 +587,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"
