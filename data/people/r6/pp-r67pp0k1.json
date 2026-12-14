@@ -18,6 +18,13 @@
     "sv": "Sylvie Laguna",
     "tr": "Silvie Laguna"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Лагуна, Сильви"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1956-11-20",
   "birth_place": "France",
   "external_ids": {
@@ -29,7 +36,7 @@
     {
       "source": "wikidata",
       "id": "Q3507348",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-14"
     }
   ],
   "provenance": {
@@ -46,6 +53,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -94,6 +104,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
