@@ -14,13 +14,14 @@
   "birth_place": "São Paulo",
   "external_ids": {
     "imdb": "nm1492750",
+    "tmdb": "1499895",
     "wikidata": "Q98931722"
   },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q98931722",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-14"
     }
   ],
   "provenance": {
@@ -31,6 +32,9 @@
       "source": "wikidata"
     },
     "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
       "source": "wikidata"
     },
     "external_ids.wikidata": {
