@@ -122,6 +122,9 @@
     "uk": "«Обличчя зі шрамом» (англ. Scarface) — культовий фільм американського режисера Брайана Де Пальми. Римейк фільму 1932 року Говарда Гоукса з Полом Муні в головній ролі з урахуванням сучасних реалій.",
     "zh": "《疤面煞星》（英語：Scarface）是一部於1983年上映的美國犯罪片，由布萊恩·狄帕瑪執導，奧利佛·史東編劇。本片是1932年英文同名電影《疤面人》的重拍版。本片講述身無分文的古巴難民東尼·蒙大拿（艾爾·帕西諾飾演）到達了1980年代的邁阿密，並成為大毒梟的故事。其他演員還有瑪麗·伊莉莎白·瑪絲楚湯妮奧、史蒂芬·鮑爾和蜜雪兒·菲佛。"
   },
+  "premise": {
+    "fr": "En 1980, au cours de l'exode de Mariel, les opposants au régime communiste de Fidel Castro sur l'île de Cuba sont expulsés par bateau vers les États-Unis, après avoir été dépouillés, quand le président américain Jimmy Carter leur offre l'asile politique. Mais le « Líder máximo » en profite également pour se débarrasser de ses prisonniers de droit commun qui garnissent ses prisons, dont on estime qu'ils étaient 25 000 parmi les 125 000 exilés cubains partant vers les États-Unis."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -154,6 +157,25 @@
     }
   ],
   "homepage": "https://www.uphe.com/movies/scarface-1983",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Scarface logo.svg",
+      "license": "Public domain",
+      "author": "Original: Universal Pictures Derivative work: Logovectorizer",
+      "width": 340,
+      "height": 140
+    }
+  ],
+  "content_ratings": {
+    "BR": "18",
+    "DE": "18",
+    "FR": "12",
+    "JP": "R15+",
+    "MX": "C",
+    "NL": "16",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt0086250",
     "tmdb": "111",
@@ -276,7 +298,12 @@
     {
       "source": "wikidata",
       "id": "Q47075",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Scarface logo.svg",
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ar",
@@ -321,7 +348,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Scarface (film, 1983)",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:he",
@@ -408,6 +435,27 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -428,6 +476,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -506,6 +557,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

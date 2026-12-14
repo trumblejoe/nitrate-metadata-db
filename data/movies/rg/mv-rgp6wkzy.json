@@ -71,6 +71,9 @@
     "vi": "Oppenheimer là một bộ phim điện ảnh Anh – Mỹ thuộc thể loại tiểu sử – tâm lý – giật gân – chính kịch ra mắt vào năm 2023 do Christopher Nolan làm đạo diễn, viết kịch bản và đồng sản xuất. Tác phẩm xoay quanh Robert Oppenheimer, một nhà vật lý lý thuyết người Mỹ gốc Do Thái, người đã hợp tác phát triển ra bom nguyên tử trong dự án Manhattan, cùng với đó là những câu chuyện về đời tư và hoạt động chính trị của ông. Được chuyển thể từ American Prometheus – cuốn sách tiểu sử đoạt giải Pulitzer của Kai Bird và Martin J. Sherwin ra mắt vào năm 2005, tác phẩm có sự tham gia diễn xuất của Cillian Murphy trong vai nhân vật chính cùng tên, cùng với sự tham gia diễn xuất của dàn diễn viên phụ gồm Emily Blunt, Matt Damon, Robert Downey Jr., Florence Pugh, Josh Hartnett, Casey Affleck, Rami Malek, và Kenneth Branagh.",
     "zh": "《奧本海默》（英語：Oppenheimer）是一部2023年美英合拍的傳記驚悚片，由克里斯多福·諾蘭編劇和執導，改編自凱·柏德和馬丁·J·薛文撰寫的2005年傳記《奥本海默传》（American Prometheus），劇情講述了美國理論物理學家羅伯特·歐本海默參與研製原子彈的過程；主要演員包括席尼·墨菲、艾蜜莉·布朗、麥特·戴蒙及小勞勃·道尼。"
   },
+  "premise": {
+    "pt": "Em 1926, o estudante de doutorado J. Robert Oppenheimer, de 22 anos, estuda com o físico experimental Patrick Blackett no Laboratório Cavendish, em Cambridge. Após muito tempo longe de seu lar e sofrendo de ansiedade em decorrência do trabalho no laboratório, Oppenheimer deixa para o exigente Blackett uma maçã envenenada, porém, a recupera das mãos do cientista visitante Niels Bohr, que fica impressionado o suficiente com seu intelecto para recomendar que ele estude física teórica na Alemanha, onde Oppenheimer completa seus estudos do PhD. Mais tarde, conhece o físico teórico Werner Heisenberg em uma conferência na Suíça."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -120,6 +123,34 @@
       "key": "uYPbbksJxIg"
     }
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Oppenheimer logo.svg",
+      "license": "Public domain",
+      "author": "Original: Universal Pictures Derivative work: Logovectorizer",
+      "width": 653,
+      "height": 44
+    }
+  ],
+  "content_ratings": {
+    "BR": "16",
+    "DE": "12",
+    "DK": "11",
+    "ES": "12",
+    "FR": "U",
+    "GB": "15",
+    "HU": "16",
+    "IE": "15A",
+    "IN": "UA",
+    "JP": "R15+",
+    "KR": "15",
+    "MX": "B-15",
+    "NL": "12",
+    "NZ": "M",
+    "RO": "AP-12",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt15398776",
     "tmdb": "872585",
@@ -255,7 +286,12 @@
     {
       "source": "wikidata",
       "id": "Q108839994",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Oppenheimer logo.svg",
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ar",
@@ -355,7 +391,7 @@
     {
       "source": "wikipedia:pt",
       "id": "Oppenheimer (filme)",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ru",
@@ -397,6 +433,54 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.IN": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.NZ": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -417,6 +501,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -501,6 +588,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "release_dates": {
       "source": "wikidata"
