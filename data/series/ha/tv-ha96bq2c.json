@@ -106,6 +106,11 @@
     "tr": "Hava Kurdu veya orijinal adıyla Airwolf, 1984 ile 1987 yılları arasında çekilmiş ABD yapımı bir televizyon dizisidir. Kod adı Airwolf olan yüksek teknolojiyle donatılmış bir helikopteri ve personelini konu alan dizi, Soğuk Savaş temasını işlemekteydi. Dizi Kanun Namına, Kara Şimşek, A Takımı, MacGyver ve Magnum ile beraber \"Seksenlerin Efsanevi Dizilerinden Birisi\" olarak kabul edilmektedir.",
     "zh": "《飛狼》（英語：Airwolf）是1980年代在美國製作播出的電視電影以及電視影集。本片在美國哥倫比亞廣播公司（CBS）電視網從1984年到1986年期間共播映三季，全55集。後來又在1987年於有線頻道美國電視網（USA Network）以新的演員陣容和製作公司另行製播了24集（通常列為第四季）。"
   },
+  "premise": {
+    "en": "The fictional Airwolf is an advanced prototype supersonic helicopter with stealth capabilities and a formidable arsenal. Airwolf was designed by Charles Henry Moffet (David Hemmings)—a genius with a psychopathic taste for torturing and killing women—and built by the Firm, a division of the Central Intelligence Agency (a play on the term \"the Company\", a nickname for the CIA). Moffet and his crew steal Airwolf during a live-fire weapons test. During the theft, Moffet opens fire on the Firm's bunker, killing a United States senator and seriously injuring Firm deputy director Michael Coldsmith-Briggs III (codenamed Archangel). Moffet takes Airwolf to Libya, for acts of aggression such as sinking an American destroyer, as a service for Muammar Gaddafi, in exchange for giving Moffet sanctuary on Libyan soil.",
+    "es": "El protagonista, Stringfellow Hawke (Jan-Michael Vincent), uno de los pilotos de prueba originales de Lobo, es contratado por La Firma, una rama secreta de la CIA para recuperar a Lobo del Dr. Charles Henry Moffet, creador del helicóptero, pero que lo ha llevado al gobierno enemigo de Libia. Hawke encuentra la aeronave, pero no la devuelve a los Estados Unidos. La oculta en una cueva en el desierto y la utiliza para llevar a cabo misiones secretas para el gobierno de los Estados Unidos a cambio de ayuda de La Firma para encontrar a su hermano perdido, llamado St. John Hawke, perdido en acción desde la guerra de Vietnam.",
+    "fr": "Springfellow Hawke (« Stringfellow » en version originale), un ancien pilote de chasse de l'US Air Force et vétéran de la Guerre du Vietnam, est un solitaire qui vit dans une cabane au milieu des montagnes, avec pour seule compagnie son chien Ted. Il possède une collection de tableaux de maîtres d'une valeur inestimable, héritage de sa famille ainsi qu'un violoncelle fabriqué par le célèbre facteur d'instrument Stradivarius, dont il joue de temps à autre. Son seul ami est Dominic Santini, le patron d'une compagnie d'hélicoptères, la « Santini Air », spécialisée dans les cascades de films hollywoodiens. Santini, lui aussi un ancien de l'US Air Force (vétéran de la Seconde Guerre mondiale, qu'il a faite aux côtés du père de Hawke), a appris le pilotage à Springfellow."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "1984-01-22",
@@ -122,6 +127,16 @@
     "adventure"
   ],
   "runtime_minutes": 45,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Airwolf.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 800,
+      "height": 150
+    }
+  ],
   "external_ids": {
     "imdb": "tt0086662",
     "tmdb": "2119",
@@ -3836,6 +3851,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Airwolf.svg",
+      "retrieved": "2026-12-14"
+    },
+    {
       "source": "wikipedia:cs",
       "id": "Airwolf",
       "retrieved": "2026-12-12"
@@ -3853,12 +3873,12 @@
     {
       "source": "wikipedia:en",
       "id": "Airwolf",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:es",
       "id": "Airwolf",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:fi",
@@ -3868,7 +3888,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Supercopter",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:he",
@@ -3967,6 +3987,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "images": {
+      "source": "wikimedia-commons"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -4038,6 +4061,15 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en"
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"
