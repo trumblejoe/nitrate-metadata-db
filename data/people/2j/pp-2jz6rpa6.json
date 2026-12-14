@@ -16,6 +16,13 @@
     "ru": "Клер Джир",
     "sv": "Claire Geare"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Claire Astin Geare"
+    }
+  ],
+  "gender": "female",
   "birth_place": "Flagstaff",
   "external_ids": {
     "imdb": "nm3637500",
@@ -26,7 +33,7 @@
     {
       "source": "wikidata",
       "id": "Q18720063",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-14"
     }
   ],
   "provenance": {
@@ -40,6 +47,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -82,6 +92,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

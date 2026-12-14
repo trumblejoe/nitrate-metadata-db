@@ -19,6 +19,7 @@
     "ru": "Виржиль Брэмли",
     "sv": "Virgile Bramly"
   },
+  "gender": "male",
   "birth_date": "1980-06-21",
   "birth_place": "Paris",
   "external_ids": {
@@ -30,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q3560613",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-14"
     }
   ],
   "provenance": {
@@ -47,6 +48,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {

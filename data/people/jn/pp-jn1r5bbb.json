@@ -20,6 +20,17 @@
     "sv": "Taylor Geare",
     "uk": "Тейлор Джір"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Geare"
+    },
+    {
+      "lang": "de",
+      "name": "Taylor Grace Geare"
+    }
+  ],
+  "gender": "female",
   "birth_date": "2001-09-19",
   "birth_place": "Flagstaff",
   "external_ids": {
@@ -31,7 +42,7 @@
     {
       "source": "wikidata",
       "id": "Q2397879",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-14"
     }
   ],
   "provenance": {
@@ -48,6 +59,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -102,6 +116,9 @@
       "source": "wikidata"
     },
     "name.uk": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
