@@ -1,0 +1,51 @@
+{
+  "id": "pp-wxrwj92g",
+  "name": {
+    "en": "Tori Sampson"
+  },
+  "gender": "female",
+  "birth_place": "Boston",
+  "biography": {
+    "en": "Tori Sampson (born 20th century) is an African-American screenwriter and playwright."
+  },
+  "external_ids": {
+    "imdb": "nm12564691",
+    "tmdb": "3144783",
+    "wikidata": "Q126370181"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q126370181",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Tori Sampson",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
