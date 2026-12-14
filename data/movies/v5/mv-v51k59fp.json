@@ -137,6 +137,10 @@
     "vi": "Định mệnh (tiếng Anh: Inglourious Basterds) là bộ phim chiến tranh Mỹ sản xuất năm 2009 được viết kịch bản và đạo diễn bởi Quentin Tarantino, cùng với sự góp mặt của các diễn viên như Brad Pitt, Mélanie Laurent, Christoph Waltz, Eli Roth, Michael Fassbender, Diane Kruger và Til Schweiger. Bộ phim là một câu chuyện giả tưởng nói về hai kế hoạch ám sát ban lãnh đạo của Đức Quốc xã, một kế hoạch do nữ chủ nhân rạp phim người Pháp gốc Do Thái Shosanna và một kế hoạch khác do Trung úy Aldo Raine tổ chức cùng với một đội gồm các binh lính Đồng Minh gốc Do Thái.",
     "zh": "《无耻混蛋》（英語：Inglourious Basterds，香港译《希魔撞正杀人狂》，星馬、台湾译《恶棍特工》）是一部2009年德美合拍的黑色幽默特務戰爭電影，由昆廷·塔伦蒂诺编剧并執導，由畢·彼特、克里斯托弗·瓦尔兹、梅蘭妮·羅蘭、迈克尔·法斯宾德、伊萊·羅斯和黛安·克魯格主演。本片讲述了二戰中两起虚构的納粹德國高层刺杀计划，分别由一位年轻的法籍犹太裔电影院业主与一个美籍犹太裔特工小队谋划。片名来源于恩佐·卡斯提拉里1978年导演的通心粉战争片《戴罪立功》（The Inglorious Bastards）。"
   },
+  "premise": {
+    "fr": "Chapitre un : Il était une fois… une France occupée par les Nazis (Chapter 1: Once Upon a Time in Nazi-occupied France)",
+    "pt": "Em 1941, o Coronel da SS Hans Landa (Christoph Waltz) chega a uma fazenda de leite na França Ocupada com o intuito de interrogar Perrier LaPadite (Denis Ménochet) sobre rumores de que ele estaria a esconder uma família judaica chamada Dreyfus. Landa faz com que o fazendeiro confesse que ele os esconde debaixo da casa. Landa ordena que os soldados da SS entrem na residência e disparem sobre o assoalho do chão. A família é toda morta, com exceção da adolescente Shosanna (Mélanie Laurent), que Landa deixa escapar."
+  },
   "release_dates": [
     {
       "country": "DE",
@@ -200,6 +204,17 @@
     "external_ids": {
       "wikidata": "Q26705935"
     }
+  },
+  "content_ratings": {
+    "BR": "16",
+    "DE": "16",
+    "DK": "15",
+    "ES": "18",
+    "FR": "12",
+    "GB": "18",
+    "JP": "R15+",
+    "NL": "16",
+    "US": "R"
   },
   "external_ids": {
     "imdb": "tt0361748",
@@ -331,7 +346,7 @@
     {
       "source": "wikidata",
       "id": "Q153723",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ar",
@@ -376,7 +391,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Inglourious Basterds",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:he",
@@ -426,7 +441,7 @@
     {
       "source": "wikipedia:pt",
       "id": "Inglourious Basterds",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ru",
@@ -469,6 +484,33 @@
       "source": "wikidata"
     },
     "collection": {
+      "source": "wikidata"
+    },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
       "source": "wikidata"
     },
     "countries": {
@@ -572,6 +614,12 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "release_dates": {
       "source": "wikidata"

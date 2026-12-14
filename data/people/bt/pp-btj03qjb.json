@@ -26,6 +26,16 @@
   "biography": {
     "en": "Dave Barry (born David Louis Siegel; August 26, 1918 – August 16, 2001) was an American actor and comedian."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Comic Dave Barry.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Saysold1",
+      "width": 1943,
+      "height": 2687
+    }
+  ],
   "external_ids": {
     "imdb": "nm0057969",
     "tmdb": "1238851",
@@ -36,6 +46,11 @@
       "source": "wikidata",
       "id": "Q5228301",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Comic Dave Barry.jpg",
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:en",
@@ -67,6 +82,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

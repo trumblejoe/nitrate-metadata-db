@@ -114,6 +114,10 @@
     "vi": "Some Like It Hot (1959) là một bộ phim hài Mỹ, đạo diễn Billy Wilder và vai chính Marilyn Monroe, Tony Curtis và Jack Lemmon. Các diễn viên phụ gồm George Raft, Joe E. Brown, Pat O'Brien và Nehemiah Persoff. Bộ phim được Billy Wilder và I.A.L. Diamond chuyển thể từ tiểu thuyết của Robert Thoeren và Michael Logan.",
     "zh": "《熱情如火》（英語：Some Like It Hot）是一部美國電影，由比利·懷德所執導，於1959年上映，被廣泛的視為是美國影史上最重要的電影之一，也是瑪麗蓮·夢露最著名的作品之一。"
   },
+  "premise": {
+    "fr": "En 1929 à Chicago, en pleine prohibition, un corbillard est poursuivi par une voiture de police ; des tirs sont échangés, mais le véhicule funéraire parvient à prendre le large et à livrer son chargement – de l'alcool de contrebande – dans un tripot clandestin. Un peu plus tard la police y fait une descente ; deux des musiciens qui s'y produisent réussissent à échapper à la rafle : Joe, un saxophoniste, et Jerry, un contrebassiste.",
+    "pt": "Durante a Lei Seca em Chicago, dois músicos, Joe (Tony Curtis) e Jerry (Jack Lemmon), testemunham um assassinato cometido por mafiosos e, para escapar, se disfarçam de mulheres e se juntam a uma banda feminina que viaja para Miami. Enquanto mantêm seus disfarces, Joe finge ser um herdeiro rico para conquistar Sugar (Marilyn Monroe), a vocalista da banda, e Jerry lida com as investidas de Osgood (Joe E. Brown), um milionário apaixonado por sua persona feminina. A situação se complica quando os mafiosos os encontram no hotel, mas Joe e Jerry conseguem escapar em um iate junto com Sugar e Osgood, culminando em revelações inesperadas e finais cômicos."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -141,6 +145,26 @@
     "musical",
     "drama"
   ],
+  "images": [
+    {
+      "kind": "poster",
+      "file": "Some Like It Hot (1959 poster).png",
+      "license": "Public domain",
+      "author": "Designed by Macario Gómez Quibus . \"Copyright 1959 – United Artists Corp. \".",
+      "width": 1992,
+      "height": 3124
+    }
+  ],
+  "content_ratings": {
+    "DE": "16",
+    "DK": "16",
+    "FR": "U",
+    "GB": "U",
+    "JP": "G",
+    "KR": "19",
+    "MX": "A",
+    "NL": "12"
+  },
   "external_ids": {
     "imdb": "tt0053291",
     "tmdb": "239",
@@ -256,7 +280,12 @@
     {
       "source": "wikidata",
       "id": "Q190086",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Some Like It Hot (1959 poster).png",
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ar",
@@ -301,7 +330,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Certains l'aiment chaud",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:he",
@@ -351,7 +380,7 @@
     {
       "source": "wikipedia:pt",
       "id": "Quanto Mais Quente Melhor",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ru",
@@ -393,6 +422,30 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -410,6 +463,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -491,6 +547,12 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "release_dates": {
       "source": "wikidata"
