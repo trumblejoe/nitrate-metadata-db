@@ -1,0 +1,36 @@
+{
+  "id": "pp-6bjcgnk4",
+  "name": {
+    "en": "Jeffrey Bryan"
+  },
+  "gender": "male",
+  "external_ids": {
+    "imdb": "nm3664291",
+    "tmdb": "2333418",
+    "wikidata": "Q138522326"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q138522326",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
