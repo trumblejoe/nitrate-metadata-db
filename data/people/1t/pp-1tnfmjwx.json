@@ -1,0 +1,44 @@
+{
+  "id": "pp-1tnfmjwx",
+  "name": {
+    "en": "Brad Grunberg"
+  },
+  "gender": "male",
+  "birth_date": "1964-03-06",
+  "birth_place": "Los Angeles",
+  "external_ids": {
+    "imdb": "nm0168387",
+    "tmdb": "159907",
+    "wikidata": "Q68585782"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q68585782",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "provenance": {
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}

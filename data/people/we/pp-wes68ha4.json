@@ -1,0 +1,36 @@
+{
+  "id": "pp-wes68ha4",
+  "name": {
+    "en": "Jessica Anderson"
+  },
+  "gender": "female",
+  "external_ids": {
+    "imdb": "nm3878360",
+    "tmdb": "5265068",
+    "wikidata": "Q141727280"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q141727280",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
