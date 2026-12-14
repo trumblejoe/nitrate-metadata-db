@@ -14,6 +14,7 @@
   },
   "gender": "female",
   "birth_date": "1982-12-29",
+  "birth_place": "Los Angeles",
   "images": [
     {
       "kind": "photo",
@@ -33,7 +34,7 @@
     {
       "source": "wikidata",
       "id": "Q21694269",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikimedia-commons",
@@ -43,6 +44,9 @@
   ],
   "provenance": {
     "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
       "source": "wikidata"
     },
     "external_ids.imdb": {
