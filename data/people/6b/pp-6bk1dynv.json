@@ -25,6 +25,29 @@
     "sv": "John Qualen",
     "zh": "約翰·奎倫"
   },
+  "other_names": [
+    {
+      "lang": "nb",
+      "name": "Johan Mandt Kvalen"
+    },
+    {
+      "lang": "cs",
+      "name": "John Oleson"
+    },
+    {
+      "lang": "cs",
+      "name": "John Kvalen"
+    },
+    {
+      "lang": "he",
+      "name": "ג'ון קואלן"
+    },
+    {
+      "lang": "ja",
+      "name": "ジョン・クォーレン"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1899-12-08",
   "death_date": "1987-09-12",
   "birth_place": "Vancouver",
@@ -50,7 +73,7 @@
     {
       "source": "wikidata",
       "id": "Q1364339",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikimedia-commons",
@@ -83,6 +106,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "images": {
@@ -155,6 +181,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
