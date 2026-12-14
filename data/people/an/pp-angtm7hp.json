@@ -1,0 +1,62 @@
+{
+  "id": "pp-angtm7hp",
+  "name": {
+    "en": "Piotr Siadul",
+    "nl": "Piotr Siadul",
+    "pl": "Piotr Siadul"
+  },
+  "gender": "male",
+  "birth_date": "1984-03-23",
+  "birth_place": "Łódź",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Piotr-Siadul-portret.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Robert Przybysz",
+      "width": 538,
+      "height": 538
+    }
+  ],
+  "external_ids": {
+    "wikidata": "Q105565667"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q105565667",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Piotr-Siadul-portret.jpg",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "provenance": {
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.nl": {
+      "source": "wikidata"
+    },
+    "name.pl": {
+      "source": "wikidata"
+    }
+  }
+}
