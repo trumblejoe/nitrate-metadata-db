@@ -103,6 +103,9 @@
     "vi": "Lilo & Stitch là một phim hoạt hình của Walt Disney Pictures phát hành năm 2002. Phim kể về các chuyến phiêu lưu đi tìm các thí nghiệm thất lạc của Lilo và chú chó Stitch và là một trong số những bộ phim hoạt hình nổi bật nhất của Disney. Chris Sanders và Dean DeBlois đã cùng nhau viết kịch bản và đạo diễn bộ phim. Lilo & Stitch đã nhận được đề cử cho Giải Oscar cho phim hoạt hình hay nhất năm 2002, giải thưởng sau đó đã thuộc về Vùng đất linh hồn (Bản Tiếng Anh của Spirited Away cũng được phát hành bởi Walt Disney Pictures).",
     "zh": "《星际宝贝》（英語：Lilo & Stitch），是一部由華特迪士尼製作，並於2002年發行上映的美國電腦動畫電影。它是迪士尼的第42部經典動畫長片作品，該部電影由克里斯·桑德斯和迪恩·德布洛斯執導。其配音陣容除包括導演桑德斯本人、黛薇·雀絲、蒂雅·卡瑞拉、大衛·奧登·史帝爾斯、凱文·麥當勞、李截和文·雷姆斯等人。"
   },
+  "premise": {
+    "fr": "Sur la planète Turo, le professeur Jumba Jookiba comparaît devant le Grand Conseil de la Fédération Galactique. Il est accusé d’avoir pratiqué des expérimentations génétiques illégales, en créant le premier spécimen d’une nouvelle espèce hyper-résistante et destructrice qu’il a baptisé « expérience 626 ». Le conseil tente de déterminer si la créature est dotée de raison mais elle ne fait que les insulter. Jumba est donc arrêté et 626 condamné à l'exil sur un astéroïde désert. Le capitaine Gantu se charge de mener 626 en exil, mais ce dernier parvient à se défaire de ses chaînes et vole un vaisseau-patrouille. Toute la fédération se lance à sa poursuite mais 626, sur le point d’être intercepté, entre en hyper-espace et échappe à ses poursuivants."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -138,6 +141,16 @@
     "science_fiction"
   ],
   "homepage": "http://movies.disney.com/lilo-stitch",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Logo Lilo & Stitch.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 943,
+      "height": 599
+    }
+  ],
   "collection": {
     "name": {
       "ar": "ليلو وستيتش",
@@ -157,6 +170,17 @@
     "external_ids": {
       "wikidata": "Q6548398"
     }
+  },
+  "content_ratings": {
+    "DE": "0",
+    "DK": "A",
+    "FR": "U",
+    "GB": "U",
+    "JP": "G",
+    "KR": "ALL",
+    "MX": "AA",
+    "NL": "6",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt0275847",
@@ -193,7 +217,12 @@
     {
       "source": "wikidata",
       "id": "Q36092",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Logo Lilo & Stitch.svg",
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ar",
@@ -238,7 +267,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Lilo et Stitch (film, 2002)",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:he",
@@ -333,6 +362,33 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -353,6 +409,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -434,6 +493,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"
