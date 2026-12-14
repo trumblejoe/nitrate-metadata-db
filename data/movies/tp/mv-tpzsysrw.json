@@ -140,6 +140,14 @@
     "drama"
   ],
   "homepage": "https://www.miramax.com/movie/life-is-beautiful-la-vita-e-bella/",
+  "content_ratings": {
+    "DE": "6",
+    "DK": "15",
+    "FR": "U",
+    "JP": "G",
+    "NL": "AL",
+    "US": "PG-13"
+  },
   "external_ids": {
     "imdb": "tt0118799",
     "tmdb": "637",
@@ -270,7 +278,7 @@
     {
       "source": "wikidata",
       "id": "Q19355",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ar",
@@ -405,6 +413,24 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
       "source": "wikidata"
     },
     "countries": {

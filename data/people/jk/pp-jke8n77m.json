@@ -22,6 +22,16 @@
   "gender": "male",
   "birth_date": "1954-10-25",
   "birth_place": "Berlin",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "2021-09-16-Hannes Hellmann Deutscher Fernsehpreis 2021 -2538.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Superbass",
+      "width": 2639,
+      "height": 3958
+    }
+  ],
   "external_ids": {
     "imdb": "nm0375506",
     "tmdb": "45662",
@@ -32,6 +42,11 @@
       "source": "wikidata",
       "id": "Q1576006",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:2021-09-16-Hannes Hellmann Deutscher Fernsehpreis 2021 -2538.jpg",
+      "retrieved": "2026-12-14"
     }
   ],
   "provenance": {
@@ -52,6 +67,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"
