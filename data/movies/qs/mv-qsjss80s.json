@@ -188,6 +188,9 @@
     "vi": "Cướp biển vùng Caribbean 4: Suối Nguồn Tươi Trẻ (tựa gốc tiếng Anh: Pirates of the Caribbean: On Stranger Tides) là một bộ phim hành động phiêu lưu hài hước Mỹ, là phần thứ tư của loạt phim ăn khách Pirates of the Caribbean. Đây là bộ phim đầu tiên trong loạt phim này không phải do đạo diễn Gore Verbinski thực hiện mà người thay thế ông là Rob Marshall. Jerry Bruckheimer tiếp tục làm nhà sản xuất của phim. Đây là được coi là một phần phim có cốt truyện độc lập so với các phần trước. Phim được dựa theo cuốn tiểu thuyết Dòng chảy lạ của Tim Powers. Trong phần này, thuyền trưởng Jack Sparrow (Johnny Depp) kết hợp cùng cô bạn gái Angelica (Penélope Cruz) vừa tham gia tìm kiếm Suối nguồn tuổi trẻ, vừa phải chiến đấu với tên cướp biển khét tiếng Râu Đen (Blackbeard - Ian McShane). Bộ phim được hãng Walt Disney Pictures sản xuất và phát hành tại Hoa Kỳ vào ngày 20 tháng 5 năm 2011. Đây cũng là bộ phim đầu tiên trong loạt phim Cướp biển vùng Caribbean công chiếu dưới định dạng 3-D kỹ thuật số của Disney và IMAX 3D.",
     "zh": "《加勒比海盗4：惊涛怪浪》（英語：Pirates of the Caribbean: On Stranger Tides）是2011年的奇幻冒险片，加勒比海盗系列电影第四弹。羅伯·馬歇爾取代前三集导演高爾·韋賓斯基执掌本片，傑瑞·布洛克海默继续出任制片人。"
   },
+  "premise": {
+    "fr": "En 1750, deux pêcheurs repêchent un vieillard. Amené à Cadix, devant le roi Ferdinand VI, celui-ci révèle au roi la position de la légendaire Fontaine de Jouvence. Les Espagnols appareillent donc en direction de la Fontaine. À Londres, le capitaine Jack Sparrow réussit à libérer Joshamee Gibbs, son bras droit, d'un procès où il aurait été certainement condamné à mort. Mais ils sont capturés à nouveau et Jack est conduit devant le roi George II. Là, il est accusé de vouloir monter une expédition pour trouver la Fontaine. Un autre personnage entre alors dans la pièce : son rival de toujours, l'impétueux capitaine Hector Barbossa, devenu corsaire du roi et unijambiste après une bataille où le Black Pearl, ancien navire de Jack, fut coulé. Jack s'évade à nouveau et retrouve son père qui lui donne quelques conseils pour retrouver la Fontaine : trouver deux calices ayant appartenu à Juan Ponce de León, capitaine espagnol qui chercha la Fontaine. Mais Jack ne possède aucun navire."
+  },
   "release_dates": [
     {
       "country": "FR",
@@ -220,6 +223,16 @@
     "adventure"
   ],
   "homepage": "http://pirates.disney.com/pirates-of-the-caribbean-on-stranger-tides",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Pirates of the Caribbean 4 Logo.svg",
+      "license": "Public domain",
+      "author": "Walt Disney Pictures",
+      "width": 697,
+      "height": 111
+    }
+  ],
   "collection": {
     "name": {
       "ar": "قراصنة الكاريبي",
@@ -254,6 +267,20 @@
       "tmdb": "295",
       "wikidata": "Q194318"
     }
+  },
+  "content_ratings": {
+    "BR": "12",
+    "DE": "12",
+    "DK": "11",
+    "ES": "7",
+    "FR": "U",
+    "GB": "12",
+    "IE": "12A",
+    "JP": "G",
+    "MX": "B",
+    "NL": "12",
+    "RO": "AP-12",
+    "US": "PG-13"
   },
   "external_ids": {
     "imdb": "tt1298650",
@@ -375,7 +402,12 @@
     {
       "source": "wikidata",
       "id": "Q183555",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Pirates of the Caribbean 4 Logo.svg",
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ar",
@@ -420,7 +452,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Pirates des Caraïbes : La Fontaine de Jouvence",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:he",
@@ -520,6 +552,42 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -540,6 +608,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -624,6 +695,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"
