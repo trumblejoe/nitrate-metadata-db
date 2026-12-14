@@ -1,0 +1,44 @@
+{
+  "id": "pp-2691e4am",
+  "name": {
+    "ru": "Бот Троски"
+  },
+  "gender": "male",
+  "birth_date": "1936-11-02",
+  "death_date": "2022-12-24",
+  "external_ids": {
+    "imdb": "nm0873610",
+    "tmdb": "68680",
+    "wikidata": "Q115951322"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q115951322",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "provenance": {
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "death_date": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.ru": {
+      "source": "wikidata"
+    }
+  }
+}
