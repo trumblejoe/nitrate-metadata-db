@@ -1,0 +1,62 @@
+{
+  "id": "pp-d73sggv6",
+  "name": {
+    "uk": "Джеймс Кузаті-Моєр"
+  },
+  "gender": "male",
+  "birth_date": "1989-05-01",
+  "birth_place": "Northampton",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "James cusati-moyer.jpg",
+      "license": "CC BY 3.0",
+      "author": "The Tony Awards",
+      "width": 957,
+      "height": 1242
+    }
+  ],
+  "external_ids": {
+    "imdb": "nm2933477",
+    "tmdb": "2430192",
+    "wikidata": "Q100546600"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q100546600",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:James cusati-moyer.jpg",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "provenance": {
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
+    },
+    "name.uk": {
+      "source": "wikidata"
+    }
+  }
+}
