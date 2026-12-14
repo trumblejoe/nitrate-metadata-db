@@ -139,6 +139,10 @@
     "vi": "Anh em nhà gấu (tiếng Anh: Brother Bear) là một bộ phim hoạt hình hài phiêu lưu Mỹ vào năm 2003 sản xuất bởi Walt Disney Feature Animation và phát hành bởi Walt Disney Pictures. Đây là phim thứ 44 trong loạt hoạt hình cổ điển Walt Disney.",
     "zh": "《熊的傳說》（英語：Brother Bear）是一部由華特迪士尼影業製作，並於2003年發行上映的美國電腦動畫電影。它是迪士尼的第44部經典動畫長片。該部電影由亞倫·布萊斯和羅伯特·沃克執導，其配音陣容包括瓦昆·費尼克斯、傑洛米·蘇雷茲、里克·莫拉尼斯、大衛‧湯瑪斯、傑森·雷茲、D·B·史維尼、瓊恩·寇普蘭德和麥可·克拉克·鄧肯等人。"
   },
+  "premise": {
+    "fr": "En Alaska post-glaciaire, dans une société amérindienne où la croyance locale veut que tous les êtres vivants soient créés par les Grands Esprits, censés se manifester sous la forme d'aurores boréales, trois frères — Sitka, l'aîné ; Denahi, le cadet ; et Kenai, le benjamin — rentrent dans leur tribu afin que Kenai reçoive son totem de la chamane Nanaka, un collier en forme d'animal symbolisant la vertu qu'il doit incarner pour devenir un homme. Contrairement à ses frères, qui ont respectivement reçu l'aigle éclaireur et le loup de la sagesse, Kenai se voit attribuer l'ours de l'amour, totem qu'il n'apprécie pas.",
+    "pt": "Na América do Norte do final da Era Glacial, os nativos americanos Sitka, Denahi e Kenai são três irmãos muito unidos. Quando Kenai ganha seu totem (o urso do amor) não entende, pois ele acha que os ursos são monstros e não amam. Quando eles vão tentar recuperar uma cesta que um urso roubou, Sitka luta com o urso, mas acaba por ser morto quando a geleira em que eles estão se rompe. Com isso Kenai mata o urso para vingar a morte de seu irmão. Mas os espíritos ancestrais e também seu irmão Sitka o transformam em um urso. Kenai fica desesperado para voltar á sua forma humana, então procura a xamã da sua aldeia para lhe ajudar, ela diz que o único jeito é ele ir até a montanha onde as luzes tocam o chão (aurora boreal) e encontrar seu irmão Sitka."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -173,6 +177,16 @@
     "musical"
   ],
   "homepage": "http://movies.disney.com/brother-bear",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Brother Bear logo.svg",
+      "license": "Public domain",
+      "author": "The Walt Disney Company",
+      "width": 300,
+      "height": 240
+    }
+  ],
   "collection": {
     "name": {
       "ar": "أفلام استديوهات والت ديزني للرسوم المتحركة",
@@ -190,6 +204,16 @@
     "external_ids": {
       "wikidata": "Q56070713"
     }
+  },
+  "content_ratings": {
+    "DE": "0",
+    "DK": "7",
+    "FR": "U",
+    "GB": "U",
+    "JP": "G",
+    "KR": "ALL",
+    "NL": "6",
+    "US": "G"
   },
   "external_ids": {
     "imdb": "tt0328880",
@@ -242,7 +266,12 @@
     {
       "source": "wikidata",
       "id": "Q215365",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Brother Bear logo.svg",
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ar",
@@ -287,7 +316,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Frère des ours",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:he",
@@ -337,7 +366,7 @@
     {
       "source": "wikipedia:pt",
       "id": "Brother Bear",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ru",
@@ -382,6 +411,30 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -402,6 +455,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -483,6 +539,12 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "release_dates": {
       "source": "wikidata"
