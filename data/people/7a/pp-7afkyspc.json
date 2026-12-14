@@ -24,6 +24,7 @@
   ],
   "gender": "male",
   "birth_date": "2007-06-12",
+  "birth_place": "London",
   "biography": {
     "en": "Jack Veal (born 12 June 2007) is an English actor known for his role as Kid Loki in Loki (2021)."
   },
@@ -36,7 +37,7 @@
     {
       "source": "wikidata",
       "id": "Q108032907",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:en",
@@ -49,6 +50,9 @@
       "source": "wikipedia:en"
     },
     "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
       "source": "wikidata"
     },
     "external_ids.imdb": {

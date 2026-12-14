@@ -1,0 +1,36 @@
+{
+  "id": "pp-1c5xhyyy",
+  "name": {
+    "nl": "Morse Diggs"
+  },
+  "gender": "male",
+  "external_ids": {
+    "imdb": "nm1065096",
+    "tmdb": "1908262",
+    "wikidata": "Q131577877"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q131577877",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.nl": {
+      "source": "wikidata"
+    }
+  }
+}
