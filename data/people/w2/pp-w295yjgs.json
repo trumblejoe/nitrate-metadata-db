@@ -1,0 +1,40 @@
+{
+  "id": "pp-w295yjgs",
+  "name": {
+    "ru": "Катрин Фалькенберг"
+  },
+  "gender": "female",
+  "birth_date": "1975-05-15",
+  "external_ids": {
+    "imdb": "nm0266235",
+    "tmdb": "6756",
+    "wikidata": "Q12321572"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q12321572",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "provenance": {
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.ru": {
+      "source": "wikidata"
+    }
+  }
+}
