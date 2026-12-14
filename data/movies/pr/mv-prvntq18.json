@@ -1,0 +1,591 @@
+{
+  "id": "mv-prvntq18",
+  "title": {
+    "ar": "الهروب من نيويورك",
+    "cs": "Útěk z New Yorku",
+    "da": "Flugtaktion New York",
+    "de": "Die Klapperschlange",
+    "el": "Απόδραση από τη Νέα Υόρκη",
+    "en": "Escape from New York",
+    "fi": "Pako New Yorkista",
+    "fr": "New York 1997",
+    "he": "הבריחה מניו יורק",
+    "hu": "Menekülés New Yorkból",
+    "it": "1997: Fuga da New York",
+    "ja": "ニューヨーク1997",
+    "ko": "뉴욕 탈출",
+    "pl": "Ucieczka z Nowego Jorku",
+    "ru": "Побег из Нью-Йорка",
+    "sv": "Flykten från New York",
+    "uk": "Втеча з Нью-Йорка",
+    "zh": "纽约大逃亡",
+    "zh-Hans": "纽约大逃亡",
+    "zh-Hant": "紐約大逃亡"
+  },
+  "original_language": "en",
+  "aliases": [
+    {
+      "lang": "es",
+      "title": "1997: Rescate en Nueva York"
+    },
+    {
+      "lang": "es",
+      "title": "Escape de Nueva York"
+    },
+    {
+      "lang": "es",
+      "title": "1997 Rescate en Nueva York"
+    },
+    {
+      "lang": "de",
+      "title": "John Carpenter's Escape from New York"
+    },
+    {
+      "lang": "de",
+      "title": "John Carpenter’s Escape from New York"
+    },
+    {
+      "lang": "it",
+      "title": "1997 - Fuga da New York"
+    },
+    {
+      "lang": "pt",
+      "title": "Fuga de Nova York"
+    },
+    {
+      "lang": "da",
+      "title": "Escape From New York"
+    },
+    {
+      "lang": "nb",
+      "title": "Flukten fra New York"
+    },
+    {
+      "lang": "nb",
+      "title": "New York 1997"
+    },
+    {
+      "lang": "ru",
+      "title": "Бегство из Нью-Йорка"
+    },
+    {
+      "lang": "ko",
+      "title": "에스케이프 프롬 뉴욕"
+    },
+    {
+      "lang": "zh",
+      "title": "逃出紐約"
+    }
+  ],
+  "overview": {
+    "ar": "الهروب من نيويورك هو فيلم خيال علمي وحركة أمريكي 1981 شارك في كتابته وتصويره وإخراجه جون كاربنتر.",
+    "cs": "Útěk z New Yorku (anglicky Escape from New York) je americký akční sci-fi film z roku 1981, který natočil režisér John Carpenter (podílel se i na hudbě a scénáři). Je zasazen do blízké budoucnosti, v níž Spojené státy americké přebudovaly ostrov Manhattan v New Yorku v ostře sledované vězení. Bývalý voják Snake Plissken (Kurt Russell) se vydává na Manhattan zachránit prezidenta USA, jehož letadlo Air Force One bylo uneseno a zde havarovalo.",
+    "da": "Flugtaktion New York (originaltitel Escape from New York) er en science fiction- / action-film fra 1981, instrueret af John Carpenter. Hovedrollen spilles af Kurt Russell, mens centrale biroller spilles af Lee Van Cleef, Ernest Borgnine og Donald Pleasence. Filmen er spækket med action og spænding, og regnes for én af John Carpenter's bedste film.",
+    "de": "Die Klapperschlange ist ein US-amerikanischer dystopischer Science-Fiction-Film von John Carpenter. Er hatte am 10. Juli 1981 Premiere in den USA und startete am 3. September 1981 in den bundesdeutschen Kinos. Der Film zählt zu den umsatzstärksten der frühen 1980er Jahre, gilt als Vorläufer des Cyberpunk-Genres und brachte der Karriere des Hauptdarstellers Kurt Russell eine entscheidende Wende.",
+    "el": "Το Απόδραση από τη Νέα Υόρκη (αγγλικά: Escape from New York‎‎) είναι αμερικανική ανεξάρτητη ταινία δράσης και επιστημονικής φαντασίας του 1981 του Τζον Κάρπεντερ, σε σενάριο του ίδιου και του Νικ Κασλ. Πρωταγωνιστoύν οι Κερτ Ράσελ, Λι Βαν Κλιφ, Ντόναλντ Πλέζανς, Έρνεστ Μποργκνάιν, Άιζακ Χέιζ, Χάρι Ντιν Στάντον και Τομ Άτκινς. Διαχρονικά, έχει γίνει καλτ ταινία.",
+    "en": "Escape from New York is a 1981 American independent science fiction action film co-written, co-scored, and directed by John Carpenter. It stars Kurt Russell, Lee Van Cleef, Ernest Borgnine, Donald Pleasence, Isaac Hayes, Harry Dean Stanton, and Adrienne Barbeau.",
+    "es": "Escape from New York (1997: rescate en Nueva York en España o 1997: escape de Nueva York en Hispanoamérica) es una película de ciencia ficción estadounidense de 1981 dirigida por John Carpenter y protagonizada por Kurt Russell, Lee Van Cleef, Ernest Borgnine y Donald Pleasence.",
+    "fi": "Pako New Yorkista (Escape from New York) on John Carpenterin ohjaama tieteis- ja toimintaelokuva vuodelta 1981. Elokuvan pääosassa on Kurt Russell ja muissa rooleissa muun muassa Lee Van Cleef, Ernest Borgnine ja Donald Pleasence.",
+    "fr": "New York 1997 (Escape from New York) est un film de science-fiction américain réalisé par John Carpenter et sorti en 1981.",
+    "he": "הבריחה מניו יורק (באנגלית: Escape from New York) הוא סרט מדע בדיוני ופעולה דל תקציב משנת 1981 שבוים על ידי ג'ון קרפנטר. קרפנטר כתב גם את הפסקול של הסרט והשתתף בכתיבת התסריט, יחד עם ניק קאסל. קרפנטר כתב את התסריט באמצע שנות השבעים בעקבות פרשת ווטרגייט. אף אולפן לא הסכים להפיקו משום שהתסריט היה אפל ואלים לטעמם. לאחר הצלחת סרטו Halloween ב-1978 הצליח קרפנטר לאתר מפיקים גם לבריחה מניו יורק. הסרט צולם ברובו בסנט לואיס שבמיזורי. סרט ההמשך \"הבריחה מלוס אנג'לס\" מ-1996, לא זכה להצלחה.",
+    "hu": "A Menekülés New Yorkból (eredeti cím: Escape from New York) 1981-ben bemutatott sci-fi akciófilm, melynek rendezője, társírója és társ-zeneszerzője John Carpenter. Carpenter a forgatókönyvet Nick Castle-lel közösen írta, aki a rendező korábbi, Halloween – A rémület éjszakája (1978) című filmjében Michael Myerst alakította. A főbb szerepekben Kurt Russell, Lee van Cleef, Donald Pleasence, Ernest Borgnine, Isaac Hayes, Adrienne Barbeau és Harry Dean Stanton látható.",
+    "id": "Escape from New York merupakan sebuah film aksi-fiksi ilmiah amerika serikat Tanggal rilisnya pada 10 Juli 1981.film ini di set tahun 1997 saat amerika serikat bankrut kejahatan menaik di seluruh amerika dan snake harus lari dari new york dan menghancurkan seluruh organisasi kriminal dan menbuat seluruh amerika stabil dari kejahatan karena bankrut ekonomi",
+    "it": "1997: Fuga da New York (Escape from New York) è un film del 1981 diretto da John Carpenter, con Kurt Russell, Lee Van Cleef, Ernest Borgnine, Donald Pleasence, Isaac Hayes ed Harry Dean Stanton.",
+    "ja": "『ニューヨーク1997』（原題：Escape from New York）は、1981年のアメリカ映画。",
+    "ko": "《뉴욕 탈출》(영어: Escape from New York)은 1981년에 개봉한 미국의 독립 SF 액션 영화로, 존 카펜터가 연출, 공동 각본, 공동 음악을 맡았다. 커트 러셀 등이 출연하였고, 래리 프랭코 등이 제작에 참여하였다.",
+    "nb": "Escape from New York er en amerikansk dystopisk actionthriller og sciencefictionfilm fra 1981 regissert av John Carpenter. Carpenter var også ansvarlig for manus og filmens musikk. Hovedrollen spilles av Kurt Russell, mens sentrale biroller spilles av Lee Van Cleef, Ernest Borgnine og Donald Pleasence.",
+    "nl": "Escape from New York is een film uit 1981 onder regie van John Carpenter.",
+    "pl": "Ucieczka z Nowego Jorku (ang. Escape From New York) – film political fiction z roku 1981 w reżyserii Johna Carpentera.",
+    "pt": "Escape from New York (Brasil: Fuga de Nova York; Portugal: Nova Iorque, 1997; PALOP: Nova Iorque 1997) é um filme americano de ficção científica de 1981, dirigido por John Carpenter e estrelado por Kurt Russell e Donald Pleasence.",
+    "ru": "«Побе́г из Нью-Йо́рка» (англ. Escape from New York) — американский независимый фантастический художественный фильм 1981 года режиссёра Джона Карпентера. Действие фильма разворачивается в 1997 году. Соединённые Штаты Америки захлестнула волна преступности, в связи с чем остров Манхэттэн был превращен в тюрьму строгого режима. Бывший солдат Змей Плискин получает задание в течение 24 часов спасти президента США, который попал на территорию тюрьмы и был взят в плен заключёнными.",
+    "sv": "Flykten från New York (engelska: Escape from New York) är en amerikansk actionfilm som hade biopremiär i USA den 10 juli 1981. Den regisserades av John Carpenter, som också stod för manus och filmmusik. Filmen utspelas i ett då framtida New York, där Manhattan omvandlats till ett gigantiskt fängelse. Huvudrollen, som Snake Plissken, spelas av Kurt Russell, och i övriga roller syns bland annat Lee Van Cleef, Ernest Borgnine och Isaac Hayes.",
+    "tr": "Escape from New York, Amerikalı yönetmen John Carpenter'ın senaryosunu Nick Castle ile birlikte yazdığı 1981 yapımı kült filmdir. Filmin yapımcıları AVCO Embassy Pictures, International Film Investors ve Goldcrest Films International şirketleridir.",
+    "uk": "«Втеча з Нью-Йорка» (англ. Escape from New York) — американський фантастичний фільм-бойовик режисера Джона Карпентера 1981 року.",
+    "zh": "《纽约大逃亡》（英語：Escape from New York）是一部1981年美國反烏托邦科幻動作片，由約翰·卡本特執導，寇特·羅素主演。"
+  },
+  "premise": {
+    "fr": "En 1988, à la suite de l'explosion de la criminalité aux États-Unis, l'île de Manhattan, un des arrondissements de la ville de New York est transformée en une « île-prison », une sorte de pénitencier à ciel ouvert. En 1997, la criminalité continuant d'augmenter, Manhattan est constamment surveillée par les forces de police. Elle est entourée par un haut mur de confinement et des mines ont été placées sur les ponts reliant l'île au continent, rendant toute fuite des criminels impossible.",
+    "pt": "Em 1997, Nova York se tornou uma prisão de segurança máxima, onde estão os piores criminosos. Se fugir de lá é impossível, entrar é no mínimo insano. Mas quando o avião do Presidente (Donald Pleasence) cai em Manhattan a liberdade é oferecida a Snake Plissken (Kurt Russell), um condenado e herói de guerra, em troca do resgate do mandatário."
+  },
+  "release_dates": [
+    {
+      "country": "US",
+      "date": "1981-07-10",
+      "type": "premiere"
+    },
+    {
+      "country": "SE",
+      "date": "1981-07-27",
+      "type": "theatrical"
+    },
+    {
+      "country": "DE",
+      "date": "1981-09-03",
+      "type": "theatrical"
+    },
+    {
+      "country": "GB",
+      "date": "1981-09-24",
+      "type": "theatrical"
+    }
+  ],
+  "runtime_minutes": 99,
+  "countries": [
+    "US"
+  ],
+  "studios": [
+    "Goldcrest Films",
+    "International Film Investors"
+  ],
+  "genres": [
+    "action",
+    "thriller",
+    "science_fiction"
+  ],
+  "homepage": "https://www.mgm.com/#/our-titles/608/ESCAPE-FROM-NEW-YORK,-JOHN-CARPENTER%E2%80%99S",
+  "content_ratings": {
+    "BR": "14",
+    "DE": "16",
+    "FR": "U",
+    "GB": "15",
+    "JP": "G",
+    "KR": "15",
+    "NL": "12",
+    "US": "R"
+  },
+  "external_ids": {
+    "imdb": "tt0082340",
+    "tmdb": "1103",
+    "wikidata": "Q403033"
+  },
+  "credits": [
+    {
+      "person": "pp-j1ktzhm3",
+      "role": "actor"
+    },
+    {
+      "person": "pp-exj1f8n7",
+      "role": "actor",
+      "character": "Snake Plissken"
+    },
+    {
+      "person": "pp-e2vzsntv",
+      "role": "actor"
+    },
+    {
+      "person": "pp-3b3zyxc1",
+      "role": "actor"
+    },
+    {
+      "person": "pp-r2hzfjbd",
+      "role": "actor"
+    },
+    {
+      "person": "pp-7m7bntv4",
+      "role": "actor"
+    },
+    {
+      "person": "pp-5wc79t75",
+      "role": "actor"
+    },
+    {
+      "person": "pp-e8kb8q3b",
+      "role": "actor"
+    },
+    {
+      "person": "pp-4k8n01pf",
+      "role": "actor"
+    },
+    {
+      "person": "pp-bdyee0t1",
+      "role": "actor"
+    },
+    {
+      "person": "pp-hnp5xbg7",
+      "role": "actor"
+    },
+    {
+      "person": "pp-f07zx3sz",
+      "role": "actor"
+    },
+    {
+      "person": "pp-kb5v8vq0",
+      "role": "actor"
+    },
+    {
+      "person": "pp-91chbdvk",
+      "role": "actor"
+    },
+    {
+      "person": "pp-aykapch2",
+      "role": "actor"
+    },
+    {
+      "person": "pp-sh8ew4en",
+      "role": "actor"
+    },
+    {
+      "person": "pp-t0nx6byn",
+      "role": "actor"
+    },
+    {
+      "person": "pp-1prd3yxn",
+      "role": "actor"
+    },
+    {
+      "person": "pp-vq93rsae",
+      "role": "actor"
+    },
+    {
+      "person": "pp-sh8ew4en",
+      "role": "director"
+    },
+    {
+      "person": "pp-sh8ew4en",
+      "role": "writer"
+    },
+    {
+      "person": "pp-vq93rsae",
+      "role": "writer"
+    },
+    {
+      "person": "pp-sh8ew4en",
+      "role": "composer"
+    },
+    {
+      "person": "pp-1prd3yxn",
+      "role": "producer"
+    },
+    {
+      "person": "pp-8v4wdrbk",
+      "role": "producer"
+    }
+  ],
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q403033",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:ar",
+      "id": "الهروب من نيويورك",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:cs",
+      "id": "Útěk z New Yorku",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:da",
+      "id": "Flugtaktion New York",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:de",
+      "id": "Die Klapperschlange",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:el",
+      "id": "Απόδραση από τη Νέα Υόρκη",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Escape from New York",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:es",
+      "id": "Escape from New York",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:fi",
+      "id": "Pako New Yorkista",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:fr",
+      "id": "New York 1997",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:he",
+      "id": "הבריחה מניו יורק",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:hu",
+      "id": "Menekülés New Yorkból",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:id",
+      "id": "Escape from New York",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:it",
+      "id": "1997: Fuga da New York",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:ja",
+      "id": "ニューヨーク1997",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:ko",
+      "id": "뉴욕 탈출",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:nl",
+      "id": "Escape from New York",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:no",
+      "id": "Escape from New York",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:pl",
+      "id": "Ucieczka z Nowego Jorku",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:pt",
+      "id": "Escape from New York",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:ru",
+      "id": "Побег из Нью-Йорка",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:sv",
+      "id": "Flykten från New York",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:tr",
+      "id": "Escape from New York",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:uk",
+      "id": "Втеча з Нью-Йорка",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikipedia:zh",
+      "id": "纽约大逃亡",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "provenance": {
+    "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
+    "countries": {
+      "source": "wikidata"
+    },
+    "credits": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "genres": {
+      "source": "wikidata"
+    },
+    "homepage": {
+      "source": "wikidata"
+    },
+    "original_language": {
+      "source": "wikidata"
+    },
+    "overview.ar": {
+      "source": "wikipedia:ar"
+    },
+    "overview.cs": {
+      "source": "wikipedia:cs"
+    },
+    "overview.da": {
+      "source": "wikipedia:da"
+    },
+    "overview.de": {
+      "source": "wikipedia:de"
+    },
+    "overview.el": {
+      "source": "wikipedia:el"
+    },
+    "overview.en": {
+      "source": "wikipedia:en"
+    },
+    "overview.es": {
+      "source": "wikipedia:es"
+    },
+    "overview.fi": {
+      "source": "wikipedia:fi"
+    },
+    "overview.fr": {
+      "source": "wikipedia:fr"
+    },
+    "overview.he": {
+      "source": "wikipedia:he"
+    },
+    "overview.hu": {
+      "source": "wikipedia:hu"
+    },
+    "overview.id": {
+      "source": "wikipedia:id"
+    },
+    "overview.it": {
+      "source": "wikipedia:it"
+    },
+    "overview.ja": {
+      "source": "wikipedia:ja"
+    },
+    "overview.ko": {
+      "source": "wikipedia:ko"
+    },
+    "overview.nb": {
+      "source": "wikipedia:no"
+    },
+    "overview.nl": {
+      "source": "wikipedia:nl"
+    },
+    "overview.pl": {
+      "source": "wikipedia:pl"
+    },
+    "overview.pt": {
+      "source": "wikipedia:pt"
+    },
+    "overview.ru": {
+      "source": "wikipedia:ru"
+    },
+    "overview.sv": {
+      "source": "wikipedia:sv"
+    },
+    "overview.tr": {
+      "source": "wikipedia:tr"
+    },
+    "overview.uk": {
+      "source": "wikipedia:uk"
+    },
+    "overview.zh": {
+      "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
+    },
+    "release_dates": {
+      "source": "wikidata"
+    },
+    "runtime_minutes": {
+      "source": "wikidata"
+    },
+    "studios": {
+      "source": "wikidata"
+    },
+    "title.ar": {
+      "source": "wikidata"
+    },
+    "title.cs": {
+      "source": "wikidata"
+    },
+    "title.da": {
+      "source": "wikidata"
+    },
+    "title.de": {
+      "source": "wikidata"
+    },
+    "title.el": {
+      "source": "wikidata"
+    },
+    "title.en": {
+      "source": "wikidata"
+    },
+    "title.fi": {
+      "source": "wikidata"
+    },
+    "title.fr": {
+      "source": "wikidata"
+    },
+    "title.he": {
+      "source": "wikidata"
+    },
+    "title.hu": {
+      "source": "wikidata"
+    },
+    "title.it": {
+      "source": "wikidata"
+    },
+    "title.ja": {
+      "source": "wikidata"
+    },
+    "title.ko": {
+      "source": "wikidata"
+    },
+    "title.pl": {
+      "source": "wikidata"
+    },
+    "title.ru": {
+      "source": "wikidata"
+    },
+    "title.sv": {
+      "source": "wikidata"
+    },
+    "title.uk": {
+      "source": "wikidata"
+    },
+    "title.zh": {
+      "source": "wikidata"
+    },
+    "title.zh-Hans": {
+      "source": "wikidata"
+    },
+    "title.zh-Hant": {
+      "source": "wikidata"
+    }
+  }
+}
