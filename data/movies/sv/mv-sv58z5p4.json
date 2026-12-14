@@ -141,6 +141,9 @@
     "vi": "Điệp viên 007: Tử địa Skyfall (tựa gốc: Skyfall) là bộ phim gián điệp thứ 23 trong loạt phim James Bond, được sản xuất bởi Eon Productions và phân phối bởi MGM và Sony Pictures Entertainment. Trong bộ phim này Daniel Craig lần thứ ba thủ vai James Bond, và Javier Bardem thủ vai Raoul Silva, nhân vật phản diện. Bộ phim do Sam Mendes đạo diễn, biên kịch bởi John Logan, Neal Purvis và Robert Wade.",
     "zh": "《007：大破天幕杀机》（英語：Skyfall）是詹姆士·龐德系列第二十三部作品，由Eon製片公司於2012年製作。丹尼尔·克雷格在此作中第三度飾演詹姆士·龐德，哈維爾·巴登飾演反派洛烏·西法。山姆·曼德斯擔任導演，約翰·洛根、尼爾·普維斯與羅伯·韋德共同編劇，並由愛黛兒推出榮獲奧斯卡金像獎的主題曲。"
   },
+  "premise": {
+    "fr": "Les agents britanniques James Bond, nom de code 007, et Eve sont à Istanbul suite au meurtre d'une section du MI6 et du vol d'un disque dur d'ordinateur contenant les identités de tous les agents de l'OTAN infiltrés dans des organisations terroristes. Bond et Eve, à bord d'une voiture, prennent le meurtrier en chasse pour récupérer ce disque dur. Une course à moto s'engage ensuite sur les toits jouxtant le grand bazar d'Istanbul et Sainte-Sophie, puis sur un train dans la campagne, où Bond est blessé à l'épaule. James combat son adversaire sur le toit du train pour lui prendre le disque dur. Eve reçoit de M l'ordre express d'abattre la cible, mais elle rate son tir et touche Bond, qui chute depuis le pont d'Adana et est laissé pour mort."
+  },
   "release_dates": [
     {
       "country": "GB",
@@ -164,6 +167,16 @@
     "thriller"
   ],
   "homepage": "http://www.skyfall-movie.com",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Logo skyfall.svg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 380,
+      "height": 120
+    }
+  ],
   "collection": {
     "name": {
       "ar": "جيمس بوند في الأفلام",
@@ -195,6 +208,21 @@
       "tmdb": "645",
       "wikidata": "Q2484680"
     }
+  },
+  "content_ratings": {
+    "BR": "14",
+    "DE": "12",
+    "DK": "11",
+    "ES": "12",
+    "FR": "U",
+    "GB": "12",
+    "HU": "16",
+    "JP": "G",
+    "MX": "B",
+    "NL": "12",
+    "NZ": "M",
+    "RO": "N-15",
+    "US": "PG-13"
   },
   "external_ids": {
     "imdb": "tt1074638",
@@ -325,7 +353,12 @@
     {
       "source": "wikidata",
       "id": "Q4941",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Logo skyfall.svg",
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ar",
@@ -370,7 +403,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Skyfall",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:he",
@@ -470,6 +503,45 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.NZ": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -490,6 +562,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -574,6 +649,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

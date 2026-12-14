@@ -20,6 +20,16 @@
   "gender": "male",
   "birth_date": "1977-02-18",
   "birth_place": "Friesach",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Michael Pink 2016-11-23.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mpink ( Diskussion )",
+      "width": 1500,
+      "height": 2247
+    }
+  ],
   "external_ids": {
     "imdb": "nm1484214",
     "tmdb": "48151",
@@ -30,6 +40,11 @@
       "source": "wikidata",
       "id": "Q1928901",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Michael Pink 2016-11-23.jpg",
+      "retrieved": "2026-12-14"
     }
   ],
   "provenance": {
@@ -50,6 +65,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.da": {
       "source": "wikidata"

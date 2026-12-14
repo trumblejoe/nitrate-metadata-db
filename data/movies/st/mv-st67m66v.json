@@ -94,6 +94,9 @@
     "vi": "Pocahontas là bộ phim hoạt hình thứ 33 của hãng hoạt hình Walt Disney, do Mike Gabriel và Eric Goldberg làm đạo diễn, công chiếu vào năm 1995. Phim kể về câu chuyện tình giữa một thuyền trưởng da trắng với con gái của một tù trưởng da đỏ trong thế kỷ 17 tại Bắc Mỹ. Bằng tình yêu và sự quả cảm, họ đã trở thành cầu nối hòa bình giữa người da trắng và người da đỏ.",
     "zh": "《風中奇緣》（英語：Pocahontas）是由華特迪士尼影業製作並於1995年發行的動畫電影，於1995年6月16日首映，為第33部迪士尼經典動畫長片，亦屬迪士尼文藝復興時期的第六部作品。本片為迪士尼首度以真實歷史人物為基礎，結合民間傳說進行改編的動畫長片，主角取材自美洲原住民印第安人女性寶嘉康蒂（Pocahontas）。劇情主要描寫寶嘉康蒂與英國探險家約翰·史密斯相遇後所發展的關係，以及來自維吉尼亞公司的殖民者抵達當地後，對原住民社群與生活所造成的衝擊與變化。"
   },
+  "premise": {
+    "fr": "En 1607, un navire anglais transportant des colons de la Virginia Company fait voile vers l'Amérique du Nord à la recherche d'or et de richesses diverses. Sur le navire, les dirigeants sont le capitaine John Smith et le gouverneur John Ratcliffe. Un jour, un orage éclate, et Smith sauve la vie d'un jeune colon inexpérimenté du nom de Thomas quand ce dernier passe par-dessus bord."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -121,6 +124,16 @@
     "adventure"
   ],
   "homepage": "http://movies.disney.com/pocahontas",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Pocahontas Logo.svg",
+      "license": "Public domain",
+      "author": "The Walt Disney Company",
+      "width": 269,
+      "height": 73
+    }
+  ],
   "collection": {
     "name": {
       "ar": "أفلام استديوهات والت ديزني للرسوم المتحركة",
@@ -138,6 +151,17 @@
     "external_ids": {
       "wikidata": "Q56070713"
     }
+  },
+  "content_ratings": {
+    "DE": "0",
+    "DK": "7",
+    "FR": "U",
+    "GB": "U",
+    "JP": "G",
+    "KR": "ALL",
+    "MX": "A",
+    "NL": "6",
+    "US": "G"
   },
   "external_ids": {
     "imdb": "tt0114148",
@@ -182,7 +206,12 @@
     {
       "source": "wikidata",
       "id": "Q218894",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Pocahontas Logo.svg",
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ar",
@@ -227,7 +256,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Pocahontas : Une légende indienne",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:he",
@@ -322,6 +351,33 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -342,6 +398,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -423,6 +482,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"
