@@ -43,6 +43,11 @@
     "uk": "«Сту́дія 60 на Са́нсет Стрип» — номінований на премію «Еммі» американський серіал, що розповсюджується телекомпанією NBC.",
     "zh": "《日落大道60号》（英語：Studio 60 on the Sunset Strip）是一部讲述直播喜剧节目幕后故事的美国喜剧剧情电视连续剧，由艾伦·索金创作并主编，主要演员包括马修·派瑞、阿曼达·皮特和布莱德利·惠特福德。剧集于2006年9月18日至2007年6月28日期间在全国广播公司（NBC）旗下频道播出，全一季共22集。"
   },
+  "premise": {
+    "en": "The series takes place behind the scenes of a live sketch comedy show (also called Studio 60 on the Sunset Strip or Studio 60) on the fictional television network NBS (National Broadcasting System), whose format is similar to that of NBC's Saturday Night Live. The show-within-a-show is run by executive producers Matt Albie (Matthew Perry) and Danny Tripp (Bradley Whitford). Matt serves as the head writer and Danny produces the show.",
+    "es": "En el primer episodio de Studio 60 On Sunset Strip, el director del programa enloquece frente a cámaras. No puede soportar que la directiva del canal haya censurado uno de sus sketch, por cuestiones políticas; entonces, mirando a la cámara frente a millones de televidentes, realiza una exhaustiva crítica de la televisión actual, tanto de su decadencia moral como de su sumisión ante lo políticamente correcto.",
+    "fr": "Le Studio 60 est un théâtre fictif de Los Angeles où s'écrit, se répète et se joue l'émission satirique hebdomadaire de la NBS (National Broadcasting System), Studio 60 on the Sunset Strip."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "2006-09-18",
@@ -59,6 +64,16 @@
   ],
   "runtime_minutes": 43,
   "homepage": "https://web.archive.org/web/20070630183330/http://nbc.com/Studio_60_on_the_Sunset_Strip",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Studio 60 on the Sunset Strip logo.png",
+      "license": "Public domain",
+      "author": "Shoe Money Productions / Warner Bros. Television / NBC",
+      "width": 400,
+      "height": 155
+    }
+  ],
   "external_ids": {
     "imdb": "tt0485842",
     "tmdb": "1691",
@@ -776,6 +791,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Studio 60 on the Sunset Strip logo.png",
+      "retrieved": "2026-12-14"
+    },
+    {
       "source": "wikipedia:da",
       "id": "Studio 60 on the Sunset Strip",
       "retrieved": "2026-12-12"
@@ -788,17 +808,17 @@
     {
       "source": "wikipedia:en",
       "id": "List of Studio 60 on the Sunset Strip episodes",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:en",
       "id": "Studio 60 on the Sunset Strip",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:es",
       "id": "Studio 60 on the Sunset Strip",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:fi",
@@ -808,7 +828,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Studio 60",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:he",
@@ -902,6 +922,9 @@
     "homepage": {
       "source": "wikidata"
     },
+    "images": {
+      "source": "wikimedia-commons"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -967,6 +990,15 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en"
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

@@ -49,6 +49,10 @@
     "sv": "Everwood är en amerikansk TV-serie som visades i fyra säsonger mellan 2002 och 2006 på TV-kanalen The WB. Serien kretsar kring läkaren Andrew Brown, spelad av Treat Williams, och hans familj och patienter i den fiktiva staden Everwood i Colorado, USA.",
     "zh": "《雪山镇》（英語：Everwood）是一部美国电视剧，最初在WB電視網播出。剧集背景设置在虚构的科罗拉多州的小镇Everwood，并在南盐湖城，奥格登和犹他州德雷珀拍摄。它主要是一部正剧，带有一些喜剧成分。《雪山镇》从2002年9月16日至2006年6月5日播出了四季，共89集。"
   },
+  "premise": {
+    "en": "Everwood follows Dr. Andrew “Andy” Brown, a widowed neurosurgeon who relocates from New York City to the small town of Everwood, Colorado, with his two children, Ephram and Delia, after the death of his wife. The move forces the family to confront their grief while adjusting to small-town life. Andy’s arrival disrupts the local medical community, particularly his relationship with longtime town doctor Harold Abbott, though their professional rivalry gradually develops into mutual respect and friendship.",
+    "fr": "Après la mort de son épouse Julia et à la suite d'une promesse qu'il lui avait faite, un célèbre neurochirurgien new-yorkais nommé Andrew Brown décide de quitter sa vie new-yorkaise. Lors d'un voyage en train avec ses parents, Julia Brown avait visité la charmante ville d'Everwood. Andrew décide de tout quitter et de partir s'installer avec ses deux enfants, Ephram et Délia, dans cette petite ville du Colorado. Une nouvelle vie commence alors pour tous les trois. Mais elle est loin d'être idéale notamment pour le jeune Ephram qui, en plus d'être en conflit constant avec son père, a du mal à s'adapter."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "2002-09-16",
@@ -63,6 +67,24 @@
     "drama"
   ],
   "runtime_minutes": 42,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Everwood (The WB television series) logo.svg",
+      "license": "Public domain",
+      "author": "Berlanti Productions / The WB Network / The Illusion Factory",
+      "width": 1266,
+      "height": 256
+    },
+    {
+      "kind": "logo",
+      "file": "Everwood (The WB television series) text logo.svg",
+      "license": "Public domain",
+      "author": "Berlanti Productions / The WB Network / The Illusion Factory",
+      "width": 1845,
+      "height": 256
+    }
+  ],
   "external_ids": {
     "imdb": "tt0318883",
     "tmdb": "1950",
@@ -5128,6 +5150,16 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Everwood (The WB television series) logo.svg",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Everwood (The WB television series) text logo.svg",
+      "retrieved": "2026-12-14"
+    },
+    {
       "source": "wikipedia:de",
       "id": "Everwood",
       "retrieved": "2026-12-12"
@@ -5135,12 +5167,12 @@
     {
       "source": "wikipedia:en",
       "id": "Everwood",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:en",
       "id": "List of Everwood episodes",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:es",
@@ -5155,7 +5187,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Everwood",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:he",
@@ -5249,6 +5281,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "images": {
+      "source": "wikimedia-commons"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -5311,6 +5346,12 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"
