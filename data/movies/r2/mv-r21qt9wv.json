@@ -141,6 +141,38 @@
     "drama"
   ],
   "homepage": "http://www.blackswan2010.com/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Black swan.svg",
+      "license": "Public domain",
+      "author": "Diseñadores gráficos",
+      "width": 311,
+      "height": 33
+    },
+    {
+      "kind": "logo",
+      "file": "Black Swan logo.svg",
+      "license": "Public domain",
+      "author": "Original: Fox Searchlight Pictures & Cross Creek Pictures Vectorization: Logovectorizer",
+      "width": 835,
+      "height": 150
+    }
+  ],
+  "content_ratings": {
+    "BR": "16",
+    "DE": "16",
+    "DK": "15",
+    "ES": "12",
+    "FR": "U",
+    "GB": "15",
+    "JP": "R15+",
+    "KR": "Restricted Screening",
+    "MX": "B-15",
+    "NL": "16",
+    "RO": "IM-18",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt0947798",
     "tmdb": "44214",
@@ -230,7 +262,17 @@
     {
       "source": "wikidata",
       "id": "Q180214",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Black Swan logo.svg",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Black swan.svg",
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ar",
@@ -372,6 +414,42 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -392,6 +470,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
