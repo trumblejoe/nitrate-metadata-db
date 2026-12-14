@@ -200,6 +200,10 @@
     "uk": "«Доктор Стрейнджлав або Як я перестав хвилюватись і полюбив бомбу» (англ. Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb), відоміший як «Доктор Стрейнджлав» — чорна комедія 1964 року, в якій ядерна війна піддається сатирі. Режисером, продюсером та співавтором сценарію є Стенлі Кубрик. Ролі виконують Пітер Селлерс, Джордж Кемпбелл Скотт, Стерлінг Гейден, Кінан В'юнн, Слім Піккенс, та британська актриса Трейсі Рід. Сюжет приблизно базується на трилері Пітера Джорджа про холодну війну «Червона загроза», також відомому як «Дві години до судного дня».",
     "zh": "《奇爱博士》（英語：Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb）是一部於1964年出品的英語黑色幽默電影，此電影為英國與美國合作出品，由斯坦利·库布里克（Stanley Kubrick）執導。該片还有一个较长的副题：「我如何学会停止恐惧并爱上炸弹（How I Learned to Stop Worrying and Love the Bomb）」。"
   },
+  "premise": {
+    "fr": "En pleine guerre froide, le général Jack D. Ripper de l'U.S. Air Force, frappé de folie paranoïaque, ordonne la mise en application du Plan R, signifiant le largage de bombes atomiques par des B-52 sur l’URSS, puis se coupe de toute communication extérieure, garantissant ainsi l'exécution du principe de destruction mutuelle assurée.",
+    "pt": "O General Ripper fica maluco e arma um plano para iniciar a Guerra Nuclear. Então as autoridades máximas dos Estados Unidos e da União Soviética tentam parar um avião-bombardeiro cuja tripulação recebera ordens de lançar uma bomba nuclear na Rússia."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -241,6 +245,30 @@
       "key": "XjLsIWZdWmc"
     }
   ],
+  "images": [
+    {
+      "kind": "poster",
+      "file": "Dr. Strangelove poster.png",
+      "license": "Public domain",
+      "author": "Tomi Ungerer",
+      "width": 1196,
+      "height": 720
+    },
+    {
+      "kind": "logo",
+      "file": "Dr Strangelove movie logo.png",
+      "license": "Public domain",
+      "author": "Marmolejo1489",
+      "width": 1920,
+      "height": 490
+    }
+  ],
+  "content_ratings": {
+    "DE": "16",
+    "DK": "12",
+    "NL": "6",
+    "US": "PG"
+  },
   "external_ids": {
     "imdb": "tt0057012",
     "tmdb": "935",
@@ -357,7 +385,17 @@
     {
       "source": "wikidata",
       "id": "Q105702",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Dr Strangelove movie logo.png",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Dr. Strangelove poster.png",
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ar",
@@ -402,7 +440,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Docteur Folamour",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:he",
@@ -452,7 +490,7 @@
     {
       "source": "wikipedia:pt",
       "id": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ru",
@@ -489,6 +527,18 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -506,6 +556,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -584,6 +637,12 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "release_dates": {
       "source": "wikidata"

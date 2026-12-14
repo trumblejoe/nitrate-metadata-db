@@ -106,6 +106,9 @@
     "vi": "Đấu trường sinh tử (tựa gốc tiếng Anh: The Hunger Games) là một bộ phim viễn tưởng Mỹ năm 2012 do Gary Ross đạo diễn, người đồng viết kịch bản với Suzanne Collins và Billy Ray, dựa trên tiểu thuyết cùng tên năm 2008 của Collins. Đây là phần đầu tiên trong loạt phim Đấu trường sinh tử. Phim có sự tham gia của các diễn viên Jennifer Lawrence, Josh Hutcherson, Liam Hemsworth, Woody Harrelson, Elizabeth Banks, Lenny Kravitz, Stanley Tucci và Donald Sutherland. Trong phim, Katniss Everdeen (Lawrence) và Peeta Mellark (Hutcherson) bị buộc phải tham gia Hunger Games, một cuộc chiến sinh tử được truyền hình trực tiếp với các thí sinh tuổi vị thành niên.",
     "zh": "《飢餓遊戲》（英語：The Hunger Games）是2012年美國科幻冒險電影，由蓋瑞·羅斯執導，根據蘇珊·柯林斯的同名小說《飢餓遊戲》改編而成，是飢餓遊戲電影系列的第一部，珍妮佛·勞倫斯、喬許·哈卻森、連恩·漢斯沃、伍迪·哈里森、伊丽莎白·班克斯、藍尼·克羅維茲、史丹利·圖奇以及唐纳德·萨瑟兰主演。"
   },
+  "premise": {
+    "fr": "District 12, dans une Amérique post-apocalyptique nommée « Panem ». Primrose Everdeen, 12 ans, se réveille d'un cauchemar dans les bras de sa sœur aînée Katniss. Plus tard, cette dernière rejoint son ami Gale pour une chasse en forêt. C'est bientôt l'heure de la moisson, un tirage au sort destiné à un jeu télévisé sadique nommé les « Hunger Games », créé par le Capitole afin de rappeler sa toute-puissance sur les douze districts qu'il contrôle à la suite d'une période de troubles internes datant de plusieurs décennies. Chaque année, une fille et un garçon entre 12 et 18 ans sont ainsi choisis dans chacun des douze districts pour combattre à mort dans une arène. Un seul survivra. Lors du tirage, le cauchemar de Primrose se réalise : elle vient d'être tirée au sort pour cette 74e édition par l'excentrique présentatrice Effie Trinket. La sachant condamnée d'avance, Katniss se porte alors volontaire pour prendre sa place. L'autre adolescent désigné est Peeta Mellark, le fils du boulanger. Katniss fait ses adieux à sa sœur et sa mère et demande à Gale de s'occuper d'elles."
+  },
   "release_dates": [
     {
       "country": "FR",
@@ -180,6 +183,23 @@
       "tmdb": "131635",
       "wikidata": "Q11885031"
     }
+  },
+  "content_ratings": {
+    "BR": "14",
+    "DE": "12",
+    "DK": "11",
+    "ES": "12",
+    "FR": "U",
+    "GB": "12A",
+    "HU": "16",
+    "IE": "12A",
+    "JP": "PG12",
+    "KR": "15",
+    "MX": "B",
+    "NL": "12",
+    "NZ": "M",
+    "RO": "N-15",
+    "US": "PG-13"
   },
   "external_ids": {
     "imdb": "tt1392170",
@@ -320,7 +340,7 @@
     {
       "source": "wikidata",
       "id": "Q212965",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ar",
@@ -365,7 +385,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Hunger Games (film)",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:he",
@@ -463,6 +483,51 @@
       "source": "wikidata"
     },
     "collection": {
+      "source": "wikidata"
+    },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.NZ": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
       "source": "wikidata"
     },
     "countries": {
@@ -569,6 +634,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

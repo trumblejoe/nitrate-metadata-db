@@ -3,7 +3,8 @@
   "title": {
     "en": "2012",
     "ja": "2012",
-    "th": "2012 วันสิ้นโลก"
+    "th": "2012 วันสิ้นโลก",
+    "zh": "2012"
   },
   "original_language": "en",
   "aliases": [
@@ -104,6 +105,29 @@
     "science_fiction"
   ],
   "homepage": "http://www.sonypictures.com/movies/2012/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "2012-film-logo.png",
+      "license": "CC0",
+      "author": "Stoeffler",
+      "width": 1000,
+      "height": 600
+    }
+  ],
+  "content_ratings": {
+    "BR": "12",
+    "DE": "12",
+    "DK": "11",
+    "ES": "7",
+    "FR": "U",
+    "GB": "12",
+    "IE": "12A",
+    "JP": "G",
+    "MX": "B",
+    "NL": "12",
+    "US": "PG-13"
+  },
   "external_ids": {
     "imdb": "tt1190080",
     "tmdb": "14161",
@@ -235,7 +259,12 @@
     {
       "source": "wikidata",
       "id": "Q184605",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:2012-film-logo.png",
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ar",
@@ -377,6 +406,39 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -397,6 +459,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -498,6 +563,9 @@
       "source": "wikidata"
     },
     "title.th": {
+      "source": "wikidata"
+    },
+    "title.zh": {
       "source": "wikidata"
     }
   }

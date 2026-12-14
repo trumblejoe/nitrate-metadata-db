@@ -131,6 +131,10 @@
     "uk": "«Сла́вні хло́пці», або «Круті́ хло́пці» (англ. Goodfellas) — американський фільм режисера Мартіна Скорсезе 1990 року. Екранізація нон-фікшн книги Ніколаса Піледжі «Wiseguy» 1985 року. У головних ролях Роберт Де Ніро, Рей Ліотта, Джо Пеші, Лоррейн Бракко та Пол Сорвіно. Фільм заснований на реальних подіях і розповідає про злет і падіння мафіозі Генрі Хілла, його друзів і сім'ї з 1955 по 1980 рік.",
     "zh": "《好家伙》（英語：Goodfellas，香港、新加坡译《盗亦有道》，马来西亚、台湾译《四海好家伙》）是一部1990年的美国黑帮犯罪電影，由导演马丁·斯科塞斯所执导。剧本改编自美国作家尼古拉斯·派勒吉以真人真事为题材所撰写的1985年非虛構書籍《Wiseguy: Life in a Mafia Family》。电影叙述了美国历史上黑帮名人亨利·希尔與他的朋友在1955年至1980年期間的興衰史，生动而逼真地勾勒出黑道人物独特的生活形态和与众不同的价值观。"
   },
+  "premise": {
+    "fr": "Dans la séquence d’introduction du film (où lui et ses collègues sont vus en train d'assassiner un homme), le personnage principal, Henry Hill, un citoyen américain d'origine italo-irlandaise, parle de son enfance à New York en 1955 et admet : « Autant que je me souvienne, j'ai toujours rêvé d'être gangster ». En effet, déjà à cette époque, Henry est fasciné par le train de vie qu'ont les truands de la mafia, notamment ceux de la famille Lucchese, une équipe de maffieux qui évolue dans son arrondissement new-yorkais ouvrier de Brooklyn, à cette époque majoritairement peuplé d'habitants d'origine italienne.",
+    "pt": "Contada em primeira pessoa pelo ítalo-irlandês Henry Hill (Ray Liotta), o filme traça uma biografia da Máfia. Ainda jovem, Henry se envolve com Tommy DeVito (Joe Pesci) e James Conway (Robert De Niro) e se casa com Karen (Lorraine Bracco), jovem judia que vê toda a sua vida social se misturando com o crime."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -168,6 +172,25 @@
     "drama",
     "history"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Goodfellas-logo.svg",
+      "license": "CC BY-SA 4.0",
+      "author": "IJohnKennady",
+      "width": 512,
+      "height": 122
+    }
+  ],
+  "content_ratings": {
+    "DE": "16",
+    "DK": "16",
+    "FR": "16",
+    "JP": "R15+",
+    "NL": "16",
+    "RO": "N-15",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt0099685",
     "tmdb": "769",
@@ -298,7 +321,12 @@
     {
       "source": "wikidata",
       "id": "Q42047",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Goodfellas-logo.svg",
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ar",
@@ -343,7 +371,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Les Affranchis (film)",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:he",
@@ -393,7 +421,7 @@
     {
       "source": "wikipedia:pt",
       "id": "Goodfellas",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ru",
@@ -430,6 +458,27 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -447,6 +496,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -525,6 +577,12 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "release_dates": {
       "source": "wikidata"

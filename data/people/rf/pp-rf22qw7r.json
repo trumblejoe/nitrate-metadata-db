@@ -73,8 +73,18 @@
   "birth_date": "1962-08-10",
   "birth_place": "Hartford",
   "biography": {
-    "en": "Suzanne Collins (born August 10, 1962) is an American author and television writer who is best known as the author of the young adult dystopian fiction book series The Hunger Games. She is also the author of the children's epic fantasy series The Underland Chronicles."
+    "en": "Suzanne Collins (born August 10, 1962) is an American author and television writer who is best known as the author of the young adult dystopian fiction book series The Hunger Games. She is also the author of the children's fantasy series The Underland Chronicles."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Suzanne Collins David Shankbone 2010 (cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "David Shankbone",
+      "width": 1049,
+      "height": 1641
+    }
+  ],
   "external_ids": {
     "imdb": "nm1056741",
     "tmdb": "189111",
@@ -87,9 +97,14 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Suzanne Collins David Shankbone 2010 (cropped).jpg",
+      "retrieved": "2026-12-14"
+    },
+    {
       "source": "wikipedia:en",
       "id": "Suzanne Collins",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     }
   ],
   "provenance": {
@@ -113,6 +128,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"
