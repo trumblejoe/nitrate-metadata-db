@@ -18,6 +18,7 @@
     }
   ],
   "gender": "male",
+  "birth_place": "Pittsburgh",
   "biography": {
     "en": "James D. Wilcox, ACE, is an American film and television editor and director. He is best known for his work on feature films and television series including Thirteen Lives, Hillbilly Elegy, Genius, Roots, CSI: Miami, Everybody Hates Chris, and Star Wars: Ahsoka, part of the Star Wars franchise."
   },
@@ -30,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q59163329",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:en",
@@ -41,6 +42,9 @@
   "provenance": {
     "biography.en": {
       "source": "wikipedia:en"
+    },
+    "birth_place": {
+      "source": "wikidata"
     },
     "external_ids.imdb": {
       "source": "wikidata"
