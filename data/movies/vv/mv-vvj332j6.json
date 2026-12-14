@@ -155,6 +155,9 @@
     "vi": "Nữ hoàng băng giá II (tên gốc tiếng Anh: Frozen II) là phim điện ảnh hoạt hình máy tính nhạc kịch kỳ ảo của Mỹ năm 2019 do Walt Disney Animation Studios sản xuất và Walt Disney Studios Motion Pictures chịu trách nhiệm phân phối. Đây là phim hoạt hình thứ 58 do xưởng phim sản xuất, đồng thời cũng là phần tiếp theo của phim điện ảnh Nữ hoàng băng giá (2013). Phim do Chris Buck và Jennifer Lee đạo diễn, sử dụng phần kịch bản do Lee chấp bút, với Peter Del Vecho đảm nhiệm vai trò sản xuất còn Byron Howard là giám đốc sản xuất. Phim có sự tham gia lồng tiếng của Kristen Bell, Idina Menzel, Josh Gad và Jonathan Groff. Lấy bối cảnh ba năm sau các sự kiện của phần phim đầu tiên, câu chuyện theo chân Elsa, Anna, Kristoff, Olaf và Sven trên cuộc hành trình vượt ra ngoài vương quốc Arendelle để khám phá nguồn gốc sức mạnh phép thuật của Elsa và giải cứu vương quốc của mình sau khi một giọng nói bí ẩn cố gọi Elsa.",
     "zh": "《冰雪奇缘2》（英語：Frozen II，香港译《魔雪奇缘2》）是一部2019年美國3D電腦動畫歌舞奇幻電影，迪士尼動畫制作迪士尼電影公司發行的第58部迪士尼經典動畫長片，也是2013年電影《冰雪奇緣》的續集。這部電影由彼得·德維寇製作，克里斯·巴克和珍妮佛·李執導，並由李負責編劇，其導演另外與馬克·E·史密斯、克里斯汀·安德生-洛佩兹和勞勃·羅培茲共同撰寫了這個故事。配音方面由伊迪娜·曼佐、姬絲汀·貝兒、喬納森·格羅夫和喬許·蓋德等人回歸聲演各自的角色，而伊雯·瑞秋·伍德、艾佛烈·蒙利納和斯特林·K·布朗則為新角色配音。《冰雪奇緣2》以第一部電影事件發生三年後為背景，講述了安娜和艾莎姐妹以及她們的同伴阿克、小斯和雪寶前往魔法森林，揭開艾莎魔法力量的起源故事。"
   },
+  "premise": {
+    "fr": "Un soir, le roi Agnarr d'Arendelle raconte une histoire à ses filles, Elsa et Anna : leur grand-père, le roi Runeard, a établi un traité avec la tribu voisine de Northuldra en construisant un barrage sur leur territoire, la Forêt Enchantée. Cependant, une bataille a lieu et Runeard décède. Le combat enrage les esprits élémentaires de l'Eau, du Feu, de l'Air et de la Terre. Ils disparaissent et une brume enveloppe la Forêt Enchantée. Agnarr y échappe de justesse grâce à l'aide d'un sauveur inconnu."
+  },
   "release_dates": [
     {
       "country": "DE",
@@ -218,6 +221,16 @@
     "musical"
   ],
   "homepage": "https://movies.disney.com/frozen-2",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Frozen II Logo Black.svg",
+      "license": "Public domain",
+      "author": "Walt Disney Animation Studios",
+      "width": 167,
+      "height": 57
+    }
+  ],
   "collection": {
     "name": {
       "ar": "ملكة الثلج",
@@ -243,6 +256,20 @@
     "external_ids": {
       "wikidata": "Q18148065"
     }
+  },
+  "content_ratings": {
+    "BR": "L",
+    "DK": "7",
+    "ES": "A",
+    "FR": "U",
+    "GB": "U",
+    "HU": "6",
+    "IE": "PG",
+    "JP": "G",
+    "MX": "AA",
+    "NL": "6",
+    "RO": "AG",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt4520988",
@@ -287,7 +314,12 @@
     {
       "source": "wikidata",
       "id": "Q24733929",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Frozen II Logo Black.svg",
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ar",
@@ -332,7 +364,7 @@
     {
       "source": "wikipedia:fr",
       "id": "La Reine des neiges 2",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:he",
@@ -427,6 +459,42 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -447,6 +515,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -528,6 +599,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"
