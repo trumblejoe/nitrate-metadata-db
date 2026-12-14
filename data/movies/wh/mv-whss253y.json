@@ -101,6 +101,9 @@
     "vi": "Alice ở xứ sở thần tiên (tựa gốc tiếng Anh: Alice in Wonderland) là một bộ phim điện ảnh kỳ ảo đen tối của Mỹ được công chiếu năm 2010. Bộ phim do Tim Burton làm đạo diễn và phần kịch bản do Linda Woolverton chấp bút. Phim có sự tham gia diễn xuất của Johnny Depp, Anne Hathaway, Helena Bonham Carter, Crispin Glover, Matt Lucas và Mia Wasikowska, cùng với các vai lồng tiếng do Alan Rickman, Stephen Fry, Michael Sheen và Timothy Spall thể hiện. Lấy cảm hứng từ hai cuốn tiểu thuyết kỳ ảo Alice ở xứ sở thần tiên và Alice ở xứ sở trong gương của nhà văn Lewis Carroll, cũng như bộ phim hoạt hình cùng tên phát hành năm 1951, nội dung phim kể về cô thiếu nữ 19 tuổi Alice Kingsleigh – được cho là người có thể đưa Nữ hoàng Trắng trở lại ngai vàng của mình với sự giúp đỡ của Thợ làm mũ điên. Cô là người duy nhất có thể đánh bại Jabberwocky, một sinh vật hình rồng do Nữ hoàng Đỏ điều khiển dùng để khủng bố cư dân của xứ Underland. Trong tình huống này, Thợ làm mũ điên và Alice phải chiến đấu với Nữ hoàng Đỏ để bảo vệ thế giới.",
     "zh": "《魔境夢遊》（英語：Alice in Wonderland），2010年的美國奇幻動畫，採用真人演出3D數位模式拍製，由提姆·波頓執導，蜜雅·娃絲柯思卡等主演，於2010年3月5日在美國首映。"
   },
+  "premise": {
+    "fr": "Alice Kingsleigh, âgée de 19 ans, troublée par un étrange rêve récurrent depuis son plus jeune âge et pleurant la perte récente de son père, va à une fête dans le jardin du domaine de Lord Ascot avec sa mère, Helen. Là-bas, elle fait face à des fiançailles forcées avec le fils du Lord Ascot, Hamish, et les attentes de la société dans laquelle elle vit, notamment de la part de sa grande sœur Margaret. Incertaine au moment où Hamish lui fait sa demande en mariage, elle s'enfuit de la réception et poursuit un lapin portant un gilet bleu, avant de tomber accidentellement dans un grand terrier sous un arbre."
+  },
   "release_dates": [
     {
       "country": "GB",
@@ -143,6 +146,16 @@
     "fantasy"
   ],
   "homepage": "http://www2.disney.co.uk/DisneyMovies/alice",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Alice in Wonderland.svg",
+      "license": "Public domain",
+      "author": "Diseñadores gráficos",
+      "width": 163,
+      "height": 84
+    }
+  ],
   "collection": {
     "name": {
       "de": "Alice im Wunderland",
@@ -154,6 +167,18 @@
     "external_ids": {
       "wikidata": "Q17511049"
     }
+  },
+  "content_ratings": {
+    "BR": "10",
+    "DE": "12",
+    "DK": "11",
+    "ES": "7",
+    "FR": "U",
+    "GB": "PG",
+    "IE": "PG",
+    "JP": "G",
+    "NL": "9",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt1014759",
@@ -294,7 +319,12 @@
     {
       "source": "wikidata",
       "id": "Q174385",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Alice in Wonderland.svg",
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ar",
@@ -339,7 +369,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Alice au pays des merveilles (film, 2010)",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:he",
@@ -439,6 +469,36 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -459,6 +519,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -543,6 +606,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

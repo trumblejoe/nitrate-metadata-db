@@ -184,6 +184,9 @@
     "vi": "Nghệ sĩ dương cầm (tựa tiếng Anh: The Pianist) là bộ phim điện ảnh chính kịch thuộc thể loại tiểu sử, chiến tranh do Roman Polanski đạo diễn và Adrien Brody thủ vai chính. Phim dựa trên cuốn hồi ký cùng tên của nghệ sĩ dương cầm và nhà soạn nhạc người Do Thái-Ba Lan Władysław Szpilman, người đã sống sót cuộc diệt chủng người Do Thái Holocaust. Phim là một thành phẩm hợp tác sản xuất giữa Ba Lan, Pháp, Đức và Anh.",
     "zh": "《钢琴家》（英語：The Pianist，香港译《钢琴战曲》，马来西亚、台湾译《战地琴人》），罗曼·波兰斯基导演的以纳粹德国侵略波兰並進攻华沙为背景，主要反映波兰犹太人遭遇的故事片。电影取材来自波兰犹太作曲家和鋼琴家瓦迪斯瓦夫·斯皮爾曼的回忆录。"
   },
+  "premise": {
+    "fr": "Le film raconte l'histoire du pianiste polonais juif Władysław Szpilman, dit aussi Wladek. L'histoire se déroule à Varsovie en Pologne pendant la Seconde Guerre mondiale. W. Szpilman est alors le pianiste officiel de la Radio polonaise et une figure connue du milieu culturel polonais. Lorsque les nazis s'emparent de la ville, ils suppriment progressivement les droits des Juifs, puis les parquent dans le ghetto créé pour les regrouper en vue de leur extermination."
+  },
   "release_dates": [
     {
       "country": "FR",
@@ -244,6 +247,14 @@
     "external_ids": {
       "wikidata": "Q26705935"
     }
+  },
+  "content_ratings": {
+    "DE": "12",
+    "DK": "11",
+    "FR": "U",
+    "JP": "G",
+    "NL": "16",
+    "US": "R"
   },
   "external_ids": {
     "imdb": "tt0253474",
@@ -379,7 +390,7 @@
     {
       "source": "wikidata",
       "id": "Q150804",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ar",
@@ -424,7 +435,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Le Pianiste",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:he",
@@ -522,6 +533,24 @@
       "source": "wikidata"
     },
     "collection": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
       "source": "wikidata"
     },
     "countries": {
@@ -625,6 +654,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"
