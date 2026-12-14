@@ -7,6 +7,7 @@
     "zh": "尼尔·埃利斯"
   },
   "gender": "male",
+  "birth_place": "London",
   "biography": {
     "en": "Neil Ellice is a Scottish-English actor, producer, voiceover and motion capture artist. He is best known for his roles as Hunter D-90 in the TV series Loki and John \"Soap\" MacTavish in the video games Call of Duty: Modern Warfare and Call of Duty: Warzone."
   },
@@ -29,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q122969826",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikimedia-commons",
@@ -45,6 +46,9 @@
   "provenance": {
     "biography.en": {
       "source": "wikipedia:en"
+    },
+    "birth_place": {
+      "source": "wikidata"
     },
     "external_ids.imdb": {
       "source": "wikidata"
