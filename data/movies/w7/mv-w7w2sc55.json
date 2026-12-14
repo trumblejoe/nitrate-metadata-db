@@ -127,6 +127,9 @@
     "vi": "Bay qua tổ chim cúc cu (tiếng Anh: One Flew Over the Cuckoo's Nest) là một bộ phim nổi tiếng của đạo diễn Miloš Forman được sản xuất năm 1975 dựa theo tiểu thuyết cùng tên của Ken Kesey. Bộ phim là câu chuyện về cuộc đấu tranh giữa khao khát tự do và nỗi sợ hãi của các bệnh nhân tại một trại điều dưỡng tâm thần. Đây là bộ phim thứ hai sau It Happened One Night (1934) giành được cả năm giải Oscar chính (Big Five, gồm Phim, Đạo diễn, Kịch bản, Vai nam chính và Vai nữ chính).",
     "zh": "《飞越疯人院》（英語：One Flew Over the Cuckoo's Nest，新加坡译《大闹疯人院》，台湾译《飞越杜鹃窝》）是1975年上映的美国心理喜剧片，第2部囊括五项奥斯卡至尊奖项的电影（至今共3部），世界电影艺术历史上最经典的美国巨著之一，被称为“影视表演的必修课”。"
   },
+  "premise": {
+    "fr": "En 1963, Randall P. McMurphy, un sociopathe de 38 ans condamné à une peine de travaux forcés pour diverses agressions et un viol sur mineur, simule l'aliénation pour se faire interner et ainsi sortir de l'établissement pénitentiaire où il était incarcéré. Le directeur de l'asile n'est pas dupe, mais il accepte tout de même qu'on évalue sa santé mentale pour savoir si sa place est à l'asile ou en prison.\n\nAprès avoir été admis dans l'établissement, McMurphy assiste aux « thérapies » de l’infirmière en chef Miss Ratched, une femme glaciale et autoritaire qui fait parfois preuve de cruauté sur certains patients et dont McMurphy va rapidement contester les règles."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -151,6 +154,29 @@
     "comedy",
     "drama"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "One Flew Over the Cuckoo's Nest Logo.png",
+      "license": "Public domain",
+      "author": "Warner Bros.",
+      "width": 772,
+      "height": 291
+    }
+  ],
+  "content_ratings": {
+    "BR": "14",
+    "DE": "12",
+    "DK": "16",
+    "FR": "U",
+    "GB": "15",
+    "JP": "G",
+    "KR": "19",
+    "MX": "B",
+    "NL": "12",
+    "RO": "N-15",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt0073486",
     "tmdb": "510",
@@ -270,7 +296,12 @@
     {
       "source": "wikidata",
       "id": "Q171669",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:One Flew Over the Cuckoo's Nest Logo.png",
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:ar",
@@ -315,7 +346,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Vol au-dessus d'un nid de coucou",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-14"
     },
     {
       "source": "wikipedia:he",
@@ -402,6 +433,39 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -419,6 +483,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -497,6 +564,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"
