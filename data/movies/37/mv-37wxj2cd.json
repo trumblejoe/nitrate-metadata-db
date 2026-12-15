@@ -97,6 +97,7 @@
     "vi": "Xác ướp (tiếng Anh: The Mummy) là một bộ phim kinh dị được ra mắt vào năm 1932 và được đạo diễn bởi Karl Freund. Kịch bản của phim được viết bởi John L. Balderston, dựa theo câu chuyện của tác giả Nina Wilcox Putnam và Richard Schayer. Sản xuất bởi hãng phim Universal Studios, bộ phim có sự tham gia của các diễn viên Boris Karloff, Zita Johann, David Manners, Edward Van Sloan và Arthur Byron. Bộ phim nói về xác ướp cổ đại tên Imhotep được một nhóm các nhà khảo cổ phát hiện trong một lăng mộ, sau đó vô tình được hồi sinh thông qua các ký tự tượng hình trong một mảnh giấy ma thuật. Giả dạng thành một người Ai Cập hiện đại, xác ướp nỗ lực tìm kiếm tình yêu thất lạc của mình, người mà hắn tin tưởng rằng linh hồn đã đầu thai vào một cô gái thời hiện đại."
   },
   "premise": {
+    "en": "In 1921, at the site of Thebes, archaeologists from the British Museum discover a sarcophagus containing the mummy of Imhotep, an ancient Egyptian priest who was embalmed alive for falling in love with the princess Anck-su-namun, despite it being forbidden. Brought back to life by accident, Imhotep escapes, taking with him the scroll of Thoth, which can raise the dead.",
     "fr": "En 1921, sur le site de Thèbes, des archéologues du British Museum découvrent un sarcophage contenant la momie d'Imhotep, prêtre de l'ancienne Égypte embaumé vivant pour être tombé amoureux de la princesse Ank-Souh-Namun, en dépit de l'interdit. Ramené à la vie par accident, Imhotep s'enfuit en emportant le parchemin de Thot, qui permet de ressusciter les morts."
   },
   "release_dates": [
@@ -482,6 +483,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

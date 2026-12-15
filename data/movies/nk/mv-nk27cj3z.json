@@ -65,6 +65,7 @@
     "uk": "«Хакери» (англ. Hackers) — молодіжний трилер за участю зовсім юних американських акторів. Не рекомендується для перегляду дітям та підліткам до 16 років."
   },
   "premise": {
+    "en": "In 1988, Dade \"Zero Cool\" Murphy, then 11 years old, is banned from owning or using computers and telephones until his 18th birthday, after his family is fined 45,000 dollars because he crashed 1,507 computer systems, causing a seven-point drop on the New York Stock Exchange.",
     "fr": "En 1988, Dade « Zero Cool » Murphy, alors âgé de 11 ans, se voit interdire de posséder ou d'utiliser des ordinateurs et des téléphones jusqu'à son 18e anniversaire, après que sa famille eut écopé d'une amende de 45 000 dollars parce qu'il a provoqué le plantage de 1 507 systèmes informatiques, entraînant une chute de sept points à la Bourse de New York.",
     "pt": "Hackers adolescentes descobrem uma conspiração criminosa com planos de usar um vírus de computador para afundar cinco petroleiros."
   },
@@ -375,6 +376,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

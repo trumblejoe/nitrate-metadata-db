@@ -76,6 +76,7 @@
     "zh": "《遊戲規則》（法語：La Règle du jeu）是知名法國導演讓·雷諾瓦的作品，劇情描述第二次世界大戰時期的上流社會，於1939年上映。《遊戲規則》是讓·雷諾瓦的代表作之一，也被廣泛的視為是史上最傑出的電影之一。 故事發生在二戰前夕，一群法國貴族在某莊園共度週末，由此反映出階級矛盾、社會衝突等形形色色的人性瑕疵。所謂遊戲的規則，就是說謊言和欺騙等卑劣手段，是戰前法國社會不可違背的遊戲規則，誰要是違反了這一規則，就要被當時的社會圈子滅殺，成為那個社會的犧牲品。"
   },
   "premise": {
+    "en": "One night, the aviator André Jurieux lands at Le Bourget airport, having just broken the record for crossing the Atlantic. He is met by a jubilant crowd, through which his friend Octave manages to push his way. Octave tells the hero of the day that the woman for whom he undertook the flight was unable to come. When a radio reporter holds out her microphone, the aviator lets his bitterness burst out, calling the woman \"disloyal\".",
     "fr": "Une nuit, l'aviateur André Jurieux atterrit à l'aéroport du Bourget. Il vient de battre le record de traversée de l'Atlantique. Il est accueilli par une foule en liesse, à travers laquelle son ami Octave arrive à se frayer un chemin. Octave apprend au héros du jour que la femme pour laquelle il avait entrepris son raid n'a pu venir. À la journaliste de radio qui lui tend son micro, l'aviateur laisse éclater son amertume en la qualifiant de « déloyale ».",
     "pt": "Na década de 1930, uma família burguesa tradicional resolve passar o verão numa casa de campo com seus empregados. Uma noite, um baile de máscaras acontece, e surgem vários envolvimentos amorosos, envolvendo empregados e patrões e conduzindo a um trágico desfecho."
   },
@@ -452,6 +453,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

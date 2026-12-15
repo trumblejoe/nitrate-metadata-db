@@ -93,6 +93,7 @@
     "zh": "《網路上身》（英語：The Net）是1995年的美國網路驚悚電影，由艾文·溫克勒執導，以及珊卓·布拉克、杰瑞米·诺森和丹尼斯·米勒演出。"
   },
   "premise": {
+    "en": "Angela Bennett, a brilliant computer analyst at Cathedral Systems, specializes in computer security, hunting down viruses of every kind. She never leaves home and deals with her employer by phone. Her only contacts with the outside world are her mother, who has Alzheimer's, and the people she talks to in chat rooms.",
     "fr": "Angela Bennett, brillante analyste informatique chez Cathedral Systems, est spécialiste dans la sécurité informatique, traquant les virus, quels qu’ils soient. Ne sortant jamais de chez elle, elle correspond avec son employeur par téléphone. Ses seuls contacts à l’extérieur sont sa mère souffrante d’Alzheimer et ses contacts sur le 'chat'.",
     "pt": "Angela Bennett é uma programadora de computadores solitária, que depois de receber por acidente um software ao qual não deveria ter acesso, passa a ser perseguida por uma empresa de informática criminosa. Ela tem sua vida apagada e sua identidade é roubada por uma dos criminosos."
   },
@@ -398,6 +399,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

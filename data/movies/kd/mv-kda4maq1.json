@@ -99,6 +99,7 @@
     "zh": "《太陽倒數》（英語：Sunshine）是一部於2007年上映的英國科幻心理驚悚電影，由丹尼·鮑伊執導，安德魯·麥當奴監製，亞力克斯·嘉蘭編劇。主演包括席尼·墨菲、蘿絲·拜恩、克利夫·柯蒂斯、克里斯·埃文斯、特羅伊·格雷提、以及亞裔影星真田廣之、黃凱旋、楊紫瓊等。"
   },
   "premise": {
+    "en": "In 2057, the Sun is dying, slowly fading out. A ship with a crew of eight astronauts is sent into space to try to reignite it. The mission, named Icarus 2, aims to deliver a thermonuclear payload with a mass equal to the island of Manhattan into the heart of the Sun to \"light\" it again. Seven years earlier, humanity's first attempt ended in failure with the mysterious disappearance of Icarus 1. This second mission is humanity's last hope, as all of Earth's fissile material was used up in building the second bomb.",
     "fr": "En 2057, le Soleil meurt en s'éteignant progressivement. Un vaisseau avec un équipage de huit astronautes est envoyé dans l'espace pour tenter de le rallumer. Cette mission, baptisée Icarus 2, a pour but d'expédier une charge thermonucléaire d'une masse équivalente à l'île de Manhattan au cœur du Soleil afin de « l'allumer » à nouveau. Sept ans plus tôt, la première tentative de l'humanité s'était soldée par un échec avec la disparition mystérieuse de Icarus 1. Cette deuxième mission est le dernier espoir de l'humanité car elle a épuisé toutes les matières fissibles de la Terre lors de la fabrication de la deuxième bombe.",
     "pt": "Em 2057, o Sol corre o risco de desaparecer e, caso isto ocorra, será o fim de toda a humanidade. A última esperança é a nave espacial Icarus II e sua tripulação de 8 pessoas, que transporta uma bomba atômica do tamanho da ilha de Manhattan, que teoricamente revitalizará o Sol."
   },
@@ -477,6 +478,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

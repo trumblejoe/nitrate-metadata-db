@@ -98,6 +98,7 @@
     "zh": "《外太空九號計畫》（英語：Plan 9 from Outer Space）是一部1957年美國獨立科幻恐怖片，由艾德·伍德編導、監製及剪輯，格雷戈里·沃爾科特、贝拉·卢戈西、邁拉·魯米、托爾·約翰遜和萊爾·托伯特主演，克里斯維擔任旁白；卢戈西於1956年8月去世，本片成為他的遺作。電影講述外星人來到地球，試圖阻止人類製造可能毀滅宇宙的末日武器，而實施復活地球死者的「九號計畫」（Plan 9）。外星人期望透過製造混亂來迫使人類傾聽他們的聲音；否則，外星人將用不死軍團毀滅人類。"
   },
   "premise": {
+    "en": "In the 1950s, aliens alarmed by humanity's first fumbling steps in mastering atomic energy fear that its scientific progress will lead it to destroy the entire galaxy by accident.\n\nThey decide to contact Earth's governments to persuade them to abandon the nuclear arms race. It is no use: the American authorities respond with contemptuous silence, then order the army to fire on the flying saucers.",
     "es": "Unos extraterrestres ponen en marcha el Plan 9 para convertir cadáveres en zombis asesinos. La razón es que los humanos ponen en peligro el equilibrio de la galaxia con sus invenciones bélicas, concretamente con la bomba atómica y la \"solaronita\", un explosivo todavía no inventado que destruirá el sol y el resto de la galaxia.",
     "fr": "Dans les années 1950, des extra-terrestres, alarmés par la maîtrise balbutiante de l'énergie atomique, craignent que les progrès scientifiques de l'Humanité ne l'amènent à détruire par accident la galaxie tout entière.\n\nIls décident alors de prendre contact avec les gouvernements terriens afin de les persuader de renoncer à cette course à l'armement nucléaire. Peine perdue : les autorités américaines répondent par un méprisant silence avant d'ordonner à l'armée de tirer sur les soucoupes volantes."
   },
@@ -460,6 +461,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

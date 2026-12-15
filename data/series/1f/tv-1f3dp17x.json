@@ -44,6 +44,7 @@
     "zh": "《亞歷山大戰記》，是在WOWOW於每週二所播映的日本電視動畫作品，改編自日本小說家荒俣宏的作品《幻想皇帝 亞歷山大戰記》。自1999年9月14日同年播至1999年12月7日，全13話。此部動畫是日本、韓國和美國共同攜手聯合創作的作品。"
   },
   "premise": {
+    "en": "The series reimagines the life of Alexander the Great. Prince Alexander, son of King Philip II and heir to the Macedonian Empire, must fend off political saboteurs, assassins and his own father's jealousy to rise to the throne. Once there, he begins his quest to conquer every nation and make himself known as the \"Great King\", although an ancient prophecy foretells that he will be the destroyer of the world.",
     "es": "La serie es una re-imaginación de la vida de Alejandro Magno. El príncipe Alexander, hijo del rey Filipo II y heredero del Imperio macedonio, debe defenderse de saboteadores políticos, asesinos y los celos de su propio padre para ascender a la posición de rey. Una vez allí, comienza su búsqueda para conquistar todas las naciones y hacerse conocer como el «Gran Rey», aunque una antigua profecía pronostica que va a ser el destructor del mundo."
   },
   "type": "scripted",
@@ -541,6 +542,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

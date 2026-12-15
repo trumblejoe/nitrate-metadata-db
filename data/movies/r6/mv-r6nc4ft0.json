@@ -82,6 +82,7 @@
     "zh": "《圣女之歌》（英語：The Song of Bernadette）是一部1943年上映的美国传记片与剧情片，改编自弗朗茨·维尔费尔于1941年出版的同名小说。影片由亨利·金执导，乔治·西顿编剧，主演为珍妮佛·瓊斯，讲述了伯尔纳黛·苏比鲁的故事——她在1858年2月至7月间声称在露德圣母显圣中经历了十八次圣母玛利亚的异象，并于1933年被封圣。"
   },
   "premise": {
+    "en": "In France in 1858, the peasant girl Bernadette Soubirous has visions of the Virgin Mary at Lourdes, a Catholic pilgrimage site to this day. Based on the novel by Franz Werfel, The Song of Bernadette is a warm and reverent story of the life of Saint Bernadette Soubirous.",
     "pt": "Em 1858, na França, a camponesa Bernadette Soubirous tem visões da Virgem Maria em Lourdes — local de peregrinação católica até hoje. Baseado no romance de Franz Werfel, \"A Canção de Bernadette\" é uma simpática e venerável história que conta a vida de Santa Bernadete Soubirous."
   },
   "runtime_minutes": 155,
@@ -435,6 +436,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

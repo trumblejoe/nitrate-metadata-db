@@ -145,6 +145,7 @@
     "zh": "《入殓师》（日語：おくりびと，羅馬化：Okuribito）是2008年的日本剧情片，由泷田洋二郎执导，本木雅弘、广末凉子和山崎努主演。影片在一定程度上改编自青木新门的回忆录《纳棺夫日记》，讲述某年轻人在大提琴事业失败后回到故乡，然后意外地开始从事传统祭祀入殓师一职。身边包括妻子在内的许多人，都因对接触尸体的人士存在强烈的社会忌讳而对他产生偏见。最终，他以严谨的工作态度和对死者的尊重而赢得他人敬重，并更深入地理解到人与人之间联系的重要性。"
   },
   "premise": {
+    "en": "Daigo Kobayashi (Masahiro Motoki) is a young newlywed who finds himself out of work when the orchestra in which he plays cello is suddenly disbanded. He and his wife, Mika (Ryoko Hirosue), move from Tokyo to Daigo's hometown of Yamagata, where his late mother left him a house.",
     "pt": "Daigo Kobayashi (Masahiro Motoki) é um jovem recém-casado que encontra-se sem emprego após a dissolução súbita da orquestra em que tocava violoncelo. Ele e sua esposa Mika (Ryoko Hirosue) mudam-se de Tóquio para Yamagata, a cidade natal de Daigo, onde sua falecida mãe deixara como herança um imóvel."
   },
   "release_dates": [
@@ -545,6 +546,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

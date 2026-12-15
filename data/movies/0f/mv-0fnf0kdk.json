@@ -76,6 +76,7 @@
     "zh": "《大审判》（英語：The Verdict）是一部于1982年上映的美国律政电影，由希德尼·鲁迈特导演，大卫·马梅特根据巴里·瑞德于1980年所著的小说改编，由保罗·纽曼、夏洛特·兰普林、杰克·瓦尔登、詹姆士·梅逊、米洛·奥谢以及林赛·克鲁斯主演。该电影主要叙述了一个倒霉的酒鬼律师接受了一个关于医疗事故的案子，以改善一位女子自己目前的处境。不过在这一过程当中，他逐渐察觉自己做的事情是一桩好事。"
   },
   "premise": {
+    "en": "Frank Galvin, an American lawyer whose career collapsed after a case went wrong, has taken refuge in drink for want of clients. Then one day his old friend and partner, Mickey Morrissey, offers him a way out of his slump: an easy case that looks set to end in an out-of-court settlement.",
     "fr": "Frank Galvin, un avocat américain déchu à la suite d'une affaire judiciaire qui a mal tourné, a trouvé refuge dans l'alcool faute de clients. Jusqu'au jour où son vieil ami et partenaire, Mickey Morrissey, lui propose de briser cette mauvaise passe en s'occupant d'un dossier pénal facile, qui s'oriente vers une transaction à l'amiable.",
     "pt": "Um advogado alcoólatra e decadente tem sua grande chance de dar a volta por cima ao assumir um caso de erro médico. Ele não aceita acordo e enfrenta um poderoso grupo, que é defendido por um renomado e advogado."
   },
@@ -434,6 +435,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

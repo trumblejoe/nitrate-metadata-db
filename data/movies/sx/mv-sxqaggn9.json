@@ -67,6 +67,7 @@
     "zh": "《聯航93》（United 93，原名Flight 93）是一部2006年的美國電影，獲得奧斯卡金像獎提名以及英國電影和電視藝術學院獲獎的影片。由保羅·葛林葛瑞斯執導、寫作，故事內容敘述震驚全球的911恐怖攻擊事件，第四架遭到劫持的聯合航空93號班機當中，乘客與劫機者奮勇對抗的真實事件。由於本片根據真實事件而製作，因此導演與劇組都過濾許多911恐怖攻擊事件的資訊，並且逐一訪問罹難者家屬、911事件調查委員會，也因此，該片相當受到罹難者家屬的支持。"
   },
   "premise": {
+    "en": "Early on the morning of September 11, 2001, in a New York hotel suite, four young men wash and groom themselves, then perform Islamic prayers and arm themselves with box cutters. Shortly afterwards, the small group leaves the hotel and takes a taxi to Newark Liberty International Airport.",
     "fr": "Au petit matin du 11 septembre 2001, dans une suite d'un hôtel de New-York, quatre jeunes hommes font leur toilette, avant de pratiquer des prières islamiques et de se munir de canifs. Peu après, le petit groupe quitte l'hôtel et prend un taxi en direction de l'aéroport international de Newak-Liberty."
   },
   "release_dates": [
@@ -486,6 +487,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

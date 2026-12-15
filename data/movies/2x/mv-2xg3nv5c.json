@@ -92,6 +92,7 @@
     "zh": "《無語問蒼天》（英語：Awakenings）是一部1990年美國劇情電影，根據英國腦神經學家奧利佛·薩克斯的1973年同名著作《Awakenings》改編而成，由羅賓·威廉斯、勞勃·狄尼洛主演。"
   },
   "premise": {
+    "en": "In 1969, Dr. Malcolm Sayer, a young doctor who until now has done nothing but research, joins Bainbridge psychiatric hospital in the Bronx.\n\nThe hospital warehouses rather than treats chronic patients, a number of whom suffer from the after-effects of encephalitis lethargica and have been in a catatonic state for years.\n\nAmong them is Leonard Lowe, aged 50, who was first struck by the disease at the age of 11 and now seems completely unresponsive.",
     "fr": "En 1969, le docteur Malcolm Sayer, jeune médecin n'ayant fait jusque-là que de la recherche, rejoint la clinique psychiatrique de Bainbridge, dans le Bronx.\n\nCelle-ci garde, plutôt qu'elle ne soigne, des malades chroniques, dont un certain nombre sont atteints de séquelles d'encéphalite léthargique et depuis des années dans un état cataleptique.\n\nParmi eux, Léonard Lowe, âgé de 50 ans, qui a commencé à être frappé de maladie alors qu'il avait 11 ans et semble maintenant tout à fait sans réponse.",
     "pt": "Em 1969, o neurologista Malcolm se dedica às vítimas de encefalite letárgica (ou doença do sono). O paciente Leonard, após trinta anos em estado catatônico, é submetido a uma nova droga e parece se recuperar."
   },
@@ -486,6 +487,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -69,6 +69,7 @@
     "zh": "《全面回忆》（英語：Total Recall）是一部2012年美国科幻动作片，根据保羅·范赫文的1990年同名电影和菲利普·狄克的1966年中篇小说《We Can Remember It for You Wholesale》改編而成。"
   },
   "premise": {
+    "en": "At the end of the 21st century, a chemical war has left Earth almost uninhabitable. The only two territories fit for human life are the United Federation of Britain, or UFB (Europe), and the Colony (Australia). Every day, workers from the Colony travel across the planet on the only possible means of transport, \"the Fall\". The journey through the planet's interior takes seventeen minutes.\n\nDouglas Quaid lives in the Colony and works in the UFB as a factory worker. Unhappy with his routine, he goes to Rekall, a company that implants memories of the customer's choosing. Quaid chooses to be a secret agent, but the procedure goes wrong and the place is soon surrounded by police.",
     "fr": "Douglas Quaid travaille au sein de « la Colonie » ; il est ouvrier dans une usine qui fabrique des synthétiques (« synthés »), c'est-à-dire des robots policiers. Tous les jours, comme des milliers d'autres travailleurs de la Colonie (également traduit par « l'Enclave »), il emprunte, pour se rendre à l'usine située dans l'Union fédérale britannique, le seul moyen de transport sûr, un train gravitationnel appelé « la Chute » (The Fall), qui passe à travers le noyau terrestre. Il est marié depuis sept ans avec la douce et belle Lori, qui travaille pour les services de sécurité.",
     "pt": "No fim do século XXI uma guerra química deixou a Terra quase inabitável. Os dois territórios viáveis à vida humana são a União Federativa da Bretanha - UFB (Europa) e a Colônia (Austrália). Diariamente operários da Colônia viajam pelo planeta através do único transporte possível, a \"Queda\". A viagem pelo subterrâneo do planeta dura dezessete minutos.\n\nDouglas Quaid mora na Colônia e trabalha na UFB como operário. Infeliz com sua rotina, vai à Recall, empresa que implanta na mente memórias à escolha do cliente. Quaid escolhe ser um agente secreto, porém o procedimento dá errado e logo o local é cercado pela polícia."
   },
@@ -453,6 +454,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

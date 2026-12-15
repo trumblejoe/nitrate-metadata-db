@@ -115,6 +115,7 @@
     "zh": "《K星異客》（英語：K-PAX）是一部2001年的科幻推理片，改编自吉恩·布鲁尔（Gene Brewer）1995年同名小说。这部美德合拍片由伊恩·索夫特雷（Iain Softley）执导，凱文·史貝西、傑夫·布里吉、玛丽·麦科马克（Mary McCormack）和艾尔弗丽·伍达德主演。影片讲述了一名精神病患者，自称是来自K-PAX星球的外星人的故事。在治疗过程中，这名患者的生活观念最终对其他病人，尤其是他的精神科医生产生了启发性影响。"
   },
   "premise": {
+    "en": "Prot, a patient in a psychiatric hospital, claims to come from a distant planet far more advanced than Earth: K-PAX. As his psychiatrist searches for the right treatment, he begins to notice strange occurrences that cast doubt on the initial diagnosis of mental illness.",
     "fr": "Dans la gare centrale de New York, comme de nulle part, un homme dénommé « Prot » (sans majuscule) (Kevin Spacey) apparaît mystérieusement dans un rayon de lumière.",
     "pt": "Prot, paciente de um hospital psiquiátrico, alega ser oriundo de um longínquo planeta bem mais evoluído que a Terra: K-Pax. Seu psiquiatra, à medida que busca o tratamento adequado, vai percebendo estranhos acontecimentos que põem em dúvida o diagnóstico inicial de doente mental."
   },
@@ -493,6 +494,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

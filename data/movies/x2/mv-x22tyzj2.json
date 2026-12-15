@@ -61,6 +61,7 @@
     "zh": "《乔布斯》（英語：Jobs，新加坡译《贾伯斯：科技奇才》，台湾译《贾伯斯》）是一部於2013年上映，关于史蒂夫·賈伯斯的美国传记片，由約書亞邁克·斯特恩执导，艾希頓·庫奇主演。值得注意的是，本片並非改編自史蒂夫·賈伯斯所授權，沃爾特·艾薩克森（Walter Isaacson）撰寫的《賈伯斯傳》（Steve Jobs）。"
   },
   "premise": {
+    "en": "The film is based on the career of Steve Jobs, co-founder of Apple. It follows his life from 1971 to 2001.",
     "fr": "Le film est basé sur la carrière de Steve Jobs, cofondateur d'Apple. Il suit sa vie de 1971 jusqu'en 2001."
   },
   "release_dates": [
@@ -458,6 +459,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

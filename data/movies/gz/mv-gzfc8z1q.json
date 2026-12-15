@@ -59,6 +59,7 @@
     "zh": "《敵對同謀》（英語：Michael Clayton）是一部於2007年上映的美國劇情片，由東尼·格萊執導，佐治·古尼、湯·韋堅遜及蒂達·史雲頓等主演。電影表面上描述一名紐約州律師對同事患上精神病的反應，卻籍此帶出律師行代表的一間農化學品公司被集體訴訟的過程。"
   },
   "premise": {
+    "en": "Michael Clayton (George Clooney) works for a big New York law firm. His job, at which he excels, is to fix the practical problems of the firm's clients, whatever they may be, even if the solution involves breaking the law. For six years, the firm has been defending the fertiliser company U-North against a class action, a case handled within the firm by Arthur Edens (Tom Wilkinson), an eminent lawyer. But Edens cracks and sets out to help the other side, and Michael Clayton is called in to deal with the problem.",
     "fr": "Michael Clayton (George Clooney) est employé dans un gros cabinet d'avocats de New York. Son travail, dans lequel il excelle, est de régler les problèmes matériels des clients du cabinet, quels qu'ils soient, même si la solution passe par des actions illégales. Le cabinet d'avocats s'occupe notamment, depuis six ans, de défendre la société de production d'engrais U-North contre un recours collectif, et cette affaire est gérée au sein du cabinet par Arthur Edens (Tom Wilkinson), éminent avocat ; mais celui-ci craque et se met à vouloir aider les parties adverses. Michael Clayton est alors appelé pour régler le problème."
   },
   "release_dates": [
@@ -461,6 +462,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

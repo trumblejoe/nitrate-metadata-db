@@ -115,6 +115,7 @@
     "zh": "《戰爭遊戲》（英語：WarGames），是1983年上映的一部美國冷戰科幻片。"
   },
   "premise": {
+    "en": "Teenager David (Matthew Broderick) is a computer genius but a mediocre, careless student. He can break into other people's databases and tamper with the records, such as the school grades he can't manage to pass, changing them without the slightest qualm, and he does the same for his girlfriend Jennifer Mack (Ally Sheedy). While trying to copy a game from a company, David accidentally connects his computer to a powerful new artificially intelligent computer at the United States Department of Defense, one capable of starting a third world war.",
     "fr": "Au début des années 1980, alors que la guerre froide entre les deux « blocs » bat son plein, David Lightman, un jeune lycéen américain, mène également des activités de pirate informatique pendant son temps libre, notamment pour corriger ses mauvaises notes sur l’ordinateur de son lycée ou bien pour s’introduire dans des systèmes informatiques d’entreprises.",
     "pt": "O adolescente David (Matthew Broderick) é um gênio da informática, porém é um estudante medíocre e relapso. Ele consegue acessar bancos de dados alheios e manipular informações, a exemplo das matérias na escola que não consegue fechar, alterando-as sem o menor constrangimento, fazendo o mesmo para sua namorada Jennifer Mack (Ally Sheedy). Ao tentar copiar um game de uma empresa, David conecta acidentalmente seu micro a um novo e poderoso computador do Departamento de Defesa Americano com Inteligência Artificial capaz de desencadear a Terceira Guerra Mundial."
   },
@@ -513,6 +514,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -71,6 +71,7 @@
     "vi": "Quo Vadis là một phim do hãng MGM sản xuất năm 1951. Phim do Mervyn LeRoy đạo diễn và Sam Zimbalist sản xuất, theo kịch bản của John Lee Mahin, S. N. Behrman và Sonya Levien, chuyển thể từ tiểu thuyết Quo Vadis năm 1895 của Henryk Sienkiewicz. Nhạc phim do Miklós Rózsa soạn, và Robert Surtees cùng William V. Skall quay phim."
   },
   "premise": {
+    "en": "After three years on campaign, General Marcus Vinicius returns to Rome and meets Lygia, with whom he falls in love. She is a Christian and wants nothing to do with a soldier. Though she was raised as a Roman, Lygia is the adopted daughter of a retired general and, in theory, a hostage of Rome. Marcus goes to the Emperor Nero to ask for her as a reward for his services. Lygia resents it, but somehow falls in love with Marcus. Meanwhile, Nero's atrocities grow ever more outrageous, and when he burns Rome and blames the Christians, Marcus saves Lygia and her family. Nero throws them to the lions, but in the end Marcus, Lygia and Christianity prevail.",
     "es": "La película se desarrolla en el año 64 de nuestra era, durante el reinado de Nerón, y gira en torno al amor entre el general romano Marco Vinicio y Ligia, convertida al cristianismo, religión que comenzaba a propagarse en la plenitud del paganismo. Y, por tanto, debía permanecer oculta, clandestina; de lo contrario, sus seguidores no solo eran execrados, sino también perseguidos y matados impunemente.\n\nMuestra cómo Nerón ordena incendiar la ciudad de Roma a fin de «recibir la inspiración» para componer sus versos y canciones con mayor «realismo y creatividad». También se ve la maqueta de la nueva Roma con la que soñaba Nerón, para la que necesitaba espacio.",
     "fr": "L'émergence du christianisme à Rome sous le règne de Néron, à travers une histoire d'amour entre un officier romain, Marcus Vinicius, neveu du mécène épicurien Pétrone, et Lygie, une jeune otage lygienne, devenue chrétienne, fille adoptive d'un général retraité, que Vinicius prendra pour épouse après avoir échappé au massacre des chrétiens dans les arènes impériales.",
     "pt": "Após três anos em campanha, o general Marcus Vinicius retorna a Roma e encontra Lygia, por quem se apaixona. Ela é uma cristã e não quer nenhum envolvimento com um guerreiro. Mas, apesar de ter sido criada como romana, Lygia é a filha adotiva de um general aposentado e, teoricamente, uma refém de Roma. Marcus procura o imperador Nero, para que ela lhe seja dada pelos serviços que ele fez. Lygia se ressente, mas de alguma forma se apaixona por Marcus. Enquanto isso, as atrocidades de Nero são cada vez mais ultrajantes e, quando ele queima Roma e culpa os cristãos, Marcus salva Lygia e a família dela. Nero os atira aos leões mas, no final, Marcus, Lygia e o cristianismo prevalecerão."
@@ -449,6 +450,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

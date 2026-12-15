@@ -115,6 +115,7 @@
     "zh": "《江湖浪子》（英語：The Hustler）是1961年的美国剧情片，由罗伯特·罗森执导，根据沃爾特·特維斯1959年的同名小说改编，罗森和西德尼·卡罗尔担任编剧。影片讲述了一个生活在社会底层，但却很有野心的台球骗子“快枪手艾迪”·费尔森（\"Fast Eddie\" Felson）的故事：他试图以打败台球界传奇人物“明尼苏达胖子”（Minnesota Fats）来证明自己是全国最棒的台球选手。起初输给“胖子”后，他获得了不择手段经理人伯特·戈登（Bert Gordon）的资助，之后他打败了胖子，但也已付出了惨重的个人代价。"
   },
   "premise": {
+    "en": "Fast Eddie is a pool hustler. He pretends to be a poor player to drive up the stakes, then fleeces his opponents. He tries his luck against Minnesota Fats, a player who has been unbeaten for fifteen years.\n\nThey play game after game for more than twenty-five hours, and although Eddie gets as much as eighteen thousand dollars ahead, drink and fatigue make him lose his winnings and spend all his money.",
     "fr": "Eddie « le Rapide » (Fast Eddie en version originale) est un arnaqueur au billard. Il fait croire qu'il est mauvais pour faire monter les mises, puis il plume ses adversaires. Il tente sa chance contre Minnesota Fats, un joueur invaincu depuis quinze ans.\n\nIls enchaînent les parties durant plus de vingt-cinq heures, et bien qu'Eddie ait atteint un gain de dix-huit mille dollars, l'alcool et la fatigue lui font perdre ses gains et dépenser tout son argent.",
     "pt": "Eddie Felson é um talentoso jogador de sinuca, mas de personalidade autodestrutiva. Desafia o grande jogador Minnesota Fats em aposta de alta soma de dinheiro mas é derrotado após horas seguidas de jogo. Sem dinheiro e sem agente, procura reencontrar a confiança em si e em seu jogo. Envolve-se com Sarah e na tentativa de desafiar Minnesota Fats novamente, junta-se ao agente sem escrúpulos Bert Gordon."
   },
@@ -469,6 +470,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

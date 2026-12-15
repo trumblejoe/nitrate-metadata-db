@@ -57,6 +57,7 @@
     "zh": "《地中海》（義大利語：Mediterraneo）是一部意大利电影，获1991年大卫奖和1992年奥斯卡金像奖最佳外语片奖。"
   },
   "premise": {
+    "en": "In 1941, during the Second World War, eight Italian reservists are put ashore in “enemy territory” on Megisti, a small Greek island in the Mediterranean, on a mission of “observation and liaison” under the command of Lieutenant Montini. They soon find themselves left to their own devices, with no radio and no boat, and little by little they form friendships, and even love affairs, with the locals. The island's population consists only of women, old men, children and an Italian-speaking Orthodox priest, the men having been deported some time earlier during a German raid on the island.",
     "fr": "En 1941, durant la Seconde Guerre mondiale, huit soldats italiens réservistes sont débarqués en « territoire ennemi » sur Megísti, petite île grecque de la mer Méditerranée, chargés d'une mission « d'observation et de liaison », sous le commandement du lieutenant Montini. Ils se retrouvent bientôt livrés à eux-mêmes, privés de radio et de bateau et, petit-à-petit, tissent des rapports d'amitié, voire d'amour, avec la population locale ; celle-ci est composée uniquement de femmes, de vieillards, d'enfants, et d'un pope italianophone, les hommes ayant été déportés quelque temps auparavant, lors d'un raid allemand sur l'île."
   },
   "release_dates": [
@@ -379,6 +380,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

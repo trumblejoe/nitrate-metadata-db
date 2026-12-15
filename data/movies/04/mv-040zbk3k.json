@@ -96,6 +96,7 @@
     "zh": "《寻梦环游记》（英語：Coco，新加坡译《可可人生奇遇》，香港译《玩转极乐园》，台湾译《可可夜总会》）是一部2017年的美國3D電腦動畫歌舞奇幻電影，由皮克斯動畫工作室制作、華特迪士尼影業發行。該片由李·安克里奇和阿德里安·莫利納共同執導。故事講述一個名為米高·李維拉的11歲男孩意外穿越到亡靈的世界，他需要尋求自己的已故音樂家曾外祖父的幫助，把他送返現實世界。"
   },
   "premise": {
+    "en": "Long ago, Imelda Rivera was married to a musician who was enjoying his first successes. He left his wife and their daughter, Coco, to pursue his musical career. Left to fend for herself, Imelda had to go to work and started a shoemaking business that has been handed down from generation to generation. In retaliation against her husband, she banished all music from her family.",
     "fr": "Il y a longtemps, Imelda Rivera était mariée à un musicien rencontrant ses premiers succès. Ce dernier quitta sa femme et sa fille, Coco, pour poursuivre sa carrière musicale. Laissée à elle-même, Imelda fut obligée de travailler et créa une entreprise de cordonnerie, transmise de génération en génération. En représailles contre son époux, elle bannit toute musique dans sa famille."
   },
   "release_dates": [
@@ -531,6 +532,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

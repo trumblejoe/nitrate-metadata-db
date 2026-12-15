@@ -78,6 +78,7 @@
     "zh": "《成长教育》（英語：An Education），2009年英国剧情片。根据英国女记者琳恩·巴柏发表在文学杂志Granta上的同名自传改编。电影由瓏·薛爾菲格执导，尼克·宏比执笔，嘉莉·慕萊根饰演女学生Jenny、彼得·賽斯嘉饰演接近她的地产商David。电影在2009年奧斯卡中获3项提名，包括最佳电影、最佳女主角。"
   },
   "premise": {
+    "en": "Jenny Mellor is a 16-year-old girl living with her family in the London suburbs in 1961. Bright and beautiful, she is bored with her teenage days and waits impatiently for adult life to begin. Her parents dream of her going to the University of Oxford, but she finds herself drawn to a different kind of life. When she meets David Goldman, a charming, worldly man of thirty, a new world opens up before her. He takes her to classical concerts and art auctions and introduces her to the glamour of nightlife, leaving her torn between a formal education and an education in life.",
     "fr": "Jenny (Carey Mulligan), une adolescente de seize ans, vit dans un beau quartier de Londres au début des années 1960.",
     "pt": "Jenny Millar é uma garota de 16 anos que vive com a família no subúrbio de Londres, em 1961. Inteligente e bela, sofre com o tédio de seus dias de adolescente e aguarda impacientemente a chegada da vida adulta. Seus pais alimentam o sonho de que ela vá estudar na Universidade de Oxford, mas a moça se vê atraída por um outro tipo de vida. Quando conhece David Goldman, um homem charmoso e cosmopolita de trinta anos, vê um mundo novo se abrir diante de si. Ele a leva a concertos de música clássica, a leilões de arte, e a faz descobrir o glamour da noite, deixando-a diante de um dilema entre a educação formal e o aprendizado da vida."
   },
@@ -471,6 +472,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

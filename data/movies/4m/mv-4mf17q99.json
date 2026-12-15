@@ -82,6 +82,7 @@
     "zh": "《月球》（英語：Moon，香港译《月劫馀生》，新加坡、台湾译《2009月球漫游》）是2009年出品的一部小制作科幻电影，導演是邓肯·琼斯。本片讲述未来的地球环境恶化，能源枯竭。一家致力于月球能源开发的名为月能工业有限公司（Lunar）的企业应运而生，通过采集氦-3提供地球对能源的需求。"
   },
   "premise": {
+    "en": "On a trip outside the lunar base in a rover, distracted by one of his hallucinations, Sam crashes into a harvester. Injured, he loses consciousness. He comes to in the infirmary, watched over by GERTY, who tells him he has had an accident. Sam overhears a conversation between the robot and the Lunar company, even though live communication is supposed to have been down since a strange technical fault knocked out an antenna. Suspicious of the robot, Sam is told that he is forbidden to leave the base until a repair crew sent for the harvester arrives.",
     "es": "Sam Bell está a punto de terminar su contrato de tres años en la Base Minera Sarang de Lunar Industries Ltd. en la cara oculta de la Luna en una empresa minera, que extrae un nuevo mineral encontrado para generar energía limpia en la Tierra. Tres largos años permaneció Bell con la única compañía de GERTY, una entidad robótica con inteligencia artificial programada para ayudarle y protegerle.",
     "fr": "Lors d'une sortie hors de la base lunaire en astromobile, déconcentré par l'une de ses hallucinations, Sam percute une moissonneuse. Blessé, il perd connaissance. Il se retrouve ensuite à l'infirmerie, sous la surveillance de GERTY, qui lui apprend qu'il a eu un accident. Sam surprend une communication entre le robot et l'entreprise Lunar, alors que les messages directs ne sont plus censés fonctionner depuis un étrange incident technique affectant une antenne. Suspicieux à l'égard du robot, Sam apprend qu'il a interdiction de sortir de la base avant l'arrivée d'une équipe de réparation envoyée pour la moissonneuse."
   },
@@ -440,6 +441,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

@@ -195,6 +195,7 @@
     "zh": "《星际旅行VII：日换星移》（英語：Star Trek Generations）是1994年的一部科幻电影，亦是《星际迷航》科幻系列的第7部电影，还是《星际旅行：下一代》演员出演的第一部星旅电影。这部电影在票房上的成绩并不十分理想，影评人的评论也各有千秋。"
   },
   "premise": {
+    "en": "In 2293, retired Starfleet officers James T. Kirk, Montgomery Scott and Pavel Chekov are invited to the launch of the new ship, the Enterprise NCC-1701-B. During the maiden voyage, the ship receives a distress call from two ships carrying El-Aurian refugees, whose planet has just been ravaged by the Borg, trapped in the Nexus, a mysterious energy ribbon. The rescue goes wrong: only 47 people are saved. Among them is an El-Aurian scientist, Tolian Soran. The Enterprise-B is saved, but Captain Kirk is listed as missing and presumed killed in action.",
     "fr": "En 2293, les officiers de Starfleet à la retraite James T. Kirk, Montgomery Scott et Pavel Chekov sont invités à l'inauguration du nouveau vaisseau : l'Enterprise NCC-1701-B. Lors de la parade le navire reçoit un appel de détresse de deux vaisseaux transportant des réfugiés El-Aurian, dont la planète vient d'être ravagée par les Borgs, pris au piège dans le Nexus, un ruban énergétique mystérieux. L'opération de sauvetage tourne mal : seulement 47 personnes sauvées. Parmi elles un scientifique El-Aurian, Tolian Soran. Si l'Enterprise B est sauvée, le capitaine Kirk est porté disparu et considéré comme mort au combat."
   },
   "release_dates": [
@@ -611,6 +612,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

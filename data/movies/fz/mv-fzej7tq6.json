@@ -101,6 +101,7 @@
     "zh": "《特务风云》（英語：The Good Shepherd，香港译《CIA惊天杀局》，台湾译《特务风云：中情局诞生秘辛》）是勞勃·狄尼洛继1993年《布朗克斯的故事》后第二部自製自導自演的電影，劇情描述美國中央情報局爾虞我詐的催生過程。本片2006年12月22日由環球影業公開放映，獲2007年柏林影展銀熊獎傑出藝術貢獻項目。"
   },
   "premise": {
+    "en": "Since his tragic childhood, Edward Bell Wilson (Matt Damon) has learned to be discreet and committed to honour. In 1939, as a student at Yale University, he is recruited into the secret society Skull and Bones, a fraternity devoted to developing future world leaders. His sharp mind, spotless reputation and belief in American values make him the ideal candidate for a career in intelligence, and he is selected to join the Office of Strategic Services (OSS) during the Second World War. During this time, Edward and his colleagues work on creating the CIA, an organisation in which duplicity is a requirement and nothing is what it seems.",
     "fr": "Après l’échec du débarquement de la baie des Cochons à Cuba en avril 1961, les services de renseignement des États-Unis recherchent la taupe qui a informé les Soviétiques et fait capoter l’opération. Sam Murach, du FBI, avertit Edward Wilson, responsable de celle-ci au sein de la CIA, qu’il est sur la sellette. Tout en menant l’enquête, celui-ci se remémore les étapes de son ascension au sein de l’agence.",
     "pt": "Desde sua trágica infância Edward Bell Wilson (Matt Damon) aprendeu a ser discreto e ter compromisso com a honra. Em 1939, quando era aluno da Universidade de Yale, foi recrutado para participar da sociedade secreta Skull and Bones, uma fraternidade voltada para desenvolver futuros líderes mundiais. Sua mente afiada, a reputação irretocável e sua crença nos valores americanos o tornaram o candidato ideal para uma carreira na Inteligência. Com isso Edward é selecionado para integrar o Office of Strategic Services (OSS), durante a Segunda Guerra Mundial. Neste período Edward e seus companheiros trabalham na criação da CIA, uma organização em que a duplicidade é uma exigência e que nada aparenta ser o que realmente é."
   },
@@ -498,6 +499,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

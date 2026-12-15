@@ -78,6 +78,7 @@
     "zh": "《法官老爹》（英語：The Judge，香港译《辩父律师》，新加坡、台湾译《大法官》）是一部於2014年上映的美國劇情電影，由大衛·多布金執導，小勞勃·道尼、勞勃·杜瓦、薇拉·法蜜嘉、文森·唐諾佛利歐、傑瑞米·史壯、戴克斯·夏普德及比利·鮑伯·松頓等人擔任主演。劇情講述一名芝加哥的律師漢克·帕爾默回到位于印第安納州的老家，並在父親約瑟夫·帕爾默駕車肇事後為其進行辯護的故事。"
   },
   "premise": {
+    "en": "Hank Palmer, a successful and arrogant lawyer, returns to his small hometown for his mother's funeral. He finds out that his father, the respected local judge Joseph Palmer, is accused of murdering a former defendant who had just been released after serving 20 years in prison. Despite all the coldness between them, Hank takes on the case and defends his father. The two of them have to heal old wounds and accept Joseph's dependence on his son as he lives with Alzheimer's.",
     "fr": "Henry « Hank » Palmer (Robert Downey Jr.) est un avocat cynique et couronné de succès, vivant à Chicago. Il est père de Lauren (Emma Tremblay), mais est sur le point de divorcer de son épouse Lisa (Sarah Lancaster), qui a un amant. Alors qu'il est en plein procès, il reçoit un appel téléphonique l'informant du décès de sa mère Mary.",
     "pt": "Hank Palmer, um advogado bem-sucedido e arrogante, retorna à sua pequena cidade natal para o velório da mãe. Ele descobre que seu pai, o respeitado juiz local Joseph Palmer, está sendo acusado de ter assassinado um antigo réu, que acabou de sair da prisão após cumprir 20 anos na cadeia. Apesar de toda a frieza que há entre eles, Hank assume o caso e passa a defender o pai. Os dois precisam curar certas feridas e aceitar a dependência que Joseph, portador de Alzheimer, tem do filho."
   },
@@ -469,6 +470,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

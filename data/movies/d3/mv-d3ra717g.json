@@ -127,6 +127,7 @@
     "zh": "红菱艳是一部於1948年上映的英国舞蹈电影以及劇情片。影片讲述了立志成为芭蕾舞者的维多利亚·佩奇加入世界著名的莱蒙托夫芭蕾舞团后，舞团主理人鲍里斯·莱蒙托夫为考验她是否真的熱愛芭蕾艺术，迫使她在职业生涯与作曲家朱利安·克劳斯特的恋情之间做出抉择。紅菱艷上映后获得了金球奖最佳原创配乐奖。"
   },
   "premise": {
+    "en": "Julian Craster is a young, unknown composer studying at a London conservatoire. He discovers that his teacher has stolen one of his works and put it into the score of a new ballet, inspired by Hans Christian Andersen's fairy tale of the same name, that he is conducting at Covent Garden. Julian complains to Boris Lermontov, the impresario of the famous ballet company, who plays the incident down and instead offers him a post with the company that leads him to a great career.",
     "fr": "Julian Craster est un jeune compositeur inconnu qui étudie au Conservatoire de Londres. Il découvre que son maître lui a volé l'une de ses œuvres et l'a intégrée dans la partition d'un nouveau ballet - inspiré du conte homonyme de Hans Christian Andersen - qu'il dirige à Covent Garden. Julian se plaint à Boris Lermontov, l'impresario de cette célèbre troupe de danseurs, qui minimise l'incident et en réponse lui propose un poste dans la troupe qui le conduit à une grande carrière."
   },
   "release_dates": [
@@ -462,6 +463,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

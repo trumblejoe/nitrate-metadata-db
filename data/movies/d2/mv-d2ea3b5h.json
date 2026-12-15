@@ -80,6 +80,7 @@
     "zh": "《蠢蛋進化論》（英語：Idiocracy）是一部2006年的美國科幻喜劇，由麥克·賈吉導演，他與伊坦·柯亨共同編寫劇本，盧克·威爾遜、玛雅·鲁道夫和戴克斯·夏普德主演。故事講述了美國軍人喬·鮑爾斯（威爾遜飾）參與了一個機密的軍方人體冬眠實驗，但卻意外地在500年後的反乌托邦世界醒來。這個世界商業主義氾濫成災，人類提倡反智主义，完全失去了對知識的渴望以及對社會責任感、正義和人权的追求。"
   },
   "premise": {
+    "en": "An opening sequence several minutes long contrasts the story of an intelligent middle-class couple who keep putting off having children with that of a visibly poor, dim-witted couple who are prolifically fertile.",
     "fr": "Une séquence d'ouverture de plusieurs minutes met en contraste l'histoire d'un couple intelligent, de classe moyenne, qui hésite à avoir des enfants, et celle d'un couple visiblement pauvre et niais, mais à la fertilité prolifique."
   },
   "release_dates": [
@@ -420,6 +421,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

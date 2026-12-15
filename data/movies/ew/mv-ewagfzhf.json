@@ -62,6 +62,7 @@
     "zh": "《動物屋》（英語：National Lampoon's Animal House，或簡稱Animal House）是一部於1978年上映的美國性喜劇電影，由約翰·蘭迪斯執導，哈洛·雷米斯、道格拉斯·肯尼和克里斯·米勒共同編寫劇本，主演包括約翰·貝魯西、提姆·麥特森、約翰·維儂、弗娜·布魯姆、湯姆·哈斯及唐納·蘇德蘭。故事描述一個時常製造麻煩的兄弟會被虛構學校費博大學（Faber College）的院長視為眼中釘，而其成員們則向院長的權威發起挑戰。"
   },
   "premise": {
+    "en": "In 1962, Larry Kroger and Kent Dorfman enrol at Faber College. On campus, two fraternities coexist uneasily. The prestigious Omega Theta Pi is made up of rich, snobbish members of the establishment, while Delta Tau Chi is the den of scruffy brawlers. Delta stands for freewheeling youth flirting with disorder and then chaos, while Omega casts itself as the guardian of order, with a fascist, self-serving and satanic air. Larry and Kent choose to join Delta. The college's dean, Vernon Wormer, teams up with Omega to get Delta thrown out. But Delta's members have other ideas.",
     "fr": "En 1962, Larry Kroger et Kent Dorfman intègrent l'université Faber College. Sur le campus, deux fraternités d'étudiants cohabitent difficilement. Si la prestigieuse Omega Theta Pi est composée de riches bourgeois très snobs, Delta Tau Chi est le repaire des bagarreurs au style bien plus négligé. Delta représente la jeunesse libertaire se risquant au désordre puis au chaos, alors que la fraternité Omega se voulant gardienne de l'ordre mais avec des allures fascistes, intéressées et sataniques. Larry Kroger et Kent Dorfman préfèrent rejoindre Delta. Le doyen de l'université, Vernon Wormer, va s'associer avec Omega pour faire éjecter Delta. Mais les membres de cette dernière ne sont pas de cet avis.",
     "pt": "Em 1962, Larry Kroger (Tom Hulce) e Kent Dorfman (Stephen Furst) são calouros na faculdade e sonham em entrar para uma fraternidade. Após não conseguirem entrar para a Omega eles resolvem tentar a Delta, que tem a fama de ser a pior fraternidade do campus. Lá eles conhecem Eric (Tim Matheson), Boone (Peter Riegert) e sua namorada Katy (Karen Allen), Hoover (James Widdoes) e Bluto (John Belushi). Larry e Kent logo são aceitos na fraternidade e passam a viver uma vida regada a viagens, piadas e festas de pijama. Só que Dean Wormer (John Vernon) está decidido a expulsar a Delta do campus da faculdade, contando com a ajuda dos integrantes da Omega."
   },
@@ -420,6 +421,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"
