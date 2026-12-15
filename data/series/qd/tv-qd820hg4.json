@@ -26,6 +26,7 @@
   "external_ids": {
     "anidb": "14495",
     "imdb": "tt11100658",
+    "tmdb": "345681",
     "tvdb": "369139",
     "tvmaze": "44380",
     "wikidata": "Q66023719"
@@ -902,7 +903,7 @@
     {
       "source": "wikidata",
       "id": "Q66023719",
-      "retrieved": "2026-12-13"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:en",
@@ -933,6 +934,9 @@
       "source": "wikidata"
     },
     "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
       "source": "wikidata"
     },
     "external_ids.tvdb": {
