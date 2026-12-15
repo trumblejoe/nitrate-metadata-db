@@ -7,6 +7,16 @@
   "gender": "male",
   "birth_date": "1960-10-30",
   "birth_place": "Ledøje-Smørum Municipality",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Jesper Lohmann.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Simon Wedege Petersen",
+      "width": 835,
+      "height": 1249
+    }
+  ],
   "external_ids": {
     "imdb": "nm0517865",
     "tmdb": "297106",
@@ -17,6 +27,11 @@
       "source": "wikidata",
       "id": "Q12319647",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Jesper Lohmann.jpg",
+      "retrieved": "2026-12-15"
     }
   ],
   "provenance": {
@@ -37,6 +52,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"

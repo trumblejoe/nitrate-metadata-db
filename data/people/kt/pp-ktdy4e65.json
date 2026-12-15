@@ -36,6 +36,16 @@
   "biography": {
     "en": "Søren Sveistrup (born 7 January, 1968) is a Danish screenwriter and author."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Søren Sveistrup.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mogens Engelund",
+      "width": 1500,
+      "height": 1000
+    }
+  ],
   "external_ids": {
     "imdb": "nm0841003",
     "tmdb": "206616",
@@ -46,6 +56,11 @@
       "source": "wikidata",
       "id": "Q2380228",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Søren Sveistrup.jpg",
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:en",
@@ -74,6 +89,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

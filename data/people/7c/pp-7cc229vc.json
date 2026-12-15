@@ -6,6 +6,16 @@
   "gender": "female",
   "birth_date": "1967-11-05",
   "birth_place": "Aarhus",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Louise Herbert under Bogforum 2012.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mogens Engelund",
+      "width": 217,
+      "height": 376
+    }
+  ],
   "external_ids": {
     "imdb": "nm0378590",
     "wikidata": "Q12324965"
@@ -15,6 +25,11 @@
       "source": "wikidata",
       "id": "Q12324965",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Louise Herbert under Bogforum 2012.jpg",
+      "retrieved": "2026-12-15"
     }
   ],
   "provenance": {
@@ -32,6 +47,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ru": {
       "source": "wikidata"

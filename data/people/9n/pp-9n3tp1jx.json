@@ -18,6 +18,7 @@
   },
   "gender": "male",
   "birth_date": "1983-07-12",
+  "birth_place": "Amsterdam",
   "biography": {
     "en": "Ben Schiffer (born 12 July 1983) is a British television screenwriter and playwright."
   },
@@ -29,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q4886418",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:en",
@@ -42,6 +43,9 @@
       "source": "wikipedia:en"
     },
     "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
       "source": "wikidata"
     },
     "external_ids.imdb": {
