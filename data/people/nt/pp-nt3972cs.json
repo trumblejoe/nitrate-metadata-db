@@ -81,6 +81,16 @@
   "biography": {
     "en": "John Ronald Reuel Tolkien (3 January 1892 – 2 September 1973) was an English writer and academic philologist. He was the author of the high fantasy works The Hobbit (1937) and The Lord of the Rings (1954–1955)."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "J. R. R. Tolkien, ca. 1925.jpg",
+      "license": "Public domain",
+      "author": "Unknown photo studio commissioned by Tolkien's students 1925/6 (private communication from Catherine McIlwaine, Tolkien Archivist, Bodleian Library)",
+      "width": 1800,
+      "height": 2400
+    }
+  ],
   "external_ids": {
     "imdb": "nm0866058",
     "tmdb": "129",
@@ -91,6 +101,11 @@
       "source": "wikidata",
       "id": "Q892",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:J. R. R. Tolkien, ca. 1925.jpg",
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:en",
@@ -122,6 +137,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"
