@@ -522,8 +522,6 @@ private class Validator(private val root: Path) {
                 source("$pat: source", p.source)
                 if (p.source !in recorded) fail("$pat: ${p.source} isn't in the entry's sources (add which record it came from)")
                 if (p.aiGenerated && key.substringBefore('.') !in AI_TEXT_FIELDS) fail("$pat: only ${AI_TEXT_FIELDS.joinToString()} may be AI-written")
-                if (p.aiModel != null && !p.aiGenerated) fail("$pat: ai_model is only for AI-written text (add ai_generated)")
-                if (p.aiModel != null && p.aiModel !in AI_MODELS) fail("$pat: ai_model must be one of ${AI_MODELS.joinToString()}")
             }
         }
 

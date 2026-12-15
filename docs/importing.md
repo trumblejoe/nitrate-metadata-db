@@ -117,10 +117,6 @@ TVmaze's [public API](https://www.tvmaze.com/api) is licensed CC BY-SA 4.0, with
 
 does both for series already in `data/`, without importing them again (locked series are left alone), then validates. TVmaze's site asks AI-training and dataset crawlers to keep away from its pages (robots.txt); the importer uses only the public API, which TVmaze offers for any use under CC BY-SA.
 
-## English premises by machine translation
-
-Most films' premises come from French, Portuguese or Spanish Wikipedia, as English Wikipedia's film articles retell the whole plot instead. After its batches, every Import run translates the premises that have no English version into English (`.github/scripts/translate.sh`, `translate-premises.py`), up to 12 minutes' worth a run: from French, Portuguese, Spanish or Dutch, with [OPUS-MT](https://github.com/Helsinki-NLP/Opus-MT) (University of Helsinki, CC BY 4.0; the models as Argos Translate packages them, checked against their SHA-256) running on GitHub's own machines, with no account, key or outside service. Each is marked `ai_generated` with the Wikipedia edition it came from and `ai_model: "opus-mt"`, so a better translation, such as a reviewed pass, can find and replace it. The aim is natural English rather than a faithful rendering, and OPUS-MT keeps the source's names (Harold and Beurk where English viewers know Hiccup and Berk), so a reviewed pass now and then polishes its translations into that. A translation that looks wrong is left out and tried again next run: much shorter or longer than its source, stuck in a loop (a phrase four times, several three times, or a character repeated), with markup, or with a number its source doesn't have (ages, round thousands and decades excepted, which sources write in words). Graded against 322 reviewed translations (chrF, 0 to 100), OPUS-MT scored a median of 78 for French, 82 for Portuguese and 78 for Spanish, with none of the good ones left out and both broken ones caught. Review checks every AI-written text against its source too (`docs/governance.md`). German and Italian are left out: their packaged models state no licence.
-
 ## Content ratings
 
 ```bash

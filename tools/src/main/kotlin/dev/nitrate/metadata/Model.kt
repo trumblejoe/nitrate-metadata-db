@@ -468,11 +468,6 @@ data class Provenance(
     val source: String,
     /** Written, condensed or translated by an AI from [source]; only for overviews, premises, taglines and biographies. */
     val aiGenerated: Boolean = false,
-    /**
-     * The machine translation model that wrote it, when one did (`opus-mt`, by the Import workflow);
-     * left out for text an AI wrote in a reviewed pass. Such text is the first to be written again.
-     */
-    val aiModel: String? = null,
 )
 
 /** A tag from `data/tags.json`: what a show or movie is about, its mood, setting or content notes. */

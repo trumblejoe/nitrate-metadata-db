@@ -438,7 +438,6 @@ On a series, episode, movie or person:
 - `provenance` says where each value came from, keyed by the field (`first_aired`, `genres`, `credits`), or for text and maps the field and its key (`overview.en`, `external_ids.imdb`, `orderings.aired`). Each must name a value the entry has and a source it lists in `sources`.
 - **A value without provenance was added by a contributor.** When you correct an imported value, remove its provenance entry: it's yours now, and imports will leave it alone.
 - `ai_generated: true` marks text an AI wrote, condensed or translated from its `source`. Only `overview`, `premise`, `tagline` and `biography` may be AI-written.
-- `ai_model` names the machine translation model that wrote AI-written text, when the Import workflow's did (`opus-mt`); it's left out for text written in a reviewed pass. A better translation may replace text with an `ai_model` at any time.
 - Episodes have their own `sources` and `provenance`. Tags carry their source themselves.
 
 ## Editions

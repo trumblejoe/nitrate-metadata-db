@@ -62,19 +62,6 @@ class PremiseTest {
     }
 
     @Test
-    fun `a machine translation names its model, which must be known and AI-written`() {
-        fun with(p: Provenance) = EXAMPLE_SERIES.copy(
-            premise = mapOf("en" to "A setup."),
-            sources = EXAMPLE_SERIES.sources + EntrySource("wikipedia:fr", "Exemple", "2026-01-01"),
-            provenance = EXAMPLE_SERIES.provenance + ("premise.en" to p),
-        )
-        fun problems(p: Provenance) = validate(repo(series = listOf(with(p)))).problems.map { it.message }
-        assertEquals(emptyList(), problems(Provenance("wikipedia:fr", aiGenerated = true, aiModel = "opus-mt")))
-        assertTrue(problems(Provenance("wikipedia:fr", aiModel = "opus-mt")).any { "add ai_generated" in it })
-        assertTrue(problems(Provenance("wikipedia:fr", aiGenerated = true, aiModel = "something")).any { "must be one of" in it })
-    }
-
-    @Test
     fun `filling premises reads the series' own article, not its episode list`() {
         val sources = listOf(
             EntrySource("wikidata", "Q8539", "2026-12-07"),
