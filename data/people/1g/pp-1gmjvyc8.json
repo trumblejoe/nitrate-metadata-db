@@ -5,6 +5,7 @@
     "en": "Geena Meszaros"
   },
   "gender": "female",
+  "birth_place": "Calgary",
   "biography": {
     "en": "Geena Carling Meszaros is a Canadian television and film actress. Her television credits include High School (2022) and Wayward (2025). She gained wide recognition for her role as Lisbeth Anderson in the Netflix coming-of-age thriller series The Body (2026)."
   },
@@ -17,7 +18,7 @@
     {
       "source": "wikidata",
       "id": "Q142116282",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:en",
@@ -28,6 +29,9 @@
   "provenance": {
     "biography.en": {
       "source": "wikipedia:en"
+    },
+    "birth_place": {
+      "source": "wikidata"
     },
     "external_ids.imdb": {
       "source": "wikidata"
