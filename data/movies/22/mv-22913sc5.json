@@ -205,6 +205,9 @@
     "vi": "Indiana Jones và chiếc rương thánh tích, rút gọn thành Chiếc rương thánh tích (tiếng Anh: Raiders of the Lost Ark hoặc Indiana Jones and the Raiders of the Lost Ark) là một bộ phim điện ảnh đề tài phim hành động và phiêu lưu của Mỹ năm 1981 do Steven Spielberg đạo diễn, với phần kịch bản do Lawrence Kasdan chắp bút từ đầu truyện của George Lucas và Philip Kaufman. Bộ phim được Frank Marshall sản xuất cho Lucasfilm Ltd., với Lucas và Howard Kazanjian nắm giữ vai trò chỉ đạo sản xuất. Bộ phim bắt nguồn từ một mong muốn của Lucas khi ông muốn tạo ra một phiên bản hiện đại của những loạt phim điện ảnh dài tập trong thập niên 1930 và 1940.",
     "zh": "《夺宝奇兵》（英語：Raiders of the Lost Ark）是斯蒂芬·斯皮尔伯格执导、劳伦斯·卡斯丹编剧的1981年美国动作冒险片，根据乔治·卢卡斯与菲力普·考夫曼的构想改编。故事发生在1936年，哈里森·福特领衔主演主人翁、周游世界的考古学家印第安纳·琼斯，与納粹德國势力争夺遗失多年的約櫃，江湖传言这是天神遗物，可令军队所向披靡。琼斯与脾气火爆的旧情人玛丽昂·瑞文伍德合作，想方设法阻止考古学对手雷内·贝洛克把约柜的位置告诉纳粹。影片其他主要演员包括凯伦·阿兰、保罗·弗里曼、罗纳德·莱西、约翰·里斯-戴维斯、丹霍姆·艾略特。"
   },
+  "premise": {
+    "fr": "Dans la jungle des Chachapoyas, au Pérou, 1936. Le professeur Indiana « Indy » Jones (Harrison Ford), éminent archéologue américain et expert en occultisme, est sur le point de mettre la main sur une idole chachapoyenne de la fertilité de Pachamama. Après avoir échappé à une série de pièges mortels dans un ancien temple, il se fait dérober la relique de façon déloyale par son principal concurrent, un archéologue français, René Émile Belloq (Paul Freeman). Indy parvient à semer les indiens Hovito à bord d'un hydravion mais rentre bredouille aux États-Unis."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -241,6 +244,18 @@
       "tmdb": "84",
       "wikidata": "Q98018448"
     }
+  },
+  "content_ratings": {
+    "BR": "14",
+    "DE": "16",
+    "ES": "A",
+    "FR": "U",
+    "GB": "PG",
+    "JP": "G",
+    "MX": "A",
+    "NL": "12",
+    "RO": "AG",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt0082971",
@@ -381,7 +396,7 @@
     {
       "source": "wikidata",
       "id": "Q174284",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:ar",
@@ -426,7 +441,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Les Aventuriers de l'arche perdue",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:he",
@@ -524,6 +539,36 @@
       "source": "wikidata"
     },
     "collection": {
+      "source": "wikidata"
+    },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
       "source": "wikidata"
     },
     "countries": {
@@ -630,6 +675,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"
