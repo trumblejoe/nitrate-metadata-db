@@ -76,6 +76,7 @@
     "zh": "《F1電影》（英語：F1，或稱為F1 The Movie）是一部2025年美國運動劇情片，由約瑟夫·柯金斯基執導，艾倫·克勞格編劇，題材取自国际汽车联合会創辦的同名賽車比賽；故事講述一位曾因重傷退休的一級方程式（F1）車手時隔三十年重出江湖參加F1比賽。主演陣容包括布萊德·彼特、丹姆森·伊卓斯、凯瑞·康顿、托比亞·曼齊司和哈維爾·巴登。国际汽车联合会參與了製作；賽車片段取用並改編自2023年及2024年賽季的鏡頭，真實的F1車隊和車手也亮相其中，路易斯·漢米爾頓亦擔任監製。"
   },
   "premise": {
+    "en": "In 1993, Sonny Hayes is a talented young Formula 1 driver whose promising career is brutally interrupted following a serious accident during the Spanish Grand Prix. Thirty years later, Sonny lives without ties and drifts from discipline to discipline. After a victory at the 24 Hours of Daytona, he is approached by Ruben Cervantes, his former F1 teammate who has become the owner of the APX Grand Prix team. In great difficulty, the team has scored no points in three seasons and risks being sold if it fails to win at least one race in the nine remaining Grands Prix. Ruben proposes that Sonny return as second driver alongside the young prodigy Joshua Pearce, the team's lead driver.",
     "fr": "En 1993, Sonny Hayes est un jeune pilote talentueux de Formule 1 dont la carrière prometteuse s'interrompt brutalement à la suite d’un grave accident lors du Grand Prix d’Espagne. Trente ans plus tard, Sonny vit sans attache et vogue de discipline en discipline. Après une victoire aux 24 Heures de Daytona, il est approché par Ruben Cervantes, son ancien coéquipier en F1 devenu propriétaire de l’écurie APX Grand Prix. En grande difficulté, l’équipe n’a marqué aucun point en trois saisons et risque d’être revendue si elle ne parvient pas à gagner au moins une course dans les neuf Grands Prix restants. Ruben propose à Sonny de revenir comme second pilote aux côtés du jeune prodige Joshua Pearce, pilote principal de l’écurie."
   },
   "release_dates": [
@@ -535,6 +536,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -85,6 +85,7 @@
     "zh": "《咪咪流浪记》（日語：家なき子）是東京電影新社製作的电视动画，共51集，改编自法国作家耶克特·馬洛（Hector Malot）原著小说《苦兒流浪記》（Sans famille）。1977年10月2日恰好是《苦儿流浪记》出版100周年，《咪咪流浪记》也是日本电视台開播25週年紀念作品，1977年10月2日至1978年10月1日於每週日18:30～19:00播出，也是日本電視史上，第一部需戴立體眼鏡收視的立體卡通。主角是出生在法国夏曼农村的男孩“咪咪”。"
   },
   "premise": {
+    "en": "Rémi, an eight-year-old boy, lives in France in Chavanon in the Massif Central. He helps his mother, Madame Barberin, with the farm work. He does not know his father Jérôme because he lives far away in Paris. Nothing foreshadows the terrible event that is about to occur.\n\nJérôme Barberin is the victim of an accident in Paris. He unsuccessfully sues his employer and then returns to Chavanon. Rémi then learns that he is in fact a foundling and that Jérôme would have wanted him to be placed in an orphanage.",
     "fr": "Rémi, un jeune garçon de huit ans, vit en France à Chavanon dans le Massif central. Il aide sa mère madame Barberin aux travaux de la ferme. Il ne connaît pas son père Jérôme car celui-ci vit au loin à Paris. Rien ne laisse présager le terrible événement qui va survenir.\n\nJérôme Barberin est victime d’un accident à Paris. Il intente sans succès un procès à son employeur puis rentre à Chavanon. Rémi apprend alors qu'il est en fait un enfant trouvé et que Jérôme aurait voulu qu'il soit placé en orphelinat."
   },
   "type": "scripted",
@@ -1658,6 +1659,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

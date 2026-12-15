@@ -148,6 +148,7 @@
     "uk": "«Космос: 1999» (англ. Space: 1999) — британський науково-фантастичний телевізійний серіал, що тривав два сезони з 1975 по 1977 рік. Перша трансляція відбулася на австралійському каналі Channel 7 Melbourne 28 липня 1975 року. Серіал показує долю персоналу великої місячної бази після того, як Місяць унаслідок ядерного вибуху віддаляється від Землі та летить крізь Галактику."
   },
   "premise": {
+    "en": "In 1999, Earth stores its nuclear waste on the Moon, where the lunar base “Alpha” is already installed. On 13 September, an explosion of these stocks causes a very powerful chain reaction that sends the Moon out of Earth's orbit and then out of the solar system. Unable to return to Earth, the 311 survivors, commanded by the charismatic Commander John Koenig, wander the cosmos by means of the lunar body. They face dangers as they meet extraterrestrial civilisations, in a journey that seems endless.",
     "fr": "En 1999, la Terre entrepose ses déchets nucléaires sur la Lune où est déjà installée la base lunaire « Alpha ». Le 13 septembre, une explosion de ces stocks provoque une très puissante réaction en chaîne qui conduit la Lune à quitter l’orbite terrestre puis le système solaire. Dans l’incapacité de regagner la Terre, les 311 survivants, commandés par le charismatique commandant John Koenig, errent dans le cosmos au moyen de l'astre lunaire. Ils affrontent des dangers au fur et à mesure de leurs rencontres avec des civilisations extraterrestres, dans un périple qui semble sans fin."
   },
   "type": "scripted",
@@ -3607,6 +3608,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

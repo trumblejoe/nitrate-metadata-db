@@ -86,6 +86,7 @@
     "zh": "《太阳帝国》（英語：Empire of the Sun）是一部1987年的美国成长题材战争片，根据J·G·巴拉德的同名半自传体小说改编，斯蒂芬·斯皮尔伯格执导，主要演员包括克里斯汀·貝爾、約翰·馬克維奇、米兰达·理查森和奈杰尔·哈弗斯。电影的故事背景是第二次世界大战期间的上海市，一个名叫杰米·“吉姆”·格雷厄姆（Jamie \"Jim\" Graham）的小男孩和生活富足的家人一起生活在这里，但随着战争的发展，他成了一名战俘并被关进大日本帝国在当地建立的一个集中营。"
   },
   "premise": {
+    "en": "In 1941, while the Second Sino-Japanese War rages in the context of the Second World War, Jamie Graham, a young British boy from the upper class, leads a privileged existence in the Shanghai International Settlement. After the attack on Pearl Harbor, Japanese forces take control of the area. While his family tries to evacuate the city, Jamie is separated from his parents. Convinced that they will come back, he returns to their home and survives there alone for a while before setting out in search of food.",
     "fr": "En 1941, alors que la seconde guerre sino-japonaise fait rage dans le contexte de la Seconde Guerre mondiale, Jamie Graham, un jeune garçon britannique issu de la haute société, mène une existence privilégiée au sein de la concession internationale de Shanghai. Après l'attaque de Pearl Harbor, les forces japonaises prennent le contrôle de la zone. Alors que sa famille tente d'évacuer la ville, Jamie est séparé de ses parents. Convaincu qu'ils reviendront, il retourne dans leur demeure et y survit quelque temps seul avant de partir à la recherche de nourriture."
   },
   "release_dates": [
@@ -467,6 +468,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

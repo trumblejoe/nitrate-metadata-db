@@ -99,6 +99,7 @@
     "zh": "《普通嫌疑犯》（英語：The Usual Suspects）是1995年的一部美国新黑色电影，由布莱恩·辛格执导，克里斯托普赫·麦奎里编剧，劇情围绕外号“Verbal”的骗子罗杰·金特（凯文·斯贝西饰演）接受警方讯问展开。金特向审讯他的美国海关探员大卫·库科（查兹·帕明特瑞饰演）讲述了一个情节错综复杂的故事，解释了停靠在加州圣佩德罗湾洛杉矶港上的一艘失火的船上为何会出现一场大屠杀。插敘（flashback）和旁白的使用，使得金特对其同伙在船上原因的解释变得更加复杂。"
   },
   "premise": {
+    "en": "While gravely wounded on a ship docked in San Pedro Bay, the veteran criminal Dean Keaton is approached by a mysterious figure whom he calls \"Keyser\". This figure shoots Keaton, killing him, and then sets the ship on fire.\n\nSix weeks earlier, in New York, Keaton and Verbal are arrested along with other criminals: Michael McManus, Fred Fenster and Todd Hockney. They take part in a police line-up as suspects in a truck robbery, a crime none of them admits to having committed. While they wait in the police station cell, the five strike up a certain friendship, and McManus suggests that they carry out a heist as revenge against the New York police.",
     "fr": "Sur le pont d'un cargo dans le port de San Pedro, en Californie, un homme blessé du nom de Keaton discute avec une silhouette qu'il nomme Keyser. Ce dernier tire ensuite sur Keaton, avant de mettre le feu au navire. Le lendemain, l'agent fédéral Jack Baer (Giancarlo Esposito) et l'agent spécial des douanes Dave Kujan (Chazz Palminteri) arrivent à San Pedro pour enquêter sur le massacre qui a eu lieu à bord du cargo. Il n'y a que deux survivants : un petit escroc infirme appelé Verbal Kint (Kevin Spacey), et un Hongrois gravement brûlé et de ce fait hospitalisé.",
     "pt": "Enquanto está gravemente ferido em um navio atracado na Baía de San Pedro, o criminoso veterano Dean Keaton é abordado por uma figura misteriosa que ele chama de “Keyser”. Essa figura atira em Keaton, matando-o, e depois incendeia o navio.\n\nSeis semanas antes, em Nova York, Keaton e Verbal são presos junto com outros criminosos: Michael McManus, Fred Fenster e Todd Hockney. Eles participam de uma fila de reconhecimento como suspeitos de um roubo de caminhão, crime que nenhum deles admite ter cometido. Enquanto aguardam na cela da delegacia, os cinco criam uma certa amizade, e McManus sugere que façam um assalto como vingança contra a polícia de Nova York."
   },
@@ -516,6 +517,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

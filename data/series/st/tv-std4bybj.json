@@ -58,6 +58,7 @@
     "zh": "《淘氣貓 喵喵三丁目》（3丁目のタマ うちのタマ知りませんか?）或譯作《湯瑪與朋友們》，是日本一部以寵物為題材的電視動畫。"
   },
   "premise": {
+    "en": "The story follows the adventures of a small group of friends made up of kittens and puppies, of whom Tama is in a way the “leader”.\n\nEach episode tells one or two new adventures, depending on the episode. The episodes therefore do not really follow one another and could be watched out of order without hindering understanding of the cartoon.",
     "fr": "L'histoire suit les aventures d'un petit groupe d'amis composé de chatons et de chiots dont Tama en est en quelque sorte le « chef ».\n\nChaque épisode raconte une ou deux nouvelles aventures, selon les épisodes. Les épisodes ne se suivent donc pas vraiment et pourraient être visionnés dans le désordre sans que cela n'empêche la compréhension du dessin animé."
   },
   "type": "scripted",
@@ -923,6 +924,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

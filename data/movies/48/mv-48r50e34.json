@@ -49,6 +49,7 @@
     "zh": "《HELLO WORLD》（日語：ハロー・ワールド）是2019年9月20日于日本上映的日本原創動畫電影。此外本作有出外傳短篇三篇，每集約10分鐘。"
   },
   "premise": {
+    "en": "In 2027, in Kyoto, Naomi Katagaki, a high school student, meets his future self (10 years older). Together, they must change the future and save a classmate, Ruri, whom the young Naomi has been seeing for three months.",
     "fr": "En 2027, à Kyoto, Naomi Katagaki, un lycéen qui rencontre son lui futur (de 10 ans son aîné). Ensemble, ils doivent changer l'avenir et sauver une camarade de classe, Ruri, que le jeune Naomi commence à fréquenter depuis trois mois."
   },
   "runtime_minutes": 98,
@@ -257,6 +258,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

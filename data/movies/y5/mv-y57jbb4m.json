@@ -67,6 +67,7 @@
     "zh": "《蝙蝠侠》（英語：Batman）是一部於1989年上映的美國超級英雄電影，劇情根據DC同名漫畫《蝙蝠侠》改编，由提姆·波頓執導，電影的劇情以1986年法蘭克·米勒（Frank Miller）的短篇漫画集《蝙蝠俠：黑暗騎士歸來》为基础。電影由麥可·基顿、傑克·尼科爾森、金·貝辛格、羅伯特·烏爾及帕特·亨格爾主演。《蝙蝠侠》也是蝙蝠侠系列电影的首部作品，而續集包含《蝙蝠俠大顯神威》（1992年）、《蝙蝠侠3》（1995年）、《蝙蝠俠與羅賓》（1997年）。"
   },
   "premise": {
+    "en": "In 1989, Gotham City is controlled by the godfather Carl Grissom. Despite the efforts of the newly elected district attorney Harvey Dent and Commissioner James Gordon, police corruption remains constant. The reporter Alexander Knox and the photojournalist Vicki Vale begin to investigate the activities of Batman, a vigilante dressed as a bat, who in the eyes of the media and the police is no more than a vague rumor spread among criminals.",
     "fr": "En 1989, Gotham City est contrôlée par le parrain Carl Grissom. En dépit des efforts du fraîchement élu procureur de district Harvey Dent et du commissaire James Gordon, la corruption de la police demeure constante. Le reporter Alexander Knox et la photo-journaliste Vicki Vale commencent à enquêter sur les agissements de Batman, un justicier habillé en chauve-souris, alors que ce dernier n'est aux yeux des médias et des policiers qu'une rumeur confuse propagée chez les criminels.",
     "pt": "Quando criança, Bruce Wayne presenciou o brutal assassinato de seus pais por um jovem criminoso chamado Jack Napier. Wayne jurou proteger e livrar a cidade de Gotham City dos criminosos. Anos mais tarde, tornou-se o lendário Batman, um ser fantasiado de morcego que assombra criminosos e auxilia a polícia local a desvendar diversos crimes. Paralelo a isto, Wayne mantém sua imagem pública como o dono bilionário da Wayne Enterprises."
   },
@@ -584,6 +585,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -48,6 +48,7 @@
     "zh": "《電子世界爭霸戰》（英語：Tron）是一部1982年美國科幻動作冒險片，由史蒂芬·李斯柏格自編自導，並與邦妮·麥克伯德共同創作故事。劇情敘述由傑夫·布里吉飾演的電腦軟體工程師凱文·費林（Kevin Flynn）意外被吸進了電子世界當中，並在試圖從中央控制程式的手中逃走的同時，還得將其程式摧毀。除了布里吉外，其他演員包括布魯斯·巴克林納、大衛·華納、辛蒂·摩根和巴納德·休斯。"
   },
   "premise": {
+    "en": "Kevin Flynn, a talented American video game programmer, works for the publisher ENCOM. But the authorship of the games he develops is usurped by one of his colleagues, Ed Dillinger, who, having become president of ENCOM, manages to have him fired.",
     "fr": "Kevin Flynn, un talentueux programmeur américain de jeux vidéo, travaille pour l'éditeur ENCOM. Mais la paternité des jeux qu'il développe est usurpée par un de ses collègues, Ed Dillinger qui, devenu président d'ENCOM, parvient à le faire licencier."
   },
   "release_dates": [
@@ -438,6 +439,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -99,6 +99,7 @@
     "zh": "《藍色小精靈》（英語：The Smurfs）是一部由1981年9月至1989年10月間於美國播放的動畫。汉纳-巴伯拉制片公司、Dupuis Audiovisuel、SEPP International S.A. 、Lafig S.A.共同創作。改編自比利時漫畫家沛優所繪藍色小精靈。"
   },
   "premise": {
+    "en": "There are 102 of them and they nest in the mushrooms of a forest. Very fond of sarsaparilla, they all look alike but have different trades or specialities. When they speak, they replace most nouns with “smurf” and verbs with “to smurf”. These tiny blue creatures are called the Smurfs.",
     "fr": "Ils sont au nombre de 102 et nichent dans les champignons d'une forêt. Très friands de salsepareille, ils se ressemblent tous mais ont des métiers ou des spécialités différentes. Lorsqu'ils parlent, ils remplacent la plupart des noms par « schtroumpf » et des verbes par « schtroumpfer ». Ces minuscules créatures bleues sont appelées les Schtroumpfs."
   },
   "type": "scripted",
@@ -8572,6 +8573,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

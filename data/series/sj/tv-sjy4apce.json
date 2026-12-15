@@ -83,6 +83,7 @@
     "zh": "《.hack//SIGN》（台譯：駭客時空）是2002年4月到9月在東京電視台系列播放的電視動畫，全26話，包含電視未播放的OVA則共有28話。"
   },
   "premise": {
+    "en": "The online game The World attracts millions of players around the world, who spend hours, even whole days, in it.\n\nBut an event is about to upset the well-ordered universe of The World: Tsukasa, a player, cannot log out of this virtual universe and shows unusual abilities that soon interfere with the smooth running of the game. A few other players, intrigued by this character who can do things that no one else can, take an interest in Tsukasa and try to help him.",
     "fr": "Le jeu en ligne The World attire des millions de joueurs de par le monde, qui y passent des heures, voire des journées entières.\n\nMais un événement va bouleverser l'univers bien ordonné de The World : Tsukasa, un joueur, ne parvient pas à se déconnecter de cet univers virtuel et montre des capacités inhabituelles qui ne tardent pas à interférer avec le bon déroulement du jeu. Quelques autres joueurs, intrigués par ce personnage qui peut faire des choses que personne d'autre n'est capable de faire, vont s'intéresser à Tsukasa et tenter de l'aider."
   },
   "type": "scripted",
@@ -2068,6 +2069,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

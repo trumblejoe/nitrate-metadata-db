@@ -129,6 +129,7 @@
     "zh": "《机器战警》（英語：RoboCop）是保罗·范霍文导演、爱德华·诺麦尔与迈克尔·迈纳编剧的1987年美国科幻動作片，彼得·威勒、南茜·艾伦、丹·奥赫里奇、罗尼·考克斯、柯特伍德·史密斯、米盖尔·弗尔主演。故事发生在不久的未来，底特律犯罪猖獗，警官亚历克斯·墨菲（威勒饰）遭犯罪团伙杀害，巨型企業“全向消费品”利用他的脑部与机械结合创造賽博格执法机器人，人称“机器战警”。机器战警以残酷手段打击犯罪，但同时又因脑中挥之不去的模糊记忆与人性左右为难。"
   },
   "premise": {
+    "en": "At the end of the 20th century in the city of Detroit in the United States, Omni Consumer Products (OCP), a major military-industrial and commercial conglomerate, has a stranglehold on various lucrative markets such as armaments, the design and manufacture of robots and medical prostheses, and, more marginally, the management of the Detroit police department.",
     "fr": "À la fin du XXe siècle dans la ville de Détroit aux États-Unis, l'Omni Cartel des Produits (OCP), un important conglomérat militaro-industriel et commercial, a la mainmise sur divers marchés lucratifs comme, entre autres, l'armement, la conception et la fabrication de robots et de prothèses médicales mais aussi plus marginalement la gestion du département de la police de Détroit."
   },
   "release_dates": [
@@ -505,6 +506,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

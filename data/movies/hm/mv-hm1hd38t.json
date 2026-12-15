@@ -130,6 +130,7 @@
     "zh": "《鼠來寶》（英語：Alvin and The Chipmunks）是一部2007年美國歌舞喜劇片。"
   },
   "premise": {
+    "en": "Alvin, Simon and Theodore are a trio of chipmunks who sing all the time. One day they are displaced after the fir tree in which they lived is cut down and given to a record company in Los Angeles. Meanwhile, Dave Seville, a struggling songwriter, presents a demo to the record company's chief executive, who is also his friend and manager, Ian Hawke, who rejects it. On his way out, Dave steals a gift basket from the label, unaware that the chipmunks are hiding inside.",
     "fr": "Alvin, Simon et Théodore sont un trio de tamias qui chantent tout le temps. Ils sont un jour déplacés après que le sapin dans lequel ils vivaient a été abattu et donné à une maison de disques de Los Angeles. Pendant ce temps, Dave Seville, un auteur-compositeur en difficulté, présente une démo au directeur général de la maison de disques, également son ami et manager, Ian Hawke, qui la rejette. En sortant, Dave fait vole un panier garni du label, ignorant que les tamias se cachent à l'intérieur."
   },
   "release_dates": [
@@ -539,6 +540,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

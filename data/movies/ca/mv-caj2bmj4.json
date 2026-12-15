@@ -122,6 +122,7 @@
     "zh": "《与我同行》（英語：Going My Way）是一部1944年上映的美国电影，获得了包括最佳影片在内的七个奥斯卡奖。歌影双星Crosby作为主演为其演唱了五首歌曲，影片采取的把圣诗改编成流行歌曲的方式以及新老两位主角个性鲜明反差巨大的喜剧效果打破了以往宗教电影严肃的面貌，因而受到广泛的欢迎，成为当年票房最高的影片。"
   },
   "premise": {
+    "en": "A young priest arrives in a parish in a poor district of New York. Despite some initial friction, he manages to win over the old pastor whom he is to succeed.",
     "fr": "Un jeune prêtre arrive dans une paroisse des quartiers pauvres de New York. Malgré quelques frictions initiales, il parvient à charmer le vieux pasteur auquel il doit succéder.",
     "pt": "Jovem padre chega em vilarejo onde um velho pastor é o responsável pela paróquia. Tudo corre bem até que a igreja local é incendiada."
   },
@@ -491,6 +492,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

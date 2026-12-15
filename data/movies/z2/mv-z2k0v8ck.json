@@ -75,6 +75,7 @@
     "zh": "《伊丽莎白》（英語：Elizabeth）是一部1998年的英國歷史電影，由錫哈·加培執導，凱特·布蘭琪主演。電影以16世紀的英格蘭為背景，描繪年輕伊莉莎白，如何成為都鐸王朝的最後一位君主。"
   },
   "premise": {
+    "en": "The daughter of King Henry VIII and Anne Boleyn, Elizabeth is declared illegitimate on the death of her mother, beheaded for high treason in 1536.\n\nIn 1558, Queen Mary Tudor, daughter of Catherine of Aragon, Henry VIII's first wife, is very ill (probably uterine cancer). As the queen has no heir, the Catholics, led by the Duke of Norfolk, fear that her half-sister Elizabeth, a Protestant, will succeed her.",
     "fr": "Fille du roi Henri VIII et d'Anne Boleyn, Élisabeth est déclarée illégitime à la mort de sa mère, décapitée pour haute trahison en 1536.\n\nEn 1558, la reine Marie Tudor — fille de Catherine d'Aragon, première épouse d'Henri VIII — est très malade (probablement un cancer de l'utérus). Comme la reine n'a pas d'héritier, les catholiques, avec à leur tête le duc de Norfolk, craignent que sa demi-sœur Élisabeth, protestante, lui succède."
   },
   "release_dates": [
@@ -467,6 +468,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

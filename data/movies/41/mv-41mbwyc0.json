@@ -67,6 +67,7 @@
     "zh": "《飛鴨向前衝》（英語：Migration）是一部2023年美國動畫冒險喜劇片，由班傑明·雷納執導，麥克·懷特編劇，主要配音陣容包括庫梅爾·南賈尼、伊莉莎白·班克絲、奧卡菲娜、基根-麥可·凱、大卫·米切尔、卡萝尔·凯恩、卡斯帕爾·詹寧斯（Casper Jennings）、特雷西·加扎爾（Tresi Gazal）和丹尼·狄維托。電影講述綠頭鴨一家的父親對家人過度保護，導致其他成員計劃讓全家人至遠方旅行、度過一生難忘的假期。"
   },
   "premise": {
+    "en": "A family of mallard ducks convinces their overprotective father to take the vacation of a lifetime as they try to migrate from New England, through New York City, and to the Bahamas.",
     "es": "Una familia de ánades reales convence a su padre sobreprotector de que se vayan a las vacaciones de su vida mientras intentan migrar desde Nueva Inglaterra, a través de la ciudad de Nueva York, y a las Bahamas.",
     "pt": "Uma família de patos tenta convencer seu pai superprotetor a tirar férias."
   },
@@ -501,6 +502,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

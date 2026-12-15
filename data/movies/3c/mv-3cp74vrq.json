@@ -74,6 +74,7 @@
     "zh": "《與狼共舞》（英語：Dances with Wolves）為於1990年上映的美國電影，描述在1860年代美國南北戰爭末期，北军中尉鄧巴與印地安蘇族的故事，電影的对白多使用蘇族語言拉科塔语，配以英語字幕，这在當時的美國電影圈很罕見。"
   },
   "premise": {
+    "en": "John Dunbar (Costner) is a cavalry officer who stands out as a hero in the American Civil War and, for this reason, receives the privilege of choosing where he wants to serve. He chooses a remote, lonely post on the frontier. There he establishes friendship with a group of Sioux-Lakota Indians, sacrificing his career and his ties with the American army in favour of his bond with this people, who adopt him.",
     "fr": "En 1863, durant la guerre de Sécession, le lieutenant Nordiste John Dunbar se trouve dans une tente militaire où des soins doivent lui être prodigués : il est très gravement blessé à un pied. Les soignants décident d'une amputation à venir, mais ils sont las d'en réaliser à la chaîne et ils souhaitent prendre leur repas avant de s'occuper de lui.",
     "pt": "John Dunbar (Costner) é um oficial de cavalaria que se destaca como herói na Guerra Civil Americana e, por isto, recebe o privilégio de escolher onde quer servir. Ele escolhe um posto longínquo e solitário, na fronteira. Ali estabelece amizade com um grupo de índios Sioux - Lakota, sacrificando a sua carreira e os laços com o exército estadunidense em favor da sua ligação com este povo, que o adota."
   },
@@ -497,6 +498,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

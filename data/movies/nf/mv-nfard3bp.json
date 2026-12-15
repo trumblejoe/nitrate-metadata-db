@@ -136,6 +136,7 @@
     "zh": "《夜阑人未静》（英語：The Asphalt Jungle）是一部1950年的美国黑色电影，由约翰·休斯顿导演。电影基于1949年W·R·伯内特的小说改编，讲述了在中西部城市抢劫珠宝的故事。这部电影的主要演员有斯特林·海登、路易·卡尔赫恩、让·哈根、詹姆斯·惠特摩尔、萨姆·杰夫和约翰·麦金太尔。玛丽莲·梦露也在其中登场，这是她最早的角色之一。"
   },
   "premise": {
+    "en": "\"Doc\" Riedenschneider, a criminal mastermind recently released from prison, plans the robbery of a jewellery store, which should bring in half a million dollars. He recruits a safecracker (Louis), a driver (Gus), a hired muscle man (Dix Handley) and gets in touch with a financial backer, the lawyer Emmerich, who offers to act as fence.",
     "fr": "« Doc » Riedenschneider, un cerveau du crime récemment sorti de prison, projette le cambriolage d'une bijouterie, qui devrait rapporter un demi-million de dollars. Il recrute un perceur de coffre-fort (Louis), un chauffeur (Gus), un homme de main (Dix Handley) et entre en contact avec un bailleur de fonds, l'avocat Emmerich, qui se propose comme receleur."
   },
   "release_dates": [
@@ -521,6 +522,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

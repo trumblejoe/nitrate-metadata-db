@@ -99,6 +99,7 @@
     "zh": "《恐龙》（英语：Dinosaur，香港、新加坡作《恐龙世纪》）是一部2000年的美国CGI动画的冒险片，由華特迪士尼动画工作室及秘密实验室出品、華特迪士尼影业发行，是迪士尼经典动画长片的第39部。1本片的主角是一头名叫艾力达的禽龙孤儿，他被一个狐猴家庭抚养长大。在逃离一场毁灭性的陨石雨之后，他们去寻找新的家园。在向“繁殖地”迁徙的途中，他们结交了朋友，并团结了幸存的一群恐龙，逃避捕食者，如食肉牛龙的追击。"
   },
   "premise": {
+    "en": "Earth, 65 million years ago. A colony of lemurs leading a peaceful existence on a paradise island happens to discover a dinosaur egg. When the shell cracks, a little iguanodon comes out of it... The lemurs take him in and name him Aladar. He grows up among them, with an old lemur, Yar, as adoptive family, an adoptive mother, Plio, and two young lemurs, Zini and Suri. One day, during a meteor shower, a meteorite destroys the island and forces everyone into exile.",
     "fr": "La Terre, il y a 65 millions d'années. Une colonie de lémuriens menant une existence paisible sur une île paradisiaque découvre par hasard un œuf de dinosaure. Lorsque la coquille se fissure, c'est un petit iguanodon qui en sort... Les lémuriens le recueillent et le baptisent Aladar. Celui-ci grandit parmi eux, avec pour famille adoptive un vieux lémurien, Yar, une mère adoptive, Plio, et deux jeunes lémuriens, Zini et Suri. Un jour, pendant une pluie de météores, une météorite détruit l'île et contraint tout le monde à l'exil."
   },
   "release_dates": [
@@ -458,6 +459,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

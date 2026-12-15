@@ -64,6 +64,7 @@
     "zh": "《朱尔与吉姆》（法語：Jules et Jim）是一部1962年法国电影，由法蘭索瓦·杜魯福导演，根据亨利-皮埃尔·罗谢1953年的半自传体同名小说改编。这是楚浮的代表作之一。"
   },
   "premise": {
+    "en": "In Paris in 1912, the friends Jules (Austrian) and Jim (French) fall in love with the Frenchwoman Catherine, who ends up marrying Jules. After the First World War, which pitted France against Germany, the three friends meet again, and Catherine falls in love with Jim.",
     "pt": "Na Paris de 1912, os amigos Jules (austríaco) e Jim (francês) se apaixonam pela francesa Catherine, que acaba se casando com Jules. Depois da Primeira Guerra Mundial, que opôs a França à Alemanha, os três amigos voltam a se encontrar, e Catherine se apaixona por Jim."
   },
   "release_dates": [
@@ -394,6 +395,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

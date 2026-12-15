@@ -133,6 +133,7 @@
     "zh": "《雨果》（英語：Hugo，香港译《雨果的巴黎奇幻历险》，新加坡、台湾译《雨果的冒险》）是一部2011年马丁·斯科塞斯导演的美國冒險劇情片，根据美国作家布萊恩·塞爾茲尼克于2007年发表的历史儿童小说《雨果的秘密》（The Invention of Hugo Cabret）改编而成。导演通过本片向早期电影的先驱之一、法国电影大师乔治·梅里爱致敬。"
   },
   "premise": {
+    "en": "In 1931, in Paris, Hugo Cabret, a boy of about ten, lives with his father, a widower devoted to his son, who teaches him his trade, clockmaking, while working as a guard in a museum. With him, Hugo often goes to the cinematograph; his favorite films are those of Georges Méliès.",
     "fr": "En 1931, à Paris, Hugo Cabret, un garçon d'une dizaine d'années, vit avec son père, veuf et dévoué à son fils, qui lui enseigne son métier, l'horlogerie, tout en travaillant comme gardien dans un musée. Avec lui, Hugo va souvent au cinématographe ; ses films préférés sont ceux de Georges Méliès."
   },
   "release_dates": [
@@ -612,6 +613,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

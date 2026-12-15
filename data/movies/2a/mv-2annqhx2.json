@@ -62,6 +62,7 @@
     "zh": "《哆啦A夢：大雄的恐龍》（日語：ドラえもん のび太の恐竜）是藤子·F·不二雄的科幻漫畫《哆啦A梦》的第一部大長篇漫畫，也是第一部哆啦A梦电影作品。"
   },
   "premise": {
+    "en": "Suneo shows a dinosaur fossil to everyone except Nobita. Angry, he claims that he is going to find a living dinosaur!",
     "fr": "Suneo montre un fossile de dinosaure à tout le monde sauf à Nobita. En colère, celui-ci affirme qu'il va trouver un dinosaure vivant !"
   },
   "release_dates": [
@@ -244,6 +245,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

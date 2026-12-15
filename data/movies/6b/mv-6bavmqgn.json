@@ -83,6 +83,7 @@
     "uk": "Денне світло (англ. Daylight) — американський фільм 1996 року."
   },
   "premise": {
+    "en": "An accident involving vehicles carrying chemical products causes a powerful explosion that blocks the exits of the Holland Tunnel in New York, as well as killing thousands of people. However, there are some survivors trapped in the middle of the tunnel's gallery, located several meters deep beneath the Hudson River. The only hope for the survivors is Kit Latura (Sylvester Stallone), a former firefighter who will have to enter the tunnel and rescue the victims before the air runs out, or the tunnel itself collapses.",
     "fr": "Le tunnel Holland relie l'île de Manhattan au New Jersey (Jersey City). En cette fin d'après-midi, des centaines de véhicules s'y pressent. Des malfaiteurs braquent un bijoutier et s'échappent avec sa voiture. Ils prennent le tunnel pour échapper à la police. Ils y percutent un camion transportant des produits toxiques illégaux et hautement inflammables. Le feu se propage à grande vitesse, détruisant tout sur son passage, provoquant l'éboulement de blocs de béton et autres dégâts à différents endroits du tunnel.",
     "pt": "Um acidente com veículos que levavam produtos químicos causa uma forte explosão que bloqueia as saídas do Túnel Holland, em Nova Iorque, além de vitimar milhares de pessoas. Entretanto existem alguns sobreviventes que se encontram presos no meio da galeria do túnel, localizada a vários metros de profundidade abaixo do Rio Hudson. A única esperança para os sobreviventes é Kit Latura (Sylvester Stallone), um ex-bombeiro que precisará entrar no túnel e resgatar as vítimas antes que o ar se esgote, ou que o próprio túnel desabe."
   },
@@ -435,6 +436,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

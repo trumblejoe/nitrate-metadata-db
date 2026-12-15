@@ -76,6 +76,7 @@
     "sv": "Pippi Långstrump är en svensk TV-serie från 1969 i 13 delar, baserad på Astrid Lindgrens barnböcker om Pippi Långstrump. Den är till största delen inspelad i och nära Visby och med barnskådespelarna Inger Nilsson (\"Pippi\"), Maria Persson (\"Annika\") och Pär Sundberg (\"Tommy\") i de centrala rollerna. På grund av svensk-tysk samproduktion deltog ett antal tyska skådespelare, vars röster dubbades till svenska i den svenska visningen."
   },
   "premise": {
+    "en": "Pippi Longstocking is an odd little red-haired girl with a face covered in freckles, fearless, cheerful and endowed with incredible strength. The daughter of a South Seas pirate, she lives alone in a big house with her monkey, Monsieur Dupont, and her horse, Uncle Alfred. Knowing no restraint, she draws her little neighbours, Annika and Tommy, into extraordinary adventures.",
     "fr": "Fifi Brindacier est une drôle de petite fille rousse au visage constellé de taches de rousseur, intrépide, joyeuse et dotée d'une force incroyable. Fille d'un pirate des mers du Sud, elle vit seule dans une grande maison en compagnie de son singe, Monsieur Dupont, et de son cheval, Oncle Alfred. Ne connaissant aucune contrainte, elle entraîne ses petits voisins, Annika et Tommy, dans des aventures extraordinaires."
   },
   "type": "scripted",
@@ -913,6 +914,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

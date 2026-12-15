@@ -69,6 +69,7 @@
     "zh": "《太極千字文》是日本東映動畫與韓國國營廣播公司KBS共同制作的電視動畫，由2007年4月到2008年1月期間在KBS電視台播出。作品中的創作工作如劇本、分鏡、人物設計、背景設計等由東映動畫負責，而實際的制作工作則是由韓國的制作公司承包。"
   },
   "premise": {
+    "en": "A young orphan named Rai discovers that he is the hidden descendant of the “Tigroids”, specific beings in constant struggle against the ruthless and cunning “Dragonoids”.\n\nThe Tigroids and the Dragonoids are trapped in a parallel universe called Suhn where they must, in a race through the ages, recover 500 lost Tai Chi symbols.\n\nWhoever finds these precious symbols will then hold immense power.",
     "fr": "Un jeune orphelin nommé Rai découvre qu'il est le descendant caché des \"Tigroïdes\", des êtres spécifiques en lutte constante contre les impitoyables et rusés \"Dragonoïdes\".\n\nLes Tigroïdes et les Dragonoïdes sont pris au piège dans un univers parallèle appelé Suhn où ils doivent, dans une course à travers les âges, récupérer 500 symboles Tai Chi égarés.\n\nCelui qui retrouvera ces précieux symboles détiendra alors un immense pouvoir."
   },
   "type": "scripted",
@@ -1215,6 +1216,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

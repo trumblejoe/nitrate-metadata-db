@@ -113,6 +113,7 @@
     "zh": "《極限返航》（英語：Project Hail Mary）是一部2026年美國科幻冒險片，改編自安迪·威爾的同名小說，由菲爾·洛德與克里斯多福·米勒執導及監製，德魯·戈達德編劇，萊恩·葛斯林（同時兼任監製）、桑德拉·惠勒、詹姆斯·歐提茲和利昂納爾·伯埃斯主演。電影講述了萊倫·格雷斯（Ryland Grace，葛斯林飾演）在一艘星際飛船上醒來，卻因失憶而完全不記得自己是如何來到此處。"
   },
   "premise": {
+    "en": "The astronaut Ryland Grace wakes up on a spaceship with no memory of himself or his mission. Slowly he deduces that he is the sole survivor of a crew sent to the solar system of the star Tau Ceti and, as the story progresses, he realises that he is part of a crucial mission to save humanity from a cosmic threat that endangers Earth's survival. In his search for answers, Grace must rely on his vast scientific knowledge, his ingenuity and his human will.",
     "es": "El astronauta Ryland Grace se despierta en una nave espacial sin recordar nada de sí mismo ni de su misión. Lentamente deduce que es el único superviviente de una tripulación enviada al sistema solar de la estrella Tau Ceti y conforme avanza la historia, se da cuenta de que forma parte de una misión crucial para salvar a la humanidad de una amenaza cósmica que pone en peligro la supervivencia de la Tierra. En su búsqueda de respuestas, Grace deberá confiar en su vasto conocimiento científico, su ingenio y su voluntad humana.",
     "pt": "O astronauta Ryland Grace acorda em uma espaçonave sem memória de si mesmo ou de sua missão. Aos poucos, ele deduz que é o único sobrevivente de uma tripulação enviada ao sistema estelar Tau Ceti para salvar a Terra de uma catástrofe. Para isso, Grace deve usar seu vasto conhecimento científico, engenhosidade e força de vontade humana, mas descobre que não está sozinho: ele é auxiliado por um alienígena a quem chama de Rocky, que veio para salvar seu planeta do mesmo destino."
   },
@@ -549,6 +550,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

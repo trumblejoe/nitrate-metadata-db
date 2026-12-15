@@ -132,6 +132,7 @@
     "zh": "《我是傳奇》（英語：I Am Legend）是一部2007年美國科幻恐怖片，由法蘭西斯·羅倫斯執導，馬克·普魯托塞維奇與阿奇瓦·高斯曼編劇，威爾·史密斯領銜主演。本片是改編自李察·麥森小說《我是傳奇》的第三部電影，不過劇情也取材自第二部改編電影《最后一个人》。本片設定在2012年的美國，三年前席捲全球的「柯式病毒」殺死絕大多數人類，剩餘的感染者則成了具攻擊性的怪物。軍方病毒學家羅伯·奈佛（史密斯飾演）是曼哈頓最後未被感染的人類，他生存下去的目標便是用自己的免疫血液研發出病毒解藥。"
   },
   "premise": {
+    "en": "In 2009, Dr. Alice Krippin finds what seems to be a perfectly effective cancer vaccine. However, the joy is short-lived, because, following a human error, the vaccine, in fact corrupted, leaves the closed space of the laboratory and spreads across the Earth, causing a pandemic, killing the least resistant humans and mutating the others, turning them into \"infected\". The evacuation of the survivors fails, with no one finding a cure for the new virus that is decimating humanity.",
     "fr": "En 2009, le docteur Alice Krippin trouve ce qui semblerait être un vaccin contre le cancer parfaitement efficace. Cependant, la joie est de courte durée, car, à la suite d'une erreur humaine, le vaccin, en réalité corrompu, quitte le lieu clos du laboratoire et se diffuse sur la Terre, provoquant une pandémie, tuant les humains les moins résistants et faisant muter les autres, les transformant en « infectés ». L'évacuation des survivants est un échec, personne ne trouvant de remède au nouveau virus qui décime l'humanité."
   },
   "release_dates": [
@@ -533,6 +534,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

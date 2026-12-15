@@ -185,6 +185,7 @@
     "zh": "《亚特兰蒂斯：失落的帝国》（英語：Atlantis: The Lost Empire）是2001年的美国传统动画动作冒险电影，史上第41部迪士尼经典动画长片，也是其中首部科幻题材作品。影片由泰布·墨菲编剧，加里·特洛斯达勒和柯克·维斯执导，唐·哈恩担任制片人，配音演员包括迈克尔·J·福克斯、克里·萨莫（Cree Summer）、詹姆斯·加纳、伦纳德·尼莫伊、唐·诺韦洛（Don Novello）和吉姆·法尼（Jim Varney），这也是法尼去世前最后一部作品。电影的时代背景是1914年，讲述了青年男子拿到神圣古书，坚信能借此与其他探险家一起找到传说中的失落城市亚特兰蒂斯。"
   },
   "premise": {
+    "en": "A line by Plato recalls facts now forgotten. A huge wave engulfs the island of Atlantis while an explosion destroys the heart of the island, to the great dismay of the king. While the population evacuates the capital, the queen tries to protect her daughter Kida but is caught up in a bluish ray that uses her body as a vector to create a barrier protecting the center of the city. The city is then overwhelmed by the waves and sinks beneath the ocean.",
     "fr": "Un vers de Platon rappelle des faits désormais oubliés. Une énorme vague submerge l'île de l'Atlantide tandis qu'une explosion détruit le cœur de l'île au grand désarroi du roi. Alors que la population évacue la capitale, la reine tente de protéger sa fille Kida mais elle est happée par un rayon bleuté qui utilise son corps comme vecteur pour créer une barrière protégeant le centre de la ville. La ville est alors submergée par les flots et plonge sous l'océan."
   },
   "release_dates": [
@@ -601,6 +602,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

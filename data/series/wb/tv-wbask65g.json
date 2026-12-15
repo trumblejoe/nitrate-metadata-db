@@ -188,6 +188,7 @@
     "zh": "《机动战士高达SEED》（日語：機動戦士ガンダムSEED（シード），英語：Mobile Suit Gundam SEED）是一部由日本日昇動畫制作，福田己津央导演，于2002年首次播出的日本动画。"
   },
   "premise": {
+    "en": "This series from the Gundam universe takes up the usual plot of armed conflict between space colonies and the Earth, the theft of a Gundam, and the feeling of superiority of the inhabitants of space.\n\nThe chronology takes place in the Cosmic Era (CE), a universal calendar adopted to celebrate the end of the War of Reconstruction and announcing the space colonisation programme.",
     "fr": "Cette série issue de l’univers Gundam reprend l’intrigue courante du conflit armé entre colonies spatiales et la Terre, du vol de Gundam, ainsi que du sentiment de supériorité des habitants de l’espace.\n\nLa chronologie prend place dans la Cosmic Era (CE, ou « Ère Cosmique »), un calendrier universel adopté pour fêter la fin de la Guerre de Reconstruction, et annonçant le programme de colonisation spatiale."
   },
   "type": "scripted",
@@ -1824,6 +1825,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

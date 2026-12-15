@@ -99,6 +99,7 @@
     "zh": "《变形金刚》（英語：Transformers）是“变形金刚”玩具产品改编的2007年美国科幻动作片，由迈克尔·贝执导，斯蒂芬·斯皮尔伯格任执行制片人，集合计算机动画和真人演出，是《变形金刚》系列电影开山之作。希亚·拉博夫在片中扮演青年山姆·魏瓦奇（Sam Witwicky），机缘巧合卷入汽车人和霸天虎之间的战争，后两者是两派来自同一个外星球但相互对立的机械生命体，可以变形成人类生活中常见的机械。霸天虎一欲夺得火种，这种东西拥有赋予机器生命的力量，而且变形金刚也正是由火种所创，霸天虎希望可以将其用来在地球上建立一个机器军团，而汽车人则要想方设法阻止对方。电影中的其他主要演员包括泰瑞斯·吉布森、喬許·杜默、安东尼·安德森、梅根·福克斯、瑞切尔·泰勒、约翰·特托罗和強·沃特，此外汽车人和霸天虎的首领擎天柱与威震天分别由彼得·庫倫和曉高·韋榮配音。"
   },
   "premise": {
+    "en": "An undeclared military helicopter lands at an American base in Qatar. The vehicle transforms into a gigantic robot (Blackout) and destroys everything in its path with advanced technology. The robot then tries to hack the networks from a mainframe, but soldiers sacrifice themselves to destroy the computer at the source. Only a handful of soldiers led by Captain Lennox and Sergeant Epps manage to escape into the desert. The robot sets another machine in the shape of a scorpion (Scorponock) on their trail to hunt them down.",
     "fr": "Un hélicoptère militaire non déclaré se pose sur une base américaine au Qatar. Le véhicule se transforme en un gigantesque robot (Blackout) et détruit tout sur son passage grâce à une technologie avancée. Le robot tente ensuite de pirater les réseaux à partir d'une unité centrale mais des soldats se sacrifient pour détruire l'ordinateur à la source. Seule une poignée de soldats menée par le capitaine Lennox et le sergent Epps parvient à s'enfuir dans le désert. Le robot lâche à leurs trousses une autre machine en forme de scorpion (Scorponock) afin de les traquer.",
     "pt": "Os Transformers — alienígenas gigantes que vivem na Terra camuflados sob a forma de carros, aviões e aparelhos eletrônicos —, batalham por uma fonte de energia escondida em nosso planeta: são os cruéis Decepticons, determinados a dominar o Universo, contra os pacíficos Autobots. Enquanto isso, os adolescentes Sam e Mikaela vivem tranquilamente sua vida sem saber que a fonte tão cobiçada pelos alienígenas está com eles."
   },
@@ -585,6 +586,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

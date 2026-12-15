@@ -59,6 +59,7 @@
     "zh": "《阿拉丁》（英語：Aladdin）是一部於2019年上映的美國歌舞奇幻電影，由蓋·瑞奇執導並與約翰·奧古斯特共同撰寫劇本。電影改編自著名民間故事《阿拉丁》及1992年迪士尼同名動畫，並由威爾·史密斯、梅納·馬蘇德、娜歐蜜·史考特、馬文·坎薩林、納維德·奈嘉班、納西姆·帕杜雷德和比利·馬格努森主演。電影講述阿拉伯出身的青年阿拉丁偶然發現一個棲息著能實現願望的精靈的神燈，從中延伸的奇幻際遇。"
   },
   "premise": {
+    "en": "During one of his voyages, a sailor tells a story to his two children.",
     "fr": "Durant l'un de ses voyages, un marin raconte une histoire à ses deux enfants."
   },
   "release_dates": [
@@ -481,6 +482,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -68,6 +68,7 @@
     "zh": "《大風暴》（法語：Z），1969年科斯塔·加夫拉斯执导阿尔及利亚-法国电影，是继《大幻影》后第二部获奥斯卡最佳影片奖提名的外语片。"
   },
   "premise": {
+    "en": "In the 1960s, in a Mediterranean country (it is shown allusively that it is Greece), in the context of the Cold War, the gendarmerie and police corps consider it their duty to oppose, by all means, movements regarded as subversive, whether communism, anarchism or pacifism.",
     "fr": "Dans les années 1960, dans un pays méditerranéen (il est montré de façon allusive qu'il s'agit de la Grèce), dans le contexte de la guerre froide, les corps de la gendarmerie et de la police estiment qu'il est de leur devoir de s'opposer, par tous les moyens, aux mouvements considérés comme subversifs, qu'il s'agisse du communisme, de l'anarchisme ou du pacifisme.",
     "pt": "Na Grécia da década de 1960, o assassinato de um deputado oposicionista é vergonhosamente acobertada por políticos e policiais."
   },
@@ -479,6 +480,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

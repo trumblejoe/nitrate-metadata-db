@@ -59,6 +59,7 @@
     "zh": "《世界大對戰》（英語：Pixels）是一部於2015年上映的美國3D科幻喜劇電影，由克里斯·哥倫布執導，提姆·赫利希編劇，電影改編自派屈克·吉恩的2010年網路同名短片。由亞當·山德勒、凱文·詹姆斯、蜜雪兒·摩納漢、彼特·丁拉基、喬許·蓋德、布萊恩·考克斯、艾希莉·班森與珍·考克斯基主演。"
   },
   "premise": {
+    "en": "In 1982, at the world arcade championship, the young Sam Brenner, a prodigy at many games, climbs all the way to the final. He narrowly misses the supreme title against Eddie Plant, known as \"The Carbonizer\", an arrogant rival who beat him at Donkey Kong. The same year, NASA sends into space a capsule containing images of these games, meant as a message of peace.",
     "fr": "En 1982, lors du championnat mondial d’arcade, le jeune Sam Brenner, un prodige sur de nombreux jeux, grimpe jusqu'en finale. Il manque de peu le titre suprême face à Eddie Plant, dit ''Le Carboniseur'', un rival arrogant l'ayant battu sur Donkey Kong. La même année, la NASA envoie dans l’espace une capsule contenant des images de ces parties, censée être un message de paix.",
     "pt": "Extraterrestres confundem imagens de jogos eletrônicos clássicos de arcade com uma declaração de guerra e resolvem invadir o planeta Terra usando a tecnologia inspirada por jogos como Pac-Man, Space Invaders, Arkanoid, Galaga, Centipede e Donkey Kong. Para combater o ataque alienígena, os Estados Unidos contratam ex-campeões de arcade para liderar a defesa do planeta."
   },
@@ -479,6 +480,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

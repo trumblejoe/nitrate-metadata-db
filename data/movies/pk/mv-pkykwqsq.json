@@ -85,6 +85,7 @@
     "zh": "《敦刻尔克》（英語：Dunkirk，香港译《邓寇克大行动》，新加坡、台湾译《敦克尔克大行动》）是一部2017年由英國、法國、美國及荷蘭合拍的戰爭電影，由克里斯多福·諾蘭執導和編劇，並與艾瑪·湯瑪斯共同監製。主演包括菲昂·懷海德、湯姆·格林-卡尼、傑克·洛登、湯姆·哈迪、肯尼斯·布萊納、阿紐林·巴納德、哈利·斯泰爾和席尼·墨菲。故事背景設定為第二次世界大戰，主要敘述敦克爾克戰役。"
   },
   "premise": {
+    "en": "In May 1940, during the Battle of France, the Allied soldiers fall back on Dunkirk. Tommy Jensen, a young British soldier, is the sole survivor of a German ambush in the streets of Dunkirk. Getting past the barricades of the French soldiers and reaching the beach, he finds thousands of soldiers waiting for evacuation and meets Gibson, a soldier who is burying a body.",
     "fr": "En mai 1940, lors de la bataille de France, les soldats alliés se replient sur Dunkerque. Tommy Jensen, un jeune soldat britannique, est le seul survivant d'une embuscade allemande dans les rues de Dunkerque. Dépassant les barricades des soldats français et arrivé sur la plage, il y trouve des milliers de soldats en attente d'évacuation et rencontre Gibson, un soldat qui enterre un corps."
   },
   "release_dates": [
@@ -576,6 +577,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

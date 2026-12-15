@@ -74,6 +74,7 @@
     "zh": "《黄宝石》（英語：Topaz）是导演亞弗列·希治閣（Alfred Hitchcock）的第51部电影，拍摄于1968、1969年间。"
   },
   "premise": {
+    "en": "In Denmark in 1962, American agents organize the escape of a high-ranking Soviet official, his wife and his daughter. The Americans want to obtain information about Soviet activities in Cuba and learn that the Soviet Union intends to deliver missiles there (which did indeed happen during the Cuban Missile Crisis).",
     "fr": "Au Danemark en 1962, des agents américains organisent l’évasion d’un haut fonctionnaire soviétique, de son épouse et de sa fille. Les Américains veulent obtenir des renseignements sur les activités des Soviétiques à Cuba et apprennent que l'Union soviétique a l'intention d'y livrer des missiles (cela arriva effectivement lors de la crise des missiles de Cuba).",
     "pt": "Em 1962, no auge da Guerra Fria, um espião francês infiltra-se em Cuba, a pedido do serviço secreto dos EUA, a fim de investigar a atuação dos russos naquele país. E acaba por desmascarar um agente duplo dentre altos membros do governo francês."
   },
@@ -464,6 +465,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

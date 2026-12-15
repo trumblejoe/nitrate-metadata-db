@@ -134,6 +134,7 @@
     "zh": "《我，机器人》（英語：I, Robot，新加坡译《机械共敌》，香港译《智能叛变》，台湾译《机械公敌》）是美國於2004年上映的科幻动作电影，為亞歷士·普羅亞斯執導。傑夫·溫塔和阿奇瓦·高斯曼根據溫塔的故事撰寫劇本，其取材自以撒·艾西莫夫的同名短篇小説。主演包含威爾·史密斯、布麗姬·穆娜、布魯斯·格林伍德、詹姆士·克倫威爾、凱·麥克布萊德、艾倫·圖迪克及西亞·李畢福等人。"
   },
   "premise": {
+    "en": "In Chicago, in 2035, robots are fully integrated into daily life. A few days before the launch of a new robot model by USR (US Robots in Asimov's novels, and USRobotics in the film), one of its founders, the roboticist Alfred Lanning, commits suicide. Police officer Del Spooner, who has distrusted robots ever since one of them let a little girl die in order to save him, does not believe in Lanning's suicide. He is therefore determined to find the murderer.",
     "fr": "À Chicago, en 2035, les robots sont pleinement intégrés dans la vie quotidienne. Quelques jours avant la commercialisation d'un nouveau modèle de robot par USR (US Robots dans les romans d'Asimov, et USRobotics dans le film), un de ses fondateurs, le roboticien Alfred Lanning, se suicide. L'officier de police Del Spooner, qui se méfie des robots depuis que l'un d'entre eux a laissé mourir une petite fille pour le sauver, ne croit pas au suicide de Lanning. Il tient donc à découvrir le meurtrier.",
     "pt": "A história se passa no ano de 2035, onde robôs existem para servir os humanos. O Detetive Del Spooner (Will Smith) é chamado para investigar a morte de seu velho amigo, o Dr. Alfred Lanning (James Cromwell), um funcionário da empresa US Robotics, comandada por Lawrence Robertson (Bruce Greenwood), que está prestes a colocar o modelo NS-5 no mercado."
   },
@@ -523,6 +524,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

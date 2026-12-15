@@ -109,6 +109,7 @@
     "zh": "《星际旅行III：石破天惊》（英語：Star Trek III: The Search for Spock），是一部由派拉蒙影业于1984年拍摄的电影，该部电影是《星际迷航》科幻系列的第3部电影。在西方通常简写作“ST3:TSFS”或者“TSFS”。这部电影是三部曲的中篇：接续上部电影《可汗怒吼》，并由下一部电影《抢救未来》完结。"
   },
   "premise": {
+    "en": "Back on Earth, after the terraforming of the planet Genesis, James T. Kirk learns that the USS Enterprise, docked at Spacedock, is to be taken out of service as too old to be refitted with weapons. The crew, deeply affected by Spock's death, as the poignant eulogy recalls, will most likely be reassigned to other starships.",
     "fr": "De retour sur Terre, après la terraformation de la planète Genesis, James T. Kirk apprend que l’USS Enterprise, arrimé au Spatiodock, va être retiré du service car trop vieux pour être réarmé. L'équipage, profondément marqué par la mort de Spock, comme l'évoque le poignant éloge funèbre, sera sans doute réaffecté sur d'autres astronefs."
   },
   "release_dates": [
@@ -547,6 +548,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

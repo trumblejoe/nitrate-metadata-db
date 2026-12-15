@@ -102,6 +102,7 @@
     "zh": "《千鈞一髮》（英語：Gattaca）是一部1997年上映的美國科幻片，由安德魯·尼可自編自導，也是他的電影初作。本片的劇情設定在不久的將來，人類可以操控新生兒的基因，並藉由生物识别技术分辨一個人的基因是否優良。主角杰羅米（伊森·霍克飾演）是太空公司的優秀職員，即將實現上太空的夢想，但發生在公司的一場命案，使他的真實身分恐將暴露。其他演員包含乌玛·瑟曼、亞倫·阿金和裘德·洛等人。"
   },
   "premise": {
+    "en": "Vincent Freeman (Ethan Hawke) is a naturally born child, called a “natural” or “invalid”, who dreams of becoming an astronaut and of joining Gattaca: the only chance of going into space. His parents Antonio and Marie Freeman (Elias Koteas and Jayne Brook) decided to do without the services of science for their first child, preferring to leave it to chance. At his birth, his profile is instantly evaluated by computer from a drop of blood: it indicates that the child is prone to serious heart conditions that limit his life expectancy to about thirty years. On learning the news, the father chooses to name him differently from what had been planned. Difficulties then begin for the parents, in this new selective society whose schools now refuse the admission of “natural” children, judged to be at risk.",
     "fr": "Vincent Freeman (Ethan Hawke) est un enfant né naturellement, dit « naturel » ou « invalidé », qui rêve de devenir astronaute et de rentrer à Gattaca : l'unique chance de partir dans l'espace. Ses parents Antonio et Marie Freeman (Elias Koteas et Jayne Brook), ont décidé de se passer des services de la science pour leur premier enfant, préférant s'en remettre au hasard. À sa naissance, son profil est évalué instantanément par ordinateur à partir d'une goutte de sang : il indique que l'enfant est sujet à de graves pathologies cardiaques qui limitent son espérance de vie à une trentaine d'années. En apprenant la nouvelle, le père choisit de le nommer différemment de ce qui était prévu. Les difficultés commencent alors pour les parents, dans cette nouvelle société sélective dont les écoles refusent désormais l'admission d'enfants « naturels », jugés à risques.",
     "pt": "Num futuro no qual os seres humanos são escolhidos geneticamente em laboratórios, as pessoas concebidas biologicamente são consideradas inválidas, como Vincent Freeman (Ethan Hawke). Desde pequeno, ele tem o desejo de ser astronauta, mas seu código genético o predispõe a doenças cardíacas, o que o leva a trocar de identidade para alcançar seu objetivo. Até que um assassinato põe seu disfarce em risco."
   },
@@ -506,6 +507,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

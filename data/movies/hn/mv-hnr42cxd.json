@@ -66,6 +66,7 @@
     "zh": "《科学怪人》（英語：Frankenstein）或称《弗兰肯斯坦》，是1931年由环球影业发行的一部恐怖片，詹姆斯·惠尔担任导演。电影基于玛丽·雪莱的同名小说。"
   },
   "premise": {
+    "en": "In a small village in the Bavarian Alps, the young scientist Henry Frankenstein engages in strange experiments, helped by his faithful assistant, Fritz, a hunchback. Obsessed with the idea of recreating life, he secretly assembles a human body by collecting pieces of recently buried corpses and hanged criminals. His ambition is to give life to a creature entirely made by man through the power of electricity. However, he lacks only a brain to complete his work.",
     "fr": "Dans un petit village des Alpes bavaroises, le jeune savant Henry Frankenstein se livre à d’étranges expériences, aidé par son fidèle assistant, Fritz, un bossu. Obsédé par l'idée de recréer la vie, il assemble en secret un corps humain en récupérant des morceaux de cadavres récemment enterrés et de criminels pendus. Son ambition est de donner la vie à une créature entièrement fabriquée par l'homme grâce à la puissance de l'électricité. Il ne lui manque cependant qu'un cerveau pour achever son œuvre."
   },
   "release_dates": [
@@ -449,6 +450,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

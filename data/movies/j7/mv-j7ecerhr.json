@@ -49,6 +49,7 @@
     "zh": "《勇者無懼》（英語：Amistad） 是一部1997年由史蒂芬·史匹伯導演的電影，真人真事改編，取自1839年非洲黑奴在運奴船友誼號上發生的反抗事件，以及緊接在後的美國訴友誼號案的法律審判活動，在影片的結尾，還特別說明這起法律案件影響後來出現的南北戰爭。"
   },
   "premise": {
+    "en": "The film recounts the struggle of a group of enslaved Africans on North American soil, from their revolt to their trial and liberation.",
     "pt": "O filme relata a luta de um grupo de africanos escravizados em território norte americano, desde a sua revolta até seu julgamento e libertação."
   },
   "release_dates": [
@@ -416,6 +417,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

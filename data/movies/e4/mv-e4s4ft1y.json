@@ -182,6 +182,7 @@
     "zh": "《当哈利碰上莎莉》（英語：When Harry Met Sally...）是一部于1989年上映的爱情喜剧片，由诺拉·艾芙伦编剧，羅伯·雷納執導，比利·克里斯托和梅格·瑞安分别扮演男、女主角哈利和莎莉。故事围绕着两位主角对于男女关系反复地探讨和争论来展开，提出了一个这样的问题：“男人和女人真的可以只是朋友吗？”片中的许多有关双性关系的看法之后也成为家喻户晓的话题，如“高维修”女友和“过渡人士”等。"
   },
   "premise": {
+    "en": "In 1977, Harry Burns and Sally Albright have finished their studies at the University of Chicago and have to go to New York to enter working life. Harry is then the boyfriend of Amanda, a friend of Sally's, who introduces them to each other. They make the car journey together, but the conversation quickly becomes conflictual, because Harry's credo is that “between men and women, there can be no friendship because sex always gets in the way”, an idea with which Sally totally disagrees. A strong antagonism sets in and, once they have arrived at their destination, they part without thinking of seeing each other again, each living their own life.",
     "fr": "En 1977, Harry Burns et Sally Albright ont terminé leurs études à l'université de Chicago et doivent se rendre à New York pour entrer dans la vie active. Harry est alors le petit ami d'Amanda, une amie de Sally, qui les présente l'un à l'autre. Ils font ensemble le trajet en voiture, mais la conversation devient vite conflictuelle, car le credo de Harry est qu'« entre hommes et femmes, il ne peut pas y avoir d'amitié parce que le sexe fait toujours barrage », idée avec laquelle Sally est en total désaccord. Un fort antagonisme s'installe et, une fois arrivés à destination, ils se séparent sans penser se revoir, vivant leur vie chacun de leur côté.",
     "pt": "Após se formarem pela Universidade de Chicago, um casal de estudantes que se odeiam, viajam juntos para Nova Iorque. Cada um leva a sua vida e se veem esporadicamente, durante muitos anos, até que descobrem que estão apaixonados."
   },
@@ -569,6 +570,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

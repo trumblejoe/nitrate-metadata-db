@@ -87,6 +87,7 @@
     "zh": "《猎杀红色十月》（英語：The Hunt for Red October，香港、新加坡译《追击赤色十月》）是一部在1990年上映的美國動作片，由約翰·麥提南執導，史恩·康納萊、亞歷·鮑德溫、史考特·葛倫等人主演。"
   },
   "premise": {
+    "en": "In November 1984, the best submarine captain in the Soviet Union violates orders and heads for the United States in a new undetectable submarine. The CIA and the American military must quickly determine: is he trying to defect or to start a war?",
     "fr": "En 1984, lors de la guerre froide, le sous-marin russe de classe Typhoon Octobre rouge, fleuron de la marine soviétique, est équipé d'un nouveau système de propulsion silencieux, appelé « la chenille », qui le rend indétectable aux sonars.",
     "pt": "Em novembro de 1984, o melhor capitão de submarino da União Soviética viola ordens e dirige-se para os Estados Unidos num novo submarino indetectável. A CIA e os militares norte-americanos devem determinar rapidamente: ele está a tentar desertar ou a iniciar uma guerra?"
   },
@@ -523,6 +524,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

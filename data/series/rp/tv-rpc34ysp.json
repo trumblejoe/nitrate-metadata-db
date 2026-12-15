@@ -25,6 +25,7 @@
     "zh": "《袖珍女侍小梅》（日語：HAND MAID メイ），是2000年7月26日到同年9月27日WOWOW播放的电视动画，共11集，DVD-Video全5卷。OVA《袖珍女侍小舞》是其續篇。"
   },
   "premise": {
+    "en": "Kazuya Saotome is entirely absorbed in his studies in the second year of engineering school, which he attends at Ochanomizu Kougyou Daigaku (Ochanomizu Technical University) in the “Applied Electrical and Electronic Engineering” department. He was born in 1981 and his dream is to build a “Doraemon” (a sort of cat-shaped robot). But for the moment, he is developing an AI for an octopus-shaped robot.",
     "fr": "Kazuya Saotome est entièrement absorbé par ses études en seconde année d’école d’ingénieur, qu’il fait à Ochanomizu Kougyou Daigaku (université technique d’Ochanomizu) dans la section « Génie électrique et électronique appliquée ». Il est né en 1981 et son rêve est de construire un « Doraemon » (une sorte de robot à forme de chat). Mais pour le moment, il en est à développer une IA pour un robot à l’aspect de poulpe."
   },
   "type": "scripted",
@@ -542,6 +543,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

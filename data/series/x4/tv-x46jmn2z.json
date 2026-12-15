@@ -57,6 +57,7 @@
     "zh": "《戰爭程序員白瀨》（日語：BPS バトルプログラマーシラセ（ビーピーエス バトルプログラマーシラセ）），是由日本的動畫公司AIC製作、2003年10月起在獨立UHF局播出的原創電視動畫。另外，該作動畫的標題中的「BPS」是用「bpS」作表示。"
   },
   "premise": {
+    "en": "BPS is the name of a very well-known hacker in Japan. This man, Akira Shirase, can easily hack any computer system, to the point that even the government asks him for help. He has the particularity of always being very calm. On the other hand, he does not ask for money in return but for rare old computer equipment.",
     "fr": "BPS est le nom d'un hacker très connu au Japon. Cet homme, Akira Shirase, peut facilement pirater n'importe quel système informatique au point même que le gouvernement lui demande de l'aider. Il a la particularité d'être toujours très calme. En revanche, il ne demande pas d'argent en retour mais du vieux matériel informatique très rare."
   },
   "type": "scripted",
@@ -194,6 +195,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

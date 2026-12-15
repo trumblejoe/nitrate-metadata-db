@@ -108,6 +108,7 @@
     "zh": "《驚心動魄》（英語：Unbreakable）是一部於2000年上映的美國超級英雄驚悚片，由奈·沙馬蘭執導、編劇，並與巴瑞·孟德爾和山姆·默瑟共同擔任監製。電影由布魯斯·威利與山繆·傑克森主演。本片為「東鐵177號列車三部曲」的首部作品，劇情講述擔任體育場保安的大衛·杜恩是一場列車失事的唯一倖存者，並遇見了從一出生就患有成骨不全症的漫畫藝術收藏家伊利亞·普林斯。伊利亞對大衛感到相當有興趣，這使得大衛在處理自己家庭糾紛的同時，也開始對自己的身體展開疑惑，並打算藉由調查來了解自己為何與眾不同。"
   },
   "premise": {
+    "en": "In Philadelphia in 1961, Elijah Price (Samuel L. Jackson) is born with type I osteogenesis imperfecta, a rare disease that makes patients' bones extremely fragile and prone to fractures. Elijah grows up to become a comic book art dealer and develops a theory, based on the comics he read during childhood, that if he represents extreme human fragility, there must be someone \"unbreakable\" at the opposite extreme.",
     "es": "La película comienza con un flashback en el año 1961, en el que se muestra el nacimiento de Elijah Price, un bebé afroamericano que presenta algo inusual: el médico observa que tiene osteogénesis imperfecta o, en términos simples, «huesos de cristal». Su madre, ante esta revelación, llora amargamente.",
     "fr": "À sa naissance en 1961, Elijah Price a les bras et les jambes fracturés. Il souffre en effet d'ostéogenèse imparfaite de type I. Devenant misanthrope en grandissant et en accumulant les fractures, il se réfugie dans les comics de super-héros que lui offre sa mère.",
     "pt": "Na Filadélfia, 1961, Elijah Price (Samuel L. Jackson) nasce com osteogênese imperfeita tipo I, uma doença rara que torna os ossos dos pacientes extremamente frágeis e propensos a fraturas. Elijah cresce para se tornar um negociante de arte em quadrinhos e desenvolve uma teoria baseada nos quadrinhos que leu durante a infância que, se ele representa extrema fragilidade humana, deve haver alguém \"inquebrável\" no extremo oposto."
@@ -514,6 +515,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

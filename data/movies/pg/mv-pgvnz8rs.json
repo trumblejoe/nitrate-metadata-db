@@ -111,6 +111,7 @@
     "zh": "《刺杀肯尼迪》（英語：JFK，香港、新加坡译《惊天大刺杀》，台湾译《谁杀了甘迺迪》）是一部由奥利佛·斯通執導的美国電影，该片於1991年12月20日在美國首映。这部影片通过描写新奥尔良检察官吉姆·加里森（凯文·科斯特纳饰演）检视了肯尼迪遇刺事件的始末（以及后来所发现的事实），吉姆在影片中控诉新奥尔良商人克莱·萧尔（汤米·李·琼斯饰演）和其同伙们涉嫌预谋刺杀了约翰·肯尼迪总统，而根据沃伦委员会的调查结论（《沃伦报告》），李·哈维·奥斯瓦尔德（加里·奥德曼饰演）是唯一的行刺凶手。"
   },
   "premise": {
+    "en": "In his farewell address in January 1961, the outgoing president Dwight D. Eisenhower warns against the growth of the military-industrial complex. He is replaced by John F. Kennedy, whose term is marked by the Bay of Pigs landing and the Cuban Missile Crisis, until his assassination at Dealey Plaza in Dallas on 22 November 1963. Lee Harvey Oswald, a former Marine and alleged Soviet defector, is arrested for the murder of the policeman J. D. Tippit and charged with both murders, but he is killed a few days later by Jack Ruby, a nightclub owner. The New Orleans District Attorney Jim Garrison and his team then investigate the potential links between New Orleans and the president's assassination, notably the private pilot and activist David Ferrie, but their investigation is publicly rebuked by the federal government. Jim Garrison therefore closes the case and moves on.",
     "fr": "Lors de son discours de fin de mandat en janvier 1961, le président sortant Dwight D. Eisenhower met en garde contre le développement du complexe militaro-industriel. Il est remplacé par John F. Kennedy, dont le mandat est marqué par le débarquement de la baie des Cochons et la crise des missiles de Cuba, jusqu'à son assassinat à Dealey Plaza à Dallas, le 22 novembre 1963. Lee Harvey Oswald, ancien Marine et transfuge soviétique présumé, est arrêté pour le meurtre du policier J. D. Tippit et inculpé des deux meurtres, mais il est tué par Jack Ruby, propriétaire d'une boîte de nuit quelques jours plus tard. Le Procureur de district de La Nouvelle-Orléans Jim Garrison et son équipe enquêtent alors sur les liens potentiels entre la Nouvelle-Orléans et l'assassinat du président, notamment le pilote privé et militant David Ferrie, mais leur enquête est publiquement réprimandée par le gouvernement fédéral. Jim Garrison clôt donc l'affaire et passe à autre chose.",
     "pt": "Em seu discurso de despedida em 1961, o presidente Eisenhower alertou sobre o crescimento do complexo industrial-militar, antecedendo a tumultuada presidência de John F. Kennedy, marcada pela Invasão da Baía dos Porcos e pela Crise dos Mísseis em Cuba até seu assassinato em 1963. Lee Harvey Oswald, preso pelo crime, foi morto por Jack Ruby, levando o promotor Jim Garrison a investigar uma possível conspiração, envolvendo o piloto David Ferrie e o empresário Clay Shaw. Testemunhas como Jean Hill relataram um atirador no \"aterro gramado\", enquanto um informante misterioso, \"o coronel X\", sugeriu um golpe envolvendo a CIA, a Máfia e o vice-presidente Lyndon Johnson. Com a morte de testemunhas e retratações de testemunhos, o caso de Garrison enfraqueceu, resultando na absolvição de Shaw em 1969. Apesar do fracasso judicial, Garrison recuperou o respeito da família, deixando no ar suspeitas de um acobertamento governamental."
   },
@@ -549,6 +550,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

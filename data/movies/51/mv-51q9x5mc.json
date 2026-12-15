@@ -66,6 +66,7 @@
     "zh": "《雷頓大冒險：永遠的歌姬》（日語：レイトン教授と永遠の歌姫，英語：Professor Layton and the Eternal Diva）是以Level-5开发遊戲雷頓教授系列為基礎的動畫電影，於2009年12月19日開始於日本上映。"
   },
   "premise": {
+    "en": "Some time after the events of Pandora's Box, Professor Layton listens to a record by his former student, the opera singer Janis Quatlane, and remembers an adventure he lived with her three years earlier.",
     "fr": "Quelque temps après les évènements de La boîte de Pandore, le Professeur Layton écoute un disque de son ancienne élève, la cantatrice Janis Quatlane, et se rappelle d'une aventure vécue avec elle trois ans auparavant."
   },
   "runtime_minutes": 99,
@@ -234,6 +235,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

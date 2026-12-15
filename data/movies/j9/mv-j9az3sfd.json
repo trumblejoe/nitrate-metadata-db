@@ -74,6 +74,7 @@
     "zh": "《华盛顿邮报》（英語：The Post，香港译《战云密报》，新加坡、台湾译《邮报：密战》）是一部於2017年上映的美國歷史政治驚悚片，由史蒂芬·史匹柏執導，莉茲·漢娜（Liz Hannah）與喬許·辛格編劇，並由梅莉·史翠普與湯姆·漢克斯等人主演。"
   },
   "premise": {
+    "en": "In 1965, the analyst Daniel Ellsberg goes to the front of the Vietnam War to observe the progress of the American troops on behalf of the Secretary of Defense, Robert McNamara. When McNamara asks for his impressions from the field on the plane home, Ellsberg replies that sending reinforcements of 100,000 men has done nothing to improve a delicate situation, and McNamara agrees with him. But when he is greeted by journalists, McNamara gives a soothing speech about military progress.",
     "fr": "En 1965, l'analyste Daniel Ellsberg se rend sur le front de la guerre du Vietnam pour y observer l'avancement des troupes américaines, pour le compte du secrétaire à la Défense, Robert McNamara. À McNamara qui lui demande son ressenti de terrain dans l'avion du retour, Ellsberg répond que l'envoi de renforts de 100 000 hommes n'a en rien amélioré une situation délicate, et McNamara l'approuve. Mais lorsqu'il est accueilli par les journalistes, McNamara développe un discours lénifiant sur les progrès militaires."
   },
   "release_dates": [
@@ -536,6 +537,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -48,6 +48,7 @@
     "zh": "《曙光少女》（日語：ソルティレイ，英語：SoltyRei）是GONZO和AIC製作的動作、科幻日本動畫。講述一個受極光阻斷空中交通的城市內居民的故事。由平池芳正導演，朝日電視台、GONZO共同製作，大森俊之音樂製作。"
   },
   "premise": {
+    "en": "Roy Revant lives the difficult routine of a bounty hunter in a post-apocalyptic city, where thousands of people died in mysterious circumstances because of an event called the Great Explosion, caused by the Aurora Borealis. Those who survived suffer from their losses. People whose bodies were disfigured by the Great Explosion began to use high-tech mechanical prostheses (called “resembles”) in order to survive.",
     "pt": "Roy Revant vive a difícil rotina de um caçador de recompensas em uma cidade pós-apocalíptica, onde milhares de pessoas morreram em circustâncias misteriosas devido à ocorrência de um evento chamado de Grande Explosão, causada pela Aurora Boreal. Aqueles que sobreviveram sofrem com suas perdas. Pessoas cujos corpos foram deturpados graças à Grande Explosão passaram a utilizar próteses mecânicas (denominadas \"resembles\" ou \"similares\") de alta tecnologia para poderem sobreviver."
   },
   "type": "scripted",
@@ -880,6 +881,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

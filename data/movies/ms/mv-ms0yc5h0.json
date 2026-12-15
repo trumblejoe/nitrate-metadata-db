@@ -44,6 +44,7 @@
     "zh": "《林肯》（英語：Lincoln）是一部於2012年上映的美国传记片。由斯蒂芬·斯皮尔伯格执导，丹尼尔·戴-刘易斯主演美国总统亚伯拉罕·林肯。影片改编自普利策奖得主、历史学家桃莉絲·基恩斯·古德溫于2005年发表的传记《無敵：林肯不以任何人為敵人，創造了連政敵都同心效力的團隊》。"
   },
   "premise": {
+    "en": "In January 1865, Abraham Lincoln expects the Civil War to end soon with the defeat of the Confederate States. He fears that the courts will abandon his 1863 Emancipation Proclamation after the war and that the proposed Thirteenth Amendment will be rejected after the slave states return. He considers it imperative to pass the amendment before peace in order to eliminate any possibility of the re-enslavement of freed slaves.",
     "fr": "En janvier 1865, Abraham Lincoln s'attend à ce que la guerre civile se termine bientôt avec la défaite des États confédérés. Il craint que les tribunaux n'abandonnent sa Proclamation d'émancipation de 1863 après la guerre et que la proposition de Treizième amendement soit rejetée après le retour des États esclavagistes. Il est impératif selon lui d'adopter l'amendement avant la paix pour éliminer toute possibilité de ré-asservissement des esclaves libérés."
   },
   "release_dates": [
@@ -529,6 +530,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

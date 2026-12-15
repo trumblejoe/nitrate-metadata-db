@@ -117,6 +117,7 @@
     "zh": "《郎心似铁》（英語：A Place in the Sun）是一部1951年美国悲剧电影，改编自西奥多·德莱塞1925年小说《美国的悲剧》，以及1926年根据该小说创作的同名舞台剧。影片讲述了一位工人阶级青年与两位女性的纠葛：一位是他富有叔叔工厂的女工，另一位是美丽的名媛。在此之前，该小说曾于1931年被改编为电影《美国的悲剧》。这些作品均受到1906年格蕾丝·布朗谋杀案的启发——该案中，切斯特·吉列特被定罪并于1908年以电椅处决。"
   },
   "premise": {
+    "en": "George Eastman is a young man eager to succeed in life, who ends up going to work at his uncle's factory. He thinks this job can lead him to a better future, but although he has been warned not to get involved with any of the factory's employees, he begins by seeing Alice Tripp, who works on the assembly line.\n\nHe finally reaches high society and ends up falling in love with the rich and beautiful Angela Vickers, who returns his feelings. He therefore decides to distance himself from Alice, who does not accept this situation, especially when she discovers that she is pregnant. Believing that Alice may ruin his plans for social advancement, George plans to kill her.",
     "fr": "Neveu pauvre d'un magnat de l'industrie, George Eastman (Montgomery Clift) est embauché en bas de l'échelle dans une usine de son oncle. Malgré les règles strictes qui y règnent, il a une liaison avec une ouvrière, Alice Tripp (Shelley Winters), qui se retrouve enceinte de lui. Il s'éprend par ailleurs d'Angela Vickers (Elizabeth Taylor), une jeune fille de la haute société. L'épouser lui ouvrirait à coup sûr les portes d'un autre monde.",
     "pt": "George Eastman é um jovem com vontade de triunfar na vida, e que acaba por ir trabalhar na fábrica do seu tio. Ele julga que este trabalho pode levá-lo a um futuro melhor, mas apesar de ter sido alertado para não se envolver com nenhuma funcionária da fábrica, ele começa por se encontrar com Alice Tripp, que trabalha na linha de montagem.\n\nEle finalmente chega à alta sociedade e acaba por se apaixonar pela rica e bela Angela Vickers, sendo correspondido. Desta maneira, decide distanciar-se de Alice, que não aceita esta situação, principalmente quando descobre que está grávida. Acreditando que Alice pode acabar com os seus planos de ascensão social George planeja matá-la."
   },
@@ -489,6 +490,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

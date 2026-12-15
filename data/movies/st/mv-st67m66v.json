@@ -95,6 +95,7 @@
     "zh": "《風中奇緣》（英語：Pocahontas）是由華特迪士尼影業製作並於1995年發行的動畫電影，於1995年6月16日首映，為第33部迪士尼經典動畫長片，亦屬迪士尼文藝復興時期的第六部作品。本片為迪士尼首度以真實歷史人物為基礎，結合民間傳說進行改編的動畫長片，主角取材自美洲原住民印第安人女性寶嘉康蒂（Pocahontas）。劇情主要描寫寶嘉康蒂與英國探險家約翰·史密斯相遇後所發展的關係，以及來自維吉尼亞公司的殖民者抵達當地後，對原住民社群與生活所造成的衝擊與變化。"
   },
   "premise": {
+    "en": "In 1607, an English ship carrying colonists of the Virginia Company sails toward North America in search of gold and assorted riches. The leaders on board are Captain John Smith and Governor John Ratcliffe. One day, a storm breaks out, and Smith saves the life of an inexperienced young colonist named Thomas when he goes overboard.",
     "fr": "En 1607, un navire anglais transportant des colons de la Virginia Company fait voile vers l'Amérique du Nord à la recherche d'or et de richesses diverses. Sur le navire, les dirigeants sont le capitaine John Smith et le gouverneur John Ratcliffe. Un jour, un orage éclate, et Smith sauve la vie d'un jeune colon inexpérimenté du nom de Thomas quand ce dernier passe par-dessus bord."
   },
   "release_dates": [
@@ -482,6 +483,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

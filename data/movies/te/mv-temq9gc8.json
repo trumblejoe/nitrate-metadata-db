@@ -128,6 +128,7 @@
     "zh": "《警察学校》（英語：Police Academy）是1984年的美國喜剧电影，导演休·威尔逊，主演史蒂夫·加顿伯格、金·凯特罗和乔治·贝利等。此片一上映就赢得了近1.5亿美元的票房佳績，还催生了六部续集电影并形成了整个警察学校系列故事。"
   },
   "premise": {
+    "en": "With rising crime, the city's new mayor decrees that the police department must accept all volunteer recruits, regardless of sex, body weight, skin color or age. However, the new measure does not please everyone. The main character, Carey Mahoney, is a delinquent who is forced to join the police academy as an alternative to prison, a proposal made by the captain because he is a friend of his father. Mahoney reluctantly accepts the proposal.",
     "fr": "Sous l'impulsion du maire, une académie de police New-Yorkaise ouvre ses portes à tout citoyen qui veut s'y inscrire, sans examen d'entrée préalable. Le jeune et turbulent Carey Mahoney s'y voit envoyé sous la contrainte et fera tout pour s'en faire virer. Il y rencontre une galerie d'individus tous aussi loufoques les uns que les autres.",
     "pt": "Com o aumento da criminalidade, a nova prefeita da cidade determina que o departamento de polícia passe a aceitar todos os recrutas voluntários, independentemente de sexo, peso corporal, cor da pele ou idade. Porém, a nova medida não agrada a todos. O personagem principal, Carey Mahoney, é um delinquente que é forçado a aderir à academia de polícia como alternativa à prisão, proposta feito pelo capitão por ser amigo de seu pai. Mahoney, com relutância, aceita a proposta."
   },
@@ -533,6 +534,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

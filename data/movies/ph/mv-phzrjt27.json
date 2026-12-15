@@ -183,6 +183,7 @@
     "zh": "《星际旅行II：可汗怒吼》（英語：Star Trek II: The Wrath of Khan），新加坡譯作《星球争霸战》，香港譯作《大汗的愤怒》，台湾譯作《星舰迷航记II：星战大怒吼》，是派拉蒙电影公司在1982年出品的一部科幻电影。该电影是《星际迷航》科幻系列的第二部电影，描述了詹姆斯·T·柯克（威廉·夏特纳飾演）与进取号的其他船员一同对抗暴君可汗（里卡多·蒙塔尔万飾演）的剧情。可汗这一角色最初出现在1960年代的《星際爭霸戰》电视剧的《太空种子》裡。在电影中，可汗从被放逐了15年的星球逃了出来，并急切地要去找柯克复仇，进取号的船员们必须阻止他得到威力强大的创世装置。以进取号船员斯波克（伦纳德·尼莫伊飾演）之死为结局的《可汗怒吼》，其后续剧情一直连映至1986年的《星际旅行IV：抢救未来》。"
   },
   "premise": {
+    "en": "In 2285, the USS Enterprise receives a distress call from an Earth ship, the Kobayashi Maru, from inside the Neutral Zone. The commander of the Enterprise, Lieutenant Saavik, decides to violate the peace treaty with the Klingons to save the endangered crew. It turns out that the distress call was a trap, and Klingon warships attack the Enterprise and end up destroying it.",
     "fr": "En 2285, l’USS Enterprise reçoit un appel de détresse venant d'un vaisseau terrien, le Kobayashi Maru, provenant de l'intérieur de la zone neutre. Le commandant de l’Enterprise, le lieutenant Saavik, décide d'enfreindre le traité de paix avec les Klingons pour sauver l'équipage en péril. Il s'avère que l'appel de détresse était un piège, et des vaisseaux de guerre klingons attaquent l’Enterprise et finissent par le détruire."
   },
   "release_dates": [
@@ -623,6 +624,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

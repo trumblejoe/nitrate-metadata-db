@@ -84,6 +84,7 @@
     "zh": "《澳大利亞》（英語：Australia）是一部2008年史詩冒險劇情片，由巴兹·雷曼执导、主演是妮歌·潔曼和休·杰克曼。故事背景发生在第二次世界大战的1939年至1942年之间，主人公经历了达尔文空袭等一系列在澳洲北部发生的事件。"
   },
   "premise": {
+    "en": "In 1939, a British aristocrat, whose husband has just died, inherits his ranch in Australia. She asks a drover (an Australian “cowboy”) and his Aboriginal employees for help to resist ruthless competition in the cattle trade. They will have to cross the inhospitable lands of the outback with the herd and will witness the bombing of Darwin by Japanese aircraft.",
     "fr": "En 1939, une aristocrate britannique, dont le mari vient de mourir, hérite de son ranch en Australie. Elle demande de l'aide à un drover (« cow-boy » australien) et à ses employés aborigènes pour résister à l'impitoyable concurrence dans le commerce du bétail. Ils devront traverser les contrées inhospitalières de l'outback avec le troupeau et seront témoins du bombardement de Darwin par l'aviation japonaise."
   },
   "release_dates": [
@@ -474,6 +475,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

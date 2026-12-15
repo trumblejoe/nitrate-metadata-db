@@ -77,6 +77,7 @@
     "zh": "《马戏团》（英語：The Circus）是1928年的一部无声电影，由查理·卓别林编剧和执导。电影中的明星有卓别林，哈利·克罗克，肯尼迪·梅尔纳，阿尔·欧内斯特·加西亚，乔治·戴维斯和亨利·伯格曼 。故事中，一个不景气马戏团的驯兽师雇用卓别林饰演的流浪汉去做一个小丑，但发现他的滑稽行为都是无意引起的，而刻意让他表演则行不通。"
   },
   "premise": {
+    "en": "Charlot, a vagabond, is mistaken for a pickpocket by a policeman who gives chase. He takes refuge under the big top of a circus in the middle of a performance and disrupts all the acts to the great delight of the spectators. The circus director hires him as a ringhand. Every evening, because of his clumsiness, he sets off the audience's hilarity and unwittingly becomes the star of the show. He falls in love with a beautiful female rider, Merna, the director's daughter, but she prefers Rex, the tightrope walker.",
     "fr": "Charlot, vagabond, est pris pour un pick-pocket par un policier qui le prend en chasse. Il se réfugie sous le chapiteau d'un cirque en pleine représentation et perturbe tous les numéros pour le plus grand plaisir des spectateurs. Le directeur du cirque l'embauche en tant qu'homme de piste. Chaque soir, à cause de sa maladresse, il déchaine l'hilarité de l'assistance et devient à son insu la vedette du spectacle. Il tombe amoureux d'une belle écuyère, Merna, fille du directeur, mais celle-ci préfère Rex, le funambule.",
     "pt": "Um batedor de carteiras (Steve Murphy) está agindo em meio a multidão. Para evitar que seja pego, ele coloca uma carteira roubada no bolso do faminto vagabundo (Chaplin), sem que ele perceba. Quando a polícia se afasta, o batedor volta para recuperar o dinheiro perdido, gerando um tumulto que chama a atenção de um policial, que passava por ali."
   },
@@ -428,6 +429,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

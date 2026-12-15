@@ -84,6 +84,7 @@
     "tr": "The Reluctant Dragon, Walt Disney tarafından üretilen 1941 yapımı Amerikan animasyon filmidir."
   },
   "premise": {
+    "en": "The humorist Robert Benchley visits the Disney studios to try to sell Walt Disney an idea for an animated film: the story of \"The Reluctant Dragon\".",
     "fr": "L'humoriste Robert Benchley visite les studios Disney pour essayer de vendre à Walt Disney une idée pour un film d'animation : l'histoire du « Dragon récalcitrant »."
   },
   "release_dates": [
@@ -427,6 +428,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

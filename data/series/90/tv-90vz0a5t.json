@@ -46,6 +46,7 @@
     "zh": "《你好，凯兰》（英語：Ni Hao, Kai-Lan）是一个少儿节目，它于2008年2月7日在尼克罗顿儿童频道（Nickelodeon）首播,并于2009年2月2日在纳根频道（Noggin）(现更名为小尼克频道（Nick Jr）)播放 观众可在加拿大的Treehouse和美国的 小尼克频道与尼克罗顿儿童频道收看。从2009年11月起，以色列的尼克罗顿儿童频道也同时播放. 于2009年在小尼克第二频道重播。"
   },
   "premise": {
+    "en": "Kai-Lan Chow is a young 6-year-old Eurasian girl, born on 8 November 2001. Bilingual, she speaks French and Chinese (Mandarin). Generous and fearless, she lives with her grandfather, Yé Yé, with whom she learns the values and customs of Chinese culture. With her companions, Tolee the koala, Hoho the monkey and Rintoo the tiger, Kai-Lan has many adventures.",
     "fr": "Kai-Lan Chow est une jeune eurasienne de 6 ans, naissance en 8 novembre 2001. Bilingue, elle parle français et chinois (mandarin). Généreuse et intrépide, elle vit avec son grand-père, Yé Yé, avec lequel elle apprend les valeurs et coutumes de la culture chinoise. Avec ses compagnons, Tolee le koala, Hoho le singe et Rintoo le tigre, Kai-Lan vit de nombreuses aventures."
   },
   "type": "scripted",
@@ -1558,6 +1559,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

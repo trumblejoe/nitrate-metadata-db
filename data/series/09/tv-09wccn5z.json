@@ -44,6 +44,7 @@
     "zh": "《超时空世纪》（日語：超時空世紀オーガス）是TBS系自1983年7月3日至1984年4月8日首播的全35话的科幻动画。《超时空世纪》与《超时空要塞》、《超时空骑团》合称为“超时空系列”。《超时空世纪》是“超时空系列”的第二部动画。"
   },
   "premise": {
+    "en": "2062: Earth is at war following the clash of the two superpowers over control of the space elevator. Far more dangerous than atomic, biological or chemical weapons are dimensional weapons, such as the space/time oscillation bomb. Despite the formidable power of this bomb, it must be armed on site by a team of engineers. The Liberty Space Corps launches a desperate offensive in an attempt to destroy the space elevator's power plant. During this attack, the engineers are forced to abort the mission and destroy the bomb before it can be properly armed.",
     "fr": "2062, la Terre est en guerre à la suite du choc des deux superpuissances pour contrôler l'ascenseur spatial. Beaucoup plus dangereuses que les armes atomiques, biologiques, ou chimiques sont des armes dimensionnelles, comme la bombe à oscillation espace/temps. En dépit de la formidable puissance de cette bombe, elle doit être armée sur place par une équipe d'ingénieurs. Le Liberty Space Corps lance une offensive désespérée pour tenter de détruire la centrale électrique de l'ascenseur spatial. Au cours de cette attaque, les ingénieurs sont obligés d'interrompre la mission et de détruire la bombe avant qu'elle puisse être correctement armée."
   },
   "type": "scripted",
@@ -172,6 +173,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

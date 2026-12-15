@@ -88,6 +88,7 @@
     "zh": "《丁丁历险记》（法語：Les Aventures de Tintin）是一部1991年开播的法国-加拿大系列动画，共一季39集。每集时长约20至24分钟（其中《丁丁在美洲》、《神秘的流星》和《红色拉克姆的宝藏》为单集，其余故事分为两集），改编自比利时漫画家艾尔吉的同名漫画《丁丁历险记》中的21个故事。"
   },
   "premise": {
+    "en": "The Adventures of Tintin tells the adventures of Tintin, a young Belgian journalist, and his dog Milou. The series follows fairly faithfully, with a few attempts at modernisation, the albums of The Adventures of Tintin, from Tintin in America to Tintin and the Picaros. Excluded are the first two albums, Tintin in the Land of the Soviets (judged too dated and political) and Tintin in the Congo (too colonialist and violent with its massacres of animals), as well as the last, Tintin and Alph-Art (unfinished). The plot of Tintin in America has also been deeply reworked.",
     "es": "Tintín, eterno adolescente sin familia conocida, es reportero que en realidad actúa más como aventurero o detective. Viaja por todo el mundo acompañado de su inseparable perro Milú con el propósito de enfrentarse a las fuerzas del mal para proteger a los débiles y a los oprimidos y saciar su inagotable sed de aventuras.\n\nA su lado cuenta con el irascible Capitán Haddock, los inefables Hernández y Fernández, el despistado Profesor Tornasol o la celebérrima Bianca Castafiore.",
     "fr": "Les Aventures de Tintin conte les aventures de Tintin, jeune journaliste belge, et de son chien Milou. La série reprend assez fidèlement, avec quelques tentatives de modernisation, les albums des Aventures de Tintin, de Tintin en Amérique à Tintin et les Picaros. En sont exclus les deux premiers albums Tintin au pays des Soviets (jugé trop daté et politique) et Tintin au Congo (trop colonialiste et violent avec ses massacres d'animaux) ainsi que le dernier Tintin et l'Alph-Art (inachevé). Le scénario de Tintin en Amérique a également été profondément remanié."
   },
@@ -1880,6 +1881,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

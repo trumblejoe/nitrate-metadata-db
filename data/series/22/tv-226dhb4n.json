@@ -22,6 +22,7 @@
     "zh": "《風人物語》為一部於2004年由Production I.G制作的日本電視動畫。於2004年以大鳥南的企劃為原案、Production I.G制作的動畫。（此企劃獲得第一屆日本動畫企劃大賞）"
   },
   "premise": {
+    "en": "Young Nao is going to discover the magic of the wind.",
     "fr": "La jeune Nao va découvrir la magie du vent."
   },
   "type": "scripted",
@@ -581,6 +582,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

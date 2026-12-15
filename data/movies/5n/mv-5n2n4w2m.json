@@ -70,6 +70,7 @@
     "zh": "《午夜快車》（英語：Midnight Express）是1978年的美英電影，由奧利佛·史東根據比利·海斯的1977年同名記實作品改編而成，片名則是監獄牢友對於脫逃密道的暱稱。此片描述一名美國大學生海斯因試圖走私毒品，而被土耳其海關逮捕並送入監獄。"
   },
   "premise": {
+    "en": "On vacation in Istanbul, Turkey, in 1970, William Hayes, an American student, straps two kilograms of hashish blocks to his chest. As he and his girlfriend are preparing to take the plane to return to the United States, Billy is arrested by the Turkish police, who are on high alert, fearing terrorist attacks. Billy is searched and arrested.",
     "fr": "En vacances à Istanbul, en Turquie, en 1970, William Hayes, un étudiant américain, s’attache deux kilogrammes de blocs de haschisch sur la poitrine. Alors que sa petite amie et lui s’apprêtent à prendre l’avion pour rentrer aux États-Unis, Billy est arrêté par la police turque, qui est en état d'alerte élevé, redoutant des attentats terroristes. Billy est fouillé et arrêté.",
     "pt": "Em 1970, o estudante Billy Hayes viaja à Turquia e na volta aos EUA é preso no aeroporto de Istambul portando haxixe. Torturado e submetido a interrogatórios cruéis, é condenado a 30 anos, e sua única chance de viver é pegar o \"expresso da meia-noite\", ou seja, fugir."
   },
@@ -453,6 +454,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -116,6 +116,7 @@
     "zh": "《打不倒的勇者》（英語：Invictus）是一部2009年南非傳記運動電影，由克林·伊斯威特執導，主演有摩根·費里曼和麥特·戴蒙。故事根據約翰·卡林的著作《與敵人戰鬥：納爾遜·曼德拉和一場改變國家的比賽》（Playing the Enemy: Nelson Mandela and the Game that Made a Nation）改編而成，講述南非舉行1995年世界盃橄欖球賽期間，當時的總統納爾遜·曼德拉如何與國家橄欖球隊隊長法蘭索瓦·皮納爾同心協力，聯手凝聚國人向心力，讓剛擺脫種族隔離制度不久而面臨分裂的南非能夠團結一致。"
   },
   "premise": {
+    "en": "On 11 February 1990, Nelson Mandela (Morgan Freeman) is released from Victor Verster Prison after spending 27 years in detention. Four years later, Mandela is elected the first Black president of South Africa. His presidency faces enormous challenges in the post-apartheid era, including endemic poverty and crime, and Mandela is particularly concerned by the racial divisions between Black and white South Africans, which could lead to violence. The ill will that the two groups have towards each other can even be seen in his own security detail, where relations between the established white officers, who had protected Mandela's predecessors, and the Black soldiers of the ANC are icy and marked by mutual distrust.",
     "fr": "Le 11 février 1990, Nelson Mandela (Morgan Freeman) est libéré de la prison Victor Verster après avoir passé 27 ans en détention. Quatre ans plus tard, Mandela est élu premier président Noir d’Afrique du Sud. Sa présidence est confrontée à d’énormes défis dans l’ère post-apartheid, y compris la pauvreté endémique et la criminalité, et Mandela est particulièrement préoccupé par les divisions raciales entre les Sud-Africains noirs et blancs, qui pourraient conduire à la violence. La mauvaise volonté que les deux groupes ont l’un envers l’autre se voit même dans sa propre garde de sécurité où les relations entre les officiers blancs établis, qui avaient protégé les prédécesseurs de Mandela, et les soldats Noirs de l’ANC, sont glaciales et marquées par une méfiance mutuelle."
   },
   "release_dates": [
@@ -525,6 +526,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -96,6 +96,7 @@
     "zh": "《新木乃伊》（英語：The Mummy）是一部2017年的美國動作冒險奇幻片，由艾力克斯·寇茲曼執導。本片為1999年電影《木乃伊》和「木乃伊系列電影」的重啟版，同時也是闇黑宇宙的第一部電影。主演包括湯姆·克魯斯、蘇菲亞·波提拉、安娜貝爾·瓦莉絲、傑克·強森、寇特尼·B·凡斯以及羅素·克洛。故事講述美軍士兵尼克·摩頓對抗五千年前被製成木乃伊、返回人間復仇的法老王之女安瑪奈特公主的冒險經歷。"
   },
   "premise": {
+    "en": "A text from the Egyptian book of resurrection, which says: \"Death is only the threshold of a new life. We live today, we will live again. In many ways, we will return.\"",
     "fr": "Un texte du livre de la résurrection égyptien, qui dit : « La mort n'est qu'un seuil d'une nouvelle vie. Nous vivons aujourd'hui, nous revivrons. De bien des manières, nous reviendrons. »"
   },
   "release_dates": [
@@ -524,6 +525,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

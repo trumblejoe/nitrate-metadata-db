@@ -162,6 +162,7 @@
     "zh": "《北極特快車》（英語：The Polar Express）是2004年上映的動畫電影，改编自1985年克里斯·凡·艾斯伯格的同名暢銷兒童書。本作是一部電腦3D動畫作品。講述了一個小男孩在平安夜搭乘一班開往北極的神秘火車，和其他幾個孩子一起踏上了拜訪聖誕老人的旅程的故事。其電影透過動作捕捉技術製作，再由電腦輔助完成。湯姆·漢克斯是電影的執行製片人之一，他也在劇中擔任多個不同的角色，其他的主演陣容則包括達洛·薩巴拉、諾娜·蓋伊、吉米·貝內特和埃迪·迪森。"
   },
   "premise": {
+    "en": "The story begins in Grand Rapids, Michigan.",
     "fr": "C'est dans le Michigan, à Grand Rapids que débute l'histoire."
   },
   "release_dates": [
@@ -615,6 +616,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

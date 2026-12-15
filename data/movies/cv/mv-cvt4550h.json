@@ -91,6 +91,7 @@
     "zh": "《變形金剛4：絕跡重生》（英語：Transformers: Age of Extinction）是迈克尔·贝执导的2014年科幻动作片，變形金剛電影系列的第四作，于2014年6月27日上映。本片是变形金刚真人电影系列的第四部。由马克·沃尔伯格、彼得·庫倫、妮寇拉·佩兹、杰克·雷诺、史丹利·特治、李冰冰和凱西·葛雷莫主演。"
   },
   "premise": {
+    "en": "A very long time ago, ships of an unknown alien race said to be the creators of the Transformers cyber-form the Earth, causing the extinction of the dinosaurs. 65 million years later, two of these animals are found robotised in the Arctic ice by a drilling team led by the geologist Darcy Tirrel.",
     "fr": "Il y a bien longtemps, des vaisseaux d'une race alien inconnue qui seraient les créateurs des Transformers cyberforment la Terre causant l'extinction des dinosaures. 65 millions d'années plus tard, deux de ces animaux sont retrouvés robotisés dans les glaces de l'Arctique par une équipe de forage dirigée par la géologue Darcy Tirrel.",
     "pt": "Após a batalha entre os Autobots e os Decepticons, que arrasou Chicago, os gigantescos robôs alienígenas desapareceram. Atualmente, eles são caçados pelos humanos, que não desejam passar por apuros novamente. Porém, enquanto a humanidade tenta se recuperar dessa terrível batalha, uma nova ameaça paira sobre a Terra."
   },
@@ -573,6 +574,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

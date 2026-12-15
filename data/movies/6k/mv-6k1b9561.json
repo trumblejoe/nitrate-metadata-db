@@ -122,6 +122,7 @@
     "zh": "《隐藏人物》（英語：Hidden Figures，香港、新加坡译《NASA无名英雌》，台湾译《关键少数》）是一部2016年美国传记电影，由西奧多·梅爾菲執導兼編劇。改編自瑪歌·李·雪德利的同名非虛構著作《Hidden Figures》。電影主演包括泰拉姬·P·漢森、奥克塔维亚·斯宾塞、贾奈尔·梦内、凯文·科斯特纳、克絲汀·鄧斯特以及吉姆·帕森斯。"
   },
   "premise": {
+    "en": "The incredible true story of Katherine Johnson (Taraji P. Henson), Dorothy Vaughan (Octavia Spencer) and Mary Jackson (Janelle Monae), three brilliant African-American women who worked at NASA. Known as the \"living computers\", they helped in the launch into orbit of astronaut John Glenn, an achievement that restored the country's confidence and turned the space race around.",
     "es": "La increíble historia real de Katherine Johnson (Taraji P. Henson), Dorothy Vaughan (Octavia Spencer) y Mary Jackson (Janelle Monae), tres brillantes mujeres afroamericanas que trabajaron en la NASA. Conocidas como las «ordenadores vivientes», ayudaron en el lanzamiento a la órbita del astronauta John Glenn, un logro que restauró la confianza del país y dio la vuelta a la carrera espacial."
   },
   "release_dates": [
@@ -640,6 +641,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

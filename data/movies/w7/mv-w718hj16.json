@@ -73,6 +73,7 @@
     "zh": "《华尔街》（英語：Wall Street）是一部於1987年上映的美国剧情片，由20世纪福克斯公司发行，奥利弗·斯通执导，斯通和斯坦利·韦瑟共同编剧。主要演员包括迈克尔·道格拉斯、查理·辛、达丽尔·汉纳、马丁·辛、特伦斯·斯坦普、约翰·C·麦金雷和哈尔·霍尔布鲁克。影片讲述了一位名叫巴德·福克斯的年轻证券经纪人不顾一切地想要成功，并下决心跟随心目中的英雄哥顿·盖柯，一个有钱且不择手段企业掠夺者的故事。"
   },
   "premise": {
+    "en": "Sponsored by a billionaire who got rich through swindles, a young and ambitious broker enters the stock market hoping to become rich.",
     "pt": "Apadrinhado por bilionário que enriqueceu à base de falcatruas, jovem e ambicioso corretor entra no ramo acionário esperando ficar rico."
   },
   "release_dates": [
@@ -498,6 +499,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

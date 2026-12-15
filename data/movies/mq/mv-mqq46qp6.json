@@ -75,6 +75,7 @@
     "zh": "《阿波羅13號》（英語：Apollo 13）是一部1995年上映的美國劇情片電影，由朗·霍華執導，並由湯姆·漢克斯、凱文·貝肯、比爾·派斯頓、蓋瑞·辛尼茲、蓋瑞·辛尼茲及凱薩琳·昆蘭主演。劇本由威廉·保爾斯·傑寧與艾爾·雷納特撰寫，改編自太空人吉姆·洛弗尔與傑弗里·克魯格於1994年出版之著作《失落的月球：阿波羅13號的危險航程》。本片描繪1970年中止的阿波羅13號登月任務。"
   },
   "premise": {
+    "en": "Apollo 13, the seventh American crewed space mission to the Moon in the Apollo programme, has as its crew the astronaut James Lovell (the most experienced at NASA), Fred Haise and Jack Swigert. Liftoff takes place on 11 April 1970 at Launch Complex 39 (LC-39) at the Kennedy Space Center in Florida at exactly 1:13 p.m. The launch is a success, despite a shutdown of rocket engine no. 5.",
     "fr": "Apollo 13, septième mission spatiale habitée américaine vers la Lune du programme Apollo, comprend pour équipage l'astronaute James Lovell (le plus expérimenté de la NASA), Fred Haise et Jack Swigert. Le départ a lieu le 11 avril 1970 au Complexe de lancement 39 (LC-39) situé au Centre spatial Kennedy en Floride à exactement 13 h 13. Le décollage est une réussite, malgré une coupure du moteur no 5 de la fusée."
   },
   "release_dates": [
@@ -506,6 +507,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

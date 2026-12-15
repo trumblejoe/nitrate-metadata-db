@@ -60,6 +60,7 @@
     "zh": "變形金剛：超神 Master Force(日文:トランスフォーマー 超神マスターフォース，英文直譯:Transformer: Super God Master Force)是由日本東映公司在1988年所製作的變形金剛之動畫作品，為變形金剛：頭領戰士之續集，共47集。"
   },
   "premise": {
+    "en": "After the death of Scorponok, Devil Z, the Decepticons' oracle, appoints the Decepticon warrior Overlord as supreme leader of the Decepticons.\n\nA young human, Ginrai, finds the body of the legendary Optimus Prime and merges with him. With his friends, he intends to protect Earth from the Decepticons until the arrival of Grand Maximus.",
     "fr": "Après la mort de Scorponok, Devil Z, l'oracle des Decepticons, va nommer le guerrier decepticon Overlord en tant que chef suprême des Decepticons.\n\nUn jeune humain, Ginrai, retrouve le corps du légendaire Optimus Prime et fusionne avec lui. Il compte avec ses amis protéger la Terre des Decepticons jusqu'à l'arrivée de Grand Maximus."
   },
   "type": "scripted",
@@ -1588,6 +1589,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

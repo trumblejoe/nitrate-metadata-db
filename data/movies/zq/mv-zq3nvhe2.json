@@ -142,6 +142,7 @@
     "zh": "《罗马假日》（英語：Roman Holiday）是1953年由派拉蒙公司拍摄的浪漫爱情片，由道爾頓·莊柏编剧，威廉·惠勒导演。故事讲述了一位欧洲某公国的公主与一个美国记者之间在意大利罗马一天之内发生的浪漫故事。罗马的特萊維噴泉、西班牙廣場、真理之口與台伯河等著名景点均有在影片中出现。"
   },
   "premise": {
+    "en": "Ann, a young princess, is touring the European capitals, subject to a stifling protocol. Arriving in Rome, she decides to run away and leaves the palace. Her doctor having previously given her a sedative, she falls asleep on a bench and attracts the attention of a handsome news-agency reporter, Joe Bradley, who thinks she is drunk despite her young age. He takes her in at his home and discovers in the morning that the girl is none other than Princess Ann, who was due to give a press conference that very day, which he should have attended.",
     "fr": "Ann, jeune princesse, fait la tournée des capitales européennes, soumise à un protocole étouffant. Arrivée à Rome, elle décide de fuguer et quitte le palais. Son médecin lui ayant auparavant administré un sédatif, elle s'endort sur un banc et attire l'attention d'un séduisant reporter d'agence de presse, Joe Bradley, qui la croit ivre malgré son jeune âge. Celui-ci la recueille chez lui et découvre au matin que la jeune fille n'est autre que la princesse Ann qui devait donner une conférence de presse le jour même, à laquelle il aurait dû assister.",
     "pt": "Uma princesa entediada resolve se divertir anonimamente em Roma. Lá, ela acaba se envolvendo com um repórter que, inicialmente, pretende se aproveitar da situação para dar um \"furo\". Diversas situações inesperadas acontecem, fazendo com que eles se aproximem e criando nele a dúvida se deve ou não publicar a história."
   },
@@ -569,6 +570,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -125,6 +125,7 @@
     "zh": "《人猿星球》（英語：Planet of the Apes）是1968年上映的一部美國科幻電影，由富蘭克林·J·沙夫納執導，劇本由麥可·威爾森與羅德·瑟林編寫，劇情鬆散地改編自1963年同名小說，原著作者為皮埃爾·布勒。主演包括查爾登·海斯頓、羅迪·麥克道爾、金·亨特、莫里斯·埃文斯、詹姆斯·惠特摩、詹姆斯·戴利以及琳達·哈里森。片中描述一組太空人船員在遙遠未來緊急迫降於一顆陌生的星球。雖然該星球起初看似荒涼，但倖存船員偶然發現一個由猿類進化出具有人類般智慧與語言的社會。猿類取代人類成為優勢物種，而人類則淪為穿著獸皮、無法言語的原始人。"
   },
   "premise": {
+    "en": "A spaceship launched from Earth travels at the speed of light with four crew members, volunteers for the mission, which is trying to prove that under these conditions time would pass more slowly for them than for those who stayed on the planet. On waking from an induced hibernation after a journey of 18 months of their time, Commander Taylor confirms that two thousand years would already have passed on Earth and that the theory was correct. The ship crashes into the sea of an unknown planet and the crew have to abandon it in haste, before it sinks. Now there are only three of them, because one of them, the astronaut and only woman of the group, named Stewart, died because of an air leak in her hibernation machine.",
     "fr": "En 1972, un vaisseau spatial américain part en mission d'exploration avec quatre membres d'équipage à son bord. Au terme d'un voyage d'une année correspondant, selon la théorie de la relativité, à deux mille années passées sur Terre, le vaisseau amerrit le 25 novembre 3978 sur une mystérieuse planète, au cœur d'une région désertique. Réveillés par le choc, les astronautes découvrent que leur collègue féminine, Carole Stewart, est morte lors du périple des suites d'une fuite d'air dans son caisson de survie.",
     "pt": "Uma nave espacial lançada da Terra viaja à velocidade da luz com quatro tripulantes, voluntários da missão que tenta provar que nessas condições o tempo passaria mais devagar para eles do que para quem ficou no planeta. Ao despertarem de uma hibernação induzida depois de uma viagem de 18 meses de seu tempo, o comandante Taylor comprova que na Terra já teriam se passado dois mil anos e que a teoria estava correta. A nave cai no mar de um planeta desconhecido e os tripulantes têm que abandoná-la às pressas, antes que a mesma afundasse. Agora são apenas três, pois um deles, a astronauta e única mulher do grupo chamada Stewart, morreu devido a um vazamento de ar em sua máquina de hibernação."
   },
@@ -556,6 +557,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -96,6 +96,7 @@
     "zh": "《致命武器2》（英語：Lethal Weapon 2）是1989年美国上映的一部动作电影，理查德·唐纳执导，梅尔·吉布森、丹尼·格洛弗主演。它是1987年电影《致命武器》的续集。该片曾获提名奥斯卡最佳音效剪辑奖，在全世界获得了2.27亿美元的票房。"
   },
   "premise": {
+    "en": "Los Angeles. With several LAPD colleagues, police detectives Martin Riggs and Roger Murtaugh take part in a chase involving Roger's wife's new car. But when the car involved is abandoned after an accident, the two policemen discover a million Krugerrands, bars shaped like South African coins, in the trunk of the car, concluding that the suspect is of South African origin.",
     "fr": "Los Angeles. Avec plusieurs collègues du LAPD, les inspecteurs de police Martin Riggs et Roger Murtaugh s'engagent dans une course-poursuite avec la nouvelle voiture de la femme de Roger. Mais lorsque la voiture impliquée est abandonnée à la suite d'un accident, les deux policiers découvrent un million de Krugerrands, lingots en forme de pièces de monnaies sud-africaine dans le coffre de l'automobile, concluant que le suspect est d'origine sud-africaine.",
     "pt": "Os policiais Riggs e Murtaugh precisam proteger uma irritante testemunha que tem informações sobre o envolvimento de diplomatas sul-africanos com o tráfico de drogas e que usam a imunidade para cometer os crimes."
   },
@@ -494,6 +495,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

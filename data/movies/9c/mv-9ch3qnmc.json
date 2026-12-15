@@ -64,6 +64,7 @@
     "zh": "《殉情記》（英語：Romeo and Juliet）是一部1968年首映的英、意合製電影，為莎士比亞名劇《羅密歐與茱麗葉》的眾多電影版之一。"
   },
   "premise": {
+    "en": "In Verona, two illustrious rival families, the Capulets and the Montagues, hold a terrible hatred for each other. Every occasion is a good one for clashing and the attacks multiply, to the great displeasure of the Prince of Verona, who warns the two families that he will not tolerate any more disorder in the city. One day, the Capulets organize a majestic ball in honor of their daughter, Juliet, who is to meet her betrothed, Count Paris, but Romeo, the heir of the Montagues, invites himself to the ball with his cousins. Between two dances, he then catches sight of Juliet, whose beauty dazzles him. He is struck down by despair on learning that she belongs to the enemies of his family, whom he is bound to hate. When Juliet notices him too, she falls under his spell and they begin to meet in secret.",
     "fr": "À Vérone, deux illustres familles rivales, les Capulet et les Montaigu, se vouent une haine terrible. Toutes les occasions sont bonnes pour s'affronter et les attaques se multiplient aux plus grands déplaisirs du Prince de Vérone, qui met en garde les deux familles qu'il ne tolérera pas davantage de désordre dans la ville. Un jour, les Capulet organisent un majestueux bal en l'honneur de leur fille, Juliette, qui doit faire la connaissance de son promis, le comte Paris mais Roméo, l'héritier des Montaigu, s'invite au bal avec ses cousins. Il aperçoit alors, entre deux danses, Juliette dont la beauté l'éblouit. Il est terrassé par le désespoir en apprenant qu'elle fait partie des ennemis de sa famille, qu'il se doit d'haïr. Lorsque Juliette le remarque également, elle tombe sous son charme et ils commencent à se rencontrer en cachette."
   },
   "runtime_minutes": 138,
@@ -423,6 +424,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

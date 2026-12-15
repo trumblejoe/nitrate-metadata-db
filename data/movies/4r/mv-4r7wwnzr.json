@@ -107,6 +107,7 @@
     "vi": "Lagaan (tên công chiếu quốc tế: Lagaan: Once Upon a Time In India) là một phim điện ảnh chính kịch - sử thi - hành động của Ấn Độ công chiếu vào năm 2001. Phim được đạo diễn bởi Ashutosh Gowariker, sản xuất bởi Aamir Khan và Mansoor Khan, kịch bản do Gowariker và Abbas Tyrewala soạn. Aamir Khan cùng đóng với nữ diễn viên trẻ Gracy Singh, và hai diễn viên người Anh Rachel Shelley và Paul Blackthorne thủ vai phụ. Phim đã trở thành một trong những phim điện ảnh có doanh thu cao nhất lịch sử Bollywood với con số ₹250 triệu ($5.32 triệu dollar Mỹ). Phim được quay tại một ngôi làng cổ đại ở Bhuj, Ấn Độ."
   },
   "premise": {
+    "en": "In 1893, under British occupation, the inhabitants of Champaner, a village in central India, eagerly await the monsoon because the harvests are meager.\n\nEvery year, the village must pay the lagaan, a tax on the grain harvest. In order to humiliate the villagers, the head of the local British garrison, Captain Russell (Paul Blackthorne), wants to double this tax even though they are on the verge of famine.",
     "fr": "En 1893, sous l'occupation britannique, les habitants de Champaner, un village du centre de l'Inde, attendent la mousson avec impatience car les récoltes sont maigres.\n\nChaque année, le village doit s'acquitter du lagaan, un impôt frappant la récolte des céréales. Afin d'humilier les villageois, le chef de la garnison britannique locale, le capitaine Russell (Paul Blackthorne), veut doubler cet impôt alors qu'ils sont au bord de la famine."
   },
   "runtime_minutes": 224,
@@ -433,6 +434,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

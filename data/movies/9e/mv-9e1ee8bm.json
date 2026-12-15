@@ -67,6 +67,7 @@
     "zh": "《進擊的鼓手》（英語：Whiplash）是一部於2014年上映的美國劇情片，由達米恩·查澤雷自編自導，麥爾斯·泰勒、J·K·西蒙斯與保羅·萊瑟等人主演。該片的主角是一名胸懷壯志的鼓手安德鲁·奈曼（Andrew Neiman，泰勒飾演），劇情描寫他接受泰倫斯·佛烈契（Terence Fletcher，西蒙斯飾演）的嚴厲教導。"
   },
   "premise": {
+    "en": "Andrew Neiman is a jazz drummer student at the best conservatory in the United States. He wants to be one of the great musicians, with Buddy Rich as his idol.\n\nTerence Fletcher is a teacher at the conservatory. He is extremely demanding of his students and is looking for musicians for the school band. He recruits Andrew, who is still a backup drummer in his class. Caravan and Whiplash are the main compositions rehearsed by the band. But Fletcher's harsh methods may be too much for Andrew.",
     "fr": "Andrew Neiman, un batteur de jazz âgé de dix-neuf ans, vient d'intégrer le prestigieux Shaffer Conservatory de New York, l'une des meilleures écoles de musique du pays. Aspirant à devenir le nouveau Buddy Rich, il est repéré par le très exigeant Terence Fletcher, enseignant et chef d'orchestre à Shaffer, qui l'intègre dans son Studio Band en qualité de batteur remplaçant.",
     "pt": "Andrew Neiman é um estudante baterista de jazz do melhor conservatório dos Estados Unidos. Pretende ser um dos grandes músicos, tendo como ídolo Buddy Rich.\n\nTerence Fletcher é professor do conservatório. É extremamente exigente com seus alunos e está à procura de músicos para a banda da escola. Recruta Andrew, que ainda é baterista reserva em sua turma. Caravan e Whiplash são as principais composições ensaiadas pela banda. Porém os métodos duros de Fletcher podem ser demais para Andrew."
   },
@@ -523,6 +524,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

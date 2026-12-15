@@ -42,6 +42,7 @@
     "ja": "『ブルーアーカイブ -Blue Archive-』（英語: Blue Archive、韓国語: 블루 아카이브、繁体字中国語: 蔚藍檔案、簡体字中国語: 蔚蓝档案）は、NEXONの子会社NEXON Games開発・Yostar運営（2027年1月よりパブリッシャーが株式会社ネクソンへ移行する予定）によるスマートフォン向けゲームアプリ。2021年2月4日サービス開始。基本プレイ無料（アイテム課金制）。略称は「ブルアカ」。"
   },
   "premise": {
+    "en": "The city's academies are divided into their own districts and are considered mostly independent. The General Student Council acts as a governing board to manage the academies as a whole. However, the group's ability to govern has stalled since the mysterious disappearance of the president of the General Student Council. Endless problems have begun to arise throughout Kivotos in the absence of the president's leadership.",
     "es": "Las academias de la ciudad están divididas en sus propios distritos y se consideran en su mayoría independientes. El Consejo General de Estudiantes actúa como junta de gobierno para gestionar las academias en su conjunto. Sin embargo, la capacidad de gobierno del grupo se ha detenido desde la misteriosa desaparición del presidente del Consejo General de Estudiantes. Un sinfín de problemas han comenzado a surgir en todo Kivotos en ausencia del liderazgo del presidente."
   },
   "type": "scripted",
@@ -444,6 +445,10 @@
     },
     "overview.ja": {
       "source": "wikipedia:ja"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

@@ -142,6 +142,7 @@
     "zh": "《最长的一天》（英語：The Longest Day，香港、新加坡译《碧血长天》，台湾译《最长的一日》）是一套1962年的美國史詩戰爭片，改編自考李留斯·雷恩的1959年著作《最長的一日》，描述二戰期間盟軍登上諾曼地的第一天（即俗稱D-Day的1944年6月6日）。"
   },
   "premise": {
+    "en": "The film chronologically retraces the events of the Allied landing in Normandy on June 6, 1944, preceded by the final preparations the evening before.\n\nIt presents the different theaters of operation, from the point of view of both the Allies and the Germans, and different categories of participants: from command centers to ordinary soldiers, by way of junior officers and resistance forces, all punctuated by numerous true anecdotes.",
     "fr": "Le film retrace chronologiquement les événements du débarquement allié en Normandie dans la journée du 6 juin 1944, précédé des derniers préparatifs de la veille au soir.\n\nIl présente les différents théâtres d'opération, du point de vue des Alliés et des Allemands, et différentes catégories d'intervenant : des centres de commandement jusqu'aux simples soldats en passant par les officiers subalternes et les forces de résistance, le tout ponctué de nombreuses anecdotes véridiques.",
     "pt": "O filme relata o ataque acontecido no dia 6 de junho de 1944, conhecido como o Dia D, que desbancou o domínio nazista na Europa e marcou o início do fim da Segunda Guerra Mundial. A ofensiva, que envolveu mais de três milhões de homens, foi uma das mais ousadas e sangrentas estratégias militares da era moderna."
   },
@@ -565,6 +566,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

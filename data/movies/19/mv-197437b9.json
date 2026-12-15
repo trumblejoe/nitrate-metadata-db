@@ -101,6 +101,7 @@
     "vi": "Ivan Vasilyevich đổi nghề (tiếng Nga: Иван Васильевич меняет профессию) là phần cuối cùng trong chuỗi bộ ba phim hài của đạo diễn Leonid Gaidai, trong câu chuyện về những chuyến phiêu lưu của anh chàng Shurik."
   },
   "premise": {
+    "en": "The engineer Timofeïev tries to build a time machine. Suddenly his machine starts up and connects the engineer's apartment with the palace of Ivan the Terrible, who thus discovers modern life. At the same time, the retiree Bouncha and the thief Georges, who were at the engineer's, have made the reverse journey...",
     "fr": "L'ingénieur Timofeïev tente de construire une machine à voyager dans le temps. Soudain sa machine se met en marche et met en relation l'appartement de l'ingénieur avec le palais d'Ivan le Terrible, lequel découvre ainsi la vie moderne. Dans le même temps, le retraité Bouncha et le voleur Georges, qui se trouvaient chez l'ingénieur, ont fait le voyage inverse..."
   },
   "release_dates": [
@@ -371,6 +372,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

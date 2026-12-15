@@ -69,6 +69,7 @@
     "zh": "《百獸王五獅王》（百獣王ゴライオン[A]）是由日本東映製作、於東京12頻道放映的機器人動畫；主角機器人由五隻獅子合體而成。"
   },
   "premise": {
+    "en": "The story takes place in 1999, when the planet Altea is enslaved by the Galra Empire. Meanwhile, five astronauts (Akira Kogane, Takashi Shirogane, Isamu Kurogane, Tsuyoshi Seidou and Hiroshi Suzuichi) return to Earth from their space exploration. However, it is the apocalypse because of a nuclear war, the Third World War. Suddenly, the explorers are captured by the Galra Empire, and they are forced to fight in Emperor Daibazaal's arena.",
     "fr": "L'histoire se déroule en 1999, quand la planète Altea est asservie par l'Empire Galra. Pendant ce temps, cinq astronautes (Akira Kogane, Takashi Shirogane, Isamu Kurogane, Tsuyoshi Seidou et Hiroshi Suzuichi) retournent sur Terre de leur exploration spatiale. Cependant, c'est l'apocalypse à cause d'une guerre nucléaire, la Troisième Guerre Mondiale. Soudainement, les explorateurs sont capturés par l'Empire Galra, et ils sont contraints de se battre dans l'arène de l'Empereur Daibazaal."
   },
   "type": "scripted",
@@ -1632,6 +1633,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

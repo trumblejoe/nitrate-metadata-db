@@ -107,6 +107,7 @@
     "zh": "《美味關係》（英語：Julie & Julia）是一部劇情電影，由諾拉·艾芙蓉編劇及導演。影片將廚師茱莉亞·柴爾德廚藝生涯中的前段，與希望在一年內煮出柴爾德食譜共524道料理的茱莉·鮑爾的故事相排描述。"
   },
   "premise": {
+    "en": "Julia Child changed the way people cook in the United States forever, becoming a pioneer in adapting French cuisine and in teaching cooking techniques to American housewives. In 1948, she is just an anonymous American living in Paris, France, where her husband Paul's work has brought them to settle. Actively looking for an occupation, Julia develops a passion for French cooking.",
     "fr": "Julia Child a changé pour toujours la façon de cuisiner aux États-Unis, devenant pionnière dans l'adaptation de la cuisine française et l'apprentissage des techniques de cuisine pour les ménagères américaines. En 1948, elle n'est qu'une Américaine anonyme vivant à Paris, en France, où le travail de son époux, Paul, les a amenés à s'installer. Cherchant activement une occupation, Julia se prend de passion pour la cuisine française."
   },
   "release_dates": [
@@ -510,6 +511,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

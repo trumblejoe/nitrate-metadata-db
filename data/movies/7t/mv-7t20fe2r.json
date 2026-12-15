@@ -75,6 +75,7 @@
     "zh": "《普罗米修斯》（英語：Prometheus）是2012年的美国科幻电影，由雷德利·斯科特执导，乔·斯派茨和戴蒙·林道夫编剧，劳米·拉佩斯、麥可·法斯賓達、盖·皮尔斯、伊德瑞斯·艾尔巴、羅根·馬歇爾-格林和查理兹·塞隆主演。故事背景是21世纪末，剧情围绕“普罗米修斯号”（Prometheus）太空船及船员展开，他们根据从多个地球古文明文物中发现的星图前往外太空寻找人类的起源。然而当他们到达一个遥远的世界后，却发现了可能导致人类灭绝的威胁。"
   },
   "premise": {
+    "en": "In the distant past, an extraterrestrial ship arrives on Earth. A humanoid being is left there and sacrifices himself by absorbing a black liquid under whose effect his body disintegrates, spreading his DNA into a watercourse.",
     "fr": "Dans un passé lointain, un vaisseau extraterrestre arrive sur Terre. Un être humanoïde y est déposé et s'y sacrifie en absorbant un liquide noir sous l'effet duquel son corps se désagrège, répandant son ADN dans un cours d'eau."
   },
   "release_dates": [
@@ -593,6 +594,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

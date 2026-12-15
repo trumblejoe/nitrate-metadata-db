@@ -58,6 +58,7 @@
     "zh": "《美國殺人魔》（英語：American Psycho）是一部2000年的美國黑色幽默驚悚電影，由玛丽·哈伦執導并与吉娜薇·特纳共同编剧，克里斯汀·貝爾等主演。電影內容改編自布列特·伊斯頓·艾利斯的同名小說，以1980年代的紐約為背景，描述一名年輕有為的華爾街雅痞派屈克·貝特曼，私底下原來是連環殺手的故事，讽刺了1980 年代以贝特曼为代表的雅皮士文化和消费主义。"
   },
   "premise": {
+    "en": "Patrick Bateman (Christian Bale), 27, a flamboyant Wall Street golden boy of the time before the October 1987 crash, is a handsome, rich and intelligent dandy like all his colleagues, Timothy Bryce (Justin Theroux), Craig McDermott (Josh Lucas) and David Van Patten (Bill Sage). He frequents the chicest restaurants, where it is impossible to get a reservation unless you are somebody, goes to trendy clubs and occasionally snorts cocaine, like any good yuppie. He is also engaged to Evelyn Williams (Reese Witherspoon), whom he ignores most of the time.",
     "es": "Patrick Bateman (Christian Bale) es un ejemplo claro del yuppie neoyorquino y su vida no parece excitarlo demasiado hasta que descubre su gusto por la sangre. Entonces, todo cambia: Patrick se convierte en un asesino en serie y nadie sospecha de él debido a su estatus social.",
     "fr": "Patrick Bateman (Christian Bale), 27 ans, flamboyant golden-boy de Wall Street d'avant le krach d'octobre 1987, est un dandy beau, riche et intelligent comme tous ses collègues, Timothy Bryce (Justin Theroux), Craig McDermott (Josh Lucas) et David Van Patten (Bill Sage). Il fréquente les restaurants les plus chics, où il est impossible d'obtenir une réservation si l'on n'est pas quelqu'un, va dans les boîtes branchées et sniffe de temps en temps de la cocaïne, comme tout bon yuppie. Il est également fiancé à Evelyn Williams (Reese Witherspoon), qu'il ignore la plupart du temps."
   },
@@ -522,6 +523,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

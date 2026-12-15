@@ -69,6 +69,7 @@
     "zh": "《星际探索》（英語：Ad Astra，香港、新加坡译《星际任务》，台湾译《星际救援》）是一部2019年美國心理科幻片，由詹姆士·葛雷執導並與伊森·葛洛斯共同編劇，其主演包括布萊德·彼特、湯米·李·瓊斯、露絲·奈嘉、麗芙·泰勒及唐納·蘇德蘭。故事描述一名太空人試圖尋找多年前在任務中失蹤的父親，對方的位置及情報可能會對整個太陽系產生影響。"
   },
   "premise": {
+    "en": "At the end of the 21st century, the solar system is struck by mysterious power surges, threatening all human life. Major Roy McBride, son of the astronaut H. Clifford McBride, who is believed dead, is informed by the United States Space Command (SpaceCom) that the surges have been attributed to the Lima Project, created 29 years earlier to search for intelligent life in the galaxy, under Clifford's direction. There has been no word from the Lima crew since it reached Neptune 16 years ago. After learning that his father may still be alive, Roy agrees to travel to Mars, from where he can try to establish communication with him. Roy is joined by Colonel Pruitt, a former associate of his father. Known for his ability to remain calm under extreme pressure, Roy shows little emotional reaction to the idea that his father is alive.",
     "fr": "À la fin du XXIe siècle, le système solaire est frappé par de mystérieuses surtensions, menaçant toute vie humaine. Le major Roy McBride, fils de l'astronaute H. Clifford McBride, que l'on croit mort, est informé par le Commandement spatial américain (SpaceCom) que les surtensions ont été attribuées au Projet Lima, créé 29 ans plus tôt pour rechercher la vie intelligente dans la galaxie, sous la direction de Clifford. Aucune nouvelle de l'équipage de Lima depuis qu'il a atteint Neptune il y a 16 ans. Après avoir appris que son père est peut-être encore vivant, Roy accepte de se rendre sur Mars d'où il pourra tenter d'établir une communication avec lui. Roy est rejoint par le colonel Pruitt, ancien associé de son père. Connu pour sa capacité à rester calme sous une pression extrême, Roy montre peu de réaction émotionnelle à l'idée que son père soit en vie.",
     "pt": "O astronauta Roy McBride (Brad Pitt) viaja para o fim do sistema solar em busca do seu pai (Tommy Lee Jones), desaparecido há mais de 16 anos, numa expedição mal sucedida para Netuno, enquanto tenta desvendar um mistério que ameaça a sobrevivência dos seres humanos no planeta Terra."
   },
@@ -524,6 +525,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

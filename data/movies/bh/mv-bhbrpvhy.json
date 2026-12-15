@@ -81,6 +81,7 @@
     "zh": "《風之谷》（日語：風の谷のナウシカ）是一部由Topcraft製作，宫崎骏執導，於1984年3月11日首映的日本末日幻想奇幻動畫電影，該電影劇情根據宮崎駿於《Animage》上所連載的同名漫畫所改編。"
   },
   "premise": {
+    "en": "A thousand years have passed since the fall of industrial civilisation in the “Seven Days of Fire”, a planetary war of immeasurable violence. Since then, humanity has survived as best it can in a few enclaves threatened by the fukai (腐海), a gigantic forest that never stops gaining ground and whose spores are deadly to most living beings. This dense jungle is protected by giant insects that have adapted to this environment. The “ômus” (王蟲, Ōmu, lit. “king insect”) are its most significant representatives, both in size and in sensitivity.",
     "fr": "Mille ans se sont écoulés depuis la chute de la civilisation industrielle lors des « sept jours de feu », guerre planétaire d'une incommensurable violence. Depuis, l'humanité survit tant bien que mal au sein de quelques enclaves menacées par la fukai (腐海), gigantesque forêt qui ne cesse de gagner du terrain et dont les spores sont mortelles pour la majorité des êtres vivants. Cette jungle épaisse est protégée par des insectes géants qui se sont adaptés à cet environnement. Les « ômus » (王蟲, Ōmu, litt. « insecte-roi ») en sont les représentants les plus significatifs, tant par leur taille que par leur sensibilité.",
     "pt": "Mil anos após os Sete Dias de Fogo, um evento apocalíptico que destruiu a civilização industrial e grande parte do ecossistema da Terra, a humanidade se esforça para sobreviver em um mundo em ruínas. Os sobreviventes estão divididos em pequenas populações e impérios, isolados uns dos outros pelo Mar da Corrupção — uma vasta floresta tóxica repleta de plantas venenosas e insetos gigantes mutantes. Tudo nesta floresta é tóxico, incluindo o próprio ar, que pode matar um humano em questão de minutos sem proteção adequada."
   },
@@ -451,6 +452,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

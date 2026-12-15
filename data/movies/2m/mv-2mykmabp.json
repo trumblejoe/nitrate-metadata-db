@@ -73,6 +73,7 @@
     "zh": "《異次元殺陣》（英語：Cube）是一部1997年出品、由文森佐·納塔利导演的加拿大科幻电影。七个互相不认识的人被放进一个立方体迷宫，但都不知道自己是怎样来到的这里。他们被迫共同设法逃脱迷宫，这过程中，他们遇到了各种各样的（一部分是极为恐怖的）事情。"
   },
   "premise": {
+    "en": "A man wakes up at the centre of an empty cubic room, with exits in the centre of all its faces. He uses one of the hatches to leave it and finds himself in a room identical except for its colour. Without warning, he is killed by a grid of razor wires that cut him into pieces.",
     "fr": "Un homme s’éveille au centre d’une pièce cubique vide, possédant des issues au centre de toutes ses faces. Il utilise une des trappes pour la quitter et se retrouve dans une pièce identique à l’exception de la couleur. Sans avertissement, il est tué par un grillage de fils de rasoir qui le découpent en morceaux.",
     "pt": "Sete pessoas, com dons diferentes e totalmente estranhas entre si, despertam aprisionados num compartimento com vários cubos amontoados. Para sair vivos, eles precisam desvendar o enigma, e para isso devem se unir e usar seus dons."
   },
@@ -422,6 +423,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

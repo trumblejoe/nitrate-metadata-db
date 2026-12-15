@@ -86,6 +86,7 @@
     "zh": "《明日邊界》（英語：Edge of Tomorrow）是一部2014年美國科幻動作片，由道格·李曼執導，湯姆·克魯斯與艾美莉·賓特領銜主演。本片的劇情改編自日本小說家櫻坂洋的2004年輕小說《All You Need Is Kill》，內容設定在地球被外星生物「擬態」入侵的未來，威廉·凱吉少校（克魯斯飾演）是個毫無參戰經驗的公關人員，被上級所迫而參加一場對抗擬態的登陸作戰。雖然上場沒多久就陣亡，凱吉卻發現自己陷入時間迴圈，每次死亡都會回到開戰的前一天。為了破解迴圈和擊退擬態，凱吉與戰爭英雄芮塔·佛塔斯基（賓特飾演）合作，在她的訓練下成為出色的戰士。"
   },
   "premise": {
+    "en": "In 2015, aliens called \"Mimics\" arrive in Germany by means of an asteroid and quickly conquer most of continental Europe. In 2020, the United Defense Force (UDF), a global military alliance established to fight the alien threat, finally achieves a victory over the Mimics at Verdun using newly developed combat exoskeletons. In London, the UDF plans a major invasion of France, and General Brigham orders public relations officer Major William \"Bill\" Cage to cover it on the battlefield. Cage, who has no combat experience, objects and threatens to blame Brigham if the invasion fails. Brigham has Cage arrested and sent to Heathrow Airport, now a military base. Cage wakes up to discover that Brigham has demoted him to private and branded him a deserter. He is assigned to Sergeant Farell and his misfit J Squad, all of whom dislike him and look down on him.",
     "es": "Se sitúa en un futuro cercano, en el marco de una invasión extraterrestre a nuestro planeta, cuyo objetivo es exterminar a la especie humana. Ésta resiste con escaso éxito y las ciudades van cayendo una a una; la guerra ya lleva largo tiempo y en ese momento da comienzo la historia.\n\nEl protagonista es un oficial sin experiencia en combate, que es convocado al frente. El día que muere durante el combate queda atrapado en un bucle temporal, que lo hará resucitar constante e inevitablemente, reapareciendo una y otra vez en el mismo día antes de su muerte para luchar y volver a morir en la misma guerra.",
     "fr": "Dans un futur proche, une météorite s'écrase à proximité de Hambourg. Des hordes d'extraterrestres extrêmement organisés, les « mimics », envahissent l'Europe. Une coalition de dix-sept nations est formée pour combattre les mimics, elle est nommée « force de défense unie » (FDU). En cinq ans, cette guerre mondiale fait des millions de victimes. Les mimics semblent anticiper toutes les actions des militaires. Contre toute attente, les humains gagnent la bataille de Verdun avec des pertes très faibles. Cette victoire est l’œuvre du sergent Rita Vrataski, qui a tué des centaines de mimics dès son premier jour de combat, équipée de la nouvelle armure. Elle devient ainsi l'héroïne de l'armée et les médias la surnomment « l'ange de Verdun ».",
     "pt": "Em 2015, alienígenas chamados \"Miméticos\" chegam à Alemanha por meio de um asteróide e rapidamente conquistam a maior parte da Europa continental. Em 2020, a Força de Defesa Unida (UDF), uma aliança militar global estabelecida para combater a ameaça alienígena, finalmente consegue uma vitória sobre os Miméticos em Verdun utilizando exoesqueletos de combate recém-desenvolvidos. Em Londres, a UDF planeja uma grande invasão da França, e o General Brigham ordena que o oficial de relações públicas Major William \"Bill\" Cage a cubra no campo de batalha. Cage, sem experiência em combate, objeta e ameaça culpar Brigham se a invasão falhar. Brigham prende Cage e o envia para o Aeroporto de Heathrow, agora uma base militar. Cage acorda para descobrir que Brigham o rebaixou a soldado raso e o rotulou como desertor. Ele é designado para o sargento Farell e seu desajustado Esquadrão-J, todos os quais não gostam dele e o menosprezam."
@@ -529,6 +530,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

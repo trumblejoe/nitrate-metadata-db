@@ -286,6 +286,7 @@
     "zh": "《忍者神龟》（英語：Teenage Mutant Ninja Turtles），中国大陆也同时译为新忍者神龟、忍者神龟2003、忍者神龟03版本等。由2002年美国幻影工作室 Mirage Studios 和4Kids娱乐公司 4Kids Entertainment 共同制作并出版发行。"
   },
   "premise": {
+    "en": "Under the effect of an unknown mutagenic substance, four baby turtles that have fallen into the sewers of New York mutate, over time turning into anthropomorphic creatures with human intelligence and dexterity. Taken in by Splinter, a rat also mutated by the substance, who raises them as his children and teaches them the art of ninjutsu, Leonardo, Raphael, Donatello and Michelangelo must learn to use this art to live hidden from human eyes.",
     "fr": "Sous l'effet d'un produit mutagène inconnu, quatre bébés tortues tombés dans les égouts de New York mutent, se changeant avec le temps en créatures anthropomorphiques avec une intelligence et une dextérité humaine. Recueillies par Splinter, un rat lui aussi muté par la substance, qui les élève comme ses enfants et leur enseigne l'art du ninjutsu, Leonardo, Raphael, Donatello et Michelangelo doivent apprendre à utiliser cet art pour vivre cachés aux yeux des humains."
   },
   "type": "scripted",
@@ -11596,6 +11597,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -70,6 +70,7 @@
     "uk": "Правильна назва цієї сторінки — Persona 3 The Movie: #1, Spring of Birth, але її не можна використовувати через технічні обмеження."
   },
   "premise": {
+    "en": "Between two days, at midnight, a new hour appears, the Dark Hour. Those who are not locked in coffins during this hour encounter dangerous beings called Shadows. Some people have the potential to unleash a Persona: a strange power that makes it possible to fight the Shadows. A secret group called SEES (Specialized Extracurricular Execution Squad) has the mission of eliminating the Dark Hour.",
     "fr": "Entre deux journées, à minuit, une nouvelle heure apparaît, la Dark Hour. Ceux qui ne sont pas enfermés dans des cercueils durant cette heure rencontrent des êtres dangereux appelés Shadows. Certaines personnes possèdent le potentiel de libérer un Persona : un étrange pouvoir permettant de se battre contre les Shadows. Un groupe secret appelé SEES (Specialized Extracurricular Execution Squad, littéralement Escadron Extrascolaire Spécialisé d'exécution) a pour mission de supprimer la Dark Hour."
   },
   "runtime_minutes": 91,
@@ -218,6 +219,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -101,6 +101,7 @@
     "zh": "《夜访吸血鬼》（英語：Interview with the Vampire）是一部由华纳兄弟影业公司1994年出品的电影，根据安·萊絲的同名小说改编，由汤姆·克鲁斯、布拉德·皮特、安东尼奥·班德拉斯等人主演。"
   },
   "premise": {
+    "en": "In the present day, in a hotel room in San Francisco, a journalist records on his tape recorder the account of a vampire several centuries old.",
     "fr": "De nos jours, dans une chambre d'hôtel de San Francisco, un journaliste enregistre sur son magnétophone le récit d'un vampire âgé de plusieurs siècles."
   },
   "release_dates": [
@@ -483,6 +484,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

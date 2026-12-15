@@ -107,6 +107,7 @@
     "zh": "《驚天大陰謀》（英語：All the President's Men）是一部1976年的美國政治驚悚片，由艾倫·帕庫拉執導，德斯汀·荷夫曼及勞勃·瑞福等主演。"
   },
   "premise": {
+    "en": "This film (based on a true story) is about a pair of journalists who, in the 1970s, investigate the Watergate scandal for the newspaper The Washington Post. They discover a network of espionage and money laundering, which ends up leading to the resignation of then President Richard Nixon (who was, at that same time, the president of the United States).",
     "fr": "En juin 1972, cinq personnes entrent par effraction dans le quartier général du Parti démocrate, situé dans l'immeuble du Watergate à Washington. Un gardien de la sécurité découvre une porte déverrouillée, refermée avec du ruban adhésif. La police, prévenue, se rend sur les lieux et arrête les cambrioleurs.",
     "pt": "Este filme (baseado numa história real) é sobre uma dupla de jornalistas que, nos anos 70, investiga o escândalo de Watergate para o jornal Washington Post. Descobrem uma rede de espionagem e lavagem de dinheiro, o que acaba por levar à renúncia do então presidente Richard Nixon (que era, naquela mesma época, o presidente dos Estados Unidos)."
   },
@@ -504,6 +505,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

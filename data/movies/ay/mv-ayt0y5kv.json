@@ -78,6 +78,7 @@
     "zh": "《亡命驾驶》（英語：Drive）是一部2011年美國新黑色犯罪片，由丹麥導演尼可拉·溫丁·黑芬執導，霍辛·阿米尼撰寫劇本，劇情改編自詹姆士·薩利斯的2005年小說《車手》。電影主要敘述由雷恩·葛斯林主演的一名未知名的好萊塢特技車手，他私下從事著逃亡車手的工作。他邂逅上了鄰居艾琳及其兒子班尼西奧，直到艾琳負債累累的丈夫史坦德爾德出獄，他自願幫助史坦德爾德參與一場劫案，但也因此惹上了危及性命的麻煩。"
   },
   "premise": {
+    "en": "By day, a mysterious, brooding driver (Ryan Gosling) works as a mechanic and a stunt driver for Hollywood films. At night, he works as a getaway driver for criminals and mobsters. The driver is also the neighbour of Irene (Carey Mulligan), a lonely waitress who is married to Standard Gabriel (Oscar Isaac) and has a son with him. As he gets closer to the young woman and the child, the driver begins to build a strong relationship with both, until Standard, who has just been released from prison, returns. Seeing Standard's difficult situation, the driver offers to help him with a robbery that would pay off his debt to the criminals. However, the job goes wrong and takes an incredible turn, putting the lives of the driver, Irene and her son at risk.",
     "fr": "Un jeune mécanicien taciturne (Ryan Gosling) travaille dans un petit garage de Los Angeles et effectue à l'occasion des cascades pour des acteurs hollywoodiens. Mais de nuit, il sert aussi de conducteur (driver en anglais) à des membres du crime organisé. Le patron du garage, Shannon (Bryan Cranston), voudrait le voir participer à des courses professionnelles de stock-car et, pour concrétiser cela, finit par solliciter le soutien financier du mafieux Bernie Rose (Albert Brooks). Ce dernier accepte à condition de voir les compétences du conducteur et d'associer au projet un dénommé Nino (Ron Perlman), un mafieux juif patron d'une pizzeria.",
     "pt": "Durante o dia, um misterioso e soturno motorista (Ryan Gosling) trabalha como mecânico e dublê automobilista de filmes de Hollywood. À noite, ele se dedica como piloto de fuga de bandidos e mafiosos. Este motorista também é vizinho de Irene (Carey Mulligan), uma solitária garçonete que é casada e tem um filho com Standard Gabriel (Oscar Isaac). Ao aproximar-se da moça e da criança, o motorista começa a criar um forte relacionamento com ambos até a volta de Standard, que acaba de sair da prisão. Percebendo a situação difícil de Standard, o motorista se dispõe a ajudá-lo num assalto que pagaria sua dívida aos criminosos. Entretanto, o golpe dá errado e mostra uma incrível reviravolta, colocando em risco as vidas do motorista, Irene e seu filho."
   },
@@ -493,6 +494,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

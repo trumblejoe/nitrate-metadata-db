@@ -226,6 +226,7 @@
     "vi": "Jonas là một series hài phát sóng chủ yếu trên Disney Channel. Bộ phim nói về ban nhạc gia đình gồm 3 anh em: Kevin Jonas, Joe Jonas và Nick Jonas."
   },
   "premise": {
+    "en": "Jonas features the Jonas Brothers (Kevin Jonas, Nick Jonas and Joe Jonas) in the role of the Jonas brothers, members of the band of the same name, who try to live a normal life despite their star status.\n\nThe first season follows the Jonas brothers in their daily life as high-school students and stars. In the second season, the three brothers spend their summer in California, in Los Angeles.",
     "fr": "Jonas met en scène les Jonas Brothers (Kevin Jonas, Nick Jonas et Joe Jonas) dans le rôle des frères Jonas, membres du groupe musical homonyme, qui essayent de vivre une vie normale malgré leur statut de star.\n\nLa première saison suit frères Jonas dans leur quotidien de lycéens et stars. Dans la deuxième saison, les trois frères passent leur été en Californie, à Los Angeles."
   },
   "type": "scripted",
@@ -1610,6 +1611,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

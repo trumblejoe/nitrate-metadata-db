@@ -255,6 +255,7 @@
     "zh": "《龙猫》（日語：となりのトトロ）是一部由吉卜力工作室与德间书店製作，宫崎骏執導，於1988年4月16日首映的日本奇幻動畫電影。電影劇情以1958年的日本為背景，講述了一位教授的兩個女兒意外在鄉村與友好的森林守護者「龍貓」互動的故事，專注於日本在经济高度发展前存在的美丽自然，那个只有孩子才能看见的不可思议世界和丰富的想像，以及探索泛靈論、神道教符號學、環境保護主義和鄉村生活的樂趣等主題，因为唤起观众的乡愁而广受大众欢迎。"
   },
   "premise": {
+    "en": "The sisters Mei and Satsuke move to a new house and discover that a nearby forest is inhabited by creatures called totoros. They end up becoming friends with the oldest of them and spend much of their time with him, since their mother is in a hospital and their father goes out to teach. While showing them some truths about life, the totoro shows them a fantastic world.",
     "pt": "As irmãs Mei e Satsuke mudam-se para uma nova casa e descobrem que uma floresta nas proximidades é habitada por criaturas chamadas totoros. Elas acabam se tornando amigas do mais velho deles, e ficam boa parte do tempo com ele, pois a mãe delas está num hospital e o pai sai para dar aulas. Ao mesmo tempo que mostra a elas algumas verdades da vida, o totoro lhes mostra um mundo fantástico."
   },
   "release_dates": [
@@ -582,6 +583,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

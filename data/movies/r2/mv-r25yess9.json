@@ -15,6 +15,7 @@
     "it": "Masterplan è un film del 2026 diretto da Thomas Vincent."
   },
   "premise": {
+    "en": "Roger Cavendish, a legendary and supposedly retired British art thief, uses an underworld app to recruit two young criminals: Chiara, an Italian hacker, and Jay, a French explosives expert with a reckless temperament. At a briefing in Italy, he reveals the target to them: the Mona Lisa, which he plans to steal from the Louvre in seven days.",
     "fr": "Roger Cavendish, un voleur d'œuvres d'art britannique légendaire et sensément à la retraite, utilise une application du milieu pour recruter deux jeunes criminels : Chiara, une hackeuse italienne, et Jay, un expert français en explosifs au tempérament téméraire. Lors d'un briefing en Italie, il leur révèle la cible : La Joconde, qu'il compte voler au Louvre dans sept jours."
   },
   "release_dates": [
@@ -156,6 +157,10 @@
     },
     "overview.it": {
       "source": "wikipedia:it"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -50,6 +50,7 @@
     "zh": "《浮游泉大冒险》（日語：パタパタ飛行船の冒険；日语罗马字：Patapata Hikousen no Bouken）是一部由日本、韩国合拍的26集动画片。该动画片根据法國科幻小說家儒勒·凡爾納的作品《Facing the Flag》和《City in the Sahara》改编，是一部科幻动画片。"
   },
   "premise": {
+    "en": "This series tells the story of Jane Buxton, a 15-year-old English girl born into a rich family of the late nineteenth century, who travels to the Orient with her butler Chambellan in search of her brother George, who is said to have been executed for treason.\n\nOnce there, she meets the Barsac expedition and sets out on the trail of azurium, a mysterious substance capable of making machines fly, as well as mysterious brigands.",
     "fr": "Cette série raconte l'histoire de Jane Buxton, jeune fille anglaise de 15 ans née d'une riche famille de la fin du XIXe siècle, qui part en Orient aux côtés de son majordome Chambellan à la recherche de son frère George, lequel aurait été exécuté pour trahison.\n\nUne fois là-bas, elle rencontre l'expédition Barsac et se rend sur les traces de l'azurium, une mystérieuse substance capable de faire voler des machines, ainsi que de mystérieux brigands."
   },
   "type": "scripted",
@@ -1084,6 +1085,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

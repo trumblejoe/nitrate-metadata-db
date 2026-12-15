@@ -59,6 +59,7 @@
     "zh": "《阿基拉》（日語：アキラ，羅馬化：AKIRA）是一部日本漫畫家及動畫導演大友克洋於1988年推出的反烏托邦科幻動畫電影，改編自本人的同名原作漫画。故事設定在第三次世界大戰後2019年的都市「新東京」，講述了暴走族頭目金田正太郎在發現兒時朋友鐵雄經歷摩托車事故後獲得令人難以置信的超能力，最終在混亂和叛亂中走向失控的故事。"
   },
   "premise": {
+    "en": "On July 16, 1988, the city of Tokyo is annihilated by a gigantic explosion, which triggers a third world war.",
     "fr": "Le 16 juillet 1988, la ville de Tokyo est anéantie par une gigantesque explosion, qui déclenche une troisième guerre mondiale."
   },
   "release_dates": [
@@ -390,6 +391,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

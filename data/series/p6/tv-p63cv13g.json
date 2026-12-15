@@ -61,6 +61,7 @@
     "zh": "《十兵衛》（十兵衛ちゃん，Jūbei-chan） 是由大地丙太郎創作的日本動畫。十兵衛 變身前為菜之花自由，她是一名典型的女中學生。然而，當她戴上心形眼罩後，眼罩內的能量會使她變成第2代柳生十兵衛。"
   },
   "premise": {
+    "en": "The story is set off by a rivalry between two Japanese fencing schools: the Yagyu Jubei and the Ryujoji. The rivalry should have ended 300 years ago when the first school defeated the second, but the latter resolves to take revenge. Yagyū Jūbei Mitsuyoshi charges the samurai Koinosuke with finding who will succeed him and giving that person his eyepatch in order to pass on all his techniques.",
     "fr": "L'histoire est déclenchée par une rivalité entre deux écoles d'escrime japonaise : la Yagyu Jubei et la Ryujoji. La rivalité aurait dû s'achever il y a 300 ans lorsque la première école a battu la seconde, mais celle-ci établit de se venger. Yagyū Jūbei Mitsuyoshi charge le samourai Koinosuke de trouver qui lui succédera et de lui donner son cache-œil afin de lui transmettre toutes ses techniques."
   },
   "type": "scripted",
@@ -658,6 +659,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

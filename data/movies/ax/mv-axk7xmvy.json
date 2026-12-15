@@ -112,6 +112,7 @@
     "zh": "《阿黛尔的生活》（法語：La vie d'Adèle – Chapitres 1 & 2，英語：Blue is the Warmest Color） 是一部2013年法国电影，导演为阿布戴·柯西胥。根据朱莉·馬洛所著的法国绘画小说 Le Bleu Est Une Couleur Chaude（\"blue is a warm color\"）改编而成。影片入围第66屆坎城影展主竞赛单元，并获得金棕榈奖。本片被分级为NC-17。"
   },
   "premise": {
+    "en": "Adèle is a rather introverted final-year secondary school student on the literature track who likes to read. In class, the teacher discusses a passage from the classic La Vie de Marianne, by Marivaux, about meeting someone and falling in love. One day, she passes an older woman with short blue hair in the street. The attraction is immediate: they exchange a long look and turn around.",
     "fr": "Adèle est une lycéenne de première L, plutôt introvertie, qui aime lire. En cours, le professeur commente un passage du classique La Vie de Marianne, de Marivaux, sur la rencontre amoureuse. Un jour, elle croise dans la rue une femme plus âgée aux cheveux bleus courts. L'attirance est immédiate : elles échangent un long regard, se retournent."
   },
   "release_dates": [
@@ -538,6 +539,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

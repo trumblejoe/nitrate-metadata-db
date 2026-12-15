@@ -113,6 +113,7 @@
     "zh": "《模仿游戏》（英語：The Imitation Game，香港译《解码游戏》）是一部2014年英美合拍的历史剧情片。讲述英国数学家、逻辑学家、密码分析学家和计算机科学家艾伦·图灵在二战中帮助盟军破译纳粹德国的军事密码的真实故事。挪威导演莫腾·泰杜姆执导，编剧格雷厄姆·摩爾改编自安德魯·霍奇斯所写的传记《艾伦·图灵传：如谜的解谜者》（Alan Turing: The Enigma），英国演员本尼迪克特·康伯巴奇任男主角，其他主演包括凯拉·奈特莉、马修·古迪和马克·斯特朗。"
   },
   "premise": {
+    "en": "During the Second World War, the United Kingdom government recruits a group of scientists to decipher the Enigma code, used by German officers to send messages to submarines. Among the scientists is the mathematician Alan Turing, who cannot relate to his colleagues, but before long is leading the group in building a machine that analyzes all the variations of Enigma in time for the British to get ahead.",
     "fr": "En 1951, les inspecteurs Nock et Staehl sont responsables du dossier sur le cambriolage du domicile d'Alan Turing. Étonnés autant par le fait qu'il ne semble pas y avoir eu vol que par le fait que le professeur Turing semble souhaiter qu'ils évitent d'enquêter, ils fouillent alors le passé de celui-ci.",
     "pt": "Governo do Reino Unido arregimenta, durante a Segunda Guerra Mundial, uma turma de cientistas para decifrar o código Enigma, usado pelos oficiais alemães para enviar mensagens aos submarinos. Entre os cientistas está o matemático Alan Turing, que não consegue se relacionar com os colegas, porém em pouco tempo está liderando a turma na construção de uma uma máquina que analise todas as variações do Enigma a tempo de os britânicos se anteciparem."
   },
@@ -619,6 +620,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -101,6 +101,7 @@
     "zh": "《風流劍客走天涯》（英語：Tom Jones）是一部1963年托尼·理查德森导演的英国冒险喜剧片，改编自亨利·菲尔丁1749年的小说《湯姆·瓊斯》，亞伯特·芬尼主演。本片是历史上非常成功的一部喜剧片，获得了奥斯卡最佳影片等四个大奖。"
   },
   "premise": {
+    "en": "In the 18th century, an abandoned child is raised by an English nobleman. As an adult, Tom Jones becomes a womanising playboy. But when his guardian dies and he falls in love with Sophie, he finds himself obliged to change his behaviour.",
     "fr": "Les aventures d'un bâtard éduqué par un noble, dans la haute société britannique du XVIIIe siècle.",
     "pt": "No século XVIII, uma criança abandonada é criada por um nobre inglês. Quando adulto, Tom Jones torna-se um playboy mulherengo. Mas quando seu tutor morre e ele se apaixona por Sophie, vê-se obrigado a mudar o seu comportamento."
   },
@@ -461,6 +462,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

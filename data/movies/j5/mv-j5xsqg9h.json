@@ -115,6 +115,7 @@
     "zh": "《我是山姆》（英語：I Am Sam）是一部美國電影，潔西·尼爾森導演，西恩·潘、達可達·芬妮與蜜雪兒·菲佛主演的劇情片，在2001年上映。"
   },
   "premise": {
+    "en": "In 1993, Samuel Dawson (Sean Penn), a Starbucks employee with an intellectual disability (with autistic traits), becomes the single father of Lucy Diamond Dawson, named after the Beatles song Lucy in the Sky with Diamonds. The little girl's mother, a homeless woman whom Sam had taken in and with whom he had a sexual relationship, abandons them as they leave the maternity ward.",
     "fr": "En 1993, Samuel Dawson (Sean Penn), un employé de Starbucks ayant une déficience intellectuelle (avec des traits autistiques), devient le père célibataire de Lucy Diamond Dawson, du nom de la chanson des Beatles Lucy in the Sky with Diamonds. La mère de la petite fille, une SDF que Sam hébergeait et avec qui il a eu une relation sexuelle, les abandonne à la sortie de la maternité."
   },
   "release_dates": [
@@ -480,6 +481,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

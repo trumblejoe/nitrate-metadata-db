@@ -59,6 +59,7 @@
     "uk": "«Таємний агент Нікіта́» (фр. La Femme Nikita, досл. «Жінка [на ім'я] Нікіта») — канадський шпигунський трилер-драма з елементами наукової фантастики, створений Джоелом Сурноу та Робертом Кокраном на основі французького фільму «Нікіта» 1990 року."
   },
   "premise": {
+    "en": "A young woman, Nikita, is accused of a murder she did not commit; she is thus forced to work for the counter-terrorism section of a secret government agency.",
     "fr": "Une jeune femme, Nikita, est accusée d'un meurtre qu'elle n'a pas commis ; elle se voit ainsi contrainte de travailler pour la section antiterroriste d'une agence secrète gouvernementale."
   },
   "type": "scripted",
@@ -3347,6 +3348,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

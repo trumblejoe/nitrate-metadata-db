@@ -49,6 +49,7 @@
     "zh": "《向银河开球》（日語：銀河へキックオフ!!），日本放送協會电视动画作品，2012年4月开始在NHK BS Premium及NHK综合频道播出。改编自川端裕人的小说《银河的世界杯》，以少年足球为主题的体育动画。本篇放送结束后，还有J联盟选手出演的5分钟真人迷你节目《向银河开球!!～挑战J联盟选手～》。"
   },
   "premise": {
+    "en": "Shō Ōta, a 12-year-old boy, dreams of becoming a football champion. After his team, the Momoyama Predators, is disbanded for lack of members, he decides to try to enlist the former champion Misaki Shimizu as a coach. Together, they will recruit new players and form a new team.",
     "fr": "Shō Ōta, jeune garçon de 12 ans, rêve de devenir un champion de football. Après que son équipe, les Momoyama Predators, ait été dissoute faute de membres, il décide d'essayer d'enrôler l'ancienne championne Misaki Shimizu en tant qu'entraîneur. Ensemble, ils vont recruter de nouveaux joueurs et former une nouvelle équipe."
   },
   "type": "scripted",
@@ -1285,6 +1286,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

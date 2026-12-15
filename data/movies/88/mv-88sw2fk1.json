@@ -81,6 +81,7 @@
     "zh": "《禁忌的遊戲》（法語：Jeux interdits）是法國導演雷奈·克萊門特所執導的電影，於1952年上映，改編自佛蘭柯斯·波耶（Francois Boyer）的小說《禁忌的游戏》。電影以寫實主義手法描述了戰爭對小孩心靈的創傷，以及圍繞在成人世界之間的虛偽。"
   },
   "premise": {
+    "en": "During the exodus of 1940 in France, a convoy of civilians is bombed and strafed by German planes. Paulette, five years old, loses her parents and starts wandering the countryside, clutching her dog's corpse in her arms. In the woods, she meets Michel, a ten-year-old boy, who takes her to live at his parents' farm. Reluctant at first, Michel's father accepts Paulette's arrival, more out of fear that the Gouards, his neighbors and sworn enemies, might do so and gain some glory from it than out of charity.",
     "fr": "Au cours de l'exode de 1940 en France, un convoi de civils est bombardé et mitraillé par des avions allemands. Paulette, cinq ans, perd ses parents et se met à errer dans la campagne, serrant dans ses bras le cadavre de son chien. Dans les bois, elle rencontre Michel, un garçon de dix ans, qui l'emmène vivre dans la ferme de ses parents. Réticent au début, le père de Michel accepte l'arrivée de Paulette, plus par peur que les Gouard, ses voisins et ennemis jurés, le fassent et en tirent une quelconque gloire, que par charité.",
     "pt": "Em junho de 1940, durante a ocupação nazista, um comboio civil é metralhado. Paulette, uma menina de cinco anos, fica órfã e começa a vagar pelo campo, levando nos braços o corpo de seu cachorro. Ela encontra uma fazenda, onde é acolhida, e conhece Michel, um garoto de dez anos. Juntos eles enterram o cachorro."
   },
@@ -410,6 +411,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

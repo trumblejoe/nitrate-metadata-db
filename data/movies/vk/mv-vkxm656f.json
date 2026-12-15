@@ -201,6 +201,7 @@
     "zh": "《奇爱博士》（英語：Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb）是一部於1964年出品的英語黑色幽默電影，此電影為英國與美國合作出品，由斯坦利·库布里克（Stanley Kubrick）執導。該片还有一个较长的副题：「我如何学会停止恐惧并爱上炸弹（How I Learned to Stop Worrying and Love the Bomb）」。"
   },
   "premise": {
+    "en": "In the middle of the Cold War, General Jack D. Ripper of the U.S. Air Force, stricken with paranoid madness, orders the implementation of Plan R, meaning the dropping of atomic bombs by B-52s on the USSR, and then cuts himself off from all outside communication, thereby guaranteeing the execution of the principle of mutually assured destruction.",
     "fr": "En pleine guerre froide, le général Jack D. Ripper de l'U.S. Air Force, frappé de folie paranoïaque, ordonne la mise en application du Plan R, signifiant le largage de bombes atomiques par des B-52 sur l’URSS, puis se coupe de toute communication extérieure, garantissant ainsi l'exécution du principe de destruction mutuelle assurée.",
     "pt": "O General Ripper fica maluco e arma um plano para iniciar a Guerra Nuclear. Então as autoridades máximas dos Estados Unidos e da União Soviética tentam parar um avião-bombardeiro cuja tripulação recebera ordens de lançar uma bomba nuclear na Rússia."
   },
@@ -637,6 +638,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

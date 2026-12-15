@@ -107,6 +107,7 @@
     "zh": "《范海辛》（英語：Van Helsing，香港译《狙魔人》，新加坡、台湾译《凡赫辛》）是在2004年於美國上映，由史蒂芬·桑莫斯所編導的恐怖片。他借用傳統恐怖片的題材──例如吸血鬼、狼人與科學怪人等角色──並在電影裡融入大量的動作與冒險要素，這使得《凡赫辛》成為一部風格特異的電影作品。"
   },
   "premise": {
+    "en": "In 1887, in Transylvania, Dr. Victor Frankenstein, helped by his assistant Igor and Count Dracula, creates a creature. As an angry mob of villagers storms the castle where they are conducting their experiment, the vampire reveals his true intentions to the scientist, whom he ends up killing, while the creature manages to flee to an old mill with the body of its creator. The mob burns the mill, apparently killing the creature.",
     "fr": "En 1887, en Transylvanie, le Dr Victor Frankenstein, aidé de son assistant Igor et du Comte Dracula, crée une créature. Alors qu'une foule de villageois enragée prend d'assaut le château où ils mènent leur expérience, le vampire révèle ses véritables intentions au savant qu'il finit par tuer, tandis que la créature parvient à s'enfuir vers un vieux moulin avec le corps de son créateur. La foule brûle le moulin, semblant ainsi tuer la créature.",
     "pt": "O famoso monstro e assassino Gabriel Van Helsing é mandado para a Transilvânia para ajudar o último da linhagem dos Valerious em derrotar o Conde Drácula. Anna Valerious conta que Drácula formou uma aliança profana com o monstro do Dr. Frankenstein e está impondo uma maldição sobre sua família. Anna e Van Helsing estão determinados a destruir seu inimigo em comum, mas descobrem alguns segredos perturbadores ao longo do caminho."
   },
@@ -535,6 +536,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

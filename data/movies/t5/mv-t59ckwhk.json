@@ -105,6 +105,7 @@
     "zh": "《霍比特人：史矛革之战》（英語：The Hobbit: The Desolation of Smaug）是一部2013年古典奇幻冒险電影，为新西兰导演彼得·杰克逊所执导的霍比特人电影系列的第二部作品，前部为《霍比特人：意外旅程》。讲述哈比人比尔博·巴金斯继续与众人一同前往孤山寻找恶龙史矛革、并与之展开初次较量的冒险故事。2013年12月全球上映。"
   },
   "premise": {
+    "en": "On a journey to Bree, Thorin Oakenshield is approached by Gandalf at the Prancing Pony inn. The wizard informs the dwarf that a price has been put on his head by a dispatch written in the Black Speech and urges him to recover the Arkenstone, guarded by Smaug in Erebor, in order to unite the Dwarf Kingdoms. He also suggests to him that he will need a burglar for this.",
     "fr": "Lors d'un voyage à Bree, Thorin Écu-de-Chêne est abordé par Gandalf à l'auberge du Poney Fringant. Le magicien informe le nain que sa tête a été mise à prix via une dépêche rédigée en Noir Parler et le pousse à récupérer l'Arkenstone, gardée par Smaug à Erebor, pour unifier les Royaumes Nains. Il lui suggère aussi qu'il aurait besoin pour cela d'un cambrioleur."
   },
   "release_dates": [
@@ -638,6 +639,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

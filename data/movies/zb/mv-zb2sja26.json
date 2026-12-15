@@ -83,6 +83,7 @@
     "zh": "《教宗選戰》（英語：Conclave）是一部2024年英美懸疑驚悚片，由爱德华·贝尔格執導，彼特·史卓翰編寫劇本，改編自羅伯特·哈里斯的2016年小說《祕密會議》。電影主演陣容包括雷夫·范恩斯、史丹利·圖奇、約翰·李斯高、沙吉奧·卡斯特里圖和伊莎貝拉·羅塞里尼，講述多馬·勞倫斯（雷夫·范恩斯飾演）組織了一次教宗选举來選舉下任教宗，並開始調查每位候選人的秘密及醜聞。"
   },
   "premise": {
+    "en": "As the pope has just died of a heart attack, Cardinal Thomas Lawrence, dean of the College of Cardinals, is tasked, despite his reluctance, with overseeing the conclave that will choose the successor of the deceased pontiff.\n\nThe College is surprised by the arrival of Vincent Benítez, a Mexican freshly arrived from Kabul who has done missionary work in war zones. The latter claims that the late pope secretly named him a cardinal. After verification, Cardinal Lawrence accepts his participation in the conclave.",
     "fr": "Alors que le pape vient de mourir d'une crise cardiaque, le cardinal Thomas Lawrence, doyen du Collège des cardinaux, est chargé de superviser le conclave qui permettra de désigner le successeur du défunt pontife, malgré ses réticences.\n\nLe Collège est surpris par l'arrivée de Vincent Benítez, un Mexicain fraîchement arrivé de Kaboul et qui a effectué un travail missionnaire dans des zones de guerre. Ce dernier affirme que le défunt pape l'a secrètement nommé cardinal. Après vérification, le cardinal Lawrence accepte sa participation au conclave."
   },
   "release_dates": [
@@ -560,6 +561,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

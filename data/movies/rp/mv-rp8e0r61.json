@@ -80,6 +80,7 @@
     "zh": "《假面》（瑞典語：Persona）是瑞典导演英格玛·伯格曼的电影作品，发行于1966年，由Bibi Andersson 和麗芙·烏曼主演。"
   },
   "premise": {
+    "en": "This is a synopsis, a summary of the script; a large number of shots are not mentioned. The length of what follows tends to convey the complexity of the film. This synopsis describes the 1 h 20 version, but versions of 80 or 84, even 85 minutes, are very often cited.",
     "fr": "Il s'agit d'un synopsis, un résumé du scénario ; un grand nombre de plans n'est pas évoqué. La longueur de ce qui suit tend à restituer la complexité du film. Ce synopsis décrit la version de 1 h 20, mais les versions de 80 ou 84, voire 85 minutes, sont très souvent citées."
   },
   "release_dates": [
@@ -356,6 +357,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

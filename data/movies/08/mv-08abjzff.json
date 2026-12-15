@@ -106,6 +106,7 @@
     "zh": "《森林保衛戰》（英語：Over the Hedge），是一部2006年美國電腦動畫片，由夢工廠製作。2006年5月19日於美國上映。內容改編自聯合媒體所出版之同名漫畫。Tim Johnson和Karey Kirkpatrick兩人執導，製作人則為Bonnie Arnold。影片分級為普遍級。此乃派拉蒙影业发行的首部梦工厂动画作品。"
   },
   "premise": {
+    "en": "In Indiana, Riton, a hungry raccoon, decides to burgle the cave of Vincent, a black bear, after failing to get at a bag of chips stuck in a vending machine.",
     "fr": "Dans l’Indiana, Riton, un raton laveur affamé, décide de cambrioler la caverne de Vincent, un ours noir, après avoir échoué à accéder à un paquet de chips coincé dans un distributeur."
   },
   "release_dates": [
@@ -455,6 +456,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

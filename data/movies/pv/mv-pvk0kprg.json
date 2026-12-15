@@ -70,6 +70,7 @@
     "zh": "《空軍一號》（英語：Air Force One）是1997年上映的美國動作電影，由哈里森·福特、蓋瑞·歐德曼、葛倫·克蘿絲及溫蒂·克魯森等人主演，導演是沃夫岡·彼得森，編劇為安德鲁·W·馬洛。劇情講述總統專機空軍一號遭到哈薩克恐怖分子挾持，留在飛機上的美國總統本人因為家人也遭挾持，被迫成為孤膽英雄來奪回飛機。"
   },
   "premise": {
+    "en": "General Ivan Radek, dictator of the \"terrorist regime\" of Kazakhstan, is captured during a joint Russian-American operation by the Spetsnaz and Delta Force. Three weeks later, the President of the United States, James Marshall, is invited to a dinner in Moscow, where he gives a speech announcing, moved by the refugee camps, that he is ending diplomacy and will confront \"murderous regimes\" directly without waiting for the security of the United States to be compromised. Then he boards Air Force One with his cabinet, his advisers, his wife, Grace, and his daughter, Alice.",
     "fr": "Le général Ivan Radek, dictateur du « régime terroriste » du Kazakhstan, est capturé au cours d'une opération russo-américaine conjointe des Spetsnaz et de la Delta Force. Trois semaines plus tard, le président des États-Unis James Marshall est invité à un dîner à Moscou, où il fait un discours annonçant, ému par les camps de réfugiés, qu'il arrête la diplomatie et qu'il affrontera directement les « régimes meurtriers » sans attendre que la sécurité des États-Unis soit compromise. Puis, il rejoint Air Force One en compagnie de son cabinet, ses conseillers, son épouse, Grace, et sa fille, Alice.",
     "pt": "De visita à Rússia, o presidente estadunidense faz questão de não quebrar uma regra de ouro dos Estados Unidos: nunca ceder às exigências de terroristas. No discurso, ele critica o comportamento do seu país natal que, em virtude da burocracia lenta e da diplomacia, assiste de forma passiva um ditador do Cazaquistão a explorar e matar o próprio povo, que de seguida acaba por ser preso com a ajuda dos Estados Unidos."
   },
@@ -495,6 +496,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

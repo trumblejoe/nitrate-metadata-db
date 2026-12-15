@@ -72,6 +72,7 @@
     "zh": "《奧本海默》（英語：Oppenheimer）是一部2023年美英合拍的傳記驚悚片，由克里斯多福·諾蘭編劇和執導，改編自凱·柏德和馬丁·J·薛文撰寫的2005年傳記《奥本海默传》（American Prometheus），劇情講述了美國理論物理學家羅伯特·歐本海默參與研製原子彈的過程；主要演員包括席尼·墨菲、艾蜜莉·布朗、麥特·戴蒙及小勞勃·道尼。"
   },
   "premise": {
+    "en": "In 1926, the 22-year-old doctoral student J. Robert Oppenheimer studies with the experimental physicist Patrick Blackett at the Cavendish Laboratory in Cambridge. After a long time away from home and suffering from anxiety as a result of his work in the laboratory, Oppenheimer leaves a poisoned apple for the demanding Blackett, but retrieves it from the hands of the visiting scientist Niels Bohr, who is impressed enough by his intellect to recommend that he study theoretical physics in Germany, where Oppenheimer completes his PhD studies. Later, he meets the theoretical physicist Werner Heisenberg at a conference in Switzerland.",
     "pt": "Em 1926, o estudante de doutorado J. Robert Oppenheimer, de 22 anos, estuda com o físico experimental Patrick Blackett no Laboratório Cavendish, em Cambridge. Após muito tempo longe de seu lar e sofrendo de ansiedade em decorrência do trabalho no laboratório, Oppenheimer deixa para o exigente Blackett uma maçã envenenada, porém, a recupera das mãos do cientista visitante Niels Bohr, que fica impressionado o suficiente com seu intelecto para recomendar que ele estude física teórica na Alemanha, onde Oppenheimer completa seus estudos do PhD. Mais tarde, conhece o físico teórico Werner Heisenberg em uma conferência na Suíça."
   },
   "release_dates": [
@@ -588,6 +589,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

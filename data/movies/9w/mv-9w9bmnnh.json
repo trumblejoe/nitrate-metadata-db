@@ -80,6 +80,7 @@
     "zh": "《巴黎，德州》（英語：Paris, Texas）是德國導演文·溫德斯於1984年所執導的公路電影，電影配樂由藍調歌手雷·庫德演奏，劇情主要是講述一位失憶的男子（崔維斯）獨自在沙漠中行走被發現，因此與失聯已久的弟弟連絡上，進而引發他追尋過去。本片獲選為第37屆坎城影展正式競賽，最終評審團無異議頒予金棕櫚獎。"
   },
   "premise": {
+    "en": "Paris, Texas tells the story of Travis, a man who, after having been missing for more than four years, is found again by his brother Walt in a hospital in the desert region of Texas, near the border with Mexico. Ragged and suffering from amnesia, he is taken by Walt to his home in Los Angeles, where he is reunited with Hunter, his seven-year-old son who was abandoned by his mother, Jane. Initially strangers, Travis and Hunter begin a rapprochement that culminates in a great friendship and also in the secret desire to find Jane again and rebuild their true family.",
     "fr": "Comme poussé par une idée fixe, Travis Henderson marche seul dans le désert du Texas. Il cherche sans succès de l'eau, arrive finalement dans un bar isolé et y perd connaissance. Il est recueilli par un médecin qui trouve sur lui une carte avec le numéro de téléphone de son frère, Walt Henderson. Celui-ci fait le trajet depuis Los Angeles pour le retrouver. Travis n'avait plus donné signe de vie depuis quatre ans.",
     "pt": "Paris, Texas conta a história de Travis, um homem que, depois de estar desaparecido por mais de quatro anos, é reencontrado pelo irmão Walt num hospital na região desértica do Texas, próximo à fronteira com o México. Maltrapilho e com amnésia, é levado por Walt para a sua casa em Los Angeles, onde reencontra Hunter, seu filho de sete anos que foi abandonado pela mãe, Jane. Inicialmente estranhos, Travis e Hunter iniciam uma reaproximação que culmina numa grande amizade e também no desejo secreto de reencontrar Jane e reconstruir sua verdadeira família."
   },
@@ -460,6 +461,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

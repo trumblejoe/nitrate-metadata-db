@@ -60,6 +60,7 @@
     "ru": "Adventures of the Little Koala (яп. コアラボーイコッキィ Приключения маленькой коалы) — японский аниме-сериал, созданный телестудией Tohokushinsha Film Corporation. Мультфильм предназначен для детской аудитории. Впервые трансляция серий началась по японскому каналу TV Tokyo 4 октября 1984 года и шла до 28 марта 1985 года. В США сериал показывали по каналу Nickelodeon с 1987 по 1994 год. Мультфильм также показывали в Греции, Италии, Франции, Великобритании и во многих арабских странах. На английский и французский мультфильм был переведён канадской компанией Cookie Jar Group."
   },
   "premise": {
+    "en": "Robin, an intelligent and athletic koala, has various adventures with his friends and family.",
     "fr": "Robin, un koala intelligent et athlétique, a vécu diverses aventures avec ses amis et sa famille."
   },
   "type": "scripted",
@@ -1203,6 +1204,10 @@
     },
     "overview.ru": {
       "source": "wikipedia:ru"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

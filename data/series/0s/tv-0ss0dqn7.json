@@ -87,6 +87,7 @@
     "zh": "《機甲創世記》（日語：機甲創世記モスピーダ）是自1983年10月2日至1984年3月25日間於日本富士電視台播出的25集機器人動畫。之後於1985年美國的金和聲（HARMONY GOLD）公司買下其版權，被囊括進與龍之子所持的另外兩部科幻作品，重新改編成《太空堡垒》系列中的第三部份。台灣則於1986年（民國75年）間由中視引進，在每週五（1月24日至2月28日）、週三（3月5日至7月9日）下午6:00～6:30首播『原作』版本，並在1996年至1998年間於衛視中文台再度多次播出，近年來更自2007年12月11日開始於中華電信MOD平台上的靖天卡通台再度重播。"
   },
   "premise": {
+    "en": "In 2050, Earth is invaded by extraterrestrials, the Inbits. Humans, based on Mars, try to regain control of the blue planet. In 2083, during a raid that goes wrong, the soldier Stick Bernard crashes on the South American continent, which he does not know. He joins a band of resistance fighters and tries to lead the fight on Earth, setting out in search of Reflex Point, the Inbits' base in North America…",
     "fr": "En 2050, la Terre est envahie par des extraterrestres, les Inbits. Les humains, basés sur Mars, essayent de reprendre le contrôle de la planète bleue. En 2083, au cours d'un raid qui tourne mal, le soldat Stick Bernard s'écrase sur le continent sud-américain, qu'il ne connaît pas. Il se joint à une bande de résistants et essaye de mener le combat sur Terre, en partant à la recherche de Point Réflexe, la base des Inbits en Amérique du Nord…"
   },
   "type": "scripted",
@@ -943,6 +944,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

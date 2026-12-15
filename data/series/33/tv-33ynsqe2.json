@@ -94,6 +94,7 @@
     "zh": "《睡衣香蕉人》（Bananas in Pyjamas），是一部澳大利亞的兒童電視節目，於1992年7月20日在澳大利亞廣播公司（ABC）首播。該節目將播放權出售到不同的國家並將其配音成不同的語言。在美國，標題中「睡衣」的英文被修改為美式的拼法「Pajamas」。"
   },
   "premise": {
+    "en": "B1 and B2, two anthropomorphic bananas, live in the same neighbourhood as Anne, Loulou and Martin, three teddy bears. The neighbourhood is a cul-de-sac called Cuddles Avenue. The bananas live next to the beach and work as lifeguards, while the bears live nearby and look after the park. They like to eat honey cakes and yellow jelly.",
     "fr": "B1 et B2, deux bananes anthropomorphes, vivent dans le même quartier que Anne, Loulou et Martin, trois ours en peluche. Ce quartier est un cul-de-sac appelé l'Avenue des Câlins. Les bananes vivent à côté de la plage et travaillent comme surveillants, les ours habitent à côté et s'occupent du parc. Ils aiment manger des gâteaux au miel et de la gelée jaune."
   },
   "type": "scripted",
@@ -3990,6 +3991,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

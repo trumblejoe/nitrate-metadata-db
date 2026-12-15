@@ -80,6 +80,7 @@
     "zh": "《人造意識》（英語：Ex Machina）是2015年英美科幻片，由亚力克斯·嘉兰自編自導，多姆納爾·格里森、奧斯卡·伊薩克與艾莉西亞·薇坎德領銜主演。本片講述了一則關於人工智慧的科幻驚悚故事，資訊公司的員工嘉立（格里森飾演）獲邀到公司創辦人納森（伊薩克飾演）的別墅住一周，然而別墅其實是納森的秘密研究室。納森將新研發的女性人工智慧「艾娃」（薇坎德飾演）展示給嘉立看，並請他幫忙鑑定這個人工智慧是否夠有人類心智。"
   },
   "premise": {
+    "en": "Caleb, 26, is a programmer at one of the largest computer companies in the world. He wins an internal competition to spend a week in a secluded mountain location belonging to Nathan, the reclusive CEO of his company, who enjoys the fortune he made from a revolutionary search engine.",
     "fr": "Caleb, 26 ans, est programmeur dans l'une des plus importantes entreprises d'informatique au monde. Il gagne un concours interne pour passer une semaine dans un lieu retiré en montagne appartenant à Nathan, le PDG solitaire de son entreprise qui jouit de sa fortune gagnée grâce à un moteur de recherche révolutionnaire."
   },
   "release_dates": [
@@ -495,6 +496,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

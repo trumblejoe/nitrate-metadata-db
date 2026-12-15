@@ -72,6 +72,7 @@
     "zh": "《生命中的美好缺憾》（英語：The Fault in Our Stars）是一部2014年的美國青春浪漫劇情電影，由约什·布恩執導，改编自2012年約翰·格林的同名小說。電影由莎蓮·活莉、安索·果特及奈特·沃爾夫主演，並由蘿拉·鄧恩、山姆·特拉梅爾及威廉·達佛擔任配角。莎蓮·活莉飾演16歲的罹癌少女Hazel Grace Lancaster，被父母及醫生強迫參加青少年癌友的互助組織，在那裡她很快認識另一位癌症患者Augustus Waters（安索·果特飾）並跟他相戀的故事。"
   },
   "premise": {
+    "en": "Hazel Grace Lancaster, a 16-year-old teenager living in Indianapolis, is fighting thyroid cancer that has spread to her lungs. Her mother, Frannie, worried about her morale, encourages her to join a support group for young patients. At one of these meetings, Hazel meets Augustus \"Gus\" Waters, a charismatic former basketball player in remission from an osteosarcoma that cost him a leg. He is there to support his friend Isaac, who has eye cancer.",
     "fr": "Hazel Grace Lancaster, une adolescente de 16 ans vivant à Indianapolis, lutte contre un cancer de la thyroïde qui s'est propagé à ses poumons. Sa mère, Frannie, inquiète pour son moral, l'encourage à rejoindre un groupe de soutien pour jeunes malades. Lors d'une de ces réunions, Hazel fait la connaissance d'Augustus \"Gus\" Waters, un ancien basketteur charismatique en rémission d'un ostéosarcome qui lui a coûté une jambe. Il est présent pour soutenir son ami Isaac, atteint d'un cancer des yeux."
   },
   "release_dates": [
@@ -460,6 +461,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

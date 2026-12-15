@@ -46,6 +46,7 @@
     "zh": "《勇者斗恶龙》（日語：ドラゴンクエスト）是由日本富士电视台于1989年开始播放的电视动画，动画以同名电子游戏为基础创作。动画共两部43话，第一部共32话，由1989年12月放送至1990年9月，第二部共11话，由1991年1月放送至4月。动画于2006年10月10日以DVD形式发行，并配有副标题“勇者阿贝尔传说”（勇者アベル伝説）。动画由Saban Entertainment进行英文化，并只在美国放送了13集。"
   },
   "premise": {
+    "en": "In the world of Aliahan, Abel and his friend Tiara set out on an adventure. Their journey will lead to a face-to-face encounter with Baramos.",
     "fr": "Dans le monde d'Aliahan, Abel et son amie Tiara partent à l'aventure. Leur périple débouchera sur un face-à-face avec Baramos."
   },
   "type": "scripted",
@@ -170,6 +171,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

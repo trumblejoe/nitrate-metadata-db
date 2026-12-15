@@ -92,6 +92,7 @@
     "zh": "《咪姆》（ミームいろいろ夢の旅），是一部1983年–1985年间由日本TBS电视台播放的科普动画片。 由日本动画公司(Nippon Animation)制作，该片以咪姆，这位虚拟的、来自计算机世界中的电子妖精为主角，通过她和剧中其他少年少女们在历史长河中、在日常生活的种种经历和冒险，以非常亲近和浅显易懂的方式向观众们讲述着一个个大到人类发明史、未来科学展望，小到日常生活常识的故事。原定计划只播出半年，但是在播放过程中受到了越来越多的好评，于是播放被一次次延长，内容和人物上发生了相应的变更。截至1985年9月29日，共播出127集，外加2集实写版。"
   },
   "premise": {
+    "en": "In the various episodes, two children (named Alex and Zoé in the French version) question their computer. It materialises in the form of a pink creature, Ordy, who then explains scientific phenomena to them, the genesis of an invention or a discovery. In other episodes, Ordy is questioned by a group of seven friends, each with a different character and appearance.",
     "fr": "Dans les différents épisodes, deux enfants (prénommés Alex et Zoé dans la version française) interrogent leur ordinateur. Celui-ci se matérialise sous la forme d'une créature rose, Ordy qui leur explique alors les phénomènes scientifiques, la genèse d'une invention ou d'une découverte. Dans d'autres épisodes, Ordy est interrogée par un groupe de sept amis, chacun au caractère et physique différent."
   },
   "type": "scripted",
@@ -299,6 +300,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -62,6 +62,7 @@
     "zh": "《快克殺手》（英語：Crank）是一部2006年美國動作片，由馬克·奈維代和布萊恩·泰勒共同執導和編劇，同時也是兩人的導演處女作；主演包括傑森·史塔森、艾咪·史瑪特和霍塞·帕布羅·坎蒂羅。故事描述洛杉磯的英國殺手契夫·切里奧斯（Chev Chelios，史塔森飾演）遭人下毒，使得他必須不斷地讓體內的腎上腺素流動，以維持生命。他為此透過吸毒和打架等方法來實現這一點，同時他也得找出陷害自己的人。"
   },
   "premise": {
+    "en": "Chev Chelios (Jason Statham) is a professional assassin who has been poisoned. He cannot let the adrenaline level in his body drop, otherwise he will die. He then enters a real race against time to take revenge and, who knows, find a cure for his problem.",
     "fr": "Tueur à gages, Chev Chelios apprend que son rival Verona lui a injecté un poison qui bloque les récepteurs d'adrénaline. Pour survivre, Chev doit être en perpétuel mouvement, car si son taux d'adrénaline diminue trop, son cœur risque de s'arrêter.",
     "pt": "Chev Chelios (Jason Statham) é um assassino profissional que foi envenenado. Ele não pode deixar a taxa de adrenalina em seu corpo baixar, caso contrário morrerá. Ele entra então, numa verdadeira corrida contra o tempo para se vingar e, quem sabe, encontrar a cura para seu problema."
   },
@@ -434,6 +435,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

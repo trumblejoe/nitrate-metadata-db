@@ -123,6 +123,7 @@
     "zh": "《虎口脱险》（法語：La Grande Vadrouille），1966年出品的法国喜剧电影，讲述1942年英国空军一架轰炸机在巴黎上空被击中，机上乘员在几名巴黎市民的帮助下突破德国纳粹占领军的重重围追堵截，成功逃出法国的故事。该片在法国获得最高票房纪录（1727万人次观影），并一直保持到1997年美国电影《泰坦尼克号》，国产片票房纪录直到2008年才被《欢迎来到北方》打破。目前是法国国产片票房第三名。"
   },
   "premise": {
+    "en": "In 1942, during the Occupation, a British bomber with a crew of five men is shot down over Paris by the Flak, on its return from an air raid. Its occupants parachute out, arranging to meet at the Turkish baths at the Grand Mosque of Paris. Two are taken prisoner, the other three manage to escape the Germans. The first, Sir Reginald Brook, alias Big Moustache, lands in the seal pool of the Vincennes zoo. The zoo's director keeps his parachute for him and provides him with civilian clothes so that he can go to the Turkish baths without attracting attention, while advising him to shave off his moustache.",
     "fr": "En 1942, pendant l'Occupation, un bombardier britannique embarquant cinq hommes d'équipage est abattu au-dessus de Paris par la Flak, lors d'un retour d'assaut aérien. Ses occupants sautent en parachute en se donnant rendez-vous aux bains turcs à la Grande mosquée de Paris. Deux sont faits prisonniers, les trois autres parviennent à échapper aux Allemands. Le premier, Sir Reginald Brook, alias Big Moustache, atterrit dans le bassin aux phoques du zoo de Vincennes. Le directeur du zoo lui garde son parachute et lui fournit des vêtements civils pour qu'il aille aux bains turcs sans attirer l'attention, tout en lui conseillant de raser sa moustache."
   },
   "release_dates": [
@@ -485,6 +486,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

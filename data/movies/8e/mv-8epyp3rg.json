@@ -182,6 +182,7 @@
     "zh": "《罗生门》（日語：羅生門）是一部1950年上映的日本心理惊悚时代剧电影，由黑泽明执导，并与橋本忍共同编剧。影片由三船敏郎、京町子、森雅之和志村喬主演，讲述了不同人物对一名武士在森林中被谋杀一事的种种描述。其情节和人物改编自芥川龙之介的短篇小说《竹林中》，而片名及故事框架则取自芥川龙之介的另一篇小说《罗生门》。电影的绝大部分元素出自原著，包括武士通过神道教巫女附体发言、游方法师、森林中的强盗、对妻子的侵犯，以及众人通过撒谎来粉饰自我、讲述不实事件的经过等。"
   },
   "premise": {
+    "en": "In Japan at the end of the Heian period (794-1185), four people present markedly different versions of the same drama: the death by bladed weapon of a samurai following the rape of his wife, at the end of an ambush set by a bandit. The wife then took refuge in a monastery.\n\nThe case is recounted in the strange and ghostly setting of the Rashō gate (gate of Life), a splendid building ruined by war, where three common men have taken shelter from a torrential rain: a woodcutter, a monk and a passerby.",
     "fr": "Dans le Japon de la fin de l'époque de Heian (794-1185), quatre personnes présentent des versions sensiblement différentes d'un même drame : la mort par arme blanche d'un samouraï consécutive au viol de son épouse, au terme d'une embuscade tendue par un brigand. L'épouse s'est réfugiée ensuite dans un monastère.\n\nL'évocation du cas se fait dans le cadre étrange et fantomatique de la porte Rashô (porte de la Vie), un édifice splendide mais ruiné par la guerre, où trois hommes du commun se sont abrités d'une pluie diluvienne : un bûcheron, un moine et un passant.",
     "pt": "No Japão do século XI, um lenhador, um camponês e um sacerdote abrigam-se de uma forte tempestade nas ruínas do Portão de Rashomon. O sacerdote então começa a contar sobre um julgamento no qual foi testemunha, de um bandido que estuprara uma mulher e assassinara o marido dela. Nesse julgamento, os depoimentos são conflitantes, pondo em choque a verdade de cada um."
   },
@@ -564,6 +565,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -82,6 +82,7 @@
     "zh": "《十诫》（英語：The Ten Commandments）是1956年派拉蒙电影公司制作的一部史诗电影，故事取材自《旧约圣经》的《出埃及記》，講述猶太先知摩西领导以色列人出走埃及，並於接受上帝耶和华颁布的“十诫”的故事。"
   },
   "premise": {
+    "en": "The film recounts the liberation of the Hebrews enslaved in Egypt, as related in the Old Testament.\n\nMoses, saved from the waters, is raised at the court of Pharaoh Sethi I with the future Ramses II, on whom he will unleash the ten plagues of Egypt to force him to free his people. On the way, God gives him the tablets of the law and Moses leads his people to the promised land.",
     "fr": "Le film raconte la libération des Hébreux esclaves en Égypte, telle qu'elle est relatée dans l'Ancien Testament.\n\nMoïse, sauvé des eaux, est élevé à la cour du Pharaon Sethi Ier avec le futur Ramsès II, sur lequel il déclenchera les dix plaies d'Égypte pour le forcer à libérer son peuple. En chemin, Dieu lui remet les tables de la loi et Moïse conduit son peuple à la terre promise."
   },
   "release_dates": [
@@ -510,6 +511,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

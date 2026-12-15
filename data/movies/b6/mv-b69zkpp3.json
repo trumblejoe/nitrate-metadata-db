@@ -78,6 +78,7 @@
     "zh": "《十二猴子》（英語：12 Monkeys），是1995年的一部美国科幻电影，由泰利·基咸執導，故事創作靈感來自1962年克里斯·馬克的經典法國短片《堤》（La Jetée）。這是一部關於時間旅行、記憶和夢、病毒與世界末日的科幻電影。"
   },
   "premise": {
+    "en": "In the year 2035, the surface of the Earth has become uninhabitable for humanity. A deadly virus of unknown origin wiped out 5 billion people in 1997 and forced the survivors, 1% of the world's population, to live underground to avoid contamination. In an attempt to find a cure, the scientists of the future use prisoners and send them into the past to gather information about the virus. Once sent into the past, and in order to communicate with the future, the prisoners dial a number and leave a message on a voicemail that will be listened to in 2035.",
     "fr": "En l'an 2035, la surface de la Terre est devenue invivable pour l'humanité. Un virus mortel d'origine inconnue a éradiqué 5 milliards d'humains en 1997 et a contraint les survivants — 1 % de la population mondiale — à vivre sous terre pour éviter leur contamination. Pour tenter de trouver un remède, les scientifiques du futur utilisent des prisonniers et les envoient dans le passé pour recueillir des informations sur le virus. Une fois envoyés dans le passé, et afin de communiquer avec le futur, les prisonniers composent un numéro et laissent un message sur une boîte vocale qui sera écoutée en 2035.",
     "pt": "Um vírus terrível e sem antídoto assola a Terra em 1996, ceifando vidas por várias gerações. Na década de 2030, as pessoas buscam refúgio em abrigos subterrâneos. Acreditando ter condições de encontrar a cura, cientistas enviam voluntários ao passado para colher amostras do vírus; porém algo dá errado e eles vão parar em 1990."
   },
@@ -475,6 +476,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

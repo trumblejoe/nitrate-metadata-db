@@ -132,6 +132,7 @@
     "zh": "《第三集中營》（英語：The Great Escape）是美國在1963年上映的一部電影，導演是約翰·司圖加，主演包括史提夫·麥昆、詹士·加纳、查理士·布朗遜、占士·高賓、李察·艾登堡祿。該電影改編自保羅·布里克希爾於1950年出版的同名書籍，是二戰期間的真實故事，描述一班美國陸軍航空軍及英國皇家空軍戰俘從德軍在波蘭的戰俘營逃走的故事。劇中角色大多取自真實人物，有些角色則為數個真實人物的集合。劇中許多逃脫的細節有經修改，其中美國人角色在逃脫計畫階段與實際逃脫的部分大多為虛構。"
   },
   "premise": {
+    "en": "In 1943, during the Second World War, British, Canadian, Australian, Polish and American airmen who have already tried to escape are gathered in a Luftwaffe prisoner-of-war camp, Stalag Luft III.\n\nThe prisoners take advantage of their relatively comfortable living conditions to organize a mass escape, planned for 250 people, through three tunnels. Seventy-six of them manage to escape through the tunnel “Harry” before the alarm is raised. Of the seventy-six escapees, fifty are executed by the Gestapo, about ten are brought back alive to the camp and only a handful manage to escape abroad.",
     "fr": "En 1943, durant la Seconde Guerre mondiale, des aviateurs britanniques, canadiens, australiens, polonais et américains qui ont déjà essayé de s'évader sont regroupés dans un camp de prisonniers de la Luftwaffe, le Stalag Luft III.\n\nLes prisonniers profitent alors de leurs conditions de vie relativement confortables pour organiser une fuite collective, prévue pour 250 personnes, via trois tunnels. Soixante-seize d'entre eux réussissent à s'enfuir via le tunnel « Harry » avant que l'alerte ne soit donnée. Sur les soixante-seize évadés, cinquante sont exécutés par la Gestapo, une dizaine sont ramenés vivants au camp et seule une poignée parviennent à s'échapper à l'étranger."
   },
   "release_dates": [
@@ -504,6 +505,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

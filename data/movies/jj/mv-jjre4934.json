@@ -152,6 +152,7 @@
     "zh": "《革命前夕的摩托車日記》（西班牙語：Diarios de motocicleta）是一部上映于2004年的西班牙語電影，由巴西導演華特·沙勒斯執導，根据切·格瓦拉的同名日记改编。"
   },
   "premise": {
+    "en": "Che Guevara (Gael García Bernal) was a young medical student who, in 1952, decides to travel around South America with his friend Alberto Granado (Rodrigo de La Serna). The trip is made on a La Poderosa motorcycle, which is not actually that powerful and breaks down after 8 months. They then continue their journey by hitchhiking and walking, always discovering new places. However, when they reach Machu Picchu, the pair come across a leper colony and begin to question the validity of the region's economic progress, which benefits only a small part of the population.",
     "fr": "Le 4 janvier 1952, Alberto Granado, biochimiste de presque 30 ans, et Ernesto Guevara, âgé de 23 ans, bientôt 24, et prochainement diplômé de médecine, quittent Buenos Aires pour un long périple à travers l'Amérique du Sud qui doit leur faire traverser l'Argentine, le Chili, le Pérou, la Colombie et atteindre Caracas en quatre mois et demi, à temps pour l'anniversaire de Granado. Ils sont équipés pour cela d'une vieille moto (une Norton 500 cm3) datant de 1939, surnommée \" La Puissante \" (La Poderosa en espagnol).",
     "pt": "Che Guevara (Gael García Bernal) era um jovem estudante de medicina que, em 1952, decide viajar pela América do Sul com seu amigo Alberto Granado (Rodrigo de La Serna). A viagem é realizada em uma moto La Poderosa, que na verdade não é tão poderosa assim e acaba quebrando após 8 meses. Eles então passam a seguir viagem através de caronas e caminhadas, sempre conhecendo novos lugares. Porém, quando chegam a Machu Pichu, a dupla conhece uma colônia de pessoas com hanseníase e passam a questionar a validade do progresso econômico da região, que privilegia apenas uma pequena parte da população."
   },
@@ -569,6 +570,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

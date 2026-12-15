@@ -25,6 +25,7 @@
     "sv": "The Mongoose är en kommande amerikansk actionthrillerfilm som har premiär den 30 oktober 2026. Den är regisserad av Mark Vanselow efter ett manus skrivet av Thompson Evans."
   },
   "premise": {
+    "en": "Ryan \"Fang\" Flanagan is a decorated war hero. Accused of a crime he did not commit, the veteran now has nothing left to lose. Aboard a Ford Mustang Shelby Cobra GT, he sets off across the country, pursued by law enforcement and by mobsters. Fang will get help from members of his former special forces battalion. As the events are broadcast on television, he gains more and more support from the public.",
     "fr": "Ryan « Fang » Flanagan est un héros de guerre décoré. Accusé d'un crime qu’il n’a pas commis, le vétéran n'a désormais plus rien à perdre. À bord d'une Ford Mustang Shelby Cobra GT, il se lance à travers le pays, poursuivi par les forces de l'ordre ainsi que par des mafieux. Fang va obtenir de l'aide auprès des membres de son ancien bataillon des forces spéciales. Alors que les évènements sont retransmis la télévision, il est de plus en plus soutenu par le public."
   },
   "release_dates": [
@@ -160,6 +161,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

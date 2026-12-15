@@ -63,6 +63,7 @@
     "zh": "《全民超人汉考克》（英語：Hancock，新加坡译《全民英雄》，香港译《街头超人》，台湾译《全民超人》）是一部於2008年上映的美國超級英雄喜劇片，由彼得·柏格執導，威爾·史密斯、傑森·貝特曼和莎莉·賽隆等人主演。電影的故事最早於1996年出自於編劇吳文森之手，在好萊塢曾陷入苦思階段，本片進行拍攝企劃期間也經過不同導演的替換，包括東尼·史考特（Tony Scott）、麥可·曼（Michael Mann）、強納森·莫斯托和蓋布瑞·穆契諾。"
   },
   "premise": {
+    "en": "John Hancock is a superhero who possesses incredible superpowers, including unlimited strength, the ability to fly at supersonic speed and total bodily invulnerability to injuries of the most varied kinds. However, unlike the classic characters of comic book stories, Hancock has serious problems with drink and drugs and, because of this, is ill-tempered, lonely and clumsy, living practically like a beggar, sleeping on park benches in Los Angeles, permanently smelling of alcohol and not caring about taking care when he goes into action, since he leaves millions of dollars in damage with each action (which he performs almost always drunk), clumsily, making up for it by always managing to save many lives.",
     "fr": "Super-héros alcoolique, John Hancock est rejeté par les habitants de sa ville de Los Angeles. Doté d'une force et d'une résistance surhumaines ainsi que de la faculté de voler, il est le seul de son genre et vit dans la solitude. Bien qu'il agisse pour la bonne cause, les dégâts considérables qu'il cause à chaque fois le rendent incroyablement impopulaire.",
     "pt": "John Hancock é um super-herói que possui incríveis superpoderes, incluindo força ilimitada, capacidade de voar em velocidade supersônica e total invulnerabilidade corporal a ferimentos dos mais variados possíveis. Entretanto, diferentemente dos clássicos personagens das histórias em quadrinhos, Hancock possui sérios problemas com a bebida, com as drogas e, por isso, é mal humorado, solitário e desastrado, vivendo praticamente como um mendigo, dormindo em bancos de praça de Los Angeles, cheirando permanentemente a álcool e não prezando pelo cuidado quando entra em ação, uma vez que deixa prejuízos de milhões de dólares a cada ação (que ele executa quase sempre bêbado) desastrado, compensando em sempre conseguir salvar muitas vidas."
   },
@@ -483,6 +484,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

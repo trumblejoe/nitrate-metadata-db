@@ -95,6 +95,7 @@
     "zh": "《史瑞克2》（英語：Shrek 2）是由夢工廠製作的一部電腦動畫喜劇，為2001年動畫作品《史瑞克》的續集。2004年4月，此電影獲選參加2004年的坎城電影節。"
   },
   "premise": {
+    "en": "The handsome Prince Charming sets off on a journey to rescue Princess Fiona, locked in the highest room of the highest tower in the crater of a volcano guarded by Dragonne. On arriving at the castle, however, the prince finds only the big bad wolf, who informs him that Fiona has already been rescued and is on her honeymoon.",
     "fr": "Le beau prince Charmant part en voyage pour sauver la princesse Fiona, enfermée dans la plus haute salle de la plus haute tour dans le cratère d'un volcan gardée par Dragonne. En arrivant au château, cependant, le prince ne trouve que le grand méchant loup, qui l'informe que Fiona est déjà sauvée et en lune de miel."
   },
   "release_dates": [
@@ -493,6 +494,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

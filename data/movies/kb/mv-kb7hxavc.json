@@ -114,6 +114,7 @@
     "uk": "«Розмова» (англ. The Conversation) — американський кримінальний трилер 1974 року режисера Френсіса Форда Копполи."
   },
   "premise": {
+    "en": "Harry Caul, a man of principles, introverted, taciturn and a touch misanthropic, is a great specialist in surveillance.\n\nHe is hired for a mission that consists of recording the conversation of a young couple in the crowd on a public street in San Francisco.\n\nHis mission accomplished, he discovers, while reworking his recordings to eliminate as much background noise as possible, that this couple is in danger of death. Stricken with remorse over a previous mission that ended with the death of an entire family, he is gripped by a moral dilemma that obsesses him and keeps growing.",
     "fr": "Harry Caul, homme à principes, introverti, taciturne et un brin misanthrope, est un grand spécialiste de la filature.\n\nIl est engagé pour une mission qui consiste à enregistrer la conversation d'un jeune couple dans la foule sur la voie publique à San Francisco.\n\nSa mission accomplie, il découvre, en retravaillant ses enregistrements de manière à éliminer le maximum de bruits parasites, que ce couple est en danger de mort. Pris de remords au regard d'une mission précédente qui s'était soldée par la mort d'une famille entière, il est en proie à un dilemme moral qui l'obsède et va croissant.",
     "pt": "Harry Caul (Gene Hackman) é contratado para espiar e gravar a conversa de um casal de amantes. No entanto Harry entra em crise, pois no passado um dos seus trabalhos provocou a morte de três pessoas e ele teme que algo trágico se repita."
   },
@@ -562,6 +563,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

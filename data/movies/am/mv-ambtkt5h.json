@@ -70,6 +70,7 @@
     "zh": "《51号星球》（英語：Planet 51）是2009年的西班牙裔英国动画电影。该电影由乔尔·布兰科导演，由乔·斯蒂尔曼执导，主演德韦恩·约翰逊，杰西卡·比尔，贾斯汀·朗，肖恩·威廉·斯科特，加里·奥尔德曼和约翰·克莱斯。"
   },
   "premise": {
+    "en": "On a mysterious planet, green extraterrestrials live peacefully in a society reminiscent of the United States, although the planet and its nature provide notable differences from Earth and, notably, ignorance of astronomy leads them to believe that the entire Universe extends over about 500 miles.",
     "fr": "Sur une mystérieuse planète, les extraterrestres verts vivent paisiblement dans une société qui rappelle les États-Unis, bien que la planète et sa nature fournissent des différences notables par rapport à la Terre et, notamment, l'ignorance de l'astronomie conduit à croire que l'Univers entier s'étend sur près de 500 miles."
   },
   "release_dates": [
@@ -400,6 +401,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"
