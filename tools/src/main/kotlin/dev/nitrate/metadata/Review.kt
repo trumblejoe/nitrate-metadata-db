@@ -72,7 +72,16 @@ private fun git(root: Path, vararg args: String): String? {
  * Reviews the change from [base] to [head] (git revisions; [head] null for the working tree) made
  * by [actor], a GitHub login.
  */
-fun review(root: Path, base: String, head: String?, actor: String, event: String? = null): ReviewReport {
+/**
+ * What review needs to check AI-written text against its source ([ungrounded]): the words that are
+ * ordinary English, and the whole text of a Wikipedia article, for text condensed from more of the
+ * article than the entry keeps. Without it, AI-written text isn't checked.
+ */
+class AiTextCheck(ordinary: () -> Set<String>, val article: (edition: String, title: String) -> String?) {
+    val ordinary by lazy(ordinary)
+}
+
+fun review(root: Path, base: String, head: String?, actor: String, event: String? = null, ai: AiTextCheck? = null): ReviewReport {
     val names = git(root, "diff", "--name-status", "--no-renames", "-z", base, *listOfNotNull(head).toTypedArray())
         ?: error("git diff $base ${head ?: ""} failed: is $base a revision here?")
     val untracked = if (head == null) git(root, "ls-files", "--others", "--exclude-standard", "-z").orEmpty().split('\u0000').filter { it.isNotEmpty() }.map { "A" to it } else emptyList()
@@ -117,7 +126,7 @@ fun review(root: Path, base: String, head: String?, actor: String, event: String
                 dataFiles++
                 val old = at(base, file)?.let { runCatching { DataJson.parseToJsonElement(it).jsonObject }.getOrNull() }
                 val new = at(head, file)?.let { runCatching { DataJson.parseToJsonElement(it).jsonObject }.getOrNull() }
-                files += reviewEntry(file, statusName, old, new, role, actor, baseGovernance, findings)
+                files += reviewEntry(file, statusName, old, new, role, actor, baseGovernance, findings, ai)
             }
             else -> files += FileChange(file, statusName)
         }
@@ -172,6 +181,7 @@ private fun reviewEntry(
     actor: String,
     governance: Governance,
     findings: MutableList<Finding>,
+    ai: AiTextCheck? = null,
 ): FileChange {
     val entry = (new ?: old)?.get("id")?.string()
     val before = values(old)
@@ -206,13 +216,16 @@ private fun reviewEntry(
         if (human && !mayOverride && (isHomepage || key.startsWith("trailers"))) {
             findings += Finding(Severity.WARN, file, "$key: set to $value by $actor; check where it leads")
         }
-        if (human && isImportSource(source)) {
+        // AI-written text names the source it was written from, rightly: it's checked against that source instead.
+        val aiWritten = new?.get("provenance").orEmptyObject()[key].orEmptyObject()["ai_generated"]?.string() == "true"
+        if (human && isImportSource(source) && !(aiWritten && ai != null)) {
             when {
                 // Said to come from Wikidata/Wikipedia, but put there by a person: the credit would be false.
                 source != oldSource -> findings += Finding(if (mayOverride) Severity.WARN else Severity.BLOCK, file, "$key: credited to $source by $actor; only imports credit sources (remove the provenance entry for your own values)")
                 value != oldValue -> findings += Finding(if (mayOverride) Severity.WARN else Severity.BLOCK, file, "$key: changed by $actor but still credited to $source; remove its provenance entry so it's credited to the contributor")
             }
         }
+        if (ai != null && new != null) aiTextFinding(key, new, ai, actor)?.let { findings += Finding(Severity.WARN, file, it) }
         if (oldValue != null && key.contains("external_ids.") && value != oldValue) {
             findings += Finding(if (mayOverride) Severity.INFO else Severity.WARN, file, "$key: changed from $oldValue to $value (matching ids decide which show a library gets)")
         }
@@ -223,6 +236,33 @@ private fun reviewEntry(
     }
     val fields = (changed + added + removed).take(40)
     return FileChange(file, status, entry, added.size, removed.size, changed.size, fields)
+}
+
+/**
+ * For AI-written text ([key] such as `premise.en`): what in it its source doesn't have, checked against
+ * the text the entry keeps (the premise it was translated from, else the source edition's overview),
+ * then, if something is missing, against the whole Wikipedia article. Null when it's all there.
+ */
+private fun aiTextFinding(key: String, entry: JsonObject, ai: AiTextCheck, actor: String): String? {
+    val (field, lang) = key.split('.').takeIf { it.size == 2 && it[0] in AI_TEXT_FIELDS } ?: return null
+    val provenance = entry["provenance"].orEmptyObject()[key].orEmptyObject()
+    if (provenance["ai_generated"]?.string() != "true") return null
+    val source = provenance["source"]?.string()?.takeIf { it.startsWith("wikipedia:") } ?: return null
+    val edition = source.removePrefix("wikipedia:")
+    val tag = WIKIPEDIA_EDITIONS[edition] ?: edition
+    val text = entry[field].orEmptyObject()[lang]?.string() ?: return null
+    fun stored(name: String) = entry[name].orEmptyObject()[tag]?.string()
+    val sameLanguage = tag == lang
+    val kept = listOfNotNull(if (sameLanguage) null else stored("premise"), stored("overview"), if (field != "premise") stored("premise") else null).joinToString("\n")
+    val extra = (strings(entry["title"] ?: JsonObject(emptyMap())) + strings(entry["name"] ?: JsonObject(emptyMap())) + strings(entry["aliases"] ?: JsonArray(emptyList()))).joinToString("\n")
+    var missing = ungrounded(text, kept, sameLanguage, ai.ordinary, extra)
+    if (missing.isEmpty) return null
+    val title = entry["sources"].orEmptyArray().mapNotNull { it as? JsonObject }
+        .firstOrNull { it["source"]?.string() == source && it["id"]?.string()?.startsWith("List of ") == false }?.get("id")?.string()
+    val article = title?.let { ai.article(edition, it) }
+    if (article != null) missing = ungrounded(text, "$kept\n$article", sameLanguage, ai.ordinary, extra)
+    if (missing.isEmpty) return null
+    return "$key: AI-written from $source, but $missing ${if (article == null) "isn't in the text kept (the article couldn't be read)" else "isn't in its source"}; check it wasn't written from memory (added by $actor)"
 }
 
 /** The report as Markdown, for a pull request or a run's summary. */

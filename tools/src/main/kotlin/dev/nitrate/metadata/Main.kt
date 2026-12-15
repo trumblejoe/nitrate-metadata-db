@@ -222,7 +222,9 @@ private fun runReview(args: List<String>): Int {
     val revisions = args.filterNot { it.startsWith("--") }
     val base = revisions.getOrNull(0) ?: run { println("review needs a base revision"); return 2 }
     val actor = option(args, "actor")?.takeIf { isGitHubLogin(it) } ?: run { println("review needs --actor=<GitHub login>"); return 2 }
-    val report = review(Path("."), base, revisions.getOrNull(1), actor, option(args, "event"))
+    val wikipedia by lazy { Wikipedia(Http()) }
+    val ai = AiTextCheck({ ordinaryWords(Path(".")) }, { edition, title -> wikipedia.article(edition, title) })
+    val report = review(Path("."), base, revisions.getOrNull(1), actor, option(args, "event"), ai)
     val markdown = report.markdown()
     println(markdown)
     option(args, "summary")?.let { Path(it).toFile().appendText(markdown + "\n") }

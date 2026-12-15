@@ -67,6 +67,26 @@ class ReviewTest {
     }
 
     @Test
+    fun `AI-written text is checked against its source, then against the whole article`() {
+        val root = base(locked = false)
+        var fetched = 0
+        val article = "The Lighthouse Keepers follows Ada and Tom, keepers on Gull Island."
+        val ai = AiTextCheck({ setOf("keepers", "island") }) { _, _ -> fetched++; article }
+        fun premise(text: String, source: String = "wikipedia:en") = sourced.copy(
+            premise = mapOf("en" to text),
+            provenance = sourced.provenance + ("premise.en" to Provenance(source, aiGenerated = true)),
+        )
+        // Not in the overview kept, but in the article it was condensed from.
+        change(root, premise("On Gull Island, the keepers Ada and Tom tend the light."))
+        assertEquals(emptyList(), review(root, "HEAD", null, "boss", ai = ai).findings.filter { it.severity != Severity.INFO })
+        assertEquals(1, fetched)
+        // In neither: written from memory?
+        change(root, premise("On Gull Island, Ada and Tom tend the light with Spock until 2266."))
+        val report = review(root, "HEAD", null, "boss", ai = ai)
+        assertTrue(messages(report, Severity.WARN).any { "premise.en" in it && "Spock" in it && "2266" in it && "memory" in it }, "${report.findings}")
+    }
+
+    @Test
     fun `governance, workflows and code in text are checked`() {
         val root = base(locked = false)
         root.resolve(GOVERNANCE_DIR).resolve(LOCKS_FILE).writeText("[]\n\n")

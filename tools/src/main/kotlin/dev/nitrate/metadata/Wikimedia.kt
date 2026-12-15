@@ -239,6 +239,17 @@ class Wikipedia(
             ?: SERIES_SETUP_HEADINGS[edition]?.takeIf { series }?.let { premiseSection(extract, it, firstParagraphOnly = true) }
     }
 
+    private val articles = hashMapOf<Pair<String, String>, String?>()
+
+    /** The whole text of [title] in the [edition] as plain text, following redirects; null if there's no such page. */
+    fun article(edition: String, title: String): String? = articles.getOrPut(edition to title) {
+        val url = "https://$edition.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1" +
+            "&prop=extracts&explaintext=1&titles=" + URLEncoder.encode(title, Charsets.UTF_8)
+        val body = http.get(url) ?: return@getOrPut null
+        DataJson.parseToJsonElement(body).jsonObject["query"]?.jsonObject?.get("pages").orEmptyArray()
+            .firstOrNull()?.jsonObject?.get("extract")?.string()
+    }
+
     /** Fetches the summaries of [titles] in one [edition], 20 per request. */
     fun prefetch(edition: String, titles: Collection<String>) {
         titles.distinct().filter { (edition to it) !in cache }.chunked(20).forEach { batch ->

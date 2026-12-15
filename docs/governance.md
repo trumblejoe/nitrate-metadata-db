@@ -19,9 +19,11 @@ Anyone can propose changes; these keep the data trustworthy, and record who chan
 
 | Severity | What |
 | --- | --- |
-| Blocked | A locked entry changed by someone not allowed to; `governance/` changed by anyone but the owner; workflows, tools, plugin or licenses changed by someone not trusted; the audit log edited; a person crediting their own value to Wikidata or Wikipedia, or changing a credited value without removing the credit; text that could carry code (markup, scripts, links, invisible characters) |
-| Warning | An entry deleted, a fifth or more of an entry's values removed, more than 5 episodes removed, matching ids (IMDb, TheTVDB, TMDB…) changed or removed, an ordering removed, more than 50 entries changed at once, trusted people changing workflows or tools |
+| Blocked | A locked entry changed by someone not allowed to; `governance/` changed by anyone but the owner; workflows, tools, plugin or licenses changed by someone not trusted; the audit log edited; a person crediting their own value to Wikidata or Wikipedia, or changing a credited value without removing the credit (AI-written text excepted: it rightly names the source it was written from, and is checked against it instead); text that could carry code (markup, scripts, links, invisible characters) |
+| Warning | An entry deleted, a fifth or more of an entry's values removed, more than 5 episodes removed, matching ids (IMDb, TheTVDB, TMDB…) changed or removed, an ordering removed, more than 50 entries changed at once, trusted people changing workflows or tools, AI-written text with a name or number its source doesn't have (see below) |
 | Note | The same things done by the owner or trusted people, for the record |
+
+**AI-written text is checked against its source** (`AiCheck.kt`): every number in it, and, for text in its source's language (condensed rather than translated), every name, must be in the text it was written from: what the entry keeps (the premise it was translated from, or that edition's overview), else the whole Wikipedia article, which review reads. Anything else may have come from the AI's memory, which the rules forbid, so it's a warning. A translation's names aren't checked (it rightly changes them: "Pologne" is "Poland"), and numbers a source writes in words (ages, round thousands, decades) may come out as digits.
 
 Who may do what is read from the change's *base*, so a change can't unlock an entry or trust its own author on the way in.
 

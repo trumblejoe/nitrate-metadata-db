@@ -107,15 +107,47 @@ class Translator:
         return re.sub(r'[ \t]{2,}', ' ', text).strip()
 
 
+NUMBER = re.compile(r'\d{1,3}(?:[ ,.\u202f\u00a0]\d{3})+(?!\d)|\d+')
+ROMAN = re.compile(r'\b[IVXLC]{1,6}(?=e\b|er\b|ème\b|º|\b)')
+
+
+def numbers(text):
+    return {re.sub(r'[ ,.\u202f\u00a0]', '', m) for m in NUMBER.findall(text)}
+
+
+def roman(text):
+    values = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100}
+    found = set()
+    for m in ROMAN.findall(text):
+        v = [values[c] for c in m]
+        found.add(str(sum(-a if b > a else a for a, b in zip(v, v[1:] + [0]))))
+    return found
+
+
 def looks_wrong(source, english):
-    if not english or '▁' in english or '<' in english or '[' in english:
-        return True
+    """Why a translation can't be used, or None. The same number check as review's (tools AiCheck.kt)."""
+    if not english:
+        return 'empty'
+    if '\u2581' in english or '<' in english or '[' in english:
+        return 'markup'
     ratio = len(english) / max(1, len(source))
     if ratio < 0.6 or ratio > 1.7:
-        return True
+        return f'{ratio:.2f} times the length of its source'
+    if re.search(r'(\S)\1{7,}', english):
+        return 'a character repeated'
     words = english.lower().split()
     grams = [' '.join(words[i:i + 4]) for i in range(len(words) - 3)]
-    return any(grams.count(g) >= 3 for g in set(grams))  # the model stuck in a loop
+    counts = [grams.count(g) for g in set(grams)]
+    if any(c >= 4 for c in counts) or sum(c >= 3 for c in counts) >= 2:  # a loop, not a source's echo
+        return 'repeating itself'
+    extra = numbers(english) - numbers(source) - roman(source)
+    # Numbers sources write in words come out as digits: ages and counts ("dix-sept ans"), round
+    # thousands ("dix mille") and decades ("les années 70", the 1970s). Other numbers must be there.
+    decades = {m for m in re.findall(r'\b((?:19|20)\d0)s\b', english)}
+    extra = {n for n in extra if not (int(n) <= 100 or (int(n) % 1000 == 0 and int(n) <= 1000000) or n in decades)}
+    if extra:
+        return 'numbers not in its source: ' + ', '.join(sorted(extra))
+    return None
 
 
 def main():
@@ -148,7 +180,9 @@ def main():
         entry = json.load(open(path, encoding='utf-8'))
         source = clean(entry['premise'][lang])
         english = translators[lang](source)
-        if looks_wrong(source, english):
+        why = looks_wrong(source, english)
+        if why:
+            print(f"{entry['id']}: left out ({why})")
             skipped += 1
             continue
         entry['premise'] = dict(sorted({**entry['premise'], 'en': english}.items()))

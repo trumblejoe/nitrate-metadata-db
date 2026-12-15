@@ -50,6 +50,7 @@ jobs:
           AFTER: ${{ github.sha }}
           PUSHER: ${{ github.actor }}
           IMPORT_START: ${{ github.event.workflow_run.head_sha }}
+          NMDB_USER_AGENT: ${{ vars.NMDB_USER_AGENT || secrets.NMDB_USER_AGENT }} # AI-written text is checked against Wikipedia
         run: |
           ./gradlew -q :tools:installDist
           : > "$RUNNER_TEMP/ranges.txt"
