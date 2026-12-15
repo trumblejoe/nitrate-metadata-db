@@ -15,6 +15,9 @@
   "birth_date": "1934-07-12",
   "death_date": "2001-08-17",
   "birth_place": "Chicago",
+  "biography": {
+    "en": "Gerald Gordon (July 12, 1934 – August 17, 2001) was an American film, stage and television actor. He was best known for playing neurosurgeon Dr. Nick Bellini in the American soap opera television series The Doctors."
+  },
   "external_ids": {
     "imdb": "nm0330212",
     "tmdb": "152896",
@@ -25,9 +28,17 @@
       "source": "wikidata",
       "id": "Q22670058",
       "retrieved": "2026-12-07"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Gerald Gordon (actor)",
+      "retrieved": "2026-12-15"
     }
   ],
   "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
     "birth_date": {
       "source": "wikidata"
     },

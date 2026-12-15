@@ -14,6 +14,7 @@
   },
   "gender": "male",
   "birth_date": "1973",
+  "birth_place": "London",
   "biography": {
     "en": "Ronny Jhutti (born Ajay Dhutti, 1973) is a British actor, most notable for his role as Sohail Karim in EastEnders, Danny Bartock in two episodes of Doctor Who and Naz Omar in Vexed."
   },
@@ -26,7 +27,7 @@
     {
       "source": "wikidata",
       "id": "Q7366048",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:en",
@@ -39,6 +40,9 @@
       "source": "wikipedia:en"
     },
     "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
       "source": "wikidata"
     },
     "external_ids.imdb": {

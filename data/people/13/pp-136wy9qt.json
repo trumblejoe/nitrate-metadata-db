@@ -29,6 +29,9 @@
   "gender": "female",
   "birth_date": "1954-07-05",
   "birth_place": "Chicago",
+  "biography": {
+    "en": "Katherine Borowitz (born July 5, 1953) is a former American actress and audio book narrator, and present clinical social worker. Her husband is John Turturro."
+  },
   "images": [
     {
       "kind": "photo",
@@ -54,9 +57,17 @@
       "source": "wikimedia-commons",
       "id": "File:Katherine Borowitz (2008).jpg",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Katherine Borowitz",
+      "retrieved": "2026-12-15"
     }
   ],
   "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
     "birth_date": {
       "source": "wikidata"
     },

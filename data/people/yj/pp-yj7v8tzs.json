@@ -9,6 +9,12 @@
     "nl": "Henric Hirsch"
   },
   "gender": "male",
+  "birth_date": "1923-11-13",
+  "death_date": "1999-03",
+  "birth_place": "Cluj-Napoca",
+  "biography": {
+    "en": "Henric Hirsch (13 November 1923 – March 1999) was a Hungarian-Romanian theatre and television director."
+  },
   "external_ids": {
     "imdb": "nm0386482",
     "wikidata": "Q59335557"
@@ -17,10 +23,27 @@
     {
       "source": "wikidata",
       "id": "Q59335557",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-15"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Henric Hirsch",
+      "retrieved": "2026-12-15"
     }
   ],
   "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "death_date": {
+      "source": "wikidata"
+    },
     "external_ids.imdb": {
       "source": "wikidata"
     },
