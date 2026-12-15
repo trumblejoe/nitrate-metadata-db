@@ -35,14 +35,19 @@ internal static class Lookup
 
     /// <summary>
     /// The overview to give a series or movie, following the plugin's Overview text setting
-    /// (<paramref name="config"/>, or the current configuration): its premise in the reader's
-    /// language (<paramref name="lang"/>) or the nearest one, or nothing, so that the library's next
-    /// provider fills it. The encyclopedic overview is never the overview.
+    /// (<paramref name="config"/>, or the current configuration): its premise, else its encyclopedic
+    /// overview (<see cref="Description"/>); or its premise only; or nothing, so that the library's next
+    /// provider fills it. Always in the reader's language (<paramref name="lang"/>), else English.
     /// </summary>
     internal static string? Overview(Entry entry, string? lang, string? original, PluginConfiguration? config = null)
     {
         config ??= Plugin.Instance?.Configuration ?? new PluginConfiguration();
-        return config.OverviewText == OverviewTexts.None ? null : entry.Text("premise").Prose(lang);
+        return config.OverviewText switch
+        {
+            OverviewTexts.None => null,
+            OverviewTexts.PremiseOnly => entry.Text("premise").Prose(lang),
+            _ => Description(entry, lang, original),
+        };
     }
 
     /// <summary>

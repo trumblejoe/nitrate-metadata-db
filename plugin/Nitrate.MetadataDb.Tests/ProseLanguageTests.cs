@@ -33,7 +33,10 @@ public class ProseLanguageTests
         Assert.Equal("Um filme de super-herói.", Lookup.Description(film, "pt", "en"));
         Assert.Equal("Bane mène une attaque.", Lookup.Description(film, "fr", "en"));
         Assert.Equal("A 2012 superhero film.", Lookup.Description(film, "de", "en"));
-        Assert.Null(Lookup.Overview(film, "en", "en", new PluginConfiguration()));
+        Assert.Equal("A 2012 superhero film.", Lookup.Overview(film, "en", "en", new PluginConfiguration()));
+        Assert.Null(Lookup.Overview(film, "en", "en", new PluginConfiguration { OverviewText = OverviewTexts.PremiseOnly }));
+        Assert.Equal("Bane mène une attaque.", Lookup.Overview(film, "fr", "en", new PluginConfiguration { OverviewText = OverviewTexts.PremiseOnly }));
+        Assert.Null(Lookup.Overview(film, "en", "en", new PluginConfiguration { OverviewText = OverviewTexts.None }));
     }
 
     private sealed record TestEntry(IReadOnlyDictionary<string, Localized> Texts)
