@@ -1,7 +1,6 @@
 {
   "id": "pp-tzb3r3f5",
   "name": {
-    "da": "IJustine",
     "de": "Justine Ezarik",
     "en": "iJustine",
     "es": "Justine Ezarik",
@@ -20,10 +19,15 @@
     "ru": "Жюстин Эзарик",
     "sv": "Justine Ezarik",
     "tr": "Justine Ezarik",
-    "vi": "IJustine",
     "zh": "贾斯汀·伊扎里克",
     "zh-Hant": "賈斯汀·伊扎里克"
   },
+  "other_names": [
+    {
+      "lang": "ko",
+      "name": "IJustine"
+    }
+  ],
   "gender": "female",
   "birth_date": "1984-03-20",
   "birth_place": "Pittsburgh",
@@ -49,7 +53,7 @@
     {
       "source": "wikidata",
       "id": "Q2372674",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikimedia-commons",
@@ -86,9 +90,6 @@
     },
     "images": {
       "source": "wikimedia-commons"
-    },
-    "name.da": {
-      "source": "wikidata"
     },
     "name.de": {
       "source": "wikidata"
@@ -144,13 +145,13 @@
     "name.tr": {
       "source": "wikidata"
     },
-    "name.vi": {
-      "source": "wikidata"
-    },
     "name.zh": {
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
