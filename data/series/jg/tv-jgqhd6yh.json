@@ -1901,7 +1901,7 @@
       }
     },
     {
-      "id": "ep-dyfdx57n",
+      "id": "ep-z2q5w62v",
       "title": {
         "en": "A League of Their Own"
       },
@@ -1914,39 +1914,7 @@
         {
           "source": "wikipedia:en",
           "id": "List of Justice League episodes",
-          "retrieved": "2026-12-07"
-        }
-      ],
-      "provenance": {
-        "aired": {
-          "source": "wikipedia:en"
-        },
-        "kind": {
-          "source": "wikipedia:en"
-        },
-        "overview.en": {
-          "source": "wikipedia:en"
-        },
-        "title.en": {
-          "source": "wikipedia:en"
-        }
-      }
-    },
-    {
-      "id": "ep-z2q5w62v",
-      "title": {
-        "en": "A League of Their Own"
-      },
-      "overview": {
-        "en": "When the Watchtower has a sudden power drain, the Justice League recruits Static to jump start their station before it reenters the atmosphere. Unbeknownst to either Static or Gear, the power drain also releases Brainiac from his confinement. Static and Gear manage to bring Brainiac down, but he escapes and possesses Gear and the Justice League."
-      },
-      "aired": "2003-03-08",
-      "kind": "special",
-      "sources": [
-        {
-          "source": "wikipedia:en",
-          "id": "List of Justice League episodes",
-          "retrieved": "2026-12-07"
+          "retrieved": "2026-12-15"
         }
       ],
       "provenance": {
@@ -1995,6 +1963,38 @@
           "source": "wikipedia:en"
         }
       }
+    },
+    {
+      "id": "ep-e728h48b",
+      "title": {
+        "en": "A League of Their Own"
+      },
+      "overview": {
+        "en": "When the Watchtower has a sudden power drain, the Justice League recruits Static to jump start their station before it reenters the atmosphere. Unbeknownst to either Static or Gear, the power drain also releases Brainiac from his confinement. Static and Gear manage to bring Brainiac down, but he escapes and possesses Gear and the Justice League."
+      },
+      "aired": "2003-03-08",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Justice League episodes",
+          "retrieved": "2026-12-15"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
     }
   ],
   "orderings": {
@@ -2004,8 +2004,8 @@
         {
           "number": 0,
           "episodes": [
-            "ep-dyfdx57n",
             "ep-z2q5w62v",
+            "ep-e728h48b",
             "ep-gg7y5n8w"
           ]
         },
@@ -2070,7 +2070,7 @@
         }
       ],
       "specials": {
-        "ep-dyfdx57n": {
+        "ep-e728h48b": {
           "airs_after_season": 1
         },
         "ep-gg7y5n8w": {
@@ -2083,11 +2083,6 @@
     }
   },
   "sources": [
-    {
-      "source": "tvmaze",
-      "id": "22040",
-      "retrieved": "2026-12-12"
-    },
     {
       "source": "wikidata",
       "id": "Q250036",
@@ -2111,12 +2106,12 @@
     {
       "source": "wikipedia:en",
       "id": "Justice League (TV series)",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:en",
       "id": "List of Justice League episodes",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:es",
