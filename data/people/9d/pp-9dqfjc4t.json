@@ -4,6 +4,16 @@
     "en": "Danielle Klaudt"
   },
   "gender": "female",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "2026 Toronto International Film Festival - \"Carrie\" Premiere 19.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Gabriel Hutchinson",
+      "width": 2857,
+      "height": 4000
+    }
+  ],
   "external_ids": {
     "imdb": "nm8655427",
     "tmdb": "1909848",
@@ -14,6 +24,11 @@
       "source": "wikidata",
       "id": "Q141543925",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:2026 Toronto International Film Festival - \"Carrie\" Premiere 19.jpg",
+      "retrieved": "2026-12-15"
     }
   ],
   "provenance": {
@@ -28,6 +43,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.en": {
       "source": "wikidata"

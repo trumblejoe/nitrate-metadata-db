@@ -47,6 +47,10 @@
     "uk": "«Керрі» (англ. Carrie) – американський мінісеріал, розроблений Майком Фленаґаном, заснований на однойменному романі Стівена Кінга 1974 року. Головну роль виконала Саммер Г. Хауелл, також в ролях Сієна Агудонг, Елісон Торнтон, Талія Дудек, Ембер Мідтандер, Джозі Тота, Артур Конті, Джоел Улетт, а також Меттью Ліллард та Саманта Слоян.",
     "zh": "《魔女嘉莉》（英語：Carrie）是一部2026年美國超自然恐怖迷你劇，由麥可·弗拉納根開發，並由亞馬遜米高梅工作室為Amazon Prime Video製作。本劇是同名系列的首部電視劇改編作品，改編自史蒂芬·金於1974年出版的同名小說，也是該小說的第四次影視改編。劇情講述嘉莉·懷特自幼與世隔絕，在父親去世後開始進入高中就讀，並逐漸展現神祕的念動力。隨著故事發展，她也逐步走向那場惡名昭彰的暴行。主演包括薩默·H·豪威爾珊曼莎·史洛揚、席安娜·阿奎東、艾莉森·桑頓、喬爾·歐萊特、喬西·托塔、亞瑟·康提、塔莉亞·杜德克、安柏·米桑德及馬修·里沃德。"
   },
+  "premise": {
+    "en": "Carrie is described as a reimagining of the story of misfit high schooler Carrie White (Summer H. Howell), who has spent her life in seclusion with her domineering mother (Samantha Sloyan). After her father's sudden death, Carrie finds herself contending with the challenges of attending high school, a bullying scandal, and the emergence of mysterious telekinetic powers.",
+    "fr": "Depuis sa naissance, Carrie White vit recluse de la société, cachée par ses parents, Margaret et Ralph, dans la ville de Chamberlain dans le Maine. Quand son père meurt accidentellement sur un chantier, son existence est révélée. Afin de conserver la garde de sa fille, Margaret est contrainte à s'intégrer en trouvant un travail et en inscrivant Carrie au lycée de la ville. La jeune fille fait son entrée en seconde, ignorant tout du monde extérieur ou encore des technologies modernes. Elle y fait la connaissance des élèves, notamment de Sue et Chris. Carrie se sent différente et n'a pas les mêmes centres d'intérêt que ses camarades. Moquée par ces derniers, elle va commencer à réveiller des pouvoirs de télékinésie qu'elle garde en elle depuis l'enfance après une énième attaque à son encontre."
+  },
   "type": "miniseries",
   "first_aired": "2026-10-07",
   "countries": [
@@ -63,6 +67,16 @@
     "drama"
   ],
   "runtime_minutes": 52,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Carrie (2026 TV series logo).png",
+      "license": "Public domain",
+      "author": "Amazon Prime Video / Amazon MGM Studios",
+      "width": 1712,
+      "height": 628
+    }
+  ],
   "external_ids": {
     "imdb": "tt11540908",
     "tmdb": "288673",
@@ -338,6 +352,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Carrie (2026 TV series logo).png",
+      "retrieved": "2026-12-15"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "كاري (مسلسل)",
       "retrieved": "2026-12-12"
@@ -355,7 +374,7 @@
     {
       "source": "wikipedia:en",
       "id": "Carrie (TV series)",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:es",
@@ -370,7 +389,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Carrie (série télévisée)",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:he",
@@ -459,6 +478,9 @@
     "genres": {
       "source": "wikidata"
     },
+    "images": {
+      "source": "wikimedia-commons"
+    },
     "networks": {
       "source": "wikidata"
     },
@@ -521,6 +543,12 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "runtime_minutes": {
       "source": "wikidata"

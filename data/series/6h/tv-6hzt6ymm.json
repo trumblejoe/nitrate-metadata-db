@@ -15,14 +15,16 @@
     }
   ],
   "overview": {
-    "en": "The Murder of JonBenét Ramsey is an American true crime drama miniseries created by Harrison Query, Tommy Wallach, and Richard LaGravenese. It stars Melissa McCarthy and Clive Owen as Patsy and John Ramsey, before and after the murder of their daughter JonBenét Ramsey. It premiered on Netflix on December 10, 2026 and received mixed reviews from critics.",
+    "en": "The Murder of JonBenét Ramsey is an American true crime drama miniseries created by Harrison Query, Tommy Wallach, and Richard LaGravenese. It stars Melissa McCarthy and Clive Owen as Patsy and John Ramsey, before and after the murder of their daughter JonBenét Ramsey. It premiered on Netflix on December 10, 2026, and received mixed reviews from critics.",
     "fr": "The Murder of JonBenét Ramsey est une mini-série américaine en huit épisodes d'environ 50 minutes créée par Harrison Query et Tommy Wallach. Elle est basée sur l'histoire vraie de JonBenét Ramsey, célèbre « mini miss » américaine retrouvée morte dans sa maison familiale par un assassinat non élucidé en 1996, dans le Colorado. La série retrace l’histoire de la famille Ramsey avant et après le meure.",
     "he": "הרצח של ג'ונבנה רמזי (באנגלית: The Murder of JonBenét Ramsey) היא מיני-סדרה אמריקאית מסוגת דרמת-פשע אמיתי, בכיכובם של מליסה מקארתי וקלייב אוון, המגלמים את פטסי וג'ון רמזי, בהתאמה. הסדרה עוסקת בחייהם של בני הזוג רמזי לפני ואחרי רצח בתם, ג'ונבנה רמזי.",
+    "pt": "O Assassinato de JonBenét Ramsey é uma minissérie norte-americana de drama policial baseada em factos reais, criada por Harrison Query, Tommy Wallach e Richard LaGravenese. A série tem nos principais papéis Melissa McCarthy e Clive Owen como Patsy e John Ramsey, antes e depois do assassinato da sua filha, JonBenét Ramsey. Estreou todos os seis episódios na Netflix a 10 de dezembro de 2026 com críticas mistas.",
     "ru": "«Убийство Джонбенет Рэмси» (англ. The Murder of JonBenét Ramsey) — сериал в жанре криминальной драмы, основанный на реальных событиях. Главные роли исполнили Мелисса Маккарти и Клайв Оуэн, играющие Пэтси и Джона Беннета Рэмси соответственно, до и после убийства их дочери Джонбенет Рэмси.",
-    "sv": "The Murder of JonBenét Ramsey är en amerikansk kriminaldramaserie som har premiär på Netflix under 2026. Serien är baserad på verkliga händelser."
+    "sv": "The Murder of JonBenét Ramsey är en amerikansk kriminaldramaserie som hade premiär på Netflix under 2026. Serien är baserad på verkliga händelser."
   },
   "premise": {
-    "en": "The series explores the life of the Ramsey family, before and after the murder of JonBenét Ramsey."
+    "en": "The series explores the life of the Ramsey family, before and after the murder of JonBenét Ramsey.",
+    "pt": "A série explora a vida da família Ramsey, antes e depois do assassinato da pequena JonBenét Ramsey."
   },
   "type": "documentary",
   "status": "ended",
@@ -272,11 +274,6 @@
   },
   "sources": [
     {
-      "source": "tvmaze",
-      "id": "79407",
-      "retrieved": "2026-12-12"
-    },
-    {
       "source": "wikidata",
       "id": "Q134437778",
       "retrieved": "2026-12-12"
@@ -284,7 +281,7 @@
     {
       "source": "wikipedia:en",
       "id": "The Murder of JonBenét Ramsey",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:fr",
@@ -297,6 +294,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikipedia:pt",
+      "id": "O Assassinato de JonBenét Ramsey",
+      "retrieved": "2026-12-15"
+    },
+    {
       "source": "wikipedia:ru",
       "id": "Убийство Джонбенет Рэмси (телесериал)",
       "retrieved": "2026-12-12"
@@ -304,7 +306,7 @@
     {
       "source": "wikipedia:sv",
       "id": "The Murder of JonBenét Ramsey",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
     }
   ],
   "provenance": {
@@ -359,6 +361,9 @@
     "overview.he": {
       "source": "wikipedia:he"
     },
+    "overview.pt": {
+      "source": "wikipedia:pt"
+    },
     "overview.ru": {
       "source": "wikipedia:ru"
     },
@@ -367,6 +372,9 @@
     },
     "premise.en": {
       "source": "wikipedia:en"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "status": {
       "source": "wikidata"

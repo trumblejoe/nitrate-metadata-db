@@ -34,10 +34,12 @@
     "ko": "《오만과 편견》(영어: Pride and Prejudice)은 넷플릭스에서 2026년 12월 공개된 영국의 드라마이다.",
     "pl": "Duma i uprzedzenie (ang. Pride and Prejudice) – nadchodzący miniserial produkcji Netflixa, który będzie adaptacją książki Jane Austen o tym samym tytule. Jego premiera ma mieć miejsce 3 grudnia 2026 r.",
     "ru": "«Гордость и предубеждение» (англ. Pride and Prejudice) — телевизионный сериал, экранизация одноимённого романа Джейн Остин. Автором сценария стала Долли Олдертон, режиссёром — Эйрос Лин.",
-    "sv": "Stolthet och fördom är en brittisk romantisk dramaserie som har en planerad premiär på Netflix under 2026. Serien som består av sex avsnitt är baserad på Jane Austens roman med samma namn."
+    "sv": "Stolthet och fördom är en brittisk romantisk dramaserie som hade premiär på Netflix under 2026. Serien som består av sex avsnitt är baserad på Jane Austens roman med samma namn."
   },
   "type": "miniseries",
+  "status": "ended",
   "first_aired": "2026-12-03",
+  "last_aired": "2026-12-03",
   "countries": [
     "US",
     "GB"
@@ -335,7 +337,7 @@
     {
       "source": "wikidata",
       "id": "Q133861919",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:ar",
@@ -385,7 +387,7 @@
     {
       "source": "wikipedia:sv",
       "id": "Stolthet och fördom (2026)",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
     }
   ],
   "provenance": {
@@ -417,6 +419,9 @@
       "source": "wikidata"
     },
     "genres": {
+      "source": "wikidata"
+    },
+    "last_aired": {
       "source": "wikidata"
     },
     "networks": {
@@ -457,6 +462,9 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "status": {
+      "source": "wikidata"
     },
     "title.ar": {
       "source": "wikidata"
