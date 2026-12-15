@@ -126,6 +126,9 @@
     "vi": "Psycho (tựa tiếng Việt: Kẻ tâm thần) là bộ phim kinh dị tâm lý sản xuất năm 1960 của đạo diễn nổi tiếng Alfred Hitchcock. Phim dựa trên kịch bản của Joseph Stefano được chuyển thể từ tiểu thuyết cùng tên của Robert Bloch.",
     "zh": "《惊魂记》（英語：Psycho，香港译《触目惊心》，新加坡公映時譯《逆旅驚魂》）是一部1960年的美国驚悚恐怖電影，由亞弗列德·希區考克执导，安東尼·柏金斯、珍妮·李、薇拉·迈尔斯和約翰·加文主演。約瑟夫·史蒂法諾担任编剧，改编了羅伯特·布洛克的同名小说，小说的灵感来源于美國威斯康辛州殺手兼盗墓者艾德·蓋恩的罪行。"
   },
+  "premise": {
+    "fr": "En début d'après-midi d'un vendredi de décembre, Marion Crane et Sam Loomis se retrouvent à l'insu de leur entourage dans une chambre de l'Adam's Hotel, à Phoenix (Arizona). Divorcé, Sam doit verser une pension alimentaire à son ex-femme et aussi éponger les dettes de son père, alors qu'il ne possède qu'un petit commerce de quincaillerie. La situation financière des deux amants ne leur permet pas d'envisager le mariage : il ne peut garantir une vie suffisamment aisée à Marion, secrétaire, qui supporte de plus en plus mal cet amour cantonné à des rencontres furtives."
+  },
   "release_dates": [
     {
       "country": "CA",
@@ -163,6 +166,29 @@
       "source": "wikidata"
     }
   ],
+  "images": [
+    {
+      "kind": "poster",
+      "file": "Psycho (1960) theatrical poster (retouched).jpg",
+      "license": "Public domain",
+      "author": "Designed by Macario Gómez Quibus . \"© Shamley Productions, Inc.\"",
+      "width": 1957,
+      "height": 2899
+    },
+    {
+      "kind": "logo",
+      "file": "Psycho Logo.svg",
+      "license": "Public domain",
+      "author": "Original: Universal Pictures Vectorization: Logovectorizer",
+      "width": 1460,
+      "height": 676
+    }
+  ],
+  "content_ratings": {
+    "FR": "12",
+    "JP": "G",
+    "NL": "12"
+  },
   "external_ids": {
     "imdb": "tt0054215",
     "tmdb": "539",
@@ -266,7 +292,17 @@
     {
       "source": "wikidata",
       "id": "Q163038",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Psycho (1960) theatrical poster (retouched).jpg",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Psycho Logo.svg",
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:ar",
@@ -311,7 +347,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Psychose (film)",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:he",
@@ -403,6 +439,15 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -420,6 +465,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -501,6 +549,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"
