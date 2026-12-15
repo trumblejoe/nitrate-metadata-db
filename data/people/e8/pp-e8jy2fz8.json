@@ -24,6 +24,16 @@
   "gender": "female",
   "birth_date": "1977-05-19",
   "birth_place": "Budapest",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Oroszlan-szonja-legenylakas-byf.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Bálint F Gyula",
+      "width": 400,
+      "height": 600
+    }
+  ],
   "external_ids": {
     "imdb": "nm0650433",
     "tmdb": "82363",
@@ -34,6 +44,11 @@
       "source": "wikidata",
       "id": "Q1225849",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Oroszlan-szonja-legenylakas-byf.jpg",
+      "retrieved": "2026-12-15"
     }
   ],
   "provenance": {
@@ -54,6 +69,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"

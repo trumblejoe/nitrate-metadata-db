@@ -77,6 +77,9 @@
     "vi": "Người về từ Sao Hỏa (tựa gốc: The Martian) là bộ phim khoa học viễn tưởng năm 2015 được đạo diễn bởi Ridley Scott, với sự tham gia diễn xuất của Matt Damon. Bộ phim dựa theo cuốn tiểu thuyết cùng tên của Andy Weir và được Drew Goddard chuyển thể thành kịch bản. Damon trong vai một phi hành gia bị tưởng là đã chết và bị bỏ lại ở Sao Hỏa. Bộ phim kể về sự xoay xở của anh để sống sót và nỗ lực của mọi người để cứu anh. Dàn diễn viên của phim còn bao gồm Jessica Chastain, Kristen Wiig, Michael Pena, Kate Mara, Sean Bean, Sebestian Stan, Aksel Hennie và Chiwetel Ejiofor.",
     "zh": "《火星救援》（英語：The Martian，香港、新加坡译《火星任务》，台湾译《绝地救援》）是一部2015年美國科幻電影，由雷利·史考特執導，德魯·戈達德編劇。改編自安迪·威爾的小說《火星任務》。由麥特·戴蒙、潔西卡·崔絲坦、麥可·潘納、傑夫·丹尼爾、凱特·瑪拉、克莉絲汀·薇格、西恩·賓、賽巴斯汀·斯坦、艾賽兒·漢寧和奇維托·艾吉佛主演。"
   },
+  "premise": {
+    "fr": "En 2035, l'équipage de la mission de la NASA Ares III est à l’œuvre sur le sol de Mars lorsque survient une tempête d'une intensité particulièrement élevée. La fusée qu'ils doivent utiliser pour repartir risque d'être déséquilibrée par le vent et détruite. L'équipage doit absolument quitter Mars précipitamment avant que l'inclinaison de la fusée dépasse un seuil critique et les empêche de décoller. Lorsque les astronautes se replient vers la fusée, l'un d'entre eux, Mark Watney (Matt Damon), est frappé par une antenne qui virevolte dans les bourrasques de la tempête. Il est happé par le vent et disparaît. Ses collègues le laissent pour mort, après quelques recherches de la commandante Melissa Lewis (Jessica Chastain). Toujours sous la menace de la destruction imminente de leur fusée, ils décident de décoller sans lui. Sur Terre, la NASA annonce publiquement le départ précipité de l'équipage et la mort supposée de Mark Watney."
+  },
   "release_dates": [
     {
       "country": "AR",
@@ -115,6 +118,32 @@
     "action"
   ],
   "homepage": "http://www.foxmovies.com/movies/the-martian",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The-martian-logo.svg",
+      "license": "Public domain",
+      "author": "Cygomezm",
+      "width": 1125,
+      "height": 195
+    }
+  ],
+  "content_ratings": {
+    "BR": "12",
+    "DE": "12",
+    "DK": "11",
+    "ES": "7",
+    "FR": "U",
+    "GB": "12",
+    "HU": "12",
+    "IE": "12A",
+    "JP": "G",
+    "KR": "12",
+    "MX": "B",
+    "NL": "12",
+    "RO": "AG",
+    "US": "PG-13"
+  },
   "external_ids": {
     "imdb": "tt3659388",
     "tmdb": "286217",
@@ -227,7 +256,12 @@
     {
       "source": "wikidata",
       "id": "Q18547944",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:The-martian-logo.svg",
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:ar",
@@ -267,7 +301,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Seul sur Mars (film)",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:he",
@@ -364,6 +398,48 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -384,6 +460,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -465,6 +544,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"
