@@ -65,6 +65,10 @@
     "vi": "Thành Phố Robot (tiếng Anh: Robots) là một bộ phim hài phiêu lưu hoạt hình máy tính của Mỹ năm 2005 do Blue Sky Studios sản xuất và được phân phối bởi 20th Century Fox. Nó được đạo diễn bởi Chris Wedge và được sản xuất bởi Jerry Davis, William Joyce, và John C. Donkin, và đóng vai chính của Ewan McGregor, Robin Williams, Greg Kinnear, Halle Berry, Mel Brooks, Jim Broadbent, Amanda Bynes và Drew Carey.",
     "zh": "《機器人歷險記》（英語：Robots）是一部於2005年上映的美國科幻喜劇動畫電影，由克里斯·韦奇執導，大衛·林賽－阿拜爾、洛威爾·甘茲與巴巴盧·曼德爾共同編劇。電影由二十世紀福斯動畫與藍天工作室製作，配音演員包括伊旺·麥奎格、荷莉·貝瑞、格雷戈·金尼爾、梅尔·布鲁克斯、阿曼達·拜恩斯、德魯·凱利和羅賓·威廉斯。"
   },
+  "premise": {
+    "fr": "Ecrouville, dans un monde peuplé entièrement de robots. Herb Copperbottom sort en jubilant de son lieu de travail, ayant appris sa paternité imminente. Rentré à la maison, sa femme lui apprend qu'il a raté la livraison de leur enfant, qu'il faut désormais monter. Douze heures de travail plus tard, Rodney Copperbottom est né. Durant son enfance, le jeune Rodney se montre très inventif, inspiré par le show télévisé de Mr. Bigweld, inventeur, grand bienfaiteur des robots et patron des industries Bigweld, consacrées à la recherche et à la fabrication de pièces détachées pour les robots, et dont la devise est \"Que vous soyez de plomb, de fer ou de nickel, vous pouvez toujours faire des étincelles.\". Ses études supérieures accomplies, Rodney conçoit Wonderbot, un petit robot pour aider son père, lave vaisselle dans un restaurant, où lui même travaille également. Mais la machine, stressée par l'arrivée brutale du patron de l'établissement, se détraque et saccage la cuisine. Rodney est renvoyé.",
+    "pt": "O jovem robô Rodney Lataria (Ewan McGregor) sonha em se tornar um inventor, tal como seu ídolo, O Grande Soldador, o maior robô do mundo. Para isso, ele sai de sua cidade natal, Rivet Town, em busca de seu sonho e parte para Robópolis, onde ficam as Indústrias Grande Soldador. Porém ao chegar lá, Rodney descobre que o Grande Soldador está ausente e em seu lugar está o descartável Ratchet T. Phineas, mais conhecido como Dom Aço (Greg Kinnear), que com sua mãe, a dona do ferrro-velho Madame Junta ou Madame Gasket (Jim Broadbent), planeja acabar com os robôs fora de linha para dar lugar aos modernizados."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -93,6 +97,13 @@
     "family"
   ],
   "homepage": "http://www.robotsmovie.com/intl_splash.php?country=IT",
+  "content_ratings": {
+    "DE": "0",
+    "DK": "A",
+    "FR": "U",
+    "NL": "6",
+    "US": "PG"
+  },
   "external_ids": {
     "imdb": "tt0358082",
     "tmdb": "9928",
@@ -132,7 +143,7 @@
     {
       "source": "wikidata",
       "id": "Q756238",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:ar",
@@ -177,7 +188,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Robots (film, 2005)",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:he",
@@ -232,7 +243,7 @@
     {
       "source": "wikipedia:pt",
       "id": "Robots",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:ru",
@@ -272,6 +283,21 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
       "source": "wikidata"
     },
     "countries": {
@@ -378,6 +404,12 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "release_dates": {
       "source": "wikidata"

@@ -22,6 +22,13 @@
     "uk": "Джонні Мартіно",
     "zh": "強尼·馬丁諾"
   },
+  "other_names": [
+    {
+      "lang": "ja",
+      "name": "ジョン・マルティーノ"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1937-05-05",
   "birth_place": "Brooklyn",
   "biography": {
@@ -36,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q3809461",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +68,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -121,6 +131,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
