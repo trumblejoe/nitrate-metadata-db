@@ -8,17 +8,21 @@
   "gender": "male",
   "external_ids": {
     "imdb": "nm9794308",
+    "tmdb": "3783747",
     "wikidata": "Q115650790"
   },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q115650790",
-      "retrieved": "2026-12-13"
+      "retrieved": "2026-12-15"
     }
   ],
   "provenance": {
     "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
       "source": "wikidata"
     },
     "external_ids.wikidata": {
