@@ -23,19 +23,43 @@ entries() { sed 's/#.*//' "$1" | grep -E '^[[:space:]]*(series|movie)[[:space:]]
 # The number of the queue's first line that isn't a comment, or nothing.
 first_line() { awk '{ l = $0; sub(/#.*/, "", l); if (l ~ /[^[:space:]]/) { print NR; exit } }' "$QUEUE"; }
 
-# Imports one batch file; a batch that fails is dropped and reported (batch_ok=0).
+# Imports one list file's entries; true if it went through (its files are then staged, so putting
+# data/ back after a later failure keeps them), else data/ is put back as last staged.
+import_file() {
+    if ./gradlew -q :tools:run --args="import list $1 $2" 2>&1 | tee "$TMP/out.txt"; then
+        grep '^  - ' "$TMP/out.txt" >> "$NOTES" || true
+        git add -A data
+        return 0
+    fi
+    git checkout -q -- data && git clean -q -fd data
+    return 1
+}
+
+# Imports one batch file. A batch that fails is tried again an entry at a time, so one entry that
+# can't be imported leaves out only itself (reported); batch_ok=0 when nothing went through.
 run_batch() {
     batch_ok=1
     local batch=$1 skip=$2
     echo "::group::$(tr '\n' ' ' < "$batch")"
-    if ./gradlew -q :tools:run --args="import list $batch $skip" 2>&1 | tee "$TMP/out.txt"; then
-        grep '^  - ' "$TMP/out.txt" >> "$NOTES" || true
+    if import_file "$batch" "$skip"; then
         ok=$((ok + 1))
-    else
-        echo "::warning::A batch failed and was left out: $(tr '\n' ' ' < "$batch")"
-        git checkout -q -- data && git clean -q -fd data
+    elif [ "$(wc -l < "$batch")" -le 1 ]; then
+        echo "::warning::An entry failed and was left out: $(tr '\n' ' ' < "$batch")"
         failed=$((failed + 1))
         batch_ok=0
+    else
+        echo "The batch failed; trying its entries one at a time."
+        local went=0 line
+        while IFS= read -r line; do
+            printf '%s\n' "$line" > "$TMP/one.txt"
+            if import_file "$TMP/one.txt" "$skip"; then
+                went=$((went + 1))
+            else
+                echo "::warning::An entry failed and was left out: $line"
+                failed=$((failed + 1))
+            fi
+        done < "$batch"
+        if [ "$went" -gt 0 ]; then ok=$((ok + 1)); else batch_ok=0; fi
     fi
     echo "::endgroup::"
 }
@@ -135,7 +159,7 @@ fi
 {
     echo "## Import"
     echo
-    echo "$summary $ok batch(es) imported, $failed left out."
+    echo "$summary Batches imported: $ok. Entries left out: $failed."
     echo
     if [ -z "${LIST:-}" ]; then
         echo "### Still queued"

@@ -121,6 +121,25 @@ class Importer(
     private val personIdOwners = existing.people.values.flatMap { p -> p.externalIds.filterKeys { it != WIKIDATA }.map { it.toPair() to p.id } }
         .toMap().toMutableMap()
 
+    /**
+     * Which series or movie each outside id (TheTVDB, TMDB, IMDb…) belongs to: those in data/, and
+     * those this run imports. Wikidata often has a franchise's sequels or seasons as items of their
+     * own that carry the franchise's ids: the entry that has an id first keeps it (see [unclaimed]).
+     */
+    private val titleIdOwners = mapOf(
+        Kind.SERIES to existing.series.values.flatMap { s -> s.externalIds.filterKeys { it != WIKIDATA }.map { it.toPair() to s.id } }.toMap().toMutableMap(),
+        Kind.MOVIE to existing.movies.values.flatMap { m -> m.externalIds.filterKeys { it != WIKIDATA }.map { it.toPair() to m.id } }.toMap().toMutableMap(),
+    )
+
+    /**
+     * The outside ids among [ids] that another entry of [kind] already has, so [id] must go without
+     * them (each is noted); the rest are recorded as [id]'s.
+     */
+    private fun claimed(kind: Kind, id: String, what: String, ids: Map<String, String>): Set<String> =
+        claimIds(titleIdOwners.getValue(kind), id, ids).onEach { (source, owner) ->
+            note("$what: its $source id ${ids[source]} already belongs to $owner; left out (a sequel or season Wikidata lists apart from its series?)")
+        }.keys
+
     /** Which series each episode's outside id (IMDb…) belongs to: those in data/, and those this run imports. */
     private val episodeIdOwners = existing.series.values.flatMap { s -> s.episodes.flatMap { ep -> ep.externalIds.filterKeys { it != WIKIDATA }.map { it.toPair() to s.id } } }
         .toMap().toMutableMap()
@@ -268,7 +287,10 @@ class Importer(
             credits = credits(e, p, cast = true, guests = false, "P170" to Role.CREATOR, "P57" to Role.DIRECTOR, "P58" to Role.WRITER, "P86" to Role.COMPOSER, "P162" to Role.PRODUCER),
             episodes = uniqueEpisodeIds(freshEpisodes, old?.id ?: seriesId, item, name),
             orderings = orderings,
-        ).let { it.copy(sources = p.records, provenance = p.provenance) }.let { withTvMaze(it, old) }
+        ).let { it.copy(sources = p.records, provenance = p.provenance) }.let { s ->
+            val taken = claimed(Kind.SERIES, s.id, "$item ($name)", s.externalIds)
+            s.copy(externalIds = s.externalIds - taken, provenance = s.provenance - taken.map { "external_ids.$it" }.toSet())
+        }.let { withTvMaze(it, old) }
         if (fresh.lastAired == null && lastAired != null) note("$item ($name): end date before start date on Wikidata, left out")
 
         if (dryRun) {
@@ -326,7 +348,10 @@ class Importer(
             collection = collection(e, p),
             externalIds = externalIds(e, Kind.MOVIE, mapOf("tmdb" to "P4947", "imdb" to "P345"), p),
             credits = credits(e, p, cast = true, guests = false, "P57" to Role.DIRECTOR, "P58" to Role.WRITER, "P86" to Role.COMPOSER, "P162" to Role.PRODUCER),
-        ).let { it.copy(sources = p.records, provenance = p.provenance) }
+        ).let { it.copy(sources = p.records, provenance = p.provenance) }.let { m ->
+            val taken = claimed(Kind.MOVIE, m.id, "$item ($name)", m.externalIds)
+            m.copy(externalIds = m.externalIds - taken, provenance = m.provenance - taken.map { "external_ids.$it" }.toSet())
+        }
 
         if (dryRun) {
             freshEntries[fresh.id] = encode(Movie.serializer(), fresh)
@@ -987,6 +1012,18 @@ private class Recorder(private val today: String) {
 }
 
 /** Combines an entry in the repository with what an import just read; see [merge]. */
+/**
+ * Claims [id]'s outside ids (all but Wikidata's) in [owners], the entry each belongs to: those no other
+ * entry has are recorded as [id]'s; returns the others, each with the entry that has it, for [id] to go
+ * without. The first entry to have an id keeps it, so the database never has one id twice.
+ */
+internal fun claimIds(owners: MutableMap<Pair<String, String>, String>, id: String, ids: Map<String, String>): Map<String, String> {
+    val taken = ids.filter { (source, value) -> source != WIKIDATA && (owners[source to value] ?: id) != id }
+        .mapValues { (source, value) -> owners.getValue(source to value) }
+    ids.filter { (source, _) -> source != WIKIDATA && source !in taken }.forEach { owners[it.toPair()] = id }
+    return taken
+}
+
 internal class ImportMerger(
     private val note: (String) -> Unit,
     /** Whether this import read [source]: values from sources it didn't read (Wikipedia editions left out) are kept. */
