@@ -101,8 +101,20 @@ fun review(root: Path, base: String, head: String?, actor: String, event: String
     val files = mutableListOf<FileChange>()
     var dataFiles = 0
 
+    // An entry moved between data/ and full/ (Tiers.kt) is deleted from one and added to the other:
+    // reviewed once, as a move, against its old file.
+    fun entryPath(file: String) = ENTRY_FOLDERS.firstOrNull { file.startsWith("$it/") }?.let { file.substringAfter('/') }
+        ?.takeIf { it.endsWith(".json") && Kind.entries.any { k -> k.folder != null && it.startsWith("${k.folder}/") } }
+    val deletedEntries = changes.filter { it.first.startsWith("D") }.mapNotNull { (_, f) -> entryPath(f)?.let { it to f } }.toMap()
+    val movedFrom = changes.filter { it.first.startsWith("A") }.mapNotNull { (_, f) -> entryPath(f)?.let { deletedEntries[it] }?.let { f to it } }.toMap()
+    val movedAway = movedFrom.values.toSet()
+
     for ((status, file) in changes) {
-        val statusName = when (status.first()) { 'A' -> "added"; 'D' -> "deleted"; else -> "modified" }
+        if (file in movedAway) continue
+        val statusName = when {
+            file in movedFrom -> "moved"
+            else -> when (status.first()) { 'A' -> "added"; 'D' -> "deleted"; else -> "modified" }
+        }
         when {
             file.startsWith("$GOVERNANCE_DIR/") -> {
                 files += FileChange(file, statusName)
@@ -122,9 +134,9 @@ fun review(root: Path, base: String, head: String?, actor: String, event: String
                     else -> findings += Finding(Severity.BLOCK, file, "workflows, tools, plugin and licenses are changed only by the owner (or trusted people, with a warning); changed by $actor")
                 }
             }
-            file.startsWith("data/") && file.endsWith(".json") -> {
+            entryPath(file) != null || (file.startsWith("data/") && file.endsWith(".json")) -> {
                 dataFiles++
-                val old = at(base, file)?.let { runCatching { DataJson.parseToJsonElement(it).jsonObject }.getOrNull() }
+                val old = at(base, movedFrom[file] ?: file)?.let { runCatching { DataJson.parseToJsonElement(it).jsonObject }.getOrNull() }
                 val new = at(head, file)?.let { runCatching { DataJson.parseToJsonElement(it).jsonObject }.getOrNull() }
                 files += reviewEntry(file, statusName, old, new, role, actor, baseGovernance, findings, ai)
             }

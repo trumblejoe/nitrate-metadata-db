@@ -2,8 +2,12 @@ name: Discover
 
 # Keeps the database growing with nobody asking (`nmdb discover`, tools/.../Discover.kt):
 # - every day, series and films that came out in the last 60 days and aren't here yet, then a
-#   share of the best-known older ones (backfill, best known first, working down over time),
-#   onto imports/discovered-series.txt and imports/discovered-movie.txt;
+#   share of the best-known older ones (backfill, best known first, working down over time to core's
+#   bar, 15 Wikipedias: CORE_MIN_WIKIPEDIAS in tools/.../Discover.kt), onto
+#   imports/discovered-series.txt and imports/discovered-movie.txt, for core (data/);
+# - only when asked (Run workflow with "Also queue titles for full"): older titles below core's bar,
+#   onto imports/full/discovered-<kind>.txt, imported into full/ (the full database only,
+#   docs/database.md). The daily run never does this: only core is published for now.
 # - every Monday, the series here that are still running, imported again (imports/airing.txt,
 #   with update) so new episodes and seasons arrive; skipped while the last refresh is queued;
 # - every day, a slice of 100 series and 200 films here (in id order, rotating by date), imported
@@ -34,6 +38,14 @@ on:
         description: Refresh the series still running
         type: boolean
         default: false
+      full:
+        description: Also queue titles for full (below core's bar)
+        type: boolean
+        default: false
+      full_backfill:
+        description: Titles of each kind for full, at most
+        required: true
+        default: "500"
 
 permissions:
   contents: write
@@ -60,11 +72,13 @@ jobs:
           SERIES_BACKFILL: ${{ inputs.series_backfill || '40' }}
           MOVIE_BACKFILL: ${{ inputs.movie_backfill || '700' }}
           AIRING: ${{ inputs.airing && 'true' || 'false' }}
+          FULL: ${{ inputs.full && 'true' || 'false' }}
+          FULL_BACKFILL: ${{ inputs.full_backfill || '500' }}
           NMDB_USER_AGENT: ${{ vars.NMDB_USER_AGENT || secrets.NMDB_USER_AGENT }}
           GH_TOKEN: ${{ github.token }}
         run: |
           set -o pipefail
-          [[ "$NEW" =~ ^[0-9]+$ && "$SERIES_BACKFILL" =~ ^[0-9]+$ && "$MOVIE_BACKFILL" =~ ^[0-9]+$ ]] || { echo "::error::The numbers must be numbers."; exit 1; }
+          [[ "$NEW" =~ ^[0-9]+$ && "$SERIES_BACKFILL" =~ ^[0-9]+$ && "$MOVIE_BACKFILL" =~ ^[0-9]+$ && "$FULL_BACKFILL" =~ ^[0-9]+$ ]] || { echo "::error::The numbers must be numbers."; exit 1; }
           [ "$(date -u +%u)" = 1 ] && AIRING=true
           ./gradlew -q :tools:installDist
           nmdb=tools/build/install/nmdb/bin/nmdb
@@ -77,6 +91,10 @@ jobs:
             : > "$out"
             $nmdb discover series "--new=$NEW" "--backfill=$SERIES_BACKFILL" | tee -a "$out"
             $nmdb discover movie "--new=$NEW" "--backfill=$MOVIE_BACKFILL" | tee -a "$out"
+            if [ "$FULL" = true ]; then
+              $nmdb discover series --full "--backfill=$FULL_BACKFILL" | tee -a "$out"
+              $nmdb discover movie --full "--backfill=$FULL_BACKFILL" | tee -a "$out"
+            fi
             if [ "$AIRING" = true ]; then $nmdb discover airing | tee -a "$out"; fi
             $nmdb discover refresh --series=100 --movies=200 | tee -a "$out"
             git add imports

@@ -105,11 +105,11 @@ sealed interface PatchOutcome {
  * [previous] (the last release's database) to it, and names it in the manifest. Skipped when the
  * schemas differ or the file would be too big to be worth it.
  */
-fun writePatch(previous: Path, out: Path): PatchOutcome {
-    val database = out.resolve(DATABASE_FILE)
-    val manifestPath = out.resolve(MANIFEST_FILE)
+fun writePatch(previous: Path, out: Path, tier: Tier = Tier.CORE): PatchOutcome {
+    val database = out.resolve(tier.databaseFile)
+    val manifestPath = out.resolve(tier.manifestFile)
     val manifest = DataJson.decodeFromString(Manifest.serializer(), manifestPath.readText())
-    val patchPath = out.resolve(PATCH_FILE)
+    val patchPath = out.resolve(tier.patchFile)
     patchPath.deleteIfExists()
     val from = contentSha256(previous)
     if (from == manifest.contentSha256) return PatchOutcome.Skipped("the previous database holds the same rows")
@@ -181,7 +181,7 @@ fun writePatch(previous: Path, out: Path): PatchOutcome {
         patchPath.deleteIfExists()
         return PatchOutcome.Skipped("it would be more than half the size of the whole database")
     }
-    val patch = ManifestPatch(PATCH_FILE, patchPath.fileSize(), sha256(patchPath), from)
+    val patch = ManifestPatch(tier.patchFile, patchPath.fileSize(), sha256(patchPath), from)
     Files.writeString(manifestPath, canonical(Manifest.serializer(), manifest.copy(patch = patch)))
     return PatchOutcome.Written(patch)
 }

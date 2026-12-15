@@ -82,7 +82,7 @@ data class TvMazeReport(val seriesBuilt: Int, val episodesAdded: Int, val series
 fun fillTvMaze(root: Path, http: Http = Http()): TvMazeReport {
     val db = validate(root).database
     val tvMaze = TvMaze(http)
-    val data = root.resolve("data")
+
     val today = LocalDate.now().toString()
     var built = 0
     var added = 0
@@ -94,7 +94,7 @@ fun fillTvMaze(root: Path, http: Http = Http()): TvMazeReport {
         val missingSummaries = s.episodes.any { "en" !in it.overview }
         if (s.episodes.isNotEmpty() && !missingSummaries) return@forEach
         val listed = tvMaze.episodes(show) ?: return@forEach
-        val path = data.resolve(pathFor(s.id))
+        val path = entryFile(root, s.id)
         val current = DataJson.decodeFromString(Series.serializer(), path.readText())
         val record = EntrySource(TVMAZE, show, today)
         val updated = if (current.episodes.isEmpty()) {

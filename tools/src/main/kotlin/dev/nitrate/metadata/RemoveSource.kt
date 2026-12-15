@@ -19,20 +19,19 @@ import kotlinx.serialization.json.jsonPrimitive
 class RemovalReport(val changedFiles: List<String>, val deletedFiles: List<String>, val removedValues: Int)
 
 /**
- * Takes everything that came from [source] out of `data/` under [root]: every value whose provenance
+ * Takes everything that came from [source] out of `data/` and `full/` under [root]: every value whose provenance
  * names it, its records in `sources`, and tags based on it. `wikipedia` covers every edition;
  * `wikipedia:en` only one. Values contributors added stay. An entry left without its title (or a
  * person without a name) is deleted, with credits pointing to a deleted person; an episode left
  * with nothing but its id is taken out of the series and its orderings.
  */
 fun removeSource(root: Path, source: String): RemovalReport {
-    val data = root.resolve("data")
     val changed = mutableListOf<String>()
     val deleted = mutableListOf<String>()
     val deletedPeople = hashSetOf<String>()
     var removed = 0
 
-    val files = Kind.entries.filter { it != Kind.EPISODE }.flatMap { kind ->
+    val files = entryFolders(root).flatMap { data -> Kind.entries.filter { it != Kind.EPISODE }.map { data to it } }.flatMap { (data, kind) ->
         val folder = data.resolve(kind.folder!!)
         if (folder.exists()) folder.walk().filter { it.isRegularFile() && it.toString().endsWith(".json") }.sorted().map { kind to it }.toList() else emptyList()
     }

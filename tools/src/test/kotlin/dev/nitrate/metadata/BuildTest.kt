@@ -14,15 +14,15 @@ import kotlin.test.assertEquals
 import kotlin.test.assertTrue
 
 class BuildTest {
-    private fun built(): Pair<Path, Manifest> {
+    private fun built(tier: Tier = Tier.CORE): Pair<Path, Manifest> {
         val result = validate(repo())
         assertEquals(emptyList(), result.problems)
         val out = Files.createTempDirectory("nmdb-build")
-        return out to build(result.database, out, sourceCommit = "abc123")
+        return out to build(result.database, out, sourceCommit = "abc123", tier = tier)
     }
 
     private fun <T> query(out: Path, sql: String, vararg args: Any, read: (java.sql.ResultSet) -> T): List<T> =
-        DriverManager.getConnection("jdbc:sqlite:${out.resolve(DATABASE_FILE)}").use { c: Connection ->
+        DriverManager.getConnection("jdbc:sqlite:${out.resolve(DATABASE_FILE).takeIf { Files.exists(it) } ?: out.resolve(Tier.FULL.databaseFile)}").use { c: Connection ->
             c.prepareStatement(sql).use { s ->
                 args.forEachIndexed { i, a -> s.setObject(i + 1, a) }
                 s.executeQuery().use { rs -> buildList { while (rs.next()) add(read(rs)) } }
@@ -86,7 +86,8 @@ class BuildTest {
 
     @Test
     fun `text, lists and credits keep their order and languages`() {
-        val (out) = built()
+        // Full keeps every language (core only English and Japanese: TiersTest).
+        val (out) = built(Tier.FULL)
         assertEquals(listOf("Les Gardiens du phare"), strings(out, "SELECT value FROM texts WHERE entity_id = ? AND field = 'title' AND lang = 'fr'", SERIES))
         assertEquals(listOf("drama", "mystery"), strings(out, "SELECT value FROM entity_values WHERE entity_id = ? AND kind = 'genre' ORDER BY position", SERIES))
         assertEquals(listOf("$ALICE actor Maud", "$BRUNO creator null"), query(out, "SELECT person_id, role, character FROM credits WHERE entity_id = ? ORDER BY position", SERIES) {

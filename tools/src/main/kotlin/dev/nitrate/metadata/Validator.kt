@@ -18,7 +18,7 @@ data class Problem(val file: String, val message: String) {
     override fun toString() = "$file: $message"
 }
 
-/** Everything under `data/` that parsed. */
+/** Everything under `data/` and `full/` that parsed. */
 class Database(
     val genres: List<Genre>,
     val tags: List<Tag>,
@@ -28,6 +28,8 @@ class Database(
     val people: Map<String, Person>,
     /** Locks and trusted people (governance/). */
     val governance: Governance = Governance.NONE,
+    /** The ids of the series, movies and people in full/: in the full database only (Editions.kt). */
+    val full: Set<String> = emptySet(),
 )
 
 class Result(val database: Database, val problems: List<Problem>)
@@ -81,7 +83,7 @@ internal fun TagCategory.serialName(): String = TagCategory.serializer().descrip
 
 internal fun OrderingType.serialName(): String = OrderingType.serializer().descriptor.getElementName(ordinal)
 
-/** Checks the whole of `data/` under [root], the repository. */
+/** Checks the whole of `data/` and `full/` under [root], the repository. */
 fun validate(root: Path): Result = Validator(root).run()
 
 private class Validator(private val root: Path) {
@@ -94,6 +96,7 @@ private class Validator(private val root: Path) {
     private val series = linkedMapOf<String, Series>()
     private val movies = linkedMapOf<String, Movie>()
     private val people = linkedMapOf<String, Person>()
+    private val full = linkedSetOf<String>()
 
     /** Which file each id (episodes included) and each external id was seen in. */
     private val idFiles = hashMapOf<String, String>()
@@ -105,6 +108,9 @@ private class Validator(private val root: Path) {
     /** Credits to check once every person is known: file, context, person id. */
     private val personRefs = mutableListOf<Triple<String, String, String>>()
 
+    /** The folder being read: data/ (core) or full/. */
+    private var folder = data
+
     fun run(): Result {
         if (!data.exists()) {
             problems += Problem("data", "missing: the data folder")
@@ -113,10 +119,12 @@ private class Validator(private val root: Path) {
             loadGenres()
             loadTags()
             data.walk().filter { it.isRegularFile() }.sortedBy { it.toString() }.forEach(::load)
+            folder = root.resolve(Tier.FULL.folder)
+            if (folder.exists()) folder.walk().filter { it.isRegularFile() }.sortedBy { it.toString() }.forEach(::load)
             checkReferences()
         }
         val governance = loadGovernance(root, series.keys + movies.keys, problems)
-        return Result(Database(genres, tags, sources, series, movies, people, governance), problems)
+        return Result(Database(genres, tags, sources, series, movies, people, governance, full), problems)
     }
 
     private fun fileName(path: Path) = path.relativeTo(root).invariantSeparatorsPathString
@@ -185,13 +193,15 @@ private class Validator(private val root: Path) {
     }
 
     private fun load(path: Path) {
-        val relative = path.relativeTo(data).invariantSeparatorsPathString
-        val folder = relative.substringBefore('/')
-        val kind = Kind.entries.firstOrNull { it.folder == folder && relative.contains('/') }
+        val relative = path.relativeTo(folder).invariantSeparatorsPathString
+        val kindFolder = relative.substringBefore('/')
+        val kind = Kind.entries.firstOrNull { it.folder == kindFolder && relative.contains('/') }
+        val inFull = folder != data
         when {
-            relative in ALLOWED_OTHER_FILES -> Unit
-            kind == null || !relative.endsWith(".json") ->
-                problems += Problem(fileName(path), "unexpected file: data/ holds only series/, movies/, people/ (JSON files), $GENRES, $TAGS, $SOURCES and README.md")
+            (if (inFull) relative == "README.md" else relative in ALLOWED_OTHER_FILES) -> Unit
+            kind == null || !relative.endsWith(".json") -> problems += Problem(fileName(path),
+                if (inFull) "unexpected file: full/ holds only series/, movies/, people/ (JSON files) and README.md"
+                else "unexpected file: data/ holds only series/, movies/, people/ (JSON files), $GENRES, $TAGS, $SOURCES and README.md")
             kind == Kind.SERIES -> decode(path, Series.serializer())?.let { checkEntry(path, relative, it.id, kind) { c -> c.series(it) }; series[it.id] = it }
             kind == Kind.MOVIE -> decode(path, Movie.serializer())?.let { checkEntry(path, relative, it.id, kind) { c -> c.movie(it) }; movies[it.id] = it }
             kind == Kind.PERSON -> decode(path, Person.serializer())?.let { checkEntry(path, relative, it.id, kind) { c -> c.person(it) }; people[it.id] = it }
@@ -224,15 +234,21 @@ private class Validator(private val root: Path) {
         if (!isId(id, kind)) {
             check.fail("id $id: not a ${kind.name.lowercase()} id (${kind.prefix}- and 8 characters; ./gradlew :tools:run --args=\"new-id ${kind.prefix}\" makes one)")
         } else if (pathFor(id) != relative) {
-            check.fail("id $id: belongs in data/${pathFor(id)}")
+            check.fail("id $id: belongs in ${folder.fileName}/${pathFor(id)}")
         }
+        if (folder != data) full += id
         check.claimId(id)
         body(check)
     }
 
     private fun checkReferences() {
         personRefs.forEach { (file, at, id) ->
-            if (id !in people) problems += Problem(file, "$at: no person $id in data/people")
+            when {
+                id !in people -> problems += Problem(file, "$at: no person $id in data/people or full/people")
+                // Core is built from data/ alone, so the people a core entry credits are there too.
+                id in full && file.startsWith("data/") ->
+                    problems += Problem(file, "$at: $id is in full/people, but the people a core entry credits are in data/people (nmdb move core $id)")
+            }
         }
     }
 

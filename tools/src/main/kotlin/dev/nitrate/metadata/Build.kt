@@ -21,6 +21,7 @@ import kotlinx.serialization.Serializable
 // time- or machine-dependent is stored), so a release is only needed when the hash changes.
 
 const val SCHEMA_VERSION = 12
+/** Core's files ([Tier.CORE]): the ones the plugin downloads. */
 const val DATABASE_FILE = "nitrate-metadata.sqlite"
 const val ARCHIVE_FILE = "$DATABASE_FILE.gz"
 const val MANIFEST_FILE = "nitrate-metadata.json"
@@ -43,6 +44,8 @@ data class Manifest(
     /** A hash of the rows (see [contentSha256]): the same for a fresh download and a patched copy. */
     val contentSha256: String,
     val sourceCommit: String?,
+    /** Which database this is: `core` or `full` ([Tier]). */
+    val tier: String,
     val counts: Counts,
     // No defaults: the canonical JSON leaves defaults out, and these must always be written.
     val license: String,
@@ -74,33 +77,49 @@ fun usedSources(db: Database): Set<String> = buildSet {
 @Serializable
 data class Counts(val series: Int, val episodes: Int, val movies: Int, val people: Int)
 
-/** Writes [DATABASE_FILE], [ARCHIVE_FILE] and [MANIFEST_FILE] into [out]. */
-fun build(db: Database, out: Path, sourceCommit: String?): Manifest {
+/**
+ * What goes into [tier]'s database: everything for full; for core, only the entries in data/
+ * (Tiers.kt). Core's text is cut down to [CORE_LANGUAGES] as it's written ([SqliteWriter]).
+ */
+fun forTier(db: Database, tier: Tier): Database = if (tier == Tier.FULL) db else Database(
+    db.genres, db.tags, db.sources,
+    db.series.filterKeys { it !in db.full }, db.movies.filterKeys { it !in db.full }, db.people.filterKeys { it !in db.full },
+    Governance(db.governance.trust, db.governance.locks.filter { it.entry !in db.full }),
+)
+
+/**
+ * Writes [tier]'s database, its archive and its manifest ([Tier.databaseFile]…) into [out].
+ * [allLanguages] keeps text in every language in core too: for the plugin's test database, whose
+ * tests check how the plugin chooses between languages.
+ */
+fun build(db: Database, out: Path, sourceCommit: String?, tier: Tier = Tier.CORE, allLanguages: Boolean = false): Manifest {
     out.createDirectories()
-    val database = out.resolve(DATABASE_FILE)
+    @Suppress("NAME_SHADOWING") val db = forTier(db, tier)
+    val database = out.resolve(tier.databaseFile)
     database.deleteIfExists()
     DriverManager.getConnection("jdbc:sqlite:${database.toAbsolutePath()}").use { connection ->
         connection.autoCommit = false
-        SqliteWriter(connection).write(db)
+        SqliteWriter(connection, if (tier == Tier.CORE && !allLanguages) ::inCore else { _ -> true }).write(db)
         connection.commit()
         connection.autoCommit = true
         connection.createStatement().use { it.execute("VACUUM") }
     }
     val content = contentSha256(database)
 
-    val archive = out.resolve(ARCHIVE_FILE)
+    val archive = out.resolve(tier.archiveFile)
     // No file name or time in the gzip header, so the archive is as reproducible as the database.
     archive.outputStream().use { file -> GZIPOutputStream(file).use { gz -> database.inputStream().use { it.copyTo(gz) } } }
 
     val manifest = Manifest(
         schemaVersion = SCHEMA_VERSION,
-        file = ARCHIVE_FILE,
+        file = tier.archiveFile,
         size = archive.fileSize(),
         sha256 = sha256(archive),
         databaseSize = database.fileSize(),
         databaseSha256 = sha256(database),
         contentSha256 = content,
         sourceCommit = sourceCommit,
+        tier = tier.word,
         counts = Counts(db.series.size, db.series.values.sumOf { it.episodes.size }, db.movies.size, db.people.size),
         license = LICENSE_ID,
         credit = CREDIT,
@@ -109,7 +128,7 @@ fun build(db: Database, out: Path, sourceCommit: String?): Manifest {
             db.sources.filter { it.id in used }.sortedBy { it.id }.map { ManifestSource(it.id, it.name, it.license, it.url, it.attribution) }
         },
     )
-    Files.writeString(out.resolve(MANIFEST_FILE), canonical(Manifest.serializer(), manifest))
+    Files.writeString(out.resolve(tier.manifestFile), canonical(Manifest.serializer(), manifest))
     return manifest
 }
 
@@ -301,7 +320,12 @@ private val SCHEMA = """
     );
 """.trimIndent()
 
-private class SqliteWriter(private val connection: Connection) {
+/**
+ * Writes a database. [keep] says which languages' text goes in (core: [inCore]); the title search
+ * keeps titles, aliases and names in every language, so a file named in its original language
+ * still finds its entry.
+ */
+private class SqliteWriter(private val connection: Connection, private val keep: (String) -> Boolean) {
     private val statements = hashMapOf<String, PreparedStatement>()
 
     private fun insert(table: String, vararg values: Any?) {
@@ -323,13 +347,13 @@ private class SqliteWriter(private val connection: Connection) {
 
         db.genres.sortedBy { it.id }.forEach { genre ->
             insert("genres", genre.id)
-            texts(genre.id, "name", genre.name)
+            names(genre.id, "name", genre.name, null)
         }
         db.sources.sortedBy { it.id }.forEach { s -> insert("sources", s.id, s.name, s.license, s.url, s.attribution) }
         db.tags.sortedBy { it.id }.forEach { tag ->
             insert("tags", tag.id, tag.category.serialName())
-            tag.name.toSortedMap().forEach { (lang, text) -> insert("tag_texts", tag.id, "name", lang, text) }
-            tag.description.toSortedMap().forEach { (lang, text) -> insert("tag_texts", tag.id, "description", lang, text) }
+            kept(tag.name).forEach { (lang, text) -> insert("tag_texts", tag.id, "name", lang, text) }
+            kept(tag.description).forEach { (lang, text) -> insert("tag_texts", tag.id, "description", lang, text) }
         }
         db.series.values.sortedBy { it.id }.forEach(::series)
         db.movies.values.sortedBy { it.id }.forEach(::movie)
@@ -337,7 +361,7 @@ private class SqliteWriter(private val connection: Connection) {
         db.movies.values.mapNotNull { it.collection }.filter { "wikidata" in it.externalIds }.associateBy { it.externalIds.getValue("wikidata") }
             .toSortedMap().forEach { (item, c) ->
                 insert("collections", item, c.externalIds["tmdb"])
-                texts(item, "name", c.name)
+                names(item, "name", c.name, null)
             }
         db.governance.locks.sortedBy { it.entry }.forEach { insert("locks", it.entry, it.locked, it.reason) }
         db.people.values.sortedBy { it.id }.forEach(::person)
@@ -346,7 +370,7 @@ private class SqliteWriter(private val connection: Connection) {
 
     private fun series(s: Series) {
         insert("series", s.id, s.originalLanguage, s.type?.let { SeriesType.serializer().descriptor.getElementName(it.ordinal) }, s.status?.name?.lowercase(), s.firstAired, s.lastAired, s.firstAired?.take(4)?.toInt(), s.runtimeMinutes, s.homepage)
-        texts(s.id, "title", s.title)
+        names(s.id, "title", s.title, s.originalLanguage)
         texts(s.id, "overview", s.overview)
         texts(s.id, "premise", s.premise)
         searchable(s.id, s.title, s.aliases)
@@ -365,7 +389,7 @@ private class SqliteWriter(private val connection: Connection) {
         s.episodes.sortedBy { it.id }.forEach { e ->
             insert("episodes", e.id, s.id, e.aired, e.runtimeMinutes, e.kind?.let { SpecialKind.serializer().descriptor.getElementName(it.ordinal) }, e.cutOf)
             e.parts.forEachIndexed { i, part -> insert("episode_parts", e.id, i, part) }
-            texts(e.id, "title", e.title)
+            names(e.id, "title", e.title, s.originalLanguage)
             texts(e.id, "overview", e.overview)
             tags(e.id, e.tags)
             provenance(e.id, e.sources, e.provenance)
@@ -378,12 +402,12 @@ private class SqliteWriter(private val connection: Connection) {
             val isDefault = ordering.type != OrderingType.FAN && (ordering.default || ofType == 1)
             insert("orderings", s.id, name, ordering.type.serialName(), if (isDefault) 1 else 0, ordering.version, ordering.replaces, ordering.released)
             ordering.madeBy.forEachIndexed { i, m -> insert("ordering_makers", s.id, name, i, m.name, m.person) }
-            ordering.name.toSortedMap().forEach { (lang, text) -> insert("ordering_texts", s.id, name, "name", lang, text) }
-            ordering.description.toSortedMap().forEach { (lang, text) -> insert("ordering_texts", s.id, name, "description", lang, text) }
+            kept(ordering.name).forEach { (lang, text) -> insert("ordering_texts", s.id, name, "name", lang, text) }
+            kept(ordering.description).forEach { (lang, text) -> insert("ordering_texts", s.id, name, "description", lang, text) }
             ordering.seasons.sortedBy { it.number }.forEach { season ->
                 insert("seasons", s.id, name, season.number)
-                season.name.toSortedMap().forEach { (lang, text) -> insert("season_texts", s.id, name, season.number, "name", lang, text) }
-                season.overview.toSortedMap().forEach { (lang, text) -> insert("season_texts", s.id, name, season.number, "overview", lang, text) }
+                kept(season.name).forEach { (lang, text) -> insert("season_texts", s.id, name, season.number, "name", lang, text) }
+                kept(season.overview).forEach { (lang, text) -> insert("season_texts", s.id, name, season.number, "overview", lang, text) }
                 season.episodes.forEachIndexed { i, id -> insert("episode_numbers", s.id, name, season.number, i + 1, id, types[id]?.wire) }
             }
             ordering.specials.toSortedMap().forEach { (id, p) ->
@@ -396,7 +420,7 @@ private class SqliteWriter(private val connection: Connection) {
         // The year is the earliest release anywhere, which is what file names usually carry.
         val year = m.releaseDates.minOfOrNull { it.date }?.take(4)?.toInt()
         insert("movies", m.id, m.originalLanguage, year, m.runtimeMinutes, m.homepage, m.collection?.externalIds?.get("wikidata"))
-        texts(m.id, "title", m.title)
+        names(m.id, "title", m.title, m.originalLanguage)
         texts(m.id, "overview", m.overview)
         texts(m.id, "premise", m.premise)
         texts(m.id, "tagline", m.tagline)
@@ -416,7 +440,7 @@ private class SqliteWriter(private val connection: Connection) {
 
     private fun person(p: Person) {
         insert("people", p.id, p.birthDate, p.deathDate, p.birthPlace, p.gender?.let { Gender.serializer().descriptor.getElementName(it.ordinal) })
-        texts(p.id, "name", p.name)
+        names(p.id, "name", p.name, null)
         texts(p.id, "biography", p.biography)
         images(p.id, p.images)
         val otherNames = p.otherNames.map { Alias(it.lang, it.name) }
@@ -432,12 +456,32 @@ private class SqliteWriter(private val connection: Connection) {
         credits.forEachIndexed { i, c -> insert("credits", id, i, c.person, c.role.name.lowercase(), c.character) }
     }
 
+    /** Titles and names kept in a language this database otherwise leaves out ([names]): "<id> <field>.<lang>". */
+    private val fallbacks = hashSetOf<String>()
+
+    private fun written(id: String, field: String) = "$id $field" in fallbacks
+
+    /** [text] in the languages this database keeps, in order. */
+    private fun kept(text: Map<String, String>) = text.filterKeys(keep).toSortedMap()
+
     private fun texts(id: String, field: String, text: Map<String, String>) {
-        text.toSortedMap().forEach { (lang, value) -> insert("texts", id, field, lang, value) }
+        kept(text).forEach { (lang, value) -> insert("texts", id, field, lang, value) }
+    }
+
+    /**
+     * A title or name: in the languages kept, and when none of them has one, in [original] (else the
+     * first language there is), so nothing is left without a name.
+     */
+    private fun names(id: String, field: String, text: Map<String, String>, original: String?) {
+        val kept = kept(text).ifEmpty {
+            val lang = original?.takeIf { it in text } ?: text.keys.minOrNull()
+            lang?.also { fallbacks += "$id $field.$it" }?.let { sortedMapOf(it to text.getValue(it)) } ?: sortedMapOf()
+        }
+        kept.forEach { (lang, value) -> insert("texts", id, field, lang, value) }
     }
 
     private fun aliases(id: String, aliases: List<Alias>) {
-        aliases.forEachIndexed { i, a -> insert("aliases", id, i, a.lang, a.title) }
+        aliases.filter { keep(it.lang) }.forEachIndexed { i, a -> insert("aliases", id, i, a.lang, a.title) }
     }
 
     private fun trailers(id: String, trailers: List<Trailer>) {
@@ -460,8 +504,8 @@ private class SqliteWriter(private val connection: Connection) {
                 e.hdr.sorted().joinToString(",") { wire(HdrFormat.serializer().descriptor, it.ordinal) }.ifEmpty { null },
                 e.audio?.let { wire(AudioFormat.serializer().descriptor, it.format.ordinal) }, e.audio?.channels, e.discs, e.runtimeMinutes, e.ordering, ranks.getValue(key),
             )
-            e.cutName.toSortedMap().forEach { (lang, text) -> insert("edition_texts", id, key, "cut_name", lang, text) }
-            e.cutDescription.toSortedMap().forEach { (lang, text) -> insert("edition_texts", id, key, "cut_description", lang, text) }
+            kept(e.cutName).forEach { (lang, text) -> insert("edition_texts", id, key, "cut_name", lang, text) }
+            kept(e.cutDescription).forEach { (lang, text) -> insert("edition_texts", id, key, "cut_description", lang, text) }
         }
     }
 
@@ -473,7 +517,12 @@ private class SqliteWriter(private val connection: Connection) {
 
     private fun provenance(id: String, sources: List<EntrySource>, provenance: Map<String, Provenance>) {
         sources.sortedWith(compareBy({ it.source }, { it.id })).forEach { insert("entity_sources", id, it.source, it.id, it.retrieved) }
-        provenance.toSortedMap().forEach { (field, p) -> insert("provenance", id, field, p.source, if (p.aiGenerated) 1 else 0) }
+        provenance.toSortedMap().filterKeys { field -> textLanguage(field)?.let(keep) ?: true }
+            .forEach { (field, p) -> insert("provenance", id, field, p.source, if (p.aiGenerated) 1 else 0) }
+        // A title or name kept in another language because none was in a kept one ([names]) keeps its provenance too.
+        provenance.filterKeys { field -> textLanguage(field)?.let { !keep(it) } == true && field.substringBefore('.') in setOf("title", "name") }
+            .filterKeys { field -> written(id, field) }
+            .toSortedMap().forEach { (field, p) -> insert("provenance", id, field, p.source, if (p.aiGenerated) 1 else 0) }
     }
 
     private fun tags(id: String, tags: List<TagRef>) {
@@ -501,3 +550,10 @@ internal fun rankEditions(editions: Map<String, Edition>): Map<String, Int> {
     )
     return editions.entries.sortedWith(order).mapIndexed { i, e -> e.key to i + 1 }.toMap()
 }
+
+/** The text fields whose provenance is kept per language (`overview.fr`). */
+private val TEXT_FIELDS = setOf("title", "overview", "premise", "tagline", "name", "biography")
+
+/** The language of a text's provenance field (`overview.fr` gives `fr`), or null for any other field. */
+internal fun textLanguage(field: String): String? =
+    field.substringBefore('.').takeIf { it in TEXT_FIELDS && '.' in field }?.let { field.substringAfter('.') }

@@ -1,8 +1,9 @@
 name: Release
 
-# Builds the SQLite database from data/ after every change to main and publishes it as a GitHub
+# Builds the core SQLite database from data/ (text in English and Japanese only; full/ is left out:
+# docs/database.md, "Core and full") after every change to main and publishes it as a GitHub
 # Release, but only when the database changed: the build is deterministic, so an unchanged
-# hash means unchanged data. The Jellyfin plugin reads the latest release's manifest from
+# hash means unchanged data. The full database has its own workflow, run by hand (release-full.yml). The Jellyfin plugin reads the latest release's manifest from
 #   https://github.com/<owner>/<repo>/releases/latest/download/nitrate-metadata.json
 #
 # Each release also carries an update file (nitrate-metadata.patch.json.gz) with what changed since

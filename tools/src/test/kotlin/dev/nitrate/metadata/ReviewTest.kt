@@ -41,6 +41,18 @@ class ReviewTest {
     private fun messages(report: ReviewReport, severity: Severity) = report.findings.filter { it.severity == severity }.map { it.message }
 
     @Test
+    fun `an entry moved between data and full is reviewed as a move, not a deletion and an addition`() {
+        val root = base(locked = false)
+        moveEntries(root, Tier.FULL, listOf(SERIES))
+        val report = review(root, "HEAD", null, "stranger")
+        val file = report.files.single { it.entry == SERIES }
+        assertEquals("moved", file.status)
+        assertEquals(listOf(0, 0, 0), listOf(file.added, file.changed, file.removed))
+        assertEquals(emptyList(), report.findings.filter { it.severity != Severity.INFO }, "${report.findings}")
+        assertEquals(1, report.files.count { it.entry == SERIES })
+    }
+
+    @Test
     fun `a locked entry may be changed only by the owner or trusted people`() {
         val root = base()
         change(root, sourced.copy(title = sourced.title + ("de" to "Die Leuchtturmwärter")))

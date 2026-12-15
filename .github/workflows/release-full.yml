@@ -1,0 +1,105 @@
+name: Release full
+
+# Builds the full database (data/ and full/ together, text in every language: docs/database.md,
+# "Core and full") and publishes it as a GitHub Release tagged full-YYYY.MM.DD-<commit>, never
+# marked latest, so the core releases the plugin follows (release.yml) are untouched:
+#   nitrate-metadata-full.sqlite.gz, nitrate-metadata-full.json (its manifest, "tier": "full")
+#   and, when there's an earlier full release, nitrate-metadata-full.patch.json.gz (what changed).
+#
+# Run by hand only, for now: only core is published to servers, and the plugin can't use full yet.
+# Publishes only when the full database changed since the last full release. Full releases older
+# than 30 days are removed, always keeping the latest 10.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-full
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v5
+      - name: Build the full database
+        run: ./gradlew :tools:run --args="build . build/full --full"
+      - name: Decide whether to publish
+        id: decide
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          new=build/full/nitrate-metadata-full.json
+          previous=$(gh release list --repo "$GITHUB_REPOSITORY" --limit 1000 --json tagName,createdAt \
+            | jq -r '[.[] | select(.tagName | startswith("full-"))] | sort_by(.createdAt) | reverse | .[0].tagName // empty')
+          echo "previous=$previous" >> "$GITHUB_OUTPUT"
+          if [ -n "$previous" ] && gh release download "$previous" --repo "$GITHUB_REPOSITORY" --pattern nitrate-metadata-full.json --dir previous; then
+            if [ "$(jq -r '.database_sha256 + " " + (.schema_version|tostring)' previous/nitrate-metadata-full.json)" = "$(jq -r '.database_sha256 + " " + (.schema_version|tostring)' "$new")" ]; then
+              echo "The full database is unchanged since $previous."
+              echo "publish=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+          echo "publish=true" >> "$GITHUB_OUTPUT"
+      - name: Make the update file
+        if: steps.decide.outputs.publish == 'true' && steps.decide.outputs.previous != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREVIOUS: ${{ steps.decide.outputs.previous }}
+        run: |
+          gh release download "$PREVIOUS" --repo "$GITHUB_REPOSITORY" --pattern nitrate-metadata-full.sqlite.gz --dir previous --clobber
+          gunzip -f previous/nitrate-metadata-full.sqlite.gz
+          ./gradlew :tools:run --args="patch previous/nitrate-metadata-full.sqlite build/full --full"
+      - name: Publish
+        if: steps.decide.outputs.publish == 'true'
+        env:
+          # The owner's fine-grained token, as in release.yml: GitHub has refused a workflow's own
+          # token when it creates a release (HTTP 403).
+          GH_TOKEN: ${{ secrets.RELEASE_TOKEN }}
+        run: |
+          manifest=build/full/nitrate-metadata-full.json
+          files=(build/full/nitrate-metadata-full.sqlite.gz "$manifest")
+          if [ -f build/full/nitrate-metadata-full.patch.json.gz ]; then
+            files+=(build/full/nitrate-metadata-full.patch.json.gz)
+          fi
+          tag="full-$(date -u +%Y.%m.%d)-${GITHUB_SHA::7}"
+          {
+            echo "The full database, built from ${GITHUB_SHA}: every title in data/ and full/, with text in every language."
+            echo "Servers use the core database (the data-* releases); this one is for anyone who wants everything."
+            echo
+            jq -r '.counts | "- \(.series) series (\(.episodes) episodes)\n- \(.movies) movies\n- \(.people) people"' "$manifest"
+            echo "- Schema version $(jq -r .schema_version "$manifest")"
+            echo
+            echo "Data: CC BY-SA 4.0. Credit: $(jq -r .credit "$manifest")"
+            echo
+            jq -r .tdm_reservation "$manifest"
+          } > notes.md
+          gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Full data $(date -u +%Y-%m-%d)" --notes-file notes.md --latest=false \
+            "${files[@]}"
+      - name: Remove full releases older than 30 days
+        if: steps.decide.outputs.publish == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.RELEASE_TOKEN }}
+        run: |
+          cutoff=$(date -u -d '30 days ago' +%Y-%m-%dT%H:%M:%SZ)
+          gh release list --repo "$GITHUB_REPOSITORY" --limit 1000 --json tagName,createdAt \
+            | jq -r --arg cutoff "$cutoff" '
+                [.[] | select(.tagName | startswith("full-"))]
+                | sort_by(.createdAt) | reverse | .[10:]
+                | .[] | select(.createdAt < $cutoff) | .tagName' \
+            | while read -r tag; do
+                echo "Removing $tag"
+                gh release delete "$tag" --repo "$GITHUB_REPOSITORY" --yes --cleanup-tag
+              done

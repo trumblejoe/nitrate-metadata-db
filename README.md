@@ -23,7 +23,7 @@ Early. The data format, its validator, the SQLite release pipeline, the Jellyfin
 - [`docs/data-format.md`](docs/data-format.md): how entries are written
 - [`docs/importing.md`](docs/importing.md): importing from Wikidata and Wikipedia, and how every value records its source
 - [`docs/premise-pass.md`](docs/premise-pass.md): the daily pass that writes English premises from other Wikipedias
-- [`docs/database.md`](docs/database.md): the SQLite database and how the plugin gets updates
+- [`docs/database.md`](docs/database.md): the core and full databases, the SQLite schema, and how the plugin gets updates
 - [`plugin/README.md`](plugin/README.md): the Jellyfin plugin, its setup and installation
 
 ## License

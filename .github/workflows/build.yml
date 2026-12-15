@@ -50,9 +50,9 @@ jobs:
         run: ./gradlew :tools:run --args="validate"
       - name: Check the plugin's test database is current
         run: |
-          GITHUB_SHA= ./gradlew :tools:run --args="build examples plugin/Nitrate.MetadataDb.Tests/Fixtures"
+          GITHUB_SHA= ./gradlew :tools:run --args="build examples plugin/Nitrate.MetadataDb.Tests/Fixtures --all-languages"
           git diff --exit-code -- plugin/Nitrate.MetadataDb.Tests/Fixtures || {
-            echo "::error::Rebuild the plugin's test database: GITHUB_SHA= ./gradlew :tools:run --args=\"build examples plugin/Nitrate.MetadataDb.Tests/Fixtures\""
+            echo "::error::Rebuild the plugin's test database: GITHUB_SHA= ./gradlew :tools:run --args=\"build examples plugin/Nitrate.MetadataDb.Tests/Fixtures --all-languages\""
             exit 1
           }
 

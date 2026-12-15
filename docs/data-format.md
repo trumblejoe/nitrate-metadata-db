@@ -1,6 +1,6 @@
 # Data format
 
-The data is plain JSON files under `data/`, one per series, movie and person. The Kotlin models in `tools/src/main/kotlin/dev/nitrate/metadata/Model.kt` define them, and `validate` enforces every rule below.
+The data is plain JSON files under `data/`, one per series, movie and person. Entries in the full database only are under `full/`, in the same format and layout (`series/`, `movies/`, `people/`; no genres, tags or sources of their own), and an entry is in one of the two, never both (`database.md`, "Core and full"). The Kotlin models in `tools/src/main/kotlin/dev/nitrate/metadata/Model.kt` define them, and `validate` enforces every rule below.
 
 ## Layout and ids
 

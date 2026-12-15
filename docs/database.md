@@ -1,13 +1,34 @@
 # The SQLite database
 
-`./gradlew :tools:run --args="build"` turns `data/` into `build/release/`:
+## Core and full
+
+Two databases are built from this repository (`tools/.../Tiers.kt`):
+
+| | Core | Full |
+| --- | --- | --- |
+| Entries | `data/` only | `data/` and `full/` |
+| Text (titles, overviews, premises, names…) | English and Japanese only | Every language |
+| Files | `nitrate-metadata.*` | `nitrate-metadata-full.*` |
+| Published | On every change, by the Release workflow; this is what the plugin downloads | Only by hand, by the Release full workflow (`full-*` releases, never marked latest) |
+
+**What's in core:** the titles most libraries have. A title imported from Discover's backfill must be on at least 15 Wikipedias (`CORE_MIN_WIKIPEDIAS`, `Discover.kt`). New titles (out in the last 60 days) go to core on fewer, since they haven't been written about everywhere yet, and so do the anime lists, and anything asked for by name (`queue`, `imports/requested.txt`). Everything else goes to `full/`: Discover's backfill below that bar is queued for full only when asked (`docs/importing.md`).
+
+**Languages in core:** text in English and Japanese only (Japanese for anime). A title or name with neither keeps its original language (else its first), so nothing shows without a name. The title search keeps titles, aliases and names in every language, so a file named in its original language still finds its entry. The data files keep every language: they are full's text, and the sources the English premises are written from (`docs/premise-pass.md`).
+
+**Where entries live:** an entry is in `data/` or `full/`, never both, in the same format and at the same path. The people a core entry credits are in `data/` too, so core stands on its own (the validator checks it). Moving an entry between them, `nmdb move core|full <id>...`, takes people along: someone only full entries credit moves to `full/`, someone a core entry credits to `data/`. Imports keep entries where they are; new ones go where their list says (`imports/full/` lists to `full/`), and a person goes to `data/` whenever a core entry credits them. Review treats a move as a move, not a deletion and an addition.
+
+When the first entries moved (2026-12-15), almost everything already here met core's rules: below 15 Wikipedias it was anime or recent. Two titles moved to full, with the 20 people only they credit. Big Brother (the American series, 2000) stays in core by hand: it's on few Wikipedias only because each country's version has its own article.
+
+## Building
+
+`./gradlew :tools:run --args="build"` turns `data/` into core's files in `build/release/` (`--args="build . build/full --full"` builds full's, with the same names plus `-full`):
 
 | File | What |
 | --- | --- |
 | `nitrate-metadata.sqlite` | The database. |
 | `nitrate-metadata.sqlite.gz` | The same, compressed: this is what releases publish. |
 | `nitrate-metadata.patch.json.gz` | The update file: what changed since the release before (see [Update files](#update-files)). Not in the first release, nor when the schema changed or the change is large. |
-| `nitrate-metadata.json` | The manifest: schema version, sizes and SHA-256 of both files, the contents hash (`content_sha256`), the update file (`patch`: its file, size, SHA-256 and the contents hash it updates `from`), counts, the commit it was built from, license, credit, the text and data mining reservation, and the sources the data includes, each with its license and the credit it needs. |
+| `nitrate-metadata.json` | The manifest: which database it is (`tier`: `core` or `full`), schema version, sizes and SHA-256 of both files, the contents hash (`content_sha256`), the update file (`patch`: its file, size, SHA-256 and the contents hash it updates `from`), counts, the commit it was built from, license, credit, the text and data mining reservation, and the sources the data includes, each with its license and the credit it needs. |
 
 The build is **deterministic**: the same data and tools give byte-identical files. The release workflow (`.github/workflows/release.yml`) relies on that: on each push to `main` it builds, compares the database hash with the latest release's manifest, and publishes a new release only when the data changed. Releases are tagged `data-YYYY.MM.DD-<commit>`. Data releases older than 30 days are removed with their tags, always keeping the latest 50, so a server that has fallen a few dozen releases behind can still follow the update files; one further behind downloads the whole database.
 

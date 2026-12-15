@@ -13,6 +13,9 @@ import kotlin.io.path.writeText
 // - airing: series here that are still running, imported again so their new episodes arrive.
 // New and backfill entries go on imports/discovered-<kind>.txt (new ones first) with an open-ended
 // queue line; airing rewrites imports/airing.txt and queues it with `update`, after everything new.
+// That is core (Tiers.kt): new titles, and the backfill down to [CORE_MIN_WIKIPEDIAS]. With --full,
+// the backfill goes on below that bar onto imports/full/discovered-<kind>.txt, imported into full/;
+// only by hand for now, since only core is published.
 
 /** The Wikidata property for when a [kind] came out: start time for series (or publication date), publication date for films. */
 private fun datePath(kind: QueueKind) = if (kind == QueueKind.SERIES) "wdt:P580|wdt:P577" else "wdt:P577"
@@ -45,6 +48,16 @@ internal fun bestKnownQuery(kind: QueueKind, minWikipedias: Int, limit: Int) = "
  */
 internal val BACKFILL_STEPS = listOf(60, 40, 25, 15, 10, 6, 4, 3)
 
+/**
+ * How well known an older title must be for core: on at least this many Wikipedias. Titles new in the
+ * last weeks go to core on fewer (they haven't been written about everywhere yet); everything below
+ * this bar is full's.
+ */
+internal const val CORE_MIN_WIKIPEDIAS = 15
+
+/** The backfill steps for [tier]: core's down to [CORE_MIN_WIKIPEDIAS], full's below it. */
+internal fun backfillSteps(tier: Tier) = BACKFILL_STEPS.filter { if (tier == Tier.CORE) it >= CORE_MIN_WIKIPEDIAS else it < CORE_MIN_WIKIPEDIAS }
+
 private fun toItems(found: List<Pair<String, WdEntity>>, kind: QueueKind, note: String): List<QueueItem> =
     found.map { (item, e) -> QueueItem(kind, item, e.label() ?: item, e.sitelinks.keys.count { k -> k.endsWith("wiki") && k != "commonswiki" && k != "specieswiki" }, note) }
 
@@ -54,10 +67,10 @@ internal fun discoverRecent(wikidata: Wikidata, kind: QueueKind, today: LocalDat
     return toItems(accepted(wikidata, kind, found, limit), kind, "new").sortedByDescending { it.editions }
 }
 
-/** The best-known [kind]s of any year not in [known], at most [limit], lowering the bar ([BACKFILL_STEPS]) only as needed. */
-internal fun discoverBackfill(wikidata: Wikidata, kind: QueueKind, limit: Int, known: Set<String>): List<QueueItem> {
+/** The best-known [kind]s of any year not in [known], at most [limit], lowering the bar ([steps]) only as needed. */
+internal fun discoverBackfill(wikidata: Wikidata, kind: QueueKind, limit: Int, known: Set<String>, steps: List<Int> = backfillSteps(Tier.CORE)): List<QueueItem> {
     val taken = linkedMapOf<String, WdEntity>()
-    for (step in BACKFILL_STEPS) {
+    for (step in steps) {
         if (taken.size >= limit) break
         val fresh = wikidata.query(bestKnownQuery(kind, step, known.size + limit * 2 + 100)).filter { it !in known && it !in taken }
         accepted(wikidata, kind, fresh, limit - taken.size).forEach { (id, e) -> taken[id] = e }

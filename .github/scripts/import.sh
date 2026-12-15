@@ -9,14 +9,15 @@
 #
 # A queue line: "<list> <how many> [update]": how many is 0 for all, N for the first N, a range of
 # lines A-B, or A- for line A to the end (entries added to the list later are taken too); update
-# imports entries already here again (else they're skipped).
+# imports entries already here again (else they're skipped). Lists under imports/full/ put new
+# series and movies in full/ (the full database only) rather than data/ (core): docs/database.md.
 set -uo pipefail
 
 QUEUE=imports/queue.txt
 DEADLINE=$(( $(date +%s) + ${BUDGET_MINUTES:-290} * 60 ))
 TMP="${RUNNER_TEMP:-$(mktemp -d)}"
 NOTES="$TMP/notes.txt"; : > "$NOTES"
-ok=0; failed=0; summary=""
+ok=0; failed=0; summary=""; TIER=""
 
 entries() { sed 's/#.*//' "$1" | grep -E '^[[:space:]]*(series|movie)[[:space:]]+Q[0-9]+' || true; }
 
@@ -24,16 +25,20 @@ entries() { sed 's/#.*//' "$1" | grep -E '^[[:space:]]*(series|movie)[[:space:]]
 first_line() { awk '{ l = $0; sub(/#.*/, "", l); if (l ~ /[^[:space:]]/) { print NR; exit } }' "$QUEUE"; }
 
 # Imports one list file's entries; true if it went through (its files are then staged, so putting
-# data/ back after a later failure keeps them), else data/ is put back as last staged.
+# data/ and full/ back after a later failure keeps them), else both are put back as last staged.
+# TIER is --full for a list under imports/full/, else empty.
 import_file() {
-    if ./gradlew -q :tools:run --args="import list $1 $2" 2>&1 | tee "$TMP/out.txt"; then
+    if ./gradlew -q :tools:run --args="import list $1 $2 $TIER" 2>&1 | tee "$TMP/out.txt"; then
         grep '^  - ' "$TMP/out.txt" >> "$NOTES" || true
-        git add -A data
+        git add -A data full
         return 0
     fi
-    git checkout -q -- data && git clean -q -fd data
+    git checkout -q -- data full && git clean -q -fd data full
     return 1
 }
+
+# --full for a list under imports/full/, else nothing.
+tier_of() { case "$1" in imports/full/*) echo --full ;; *) echo "" ;; esac; }
 
 # Imports one batch file. A batch that fails is tried again an entry at a time, so one entry that
 # can't be imported leaves out only itself (reported); batch_ok=0 when nothing went through.
@@ -67,7 +72,7 @@ run_batch() {
 # Commits data and the queue and pushes to main. Fails (after putting main back) if main changed
 # in a way that can't be put together with this commit; the next run then does the batch again.
 commit_and_push() {
-    git add data "$QUEUE"
+    git add -A data full "$QUEUE"
     git commit -q -m "$1" || return 0
     for _ in 1 2 3; do
         if ! git pull -q --rebase --autostash origin main; then
@@ -88,7 +93,8 @@ drop_line() { # line number, message
 }
 
 if [ -n "${LIST:-}" ]; then
-    case "$LIST" in imports/*.txt) ;; *) echo "::error::Not an import list: '$LIST'"; exit 1 ;; esac
+    [[ "$LIST" =~ ^imports/(full/)?[A-Za-z0-9._-]+\.txt$ ]] || { echo "::error::Not an import list: '$LIST'"; exit 1; }
+    TIER=$(tier_of "$LIST")
     [ -f "$LIST" ] || { echo "::error::No such list: $LIST"; exit 1; }
     [[ "${FIRST:-0}" =~ ^[0-9]+(-[0-9]+)?$ ]] || { echo "::error::Not a number or range: '$FIRST'"; exit 1; }
     skip=--skip-existing; [ "${UPDATE:-false}" = true ] && skip=""
@@ -116,11 +122,12 @@ else
         if [ -z "$n" ]; then summary="The queue is done."; break; fi
         read -r list range mode _ < <(sed -n "${n}p" "$QUEUE" | sed 's/#.*//') || true
         range="${range:-0}"
-        if ! [[ "$list" =~ ^imports/[A-Za-z0-9._-]+\.txt$ ]] || [ ! -f "$list" ] || ! [[ "$range" =~ ^[0-9]+(-[0-9]*)?$ ]] || ! [[ "${mode:-}" =~ ^(update)?$ ]]; then
+        if ! [[ "$list" =~ ^imports/(full/)?[A-Za-z0-9._-]+\.txt$ ]] || [ ! -f "$list" ] || ! [[ "$range" =~ ^[0-9]+(-[0-9]*)?$ ]] || ! [[ "${mode:-}" =~ ^(update)?$ ]]; then
             echo "::error::Dropped a queue line that isn't '<list> <how many> [update]' for an existing imports/*.txt: $(sed -n "${n}p" "$QUEUE")"
             drop_line "$n" "Import queue: drop a line that can't be read" || break
             continue
         fi
+        TIER=$(tier_of "$list")
         skip=--skip-existing; [ "${mode:-}" = update ] && skip=""
         entries "$list" > "$TMP/all.txt"
         total=$(wc -l < "$TMP/all.txt")

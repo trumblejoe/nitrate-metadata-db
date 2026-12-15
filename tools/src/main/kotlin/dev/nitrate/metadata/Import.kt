@@ -1,9 +1,11 @@
 package dev.nitrate.metadata
 
+import java.nio.file.Files
 import java.nio.file.Path
 import java.time.LocalDate
 import java.time.ZoneOffset
 import kotlin.io.path.createDirectories
+import kotlin.io.path.deleteIfExists
 import kotlin.io.path.exists
 import kotlin.io.path.readText
 import kotlin.io.path.writeText
@@ -11,6 +13,7 @@ import kotlinx.serialization.KSerializer
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.jsonPrimitive
 
@@ -99,6 +102,11 @@ class Importer(
     episodeLists: EpisodeListStore? = null,
     /** Work out what the sources say now without writing anything (nmdb compare); see [freshEntries]. */
     private val dryRun: Boolean = false,
+    /**
+     * Where new series and movies go: data/ (core) or full/ (Tiers.kt). Entries already here stay
+     * where they are, and a person goes to data/ whenever a core entry credits them, else full/.
+     */
+    private val tier: Tier = Tier.CORE,
 ) {
     /** In a dry run: each entry as the sources give it now, by id, before merging with what's stored. */
     val freshEntries = linkedMapOf<String, JsonObject>()
@@ -146,6 +154,9 @@ class Importer(
 
     private val written = mutableListOf<String>()
     private val notes = mutableListOf<String>()
+
+    /** The people the core entries this run wrote credit: their files belong in data/. */
+    private val coreCredited = hashSetOf<String>()
 
     fun series(item: String) {
         val e = wikidata.entity(item) ?: return note("$item: not found on Wikidata")
@@ -424,15 +435,34 @@ class Importer(
             is JsonArray -> JsonArray(element.map(::strip))
             else -> element
         }
-        written.filter { it.startsWith("data/series/") || it.startsWith("data/movies/") }.forEach { file ->
-            val relative = file.removePrefix("data/")
-            val json = strip(DataJson.parseToJsonElement(data.resolve(relative).readText())).jsonObject
-            if (file.startsWith("data/series/")) save(relative, Series.serializer(), json) else save(relative, Movie.serializer(), json)
+        written.filter { f -> ENTRY_FOLDERS.any { f.startsWith("$it/series/") || f.startsWith("$it/movies/") } }.forEach { file ->
+            val path = root.resolve(file)
+            if (!path.exists()) return@forEach // moved to the other folder since
+            val relative = file.substringAfter('/')
+            val json = strip(DataJson.parseToJsonElement(path.readText())).jsonObject
+            if (relative.startsWith("series/")) save(relative, Series.serializer(), json) else save(relative, Movie.serializer(), json)
         }
         note("${people.size} credit(s) to people missing from Wikidata left out")
     }
 
-    fun report() = ImportReport(written, notes)
+    /**
+     * Moves the people core entries credit into data/ when they're in full/ and this run didn't
+     * write them (people a contributor credited): core is built from data/ alone. Call last.
+     */
+    fun placePeople() {
+        if (dryRun) return
+        coreCredited.forEach { id ->
+            val inFull = root.resolve(Tier.FULL.folder).resolve(pathFor(id))
+            if (!inFull.exists()) return@forEach
+            val target = data.resolve(pathFor(id))
+            target.parent.createDirectories()
+            Files.move(inFull, target)
+            written += "${Tier.FULL.folder}/${pathFor(id)}"
+            written += "data/${pathFor(id)}"
+        }
+    }
+
+    fun report() = ImportReport(written.distinct(), notes)
 
     private fun episode(e: WdEntity, id: String, language: String): Episode {
         val p = Recorder(today).also { it.record(WIKIDATA, e.id) }
@@ -971,13 +1001,40 @@ class Importer(
 
     private fun merge(old: JsonObject?, fresh: JsonObject, isSeries: Boolean, what: String) = merger.merge(old, fresh, isSeries, what)
 
+    /**
+     * Writes an entry where it belongs: a person in data/ when a core entry credits them, else where
+     * they are, else in full/; a series or movie where it is, else in [tier]'s folder.
+     */
     private fun <T> save(relative: String, serializer: KSerializer<T>, json: JsonObject) {
-        val path = data.resolve(relative)
+        val isPerson = relative.startsWith("people/")
+        val current = ENTRY_FOLDERS.firstOrNull { root.resolve(it).resolve(relative).exists() }
+        val id = relative.substringAfterLast('/').removeSuffix(".json")
+        val folder = when {
+            isPerson && id in coreCredited -> Tier.CORE.folder
+            current != null -> current
+            isPerson -> Tier.FULL.folder
+            else -> tier.folder
+        }
+        val path = root.resolve(folder).resolve(relative)
         val text = canonical(serializer, DataJson.decodeFromJsonElement(serializer, json))
-        if (path.exists() && path.readText() == text) return
+        if (!isPerson && folder == Tier.CORE.folder) coreCredited += personIds(json)
+        if (current == folder && path.readText() == text) return
+        if (current != null && current != folder) {
+            root.resolve(current).resolve(relative).deleteIfExists()
+            written += "$current/$relative"
+        }
         path.parent.createDirectories()
         path.writeText(text)
-        written += "data/$relative"
+        written += "$folder/$relative"
+    }
+
+    /** Every person [json] names (credits, ordering makers), anywhere in it. */
+    private fun personIds(json: JsonElement): Set<String> = when (json) {
+        is JsonObject -> json.flatMap { (key, value) ->
+            if (key == "person" && value is JsonPrimitive && value.isString) listOf(value.content) else personIds(value)
+        }.toSet()
+        is JsonArray -> json.flatMap(::personIds).toSet()
+        else -> emptySet()
     }
 
     private fun note(message: String) {

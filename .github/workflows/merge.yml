@@ -4,7 +4,7 @@ name: Merge
 # After each Review run, this checks the pull request again itself (the Review run came from the
 # pull request, which could have changed that workflow, so nothing it produced is trusted), using
 # main's tools and only reading the pull request's files:
-#  - it changes only data/;
+#  - it changes only data/ and full/;
 #  - the data validates (format, references, plain text);
 #  - `nmdb review` finds nothing blocked and nothing to look at, for its author and for whoever
 #    last pushed to it;
@@ -86,7 +86,7 @@ jobs:
             echo blocked >> "$verdicts"
             { echo "## Validation"; echo; echo '```'; head -n 60 "$RUNNER_TEMP/validate.txt"; echo '```'; } >> "$report"
           fi
-          others=$(git diff --name-only "$base" pr/head | grep -v '^data/' || true)
+          others=$(git diff --name-only "$base" pr/head | grep -v '^data/\|^full/' || true)
           if grep -q blocked "$verdicts"; then verdict=blocked
           elif grep -q warn "$verdicts" || [ -n "$others" ]; then verdict=warn
           else verdict=clean; fi
@@ -96,7 +96,7 @@ jobs:
                { echo; echo "Pull requests from people who aren't collaborators are merged by the owner or a trusted person."; } >> "$report" ;;
           esac
           if [ -n "$others" ] && [ "$verdict" != blocked ]; then
-            { echo; echo "Changes outside data/ are merged by the owner or a trusted person:"; echo "$others" | head -n 30 | sed 's/^/- `/; s/$/`/'; } >> "$report"
+            { echo; echo "Changes outside data/ and full/ are merged by the owner or a trusted person:"; echo "$others" | head -n 30 | sed 's/^/- `/; s/$/`/'; } >> "$report"
           fi
           echo "verdict=$verdict" >> "$GITHUB_OUTPUT"
           cat "$report" >> "$GITHUB_STEP_SUMMARY"

@@ -21,7 +21,7 @@ data class FillReport(val filled: Int, val checked: Int)
 fun fillPremises(root: Path, editions: Collection<String>, http: Http = Http()): FillReport {
     val db = validate(root).database
     val wikipedia = Wikipedia(http)
-    val data = root.resolve("data")
+
     var filled = 0
     var checked = 0
 
@@ -41,7 +41,7 @@ fun fillPremises(root: Path, editions: Collection<String>, http: Http = Http()):
     db.series.values.sortedBy { it.id }.filter { it.id !in db.governance.lockedIds }.forEach { s ->
         val added = found(s.id, true, s.premise, s.sources)
         if (added.isEmpty()) return@forEach
-        val path = data.resolve(pathFor(s.id))
+        val path = entryFile(root, s.id)
         val updated = DataJson.decodeFromString(Series.serializer(), path.readText())
             .let { it.copy(premise = it.premise + added, provenance = it.provenance + provenance(added)) }
         path.writeText(canonical(Series.serializer(), updated))
@@ -50,7 +50,7 @@ fun fillPremises(root: Path, editions: Collection<String>, http: Http = Http()):
     db.movies.values.sortedBy { it.id }.filter { it.id !in db.governance.lockedIds }.forEach { m ->
         val added = found(m.id, false, m.premise, m.sources)
         if (added.isEmpty()) return@forEach
-        val path = data.resolve(pathFor(m.id))
+        val path = entryFile(root, m.id)
         val updated = DataJson.decodeFromString(Movie.serializer(), path.readText())
             .let { it.copy(premise = it.premise + added, provenance = it.provenance + provenance(added)) }
         path.writeText(canonical(Movie.serializer(), updated))

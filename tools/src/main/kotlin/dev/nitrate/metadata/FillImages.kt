@@ -41,17 +41,17 @@ fun fillImages(root: Path, http: Http = Http()): ImageReport {
     }
 
     pass(db.series.values.sortedBy { it.id }, { it.id }, { it.externalIds[WIKIDATA] }, { it.images.isNotEmpty() }, TITLE_IMAGES) { id, images ->
-        val path = data.resolve(pathFor(id))
+        val path = entryFile(root, id)
         val s = DataJson.decodeFromString(Series.serializer(), path.readText())
         path.writeText(canonical(Series.serializer(), s.copy(images = images, sources = sources(s.sources, images), provenance = s.provenance + ("images" to Provenance(COMMONS)))))
     }
     pass(db.movies.values.sortedBy { it.id }, { it.id }, { it.externalIds[WIKIDATA] }, { it.images.isNotEmpty() }, TITLE_IMAGES) { id, images ->
-        val path = data.resolve(pathFor(id))
+        val path = entryFile(root, id)
         val m = DataJson.decodeFromString(Movie.serializer(), path.readText())
         path.writeText(canonical(Movie.serializer(), m.copy(images = images, sources = sources(m.sources, images), provenance = m.provenance + ("images" to Provenance(COMMONS)))))
     }
     pass(db.people.values.sortedBy { it.id }, { it.id }, { it.externalIds[WIKIDATA] }, { it.images.isNotEmpty() }, PERSON_IMAGES) { id, images ->
-        val path = data.resolve(pathFor(id))
+        val path = entryFile(root, id)
         val p = DataJson.decodeFromString(Person.serializer(), path.readText())
         path.writeText(canonical(Person.serializer(), p.copy(images = images, sources = sources(p.sources, images), provenance = p.provenance + ("images" to Provenance(COMMONS)))))
     }

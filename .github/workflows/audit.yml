@@ -60,7 +60,7 @@ jobs:
             fi
           else
             # Each commit the Import workflow made, on its own.
-            for c in $(git log --reverse --format=%H --author='github-actions\[bot\]' "$IMPORT_START..HEAD" -- data); do
+            for c in $(git log --reverse --format=%H --author='github-actions\[bot\]' "$IMPORT_START..HEAD" -- data full); do
               echo "$c^ $c github-actions[bot] import" >> "$RUNNER_TEMP/ranges.txt"
             done
           fi

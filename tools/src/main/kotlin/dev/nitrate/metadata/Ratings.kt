@@ -68,7 +68,7 @@ data class RatingReport(val filled: Int, val ratings: Int)
  */
 fun fillRatings(root: Path, http: Http = Http()): RatingReport {
     val db = validate(root).database
-    val data = root.resolve("data")
+
     var filled = 0
     var ratings = 0
 
@@ -89,12 +89,12 @@ fun fillRatings(root: Path, http: Http = Http()): RatingReport {
         old + found.keys.map { "content_ratings.$it" to Provenance(WIKIDATA) }
 
     pass(db.series.values.sortedBy { it.id }, { it.id }, { it.externalIds[WIKIDATA] }, { it.contentRatings.isNotEmpty() }) { id, found ->
-        val path = data.resolve(pathFor(id))
+        val path = entryFile(root, id)
         val s = DataJson.decodeFromString(Series.serializer(), path.readText())
         path.writeText(canonical(Series.serializer(), s.copy(contentRatings = found, provenance = provenance(s.provenance, found))))
     }
     pass(db.movies.values.sortedBy { it.id }, { it.id }, { it.externalIds[WIKIDATA] }, { it.contentRatings.isNotEmpty() }) { id, found ->
-        val path = data.resolve(pathFor(id))
+        val path = entryFile(root, id)
         val m = DataJson.decodeFromString(Movie.serializer(), path.readText())
         path.writeText(canonical(Movie.serializer(), m.copy(contentRatings = found, provenance = provenance(m.provenance, found))))
     }

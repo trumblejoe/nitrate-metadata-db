@@ -152,7 +152,7 @@ internal fun addToList(list: Path, queue: Path, items: List<QueueItem>, header: 
     if (!list.exists()) list.writeText("# $header\n# Made by `nmdb queue`; the Import workflow works through it from imports/queue.txt.\n")
     val first = entryCount(list.readText()) + 1
     list.appendText(items.joinToString("") { "${it.kind.word} ${it.item.padEnd(11)} # ${it.name.replace('\n', ' ')} (${it.editions} Wikipedias${if (it.note.isEmpty()) "" else "; ${it.note}"})\n" })
-    val relative = "imports/${list.name}"
+    val relative = importsPath(list)
     // A line already working through to the list's end ("0", or an open range "12-") takes the new entries too.
     val queued = queue.exists() && queue.readText().lines().map { it.substringBefore('#').trim().split(Regex("\\s+")) }
         .any { it.firstOrNull() == relative && (it.getOrNull(1) ?: "0").let { n -> n == "0" || n.endsWith("-") } }
@@ -166,12 +166,16 @@ internal fun addToList(list: Path, queue: Path, items: List<QueueItem>, header: 
     return items
 }
 
-/** Where an item already is: in data/ or on an import list, by Wikidata item. */
+/** A list's path as the queue names it: `imports/<name>.txt`, or `imports/full/<name>.txt` for full's lists. */
+internal fun importsPath(list: Path): String =
+    if (list.parent?.fileName?.toString() == Tier.FULL.word) "imports/${Tier.FULL.word}/${list.name}" else "imports/${list.name}"
+
+/** Where an item already is: in data/ or full/, or on an import list (full's too), by Wikidata item. */
 internal fun whereKnown(root: Path): Map<String, String> {
     val db = validate(root).database
     val inData = (db.series.values.mapNotNull { it.externalIds[WIKIDATA] } + db.movies.values.mapNotNull { it.externalIds[WIKIDATA] }).associateWith { "already in the database" }
-    val imports = root.resolve("imports")
-    val listed = if (!imports.exists()) emptyMap() else imports.listDirectoryEntries("*.txt").filter { it.name != "queue.txt" }
-        .flatMap { f -> listItems(f.readText()).map { it to "already on imports/${f.name}" } }.toMap()
+    val listed = listOf(root.resolve("imports"), root.resolve("imports").resolve(Tier.FULL.word)).filter { it.exists() }
+        .flatMap { folder -> folder.listDirectoryEntries("*.txt").filter { it.name != "queue.txt" } }
+        .flatMap { f -> listItems(f.readText()).map { it to "already on ${importsPath(f)}" } }.toMap()
     return listed + inData
 }

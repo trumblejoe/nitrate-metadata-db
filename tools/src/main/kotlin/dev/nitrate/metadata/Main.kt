@@ -2,6 +2,7 @@ package dev.nitrate.metadata
 
 import java.nio.file.Path
 import kotlin.io.path.Path
+import kotlin.io.path.createDirectories
 import kotlin.io.path.exists
 import kotlin.io.path.isRegularFile
 import kotlin.io.path.readText
@@ -15,8 +16,11 @@ private val USAGE = """Nitrate Metadata DB tools
 
   nmdb validate [repo]       check everything under data/
   nmdb format [repo]         rewrite every data file in its canonical form
-  nmdb build [repo] [out]    validate, then build the SQLite database, its .gz and manifest
-                             into out (default build/release)
+  nmdb build [repo] [out] [--full] [--all-languages]
+                             validate, then build the SQLite database, its .gz and manifest
+                             into out (default build/release): core (data/, English and Japanese
+                             text), or with --full the full database (data/ and full/, every language);
+                             --all-languages keeps every language in core (the plugin's test database)
   nmdb fill-tvmaze            add TVmaze's episodes to series that have none, and its summaries to
                              episodes that have none, without importing them again
   nmdb fill-ratings           add the content ratings Wikidata records (16 countries) to series and
@@ -26,14 +30,16 @@ private val USAGE = """Nitrate Metadata DB tools
   nmdb fill-premises [--wikipedia=en,es]
                              add Wikipedia's premise sections to entries that have none,
                              without importing them again
-  nmdb patch <previous> <out>  the update file from the previous release's database to the
+  nmdb patch <previous> <out> [--full]
+                             the update file from the previous release's database to the
                              one build wrote into out, named in its manifest
   nmdb new-id tv|mv|pp|ep    print a new id, and where its file goes
   nmdb import series|movie <Wikidata item>...
                              import or update entries from Wikidata and Wikipedia, with the
                              people they credit (run from the repository)
   nmdb import list <file>    the same for a file of lines like "series Q29647346"
-                             --skip-existing leaves out items already in data/ (to resume)
+                             --skip-existing leaves out items already here (to resume)
+                             --full puts new series and movies in full/ rather than data/ (core)
                              --wikipedia=en,es,fr takes summaries from only these editions
                              (faster; default: all ${WIKIPEDIA_EDITIONS.size})
   nmdb wikipedia-download    one pass over Wikimedia's download of English Wikipedia (27 GB,
@@ -62,15 +68,20 @@ private val USAGE = """Nitrate Metadata DB tools
                              rank the best-known TV series not imported yet (by number of
                              Wikipedia editions, from Wikidata) and write them into
                              imports/, one list per kind (scripted-focus.txt, ...)
-  nmdb discover series|movie [--days=60] [--new=200] [--min-wikipedias=2] [--backfill=50]
+  nmdb discover series|movie [--days=60] [--new=200] [--min-wikipedias=2] [--backfill=50] [--full]
                              queue what isn't here yet: what came out in the last days, then
-                             the best-known titles of any year (imports/discovered-<kind>.txt)
+                             the best-known titles of any year down to core's bar
+                             (imports/discovered-<kind>.txt); with --full, only titles below
+                             that bar, for full/ (imports/full/discovered-<kind>.txt)
   nmdb discover airing       queue the series here that are still running to be imported again
                              (imports/airing.txt, with update), unless the last refresh is queued
   nmdb discover refresh [--series=100] [--movies=200]
                              queue today's slice of the entries here (in id order, rotating by date)
                              to be imported again (imports/refresh.txt, with update), unless the last
                              slice is queued
+  nmdb move core|full <tv-…|mv-…|pp-…>... [--ids=<file>]
+                             move entries between data/ (core) and full/ (the full database only);
+                             people follow the titles crediting them. --ids reads ids from a file
   nmdb remove-source <source> [repo]
                              take out everything that came from a source (wikidata,
                              wikipedia, wikipedia:en, ...), keeping what contributors added
@@ -78,7 +89,11 @@ private val USAGE = """Nitrate Metadata DB tools
 From the repository: ./gradlew :tools:run --args="validate"
 """
 
-fun main(args: Array<String>) {
+fun main(all: Array<String>) {
+    // Options anywhere (--full); the rest are positional.
+    val tier = if ("--full" in all) Tier.FULL else Tier.CORE
+    val allLanguages = "--all-languages" in all
+    val args = (if (all.firstOrNull() in setOf("build", "patch", "validate", "format")) all.filter { it != "--full" && it != "--all-languages" } else all.toList()).toTypedArray()
     val root = Path(args.getOrNull(1) ?: ".")
     when (args.firstOrNull()) {
         "validate" -> exitProcess(runValidate(root))
@@ -87,8 +102,8 @@ fun main(args: Array<String>) {
         "fill-images" -> exitProcess(runFillImages())
         "fill-ratings" -> exitProcess(runFillRatings())
         "fill-tvmaze" -> exitProcess(runFillTvMaze())
-        "patch" -> exitProcess(runPatch(args.getOrNull(1), args.getOrNull(2)))
-        "build" -> exitProcess(runBuild(root, args.getOrNull(2)?.let { Path(it) } ?: root.resolve("build/release")))
+        "patch" -> exitProcess(runPatch(args.getOrNull(1), args.getOrNull(2), tier))
+        "build" -> exitProcess(runBuild(root, args.getOrNull(2)?.let { Path(it) } ?: root.resolve("build/release"), tier, allLanguages))
         "new-id" -> exitProcess(runNewId(args.getOrNull(1)))
         "import" -> exitProcess(runImport(args.drop(1)))
         "wikipedia-download" -> exitProcess(runWikipediaDownload(args.drop(1)))
@@ -102,6 +117,7 @@ fun main(args: Array<String>) {
         "suggest-series" -> exitProcess(runSuggest(args.drop(1)))
         "queue" -> exitProcess(runQueue(args.drop(1)))
         "discover" -> exitProcess(runDiscover(args.drop(1)))
+        "move" -> exitProcess(runMove(all.drop(1)))
         "remove-source" -> exitProcess(runRemoveSource(args.getOrNull(1), Path(args.getOrNull(2) ?: ".")))
         else -> {
             print(USAGE)
@@ -129,7 +145,7 @@ private fun runValidate(root: Path): Int {
     }
 }
 
-private fun runBuild(root: Path, out: Path): Int {
+private fun runBuild(root: Path, out: Path, tier: Tier, allLanguages: Boolean = false): Int {
     val result = validate(root)
     if (result.problems.isNotEmpty()) {
         result.problems.forEach(::println)
@@ -137,9 +153,9 @@ private fun runBuild(root: Path, out: Path): Int {
         return 1
     }
     val commit = System.getenv("GITHUB_SHA")?.takeIf { it.isNotBlank() }
-    val manifest = build(result.database, out, commit)
-    println("Built $out/$DATABASE_FILE (${manifest.databaseSize} bytes, sha256 ${manifest.databaseSha256})")
-    println("      $out/$ARCHIVE_FILE (${manifest.size} bytes) and $out/$MANIFEST_FILE")
+    val manifest = build(result.database, out, commit, tier, allLanguages)
+    println("Built ${tier.word}: $out/${tier.databaseFile} (${manifest.databaseSize} bytes, sha256 ${manifest.databaseSha256})")
+    println("      $out/${tier.archiveFile} (${manifest.size} bytes) and $out/${tier.manifestFile}")
     with(manifest.counts) { println("$series series ($episodes episodes), $movies movies, $people people") }
     return 0
 }
@@ -148,19 +164,19 @@ private fun escapeAnnotation(message: String) =
     message.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
 
 private fun runFormat(root: Path): Int {
-    val data = root.resolve("data")
-    if (!data.exists()) {
+    if (!root.resolve("data").exists()) {
         println("No data folder in $root")
         return 1
     }
     var changed = 0
     var failed = 0
-    data.walk().filter { it.isRegularFile() && it.toString().endsWith(".json") }.sortedBy { it.toString() }.forEach { path ->
+    entryFolders(root).flatMap { data -> data.walk().filter { it.isRegularFile() && it.toString().endsWith(".json") }.sortedBy { it.toString() }.map { data to it } }.forEach { (data, path) ->
+        val folder = data.fileName.toString()
         val relative = data.relativize(path).toString().replace('\\', '/')
         val serializer: KSerializer<*> = when {
-            relative == "genres.json" -> ListSerializer(Genre.serializer())
-            relative == "tags.json" -> ListSerializer(Tag.serializer())
-            relative == "sources.json" -> ListSerializer(Source.serializer())
+            folder == "data" && relative == "genres.json" -> ListSerializer(Genre.serializer())
+            folder == "data" && relative == "tags.json" -> ListSerializer(Tag.serializer())
+            folder == "data" && relative == "sources.json" -> ListSerializer(Source.serializer())
             relative.startsWith("series/") -> Series.serializer()
             relative.startsWith("movies/") -> Movie.serializer()
             relative.startsWith("people/") -> Person.serializer()
@@ -170,13 +186,13 @@ private fun runFormat(root: Path): Int {
         val formatted = try {
             reformat(serializer, text)
         } catch (e: IllegalArgumentException) { // SerializationException is one.
-            println("data/$relative: can't read: ${e.message?.lineSequence()?.first()}")
+            println("$folder/$relative: can't read: ${e.message?.lineSequence()?.first()}")
             failed++
             return@forEach
         }
         if (formatted != text) {
             path.writeText(formatted)
-            println("formatted data/$relative")
+            println("formatted $folder/$relative")
             changed++
         }
     }
@@ -324,6 +340,8 @@ private fun runQueue(args: List<String>): Int {
  * `discover airing`: what the Discover workflow queues each day (Discover.kt).
  */
 private fun runDiscover(args: List<String>): Int {
+    // --full may come anywhere; the kind or command comes first.
+    @Suppress("NAME_SHADOWING") val args = args.filter { it != "--full" } + args.filter { it == "--full" }
     fun opt(name: String, default: Int, range: IntRange) = (args.firstOrNull { it.startsWith("--$name=") }?.substringAfter('=')?.toIntOrNull() ?: default).coerceIn(range)
     val root = Path(".")
     val today = java.time.LocalDate.now(java.time.ZoneOffset.UTC)
@@ -344,15 +362,21 @@ private fun runDiscover(args: List<String>): Int {
         println("discover series|movie [--days=60] [--new=200] [--min-wikipedias=2] [--backfill=50] | discover airing | discover refresh [--series=100] [--movies=200]")
         return 2
     }
+    val tier = if ("--full" in args) Tier.FULL else Tier.CORE
     val known = whereKnown(root).keys
     val wikidata = Wikidata(Http(), listOf("en"))
-    val recent = discoverRecent(wikidata, kind, today, opt("days", 60, 1..730), opt("min-wikipedias", 2, 1..300), opt("new", 200, 0..2000), known)
-    val backfill = discoverBackfill(wikidata, kind, opt("backfill", 50, 0..2000), known + recent.map { it.item })
+    // New titles are core's; full takes only the older ones below core's bar.
+    val recent = if (tier == Tier.FULL) emptyList() else
+        discoverRecent(wikidata, kind, today, opt("days", 60, 1..730), opt("min-wikipedias", 2, 1..300), opt("new", 200, 0..2000), known)
+    val backfill = discoverBackfill(wikidata, kind, opt("backfill", 50, 0..2000), known + recent.map { it.item }, backfillSteps(tier))
     val noun = if (kind == QueueKind.SERIES) "Series" else "Films"
-    addToList(root.resolve("imports/discovered-${kind.word}.txt"), queue, recent + backfill,
-        "$noun found by the Discover workflow: new ones first, then the best known of any year not here yet.")
+    val list = if (tier == Tier.FULL) "imports/${Tier.FULL.word}/discovered-${kind.word}.txt" else "imports/discovered-${kind.word}.txt"
+    root.resolve(list).parent.createDirectories()
+    addToList(root.resolve(list), queue, recent + backfill,
+        if (tier == Tier.FULL) "$noun found by the Discover workflow for full/: the best known of any year below core's bar ($CORE_MIN_WIKIPEDIAS Wikipedias)."
+        else "$noun found by the Discover workflow: new ones first, then the best known of any year not here yet.")
         .forEach { println("queued (${it.note}): ${it.item} ${it.name} (${it.editions} Wikipedias)") }
-    println("${recent.size} new and ${backfill.size} older ${kind.word} entries added to imports/discovered-${kind.word}.txt")
+    println("${recent.size} new and ${backfill.size} older ${kind.word} entries added to $list")
     return 0
 }
 
@@ -403,10 +427,12 @@ private fun runImport(all: List<String>): Int {
         requests = requests.filter { it.second !in have }
         println("${before - requests.size} already imported, ${requests.size} to go")
     }
-    val importer = Importer(root, editions = editionsArg ?: WIKIPEDIA_EDITIONS.keys, episodeLists = store)
+    val tier = if ("--full" in all) Tier.FULL else Tier.CORE
+    val importer = Importer(root, editions = editionsArg ?: WIKIPEDIA_EDITIONS.keys, episodeLists = store, tier = tier)
     requests.forEach { (kind, item) -> if (kind == "series") importer.series(item) else importer.movie(item) }
     store?.close()
     importer.people()
+    importer.placePeople()
     val report = importer.report()
     println()
     println("${report.written.size} file(s) written.")
@@ -453,15 +479,33 @@ private fun runFillPremises(args: List<String>): Int {
     return runValidate(Path("."))
 }
 
-private fun runPatch(previous: String?, out: String?): Int {
+private fun runPatch(previous: String?, out: String?, tier: Tier): Int {
     if (previous == null || out == null || !Path(previous).exists()) {
         println("patch needs the previous release's database and the folder build wrote: patch previous/nitrate-metadata.sqlite build/release")
         return 2
     }
-    return when (val outcome = writePatch(Path(previous), Path(out))) {
+    return when (val outcome = writePatch(Path(previous), Path(out), tier)) {
         is PatchOutcome.Written -> { println("Wrote ${outcome.patch.file} (${outcome.patch.size} bytes), from ${outcome.patch.from}"); 0 }
         is PatchOutcome.Skipped -> { println("No update file: ${outcome.reason}. Servers download the whole database."); 0 }
     }
+}
+
+private fun runMove(args: List<String>): Int {
+    val tier = Tier.of(args.firstOrNull()) ?: run { println("move needs core or full, then ids: move full mv-0198e6md"); return 2 }
+    val fromFile = args.firstOrNull { it.startsWith("--ids=") }?.substringAfter('=')?.let { Path(it) }
+    val ids = args.drop(1).filter { !it.startsWith("--") } +
+        fromFile?.readText()?.lines()?.map { it.substringBefore('#').trim() }?.filter { it.isNotEmpty() }.orEmpty()
+    val bad = ids.filter { id -> Kind.ofPrefix(id.substringBefore('-'))?.folder == null || !isId(id, Kind.ofPrefix(id.substringBefore('-'))!!) }
+    if (ids.isEmpty() || bad.isNotEmpty()) {
+        bad.forEach { println("not a series, movie or person id: $it") }
+        println("move needs core or full, then series, movie or person ids")
+        return 2
+    }
+    val report = moveEntries(Path("."), tier, ids)
+    report.missing.forEach { println("no file for $it") }
+    println("${report.moved.size} entr${if (report.moved.size == 1) "y" else "ies"} moved (people included)")
+    println("Checking the result:")
+    return runValidate(Path("."))
 }
 
 private fun runRemoveSource(source: String?, root: Path): Int {
