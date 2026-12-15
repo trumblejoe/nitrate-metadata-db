@@ -108,7 +108,9 @@ jobs:
           path: package
       - name: Publish the plugin when it changed
         env:
-          GH_TOKEN: ${{ github.token }}
+          # The owner's fine-grained token (this repository's contents only), as in Nitrate's release:
+          # GitHub has refused a workflow's own token when it creates a release (HTTP 403).
+          GH_TOKEN: ${{ secrets.RELEASE_TOKEN }}
         run: |
           # The plugin's source (and this workflow's packaging) as git sees it: unchanged means
           # nothing to publish, so installed plugins aren't asked to update for nothing.

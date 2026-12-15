@@ -80,7 +80,9 @@ jobs:
       - name: Publish
         if: steps.decide.outputs.publish == 'true'
         env:
-          GH_TOKEN: ${{ github.token }}
+          # The owner's fine-grained token (this repository's contents only), as in Nitrate's release:
+          # GitHub has refused a workflow's own token when it creates a release (HTTP 403).
+          GH_TOKEN: ${{ secrets.RELEASE_TOKEN }}
         run: |
           manifest=build/release/nitrate-metadata.json
           files=(build/release/nitrate-metadata.sqlite.gz "$manifest")
@@ -104,7 +106,9 @@ jobs:
       - name: Remove data releases older than 30 days
         if: steps.decide.outputs.publish == 'true'
         env:
-          GH_TOKEN: ${{ github.token }}
+          # The owner's fine-grained token (this repository's contents only), as in Nitrate's release:
+          # GitHub has refused a workflow's own token when it creates a release (HTTP 403).
+          GH_TOKEN: ${{ secrets.RELEASE_TOKEN }}
         run: |
           cutoff=$(date -u -d '30 days ago' +%Y-%m-%dT%H:%M:%SZ)
           gh release list --repo "$GITHUB_REPOSITORY" --limit 1000 --json tagName,createdAt,isLatest \
