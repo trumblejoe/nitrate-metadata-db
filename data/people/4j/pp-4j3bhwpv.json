@@ -31,6 +31,9 @@
   "gender": "female",
   "birth_date": "2006-08-13",
   "birth_place": "Santa Monica",
+  "biography": {
+    "en": "Dior Negeen Goodjohn (born August 13, 2006) is an American actress and singer-songwriter. She made her acting debut in an episode of the series Glee. Goodjohn gained recognition for starring as Clarisse La Rue in the Disney+ series Percy Jackson and the Olympians (2023–present) and has been described as “one of Hollywood’s rising young stars.”"
+  },
   "images": [
     {
       "kind": "photo",
@@ -56,9 +59,17 @@
       "source": "wikimedia-commons",
       "id": "File:Dior Goodjohn by Gage Skidmore.jpg",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Dior Goodjohn",
+      "retrieved": "2026-12-15"
     }
   ],
   "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
     "birth_date": {
       "source": "wikidata"
     },
