@@ -107,6 +107,9 @@
     "vi": "Kỉ Băng Hà (tiếng Anh: Ice Age) là một bộ phim hoạt hình đồ hoạ máy tính được sản xuất bởi Blue Sky Studios và hãng 20th Century Fox của điện ảnh Hoa Kỳ năm 2002. Bộ phim được đạo diễn bởi Carlos Saldanha và Chris Wedge, từ câu chuyện của Michael J. Wilson. Các diễn viên lồng tiếng cho phim gồm Ray Romano, John Leguizamo, và Denis Leary. Bộ phim từng được đề cử cho hạng mục phim hoạt hình xuất sắc tại Lễ trao giải Oscar lần thứ 75.",
     "zh": "《冰原歷險記》（英語：Ice Age）是一部於2002年上映的美國電腦動畫喜劇冒險片，由藍天工作室製作，二十世紀福斯發行，導演為克里斯·韦奇和卡洛斯·沙尔丹哈聯合執導。麥可·伯格、邁克爾·J·威爾遜和彼得·阿克曼擔任編劇，配音陣容包括雷·羅曼諾、約翰·李古查摩、丹尼斯·利瑞、傑克·布萊克。"
   },
+  "premise": {
+    "fr": "Le film se déroule au temps préhistorique, au début de « l'ère de glace », il y a 20 000 ans. Un écureuil à dent de sabre nommé Scrat, qui ouvre le film en pleine période glaciaire, est à la recherche d'un endroit où cacher son gland. En l'enfonçant dans le sol, il ouvre une brèche dans un mur de glace qui s'effondre, et en sort vivant en manquant de mourir plusieurs fois pour sauver son gland. Il retrouve son gland, mais se fait piétiner par un troupeau en fuite."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -145,6 +148,16 @@
     "comedy"
   ],
   "homepage": "http://www.iceagemovies.com/films/ice-age",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Iceage-logo.svg",
+      "license": "Public domain",
+      "author": "20th Century Studios / Blue Sky Studios",
+      "width": 512,
+      "height": 456
+    }
+  ],
   "collection": {
     "name": {
       "ar": "العصر الجليدي: المسار التصادمي",
@@ -177,6 +190,14 @@
       "tmdb": "8354",
       "wikidata": "Q943532"
     }
+  },
+  "content_ratings": {
+    "DE": "0",
+    "DK": "7",
+    "FR": "U",
+    "NL": "AL",
+    "RO": "AG",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt0268380",
@@ -221,7 +242,12 @@
     {
       "source": "wikidata",
       "id": "Q305250",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Iceage-logo.svg",
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:ar",
@@ -266,7 +292,7 @@
     {
       "source": "wikipedia:fr",
       "id": "L'Âge de glace",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:he",
@@ -366,6 +392,24 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -386,6 +430,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -470,6 +517,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"
