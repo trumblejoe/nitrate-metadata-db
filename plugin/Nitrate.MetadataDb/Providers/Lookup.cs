@@ -42,12 +42,16 @@ internal static class Lookup
     internal static string? Overview(Entry entry, string? lang, string? original, PluginConfiguration? config = null)
     {
         config ??= Plugin.Instance?.Configuration ?? new PluginConfiguration();
-        return config.OverviewText == OverviewTexts.None ? null : entry.Text("premise").Text(lang, original);
+        return config.OverviewText == OverviewTexts.None ? null : entry.Text("premise").Prose(lang);
     }
 
-    /// <summary>What an Identify result says about a title: its premise, else its encyclopedic overview, whatever the setting.</summary>
+    /// <summary>
+    /// What an Identify result says about a title, whatever the setting: its premise, else its
+    /// encyclopedic overview, in the reader's language; else the same in English; else nothing.
+    /// </summary>
     internal static string? Description(Entry entry, string? lang, string? original) =>
-        entry.Text("premise").Text(lang, original) ?? entry.Text("overview").Text(lang, original);
+        entry.Text("premise").In(lang)?.Text ?? entry.Text("overview").In(lang)?.Text
+            ?? entry.Text("premise").In("en")?.Text ?? entry.Text("overview").In("en")?.Text;
 
     /// <summary>
     /// Text safe to hand to Jellyfin (<see cref="TextSafety"/>). Localized text is cleaned as it is

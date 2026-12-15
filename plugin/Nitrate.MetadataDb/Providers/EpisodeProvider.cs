@@ -39,7 +39,7 @@ public class EpisodeProvider : IRemoteMetadataProvider<Episode, EpisodeInfo>
         var result = new RemoteSearchResult
         {
             Name = episode.Text("title").Text(lang, null),
-            Overview = episode.Text("overview").Text(lang, null),
+            Overview = episode.Text("overview").Prose(lang),
             PremiereDate = Lookup.Date(episode.Aired),
             ProductionYear = Lookup.Date(episode.Aired)?.Year,
             ParentIndexNumber = episode.Season,
@@ -72,7 +72,7 @@ public class EpisodeProvider : IRemoteMetadataProvider<Episode, EpisodeInfo>
             // The title in the series' original language (episodes take their original language from the series).
             OriginalTitle = original is null ? null
                 : string.Join(" / ", episodes.Select(e => e.Text("title").All.GetValueOrDefault(original)).OfType<string>()) is { Length: > 0 } originalTitle ? originalTitle : null,
-            Overview = string.Join("\n\n", episodes.Select(e => e.Text("overview").Text(lang, original)).OfType<string>()) is { Length: > 0 } o ? o : null,
+            Overview = string.Join("\n\n", episodes.Select(e => e.Text("overview").Prose(lang)).OfType<string>()) is { Length: > 0 } o ? o : null,
             PremiereDate = Lookup.Date(first.Aired),
             ProductionYear = Lookup.Date(first.Aired)?.Year,
             RunTimeTicks = episodes.Sum(e => e.RuntimeMinutes ?? 0) is > 0 and var minutes ? Lookup.Ticks(minutes) : null,

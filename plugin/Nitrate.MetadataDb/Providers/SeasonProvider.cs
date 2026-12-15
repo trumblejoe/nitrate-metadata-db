@@ -44,7 +44,7 @@ public class SeasonProvider : IRemoteMetadataProvider<Season, SeasonInfo>
         {
             // Without a name of its own, Jellyfin names the season itself ("Season 2", "Specials").
             Name = name?.Text,
-            Overview = season.Overview.Text(lang, series.OriginalLanguage),
+            Overview = season.Overview.Prose(lang),
             IndexNumber = number,
         };
         result.HasMetadata = true;

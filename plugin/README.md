@@ -33,7 +33,7 @@ dotnet test plugin/Nitrate.MetadataDb.Tests
 
 **Tags.** Series, episodes and movies get the database's tags as Jellyfin tags, in the library's language where a tag has it. On the plugin's page, admins can turn tags off, leave out content notes, or leave out tags an AI suggested.
 
-**Languages.** Text comes in the library's metadata language, else another variant of it, else the original language, else English.
+**Languages.** Titles and names come in the library's metadata language, else another variant of it, else the original language, else English. Written text (overviews, premises, taglines, episode and season summaries, biographies) comes in the library's metadata language or another variant of it, else English, else not at all: text in another language is no use to the reader, so it's never put in its place, as with Jellyfin's own TMDB provider. Identify describes a title by its premise, else its overview, in the library's language, and only then in English.
 
 ## The plugin's page
 

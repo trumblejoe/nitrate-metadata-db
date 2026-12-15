@@ -37,19 +37,12 @@ public sealed class Localized
             return null;
         }
 
-        var keys = _byLanguage.Keys.Order(StringComparer.Ordinal).ToList();
-        if (Languages.Normalize(preferred) is { } wanted)
+        if (In(preferred) is { } inPreferred)
         {
-            var baseLanguage = Languages.BaseOf(wanted);
-            var match = keys.FirstOrDefault(k => Languages.Same(k, wanted))
-                ?? keys.FirstOrDefault(k => Languages.Same(k, baseLanguage))
-                ?? keys.FirstOrDefault(k => Languages.BaseOf(k) == baseLanguage);
-            if (match is not null)
-            {
-                return (_byLanguage[match], match);
-            }
+            return inPreferred;
         }
 
+        var keys = _byLanguage.Keys.Order(StringComparer.Ordinal).ToList();
         foreach (var fallback in new[] { original, "en" })
         {
             if (keys.FirstOrDefault(k => Languages.Same(k, fallback)) is { } key)
@@ -63,6 +56,33 @@ public sealed class Localized
 
     /// <summary>Just the text of <see cref="Pick"/>.</summary>
     public string? Text(string? preferred, string? original) => Pick(preferred, original)?.Text;
+
+    /// <summary>
+    /// The text in <paramref name="language"/> only, and the language it's in: the exact language (<c>pt-BR</c>), else
+    /// its base language (<c>pt</c>), else another variant of it; null if there's none.
+    /// </summary>
+    public (string Text, string Language)? In(string? language)
+    {
+        if (_byLanguage.Count == 0 || Languages.Normalize(language) is not { } wanted)
+        {
+            return null;
+        }
+
+        var keys = _byLanguage.Keys.Order(StringComparer.Ordinal).ToList();
+        var baseLanguage = Languages.BaseOf(wanted);
+        var match = keys.FirstOrDefault(k => Languages.Same(k, wanted))
+            ?? keys.FirstOrDefault(k => Languages.Same(k, baseLanguage))
+            ?? keys.FirstOrDefault(k => Languages.BaseOf(k) == baseLanguage);
+        return match is null ? null : (_byLanguage[match], match);
+    }
+
+    /// <summary>
+    /// Written text (an overview, a premise, a biography, a tagline) for a reader of <paramref name="preferred"/>: in
+    /// their language, else in English, else none. Unlike a title (<see cref="Pick"/>), prose in the
+    /// original language or any other is no use to them, so it's never handed on in its place. The same
+    /// rule as Jellyfin's own TMDB provider.
+    /// </summary>
+    public string? Prose(string? preferred) => (In(preferred) ?? In("en"))?.Text;
 }
 
 /// <summary>A credit, with the person's names and ids.</summary>

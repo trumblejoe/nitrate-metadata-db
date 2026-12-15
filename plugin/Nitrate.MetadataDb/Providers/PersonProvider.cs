@@ -27,7 +27,7 @@ public class PersonProvider : IRemoteMetadataProvider<Person, PersonLookupInfo>
         var lang = searchInfo.MetadataLanguage;
         var ids = Lookup.Candidates(_db, "pp", searchInfo);
         var results = ids.Select(_db.Person).OfType<PersonRecord>()
-            .Select(p => Lookup.Result(p.Id, p.Text("name"), null, null, p.Text("biography").Text(lang, null), p.ExternalIds, lang));
+            .Select(p => Lookup.Result(p.Id, p.Text("name"), null, null, p.Text("biography").Prose(lang), p.ExternalIds, lang));
         return Task.FromResult<IEnumerable<RemoteSearchResult>>(results.ToList());
     }
 
@@ -62,7 +62,7 @@ public class PersonProvider : IRemoteMetadataProvider<Person, PersonLookupInfo>
         var item = new Person
         {
             Name = name?.Text,
-            Overview = p.Text("biography").Text(lang, null),
+            Overview = p.Text("biography").Prose(lang),
             PremiereDate = Lookup.Date(p.BirthDate),
             EndDate = Lookup.Date(p.DeathDate),
             ProductionLocations = Lookup.Safe(p.BirthPlace) is { } place ? [place] : [],
