@@ -18,6 +18,7 @@
   },
   "gender": "male",
   "birth_date": "1977-06-01",
+  "birth_place": "New York City",
   "biography": {
     "en": "Pete Chatmon (born June 1, 1977 in New York City) is an American director."
   },
@@ -30,7 +31,7 @@
     {
       "source": "wikidata",
       "id": "Q7171893",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:en",
@@ -43,6 +44,9 @@
       "source": "wikipedia:en"
     },
     "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
       "source": "wikidata"
     },
     "external_ids.imdb": {
