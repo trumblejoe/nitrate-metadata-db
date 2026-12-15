@@ -1,0 +1,44 @@
+{
+  "id": "pp-ax72943p",
+  "name": {
+    "en": "Bob Roe"
+  },
+  "gender": "male",
+  "birth_date": "1957-11-14",
+  "birth_place": "Los Angeles",
+  "external_ids": {
+    "imdb": "nm0736201",
+    "tmdb": "74769",
+    "wikidata": "Q138634447"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q138634447",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "provenance": {
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
