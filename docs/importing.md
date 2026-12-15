@@ -117,6 +117,10 @@ TVmaze's [public API](https://www.tvmaze.com/api) is licensed CC BY-SA 4.0, with
 
 does both for series already in `data/`, without importing them again (locked series are left alone), then validates. TVmaze's site asks AI-training and dataset crawlers to keep away from its pages (robots.txt); the importer uses only the public API, which TVmaze offers for any use under CC BY-SA.
 
+## English premises by machine translation
+
+Most films' premises come from French, Portuguese or Spanish Wikipedia, as English Wikipedia's film articles retell the whole plot instead. After its batches, every Import run translates the premises that have no English version into English (`.github/scripts/translate.sh`, `translate-premises.py`), up to 12 minutes' worth a run: from French, Portuguese, Spanish or Dutch, with [OPUS-MT](https://github.com/Helsinki-NLP/Opus-MT) (University of Helsinki, CC BY 4.0; the models as Argos Translate packages them, checked against their SHA-256) running on GitHub's own machines, with no account, key or outside service. Each is marked `ai_generated` with the Wikipedia edition it came from and `ai_model: "opus-mt"`, so a better translation, such as a reviewed pass, can find and replace it. A translation that looks wrong (much shorter or longer than its source, repeating itself, or with markup) is left out and tried again next run. German and Italian are left out: their packaged models state no licence.
+
 ## Content ratings
 
 ```bash
@@ -140,7 +144,6 @@ The importer makes one request at a time, pauses between them, and waits as long
 
 ## Not imported (yet)
 
-- **TVmaze** (CC BY-SA 4.0), which would fill episode lists Wikidata lacks, such as reality and panel shows. Not added yet; see `docs/design.md`.
 - Episode lists in other Wikipedia editions.
 - Wikidata from its download (see above).
 - Artwork other than Commons' (see above), ratings in countries Wikidata has no property for (Australia, Canada), and tags other than the two styles above.

@@ -15,6 +15,9 @@ private val NOT_TRACKED = setOf("id", "sources", "provenance", "episodes", "tags
 /** Fields an AI may write, condense or translate from a source. */
 internal val AI_TEXT_FIELDS = setOf("overview", "premise", "tagline", "biography")
 
+/** Machine translation models the Import workflow runs (`.github/scripts/translate-premises.py`), named in `ai_model`. */
+internal val AI_MODELS = setOf("opus-mt")
+
 /** The provenance keys [value] has values for: `first_aired`, `genres`, `overview.en`, `external_ids.imdb`. */
 internal fun <T> provenanceKeys(serializer: KSerializer<T>, value: T): Set<String> =
     provenanceKeys(DataJson.encodeToJsonElement(serializer, value).jsonObject)

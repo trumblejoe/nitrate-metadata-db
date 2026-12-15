@@ -12,6 +12,9 @@ name: Import
 # stopped it, so nothing waits on a person or a session. Changing the queue on main starts a run
 # (it waits for one already running).
 #
+# After the batches, premises with no English version are machine-translated into English
+# (.github/scripts/translate.sh, OPUS-MT), marked ai_generated with ai_model "opus-mt".
+#
 # Run workflow with a list imports that list once, leaving the queue alone; with no list it works
 # the queue.
 
@@ -81,13 +84,24 @@ jobs:
           LIST: ${{ inputs.list }}
           FIRST: ${{ inputs.first }}
           UPDATE: ${{ inputs.update }}
-          BUDGET_MINUTES: "290"
+          BUDGET_MINUTES: "270"
           NMDB_USER_AGENT: ${{ vars.NMDB_USER_AGENT || secrets.NMDB_USER_AGENT }}
         run: |
           [ -n "$NMDB_USER_AGENT" ] || echo "::warning::NMDB_USER_AGENT isn't set (Settings > Secrets and variables > Actions > Variables), so Wikimedia allows far fewer requests."
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           .github/scripts/import.sh
+      - name: Keep the translation models
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/nmdb-mt
+          key: mt-models-${{ hashFiles('.github/scripts/translate-premises.py') }}
+      - name: Translate new premises into English
+        if: ${{ !cancelled() }}
+        timeout-minutes: 25
+        env:
+          TRANSLATE_MINUTES: "12"
+        run: .github/scripts/translate.sh
       - name: Carry on in a new run
         if: steps.import.outputs.next_run == '1'
         env:
