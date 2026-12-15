@@ -53,6 +53,13 @@
     "uk": "«Неортодоксальна» (англ. «Unorthodox») — німецько-американська драма, мінісеріал, який дебютував на Netflix 26 березня 2020 року. Цей серіал ґрунтується на автобіографії Дебори Фельдман 2012 року «Неортодоксальна: скандальне відкидання моїх хасидських коренів». Це перший серіал Netflix переважно мовою їдиш.",
     "zh": "《离经叛道》（英語：Unorthodox）是一部美国和德国合拍的剧情剧，于2020年3月26日在Netflix首播。这是Netflix第一部主要用意第绪语拍摄的剧集，根据德博拉·费尔德曼2012年的自传《离经叛道：丑态百出的拒绝我的哈西迪根源》改编。"
   },
+  "premise": {
+    "en": "Esty Shapiro, a 19-year-old Jewish woman, is living unhappily in an arranged marriage among the Satmar sect of the ultra-Orthodox community in Williamsburg, Brooklyn, New York City. She runs away to Berlin, where her estranged mother lives, and tries to navigate a secular life, discovering life outside her community and rejecting all of the beliefs she grew up with. Her husband, who learns that she is pregnant, travels to Berlin with his cousin, by order of their rabbi, to try to find her.",
+    "es": "Esther \"Esty\" Schwartz, una mujer de 19 años, huye de su matrimonio arreglado y de la comunidad judía ultraortodoxa jasídica Satmar en Williamsburg, Brooklyn, Nueva York, a la que pertenece en búsqueda de su propio sentido de identidad. Se muda a Berlín, donde vive su madre ausente desde su infancia, e intenta navegar por una vida secular. Conoce a un grupo de estudiantes de música de diferentes países, se hace amiga de ellos y decide ingresar en el conservatorio de música. Su esposo Yakov Shapiro, quien descubre que Esty está embarazada, viaja a Berlín con Moshe, su primo, por orden de su rabino, para tratar de encontrarla y retornarla a la comunidad.",
+    "fr": "À dix-neuf ans, Esty, issue d'une famille juive ultra-orthodoxe à Williamsburg, dans le quartier de Brooklyn à New York, fuit sa communauté pour Berlin, une année après son mariage arrangé avec Yanky Shapiro.\n\nElle part secrètement pour Berlin, en Allemagne, où vit sa mère depuis qu'elle a elle-même quitté la communauté. Après avoir appris sa grossesse, le rabbin demande à Yanky de partir lui aussi pour l'Allemagne avec son cousin Moishe dans le but de la retrouver.",
+    "it": "La diciannovenne Esther \"Esty\" Shapiro è una ragazza di fede ultra-ortodossa chassidica che vive nel quartiere di Williamsburg, a Brooklyn, dove è costretta a seguire le rigide regole della comunità. Esty, come tutte le donne della comunità, non può leggere la Tōrāh, cantare o studiare musica: è destinata solo a concepire figli.",
+    "pt": "Uma judia de 19 anos chamada Esty foge de seu casamento arranjado e da comunidade ultraortodoxa em Williamsburg, Brooklyn. Ela se muda para Berlim, onde mora sua mãe distante, e tenta navegar entre uma vida secular e ter aulas em um conservatório de música. O marido, que descobre que estava grávida, viaja para Berlim com o primo, por ordem do rabino, para tentar encontrá-la."
+  },
   "type": "miniseries",
   "first_aired": "2020-03-26",
   "countries": [
@@ -76,6 +83,9 @@
       "key": "vdIhX0dpSq8"
     }
   ],
+  "content_ratings": {
+    "NL": "12"
+  },
   "external_ids": {
     "imdb": "tt9815454",
     "tmdb": "99581",
@@ -247,7 +257,7 @@
     {
       "source": "wikidata",
       "id": "Q88759629",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:ar",
@@ -262,17 +272,17 @@
     {
       "source": "wikipedia:en",
       "id": "Unorthodox (miniseries)",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:es",
       "id": "Unorthodox",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:fr",
       "id": "Unorthodox",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:he",
@@ -287,7 +297,7 @@
     {
       "source": "wikipedia:it",
       "id": "Unorthodox (miniserie televisiva)",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:ja",
@@ -312,7 +322,7 @@
     {
       "source": "wikipedia:pt",
       "id": "Unorthodox (minissérie)",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-15"
     },
     {
       "source": "wikipedia:ru",
@@ -342,6 +352,9 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
       "source": "wikidata"
     },
     "countries": {
@@ -433,6 +446,21 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en"
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.it": {
+      "source": "wikipedia:it"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "runtime_minutes": {
       "source": "wikidata"
