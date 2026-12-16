@@ -1,0 +1,44 @@
+{
+  "id": "pp-tp8z061q",
+  "name": {
+    "en": "Eric Alexander",
+    "it": "Eric Alexander"
+  },
+  "gender": "male",
+  "birth_place": "Milan",
+  "external_ids": {
+    "imdb": "nm0018407",
+    "tmdb": "110418",
+    "wikidata": "Q142261084"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q142261084",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "provenance": {
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.it": {
+      "source": "wikidata"
+    }
+  }
+}

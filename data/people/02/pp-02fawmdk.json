@@ -15,6 +15,9 @@
       "name": "Jim Thomas and John Thomas"
     }
   ],
+  "biography": {
+    "en": "Jim and John Thomas are American writers and producers. They are best known for Predator (1987) and Predator 2 (1990), Executive Decision (1996), Wild Wild West (1999), Behind Enemy Lines (2001), and the TV series Hard Time on Planet Earth."
+  },
   "external_ids": {
     "wikidata": "Q28664567"
   },
@@ -23,9 +26,17 @@
       "source": "wikidata",
       "id": "Q28664567",
       "retrieved": "2026-12-13"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Jim and John Thomas",
+      "retrieved": "2026-12-16"
     }
   ],
   "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
     "external_ids.wikidata": {
       "source": "wikidata"
     },
