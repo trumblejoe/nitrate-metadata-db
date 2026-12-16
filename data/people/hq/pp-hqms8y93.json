@@ -23,6 +23,13 @@
     "zh": "Frankie Pain",
     "zh-Hant": "弗朗姬·潘"
   },
+  "other_names": [
+    {
+      "lang": "fr",
+      "name": "Frankye Pain"
+    }
+  ],
+  "gender": "female",
   "external_ids": {
     "imdb": "nm0656803",
     "tmdb": "17618",
@@ -32,7 +39,7 @@
     {
       "source": "wikidata",
       "id": "Q3082910",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-16"
     }
   ],
   "provenance": {
@@ -43,6 +50,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -106,6 +116,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
