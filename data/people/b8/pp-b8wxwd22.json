@@ -19,6 +19,17 @@
     "ru": "Людвиг Штёссель",
     "sv": "Ludwig Stössel"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Ludwig Stoessel"
+    },
+    {
+      "lang": "ja",
+      "name": "ルートヴィヒ・シュテッセル"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1883-02-12",
   "death_date": "1973-01-29",
   "birth_place": "Lockenhaus",
@@ -44,7 +55,7 @@
     {
       "source": "wikidata",
       "id": "Q86348",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-16"
     },
     {
       "source": "wikimedia-commons",
@@ -77,6 +88,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "images": {
@@ -131,6 +145,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
