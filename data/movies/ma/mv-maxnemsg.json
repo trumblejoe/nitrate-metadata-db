@@ -1,0 +1,589 @@
+{
+  "id": "mv-maxnemsg",
+  "title": {
+    "ar": "مدينة الخطيئة: سيدة لتقتل من أجلها",
+    "cs": "Sin City: Ženská, pro kterou bych vraždil",
+    "de": "Sin City 2: A Dame to Kill For",
+    "en": "Sin City: A Dame to Kill For",
+    "es": "A Dame to Kill For",
+    "fi": "Frank Millerin Sin City: A Dame to Kill For",
+    "fr": "Sin City : J'ai tué pour elle",
+    "he": "עיר החטאים: עלמה להרוג",
+    "hu": "Sin City: Ölni tudnál érte",
+    "it": "Sin City - Una donna per cui uccidere",
+    "ja": "シン・シティ 復讐の女神",
+    "ko": "씬 시티 2",
+    "pl": "Sin City 2: Damulka warta grzechu",
+    "pt": "A Dame to Kill For",
+    "pt-BR": "A Dame to Kill For",
+    "ru": "Город грехов 2: Женщина, ради которой стоит убивать",
+    "tr": "Günah Şehri: Uğruna Öldürülecek Kadın",
+    "uk": "Місто гріхів 2: Жінка, заради якої варто вбивати",
+    "zh": "萬惡城市2：紅顏奪命",
+    "zh-Hans": "万恶城市2",
+    "zh-Hant": "萬惡城市2：紅顏奪命"
+  },
+  "original_language": "en",
+  "aliases": [
+    {
+      "lang": "zh",
+      "title": "罪恶城市2"
+    },
+    {
+      "lang": "zh",
+      "title": "罪惡城2"
+    },
+    {
+      "lang": "zh",
+      "title": "萬惡城市2"
+    },
+    {
+      "lang": "zh-Hant",
+      "title": "萬惡城市2"
+    }
+  ],
+  "overview": {
+    "ar": "مدينة الخطيئة: سيدة لتقتل من أجلها (الإنجليزية: Sin City: A Dame to Kill For) هو فيلم جريمة وإثارة أمريكي من إخراج فرانك ميلر وروبرت رودريغيز. سيناريو الفيلم كتبه فرانك ميلر، الذي اقتبسه في الأساس من كتابه المصور A Dame to Kill For، الكتاب الثاني ضمن سلسلة Sin City. الفيلم هو تتمة لفيلم سنة 2005 مدينة الخطيئة.",
+    "cs": "Sin City: Ženská, pro kterou bych vraždil (anglicky Sin City: A Dame to Kill For) je americký kriminální thriller z roku 2014 ve stylu neo-noir. Představuje sequel ke snímku Sin City – město hříchu, jenž byl premiérován v roce 2005. Režijně se na něm podíleli Robert Rodriguez a Frank Miller, kteří jsou s Williamem Monahanem také autory scénáře založeného na druhé knize Millerovy série Sin City nazvané Ženská, pro kterou bych vraždil (A Dame to Kill For).",
+    "da": "Sin City: A Dame to Kill For (også kendt som Frank Miller's Sin City: A Dame to Kill For) er en amerikansk film fra 2014 og efterfølger til filmen Sin City fra 2005. Den er instrueret af både Robert Rodriguez og Frank Miller. Manuskriptet er skrevet af Miller og er primært baseret på den anden bog i Sin City-serien af Miller.",
+    "de": "Sin City 2: A Dame to Kill For (Originaltitel: Sin City: A Dame to Kill For) ist die Fortsetzung des 2005 erschienenen US-amerikanischen Films Sin City, die am 18. September 2014 in den deutschen Kinos startete. Robert Rodriguez und Frank Miller führten Regie und schrieben zusammen mit William Monahan auch das Drehbuch. Die Besetzung umfasst zahlreiche Darsteller aus dem Vorgängerfilm, darunter Jessica Alba, Mickey Rourke und Bruce Willis, sowie neue Besetzungsmitglieder wie Eva Green, Josh Brolin, Jamie Chung und Joseph Gordon-Levitt.",
+    "en": "Sin City: A Dame to Kill For (also known as Frank Miller's Sin City: A Dame to Kill For) is a 2014 American action crime anthology film and follow-up to the 2005 film Sin City. Directed by Robert Rodriguez and Frank Miller, the script is written by Miller and is primarily based on the second book in the Sin City series by Miller, A Dame to Kill For.",
+    "es": "Sin City: A Dame to Kill For (en España Sin City: la mujer por la que mataría y Sin City 2: una dama fatal en Hispanoamérica) es una película estadounidense de género policíaco, secuela de la película Sin City. Está dirigida por Frank Miller y Robert Rodriguez y escrita por Miller, basada en la segunda historia de la serie de novelas gráficas de Sin City, A Dame to Kill For, también de Frank Miller.",
+    "fi": "Frank Millerin Sin City: A Dame to Kill For (engl. Sin City: A Dame to Kill For) on jatko-osa vuonna 2005 julkaistulle elokuvalle Sin City, joka perustui Frank Millerin samannimiseen sarjakuvaan. Tarinoista mukana on Kaiken takana on nainen (A Dame to Kill For) ja Ihan tavallinen lauantai-ilta (Just Another Saturday Night) sekä kaksi muuta elokuvaa varten tehtyä tarinaa: The Long Bad Night ja Nancy's Last Dance. Elokuvan ohjasi edellisen tapaan Robert Rodriguez yhdessä Frank Millerin kanssa.",
+    "fr": "Sin City : J'ai tué pour elle (Sin City: A Dame to Kill For) est un film américain réalisé par Frank Miller et Robert Rodriguez et sorti en 2014. Suite-préquelle de Sin City sorti en 2005, il est adapté de la série de comics du même nom de Frank Miller publiée par Dark Horse Comics. Ce second film est tiré notamment du tome 2 J'ai tué pour elle ainsi que d'autres histoires incluses dans le tome 6 Des filles et des flingues. Certaines histoires sont par ailleurs inédites.",
+    "he": "עיר החטאים עלמה להרוג הוא סרט פילם נואר תלת מימד משנת 2014 בכיכובם של ברוס ויליס, ג'סיקה אלבה, מיקי רורק ג'וש ברולין, אווה גרין, פאורס בות, רוזריו דוסון, ג'וזף גורדון-לוויט, דניס הייסברט וג'יימי קינג. הוא הסרט השני בסדרת סרטי \"עיר החטאים\" המבוססים על סדרת רומנים גרפיים פרי עטו של פרנק מילר, קודמו נקרא עיר החטאים.",
+    "hu": "Sin City: Ölni tudnál érte (Sin City: A Dame to Kill For) egy 2014-es amerikai krimi-thriller, amely nyomon követi a 2005-ben készült, Sin City – A bűn városa című filmet. Robert Rodríguez rendezte, társrendezője Frank Miller. Alapvetően ez a második könyve Millernek a Sin City sorozatból.",
+    "it": "Sin City - Una donna per cui uccidere (Sin City: A Dame to Kill For) è un film del 2014 diretto da Frank Miller e Robert Rodriguez.",
+    "ja": "『シン・シティ 復讐の女神』（シン・シティ ふくしゅうのめがみ、原題: Sin City: A Dame to Kill For）は、2014年公開のクライム・スリラー、ネオ・ノワール映画。2005年の映画『シン・シティ』の続編である。フランク・ミラーによるコミック『シン・シティ』シリーズの2冊目である『A Dame to Kill For』を原作とし、ロバート・ロドリゲスとミラー、ウィリアム・モナハンが脚本を執筆し、ロドリゲスとミラーが共同で監督した。前作と同じくR15+指定。",
+    "ko": "《씬 시티: 다크히어로의 부활》(Sin City: A Dame to Kill For) 또는 프랭크 밀러의 씬 시티 : 다크히어로의 부활(Frank Miller's Sin City: A Dame to Kill For)은 2014년 공개된 미국의 네오누아르 범죄 스릴러 앤솔러지 영화로 2005년에 개봉한 《씬 시티》의 속편이며, 프랭크 밀러와 로버트 로드리게스가 공동 감독과 밀러가 각본을 맡았고, 밀러의 신 시티 시리즈의 두 번째 원작을 배경으로 하였다.",
+    "nb": "Frank Miller's Sin City: A Dame to Kill For er en amerikansk neo-noir actionthriller fra 2014. Regissører er Frank Miller og Robert Rodriguez, som også har skrevet manus, sammen med William Monahan. Filmen er basert på Millers tegneserier og har Joseph Gordon-Levitt, Bruce Willis, Josh Brolin, Jessica Alba, Eva Green, Mickey Rourke og Rosario Dawson i noen av hovedrollene.",
+    "nl": "Sin City: A Dame to Kill For is een Amerikaanse neo noir-film uit 2014 onder regie van Robert Rodriguez en Frank Miller. De film is gebaseerd op het tweede boek van de comicminiserie Sin City van Frank Miller.",
+    "pl": "Sin City 2: Damulka warta grzechu (ang.: Sin City: A Dame to Kill For) – amerykański kryminalny thriller neo-noir z 2014 roku w reżyserii Roberta Rodrigueza i Franka Millera. Jest kontynuacją filmu Sin City: Miasto grzechu z 2005, również wyreżyserowanego przez Rodrigueza i Millera. Oba filmy powstały na podstawie serii komiksów Franka Millera. Damulka warta grzechu jest ekranizacją jednej opowieści zatytułowanej „Just Another Saturday Night”, natomiast pozostałe dwie historie - „The Long Bad Night” i „Nancy's Last Dance” - są oryginalne, napisane specjalnie na potrzeby filmu.",
+    "pt": "Sin City: A Dame to Kill For (bra: Sin City: A Dama Fatal ou Sin City 2 - A Dama Fatal; prt: Sin City: Mulher Fatal) é um filme estadunidense de 2014 dirigido por Frank Miller e Robert Rodriguez.",
+    "ru": "«Город грехов 2: Женщина, ради которой стоит убивать» (англ. Sin City: A Dame to Kill For) — продолжение художественного фильма «Город грехов» 2005 года. Фильм основан преимущественно на втором графическом романе Фрэнка Миллера из цикла «Город грехов». Выход в прокат состоялся 21 августа 2014 года. Фильм получил в основном негативные отзывы критиков и обернулся коммерческим провалом.",
+    "sv": "Sin City: A Dame to Kill For (även: Sin City 2) är en amerikansk kriminal-thrillerfilm som hade biopremiär i USA den 22 augusti 2014. Det är uppföljaren till Sin City från 2005. Filmen regisserades av Robert Rodríguez och Frank Miller och baseras på Millers A Dame to Kill For från Sin City-serien.",
+    "tr": "Günah Şehri: Uğruna Öldürülecek Kadın (İngilizce özgün adı: Sin City: A Dame to Kill For), Frank Miller tarafından yazılmış aynı adlı çizgi roman serisinden uyarlama neo-noir tarzı bir Hollywood filmi. Günah Şehri filminin devamı niteliğinde olan filmin yönetmenleri Frank Miller ve Robert Rodriguez'dir. Filmin çekimlerinin 4 Ekim 2013 tarihinde bitirilmesi planlanmıştır.",
+    "uk": "«Місто гріхів 2: Жінка, заради якої варто вбивати» (англ. Sin City: A Dame to Kill For) — продовження американського художнього фільму «Місто гріхів» 2005 року. Фільм заснований переважно на другому графічному романі Френка Міллера з циклу «Місто гріхів». Фільм вийшов у прокат 21 серпня 2014.",
+    "vi": "Sin City: A Dame to Kill For (hay Frank Miller's Sin City: A Dame to Kill For) là một phim điện ảnh hành động neo-noir tội phạm của Mỹ năm 2014 và là phần tiếp nối của Sin City (2005). Phim có sự tham gia của dàn diễn viên từng đóng trong phần một là Mickey Rourke, Jessica Alba, Rosario Dawson, Jaime King, Powers Boothe và Bruce Willis. Những viên mới tham gia phần này gồm có Josh Brolin, Joseph Gordon-Levitt, Eva Green, Dennis Haysbert, Ray Liotta, Christopher Lloyd, Jamie Chung, Jeremy Piven, Christopher Meloni, Stacy Keach, Lady Gaga, Alexa Vega, Julia Garner và Juno Temple.",
+    "zh": "《萬惡城市2：紅顏奪命》（英語：Sin City: A Dame to Kill For）是一部2014年美國動作犯罪詩選電影，2005年《罪恶之城》的續集，根據法蘭克·米勒（Frank Miller）的圖像小說改編。導演勞勃·羅瑞格茲表示電影的主題將以原著的「紅顏奪命」（A Dame To Kill For）章節為中心，並且包含由法蘭克·米勒編寫的新故事情節。美国于2014年8月22日上映。"
+  },
+  "premise": {
+    "fr": "À Basin City, surnommée Sin City (« la ville du péché »), Marv a eu un accident de la route et essaie de se remémorer sa soirée. Il se rappelle qu'il avait surpris un groupe d'étudiants en train d'asperger d'essence un homme ivre affalé sur le trottoir. L'un d'eux l'a surnommé \"Bernie\" avant que Marv réplique. Ils s'enfuient, mais Marv les rattrape, causant l'accident qu'il a eu, mais les retrouve dans son ancien quartier où, avec l'aide de ses anciens voisins, il les tue. Il comprend en même temps la signification de \"Bernie\" : la marque du manteau qu'il porte."
+  },
+  "release_dates": [
+    {
+      "country": "HU",
+      "date": "2014-08-21",
+      "type": "premiere"
+    },
+    {
+      "country": "US",
+      "date": "2014-08-22",
+      "type": "theatrical"
+    },
+    {
+      "country": "SE",
+      "date": "2014-08-29",
+      "type": "theatrical"
+    },
+    {
+      "country": "DE",
+      "date": "2014-09-18",
+      "type": "theatrical"
+    }
+  ],
+  "runtime_minutes": 102,
+  "countries": [
+    "US"
+  ],
+  "studios": [
+    "Double R Productions"
+  ],
+  "genres": [
+    "crime",
+    "thriller",
+    "action",
+    "drama"
+  ],
+  "tags": [
+    {
+      "tag": "film_noir",
+      "source": "wikidata"
+    }
+  ],
+  "homepage": "http://sincity-2.com/",
+  "content_ratings": {
+    "BR": "18",
+    "DE": "18",
+    "DK": "15",
+    "FR": "12",
+    "GB": "18",
+    "HU": "18",
+    "JP": "R15+",
+    "KR": "19",
+    "MX": "C",
+    "NL": "16",
+    "RO": "N-15",
+    "US": "R"
+  },
+  "external_ids": {
+    "imdb": "tt0458481",
+    "tmdb": "189",
+    "wikidata": "Q1653396"
+  },
+  "credits": [
+    {
+      "person": "pp-248c5ezt",
+      "role": "actor",
+      "character": "Nancy Callahan"
+    },
+    {
+      "person": "pp-jnat4g9s",
+      "role": "actor",
+      "character": "Dwight McCarthy"
+    },
+    {
+      "person": "pp-77jt9vkh",
+      "role": "actor",
+      "character": "Gail"
+    },
+    {
+      "person": "pp-qpbs0tb9",
+      "role": "actor"
+    },
+    {
+      "person": "pp-7vz22khx",
+      "role": "actor",
+      "character": "Ava Lord"
+    },
+    {
+      "person": "pp-e6jnwyte",
+      "role": "actor",
+      "character": "Goldie and Wendy"
+    },
+    {
+      "person": "pp-28vpf5v7",
+      "role": "actor",
+      "character": "Marv"
+    },
+    {
+      "person": "pp-26xs62j6",
+      "role": "actor",
+      "character": "John Hartigan"
+    },
+    {
+      "person": "pp-q1c2r1td",
+      "role": "actor"
+    },
+    {
+      "person": "pp-j7arpvhw",
+      "role": "actor",
+      "character": "Miho"
+    },
+    {
+      "person": "pp-8nwfgzfs",
+      "role": "actor"
+    },
+    {
+      "person": "pp-pbarydjn",
+      "role": "actor"
+    },
+    {
+      "person": "pp-24rs02ep",
+      "role": "actor",
+      "character": "Manute"
+    },
+    {
+      "person": "pp-ek244rys",
+      "role": "actor"
+    },
+    {
+      "person": "pp-0sz47wdc",
+      "role": "actor"
+    },
+    {
+      "person": "pp-hqwd0wen",
+      "role": "actor"
+    },
+    {
+      "person": "pp-ms8s39tt",
+      "role": "actor"
+    },
+    {
+      "person": "pp-jxsc8apy",
+      "role": "actor",
+      "character": "Bob"
+    },
+    {
+      "person": "pp-2vevd9gh",
+      "role": "actor"
+    },
+    {
+      "person": "pp-wmwgr52s",
+      "role": "actor"
+    },
+    {
+      "person": "pp-1jqwcbp8",
+      "role": "director"
+    },
+    {
+      "person": "pp-s060gg3j",
+      "role": "director"
+    },
+    {
+      "person": "pp-1jqwcbp8",
+      "role": "writer"
+    },
+    {
+      "person": "pp-s060gg3j",
+      "role": "writer"
+    },
+    {
+      "person": "pp-8xm4cmp8",
+      "role": "writer"
+    },
+    {
+      "person": "pp-s060gg3j",
+      "role": "composer"
+    },
+    {
+      "person": "pp-avz2ekjw",
+      "role": "producer"
+    },
+    {
+      "person": "pp-1c0ss7mb",
+      "role": "producer"
+    }
+  ],
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q1653396",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:ar",
+      "id": "مدينة الخطيئة: سيدة لتقتل من أجلها",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:cs",
+      "id": "Sin City: Ženská, pro kterou bych vraždil",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:da",
+      "id": "Sin City: A Dame to Kill For",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:de",
+      "id": "Sin City 2: A Dame to Kill For",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Sin City: A Dame to Kill For",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:es",
+      "id": "Sin City: A Dame to Kill For",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:fi",
+      "id": "Frank Millerin Sin City: A Dame to Kill For",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:fr",
+      "id": "Sin City : J'ai tué pour elle",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:he",
+      "id": "עיר החטאים: עלמה להרוג",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:hu",
+      "id": "Sin City: Ölni tudnál érte",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:it",
+      "id": "Sin City - Una donna per cui uccidere",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:ja",
+      "id": "シン・シティ 復讐の女神",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:ko",
+      "id": "씬 시티: 다크히어로의 부활",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:nl",
+      "id": "Sin City: A Dame to Kill For",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:no",
+      "id": "Sin City: A Dame to Kill For",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:pl",
+      "id": "Sin City 2: Damulka warta grzechu",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:pt",
+      "id": "Sin City: A Dame to Kill For",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:ru",
+      "id": "Город грехов 2: Женщина, ради которой стоит убивать",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:sv",
+      "id": "Sin City: A Dame to Kill For",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:tr",
+      "id": "Günah Şehri: Uğruna Öldürülecek Kadın",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:uk",
+      "id": "Місто гріхів 2: Жінка, заради якої варто вбивати",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:vi",
+      "id": "Sin City: A Dame to Kill For",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:zh",
+      "id": "萬惡城市2：紅顏奪命",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "provenance": {
+    "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
+    "countries": {
+      "source": "wikidata"
+    },
+    "credits": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "genres": {
+      "source": "wikidata"
+    },
+    "homepage": {
+      "source": "wikidata"
+    },
+    "original_language": {
+      "source": "wikidata"
+    },
+    "overview.ar": {
+      "source": "wikipedia:ar"
+    },
+    "overview.cs": {
+      "source": "wikipedia:cs"
+    },
+    "overview.da": {
+      "source": "wikipedia:da"
+    },
+    "overview.de": {
+      "source": "wikipedia:de"
+    },
+    "overview.en": {
+      "source": "wikipedia:en"
+    },
+    "overview.es": {
+      "source": "wikipedia:es"
+    },
+    "overview.fi": {
+      "source": "wikipedia:fi"
+    },
+    "overview.fr": {
+      "source": "wikipedia:fr"
+    },
+    "overview.he": {
+      "source": "wikipedia:he"
+    },
+    "overview.hu": {
+      "source": "wikipedia:hu"
+    },
+    "overview.it": {
+      "source": "wikipedia:it"
+    },
+    "overview.ja": {
+      "source": "wikipedia:ja"
+    },
+    "overview.ko": {
+      "source": "wikipedia:ko"
+    },
+    "overview.nb": {
+      "source": "wikipedia:no"
+    },
+    "overview.nl": {
+      "source": "wikipedia:nl"
+    },
+    "overview.pl": {
+      "source": "wikipedia:pl"
+    },
+    "overview.pt": {
+      "source": "wikipedia:pt"
+    },
+    "overview.ru": {
+      "source": "wikipedia:ru"
+    },
+    "overview.sv": {
+      "source": "wikipedia:sv"
+    },
+    "overview.tr": {
+      "source": "wikipedia:tr"
+    },
+    "overview.uk": {
+      "source": "wikipedia:uk"
+    },
+    "overview.vi": {
+      "source": "wikipedia:vi"
+    },
+    "overview.zh": {
+      "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "release_dates": {
+      "source": "wikidata"
+    },
+    "runtime_minutes": {
+      "source": "wikidata"
+    },
+    "studios": {
+      "source": "wikidata"
+    },
+    "title.ar": {
+      "source": "wikidata"
+    },
+    "title.cs": {
+      "source": "wikidata"
+    },
+    "title.de": {
+      "source": "wikidata"
+    },
+    "title.en": {
+      "source": "wikidata"
+    },
+    "title.es": {
+      "source": "wikidata"
+    },
+    "title.fi": {
+      "source": "wikidata"
+    },
+    "title.fr": {
+      "source": "wikidata"
+    },
+    "title.he": {
+      "source": "wikidata"
+    },
+    "title.hu": {
+      "source": "wikidata"
+    },
+    "title.it": {
+      "source": "wikidata"
+    },
+    "title.ja": {
+      "source": "wikidata"
+    },
+    "title.ko": {
+      "source": "wikidata"
+    },
+    "title.pl": {
+      "source": "wikidata"
+    },
+    "title.pt": {
+      "source": "wikidata"
+    },
+    "title.pt-BR": {
+      "source": "wikidata"
+    },
+    "title.ru": {
+      "source": "wikidata"
+    },
+    "title.tr": {
+      "source": "wikidata"
+    },
+    "title.uk": {
+      "source": "wikidata"
+    },
+    "title.zh": {
+      "source": "wikidata"
+    },
+    "title.zh-Hans": {
+      "source": "wikidata"
+    },
+    "title.zh-Hant": {
+      "source": "wikidata"
+    }
+  }
+}
