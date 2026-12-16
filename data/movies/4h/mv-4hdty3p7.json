@@ -58,6 +58,7 @@
     "zh": "《薩巴達傳》（英語：Viva Zapata!）是一部在1952年上映的美國電影。本片記述在墨西哥革命期間的革命烈士埃米利亚诺·萨帕塔為對抗暴虐無道的迪亞斯政權而犧牲生命的傳記故事。"
   },
   "premise": {
+    "en": "In 1909, Porfirio Díaz has ruled Mexico for 34 years. A group of peasants from Morelos are stripped of their land by sugar-cane landowners. Faced with the dictator's condescension and his refusal to step in, Emiliano Zapata, helped by his friend Pancho Villa (Alan Reed) and his brother Eufemio (Anthony Quinn), decides to lead the revolt and win the peasants their rights.",
     "fr": "En 1909, Porfirio Díaz est à la tête du Mexique depuis 34 ans. Un groupe de paysans du Morelos est spolié de ses terres par des propriétaires terriens, exploitants de canne à sucre. Devant la condescendance du dictateur et son refus d'intervenir, Emiliano Zapata, aidé de son ami Pancho Villa (Alan Reed) et de son frère Eufemio (Anthony Quinn), décide de prendre la tête de la révolte et de faire triompher le droit des paysans."
   },
   "runtime_minutes": 113,
@@ -402,6 +403,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

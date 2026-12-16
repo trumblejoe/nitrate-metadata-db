@@ -89,6 +89,7 @@
     "zh": "《叛艦喋血記》（英語：Mutiny on the Bounty）是一部1962年上映的米高梅拍攝的電影，由導演劉易斯·邁爾斯通執導，馬龍·白蘭度、特雷弗·霍華德、李察·哈里斯主演。電影改編自小說，在當年的奥斯卡金像奖得到七項提名。這個故事多次被搬上熒幕，除了1962年的這次外，另有1916、1933以及1935以及1984年的版本。電影講述有關英國皇家海軍的真實的叛變事件。"
   },
   "premise": {
+    "en": "In 1787, HMS Bounty leaves Portsmouth for Tahiti to bring back as large a cargo of breadfruit as possible. The ship's captain (Trevor Howard) is so obsessed with completing his mission that his extremely harsh methods breed deep discontent among his crew, sparking a mutiny.",
     "fr": "Le capitaine William Bligh est chargé de ramener de Polynésie des plants d'arbre à pain, dont les fruits pourraient servir à nourrir la main d'œuvre des colonies britanniques. Après avoir réussi leur mutinerie, les révoltés s'installent sur les îles Pitcairn, à l'époque désertes et inconnues.",
     "pt": "Em 1787, o HMS Bounty deixa Portsmouth com destino ao Taiti, para trazer o maior carregamento possível de fruta-pão. O capitão do navio (Trevor Howard) fica de tal forma obcecado em cumprir sua missão que, em virtude dos seus métodos extremamente rígidos, provoca um forte descontentamento na sua tripulação, o que desencadeia um motim."
   },
@@ -477,6 +478,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

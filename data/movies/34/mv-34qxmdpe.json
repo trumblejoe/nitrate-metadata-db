@@ -85,6 +85,7 @@
     "zh": "《黑色名冊》（荷蘭語：Zwartboek）是一部2006年劇情電影，由保羅·范霍文執導，范氏跟赫拉德·苏特曼編劇。本故事由真人真事啟發，講述二戰末期一名荷蘭猶太人女子在纳粹军中臥底的經歷。"
   },
   "premise": {
+    "en": "In 1956, Ronnie is a Canadian tourist visiting Israel. At a kibbutz, she happens to run into Rachel Stein, with whom she lived through terrible times at the end of the Second World War in the Netherlands. After a brief reunion, her friend leaves, and Rachel remembers.",
     "fr": "En 1956, Ronnie est une touriste canadienne visitant Israël. Dans un kibboutz, elle retrouve par hasard Rachel Stein, avec qui elle a vécu des moments terribles à la fin de la Seconde Guerre mondiale aux Pays-Bas. Après des brèves retrouvailles et le départ de son amie, Rachel se souvient."
   },
   "release_dates": [
@@ -631,6 +632,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

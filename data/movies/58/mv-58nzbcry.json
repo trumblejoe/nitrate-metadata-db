@@ -72,6 +72,7 @@
     "zh": "《紅塵百劫》（又译《石榴色》）（亞美尼亞語：Նռան գույնը；英語：The Color of Pomegranates）是一部1969年的蘇聯電影，由沙基·帕拉賈諾夫導演，1982年被法國電影雜誌《電影筆記》選為十大影片之一，英國雜誌《Time Out》將其列為百大影片之一。這是一部關於亞美尼亞詩人薩雅·諾瓦的詩意式傳記片。"
   },
   "premise": {
+    "en": "The life of Sayat-Nova, an 18th-century Armenian poet, in eight chapters:\n\nI: The poet's childhood.\n\nII: The poet's youth.\n\nIII: The poet at the prince's court / Prayer before the hunt.\n\nIV: The poet withdraws to the monastery / The sacrifice / The death of the Catholicos.\n\nV: The poet's dream / The poet returns to his childhood and mourns the death of his parents.\n\nVI: The poet's old age / He leaves the monastery.\n\nVII: Meeting with the Angel of Resurrection / The poet buries his love.\n\nVIII: The poet's death / He dies, but his poetry is immortal.",
     "fr": "La vie de Sayat-Nova, poète arménien du XVIIIe siècle, en huit chapitres :\n\nI : L'enfance du poète.\n\nII : La jeunesse du poète.\n\nIII : Le poète à la cour du prince/Prière avant la chasse.\n\nIV : Le poète se retire au monastère/Le sacrifice/La mort du katholikos.\n\nV : Le songe du poète/Le poète retourne à son enfance et pleure la mort de ses parents.\n\nVI : La vieillesse du poète/Il quitte le monastère.\n\nVII : Rencontre avec l'Ange de la Résurrection/Le poète enterre son amour.\n\nVIII : La mort du poète/Il meurt mais sa poésie est immortelle."
   },
   "runtime_minutes": 79,
@@ -301,6 +302,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -99,6 +99,7 @@
     "zh": "《罷工》（俄語：Стачка；轉寫：Stachka），為蘇聯電影導演謝爾蓋·艾森斯坦的第一部作品，保留許多艾森斯坦的個人色彩，描述底層勞工如何展開罷工行動。其中著名片段為以屠殺毫無抵抗的沉默牛隻來評論殺戮工人的舉動。他在本片認為資本主義是毫無人性的。"
   },
   "premise": {
+    "en": "In 1912, in the Russian Empire, the workers at a factory are pushed to breaking point by gruelling working conditions, while spies recruited from the lumpenproletariat are charged with rooting out the union ringleaders. A worker is wrongly accused of stealing a micrometer and, under the pressure, hangs himself. His fellow workers decide to go on strike, but the strike is bloodily crushed by the Tsarist army.",
     "fr": "En 1912, dans l'Empire russe, les ouvriers d'une usine sont poussés à bout par des conditions de travail éreintantes, et des espions choisis parmi le lumpenprolétariat sont chargés de dénicher les meneurs syndicalistes. Un ouvrier est accusé à tort d'avoir volé un micromètre. Sous la pression, il se pend. Ses collègues décident de se mettre en grève, mais celle-ci est réprimée de manière sanglante par l'armée tsariste."
   },
   "release_dates": [
@@ -373,6 +374,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

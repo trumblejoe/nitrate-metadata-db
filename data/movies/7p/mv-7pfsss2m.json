@@ -71,6 +71,7 @@
     "zh": "《A.I.創世者》（英語：The Creator）是一部2023年美國科幻動作驚悚片，由蓋瑞斯·愛德華執導並與克里斯·魏茲編劇，約翰·大衛·華盛頓、陳靜、渡邊謙、史德吉爾·辛普森和艾莉森·珍妮主演。劇情設定於2065年人類與人工智人之間戰爭影響的未來，講述一名前特種部隊隊員被招募來追捕高級人工智能設計師，並消滅敵方研發用來反擊人類軍隊的神秘武器。"
   },
   "premise": {
+    "en": "In 2055, artificial intelligence has been woven into American society to make human life easier. But a nuclear warhead detonates in Los Angeles because of an AI created by the US government, killing more than a million people. The military launches a mission to wipe out all AI and intelligent androids, known as simulants, in the United States, but meets resistance from New Asia, which regards simulants as full citizens. The space station USS NOMAD (North American Orbital Mobile Aerospace Defense) is built to scan suspect areas and eliminate simulants, while hunting for Nirmata, the creator of the AI.",
     "fr": "En 2055, l'intelligence artificielle est intégrée dans la société américaine pour faciliter la vie humaine. Cependant, une ogive nucléaire explose à Los Angeles à cause d'une IA créée par le gouvernement américain, tuant plus d'un million de personnes. L'armée lance alors une mission pour éradiquer toutes les IA ainsi que les androïdes intelligents, nommés « simulants », aux États-Unis, mais rencontre une résistance de la Nouvelle Asie, qui considère les simulants comme des citoyens à part entière. La station spatiale USS NOMAD (North American Orbital Mobile Aerospace Defense) est créée pour scanner les zones suspectes et éliminer les simulants, tout en traquant Nirmata, créateur de l'IA.",
     "pt": "Em meio a uma futura guerra entre a raça humana e as forças da inteligência artificial, Joshua, um amargurado ex-agente das forças especiais que lamenta o desaparecimento de sua esposa, é recrutado para caçar e matar o Criador, o indescritível arquiteto da IA avançada que desenvolveu uma arma misteriosa com o poder de acabar com a guerra."
   },
@@ -455,6 +456,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

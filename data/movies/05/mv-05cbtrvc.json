@@ -88,6 +88,7 @@
     "zh": "《穿越美国》（英語：Transamerica）是一部2005年製作的美國電影，講述美國洛杉磯一位即將變性成女人的美國人，前往紐約市去保釋他素未謀面的兒子，橫跨回加州洛杉磯的一段旅程。"
   },
   "premise": {
+    "en": "Transamerica is the story of Bree, a transgender woman who, a week before her gender-affirming surgery, discovers that she has a 17-year-old son who needs help. Her therapist won't let her go ahead with the surgery until she deals with this, so Bree travels to New York to find the boy. In a true road movie, Bree and her son set off back to Los Angeles, and a lot happens along the way.",
     "fr": "Bree (Felicity Huffman), une femme transgenre nommée Stanley Schupak à l'état civil, doit être opérée pour une vaginoplastie ; dernière opération de sa transition. Une semaine avant, elle reçoit un coup de téléphone d'un adolescent de 17 ans, Toby Wilkins, qui prétend être son fils et avoir besoin d'aide car il est détenu dans un poste de police de New York.",
     "pt": "Transamérica é a história de uma mulher transexual chamada Bree que, uma semana antes de fazer a cirurgia de readequação sexual, descobre ter um filho de 17 anos que precisa de ajuda. Sua psicóloga proíbe que ela se submeta à cirurgia sem resolver esse assunto, por isso Bree viaja para Nova Iorque para encontrar o garoto. Num autêntico road movie, Bree e o filho iniciam a viagem de volta para Los Angeles e, no caminho, muita coisa acontece."
   },
@@ -399,6 +400,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -111,6 +111,7 @@
     "zh": "《3D劍客聯盟：雲端之戰》（英語：The Three Musketeers）是一部2011年跨國製作的時代動作冒險電影。改編自著名法國作家大仲馬的同名小說，由導演保罗·W·S·安德森執導，盧根·利文、米娜·祖華域芝及奧蘭度·布林領銜主演。"
   },
   "premise": {
+    "en": "In Venice in 1625, Athos (Matthew Macfadyen), Aramis (Luke Evans) and Porthos (Ray Stevenson), three of King Louis XIII's musketeers and masters of combat, steal a secret document with the help of Milady de Winter (Milla Jovovich). All seems to be going well until Milady, a spy in the pay of Cardinal Richelieu (Christoph Waltz), betrays them, steals the document and flees with the Duke of Buckingham (Orlando Bloom).",
     "fr": "En l'an 1625 à Venise, Athos (Matthew Macfadyen), Aramis (Luke Evans) et Porthos (Ray Stevenson), sont trois mousquetaires du roi Louis XIII spécialisés dans les arts du combat. Avec l'aide de Milady de Winter (Milla Jovovich), ils volent un document secret. Tout semble bien se passer jusqu'à ce qu'ils soient trahis par Milady, espionne à la solde du cardinal de Richelieu (Christoph Waltz). Elle leur vole le document et s'enfuit avec le duc de Buckingham (Orlando Bloom).",
     "pt": "O jovem D'Artagnan, depois de sair da Gasconha e viajar para Paris, conhece os mosqueteiros Athos, Aramis e Porthos, e tentam impedir que o Cardeal Richelieu e sua agente Milady de Winter causem uma guerra entre a França e a Inglaterra."
   },
@@ -524,6 +525,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

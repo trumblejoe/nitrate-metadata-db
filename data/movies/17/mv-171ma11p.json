@@ -67,6 +67,7 @@
     "zh": "《金刚》（英語：King Kong）是一部1976年的美国怪獸驚悚片，由迪诺·德·劳伦提斯制作，导演为约翰·吉勒明。它是1933年经典同名电影的重製版。主演为傑夫·布里吉，查尔斯·高汀和潔西卡·蘭芝，这也是潔西卡·蘭芝的第一部电影作品。"
   },
   "premise": {
+    "en": "A giant gorilla is found on a Pacific island by the crew of an oil company's ship. The island is home to a tribe of natives who offer women to the gorilla as sacrifices. The crew rescue Dwan, a shipwreck survivor, capture the gorilla and take it to be put on show in New York. But once on American soil, the gorilla grows ever more aggressive and escapes, spreading terror and panic through the city, and ends up climbing the Twin Towers with Dwan, whom it has grown fond of.",
     "fr": "En 1976, la société Petrox envoie Fred Wilson (Charles Grodin) à la recherche de la mystérieuse « île du Crâne » (Skull Island), qui contiendrait un gisement de pétrole important. Le professeur Jack Prescott (Jeff Bridges), persuadé que l'île renferme un monstre préhistorique, s'infiltre à bord du navire mais est rapidement démasqué. Wilson décide néanmoins de le garder comme photographe de l’expédition. Durant le voyage, l'équipage sauve une naufragée, Dwan (Jessica Lange), qui tombe bientôt amoureuse de Jack.",
     "pt": "Um gigantesco gorila é encontrado numa ilha do Pacífico pela tripulação do navio de uma companhia petrolífera. Na ilha vivia uma tribo de nativos que oferecia mulheres em sacrifíco ao gorila. Os tripulantes salvam Dwan, uma sobrevivente de um naufrágio, prendem o gorila, e o levam para ser exposto em um espetáculo em Nova Iorque. Porém, ao chegar em território americano, o gorila se mostra cada vez mais agressivo e escapa, provocando terror e pânico na cidade, acabando por subir nas Torres Gêmeas com Dwan, por quem havia se afeiçoado."
   },
@@ -429,6 +430,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

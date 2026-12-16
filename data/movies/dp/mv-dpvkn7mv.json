@@ -123,6 +123,7 @@
     "uk": "«Непокірні» (англ. The Defiant Ones), також відомий як «Ті, що не схилили голови» — американський фільм 1958 року режисера Стенлі Крамера, який торкається тем расизму, про двох в'язнів-втікачів, одного білого та одного чорношкірого, які зв'язані між собою і повинні співпрацювати, щоб вижити."
   },
   "premise": {
+    "en": "In the American South, two prisoners, Black inmate Noah Cullen (Sidney Poitier) and white inmate John Jackson (Tony Curtis), are being taken by prison van to their new place of detention. The van crashes, and the two prisoners seize the chance to escape.",
     "fr": "Dans le sud des États-Unis, deux prisonniers, le Noir Noah Cullen (Sidney Poitier) et le Blanc John Jackson (Tony Curtis), sont transportés par fourgon cellulaire vers leur nouveau lieu de détention. Le véhicule a un accident et les deux prisonniers en profitent pour s'évader.",
     "pt": "É a história de dois prisioneiros fugitivos, um negro e o outro branco, que acorrentados um ao outro tentam escapar de seus perseguidores e vencer a luta contra o ódio racial que os devora."
   },
@@ -456,6 +457,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

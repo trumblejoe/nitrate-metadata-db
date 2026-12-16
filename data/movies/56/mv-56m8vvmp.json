@@ -109,6 +109,7 @@
     "uk": "«Інформатор» (англ. The Informer) — американський фільм-драма 1935 року, поставлений режисером Джоном Фордом за однойменним романом Ліама О'Флаерті. Прем'єра відбулася 1 травня 1935 року на борту французького трансатлантичного лайнера «Нормандія». Стрічку було номіновано на здобуття премії «Оскар» у 6 категоріях, у чотирьох з яких він здобув перемогу"
   },
   "premise": {
+    "en": "Dublin, the 1920s. For money, Gypo betrays his best friend. Not only does he see his friend killed, he is then hunted by the IRA.",
     "pt": "Dublin, década de 1920. Em troca de dinheiro, Gypo entrega seu melhor amigo. Além de ver seu amigo ser morto, ele ainda passa a ser perseguido pelo IRA."
   },
   "runtime_minutes": 91,
@@ -469,6 +470,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

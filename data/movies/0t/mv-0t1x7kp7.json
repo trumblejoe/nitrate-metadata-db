@@ -161,6 +161,7 @@
     "zh": "《巴黎，我爱你》（法語：Paris, je t'aime）是一部2006年上演的电影，由美国、英国和法国不同国家的演员主演。这部2小时的电影包括18部短片，分别在各个区份拍摄，共有22位导演。"
   },
   "premise": {
+    "en": "The city of Paris is seen through the eyes of 18 of the most prominent directors of the day, in a kaleidoscope of stories that share the city and the many forms love takes. Each story is set in a different district of the city.",
     "es": "La ciudad de París es vista a través de la mirada de 18 directores más destacados de su momento, formando un caleidoscopio de relatos que tienen en común la ciudad y las distintas manifestaciones del amor. Cada historia está situada en un distrito diferente de la ciudad."
   },
   "release_dates": [
@@ -634,6 +635,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

@@ -117,6 +117,7 @@
     "zh": "《霸王別姬》（英語：Farewell My Concubine）改編自李碧華同名小說，由陳凱歌執導，張國榮、鞏俐、張豐毅主演的電影。敘述伶人程蝶衣、段小楼二人對國粹藝術的執著，進而投影出歷史與文化在大時代的演變下，造成的激盪與人生。影片蘊含深厚的文化內涵，氣勢恢宏，感情強烈，情節細膩深遠。"
   },
   "premise": {
+    "en": "As children, Douzi and Xiaolou formed a special friendship at the Peking Opera school. They have never been apart since, performing together in Farewell My Concubine, the famous play about the parting of the prince Xiang Yu and his concubine Yu Ji, and her suicide before her beloved is defeated and killed by Liu Bang, the future Emperor Gaozu, who founded the Han dynasty in 202 BC.",
     "fr": "Enfants, Douzi et Xiaolou se sont liés d'une amitié particulière à l'école de l'opéra de Pékin. Ils ne se sont jamais quittés, jouant ensemble Adieu ma concubine, célèbre pièce de théâtre évoquant les adieux du prince Xiang Yu et de sa concubine Yu Ji et le suicide de celle-ci avant que son bien-aimé ne soit défait et tué par Liu Bang, le futur empereur Gaozu qui fonda en -202 la dynastie Han.",
     "pt": "Douzi e Xiaolou, amigos desde que frequentavam a escola de ópera, ainda na infância, se separam quando Xialou se casa com uma prostituta, mas percebem que o afastamento os faz sentir mais necessidade um do outro, numa China mergulhada na guerra."
   },
@@ -445,6 +446,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

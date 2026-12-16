@@ -98,6 +98,7 @@
     "zh": "《红潮风暴》（英語：Crimson Tide），又译《核艇风暴》，是一部1995年上映、以冷战时期为背景的美国电影，由托尼·斯科特执导，唐·辛普森和杰瑞·布鲁克海默擔任制片。两位得過奧斯卡獎的男演员金·哈克曼和丹泽尔·华盛顿分别扮演美国海军俄亥俄级核潜艇阿拉巴马号的舰长和副舰长。故事背景是一伙俄罗斯军事极端分子发动政变并控制了一个核导弹发射架，威胁如果美国或俄罗斯任何一方胆敢强攻，就将对美国或日本发动核打击并引发核战争。而故事情节的主体则是描述阿拉巴马号艇长和副艇长间对是否应发射核弹进行打击所持的不同意见，以及随之而来的反复争斗等严重冲突。"
   },
   "premise": {
+    "en": "In 1995, as the Chechen rebellion spreads across the Caucasus, Russia hits back with massive bombing of the rebels. Because of the civilian casualties caused by the heavy bombing, the United States, France and Britain decide to suspend international aid to Russia. Calling the decision an \"act of war\", Vladimir Radchenko, a Russian ultranationalist leader at the head of rebel units of the Russian army, threatens world order by seizing a nuclear missile base and a submarine base in eastern Russia, near Vladivostok.",
     "fr": "En 1995, alors que la rébellion tchétchène s'étend dans le Caucase, la Russie réplique en bombardant massivement les rebelles. En raison des victimes civiles provoquées par ces bombardements intensifs, les États-Unis, la France et la Grande-Bretagne décident de suspendre leur aide internationale à la Russie. Affirmant que cette décision est un « acte de guerre », Vladimir Radtchenko, un leader ultranationaliste russe à la tête d'unités dissidentes de l'armée russe, menace l'ordre international en s'emparant d'une base de missiles nucléaires et d’une base navale de sous-marins situées dans l'est de la Russie, près de Vladivostok.",
     "pt": "O filme começa com a apresentação do cenário político da Rússia, onde grupos rebeldes estão em franco combate com o Exército. Preocupado com a escalada da situação, que pode terminar com a vitória dos rebeldes e com a consequente oposição à política dos Estados Unidos, o governo americano decide enviar um submarino nuclear, o USS Alabama, para a costa russa e ficar em estado de alerta para qualquer eventualidade."
   },
@@ -477,6 +478,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

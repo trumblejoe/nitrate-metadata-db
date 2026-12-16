@@ -85,6 +85,7 @@
     "zh": "《重擊防線》（英語：The Last Stand）是一部2013年美國動作驚悚片，由金知雲執導，安德魯·克勞爾（Andrew Knauer）撰寫劇本，其主演包括阿諾·史瓦辛格、強尼·諾克斯威爾、佛瑞斯·惠特克、羅德林哥·桑特羅、潔咪·亞歷山大、路易·古茲曼、愛德華多·諾列加、彼得·史托馬、查克·吉爾福德及珍妮西斯·羅德里格茲。劇情描述一名企圖逃亡至墨西哥的罪犯駕著高級跑車開往美國邊界，而能阻止他的只有駐守於小鎮蘇莫頓（Sommerton）的雷·歐文斯警長（Sheriff Ray Owens）；對此，做事有原則且富正義感的警長集結局裡同仁並全副武裝，打算將對小鎮造成威脅的不法之徒們繩之以法。"
   },
   "premise": {
+    "en": "Ray Owens (Arnold Schwarzenegger) falls into disgrace in Los Angeles after an operation ends in disaster. Soon after the failure, he moves to a county on the US-Mexico border and becomes sheriff of a small town. What he doesn't expect is that a powerful drug lord, recently escaped from prison, plans to cross the border right in the town where he works. Now Ray has to rally everyone at his disposal to stop the dangerous criminal and his gang.",
     "fr": "Ray Owens est le shérif de la ville de Sommerton Junction, en Arizona. Autrefois policier membre de la brigade des stupéfiants à Los Angeles, il a quitté ce poste après l'échec d'une mission qui coûta notamment la vie à sept de ses collègues et le laissa longtemps dans le coma et s'est résigné à mener une vie tranquille dans une petite ville paisible. Le maire qui part en week-end pour assister à des festivités lui confie sa voiture garée sur un stationnement interdit.",
     "pt": "Ray Owens (Arnold Schwarzenegger) cai em uma desgraça em Los Angeles devido a uma operação que acabou em desastre. Logo após o fracasso, Ray parte para um município na fronteira dos Estados Unidos com o México, e se torna xerife da pequena cidade. O que ele não esperava era que um poderoso chefão das drogas, que escapou recentemente da prisão, quisesse cruzar a fronteira exatamente na cidade onde ele trabalha. Agora, Ray precisa reunir todo o pessoal que tem a disposição para parar esse perigoso bandido e seu bando."
   },
@@ -486,6 +487,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

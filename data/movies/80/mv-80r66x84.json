@@ -52,6 +52,7 @@
     "zh": "《空中致胜》（英語：Victory Through Air Power）是一部于1943年上映的美国动画纪录片，由华特迪士尼制作。本片改编自亚历山大·P·德·塞维尔斯基（Alexander P. de Seversky）于1942年出版的同名著作，德·塞维尔斯基本人亦在片中出镜讲解。"
   },
   "premise": {
+    "en": "The film opens with a look back at history, recalling the controversies surrounding General William Mitchell, a pioneer of military aviation from 1919 until 1936, the year of his death. He campaigned for the development of an air force with bombers, but his superiors believed in the superiority of the navy. In 1925 he was even demoted to colonel.",
     "fr": "Le fait débute par un rappel historique. Il évoque les controverses liées au général William Mitchell, pionnier de l'aviation militaire entre 1919 et 1936, année de sa mort. Il militait pour le développement d'une aviation ayant des bombardiers, mais sa hiérarchie croyait en la supériorité de la marine de guerre. En 1925, il fut même rétrogradé comme colonel."
   },
   "release_dates": [
@@ -308,6 +309,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

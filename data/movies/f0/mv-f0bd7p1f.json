@@ -83,6 +83,7 @@
     "zh": "《這個男人有點色》（英語：Don Juan DeMarco）是一部1995年的美國喜劇電影，影星強尼·戴普飾演一位認為自己是情聖唐璜的年輕人，為愛而生。"
   },
   "premise": {
+    "en": "A young man (Johnny Depp) threatens to throw himself off a building, claiming to be Don Juan DeMarco, the greatest lover who ever lived. Renowned psychiatrist Dr. Jack Mickler (Marlon Brando) is called in urgently to try to save the suicidal young man and have him admitted to his clinic. After a few sessions, a strange story emerges about this mysterious character.",
     "fr": "Un jeune homme (Johnny Depp) menace de se jeter du haut d'un immeuble et prétend être Don Juan DeMarco, le plus grand séducteur qui ait jamais existé. Le médecin Jack Mikler (Marlon Brando), psychiatre renommé, est appelé d'urgence pour tenter de sauver le jeune suicidaire et le faire admettre dans sa clinique. Au bout de quelques entretiens, une histoire étrange ressort de ce mystérieux personnage.",
     "pt": "A melhor parte do amor é perder todo o senso de realidade!"
   },
@@ -394,6 +395,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -143,6 +143,7 @@
     "vi": "Tin Mừng theo thánh Mátthêu (tiếng Ý: Il Vangelo secondo Matteo) là một phim bi kịch tôn giáo của Ý và Tây Đức do Pier Paolo Pasolini đạo diễn, được phát hành năm 1964. Đây là một phim thuật lại truyện chúa Giêsu Kitô, từ lúc giáng sinh tới khi sống lại."
   },
   "premise": {
+    "en": "Joseph is distraught when he sees that his betrothed, Mary, is pregnant. Then the archangel Gabriel appears to him and tells him not to be afraid to take Mary as his wife, for what has been conceived in her is of the Holy Spirit. She will have a son who will be called Jesus and who will save his people from their sins.\n\nWhen the child is born, the Magi come to worship him. But King Herod knows the holy books of the Jewish people and, fearing that the child will become the liberator who is to end the power of Rome, orders all the newborns to be killed.",
     "fr": "Joseph est bouleversé quand il voit que sa fiancée Marie est enceinte. C'est alors que l'archange Gabriel lui apparaît et lui dit qu'il ne faut pas craindre de prendre Marie pour épouse, car ce qui a été engendré en elle vient de l'Esprit saint. Elle aura un fils qui s'appellera Jésus et qui sauvera son peuple de ses péchés.\n\nLorsque l'enfant naît, les rois mages viennent l'adorer. Mais les livres saints du peuple juif sont connus du roi Hérode qui, craignant que l'enfant ne devienne le libérateur qui doit mettre fin au pouvoir de Rome, donne l'ordre de tuer tous les nouveau-nés."
   },
   "runtime_minutes": 131,
@@ -459,6 +460,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

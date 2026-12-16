@@ -105,6 +105,7 @@
     "uk": "Дракула (англ. Dracula) — англійський фільм жахів 1958 року."
   },
   "premise": {
+    "en": "Jonathan Harker arrives at the Count's castle, posing as a librarian. Inside, he is startled by a young woman who begs him for help, saying she is a prisoner. She trembles with terror when Dracula appears at the top of a great staircase. The Count greets Jonathan and shows him to a room as his guest, but he is locked in. Jonathan begins writing in his diary, and his real reason for staying there is revealed: he has come to kill the vampire.",
     "fr": "Jonathan Harker se rend dans les Carpates chez le comte Dracula qui l'a engagé comme bibliothécaire. Mordu par une femme-vampire, il devient vampire à son tour. Son ami Van Helsing va libérer son âme et pourchasser Dracula, afin de le détruire.",
     "pt": "Jonathan Harker chega ao castelo do Conde, passando-se por bibliotecário. Ali dentro ele é assustado por uma jovem mulher, que lhe implora socorro, dizendo-se uma prisioneira. A moça treme de pavor com o surgimento de Drácula, que surge sobre uma grande escadaria. O Conde cumprimenta Jonathan e o conduz para um aposento, como hóspede - mas ali é trancado. Jonathan começa a escrever no seu diário, ocasião em que é revelada sua verdadeira intenção ao hospedar-se ali: viera para matar o vampiro."
   },
@@ -450,6 +451,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

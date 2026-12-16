@@ -63,6 +63,7 @@
     "zh": "《铁人》（波蘭語：Człowiek z żelaza）1981年波兰电影，由安杰伊·瓦依达执导，电影描述了团结工会运动及其首次成功说服波兰政府承认工人成立独立工会权利的经过。该电影是1977年电影《大理石人》的继续，影片主角以团结工会领导人瓦文萨为原型。该电影获得了第34届戛纳电影节金棕榈奖。"
   },
   "premise": {
+    "en": "During the strikes at the Gdańsk shipyards in the early eighties, Maciej Tomczyk, a worker scarred by his father's death, campaigns for workers' rights. The Communist government assigns Winkel, a state television employee, to infiltrate the movement and investigate Maciej in order to discredit him in the eyes of the public. In the course of his investigation, Winkel realises he is being manipulated. Despite pressure from his superiors, he ends up joining the strikers.",
     "fr": "Pendant les grèves des chantiers navals de Gdańsk au début des années 80, Maciej Tomczyk, un ouvrier marqué par la mort de son père, milite en faveur des droits sociaux. Le gouvernement communiste charge alors Winkel, un employé de la télévision d'État, d'infiltrer le mouvement et d'enquêter sur Maciej afin de le discréditer aux yeux de l'opinion publique. Au cours de son investigation, Winkel réalise qu'il est victime d'une manipulation. Malgré la pression exercée par ses supérieurs hiérarchiques, il finit par se joindre aux grévistes."
   },
   "runtime_minutes": 147,
@@ -369,6 +370,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

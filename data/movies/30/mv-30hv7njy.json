@@ -87,6 +87,7 @@
     "zh": "《断箭》（英語：Broken Arrow），是1996年的美国动作片，导演为吴宇森，由约翰·特拉沃尔塔和克里斯蒂安·史莱特领衔主演，讲述一个关于驾驶美国空军最新和高度机密的隐形轰炸机B-3（实为B-2）与盗窃美国的核武器的惊险故事。"
   },
   "premise": {
+    "en": "Major Vic \"Deak\" Deakins (John Travolta) and Captain Riley Hale (Christian Slater) are US Air Force pilots. The film opens with a boxing match between the two, in which Deakins explains that to win you always have to surprise your opponent. He wins the match. Hale, who regards Deakins as his mentor, hands him the bill they bet on the fight, telling him he stole it from his things.",
     "fr": "Le major Vic « Deak » Deakins (John Travolta) et le capitaine Riley Hale (Christian Slater) sont des pilotes de l'US Air Force. Le film commence par un match de boxe entre les deux où Deakins explique qu'il faut toujours surprendre son adversaire pour gagner. Il remporte le match. Hale qui considère Deakins comme son mentor lui donne le billet correspondant au pari sur le match en lui disant qu'il l'avait volé dans ses affaires.",
     "pt": "Piloto (John Travolta) da Força Aérea dos Estados Unidos rouba duas armas nucleares para exigir resgate de 250 milhões de dólares ao governo dos Estados Unidos. Mas terá de enfrentar seu copiloto (Christian Slater), ejetado na operação, e uma guarda florestal (Samantha Mathis), que farão de tudo para frustrar seus maléficos intentos."
   },
@@ -436,6 +437,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

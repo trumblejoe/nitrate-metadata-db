@@ -109,6 +109,7 @@
     "zh": "《那一個晚上》（丹麥語：Festen）是丹麥導演湯瑪斯·凡提柏格於1998年發行的電影作品，是他第二部劇情長片，故事靈感來自於凡提柏格聽到的一個廣播節目。該片榮獲坎城影展評審團獎，且在丹麥電影獎羅伯獎入圍七項獎項且全數獲獎。"
   },
   "premise": {
+    "en": "At the celebration of the 60th birthday of Helge, patriarch of an influential Danish family, his son Christian makes a toast revealing that he was sexually abused by his father as a child, as was his twin sister Linda, who recently took her own life. Despite the initial shock, the guests try to carry on with the party, but new revelations and family tensions emerge as the evening goes on.",
     "fr": "Helge fête ses 60 ans. À cette occasion, il invite toute sa famille dans une grande maison. Au cours du dîner, le fils aîné, Christian, est invité à dire quelques mots : de nombreuses vérités difficiles à entendre sont révélées.",
     "pt": "Durante a celebração do 60º aniversário de Helge, patriarca de uma influente família dinamarquesa, seu filho Christian faz um brinde revelando que foi abusado sexualmente pelo pai na infância, assim como sua irmã gêmea Linda, que recentemente cometeu suicídio. Apesar do choque inicial, os convidados tentam seguir com a festa, mas novas revelações e tensões familiares emergem ao longo do evento."
   },
@@ -479,6 +480,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

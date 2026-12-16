@@ -66,6 +66,7 @@
     "uk": "«Дух часу: Фільм» (англ. Zeitgeist: The Movie) — документальний фільм, американського режисера Пітера Джозефа, в якому зазнає критики християнство, офіційна версія подій 11 вересня 2001 року, Федеральна резервна система США, а також стверджується, що група банкірів маніпулює засобами масової інформації і світовою валютною системою з метою створення єдиного світового уряду."
   },
   "premise": {
+    "en": "The documentary is structured in three parts. The first presents Christianity as a myth, an astrological and literary hybrid. This myth, Joseph argues, is the fertile ground on which new myths can take hold, which the masses believe blindly and which make them easier to manipulate. The second part, analysing the 9/11 attacks, sets out how propaganda and media indoctrination work, getting citizens themselves to accept more control by their governments even at the cost of their freedoms. The third section deals with global politics and economics, focusing on the monopoly on money (along with financial speculation) and military spending.",
     "es": "El documental está estructurado en tres partes. La primera es una exposición del cristianismo como un mito, un híbrido astrológico-literario. Este mito, argumenta Joseph, constituye el terreno abonado sobre el que pueden funcionar nuevos mitos en los que las masas crean ciegamente y así ser manejados con mayor facilidad. La segunda parte, analizando los atentados del 11-S, expone el funcionamiento de la propaganda y adoctrinación mediática, logrando que los propios ciudadanos acepten ser más controlados por sus gobiernos pese a que eso suponga una reducción de sus libertades. La tercera sección habla sobre la política y economía global, enfocándose en el monopolio del dinero (junto a la especulación financiera) y el gasto militar."
   },
   "runtime_minutes": 116,
@@ -316,6 +317,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

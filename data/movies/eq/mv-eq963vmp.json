@@ -64,6 +64,7 @@
     "zh": "《消失的地平线》（英語：Lost Horizon）是一部1937年的美國电影，由法蘭克·卡普拉执导，羅伯特·里斯金编剧，主演是羅納·考爾門。该片改编自詹姆斯·希爾頓的1933年同名小说《消失的地平線》。电影超出了预算776000美元，花了五年时间才把成本赚回来。此片导致的财政危机破坏了卡普拉和工作室负责人哈利·科恩，以及卡普拉和编剧里斯金之间的友谊。"
   },
   "premise": {
+    "en": "In 1935, a revolutionary uprising drives terrified Westerners to the airfield at Baskul, in China. The evacuation is organised by writer, soldier and diplomat Robert Conway, before he is due to return to Britain and become Foreign Secretary. He takes off for Shanghai with the last four evacuees (palaeontologist Alexander Lovett, notorious swindler Henry Barnard, Gloria Stone, a passenger embittered by terminal tuberculosis, and Conway's younger brother George). Unknown to the passengers, their pilot has been replaced by force and their plane hijacked.",
     "fr": "En 1935, un soulèvement révolutionnaire pousse des Occidentaux terrifiés vers l’aéroport de Baskul, en Chine. L’évacuation est organisée par l’écrivain, soldat et diplomate Robert Conway, avant qu’il ne retourne au Royaume-Uni et ne devienne ministre des Affaires étrangères. Il s’envole avec les quatre derniers évacués (le paléontologue Alexander Lovett, l’escroc notoire Henry Barnard, Gloria Stone, une passagère amère car en phase terminale de tuberculose, et le frère cadet de Conway, George) à destination de Shanghai. À l’insu des passagers, leur pilote a été remplacé de force et leur avion détourné.",
     "pt": "No início do século, avião conduzindo fugitivos da guerra na China cai em região inexplorada do Tibete, onde está Shangri-La, paraíso que oferece paz e longevidade."
   },
@@ -409,6 +410,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

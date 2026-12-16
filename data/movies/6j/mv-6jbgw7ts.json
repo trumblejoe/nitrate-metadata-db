@@ -133,6 +133,7 @@
     "zh": "《银河系漫游指南》（英語：The Hitchhiker's Guide to the Galaxy，新加坡译《星际疯狂大冒险》，香港译《星际快闪党》，台湾译《星际大奇航》）是一部2005年首映的英美喜劇科幻片，根據著名英國科幻小說作家道格拉斯·亚当斯的《银河系漫游指南》改編而成。"
   },
   "premise": {
+    "en": "Arthur Dent (Martin Freeman) is an ordinary man having a terrible day. After learning that his house is about to be demolished, Arthur discovers that his best friend, Ford Prefect (Mos Def), is an alien, and, to top it all, that Earth is about to be destroyed to make way for a new hyperspace bypass. With nothing he can do to save his planet, Arthur has only one way out: hitching a ride on a passing spaceship. And so he begins to discover the universe, and everything he needs to know about his new life is in one invaluable book: The Hitchhiker's Guide to the Galaxy.",
     "fr": "La Terre est sur le point d'être détruite. Les dauphins, deuxième espèce la plus intelligente vivant sur Terre, mais plus intelligents que les hommes, ont tenté de prévenir les humains que la planète allait être détruite dans peu de temps. Voyant qu'ils ne parvenaient pas à se faire comprendre malgré leurs tentatives de les avertir du danger que les hommes ont interprété comme étant autre chose de divertissant, ils ont fini par quitter la planète Terre par leurs propres moyens sur la phrase « salut, et encore merci pour le poisson » (« So long, and thanks for all the fish »).",
     "pt": "Arthur Dent (Martin Freeman) é um homem normal, que está tendo um péssimo dia. Após saber que sua casa está prestes a ser demolida, Arthur descobre que Ford Prefect (Mos Def), seu melhor amigo, é um extra-terrestre e, para completar, fica sabendo que a Terra está prestes a ser destruída para que se possa construir uma nova auto-estrada hiperespacial. Sem ter o que fazer para evitar a destruição de seu planeta, Arthur só tem uma saída: pegar carona em uma nave espacial que está de passagem. Ele passa então a conhecer o universo, sendo que tudo o que precisa saber sobre sua nova vida está contido em um valioso livro: o Guia do Mochileiro das Galáxias."
   },
@@ -564,6 +565,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -121,6 +121,7 @@
     "zh": "《驚天13日》（英語：Thirteen Days），由羅傑·唐諾生執導的歷史傳記電影，內容描述1962年古巴導彈危機，從美國的政治領導角度看待整個事件。"
   },
   "premise": {
+    "en": "On 14 October 1962, aerial surveillance photos taken by a Lockheed U-2 reconnaissance plane reveal that the Soviet Union is deploying nuclear-armed intermediate-range ballistic missiles in Cuba. US President John F. Kennedy must devise a plan to stop them from becoming operational. He is surrounded by his closest advisers, among them his brother Robert, Robert McNamara and above all his special assistant, Kenneth O'Donnell. The president wants to show that the United States will tolerate no missile threat. The Joint Chiefs of Staff recommend military strikes against the missile sites, followed by an invasion of Cuba. Kennedy hesitates, because that could provoke a Soviet invasion of West Berlin, which could trigger all-out war. He draws a parallel with the events that set off the First World War, when the commanders on both sides used outdated tactics that had not moved on since the previous conflict; this time, nuclear weapons are at stake. War seems almost inevitable.",
     "fr": "Le 14 octobre 1962, des photos de surveillance aérienne prises par un avion de reconnaissance Lockheed U-2 révèlent que l'Union soviétique déploie des missiles balistiques de portée intermédiaire, porteurs d'ogives nucléaires, à Cuba. Le président des États-Unis, John F. Kennedy doit élaborer un plan pour empêcher leur activation. Il est alors entouré de ses conseillers les plus proches, comme son frère Robert, Robert McNamara et surtout son conseiller spécial, Kenneth O'Donnell. Le président veut démontrer que les États-Unis ne toléreront aucune menace de missiles. Le comité des chefs d'état-major interarmées recommande des frappes militaires contre les sites de missiles, suivies d'une invasion de Cuba. Kennedy hésite, car cela risquerait d'entraîner une invasion de Berlin-Ouest par les Soviétiques, ce qui pourrait déclencher une guerre totale. Kennedy établit un parallèle avec les événements qui ont déclenché la Première Guerre mondiale, où les tactiques des commandants des deux camps n'avaient pas évolué depuis le conflit précédent et étaient obsolètes ; cette fois-ci, l'arme nucléaire est en jeu. La guerre semble presque inévitable."
   },
   "release_dates": [
@@ -491,6 +492,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

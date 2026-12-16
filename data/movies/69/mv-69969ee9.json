@@ -102,6 +102,7 @@
     "vi": "Ở nhà một mình 5 (tiếng Anh: Home Alone: The Holiday Heist) là bộ phim của Mỹ sản xuất vào năm 2012. Bộ phim kể về Finn và gia đình ông di chuyển từ California đến Maine để đến nhà mới của họ, Finn thấy sợ hãi và tin rằng ngôi nhà bị ám ảnh bởi những con ma. Khi cha mẹ đang trên đường trở về từ một bữa tiệc và Finn ở nhà một mình với chị gái. Ngôi nhà của họ đã trở thành mục tiêu của 3 kẻ trộm nhằm đánh cắp bức tranh trị giá 85 triệu USD của chủ trước..."
   },
   "premise": {
+    "en": "The Baxters have left California for Maine. While 10-year-old Finn is getting used to the harsh local climate, he becomes convinced that his new house is haunted by the ghost of a gangster. Determined to catch it, he rigs the house with all kinds of traps.",
     "fr": "Les Baxter ont quitté la Californie pour s'installer dans le Maine. Alors que Finn, 10 ans, apprend à composer avec le rude climat local, il se persuade que sa nouvelle maison est hantée par le fantôme d'un gangster. Déterminé à le capturer, il truffe la demeure de dispositifs divers."
   },
   "release_dates": [
@@ -411,6 +412,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

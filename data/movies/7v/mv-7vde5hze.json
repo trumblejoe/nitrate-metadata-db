@@ -107,6 +107,7 @@
     "zh": "《深入絕地》（英語：The Descent），是一部2005年上映的英國冒險恐怖片，由尼爾·馬歇爾執導。片中描述六名女性在阿帕拉契山的洞中，為了生存而對抗一群怪物的故事。"
   },
   "premise": {
+    "en": "Sarah, Juno and Beth, three athletic young women, are white-water rafting in Scotland, while Sarah's husband Paul and daughter Jessica wait for them. Paul exchanges a meaningful look with Juno before driving off with Sarah and Jessica. On the way home he is distracted and collides with another vehicle. Paul and Jessica are killed; Sarah survives.",
     "fr": "Sarah, Juno et Beth, trois jeunes femmes très sportives, font du rafting en Écosse, attendues par Paul et Jessica, le mari et la fille de Sarah. Paul échange un coup d'œil évocateur avec Juno avant de partir en voiture avec Sarah et Jessica. Sur le chemin du retour, Paul est distrait et entre en collision avec un autre véhicule. Paul et Jessica sont tués alors que Sarah survit.",
     "pt": "Seis amigas se aventuram numa caverna, descendo com cordas e lanternas até a saída do outro lado do buraco. Só que uma rocha se desprende e bloqueia a saída. Enquanto buscam uma escapatória, enfrentam estranhas criaturas que começam a surgir."
   },
@@ -390,6 +391,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

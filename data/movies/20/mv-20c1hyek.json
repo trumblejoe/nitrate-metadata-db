@@ -117,6 +117,7 @@
     "uk": "«Рожева пантера 2» (англ. The Pink Panther 2) — американська детективна кінокомедія 2009 року режисера Гаральда Цварта. Це продовження фільму «Рожева пантера»."
   },
   "premise": {
+    "en": "Inspector Jacques Clouseau sets off in pursuit of a mysterious thief who is striking around the world and has stolen precious valuables, including the famous Pink Panther diamond. Backed by his assistant Ponton, his secretary Nicole and a team of professional detectives, Clouseau tries to recover the stolen items.",
     "fr": "L'inspecteur Jacques Clouseau se lance à la poursuite d'un mystérieux voleur qui sévit autour du monde et a dérobé de précieux objets de valeur incluant le célèbre diamant la Panthère rose. Clouseau, secondé par son assistant Ponton, sa secrétaire Nicole et une équipe de détectives professionnels, tente de retrouver les objets volés."
   },
   "release_dates": [
@@ -495,6 +496,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

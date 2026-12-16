@@ -116,6 +116,7 @@
     "zh": "《科倫拜校園事件》（英語：Bowling for Columbine，又稱《科倫拜的保齡》）是由麥可·摩爾撰寫、製作、導演和敘述的2002年美國紀錄片。影片探討了摩爾所說的1999年科倫拜校園事件的主要原因以及其他槍支暴力行為。摩爾重點關注事件發生的背景和環境，以及一些關於相關問題的公眾輿論和假設。除此之外，這部電影還探討了美國暴力的本質。"
   },
   "premise": {
+    "en": "A documentary critical of American society that tries to answer one question: why is the rate of gun homicides proportionally higher in the United States than in other countries? The title refers to the 1999 Columbine High School shooting in Littleton, Colorado, in which 12 students and a teacher were murdered by two of their classmates.",
     "fr": "Ce film est un documentaire critique de la société américaine qui tente de répondre à cette question : « Pourquoi le nombre d'homicides par arme à feu est-il proportionnellement plus élevé aux États-Unis que dans les autres pays ? ». Le titre fait référence à la fusillade du lycée Columbine à Littleton (Colorado) en 1999 où 12 lycéens et un professeur sont assassinés par deux de leurs camarades."
   },
   "release_dates": [
@@ -437,6 +438,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

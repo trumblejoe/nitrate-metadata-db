@@ -131,6 +131,7 @@
     "zh": "《戰鷹一號》（英語：Tears of the Sun），2003年发行的虛構故事戰爭片，由安東尼·奎克執導。本故事描述了一次由美國海軍海豹部隊於西非國家尼日利亞的內戰中的救援行動。"
   },
   "premise": {
+    "en": "With Nigeria plunged into civil war after the assassination of President Azuka and his family, the US military must evacuate foreign civilians, among them Dr. Lena Fiore Kendricks, who runs a humanitarian medical team that includes two nuns and a priest.",
     "fr": "Dans un Nigeria plongé en pleine guerre civile à la suite de l'assassinat du président Asuka et de sa famille, l'armée américaine doit évacuer des civils étrangers parmi lesquels le docteur Lena Fiore Kendricks en charge d'une équipe médicale humanitaire comprenant deux religieuses et un prêtre."
   },
   "release_dates": [
@@ -459,6 +460,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

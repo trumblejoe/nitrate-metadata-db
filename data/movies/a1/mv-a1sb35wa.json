@@ -66,6 +66,7 @@
     "zh": "《益智遊戲》（英語：Quiz Show）是一部1994年上映的美國歷史劇情懸疑電影。本片由勞勃·瑞福執導並製作，改編自1950年代《二十一點》節目所引發的益智節目醜聞事件。劇本由保羅·阿塔納西奧撰寫，改編自理查德·N·古德溫的回憶錄，描述這位美國國會律師調查電視益智節目製作單位操縱賽果指控的經過。電影講述參賽者查爾斯·範多倫在赫布·斯坦伯爾被刻意安排落敗後迅速竄紅，最終身敗名裂，以及古德溫隨後展開調查的過程。"
   },
   "premise": {
+    "en": "A television quiz show called Twenty One has contestants answering general knowledge questions. A young lawyer (Rob Morrow) working for a United States congressional committee suspects that the show is rigged and that one contestant knows the questions in advance. The current champion is a man of humble background (John Turturro), but the show's producers decide to replace him with Charles Van Doren (Ralph Fiennes), a literature professor who quickly becomes a star by going along with the system of prepared questions.",
     "fr": "Fin des années 1950 aux États-Unis, Twenty One est un jeu télévisé où les candidats doivent répondre à des questions de culture générale. Le vainqueur gagne une somme d'argent et peut revenir à l'émission suivante. Les producteurs se rendent compte que l'audience est meilleure lorsque le même candidat gagne plusieurs fois. Ils donnent alors les réponses à l'avance pour assurer de bonnes audiences.",
     "pt": "O filme conta a história de um concurso de televisão, (chamado Twenty One) no qual o concorrente deve responder a perguntas de cultura geral. Há um jovem advogado (Rob Morrow) que trabalha para um comité do Congresso dos Estados Unidos, e que suspeita que o concurso é uma fraude e que há um concorrente que conhece as perguntas de antemão. O concorrente actual é um homem de classe humilde (John Turturro), mas os directores do programa decidem substituí-lo por Charles Van Doren (Ralph Fiennes), que é professor de literatura e que se converte rapidamente em estrela, ao aceitar o sistema de perguntas preparadas."
   },
@@ -444,6 +445,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

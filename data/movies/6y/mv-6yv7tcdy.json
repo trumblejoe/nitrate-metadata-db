@@ -96,6 +96,7 @@
     "zh": "《血染雪山堡》（英語：Where Eagles Dare），是1968年米高梅公司根据蘇格蘭小說家阿利斯泰尔·麦克林（Alistair Stuart MacLean）同名小说拍摄的一部电影。"
   },
   "premise": {
+    "en": "During World War II, Colonel Turner and Admiral Rolland of MI6 assemble a commando team for a perilous mission behind enemy lines. The unit is made up of Major John Smith, Sergeants Harrod and MacPherson, Captains Lee Thomas, Ted Berkeley and Olaf Christiansen, and an American, Lieutenant Morris Schaffer of the US Army Rangers. Their objective is to free General George Carnaby, a planner of Allied operations on the Western Front, who has been captured by the Germans and is being held at Schloss Adler, an Alpine fortress in Bavaria reachable only by cable car.",
     "fr": "Pendant la Seconde Guerre mondiale, le colonel Turner et l’amiral Rolland, du MI6, forment une équipe de commandos pour une mission périlleuse derrière les lignes ennemies. Le détachement comprend le major John Smith, les sergents Harrod et MacPherson, les capitaines Lee Thomas, Ted Berkeley et Olaf Christiansen, ainsi que le lieutenant américain Morris Schaffer, des Rangers de l’US Army. Leur objectif est de libérer le général George Carnaby, planificateur des opérations alliées sur le front de l’Ouest, capturé par les Allemands et détenu au Schloß Adler, forteresse alpine en Bavière accessible uniquement par téléphérique.",
     "pt": "Durante o inverno de 1943-44 na Segunda Guerra Mundial, um avião militar cai antes de chegar ao seu destino final, Creta. O único sobrevivente é o general de brigada americano George Carnaby, que acaba sendo capturado por militares alemães e levado para uma fortaleza quase impenetrável nos Alpes do sul da Baviera, chamada Schloss Adler (Castelo da Águia, em alemão). Temendo que o general fosse torturado e obrigado a entregar os planos do Dia D, uma equipe do maior comando da Grã-Bretanha é designada para resgatá-lo."
   },
@@ -428,6 +429,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

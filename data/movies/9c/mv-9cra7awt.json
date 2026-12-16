@@ -123,6 +123,7 @@
     "zh": "《五點到七點的克萊歐》 (法語：Cléo de 5 à 7)是阿涅斯·瓦尔达在1962年拍攝的法國左岸電影。故事以年轻歌手克萊歐為主角（Florence \"Cléo\" Victoire），從6月21日下午5点，她開始等待下午6:30聽取身體檢查結果，結果将确诊她是否患上癌症。"
   },
   "premise": {
+    "en": "The story unfolds in real time in Paris on 21 June 1961. Cléo, a beautiful, rather frivolous young singer, fears she has cancer. It is five in the afternoon, and she is due to collect the results of her medical tests in 2 hours. To take her mind off her fear, she seeks support from those around her, but meets disbelief and even indifference, and comes to see the emptiness of her life. At the end of her anxious wanderings through Paris, she finally finds comfort with a stranger.",
     "fr": "L'action se déroule en temps réel, le 21 juin 1961 à Paris. Cléo, une jeune et belle chanteuse plutôt frivole, craint d'être atteinte d'un cancer. Il est 17 heures et elle doit récupérer les résultats de ses examens médicaux dans 2 heures. Pour tromper sa peur, elle cherche un soutien dans son entourage. Elle va se heurter à l'incrédulité, voire à l'indifférence, et mesurer la vacuité de son existence. Elle va finalement trouver le réconfort auprès d'un inconnu à l'issue de son errance angoissée dans Paris."
   },
   "release_dates": [
@@ -454,6 +455,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

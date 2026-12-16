@@ -97,6 +97,7 @@
     "uk": "«Послання» (англ. The Message) — пригодницька драма режисера Мустафи Аккада, яка вийшла у 1976 році. Стрічку знято у двох версіях — арабській і англійській, які відрізняються деякими акторами. Фільм служить введенням в ранню ісламську історію. Слоган: «The Story of Islam» — історія ісламу. Картина показує життя і часи пророка Магомета, який, відповідно ісламській забороні на його зображення, у фільмі не показано."
   },
   "premise": {
+    "en": "The life of the Prophet Muhammad, who preached the Quran from the age of 40 until the year of his death in 632. The events depicted include the Pledge of al-Aqaba, the Hijra, the building of the Quba Mosque in 622, the Battle of Badr in 624, the Battle of Uhud in 625, the Treaty of Hudaybiyyah in 628, the conquest of Mecca in 630 and the Farewell Pilgrimage in 632.",
     "fr": "La vie du prophète Mahomet, qui prêcha le Coran de l'âge de 40 ans jusqu'à l'année de sa mort en 632. Parmi les événements évoqués, il y a notamment le serment d'allégeance d'al-Aqaba, l'Hégire, la construction de la mosquée de Quba en 622, la bataille de Badr en 624, celle de Uhud en 625, le traité d'Houdaybiya en 628, la conquête de la Mecque en 630 et le pèlerinage d'adieu en 632."
   },
   "release_dates": [
@@ -501,6 +502,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

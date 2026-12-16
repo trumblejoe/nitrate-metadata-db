@@ -85,6 +85,7 @@
     "zh": "《火狐狸》（英語：Firefox）是一部於1982年上映的美國科幻驚悚片，由克林·伊斯威特執導及主演。內容改編自克瑞格·湯瑪士撰寫的同名小說。"
   },
   "premise": {
+    "en": "Mitchell Gant is a retired US Air Force fighter pilot. But the CIA calls on him for a perilous mission: to slip into the Soviet Union and steal the Firefox, a top-secret prototype of a hypersonic, stealth fighter jet whose weapons are controlled by thought.\n\nWith the help of Soviet dissidents and some of the scientists who were forced to design the plane, Gant infiltrates the secret base where it is being developed, overpowers one of the test pilots, puts on his flight gear and climbs aboard.",
     "fr": "Mitchell Gant est un pilote d'avion de chasse de l'US Air Force aujourd'hui à la retraite. Il est cependant sollicité par la CIA pour exécuter une mission périlleuse : s'introduire en Union soviétique afin de dérober un prototype ultra-secret d'avion de chasse hypersonique, furtif, et dont l'armement peut être commandé par la pensée, le Firefox.\n\nBénéficiant de l'aide de dissidents soviétiques et de la complicité de certains des savants qui ont conçu l'avion sous la contrainte, Gant s'infiltre dans la base secrète où l'avion est mis au point, neutralise un des pilotes d'essai, revêt l'équipement de vol de ce dernier et monte à bord de l'appareil.",
     "pt": "Mitchell Gant (Clint Eastwood) é um piloto americano aposentado, que foi abatido e se tornou prisioneiro na Guerra do Vietnã, lhe gerando traumas de guerra. Por ser filho de russos recebe como missão roubar o \"Firefox\", o mais avançado caça já fabricado e criado pelos soviéticos. Ele é enviado para a Rússia, mas há um problema: as ordens para comandar a aeronave são dadas por pensamento, mas é necessário que se pense em russo. Ele consegue pensar dessa forma e graças a coloraboração de cientistas do projeto ele consegue levantar voo com o avião. Mas terá de enfrentar o melhor piloto soviético num grande duelo."
   },
@@ -448,6 +449,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -78,6 +78,7 @@
     "zh": "《孖展風雲》（英語：Margin Call）是一部於2011年上映的美國獨立電影，J·C·陈多尔编剧并执导，凱文·史貝西、黛咪·摩爾、保羅·貝特尼、傑瑞米·艾恩斯、柴克瑞·恩杜、史丹利·圖奇、西蒙·貝克和潘·巴奇利主演。内容讲述一家投资银行36小时所发生的事情（以雷曼兄弟破产和2007-2008年环球金融危机為主題）。"
   },
   "premise": {
+    "en": "One evening in the autumn of 2008 in New York, an investment bank begins laying off a large number of its staff. Eric Dale, head of risk management, has been working on an analysis of the vast quantity of toxic assets the firm holds, but he is let go before he can finish the assessment. Just before leaving the firm for good (his phone plan and building access are cut off the moment he walks out, given the sensitive nature of his job), he hands a USB stick containing his findings to a promising young analyst, Peter Sullivan, who until that morning was a member of his team, and tells him to be careful.",
     "fr": "Un soir de l'automne 2008 à New York, une banque d'investissement entame une procédure de licenciement d'un grand nombre de membres de son personnel. Eric Dale, le directeur de la gestion des risques, travaille de son côté à l'analyse de très nombreux actifs toxiques que son entreprise possède. Mais il est renvoyé avant de pouvoir terminer l'évaluation. Juste avant de quitter l'entreprise définitivement (son forfait téléphonique et son accès au bâtiment étant bloqués dès sa sortie, en raison de la nature sensible de son poste), il confie une clef USB contenant ses découvertes à un jeune analyste prometteur, Peter Sullivan, qui était le matin encore un des membres de son service. Et lui conseille d'être prudent.",
     "pt": "Durante a crise financeira de 2008, Peter Sullivan, analista de investimentos, descobre informações sigilosas que podem mergulhar o mundo dos negócios no caos. Nas vinte e quatro horas seguintes, ele conclui que suas decisões podem afetar e até destruir as vidas e carreiras não só de seus colegas na empresa, mas também de todo americano comum."
   },
@@ -419,6 +420,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

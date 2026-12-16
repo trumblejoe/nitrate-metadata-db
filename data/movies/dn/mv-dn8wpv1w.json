@@ -67,6 +67,7 @@
     "zh": "《杰逊王子战群妖》（英語：Jason and the Argonauts）是1963年6月19日于美国上映的动作冒险电影。该电影以希腊神话中阿耳戈船英雄与金羊毛的插曲为题材，描述杰逊和他率领的一群阿尔戈英雄去寻找金羊毛的冒险故事。电影中一部分设定和原本的神话故事有一定的差异。"
   },
   "premise": {
+    "en": "Pelias seizes the throne of Thessaly by killing King Aristo. A prophecy foretells that one of Aristo's children will avenge him. The king's newborn son, Jason, is saved by a soldier loyal to the old king. One of Aristo's daughters, who has taken refuge in a temple of Hera, is killed by Pelias, desecrating the sanctuary. Hera then becomes Jason's protector and warns Pelias to beware of a man wearing a single sandal.",
     "fr": "Pélias usurpe le trône de Thessalie en tuant le roi Aristo. Une prophétie annonce que l’un des enfants de ce dernier le vengera. Le fils nouveau-né du roi, Jason, est sauvé par un soldat fidèle à l'ancien roi. L’une des filles d’Aristo, réfugiée dans un temple d’Héra, est tuée par Pélias, qui profane le sanctuaire. Héra devient alors la protectrice de Jason et avertit Pélias de se méfier d’un homme chaussé d’une seule sandale.",
     "pt": "Pélias usurpa o trono da Tessália matando o rei Esão. Uma profecia, no entanto, dizia para que Pélias tivesse cuidado com um dos filhos de Esão, que apareceria usando uma sandália só e o destronaria. Para evitar a profecia, Pélias mata uma das filhas de Esão, não antes dela pedir a intercessão da deusa Hera, esposa de Zeus. A partir dai, Pélias faz de Hera sua maior inimiga."
   },
@@ -452,6 +453,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -57,6 +57,7 @@
     "zh": "《月球隕落》（英語：Moonfall）是一部2022年美國、英國和中國合拍的科幻災難片，由羅蘭·艾默瑞奇執導並與哈洛德·克羅瑟和史賓賽·柯恩（Spenser Cohen）共同編寫劇本，主演陣容包括荷莉·貝瑞、派翠克·威爾森、約翰·布拉德利、麥可·潘納、查理·普拉瑪、于文文及唐納·蘇德蘭。劇情講述一股神祕的力量將月球從其繞地球的軌道上拉開，使月球朝著地球邁進，即將造成人類滅絕。撞擊發生前僅幾週，美国国家航空航天局（NASA）找來前太空人及同事前往太空執行一場艱難任務；他們得將愛人拋在了腦後，冒著一切風險降落在月球表面，以使地球免於滅絕。"
   },
   "premise": {
+    "en": "In 2011, astronauts Brian Harper, Jocinda Fowler and newcomer Marcus are on a space shuttle mission to repair a satellite when Harper witnesses a mysterious black swarm attack the orbiter, killing Marcus and knocking Fowler unconscious before Harper can get back into the shuttle and take control. Though at first hailed as a hero for bringing the shuttle safely back to Earth, Harper tries to tell his story, which NASA dismisses; after an eighteen-month investigation, the incident is blamed on human error. With his account still widely disbelieved, and stunned when Fowler fails to defend him at the hearing, Harper is fired.",
     "es": "En 2011, los astronautas Brian Harper, Jocinda Fowler y el recién llegado Marcus están en una misión a bordo de un transbordador espacial para reparar un satélite cuando Harper es testigo de un misterioso enjambre negro que ataca al orbitador, matando a Marcus e incapacitando a Fowler antes de que Harper pueda volver a entrar en el transbordador y tomar el control. Aunque inicialmente es aclamado como un héroe por devolver con éxito el transbordador a la Tierra, Harper intenta contar su historia, que es descartada por la NASA y, después de una investigación de dieciocho meses, se culpa a un error humano por el incidente, ya que la cuenta de Harper sigue siendo ampliamente conocida, incrédulo cuando Fowler no lo defiende durante la audiencia, Harper es despedido.",
     "fr": "Le 12 janvier 2011, les astronautes Brian Harper, Jocinda \"Jo\" Fowler, et le nouveau venu Alan Marcus sont en mission à bord de la navette spatiale pour réparer un satellite. Un essaim de nanomachines extraterrestres attaque la navette, tuant Alan et laissant Jo inconsciente, avant de s'enfoncer dans la surface de la Lune sur Mare Crisium. Brian, seul témoin de l'incident, parvient à ramener la navette endommagée sur Terre, mais son récit est rejeté et il est renvoyé de la NASA."
   },
@@ -452,6 +453,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

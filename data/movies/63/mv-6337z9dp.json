@@ -101,6 +101,7 @@
     "vi": "Bên lề bóng đêm hoặc Quyền lực và tội ác (tựa tiếng Anh: Edge of Darkness) là bộ phim hành động - tâm lý Mỹ năm 2010 của đạo diễn Martin Campbell. Phim có sự tham gia của diễn viên Mel Gibson và Ray Winstone. Edge of Darkness dựa theo một phim truyền hình có cùng tên năm 1985 của BBC."
   },
   "premise": {
+    "en": "Thomas Craven (Mel Gibson) is a Boston police detective who witnesses the murder of his daughter Emma (Bojana Novakovic) on his doorstep after she returns from a trip. Shaken by the loss and convinced that he was the killer's real target, Thomas launches an investigation, obsessed with finding and punishing those responsible. The evidence leads him to uncover a complex web of corruption involving American politicians and the country's nuclear weapons industry.",
     "fr": "La fille de Thomas Craven, un inspecteur de police de Boston, est assassinée. Il mène l'enquête et découvre que son meurtre est lié à une affaire de corruption au sein même de la ville. L'agent Darius Jedburgh est envoyé sur les lieux et tente d'effacer les preuves de l'implication du gouvernement dans cette affaire.",
     "pt": "Thomas Craven (Mel Gibson) é um detetive policial da cidade de Boston que testemunha o assassinato da filha Emma (Bojana Novakovic) na porta de sua casa após a mesma voltar de uma viagem. Perturbado pela perda e convencido de que ele era o alvo do assassino, Thomas parte para uma investigação obcecado por encontrar e punir os culpados. As evidências o levarão a descobrir um complexo esquema de corrupção envolvendo políticos americanos e a indústria de armas nucleares do país."
   },
@@ -474,6 +475,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

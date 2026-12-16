@@ -96,6 +96,7 @@
     "uk": "«Армія тіней» (фр. L'armee des ombres) — французько-італійський воєнний фільм режисера Жан-П'єр Мельвіля, що вийшов 1969 року. Це екранізація роману Жозефа Кесселя, опублікованого в 1943 році з такою ж назвою, який поєднує власний досвід Кесселя, як члена Руху Опору у Франції з белетризованими версіями інших членів Опору. У США фільм був вперше показаний тільки у 2006 році і був визнаний як один з найкращих фільмів року."
   },
   "premise": {
+    "en": "Occupied France, June 1942. Philippe Gerbier is a distinguished civil engineer. Suspected of \"Gaullist thoughts\" on the strength of an anonymous letter, he is arrested by the Vichy police and taken by truck to a prison camp that has been turned into a concentration camp.",
     "fr": "En juin 1942, en France occupée. Philippe Gerbier est un ingénieur distingué des Ponts et Chaussées. Soupçonné de « pensées gaullistes » d'après une lettre anonyme, il est arrêté par la police de Vichy. Il est conduit en camion dans un camp de prisonniers reconverti en camp de concentration."
   },
   "release_dates": [
@@ -501,6 +502,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"
