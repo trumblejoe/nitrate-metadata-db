@@ -1,0 +1,77 @@
+{
+  "id": "pp-h25xfqpa",
+  "name": {
+    "ru": "Ян Цецерский"
+  },
+  "gender": "male",
+  "birth_date": "1899-03-08",
+  "death_date": "1987-02-20",
+  "birth_place": "Warsaw",
+  "biography": {
+    "en": "Jan Ciecierski (8 March 1899 – 20 February 1987) was a Polish actor. He appeared in more than 35 films and television shows between 1938 and 1981."
+  },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Jan Ciecierski.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Edward Hartwig",
+      "width": 2431,
+      "height": 3476
+    }
+  ],
+  "external_ids": {
+    "imdb": "nm0162118",
+    "tmdb": "1072188",
+    "wikidata": "Q11717233"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q11717233",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Jan Ciecierski.jpg",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Jan Ciecierski",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "death_date": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
+    },
+    "name.ru": {
+      "source": "wikidata"
+    }
+  }
+}
