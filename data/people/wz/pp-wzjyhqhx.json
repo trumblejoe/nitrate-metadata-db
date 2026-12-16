@@ -1,0 +1,40 @@
+{
+  "id": "pp-wzjyhqhx",
+  "name": {
+    "en": "Nick Kici",
+    "es": "Nick Kici"
+  },
+  "gender": "male",
+  "external_ids": {
+    "imdb": "nm11382550",
+    "tmdb": "2545940",
+    "wikidata": "Q127831388"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q127831388",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.es": {
+      "source": "wikidata"
+    }
+  }
+}
