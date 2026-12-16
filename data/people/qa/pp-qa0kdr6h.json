@@ -1,0 +1,36 @@
+{
+  "id": "pp-qa0kdr6h",
+  "name": {
+    "nl": "Brian Naylor"
+  },
+  "gender": "male",
+  "external_ids": {
+    "imdb": "nm8477251",
+    "tmdb": "4188470",
+    "wikidata": "Q132092807"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q132092807",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.nl": {
+      "source": "wikidata"
+    }
+  }
+}

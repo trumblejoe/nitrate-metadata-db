@@ -1,0 +1,47 @@
+{
+  "id": "pp-eke1qvzh",
+  "name": {
+    "nl": "Thomas Flynn"
+  },
+  "gender": "male",
+  "biography": {
+    "en": "Thomas Flynn is a British actor."
+  },
+  "external_ids": {
+    "imdb": "nm10572105",
+    "tmdb": "2973789",
+    "wikidata": "Q132092592"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q132092592",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Thomas Flynn (British actor)",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.nl": {
+      "source": "wikidata"
+    }
+  }
+}
