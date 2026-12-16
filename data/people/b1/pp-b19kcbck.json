@@ -29,6 +29,21 @@
     "zh-Hans": "贝茜·布兰特",
     "zh-Hant": "貝茜·布蘭特"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Betsy Ann Brandt"
+    },
+    {
+      "lang": "ru",
+      "name": "Брандт, Бетси"
+    },
+    {
+      "lang": "ko",
+      "name": "베치 앤 브랜트"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1973-03-14",
   "birth_place": "Bay City",
   "biography": {
@@ -53,7 +68,7 @@
     {
       "source": "wikidata",
       "id": "Q462622",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-16"
     },
     {
       "source": "wikimedia-commons",
@@ -83,6 +98,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "images": {
@@ -167,6 +185,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
