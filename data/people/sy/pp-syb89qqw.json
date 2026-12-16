@@ -24,6 +24,8 @@
     }
   ],
   "gender": "male",
+  "birth_date": "1948-09-23",
+  "birth_place": "Los Angeles",
   "biography": {
     "en": "Rick Fitts is an American film and television actor. He is known for playing the role of the ruthless businessman Martin Jackson on 120 episodes of the American soap opera television series Generations."
   },
@@ -36,7 +38,7 @@
     {
       "source": "wikidata",
       "id": "Q7331390",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-16"
     },
     {
       "source": "wikipedia:en",
@@ -47,6 +49,12 @@
   "provenance": {
     "biography.en": {
       "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
     },
     "external_ids.imdb": {
       "source": "wikidata"
