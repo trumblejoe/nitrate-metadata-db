@@ -10,6 +10,13 @@
     "ko": "브라이언 르",
     "nb": "Brian Le"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Bryan Le"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1993-06-27",
   "birth_place": "Vietnam",
   "biography": {
@@ -34,7 +41,7 @@
     {
       "source": "wikidata",
       "id": "Q110314832",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-16"
     },
     {
       "source": "wikimedia-commons",
@@ -66,6 +73,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "images": {
       "source": "wikimedia-commons"
     },
@@ -91,6 +101,9 @@
       "source": "wikidata"
     },
     "name.nb": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
