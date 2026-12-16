@@ -122,6 +122,9 @@
     "vi": "Rocky là một bộ phim chính kịch thể thao Mỹ năm 1976 của đạo diễn John G. Avildsen, được viết và đóng bởi Sylvester Stallone. Nó kể về một giấc mơ Mỹ từ nghèo khó đến giàu có với câu chuyện của Rocky Balboa, một võ sĩ quyền Anh người Mỹ gốc Ý thất học, tốt bụng thuộc tầng lớp lao động, làm việc như một người đòi nợ cho một người cho vay nặng lãi trong khu ổ chuột của Philadelphia. Rocky, một võ sĩ câu lạc bộ thời gian ngắn, có cơ hội tham gia vào giải vô địch hạng nặng thế giới. Bộ phim cũng có sự tham gia của Talia Shire trong vai Adrian, Burt Young trong vai anh trai của Paul là Paulie, Burgess Meredith trong vai huấn luyện viên Mickey Goldmill và Carl Weathers trong vai nhà đương kim vô địch, Apollo Creed.",
     "zh": "《洛奇》（英語：Rocky，新加坡译《石敢当》，台湾译《洛基》）是一部1976年的美國電影，由約翰·艾維森執導，席維斯·史特龍編劇兼主演，講述一個籍籍無名的拳手洛基·巴波亞在獲得與世界重量級冠軍阿波羅·克里德爭奪冠軍的機會後奮力一搏的美国梦故事。席維斯·史特龍憑藉演繹洛基·巴波亞角色，成為好莱坞著名影星，「洛基」亦因此成為家喻戶曉的虛構角色。由1976年至今，已經拍了六部正片和三部外傳共九部洛基系列的電影。"
   },
+  "premise": {
+    "fr": "En novembre 1975, à Philadelphie, une ville où l’ambiance industrielle et les quartiers populaires contrastent avec l’effervescence de ses monuments historiques. Robert « Rocky » Balboa, surnommé « l’Étalon italien », vit dans un petit appartement délabré dans le quartier de Kensington. Il partage son quotidien entre des combats dans des salles obscures pour quelques dizaines de dollars et son travail peu reluisant de collecteur de dettes pour un usurier du coin qui ne lui plaît guère mais qu’il accepte par nécessité."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -141,6 +144,24 @@
     "action"
   ],
   "homepage": "http://bit.ly/RockyHeavyweightCollection",
+  "images": [
+    {
+      "kind": "poster",
+      "file": "Rocky-Ad-Santa-Ana-Orange-County-Register-Apr,01-1977-p-102.jpg",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 1500,
+      "height": 1972
+    },
+    {
+      "kind": "logo",
+      "file": "Rocky Logo.svg",
+      "license": "Public domain",
+      "author": "United Artists",
+      "width": 800,
+      "height": 200
+    }
+  ],
   "collection": {
     "name": {
       "ar": "روكي",
@@ -172,6 +193,13 @@
       "tmdb": "1575",
       "wikidata": "Q1078084"
     }
+  },
+  "content_ratings": {
+    "DE": "12",
+    "FR": "U",
+    "JP": "G",
+    "NL": "6",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt0075148",
@@ -282,7 +310,17 @@
     {
       "source": "wikidata",
       "id": "Q188652",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Rocky Logo.svg",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Rocky-Ad-Santa-Ana-Orange-County-Register-Apr,01-1977-p-102.jpg",
+      "retrieved": "2026-12-16"
     },
     {
       "source": "wikipedia:ar",
@@ -327,7 +365,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Rocky (film)",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-16"
     },
     {
       "source": "wikipedia:he",
@@ -427,6 +465,21 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -447,6 +500,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -531,6 +587,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"
