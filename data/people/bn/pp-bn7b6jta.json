@@ -1,0 +1,77 @@
+{
+  "id": "pp-bn7b6jta",
+  "name": {
+    "de": "Gabby Beans",
+    "en": "Gabby Beans",
+    "uk": "Ґаббі Бінс"
+  },
+  "gender": "female",
+  "birth_place": "Americus",
+  "biography": {
+    "en": "Gabby Beans is an American actress, writer, and producer. She studied acting at Columbia University and the London Academy of Music and Dramatic Art. She has received a Obie Award and a Lucille Lortel Award as well as a nomination for a Tony Award."
+  },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "GabbyBeans-byPhilipRomano.jpg",
+      "license": "CC BY 4.0",
+      "author": "PhilipRomanoPhoto",
+      "width": 1080,
+      "height": 1620
+    }
+  ],
+  "external_ids": {
+    "imdb": "nm6661521",
+    "tmdb": "3015687",
+    "wikidata": "Q111969510"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q111969510",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:GabbyBeans-byPhilipRomano.jpg",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Gabby Beans",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
+    },
+    "name.de": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.uk": {
+      "source": "wikidata"
+    }
+  }
+}
