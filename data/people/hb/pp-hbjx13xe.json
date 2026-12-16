@@ -18,6 +18,21 @@
     "ru": "Труде Берлинер",
     "sv": "Trude Berliner"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Gertrud Berliner"
+    },
+    {
+      "lang": "ru",
+      "name": "Берлинер, Труда"
+    },
+    {
+      "lang": "ru",
+      "name": "Труда Берлинер"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1903-02-28",
   "death_date": "1977-02-26",
   "birth_place": "Berlin",
@@ -33,7 +48,7 @@
     {
       "source": "wikidata",
       "id": "Q95486",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-16"
     },
     {
       "source": "wikipedia:en",
@@ -61,6 +76,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.da": {
@@ -109,6 +127,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
