@@ -19,6 +19,7 @@
     "sv": "Hanns Leo Reich",
     "tr": "Hanns Leo Reich"
   },
+  "gender": "male",
   "birth_date": "1902-07-28",
   "death_date": "1959-12-27",
   "birth_place": "Vienna",
@@ -31,7 +32,7 @@
     {
       "source": "wikidata",
       "id": "Q28152323",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-16"
     }
   ],
   "provenance": {
@@ -51,6 +52,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {

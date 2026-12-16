@@ -14,6 +14,17 @@
     "pt-BR": "Olaf Storm",
     "ru": "Олаф Сторм"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Kurt Theodor von Kann"
+    },
+    {
+      "lang": "de",
+      "name": "Theodor Joseph van Kann"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1894-01-10",
   "death_date": "1931-03",
   "birth_place": "Richterich",
@@ -39,7 +50,7 @@
     {
       "source": "wikidata",
       "id": "Q16029949",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-16"
     },
     {
       "source": "wikimedia-commons",
@@ -72,6 +83,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "images": {
@@ -111,6 +125,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

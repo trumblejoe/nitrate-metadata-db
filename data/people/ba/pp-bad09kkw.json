@@ -6,6 +6,13 @@
     "he": "הלן וון מונכהופן",
     "nl": "Helen von Münchhofen"
   },
+  "other_names": [
+    {
+      "lang": "de",
+      "name": "Helen-Maria Freiin von Lauer-Münchhofen"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1924-09-13",
   "birth_place": "Berlin",
   "external_ids": {
@@ -16,7 +23,7 @@
     {
       "source": "wikidata",
       "id": "Q108688300",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-16"
     }
   ],
   "provenance": {
@@ -32,6 +39,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "name.de": {
       "source": "wikidata"
     },
@@ -42,6 +52,9 @@
       "source": "wikidata"
     },
     "name.nl": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

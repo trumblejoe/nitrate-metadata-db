@@ -20,6 +20,13 @@
     "sv": "Fritz Alberti",
     "th": "ฟริทซ์ อัลแบร์ที"
   },
+  "other_names": [
+    {
+      "lang": "sv",
+      "name": "Alberti"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1877-10-22",
   "death_date": "1954-09-15",
   "birth_place": "Hanau",
@@ -35,7 +42,7 @@
     {
       "source": "wikidata",
       "id": "Q95962",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-16"
     },
     {
       "source": "wikipedia:en",
@@ -63,6 +70,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -117,6 +127,9 @@
       "source": "wikidata"
     },
     "name.th": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
