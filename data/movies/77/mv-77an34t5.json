@@ -112,6 +112,10 @@
     "vi": "Cô gái triệu đô (tiếng Anh: Million Dollar Baby) là một bộ phim thể thao nổi tiếng nói về môn Quyền Anh của Mỹ năm 2004 do đạo diễn Clint Eastwood thực hiện. Bộ phim xuyên suốt một câu chuyện về một huấn luyện viên quyền anh và sự chuộc lỗi của ông với cô gái mới tập tễnh vào nghề bằng cách đào tạo và giúp đỡ cô thực hiện ước mơ trở thành võ sĩ chuyên nghiệp. Bộ phim đã giành được 4 giải Oscar, trong đó bao gồm cả hạng mục dành cho bộ phim xuất sắc nhất.",
     "zh": "《百万宝贝》（英語：Million Dollar Baby，新加坡译《拳力以赴》，香港、马来西亚译《击情》，台湾译《登峰造击》）是克林·伊斯威特在2004年製作的運動電影，由克林·伊斯威特、希拉蕊·史旺與摩根·弗里曼等人主演。得到第77屆奧斯卡金像獎最佳影片、最佳女主角、最佳導演、最佳男主角、最佳男配角、最佳剪輯、最佳改編劇本等提名。最後獲得最佳影片、最佳導演、最佳女主角、最佳男配角等獎項。"
   },
+  "premise": {
+    "fr": "Autrefois entraîneur de boxe réputé, Frankie (Clint Eastwood) dirige une petite salle de boxe régionale avec son meilleur ami, un ancien boxeur nommé Scrap (Morgan Freeman). Leur quotidien est bouleversé par l'arrivée d'une jeune boxeuse appelée Margaret « Maggie » Fitzgerald (Hilary Swank), maladroite mais déterminée. Maggie arrive tout droit du Missouri et vient de démissionner de son emploi de serveuse. Elle rejoint Los Angeles pour se mettre à la boxe.",
+    "pt": "Afastado da sua filha, Frankie (Clint Eastwood) revela uma grande dificuldade na aproximação aos outros, e apenas lhe resta o amigo Scrap (Morgan Freeman), um ex-lutador de boxe que cuida do ginásio de Frankie. É então que entra em cena, em seu ginásio, Maggie Fitzgerald (Hilary Swank), que sempre teve pouco da vida, mas que ao contrário de muitos, sabe bem o que quer e tem a determinação necessária para o alcançar."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -147,6 +151,17 @@
     "drama"
   ],
   "homepage": "http://www.warnerbros.com/movies/home-entertainment/million-dollar-baby/ea451331-882d-4b74-bc62-73721eb40013.html",
+  "content_ratings": {
+    "BR": "12",
+    "DE": "12",
+    "DK": "11",
+    "FR": "U",
+    "GB": "12A",
+    "KR": "12",
+    "MX": "B",
+    "NL": "12",
+    "US": "PG-13"
+  },
   "external_ids": {
     "imdb": "tt0405159",
     "tmdb": "70",
@@ -274,7 +289,7 @@
     {
       "source": "wikidata",
       "id": "Q184255",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-16"
     },
     {
       "source": "wikipedia:ar",
@@ -319,7 +334,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Million Dollar Baby",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-16"
     },
     {
       "source": "wikipedia:he",
@@ -369,7 +384,7 @@
     {
       "source": "wikipedia:pt",
       "id": "Million Dollar Baby",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-16"
     },
     {
       "source": "wikipedia:ru",
@@ -409,6 +424,33 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
       "source": "wikidata"
     },
     "countries": {
@@ -512,6 +554,12 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "release_dates": {
       "source": "wikidata"
