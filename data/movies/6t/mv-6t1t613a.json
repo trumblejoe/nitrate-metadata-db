@@ -184,6 +184,9 @@
     "vi": "Chạng vạng (tựa gốc tiếng Anh: Twilight) là một bộ phim giả tưởng lãng mạn vào năm 2008 của đạo diễn Catherine Hardwicke, chuyển thể dựa trên cuốn tiểu thuyết cùng tên của nhà văn nữ Stephenie Meyer. Bộ phim có các diễn viên Kristen Stewart trong vai Bella Swan, một cô gái tuổi 17 đem lòng yêu ma cà rồng Edward Cullen, do Robert Pattinson thủ vai. Dự án này đã được Paramount Pictures phát triển trong gần ba năm trước khi nó được hãng Summit Entertainment tiền sản xuất. Cuốn tiểu thuyết đã được Melissa Rosenberg chuyển thể kịch bản vào cuối năm 2007, chỉ một thời gian ngắn trước cuộc biểu tình của Nghiệp đoàn Nhà văn Mỹ 2007-2008. Bộ phim được quay chủ yếu tại Washington và Oregon đầu năm 2008. Chạng vạng được công chiếu ở các rạp vào ngày 21 tháng 11 năm 2008, và thu được khoản lợi nhuận là 35,7 triệu USD vào ngày mở màn. Đĩa nhạc phim được phát hành vào ngày 4 tháng 11 năm 2008.",
     "zh": "《暮光之城》（英語：Twilight，香港译《吸血新世纪》，台湾译《暮光之城：无惧的爱》），是一部2008年的美國爱情科幻片，根據史蒂芬妮·梅爾的2005年同名小說進行改編。電影由凱瑟琳·哈德威克執導，克莉絲汀·史都華及羅伯·派汀森主演。故事描述年輕女生貝拉·史旺與吸血鬼爱德华·库伦的戀愛關係的發展，以及隨後愛德華與其家人為了保護貝拉免受其他邪惡吸血鬼家族的傷害而付出的努力。"
   },
+  "premise": {
+    "fr": "Bella Swan, une adolescente discrète et un peu maladroite, quitte le soleil de l'Arizona où elle vivait avec sa mère et son beau-père pour s'installer chez son père Charlie, dans la ville pluvieuse de Forks, dans l'État de Washington. Au lycée, elle est immédiatement intriguée par la mystérieuse famille Cullen.\n\nParmi eux, Edward, extrêmement séduisant, semble d'abord la fuir, agissant de manière étrange et presque hostile en sa présence. Cependant, il finit par lui sauver la vie en arrêtant une voiture à mains nues lors d'un accident sur le parking du lycée, révélant une force et une rapidité surhumaines."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -216,6 +219,16 @@
     "fantasy"
   ],
   "homepage": "https://www.lionsgate.com/movies/twilight",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Twilight logo.svg",
+      "license": "Public domain",
+      "author": "1989",
+      "width": 525,
+      "height": 188
+    }
+  ],
   "collection": {
     "name": {
       "ar": "ملحمة الشفق (سلسلة أفلام)",
@@ -244,6 +257,17 @@
       "tmdb": "33514",
       "wikidata": "Q652599"
     }
+  },
+  "content_ratings": {
+    "BR": "12",
+    "DE": "12",
+    "DK": "11",
+    "FR": "U",
+    "GB": "12A",
+    "KR": "12",
+    "MX": "B",
+    "NL": "12",
+    "US": "PG-13"
   },
   "external_ids": {
     "imdb": "tt1099212",
@@ -380,7 +404,12 @@
     {
       "source": "wikidata",
       "id": "Q160071",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Twilight logo.svg",
+      "retrieved": "2026-12-16"
     },
     {
       "source": "wikipedia:ar",
@@ -425,7 +454,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Twilight, chapitre I : Fascination",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-16"
     },
     {
       "source": "wikipedia:he",
@@ -525,6 +554,33 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -545,6 +601,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -629,6 +688,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

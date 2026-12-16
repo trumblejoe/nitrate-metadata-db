@@ -114,6 +114,27 @@
     "action"
   ],
   "homepage": "https://www.warnerbros.com/movies/troy/",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Troy (logo).png",
+      "license": "Public domain",
+      "author": "Warner Bros. Pictures",
+      "width": 1950,
+      "height": 675
+    }
+  ],
+  "content_ratings": {
+    "BR": "14",
+    "DE": "12",
+    "DK": "15",
+    "FR": "U",
+    "GB": "15",
+    "KR": "15",
+    "MX": "B",
+    "NL": "16",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt0332452",
     "tmdb": "652",
@@ -241,7 +262,12 @@
     {
       "source": "wikidata",
       "id": "Q186587",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Troy (logo).png",
+      "retrieved": "2026-12-16"
     },
     {
       "source": "wikipedia:ar",
@@ -383,6 +409,33 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -403,6 +456,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"

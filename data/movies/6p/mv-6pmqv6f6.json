@@ -182,6 +182,9 @@
     "vi": "Madagascar 2: Tẩu thoát đến Phi Châu (tựa gốc tiếng Anh: Madagascar: Escape 2 Africa) là phim điện ảnh hoạt hình hài ước 3D năm 2008 của Mỹ do hãng DreamWorks Animation sản xuất, do Tom McGrath và Eric Darnell làm đạo diễn. Nó là phim tiếp theo của phim hoạt hình năm 2005 - Madagascar và là phần trước của phim hoạt hình năm 2012 - Madagascar 3: Thần tượng châu Âu. Phim từng khởi chiếu tại Việt Nam vào ngày 28 tháng 11 năm 2008.",
     "zh": "《馬達加斯加2》（英語：Madagascar: Escape 2 Africa），是夢工場動畫製作，《馬達加斯加》的续集电影。本片的DVD及藍光光碟已经分别由洲立、博伟在香港、台湾发行。"
   },
+  "premise": {
+    "fr": "Dans le film précédent, Alex le lion, Marty le zèbre, Melman la girafe et Gloria l'hippopotame, assuraient des représentations très populaires au zoo de Central Park, vivant comme des vedettes hollywoodiennes. Attiré par la vie sauvage, Marty le zèbre tenta de s'échapper, ce qui conduisit les autorités à vouloir rendre ces animaux à la vie sauvage, au Kenya. Mais ils échouèrent sur l'île de Madagascar, faisant ainsi la connaissance de la faune indigène composée des sympathiques lémuriens et de leurs féroces prédateurs: les fossas."
+  },
   "release_dates": [
     {
       "country": "RU",
@@ -217,6 +220,16 @@
     "comedy"
   ],
   "homepage": "https://www.dreamworks.com/movies/madagascar-escape-2-africa",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Madagascar Escape 2 Africa logo.png",
+      "license": "CC0",
+      "author": "Joe Jistu",
+      "width": 412,
+      "height": 235
+    }
+  ],
   "collection": {
     "name": {
       "ar": "أفلام الرسوم المتحركة لدريم ووركس أنيميشن",
@@ -230,6 +243,14 @@
     "external_ids": {
       "wikidata": "Q26196748"
     }
+  },
+  "content_ratings": {
+    "DE": "0",
+    "DK": "7",
+    "FR": "U",
+    "GB": "PG",
+    "NL": "6",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt0479952",
@@ -270,7 +291,12 @@
     {
       "source": "wikidata",
       "id": "Q188474",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Madagascar Escape 2 Africa logo.png",
+      "retrieved": "2026-12-16"
     },
     {
       "source": "wikipedia:ar",
@@ -315,7 +341,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Madagascar 2",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-16"
     },
     {
       "source": "wikipedia:he",
@@ -415,6 +441,24 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -435,6 +479,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -519,6 +566,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"
