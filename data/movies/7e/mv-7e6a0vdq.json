@@ -81,6 +81,9 @@
     "vi": "Những kẻ khờ mộng mơ (tên gốc: La La Land) là bộ phim nhạc kịch lãng mạn xen lẫn chính kịch hài hước của Hoa Kỳ năm 2016, do Damien Chazelle biên soạn và đạo diễn. Bộ phim có diễn xuất của Ryan Gosling, Emma Stone, J. K. Simmons, John Legend và Rosemarie DeWitt. Phim theo chân một nhạc sĩ và một nữ diễn viên đầy tham vọng, khi họ gặp gỡ và yêu nhau tại Los Angeles. Tựa đề của phim ám chỉ thành phố Los Angeles và một thành ngữ đề cập tới vùng đất hư cấu, đầy huyền ảo.",
     "zh": "《樂來越愛你》（英語：La La Land）是一部於2016年上映的美國歌舞愛情浪漫喜剧片，由達米恩·查澤雷執導和編劇。電影由瑞恩·高斯林和艾瑪·史東擔綱主演，他們分別飾演爵士鋼琴家和充滿抱負的女演員，並講述兩人在洛杉磯追隨夢想時墜入愛河。"
   },
+  "premise": {
+    "es": "La película cuenta la historia de Mia, una empleada de una cafetería que aspira a ser actriz y Sebastian, un pianista de jazz desempleado con grandes ambiciones. A pesar de sus diferencias y sus distintas personalidades, gracias a una serie de acontecimientos sus caminos acabarán cruzándose."
+  },
   "release_dates": [
     {
       "country": "IT",
@@ -138,6 +141,32 @@
     "musical"
   ],
   "homepage": "http://www.lalaland.movie",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "La La Land Logo.svg",
+      "license": "Public domain",
+      "author": "Summit Entertainment / Gilbert Films / Impostor Pictures / Marc Platt Productions",
+      "width": 110,
+      "height": 16
+    }
+  ],
+  "content_ratings": {
+    "BR": "L",
+    "DE": "0",
+    "DK": "A",
+    "ES": "A",
+    "FR": "U",
+    "GB": "12A",
+    "HU": "12",
+    "IE": "PG",
+    "JP": "G",
+    "KR": "12",
+    "MX": "B",
+    "NL": "AL",
+    "RO": "AG",
+    "US": "PG-13"
+  },
   "external_ids": {
     "imdb": "tt3783958",
     "tmdb": "313369",
@@ -235,7 +264,12 @@
     {
       "source": "wikidata",
       "id": "Q20856802",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:La La Land Logo.svg",
+      "retrieved": "2026-12-16"
     },
     {
       "source": "wikipedia:ar",
@@ -270,7 +304,7 @@
     {
       "source": "wikipedia:es",
       "id": "La La Land (película)",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-16"
     },
     {
       "source": "wikipedia:fi",
@@ -377,6 +411,48 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -397,6 +473,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -481,6 +560,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.es": {
+      "source": "wikipedia:es"
     },
     "release_dates": {
       "source": "wikidata"
