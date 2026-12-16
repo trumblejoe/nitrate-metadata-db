@@ -9,6 +9,9 @@
     "de": "Bloody Tennis ist ein deutscher Body-Horror-Film aus dem Jahr 2026 von Regisseur und Drehbuchautor Nikias Chryssos mit Sandra Guldberg Kampp, Elina Löwensohn und Helena Zengel.",
     "en": "Bloody Tennis is a 2026 sports horror drama film written and directed by Nikias Chryssos. Its cast includes Sandra Guldberg Kampp, Elina Löwensohn, Tracy Gotoas, Helena Zengel, Lucie Zhang, and Zlatko Burić."
   },
+  "premise": {
+    "en": "Sophie is a teenager with aspirations of becoming a successful tennis player. She is sent to an esteemed but remote tennis academy in rural Spain. The instructors there guarantee results for students who give the training their all."
+  },
   "release_dates": [
     {
       "country": "DE",
@@ -19,6 +22,9 @@
   "countries": [
     "DE"
   ],
+  "content_ratings": {
+    "DE": "18"
+  },
   "external_ids": {
     "imdb": "tt34735922",
     "tmdb": "1314122",
@@ -66,7 +72,7 @@
     {
       "source": "wikidata",
       "id": "Q141740861",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-16"
     },
     {
       "source": "wikipedia:de",
@@ -76,10 +82,13 @@
     {
       "source": "wikipedia:en",
       "id": "Bloody Tennis",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-16"
     }
   ],
   "provenance": {
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -102,6 +111,9 @@
       "source": "wikipedia:de"
     },
     "overview.en": {
+      "source": "wikipedia:en"
+    },
+    "premise.en": {
       "source": "wikipedia:en"
     },
     "release_dates": {
