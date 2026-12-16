@@ -1,0 +1,52 @@
+{
+  "id": "pp-e9jyhrbw",
+  "name": {
+    "en": "John Higgins",
+    "fr": "John Higgins",
+    "nl": "John Higgins",
+    "sv": "John Higgins"
+  },
+  "gender": "male",
+  "birth_date": "1996",
+  "external_ids": {
+    "imdb": "nm3769182",
+    "tmdb": "3631835",
+    "wikidata": "Q110089571"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q110089571",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "provenance": {
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.fr": {
+      "source": "wikidata"
+    },
+    "name.nl": {
+      "source": "wikidata"
+    },
+    "name.sv": {
+      "source": "wikidata"
+    }
+  }
+}
