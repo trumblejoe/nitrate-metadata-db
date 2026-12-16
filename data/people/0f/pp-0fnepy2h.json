@@ -1,0 +1,36 @@
+{
+  "id": "pp-0fnepy2h",
+  "name": {
+    "nl": "Rob Sample"
+  },
+  "gender": "male",
+  "external_ids": {
+    "imdb": "nm0760097",
+    "tmdb": "1075077",
+    "wikidata": "Q134126182"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q134126182",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.nl": {
+      "source": "wikidata"
+    }
+  }
+}
