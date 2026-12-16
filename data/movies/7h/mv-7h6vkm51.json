@@ -64,6 +64,9 @@
     "vi": "Doctor Strange: Phù thủy tối thượng (tên gốc tiếng Anh: Doctor Strange) là một phim của điện ảnh Hoa Kỳ dựa trên nhân vật cùng tên của hãng Marvel Comics, sản xuất bởi Marvel Studios và phân phối bởi Walt Disney Studios Motion Pictures. Đây là bộ phim thứ 14 trong Marvel Cinematic Universe (MCU).",
     "zh": "《奇異博士》（英語：Doctor Strange）是一部於2016年上映的美國超級英雄電影，改編自漫威漫畫旗下的同名超級英雄角色奇異博士。本片由漫威影業製作，並由華特迪士尼工作室電影負責發行，本片是漫威電影宇宙的第十四部電影，由史考特·德瑞森執導，德瑞森、乔·斯派茨與C·羅拔·卡吉爾負責編劇，並由班奈狄克·康柏拜區、蒂達·史雲頓、奇維托·艾吉佛、邁茲·米克森、黃凱旋、麥可·斯圖巴、班傑明·布萊特、史考特·艾金斯和瑞秋·麥亞當斯主演。"
   },
+  "premise": {
+    "fr": "En 2017, à Katmandou, au Népal, Kaecilius, un maître des arts mystiques devenu un zélote, s'introduit avec ses disciples zélotes dans la bibliothèque de Kamar-Taj. Après avoir tué le bibliothécaire, ils s'emparent de deux pages du Livre de Cagliostro. L'Ancien tente d'arrêter son ex-élève mais échoue, son disciple parvenant à fuir."
+  },
   "release_dates": [
     {
       "country": "NZ",
@@ -140,6 +143,16 @@
       "key": "h7gvFravm4A"
     }
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Doctor-Strange-logo.svg",
+      "license": "CC BY-SA 4.0",
+      "author": "John Roberti",
+      "width": 512,
+      "height": 160
+    }
+  ],
   "collection": {
     "name": {
       "ar": "عالم مارفل السينمائي",
@@ -176,6 +189,21 @@
     "external_ids": {
       "wikidata": "Q642878"
     }
+  },
+  "content_ratings": {
+    "BR": "12",
+    "DE": "12",
+    "DK": "11",
+    "ES": "7",
+    "FR": "U",
+    "GB": "12A",
+    "HU": "12",
+    "IE": "12A",
+    "JP": "G",
+    "MX": "B",
+    "NL": "12",
+    "RO": "AP-12",
+    "US": "PG-13"
   },
   "external_ids": {
     "imdb": "tt1211837",
@@ -312,7 +340,12 @@
     {
       "source": "wikidata",
       "id": "Q18406872",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Doctor-Strange-logo.svg",
+      "retrieved": "2026-12-16"
     },
     {
       "source": "wikipedia:ar",
@@ -357,7 +390,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Doctor Strange (film)",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-16"
     },
     {
       "source": "wikipedia:he",
@@ -457,6 +490,45 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -477,6 +549,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -561,6 +636,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"
