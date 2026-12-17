@@ -1,0 +1,65 @@
+{
+  "id": "pp-wqxjn4v2",
+  "name": {
+    "en": "James Wilkinson",
+    "sv": "James Wilkinson"
+  },
+  "gender": "male",
+  "biography": {
+    "en": "James Wilkinson is a British actor, singer, dancer and stunt performer from Jersey. He is known for portraying Mekaneck in the 2026 fantasy film Masters of the Universe."
+  },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "James Wilkinson MOTU UK.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alan West",
+      "width": 2000,
+      "height": 3000
+    }
+  ],
+  "external_ids": {
+    "imdb": "nm3878493",
+    "wikidata": "Q140088975"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q140088975",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:James Wilkinson MOTU UK.jpg",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "James Wilkinson (actor)",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.sv": {
+      "source": "wikidata"
+    }
+  }
+}
