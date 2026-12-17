@@ -33,6 +33,16 @@
   "gender": "male",
   "birth_date": "1986-07-16",
   "birth_place": "Auckland",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "PhilippaBoyens and Kids 2003.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Stefan Servos",
+      "width": 400,
+      "height": 544
+    }
+  ],
   "external_ids": {
     "imdb": "nm1275727",
     "tmdb": "1356914",
@@ -43,6 +53,11 @@
       "source": "wikidata",
       "id": "Q339181",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:PhilippaBoyens and Kids 2003.jpg",
+      "retrieved": "2026-12-17"
     }
   ],
   "provenance": {
@@ -63,6 +78,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

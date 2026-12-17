@@ -136,6 +136,9 @@
     "vi": "Diễn văn của nhà vua (tên gốc tiếng Anh: The King's speech) là một bộ phim diễn sử do Anh sản xuất vào năm 2010, được đạo diễn bởi Tom Hooper, kịch bản bởi David Seidler. Trong phim, Colin Firth thủ vai Vua George VI, để đối phó với chứng nói lắp đã tìm đến Lionel Logue, một nhà trị liệu về ngôn ngữ và phát âm do Geoffrey Rush đóng. Hai người đã trở thành bạn bè khi họ làm việc cùng nhau, và sau sự kiện anh ông thoái vị, nhà vua mới lên ngôi phải nhờ đến sự trợ giúp của Lionel để có thể đọc bài phát thanh vô tuyến thời chiến đầu tiên về sự kiện Anh tuyên chiến với Đức năm 1939.",
     "zh": "《国王的演讲》（英語：The King's Speech，香港译《皇上无话儿》，新加坡、台湾译《王者之声：宣战时刻》）是汤姆·霍伯执导、大卫·塞德勒编剧的2010年英国历史剧情片，哥連·費夫领衔饰演约克公爵阿尔伯特（后来的英王乔治六世），海伦娜·博纳姆·卡特饰公爵夫人伊莉莎白王后，杰弗里·拉什诠释言語治療师萊納爾·羅格。乔治患有严重口吃，影片讲述他在羅格帮助下竭力克服、练习演说能力的故事。"
   },
+  "premise": {
+    "fr": "Le prince Albert, duc d'York et second fils du roi George V, bégaie tout au long de son discours de clôture de la British Empire Exhibition de 1925 au stade de Wembley, alors que son allocution est diffusée par la radio dans le monde entier. Le duc a renoncé à l'espoir de guérir. Sa femme Elizabeth le persuade de consulter Lionel Logue, un orthophoniste australien de Londres. Lors de leur première entrevue, Logue enfreint l'étiquette royale en appelant le prince « Bertie », surnom utilisé seulement par sa famille. Quand le duc estime que ni les méthodes, ni les manières de Logue ne lui conviennent, Logue parie un shilling que le duc est capable de réciter sans peine le monologue de Hamlet « To be, or not to be » tout en écoutant Le Mariage de Figaro avec le casque. Logue enregistre la récitation sur un disque acétate. Persuadé qu'il a bégayé tout le temps, le prince Albert entre en colère, déclarant son état « désespéré » et il renvoie Logue. Celui-ci lui offre l'enregistrement en souvenir."
+  },
   "release_dates": [
     {
       "country": "GB",
@@ -173,6 +176,27 @@
     "history"
   ],
   "homepage": "http://kingsspeech.com",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The king's speech.svg",
+      "license": "Public domain",
+      "author": "Diseñadores publicitarios",
+      "width": 338,
+      "height": 192
+    }
+  ],
+  "content_ratings": {
+    "DE": "0",
+    "DK": "A",
+    "ES": "A",
+    "FR": "U",
+    "GB": "12",
+    "JP": "G",
+    "MX": "B",
+    "NL": "12",
+    "RO": "AG"
+  },
   "external_ids": {
     "imdb": "tt1504320",
     "tmdb": "45269",
@@ -305,7 +329,12 @@
     {
       "source": "wikidata",
       "id": "Q160060",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-17"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:The king's speech.svg",
+      "retrieved": "2026-12-17"
     },
     {
       "source": "wikipedia:ar",
@@ -350,7 +379,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Le Discours d'un roi",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-17"
     },
     {
       "source": "wikipedia:he",
@@ -447,6 +476,33 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -467,6 +523,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -551,6 +610,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"
