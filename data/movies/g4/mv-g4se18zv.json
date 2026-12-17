@@ -72,6 +72,7 @@
     "zh": "《太空牛仔》（英語：Space Cowboys，香港、新加坡译《征空救星》，台湾译《太空大哥大》）是一部在2000年上映的美国太空災難劇情电影，由克林特·伊斯特伍德执导和監製，肯恩·考夫曼（Ken Kaufman）和霍華德·克勞斯納（Howard Klausner）擔任编剧，克林特·伊斯特伍德除擔任主角之外，還找來了电影明星汤米·李·琼斯、唐纳德·萨瑟兰和詹姆斯·加纳參與演出。故事描述四位年老的“例行测试飞行员”臨危受命，到太空去修复一个古老的苏联卫星。"
   },
   "premise": {
+    "en": "Air Force commander Frank Corvin (Clint Eastwood) once belonged to Team Daedalus, made up of Frank Corvin, Hawk Hawkins, Jerry O'Neil and Tank Sullivan, part of the pioneering project to send the first American astronauts into space, which was cancelled in 1958. Now he is called in at the last minute to repair, in space, an old Soviet satellite that is suffering from a number of technical malfunctions, because he is the only one who knows the system and software used in the equipment. Frank sets just one condition: that he take his whole team (Daedalus) with him. The catch is that all of them are long retired, which makes the rescue mission difficult and risky.",
     "fr": "Francis « Frank » D. Corvin, William « Hawk » Hawkins, Jerry O'Neill et Tank Sullivan furent les membres du projet Daedalus, le programme de test de l'U.S. Air Force pour l'exploration spatiale. Leur espoir de voyage dans l'espace s'est écroulé en 1958 avec la création de la NASA où l'équipe Daedalus est remplacée par un petit chimpanzé. Aujourd'hui retraités, ils négocient leur retour dans l'espace lorsqu'un vieux satellite de communication soviétique nommé Ikon, dans lequel se trouve un module de commande conçu par Frank Corvin, menace de s'écraser sur la Terre.",
     "pt": "Um militar da Força Aérea Americana, o comandante Frank Corvin (Clint Eastwood), que pertenceu a antiga Equipe Daedalus formado pelos militares: Frank Corvin, Hawk Hawkins, Jerry O'Neil e Tank Sullivan e que faziam parte do projeto pioneiro de lançamento dos primeiros astronautas americanos ao espaço e que foi cancelado em 1958, é chamado à última hora para \"consertar\", no espaço, um antigo satélite soviético que está com diversos problemas técnicos de funcionamento e o motivo de sua presença no voo do \"resgate\" é porque ele é o único detentor do conhecimento do sistema e programa utilizado no equipamento, porém, Frank impõe só uma condição: levar consigo toda a sua equipe (a Daedalus) e o detalhe importante é que todos já estão aposentados e assim a missão de resgate torna-se difícil e arriscada."
   },
@@ -429,6 +430,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

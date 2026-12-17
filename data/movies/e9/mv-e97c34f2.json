@@ -95,6 +95,7 @@
     "zh": "《地球爭霸戰》（英語：The War of the Worlds）是1953年美國科幻電影，由拜倫·哈斯金執導，吉恩·巴瑞和安·羅賓森主演。劇情改編自英國作家H·G·威爾斯的同名小說，但故事背景從原著中維多利亞時代的倫敦改至1950年代的美國加州。"
   },
   "premise": {
+    "en": "A meteorite falls near a small town in California. A scientist named Clayton Forrester (Gene Barry), who is spending a few days' vacation in the area, is asked to examine it. First finding: it is radioactive. The police ask onlookers to leave, and three people stay behind to watch the site overnight. During the night, a kind of lid unscrews from the meteor, and out comes an alien craft that wipes out the three men.",
     "fr": "Une météorite tombe à proximité d'une petite ville en Californie. Un scientifique répondant au nom de Clayton Forrester (Gene Barry), qui profitait de quelques jours de repos dans les environs, est sollicité pour examiner la chose. Premier constat : elle est radioactive. La police demande aux curieux d'évacuer et trois personnes restent pour surveiller les lieux pendant la nuit. Durant cette dernière, une sorte de couvercle se dévisse du météore. En sort un vaisseau extraterrestre qui extermine les trois personnes."
   },
   "release_dates": [
@@ -461,6 +462,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

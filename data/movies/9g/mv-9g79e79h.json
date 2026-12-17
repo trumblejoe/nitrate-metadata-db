@@ -88,6 +88,7 @@
     "uk": "«Сніги Кіліманджаро» (англ. The Snows of Kilimanjaro) — американський техніколор фільм, що вийшов 1952 року та створений на основі однойменного оповідання Ернеста Хемінгуея. Фільм зняв режисер Генрі Кінг, за сценарієм Кейсі Робінсона. В ньому знімались такі відомі актори, як Грегорі Пек в ролі Гаррі, Сьюзен Гейворд в ролі Хелен, і Ава Гарднер в ролі Синтії Грін (персонаж, придуманий для фільму). Закінчення фільму не відповідає закінченню книги."
   },
   "premise": {
+    "en": "Injured and bedridden on the slopes of a mountain in Africa, with his beloved Helen at his side, Harry Street reflects on his life. He sees himself as an utter failure, a writer who chose trivial work over serious literature... and he thinks back to his days in Paris, on the Riviera and in Spain, where he lost his wife Cynthia while fighting in the Civil War. Taking stock, he finds an unexpected self-respect and vows to live a better life and write more substantial books.",
     "fr": "Un écrivain, Harry Street et sa femme Helen sont en safari en Afrique. Victime d'un accident bénin, Harry voit sa plaie s'infecter. Il commence à déprimer. Croyant qu’il va mourir, il se remémore son passé et ses aventures sentimentales, notamment pendant la guerre d'Espagne, et ne peut s'empêcher de se confier à sa femme Helen.",
     "pt": "Ferido e acamado nas escarpas de uma montanha da África, na companhia de sua amada Helen, Harry Street reflete sobre sua vida. Vê a si mesmo como um perfeito fracasso, um escritor que escolheu trivialidades ao invés de literatura profunda... e pensa em seus tempos em Paris, na Riviera e na Espanha, onde perdeu a esposa Cynthia enquanto participava da Guerra Civil. Ao fazer essa análise, ele acaba por adquirir um insuspeitado autorrespeito e promete levar uma existência melhor, com obras literárias mais substanciosas."
   },
@@ -351,6 +352,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

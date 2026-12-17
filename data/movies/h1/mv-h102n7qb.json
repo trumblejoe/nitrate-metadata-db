@@ -87,6 +87,7 @@
     "zh": "《危机13小时》（英語：13 Hours: The Secret Soldiers of Benghazi，香港译《13小时：班加西无名英雄》，新加坡、台湾译《13小时：班加西的秘密士兵》）是一部於2016年上映的美國傳記動作戰爭電影，由麥可·貝執導，查克·霍根編劇，劇情改編自米切爾·察考夫於2014年出版的書籍《13小時》。該片由詹姆斯·貝吉·戴爾、約翰·卡拉辛斯基、馬克斯·馬丁尼、托比·史蒂芬、帕布羅·施萊伯、大衛·丹曼、多米尼克·福穆薩和佛瑞迪·史卓瑪等人主演，敘述911襲擊事件過後的11週年紀念日，伊斯蘭恐怖組織在2012年9月11日襲擊班加西的美國領事館，由六名中央情報局約聘私人軍事服務公司組成的安全小組駐紮於班加西捍衛美國公民的故事。"
   },
   "premise": {
+    "en": "In 2012, civil war rages in Libya after the fall of Muammar Gaddafi. Drawing on the fallen dictator's vast arsenal, militias are fighting across the country.\n\nIn Benghazi, which has become the most dangerous place in the world and where the consulates have closed except for an American diplomatic mission, a secret CIA base monitors arms trafficking across the country. It is protected by six contractors, all elite soldiers: Jack Silva, Tyrone \"Rone\" Woods, Mark \"Oz\" Geist, Kris \"Tanto\" Paronto, Dave \"Boon\" Benton and John \"Tig\" Tiegen. The only help they can count on for their security is the Libyan February 17 militia.",
     "es": "El texto de apertura establece que hubo más de 200 puestos de avanzada estadounidenses en Libia hasta 2012. Después de la guerra civil de 2011, la destitución y ejecución del dictador Muammar Gaddafi, Bengasi se convirtió en uno de los lugares más violentos del mundo, lo que obligó a Estados Unidos a retirar puestos avanzados fuera de allí, todos excepto uno llamado \"El Anexo\", que está protegido por un equipo de contratistas de la CIA, el Personal de Respuesta Global.",
     "fr": "En 2012, la guerre civile fait rage en Libye après la chute de Mouammar Kadhafi. Se servant de l'immense arsenal du dictateur déchu, les milices mènent des combats à travers le pays.\n\nÀ Benghazi, qui est devenue le lieu le plus dangereux du monde et que les consulats ont fermé à l'exception d'une mission diplomatique américaine, une base secrète de la CIA surveille le trafic d'armes à travers le pays. Elle est protégée par six agents contractuels tous soldats d'élite: Jack Silva, Tyrone « Rone » Woods, Mark « Oz » Geist, Kris « Tanto » Paronto, Dave « Boon » Benton et John « Tig » Tiegen. Ils ne peuvent compter que sur la milice libyenne du 17 février pour les aider à assurer leur sécurité.",
     "pt": "Baseado em fatos reais, o longa conta a história de um grupo de seis soldados privados que trabalham num complexo da CIA em Benghazi, na Líbia, em 2012. Em um aniversário dos atentados de 11 de setembro, eles precisaram defender um posto diplomático que recebe a visita de um embaixador americano, e que, obviamente, será alvo de terroristas."
@@ -481,6 +482,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

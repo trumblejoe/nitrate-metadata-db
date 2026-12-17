@@ -105,6 +105,7 @@
     "zh": "《猶太人蘇斯》（德語：Jud Süß，發音：[juːd sys]；英語：Süss the Jew）是一部1940年上映的德國電影，是在當時納粹德國政權國民教育與宣傳部部長約瑟夫·戈培爾支持之下拍攝的，並認為有史以來最反猶太人的電影之一 。電影情節改編自19世紀初德國童話作家、小說家威廉·豪夫依真實事件所寫的同名小說。導演是維特·哈蘭(Veit Harlan)，當時堪與萊尼·里芬斯塔爾齊名的故事片導演。 主要角色由當時德國知名的電影演員費迪南德·馬里安與導演哈蘭的妻子克里斯蒂娜·索特伯姆擔任，其他重要的配角包括沃納·克勞斯和海因里希·喬治 等人。《猶太人蘇斯》是納粹德國時期典型的反猶影片，帶有強烈的種族主義目的。刻畫18世紀猶太人形象時，描述為道貌岸然、表裡不一、居心叵測，還妄圖控制整個世界。電影上映之後，很受到當時德國民眾的歡迎，在宣傳效果上非常成功。"
   },
   "premise": {
+    "en": "The film consists of 607 shots and runs 92 minutes.",
     "fr": "Le film se compose de 607 plans et dure 92 minutes."
   },
   "runtime_minutes": 98,
@@ -419,6 +420,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

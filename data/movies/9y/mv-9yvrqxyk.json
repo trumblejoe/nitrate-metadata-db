@@ -87,6 +87,7 @@
     "zh": "《獵風行動》（英語：Windtalkers）是一部2002年美國戰爭片，以塞班島戰役時的美國海軍陸戰隊及納瓦霍族譯碼員作為題材拍攝，由尼可拉斯·凱吉、亞當·比奇等人參與演出。"
   },
   "premise": {
+    "en": "World War II, 1944. The United States is fighting Japan across the islands of the Pacific. But something is going badly wrong for the Americans: the enemy has managed, cleverly and consistently, to crack every code used to encrypt their communications, inflicting heavy casualties and losses.",
     "fr": "Le caporal des Marines Joe Enders a été gravement blessé à l'oreille lors de la campagne des îles Salomon contre l'armée impériale japonaise.",
     "pt": "Durante a Segunda Guerra Mundial, em 1944, os Estados Unidos levam adiante a guerra contra o Japão, nas ilhas do Pacífico. Mas, algo vai mal para os americanos: o inimigo tem conseguido, de forma inteligente e constante, decifrar todos os códigos utilizados para cifrar as comunicações, e infligido, deste modo, muitas baixas e perdas."
   },
@@ -424,6 +425,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

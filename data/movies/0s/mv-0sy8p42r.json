@@ -86,6 +86,7 @@
     "uk": "Робін та Меріен (англ. Robin and Marian) — американський художній фільм 1976 року."
   },
   "premise": {
+    "en": "Robin Hood and his faithful friend Little John return after some twenty years on crusade. King Richard the Lionheart orders them to besiege the castle of Châlus, in France, to seize a golden statue he covets. But the castle is occupied only by women and children, and the statue is made of stone. The king orders the assault anyway. A crossbow bolt strikes Richard in the shoulder, and Robin and his companion are thrown into confinement. Mortally wounded, the king dies shortly afterwards, leaving Robin and Little John free.",
     "fr": "Robin des Bois et son fidèle ami Petit Jean sont de retour après une vingtaine d'années de croisades. Ils sont chargés par le roi Richard Cœur de Lion d'assiéger le château de Châlus, en France, afin de récupérer une statue d'or convoitée par le roi. Mais le château n'est occupé que par des femmes et des enfants et la statue est faite de pierre. Le roi décide tout de même de l'assaut. Un carreau d’arbalète atteint alors Richard à l'épaule. Robin et son compagnon se font enfermer. Blessé à mort par la flèche, le roi meurt peu de temps après, laissant libres Robin et Petit Jean."
   },
   "release_dates": [
@@ -481,6 +482,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -66,6 +66,7 @@
     "zh": "《亨利五世》（英語：Henry V），是1989年的历史剧情片，改编自莎士比亚同名舞台剧剧本。據情描述十六世纪英法百年战争中的阿金库尔战役，英军在國王亨利五世的领导下以少勝多擊敗法军。該片由肯尼斯·布莱纳導演並主演亨利五世。"
   },
   "premise": {
+    "en": "In 1414, Henry V, King of England since his father's death a year earlier, reignites the war against the Kingdom of France, claiming his right to the French crown. On the road to France, the young sovereign must face his own doubts and the low morale of his troops. Once on the continent, Henry V meets with very little resistance, and he lays siege to Harfleur.",
     "fr": "En 1414, Henri V, roi d'Angleterre depuis un an et la mort de son père, relance la guerre contre le royaume de France, revendiquant son droit à la couronne de France. En route vers la France, le jeune souverain va devoir faire face à ses propres doutes et au moral en berne de ses troupes. Arrivé sur le continent, Henri V ne va finalement rencontrer que très peu de résistance. Il entreprend alors le siège d'Harfleur.",
     "pt": "O Rei Henrique V da Inglaterra é insultado pelo Rei da França, Carlos VI. Como consequência, ele lidera seu exército contra os franceses, precisando estar atento e manter suas tropas motivadas e unidas."
   },
@@ -433,6 +434,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

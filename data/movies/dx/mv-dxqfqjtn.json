@@ -64,6 +64,7 @@
     "zh": "《我要高飛》（英語：Fame）是一部由大卫·德席尔瓦構思和監製，亞倫·帕克執導的美國歌舞片，敘述位於紐約的表演藝術高級中學，某中一班學生學習的故事。"
   },
   "premise": {
+    "en": "Eight new students have just passed the entrance audition for New York's famous and highly selective High School of Performing Arts: Bruno in music; Leroy, Coco, Lisa and Hilary in dance; and Montgomery, Ralph and Doris in drama. By the end of the four-year course, Coco has ended up acting in adult films, while Hilary, pregnant, has to have an abortion.",
     "es": "Narra las vidas y las dificultades de los estudiantes que asisten a la High School of Performing Arts en la ciudad de Nueva York (conocida hoy como Fiorello H. LaGuardia High School), desde sus audiciones hasta su primer año, segundo, tercer y cuarto año.",
     "fr": "Huit nouveaux élèves viennent de réussir l'examen d'entrée de la célèbre et très sélecte High School of Performing Arts de New York : Bruno (dans la section musique), Leroy, Coco, Lisa et Hilary (cours de danse) et Montgomery, Ralph et Doris (dans la section comédie). Au bout des quatre années que dure la formation, Coco finit actrice de films pour adultes tandis qu'Hillary, enceinte, doit avorter."
   },
@@ -413,6 +414,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

@@ -65,6 +65,7 @@
     "uk": "Пташка на дроті (англ. Bird on a Wire) — американський комедійний бойовик 1990 року."
   },
   "premise": {
+    "en": "Rick Jarmin is in the witness protection program, which forces him to change his location and identity, after testifying fifteen years earlier against two corrupt federal agents, Diggs and Sorenson, following a drug deal gone wrong in which all three men had taken part. Jarmin's friend was killed, and only Sorenson was arrested; he is serving his sentence in a penitentiary.",
     "fr": "Rick Jarmin fait partie du programme de protection de témoins, qui l'oblige à changer d'endroit et d'identité, après avoir témoigné contre deux agents fédéraux corrompus, Diggs et Sorenson, quinze ans auparavant après un trafic de drogue qui a mal tourné auquel les trois hommes avaient participé : l'ami de Jarmin ayant été tué et seul Sorenson fut arrêté et purge une peine dans un pénitencier.",
     "pt": "Há quinze anos o policial Rick Jarmin está no Programa de Proteção à Testemunha, porque ajudou a condenar um traficante de drogas, que agora recebeu liberdade condicional e quer se vingar. O policial passa, então, a contar com a ajuda de Marianne, sua ex-noiva, e que pensava que ele tinha morrido em um acidente de avião quinze anos atrás."
   },
@@ -397,6 +398,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -99,6 +99,7 @@
     "uk": "«Елмер Гантрі» (англ. Elmer Gantry) — американський художній фільм 1960 року, режисера Річарда Брукса. Екранізація роману Сінклера Льюїса, написаного в 1926 році та опублікованого в 1927 році. Фільм був вшанований кількома американськими кінопреміями."
   },
   "premise": {
+    "en": "The film is set against the backdrop of the American revivalist movement, very active in the United States between the wars, in the era of Prohibition.",
     "fr": "Le film a pour toile de fond le mouvement revivaliste américain, très actif aux États-Unis dans l'entre-deux-guerres, dans un contexte de prohibition."
   },
   "runtime_minutes": 140,
@@ -407,6 +408,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

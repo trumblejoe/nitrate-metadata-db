@@ -62,6 +62,7 @@
     "zh": "《捍胃戰士》（英語：Osmosis Jones）是一部2001年美國真人動畫警察搭檔動作喜劇片，由法拉利兄弟執導，彼得·克魯恩和湯姆·西托執導動畫片段。克里斯·洛克、勞倫斯·費許朋、大衛·海德·皮爾斯、布兰蒂和威廉·夏特纳擔任動畫角色的配音員，而真人演出的演員則包括克里斯·埃利奧特、比爾·莫瑞及莫莉·香儂。劇情描述擬人化的白血球警察和感冒藥試圖防止致命的病毒在48小時內殺死他們世界的主人法蘭克。"
   },
   "premise": {
+    "en": "Frank DeTorre is a widower with more than dubious personal hygiene who lives in Rhode Island. He is raising his 10-year-old daughter, Shane, on his own. After being fired from his previous job, Frank has recently started working at the Sucat Memorial Zoo. During a lunch break, he drops a hard-boiled egg near the chimpanzee cage and decides to eat it anyway. He doesn't know it, but the egg picked up a deadly virus when it hit the ground.",
     "fr": "Frank DeTorre est un homme veuf à l'hygiène de vie plus que douteuse vivant dans le Rhode Island. Il s'occupe seul de sa fille Shane, âgée de 10 ans. Après avoir été licencié de son emploi précédent, Frank travaille depuis peu dans au Sucat Memorial Zoo. À la faveur d'une pause déjeuner, il fait tomber un œuf dur près de la cage des chimpanzés et décide de le manger malgré tout. Il l'ignore mais l'œuf a été contaminé par un virus mortel en touchant le sol."
   },
   "runtime_minutes": 95,
@@ -370,6 +371,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

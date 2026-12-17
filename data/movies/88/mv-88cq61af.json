@@ -75,6 +75,7 @@
     "zh": "《多情自古空餘恨》（意大利語：Senso）是一套1954年的情節劇類型電影，由意大利導演盧切諾·維斯康堤改編自卡彌洛·博伊托同名中篇小說。雅烈妲·華莉飾演莉薇亞·賽碧麗，花利·格蘭加飾演法藍茨·馬勒中尉。"
   },
   "premise": {
+    "en": "In 1866, in Venice, still under Austrian rule while Italy is on the verge of unification, an Italian nationalist demonstration interrupts a performance of the opera Il Trovatore at La Fenice. Its organizer, the Marquis Roberto Ussoni, a member of the clandestine revolutionary movement, challenges to a duel an officer of the occupying Austrian army, Franz Mahler, who mocked the demonstration. Countess Livia Serpieri, Ussoni's cousin, who shares his convictions unlike her husband, meets Lieutenant Mahler on this occasion and tries to talk him out of fighting.",
     "fr": "En 1866, dans la ville de Venise, qui est encore sous contrôle autrichien alors que l'Italie est sur le point d'être unifiée, une manifestation nationaliste italienne interrompt une représentation de l'opéra Le Trouvère donnée à La Fenice. Son organisateur, le marquis Roberto Ussoni, membre du mouvement révolutionnaire clandestin, provoque en duel un officier de l'armée autrichienne d'occupation, Franz Mahler, qui s'est moqué de la manifestation. La comtesse Livia Serpieri, cousine d'Ussoni, dont elle partage les convictions, contrairement à son mari, fait à cette occasion la connaissance du lieutenant Mahler, qu'elle tente de dissuader de se battre."
   },
   "runtime_minutes": 117,
@@ -397,6 +398,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

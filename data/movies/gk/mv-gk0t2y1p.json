@@ -140,6 +140,7 @@
     "zh": "《霹靂鑽》（英語：Marathon Man）是一部1976年美國懸疑驚悚片，由约翰·施莱辛格執導，威廉·戈德曼根據其1974年出版的同名小說改編劇本。本片由德斯汀·荷夫曼、劳伦斯·奥利维尔、罗伊·谢德、威廉·迪凡與瑪爾特·克勒爾主演。劇情講述哥伦比亚大学歷史系研究生兼長跑運動員「貝比」·萊維（霍夫曼飾），因哥哥的關係意外捲入納粹戰犯克里斯蒂安·席爾（奧利維爾飾）企圖從其已故兄長保險箱中取回不義之財鑽石的陰謀。"
   },
   "premise": {
+    "en": "Thomas Babington \"Babe\" Levy (Dustin Hoffman), a history PhD student at Columbia University in New York and a marathon runner, is trying to clear the name of his father, who killed himself during the McCarthy era.\n\nA fatal car crash claims the life of Klaus Szell, brother of the Nazi war criminal Christian Szell (Laurence Olivier).\n\nBabe's brother Henry, known as \"Doc\" (Roy Scheider), whom Babe believes to be an oil company executive, is in fact a government agent working for a secret agency run by Peter Janeway (William Devane).\n\nDoc is a courier who transports diamonds that belong to Szell and are kept in a safe in New York.",
     "fr": "Thomas Babington « Babe » Levy (Dustin Hoffman), doctorant en histoire à l'université Columbia de New York et coureur de marathon, cherche à réhabiliter la mémoire de son père, qui s'est suicidé pendant le MacCarthysme.\n\nUn accident de voiture mortel coûte la vie à Klaus Szell, frère du criminel de guerre nazi Christian Szell (Laurence Olivier).\n\nHenry (« Doc ») (Roy Scheider), le frère de Babe, que ce dernier croit cadre dans une compagnie pétrolière, est en réalité un agent du gouvernement travaillant pour une agence secrète dirigée par Peter Janeway (William Devane).\n\nDoc est un coursier chargé du transport de diamants appartenant à Szell et conservés dans un coffre-fort à New York.",
     "pt": "O filme conta a história de um antigo dentista da SS, Dr. Christian Szell, o último médico responsável pelo campo de concentração de Auschwitz, que vive refugiado no Uruguai e que tenta contrabandear uma importante quantidade de diamantes que roubara dos prisioneiros judeus ricos para fora dos Estados Unidos, com o apoio de uma organização ultra-secreta chamada \"A Divisão\" (\"The Division\").\n\nO seu caminho entrecruza-se com o de Thomas \"Babe\" Levy, um estudante universitário de História, praticante de maratona, e que vive atormentado com o suicídio do seu pai devido às perseguições do macartismo, décadas antes."
   },
@@ -567,6 +568,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

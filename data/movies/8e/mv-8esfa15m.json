@@ -85,6 +85,7 @@
     "uk": "«Убивство!» (англ. Murder!) — британський художній фільм режисера Альфреда Гічкока 1930 року. Екранізація роману Клеменс Дейн і Гелен Сімпсон «У справу вступає сер Джон» (англ. Enter Sir John)."
   },
   "premise": {
+    "en": "John Menier, a renowned stage actor, serves on the jury that convicts a young actress (Diana Baring) of murder, but he comes to doubt her guilt. With the help of two out-of-work actors, he sets out to conduct his own investigation...",
     "es": "Una mujer es detenida y acusada de asesinato. Todos los miembros del jurado popular que la juzga creen en su culpabilidad, excepto uno de ellos, un hombre que hará todo lo que pueda por defender su inocencia.",
     "fr": "John Menier, acteur dramatique de renom, participe en tant que juré à la condamnation pour meurtre d'une jeune actrice (Diana Baring) dont il finit cependant par douter de la culpabilité. Avec l’aide de deux comédiens au chômage, il entreprend alors de conduire sa propre enquête...",
     "pt": "Uma atriz é encontrada junto ao corpo de uma amiga que foi assassinada. Julgada pelo crime, não consegue se lembrar das circunstâncias, aumentando suas chances de condenação."
@@ -366,6 +367,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

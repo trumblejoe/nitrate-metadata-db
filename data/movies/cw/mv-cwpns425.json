@@ -93,6 +93,7 @@
     "sv": "Drottning Christina (engelska: Queen Christina) är en amerikansk biografisk film från 1933 i regi av Rouben Mamoulian. I huvudrollerna ses Greta Garbo och John Gilbert."
   },
   "premise": {
+    "en": "Queen Christina of Sweden (Greta Garbo) is devoted to her country and the well-being of her people. As queen, she favors peace for Sweden and argues persuasively for an end to the Thirty Years' War, saying:\n\n\"Spoils, glory, flags and trumpets! What lies behind these resounding words? Death and destruction, the triumphs of crippled men, Sweden victorious in a ravaged Europe, an island in a dead sea. I tell you, I want no more of it. I want security and happiness for my people. I want to cultivate the arts of peace, the arts of life. I want peace, and peace I will have!\"",
     "fr": "La jeune reine Christine de Suède, promise en mariage à un cousin, est amoureuse d'un émissaire espagnol. Elle abdiquera afin d'épouser celui qu'elle aime.",
     "pt": "A rainha Cristina da Suécia (Greta Garbo) é dedicada ao seu país e ao bem-estar de seu povo. Como rainha, favorece a paz para a Suécia e defende de forma convincente o fim da Guerra dos Trinta Anos, dizendo:\n\nCitação: «Espólios, glória, bandeiras e trombetas! O que está por trás dessas palavras sonoras? Morte e destruição, triunfos de homens aleijados, Suécia vitoriosa em uma Europa devastada, uma ilha em um mar morto. Eu te digo, eu não quero mais disso. Quero para o meu povo segurança e felicidade. Quero cultivar as artes da paz, as artes da vida. Quero paz e paz terei!»"
   },
@@ -427,6 +428,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

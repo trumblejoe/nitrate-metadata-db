@@ -113,6 +113,7 @@
     "zh": "《西部世界》（英語：Westworld）是一部1973年美国科幻西部驚悚电影，由小说家迈克尔·克莱顿编剧、执导，讲述游乐园的人型机器人发生故障并开始杀害游客。尤·伯连纳扮演未来背景下一个西部主题公园中的人形机器人，理查德·本杰明和詹姆斯·布洛林饰演公园游客。"
   },
   "premise": {
+    "en": "Delos is an upscale resort offering its guests immersive experiences in three recreated historical worlds: Westworld (the nineteenth-century American West), Medieval World (medieval Europe) and Roman World (the ancient city of Pompeii). These settings are populated by androids, visually indistinguishable from humans, programmed to satisfy the guests' desires and fantasies.",
     "fr": "Delos est un complexe de loisirs haut de gamme offrant à ses visiteurs des expériences immersives dans trois mondes historiques reconstitués : Westworld (l’Ouest américain du XIXe siècle), Medieval World (l’Europe médiévale) et Roman World (la cité antique de Pompéi). Ces environnements sont peuplés d’androïdes, visuellement indiscernables des humains, programmés pour satisfaire les désirs et fantasmes des clients.",
     "pt": "Um defeito de robô cria estragos e terror para turistas desavisados em um parque de diversões futurista com tema adulto."
   },
@@ -515,6 +516,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

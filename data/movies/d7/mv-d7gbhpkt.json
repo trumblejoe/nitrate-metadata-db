@@ -83,6 +83,7 @@
     "vi": "Swades (tiếng Anh: Our land; tạm dịch: Vùng đất của chúng ta) là một phim điện ảnh chính kịch Ấn Độ được sản xuất và đạo diễn bởi Ashutosh Gowariker, dựa trên câu chuyện có thật của một người đàn ông Ấn Độ xư xứ quyết trở về quê hương. Các nhân vật trong phim được thủ vai bởi Shah Rukh Khan, Gayatri Joshi, Kishori Ballal trong vai chính, cùng Daya Shankar Pandey, Rajesh Vivek, Lekh Tandon xuất hiện trong các vai phụ và phần xuất hiện đặc biệt của Makrand Deshpande. Đây là phim điện ảnh Ấn Độ đầi tiên được quay trong trụ sở chính của NASA. Phim cũng trở thành một hiện tượng điện ảnh và được xếp vào hàng kinh điển của điện ảnh Ấn Độ hiện đại, đồng thời phim nhận được những tán thưởng rộng rãi từ giới chuyên môn. Nhạc phim được sáng tác bởi A. R. Rahman, cùng phần lời do Javed Akhtar sáng tác."
   },
   "premise": {
+    "en": "Mohan Bhargav (Shahrukh Khan) is an Indian engineer living in the United States who works on a weather satellite project to observe and forecast rainfall. His parents are dead, but back home he still has his nanny, Kaveri Amma, who raised him and whose memory haunts him. He decides to find her so that she can spend her last days with him, and asks the Goddard center where he works for leave to go and look for her.",
     "fr": "Mohan Bhargav (Shahrukh Khan) est un ingénieur indien installé aux États-Unis qui travaille sur un projet de satellite météo d'observation et prévision des précipitations. Ses parents sont morts mais il lui reste au pays sa nourrice, Kaveriamma, qui l'a élevé et dont le souvenir le hante. Il décide de la retrouver pour qu'elle passe ses derniers jours auprès de lui. Il demande donc un congé au centre Goddard qui l'emploie pour la retrouver."
   },
   "runtime_minutes": 187,
@@ -285,6 +286,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

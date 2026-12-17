@@ -105,6 +105,7 @@
     "zh": "《猛鷹突擊兵團》（英語：The Eagle Has Landed）是一部1976年拍摄的根据同名小说改编而成的英国电影，它是特種作戰电影經典作。它讲述的是1943年时納粹德國以16名傘兵降落到英國境內化妝作自由波蘭軍，準備在英國首相邱吉爾行經附近時予以綁架但最后行动失败的故事。"
   },
   "premise": {
+    "en": "An account of events in 1943, when the Nazi commander Heinrich Himmler was given the task of kidnapping British Prime Minister Winston Churchill, who was resting in a small village.",
     "pt": "Relato da ação ocorrida em 1943, quando o comandante nazista Heinrich Himmler foi incumbido de sequestrar o primeiro premiê britânico Winston Churchill, que se encontrava descansando numa pequena vila."
   },
   "release_dates": [
@@ -477,6 +478,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

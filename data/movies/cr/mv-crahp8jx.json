@@ -74,6 +74,7 @@
     "zh": "《迷失之城》（英語：The Lost City，新加坡译《失落迷城》，香港译《失惊无神闯谜城》，马来西亚、台湾译《失落谜城》）是一部2022年美國喜劇冒險片，由亞倫·尼和亞當·尼共同執導，並與歐倫·耶齊爾和丹娜·福斯撰寫劇本。主演包括珊卓·布拉克、查寧·塔圖、帕蒂·哈里森、奧斯卡·努納茲、達芬·喬伊·藍道夫和丹尼爾·雷德克里夫。劇情講述喪夫隱居的浪漫小說家和作品的封面模特兒在一次圖書巡迴活動中被捲入了綁架案，這讓兩人都陷入了一場殘酷的叢林冒險。"
   },
   "premise": {
+    "en": "Brilliant but reclusive author Loretta Sage writes about exotic places in her popular adventure novels, whose covers feature handsome model Alan, who has devoted his life to embodying their hero, \"Dash.\" While on tour promoting her new book with Alan, Loretta is kidnapped by an eccentric billionaire who wants her to lead him to the treasure of the lost city described in her latest book. Determined to prove that he can be a hero in real life, Alan sets off to rescue her.",
     "fr": "Une romancière solitaire (Sandra Bullock) doit partir en tournée promotionnelle pour la sortie de son nouveau roman. Elle se retrouve embarquée dans une aventure dans la jungle en compagnie de l'homme (Channing Tatum) engagé comme mannequin pour la photographie de la couverture de son livre.",
     "pt": "A brilhante, porém reclusa autora Loretta Sage escreve sobre lugares exóticos em seus romances populares de aventura, cujas capas são estreladas pelo belo modelo Alan, que tem dedicado sua vida a personificar o personagem herói, “Dash.” Durante a turnê de promoção de seu novo livro com Alan, Loretta é raptada por um bilionário excêntrico, para que ela o guie ao tesouro da cidade perdida descrita em seu livro recente. Para provar que é possível ser um herói na vida real, Alan parte para resgatá-la."
   },
@@ -412,6 +413,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

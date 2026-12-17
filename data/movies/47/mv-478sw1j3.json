@@ -69,6 +69,7 @@
     "uk": "«Привиди Марса» (англ. John Carpenter's Ghosts of Mars) — американський художній фільм 2001 року, фантастичний хоррор-бойовик режисера Джона Карпентера."
   },
   "premise": {
+    "en": "In 2176, Mars has been 84% terraformed, giving the planet an Earth-like atmosphere. Martian society has become a matriarchy centred on the city of Chryse, with smaller outposts linked by a vast rail network.",
     "fr": "En 2176, la planète Mars a été terraformée à 84 %, dotant la planète d'une atmosphère semblable à celle de la Terre. La société martienne est devenue matriarcale et s'articule autour de la ville de Chryse, avec des avant-postes plus modestes reliés par un vaste réseau ferroviaire.",
     "pt": "Em 2176, Marte já é colonizada pelos terráqueos, que exploram continuamente suas reservas naturais. Em meio às escavações são descobertas as ruínas de uma antiga civilização, que despertam seres etéreos que passam a dominar os corpos dos humanos para expulsá-los do planeta."
   },
@@ -389,6 +390,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

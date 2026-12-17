@@ -90,6 +90,7 @@
     "zh": "《柏林谍影》（英語：The Spy Who Came In from the Cold，或譯为《東山再起的間諜》）是一部1965年的根据同名小说改编的间谍题材电影。"
   },
   "premise": {
+    "en": "In Berlin, a bitter British spy who has been taken off active duty receives an offer from old enemies to become a double agent. He is taken behind the Iron Curtain, where he meets his old adversary.",
     "fr": "Pendant la guerre froide les services secrets du Royaume-Uni et de l'Union soviétique manipulent un agent britannique pour détruire la crédibilité de certains membres de la hiérarchie.",
     "pt": "Em Berlim, espião britânico, amargurado e afastado do serviço, recebe proposta de antigos inimigos para que se torne um agente duplo. Ele é levado para trás da cortina de ferro e encontra seu antigo oponente."
   },
@@ -444,6 +445,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

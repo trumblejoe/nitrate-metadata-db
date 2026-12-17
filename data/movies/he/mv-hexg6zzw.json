@@ -91,6 +91,7 @@
     "zh": "《玫瑰梦》（英語：The Rose Tattoo）是一部在1955年上映的電影，由丹尼尔·曼指導，並由哈尔·坎特主演，Robert Cummings等人参演的以爱情为题材的电影，该作根据田纳西·威廉斯制作的话剧进行改编。该作收到了很多人的喜爱。"
   },
   "premise": {
+    "en": "After her husband is killed by the police for smuggling, a widow tries to fall in love again.",
     "pt": "Após a morte do marido, morto pela policia por contrabando, uma viúva tenta se apaixonar novamente."
   },
   "runtime_minutes": 117,
@@ -357,6 +358,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

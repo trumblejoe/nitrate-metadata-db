@@ -69,6 +69,7 @@
     "vi": "Ma quang ảo ảnh (tiếng Anh: Peeping Tom) là một phim tâm lý tội phạm của đạo diễn Michael Powell, xuất bản ngày 7 tháng 4 năm 1960."
   },
   "premise": {
+    "en": "Mark Lewis is an enigmatic, solitary young man with an obsessive passion for images. A camera operator at a film studio, he earns extra money taking \"saucy\" photos for a newsagent's shop. His flat is a vast laboratory full of equipment, cameras and chemicals, where he develops and watches his own films alone, hour after hour.",
     "fr": "Mark Lewis est un jeune homme énigmatique et solitaire, passionné d'image jusqu'à l'obsession. Opérateur-caméra dans un studio de cinéma, il fait aussi des extras en faisant des photos « coquines » pour la boutique d'un marchand de journaux. Son appartement est un immense laboratoire rempli de matériel, d'appareils, de chimie. Là, il développe et visionne seul ses propres films à longueur de temps."
   },
   "release_dates": [
@@ -378,6 +379,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

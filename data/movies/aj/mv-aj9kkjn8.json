@@ -78,6 +78,7 @@
     "zh": "《無聲火》（英語：Bangkok Dangerous）是一部2008年美國動作驚悚片，由彭氏兄弟擔任執導，尼可拉斯·凱吉主演。"
   },
   "premise": {
+    "en": "Joe, a ruthless professional killer, lands in Bangkok to carry out four contracts for a crime boss named Surat. He hires Kong, a young street pickpocket, as a go-between so as to leave no trace behind him.\n\nBut although he has always worked alone, Joe takes the young man under his wing and becomes romantically involved with a deaf pharmacy assistant who cannot speak. Little by little, Joe falls under the heady spell of Bangkok, to the point of questioning his way of life, his isolation and the caution that has kept him alive until now.",
     "fr": "Joe, un tueur professionnel sans scrupules, atterrit à Bangkok afin d'exécuter quatre contrats pour le compte d'un chef mafieux nommé Surat. Il engage Kong, un jeune pickpocket de rues comme intermédiaire, de façon à ne laisser aucune trace derrière lui.\n\nMais alors qu'il a toujours évolué en solitaire, Joe prend le jeune homme sous son aile et s'engage dans une relation sentimentale avec une préparatrice en pharmacie sourde et muette. Petit à petit, Joe est gagné par la beauté capiteuse de Bangkok, au point de remettre en question son mode de vie, son isolement et la prudence qui lui a jusque-là permis de rester en vie."
   },
   "runtime_minutes": 99,
@@ -377,6 +378,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

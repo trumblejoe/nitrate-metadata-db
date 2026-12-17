@@ -121,6 +121,7 @@
     "uk": "Найвеличніша історія з коли-небудь розказаних (англ. The Greatest Story Ever Told) — американський фільм 1965 року."
   },
   "premise": {
+    "en": "A film adaptation of the life of Jesus Christ as told in the New Testament.",
     "fr": "Ce film se veut une adaptation cinématographique de la vie de Jésus Christ telle que relatée par le Nouveau Testament."
   },
   "release_dates": [
@@ -430,6 +431,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

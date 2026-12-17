@@ -73,6 +73,7 @@
     "zh": "《神經大帝》（英語：The Madness of King George）是一部1994年的英國歷史劇情片，改編自亞倫·班奈的舞台劇《喬治三世的瘋狂》；電影及舞台劇均是以英國國王喬治三世的生平為藍本，描述喬治三世在1788年因精神問題而必須暫時讓位給他長子喬治的風波。"
   },
   "premise": {
+    "en": "The true story of George III's declining mental health and, by extension, of his relationship with his son, the Prince of Wales, during the crisis of 1788, in the years leading up to the French Revolution, which would have repercussions in Britain. Modern medicine has led to the theory that George III in fact suffered from porphyria.",
     "fr": "L'histoire véridique de la détérioration de la santé mentale de George III, et, par extension, de la relation qu'il eut avec son fils, le prince de Galles, durant la crise de 1788. Période précédant la Révolution française, cette dernière aura des conséquences au Royaume-Uni. La médecine moderne a permis de supposer que George III était en fait atteint de porphyrie.",
     "pt": "No final do século 18, após perder as colônias britânicas na América, o rei George 3.º passa a demonstrar claros sinais de loucura, o que gera um clima de instabilidade e intriga no reino."
   },
@@ -437,6 +438,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

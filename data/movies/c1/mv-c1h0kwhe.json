@@ -68,6 +68,7 @@
     "uk": "«Небезпечні думки» (англ. Dangerous Minds) — американський драматичний фільм 1995 року режисера Джона Н. Сміта за сценарієм Роналда Бесса, створеним на основі автобіографії ЛуЕнн Джонсон, відставної морської піхотинки, яка після звільнення зі служби зайняла посаду викладача у школі, де більшість її учнів була афроамериканцями і латиноамериканцями."
   },
   "premise": {
+    "en": "Former U.S. Marine LouAnne Johnson applies for a teaching job at a California high school. She is surprised and delighted to be offered the position, effective immediately. She starts teaching the very next day and faces a class of difficult teenagers, all from the city's working-class and ethnic-minority neighborhoods. Most are caught up in gang and drug wars. Every day she fights to help her students regain their self-confidence and make progress: it is the only way to save their lives.",
     "fr": "Ancienne US marine, LouAnne Johnson postule pour un emploi d'enseignante dans un lycée de Californie. Elle est surprise et heureuse de se voir offrir le poste, avec effet immédiat. Elle commence à enseigner dès le lendemain et se trouve confrontée à une classe d'adolescents difficiles, tous issus des classes populaires et des minorités ethniques de la ville. La plupart sont impliqués dans la guerre des gangs et des drogues. Elle se bat chaque jour pour que ses protégés reprennent confiance en eux et progressent : c'est le seul moyen de sauver leur vie.",
     "pt": "Realizando o sonho de dar aulas, a ex-marine LouAnne Johnson é designada para ensinar inglês a um grupo de adolescentes rebeldes e com baixa autoestima. LouAnne não poupará esforços para ganhar a confiança deles e a fazer a diferença em suas vidas, mas também aprenderá amargas lições."
   },
@@ -377,6 +378,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

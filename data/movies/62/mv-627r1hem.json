@@ -49,6 +49,7 @@
     "ru": "«Раджа Харишчандра» (маратхи: राजा हरिश्चंद्र) — первый полнометражный фильм Индии. Фильм основан на легенде о радже Харишчандре, о котором рассказывается в «Рамаяне» и «Махабхарате»."
   },
   "premise": {
+    "en": "A mythological film inspired by the Mahabharata, telling the life of King Harishchandra. This noble and just king sacrifices first his kingdom, then his wife and children, to keep his promise to the sage Vishwamitra. In the end the gods, pleased by his great virtue, restore his former glory.",
     "fr": "Film mythologique inspiré du Mahabharata relatant la vie du roi Harishchandra. Ce roi noble et juste sacrifie d’abord son royaume, puis sa femme et ses enfants, pour honorer sa promesse au Sage Vishwamitra. À la fin, les dieux, satisfaits par sa haute valeur morale, lui rendent sa gloire passée."
   },
   "runtime_minutes": 40,
@@ -224,6 +225,10 @@
     },
     "overview.ru": {
       "source": "wikipedia:ru"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

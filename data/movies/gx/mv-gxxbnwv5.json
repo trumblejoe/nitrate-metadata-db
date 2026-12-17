@@ -65,6 +65,7 @@
     "zh": "《瑪歌皇后》（法語：La Reine Margot），1994年由法國、義大利以及德國合資所拍攝的一部法語宮闈巨製，由巴提斯·謝侯執導，伊莎貝爾·阿佳妮等主演。"
   },
   "premise": {
+    "en": "Queen Margot depicts the political and religious intrigues of sixteenth-century France, centred on the forced marriage of Marguerite de Valois (Margot) to the Protestant Henry of Navarre. The union, meant to bring peace, instead sparks the St. Bartholomew's Day Massacre, a violent attack by Catholics on Protestants.",
     "fr": "La vie à la Cour et à Paris, entre les « Noces vermeilles » et le massacre de la Saint-Barthélemy.",
     "pt": "O filme \"A Rainha Margot\" retrata as intrigas políticas e religiosas da França no século XVI, centradas no casamento forçado de Marguerite de Valois (Margot) com o protestante Henrique de Navarre. A união, destinada a trazer paz, se torna estopim para o Massacre da Noite de São Bartolomeu, um violento ataque de católicos contra protestantes."
   },
@@ -430,6 +431,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

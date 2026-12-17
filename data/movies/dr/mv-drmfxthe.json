@@ -88,6 +88,7 @@
     "zh": "《千言勿語》（英語：A Thousand Words）是一部2012年上映的美國喜劇電影。由拜恩·羅拔斯執導。主角為美國諧星艾迪·墨菲。故事講述口才伶俐、但會為了達成目的不惜造假的行銷員傑克，某天因為得罪心靈導師導致生命與魔法樹相互連結，必須在葉子全數掉落前找出解決方法，同時反思自己的發言。"
   },
   "premise": {
+    "en": "Arrogant, greedy Jack McCall (Eddie Murphy) is a literary agent with a wife and a three-year-old son. He is used to relying on his persuasive gift of the gab to land big book deals, and he has no qualms about lying and cheating to get them.\n\nWhile trying to close a deal to publish a book by spiritual guide and self-help guru Dr. Sinja, Jack finds a Bodhi tree that has sprung up out of nowhere in his backyard. He discovers that whatever happens to the tree happens to him too, and gradually realizes that with every word he speaks (and every word he writes), a leaf falls, and that when the thousandth leaf falls, he will die.",
     "fr": "Jack McCall (Eddie Murphy) est un agent littéraire qui ne cesse de parler et de mentir. À la suite d'un sort qu'on lui a jeté, il découvre qu'il ne lui reste que mille mots à prononcer avant de mourir. Il va devoir apprendre à communiquer réellement avec sa femme, sa famille, ses amis, etc.",
     "pt": "O arrogante e ganancioso Jack McCall (Eddie Murphy) é um agente literário casado e com um filho pequeno de três anos. Jack costuma usar o seu persuasivo \"dom da palavra\" para conseguir grandes ofertas literárias, sem ter medo de mentir e trapacear para obtê-las.\n\nEnquanto tenta fechar um acordo para publicar o livro do guia espiritual e guru de auto-ajuda Dr. Sinja, Jack descobre uma árvore Bodhi que brotou do nada em seu jardim. Ele descobre que tudo o que acontece com a árvore, ocorre com ele também, e aos poucos vai percebendo que a cada palavra que pronuncia (e também a cada palavra que escreve), uma folha cai, sendo que após a milésima folha cair, Jack morrerá."
   },
@@ -408,6 +409,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

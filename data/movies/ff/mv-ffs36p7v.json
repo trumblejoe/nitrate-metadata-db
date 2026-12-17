@@ -62,6 +62,7 @@
     "zh": "《貪婪》（英語：Greed）是一部1924年艾利·馮·史托洛海姆執導的美國無聲電影，改編自法蘭克·諾里斯1899年的小说《McTeague》。本片公映時票房和口碑皆失敗，但從1950年代起被視為史上最偉大的電影之一。"
   },
   "premise": {
+    "en": "At the turn of the century, McTeague, a giant of a man with curly blond hair, works in a California gold mine. He is prone to terrible fits of rage, and on the advice of his dying mother he decides to leave the mine and try his luck as assistant to a travelling dentist. Soon he opens his own practice in San Francisco, where his patients include Marcus and his girlfriend Trina. Maria, McTeague's cleaning woman, happens to sell Trina a lottery ticket.",
     "fr": "Au début du siècle, MacTeague, un colosse aux cheveux blonds et bouclés travaille dans une mine d'or de Californie. Il est sujet à de terribles crises de colère et sur les conseils de sa mère mourante, il décide de quitter la mine pour tenter sa chance en assistant un dentiste itinérant. Bientôt, il ouvre son propre cabinet à San Francisco et a pour client Marcus et sa petite amie Trina. Maria, la femme de ménage de MacTeague vend à l'occasion un billet de loterie à Trina."
   },
   "runtime_minutes": 140,
@@ -390,6 +391,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -102,6 +102,7 @@
     "zh": "《泰坦A.E.》（英語：Titan A.E.，直譯《泰坦A.E.》）是一部於2000年上映的美国科幻動畫電影，由唐·布鲁斯與Gary Goldman合導。"
   },
   "premise": {
+    "en": "In the year 3028, humanity makes a momentous breakthrough in terraforming: the project, named Titan, opens up extraordinary new possibilities. But the Drej, a race of alien creatures made of pure energy, see it instead as a threat to their supremacy, and in response they attack and destroy Earth, leaving only a handful of humans doomed to wander the cosmos.",
     "fr": "En l'an 3028, l'humanité fait une découverte capitale dans le domaine de la terraformation : ce projet, baptisé Titan, ouvre de nouvelles possibilités extraordinaires. Mais une race de créatures extraterrestres composées d'énergie pure, les Drej, y voient au contraire une menace pour leur suprématie et en réponse attaquent et détruisent la Terre, ne laissant qu'une poignée d'humains condamnés à errer dans le Cosmos."
   },
   "release_dates": [
@@ -421,6 +422,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

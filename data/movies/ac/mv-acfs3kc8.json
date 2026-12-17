@@ -53,6 +53,7 @@
     "th": "แฮปปี นิว เยียร์ (อังกฤษ: Happy New Year; ฮินดี: हैप्पी न्यू ईयर; บางครั้งมักย่อว่า HNY) เป็นภาพยนตร์แอ็คชั่นสุขนาฏกรรมแนวปล้นภาษาฮินดีของอินเดียปี ค.ศ. 2014 กำกับโดย ฟะราห์ ข่าน และอำนวยการสร้างโดย เคารี ข่าน ภายใต้บริษัท"
   },
   "premise": {
+    "en": "To avenge his father, wrongly sentenced to twelve years in prison, Charlie decides to steal diamonds entrusted to Charan Grover, the man responsible for his family's disgrace. For the job he assembles a band of misfits: Nandu, a drunk whose main talent seems to be vomiting on command; Tammy, a safecracking specialist; Jag, a former soldier and explosives expert; and Rohan, a young hacker.",
     "fr": "Afin de venger son père injustement condamné à douze ans de prison, Charlie décide de dérober des diamants confié à Charan Grover, responsable du déshonneur de sa famille. Pour cela il réunit une bande de « bras cassés » composée de Nandu, alcoolique dont la principale qualité semble être de vomir sur commande ; Tammy, spécialiste dans l'ouverture de coffre fort ; Jag, ancien militaire expert en explosif et Rohan, jeune pirate informatique."
   },
   "release_dates": [
@@ -321,6 +322,10 @@
     },
     "overview.th": {
       "source": "wikipedia:th"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

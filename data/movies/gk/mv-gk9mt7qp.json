@@ -76,6 +76,7 @@
     "zh": "《危機》（英語：The China Syndrome）是一部1979年的美國驚悚片，由詹姆斯·布列治執導，珍·芳達、積·林蒙及米高·德格拉斯等主演。本片与中国毫无关系，其英文片名“The China Syndrome”源自曾參與曼哈頓計劃的美國物理學家拉爾夫·拉普於1971年提出的“中国综合症”概念，大意為如果美國的核電廠發生不可挽救的爐芯熔解，灼熱的核燃料熔液會熔解一切物質並穿透地殼、地幔和地心，直達在地球上位於美國“下方”的中國（尽管中国的对极实际上是智利和阿根廷，且炉心融解并不会真的穿透地幔）。"
   },
   "premise": {
+    "en": "Kimberly Wells, a reporter for the American television station KXLA, is shooting a documentary at the Ventana nuclear power plant in Los Angeles.\n\nDuring the visit, while Kimberly, with her cameraman and sound recordist, is watching the plant's control room, the visitors witness a nuclear incident and see the staff scramble to bring it under control. Kimberly's cameraman, Richard Adams, secretly films the incident.",
     "fr": "Kimberley Wells, une journaliste employée par la chaîne de télévision américaine KXLA, tourne un documentaire à la centrale nucléaire « Ventana » de Los Angeles.\n\nAu cours de la visite, et alors que Kimberley, accompagnée de son cadreur et de son preneur de son, observe la salle des opérations de la centrale, les visiteurs deviennent les témoins d'un incident nucléaire, voyant comment le personnel de la salle s'active pour tenter d'en venir à bout. Le cadreur de Kimberley, Richard Adams, filme secrètement l'incident.",
     "pt": "Uma repórter e seu cinegrafista presenciam um estranho acontecimento em uma usina nuclear da Califórnia. Após a matéria feita por eles ter sido recusada pela emissora de televisão, começam a investigar o porquê do segredo em torno do assunto, com a ajuda de um engenheiro da usina que gradativamente toma consciência da gravidade da situação."
   },
@@ -407,6 +408,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

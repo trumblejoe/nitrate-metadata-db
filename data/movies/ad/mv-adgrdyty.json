@@ -60,6 +60,7 @@
     "zh": "《戴安娜》（英語：Diana）是奥利弗·西斯贝格在2013年執導的傳記片，内容是有關戴安娜王妃逝世前二年发生的事迹。"
   },
   "premise": {
+    "en": "The story of the last two years in the life of Diana Spencer, Princess of Wales, separated from Prince Charles, from 1995 until her death in 1997, as she lives through troubled love affairs played out in the British media with the Pakistani surgeon Hasnat Khan and the Egyptian billionaire Dodi Al-Fayed.",
     "fr": "L'histoire des deux dernières années de la vie de la princesse de Galles Diana Spencer, séparée du prince Charles, de 1995 à sa mort en 1997, vivant des amours contrariés et médiatisés au Royaume-Uni avec le chirurgien pakistanais Hasnat Khan et le milliardaire égyptien Dodi Al-Fayed.",
     "pt": "O filme biográfico foca nos dois últimos anos de sua vida depois que ela se divorciou do príncipe Charles. Suas relações com o cirurgião cardíaco Hasnat Khan e Dodi Fayed Também são narrados.\n\nEle também fornece os detalhes sobre como a princesa e Khan se conheceram."
   },
@@ -453,6 +454,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

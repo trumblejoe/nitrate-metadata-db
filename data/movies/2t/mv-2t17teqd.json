@@ -80,6 +80,7 @@
     "zh": "《別闖陰陽界》（英語：Flatliners）是一部1990年美國科幻心理恐怖片，故事描述五名醫學院學生為了探索「死亡之後是否存在意識」，輪流進行短暫心跳停止的實驗（flatlining），再由同伴搶救復甦，以親身體驗瀕死狀態。"
   },
   "premise": {
+    "en": "Five brilliant medical students, led by the charismatic Nelson Wright, embark on a perilous experiment. They want to induce temporary cardiac arrest to explore the mysteries of near-death, before reviving one another with defibrillators.\n\nWhat begins as scientific curiosity quickly turns into a nightmare. While the first experiments seem successful, the participants find their daily lives invaded by inexplicable phenomena, as each of them comes face to face with ghosts from their past.",
     "fr": "Cinq brillants étudiants en médecine, menés par le charismatique Nelson Wright, se lancent dans une expérience périlleuse. Ils veulent provoquer des arrêts cardiaques temporaires pour explorer les mystères de la mort imminente, avant de se réanimer mutuellement à l'aide de défibrillateurs.\n\nCe qui commence comme une curiosité scientifique tourne rapidement au cauchemar. Alors que les premières expériences semblent concluantes, les participants voient leur quotidien envahi par des phénomènes inexplicables, chacun étant confronté à des fantômes de son passé.",
     "pt": "Cinco estudantes de medicina decidem realizar experiências científicas, em si próprios, no intuito de determinar se há algo além da morte. Clinicamente mortos, cada um, a sua vez, passa a vivenciar lembranças traumáticas do passado, antes de serem reanimados por seus colegas."
   },
@@ -371,6 +372,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

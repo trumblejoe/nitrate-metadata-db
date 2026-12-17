@@ -121,6 +121,7 @@
     "uk": "Дім великої матусі 3: Який батько, такий син (англ. Big Mommas: Like Father, Like Son) — американська кінокомедія 2011 року. Третій та останній фільм у серії про «Велику матусю» — персонажа у якого переодягається для прикриття агент ФБР Малкольм Тернер. Перший фільм вийшов у 2000 році, другий — у 2006."
   },
   "premise": {
+    "en": "FBI agent Malcolm Turner is thrilled to learn that his stepson, Trent Pierce, has been accepted to Duke University. But Trent, who dreams of making it as a rapper under the name \"Prodi-G\", would rather Malcolm sign a recording contract for him, since he is still a minor. When Malcolm refuses, Trent's friends urge him to catch Malcolm on the job and get his signature by force.",
     "fr": "L’agent du FBI Malcolm Turner est ravi d’apprendre que son beau-fils, Trent Pierce, a été accepté à l’université de Duke. Mais Trent, qui rêve de percer dans le rap sous le pseudonyme “Prodi-G”, préfère que Malcolm signe un contrat d’enregistrement pour lui, étant encore mineur. Lorsque Malcolm refuse, les amis de Trent l’encouragent à le surprendre sur le terrain pour obtenir sa signature de force."
   },
   "release_dates": [
@@ -431,6 +432,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

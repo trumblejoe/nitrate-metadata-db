@@ -66,6 +66,7 @@
     "zh": "《鸟人》（英語：Birdy，香港译《追鸟》）是1984年由亞倫·帕克執導、馬修·莫汀與尼古拉斯·基治主演的一齣電影，它改編自William Wharton 的一本同名小說（Birdy）。故事講述兩名在學校相識並陸續到越南服兵役的朋友－Birdy （莫汀）和Al（基治）。Birdy原本已對鳥兒有妨礙性迷戀，他在越南的經歷將他更推到邊緣。當他從戰爭中回來時被送到精神病院作評估，他的朋友Al陪伴著他並試圖打開他的心窗。電視中有很多美國1960年代關於他們童年時一起生活的倒敘。"
   },
   "premise": {
+    "en": "Birdy (Modine) and Al (Cage) become friends at school and go on to serve in the Vietnam War. Birdy already has a disturbing fixation with birds, and his experiences in Vietnam push him further over the edge: when he returns from the war, he is sent to a psychiatric hospital for evaluation, and Al stays with him to try to help before it is too late, in a last attempt to bring Birdy back to reality. Al is a casualty of the war too, his face damaged and covered in bandages. He is about to be separated from Birdy, leaving him alone and lost inside his own mind.",
     "fr": "Deux amis d'enfance reviennent de la guerre du Vietnam marqués à jamais : Birdy entame un long séjour à l'hôpital et ne sort plus de son mutisme. Prostré, isolé, il passe des heures à fixer le ciel et à rêver de pouvoir voler comme un oiseau. De son côté, son ami Al, gravement blessé au visage lors des combats, décide alors d'entrer dans son jeu pour l'aider à retrouver ses esprits...",
     "pt": "A história é sobre dois amigos, Birdy (Modine) e Al (Cage), que tornam-se amigos na escola e vão servir durante a guerra do Vietnã . Birdy já tem uma fixação perturbadora com aves e suas experiências no Vietnã vão empurrá-lo ao longo da história: quando ele retorna da guerra, ele é enviado para um hospital psiquiátrico para a avaliação e seu amigo Al fica com ele para tentar ajudá-lo antes que seja tarde demais, como uma última tentativa de trazer Birdy de volta à realidade. Al também é uma vítima da guerra, o rosto danificado e coberto de ataduras. Ele vai ser separado de Birdy, deixando-o sozinho e perdido dentro de sua mente."
   },
@@ -365,6 +366,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

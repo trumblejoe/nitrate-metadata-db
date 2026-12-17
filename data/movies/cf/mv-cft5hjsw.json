@@ -57,6 +57,7 @@
     "sv": "Rio Grande är en amerikansk westernfilm från 1950, regisserad av John Ford. Filmen är baserad på novellen Mission With No Record av James Warner Bellah som publicerades i The Saturday Evening Post den 27 september 1947."
   },
   "premise": {
+    "en": "In 1879, a U.S. cavalry patrol returns to its home garrison in Texas, battered after a fight with Indians. Its commander, Lieutenant Colonel Kirby Yorke (John Wayne), is furious at not having been able to pursue the enemy, who have taken refuge in Mexico across the Rio Grande. Soon another problem arises: his son Jefferson (Claude Jarman Jr.), who he learns has failed the entrance exam for West Point, has enlisted as a private in the very regiment he commands. Shortly afterward, Kirby Yorke's wife and young Jefferson's mother, Kathleen (Maureen O'Hara), arrives at the fort determined to get her son out of the army.",
     "fr": "En 1879, une patrouille de la cavalerie américaine rentre dans sa garnison d'attache au Texas, mal en point après avoir livré combat contre des Indiens. Le lieutenant-colonel Kirby Yorke (John Wayne) qui la commande, enrage de n’avoir pu poursuivre l’ennemi qui s’est réfugié au Mexique, de l’autre côté du Rio Grande. Bientôt une autre difficulté survient. En effet, son fils Jefferson (Claude Jarman Jr..), dont il apprend l’échec à l'examen d’entrée à West Point, est entré dans le régiment qu'il commande en tant que simple soldat. Peu après, l'épouse de Kirby Yorke et mère du jeune Jefferson Yorke, Kathleen (Maureen O'Hara) arrive au fort avec la détermination d'arracher son fils à l'armée."
   },
   "runtime_minutes": 103,
@@ -364,6 +365,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

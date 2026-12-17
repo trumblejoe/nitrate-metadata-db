@@ -91,6 +91,7 @@
     "zh": "《上班一条虫》（英語：Office Space）是一部1999年的美国讽刺黑色喜剧电影，由麥克·賈吉编剧和執導。 電影讽刺一家典型的1990年代软件公司的工作生活，片中聚焦於少数厌倦工作的人。它由朗‧李文斯頓、詹妮弗·安妮斯顿、蓋瑞·科爾、斯蒂芬·鲁特、大卫·赫尔曼、阿杰·奈杜和迪德里希·巴德主演。"
   },
   "premise": {
+    "en": "Peter is an IT worker at a large software company, Initech, and his life is pure routine: traffic jams, his boss, days in a cubicle, pointless memos and reports. Threatened by two consultants and their layoffs, and after a session with a hypnotist leaves him completely relaxed, he and his friends and co-workers Michael Bolton and Samir hatch a scheme to rob the company with a computer virus.",
     "fr": "Peter est cadre informatique dans une grande société de développement logiciel (Initech) et sa vie n'est que routine : les bouchons, son boss, la journée dans un bureau à cloisons, les mémos et rapports ineptes, etc. Menacé par deux consultants et leur plan social, et après avoir consulté un hypnotiseur l'ayant rendu totalement cool, il élabore avec ses amis et collègues de travail Michael Bolton et Samir une arnaque pour voler l'entreprise à l'aide d'un virus informatique.",
     "pt": "Peter está fazendo terapia devido ao estresse no trabalho e descobre que o cotidiano é o seu problema. Ele resolve então largar o emprego, para isso começa a sabotar seu trabalho, mas suas atitudes o levam a ser promovido."
   },
@@ -423,6 +424,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"
