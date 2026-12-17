@@ -24,6 +24,17 @@
     "zh": "尤西比奥·拉扎罗",
     "zh-Hant": "尤西比奧・拉薩羅"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Eusebio Lazaro"
+    },
+    {
+      "lang": "ru",
+      "name": "Лазаро, Эусебио"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1942",
   "birth_place": "Cartagena",
   "external_ids": {
@@ -35,7 +46,7 @@
     {
       "source": "wikidata",
       "id": "Q5852304",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-17"
     }
   ],
   "provenance": {
@@ -52,6 +63,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -118,6 +132,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
