@@ -1901,38 +1901,6 @@
       }
     },
     {
-      "id": "ep-z2q5w62v",
-      "title": {
-        "en": "A League of Their Own"
-      },
-      "overview": {
-        "en": "When the Watchtower has a sudden power drain, the Justice League recruits Static to jump start their station before it reenters the atmosphere. Unbeknownst to either Static or Gear, the power drain also releases Brainiac from his confinement. Static and Gear manage to bring Brainiac down, but he escapes and possesses Gear and the Justice League."
-      },
-      "aired": "2003-03-01",
-      "kind": "special",
-      "sources": [
-        {
-          "source": "wikipedia:en",
-          "id": "List of Justice League episodes",
-          "retrieved": "2026-12-15"
-        }
-      ],
-      "provenance": {
-        "aired": {
-          "source": "wikipedia:en"
-        },
-        "kind": {
-          "source": "wikipedia:en"
-        },
-        "overview.en": {
-          "source": "wikipedia:en"
-        },
-        "title.en": {
-          "source": "wikipedia:en"
-        }
-      }
-    },
-    {
       "id": "ep-gg7y5n8w",
       "title": {
         "en": "Fallen Hero"
@@ -1972,13 +1940,45 @@
       "overview": {
         "en": "When the Watchtower has a sudden power drain, the Justice League recruits Static to jump start their station before it reenters the atmosphere. Unbeknownst to either Static or Gear, the power drain also releases Brainiac from his confinement. Static and Gear manage to bring Brainiac down, but he escapes and possesses Gear and the Justice League."
       },
+      "aired": "2003-03-01",
+      "kind": "special",
+      "sources": [
+        {
+          "source": "wikipedia:en",
+          "id": "List of Justice League episodes",
+          "retrieved": "2026-12-17"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "wikipedia:en"
+        },
+        "kind": {
+          "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "wikipedia:en"
+        },
+        "title.en": {
+          "source": "wikipedia:en"
+        }
+      }
+    },
+    {
+      "id": "ep-f4qrwkjt",
+      "title": {
+        "en": "A League of Their Own"
+      },
+      "overview": {
+        "en": "When the Watchtower has a sudden power drain, the Justice League recruits Static to jump start their station before it reenters the atmosphere. Unbeknownst to either Static or Gear, the power drain also releases Brainiac from his confinement. Static and Gear manage to bring Brainiac down, but he escapes and possesses Gear and the Justice League."
+      },
       "aired": "2003-03-08",
       "kind": "special",
       "sources": [
         {
           "source": "wikipedia:en",
           "id": "List of Justice League episodes",
-          "retrieved": "2026-12-15"
+          "retrieved": "2026-12-17"
         }
       ],
       "provenance": {
@@ -2004,8 +2004,8 @@
         {
           "number": 0,
           "episodes": [
-            "ep-z2q5w62v",
             "ep-e728h48b",
+            "ep-f4qrwkjt",
             "ep-gg7y5n8w"
           ]
         },
@@ -2073,11 +2073,11 @@
         "ep-e728h48b": {
           "airs_after_season": 1
         },
+        "ep-f4qrwkjt": {
+          "airs_after_season": 1
+        },
         "ep-gg7y5n8w": {
           "airs_after_season": 2
-        },
-        "ep-z2q5w62v": {
-          "airs_after_season": 1
         }
       }
     }
@@ -2106,12 +2106,12 @@
     {
       "source": "wikipedia:en",
       "id": "Justice League (TV series)",
-      "retrieved": "2026-12-15"
+      "retrieved": "2026-12-17"
     },
     {
       "source": "wikipedia:en",
       "id": "List of Justice League episodes",
-      "retrieved": "2026-12-15"
+      "retrieved": "2026-12-17"
     },
     {
       "source": "wikipedia:es",
