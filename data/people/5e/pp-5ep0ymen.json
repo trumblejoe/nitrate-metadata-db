@@ -20,17 +20,25 @@
   "gender": "male",
   "birth_date": "1989-04-13",
   "external_ids": {
+    "imdb": "nm5695737",
+    "tmdb": "2130205",
     "wikidata": "Q102362193"
   },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q102362193",
-      "retrieved": "2026-12-13"
+      "retrieved": "2026-12-17"
     }
   ],
   "provenance": {
     "birth_date": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
       "source": "wikidata"
     },
     "external_ids.wikidata": {
