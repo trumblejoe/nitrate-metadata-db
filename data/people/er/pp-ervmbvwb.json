@@ -1,0 +1,81 @@
+{
+  "id": "pp-ervmbvwb",
+  "name": {
+    "en": "Joe Bird",
+    "he": "ג'ו בירד",
+    "it": "Joe Bird"
+  },
+  "gender": "male",
+  "birth_date": "2007-04-08",
+  "birth_place": "Liverpool",
+  "biography": {
+    "en": "Joe Bird (born April 8, 2007) is a British-Australian actor. He is best known for his starring roles in the horror films Talk to Me (2022) and Leviticus (2026), the latter of which earned him a nomination for the AACTA Award for Best Actor in a Leading Role."
+  },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Joe Bird Sundance 2026.jpg",
+      "license": "CC BY 4.0",
+      "author": "Janeirohy",
+      "width": 2685,
+      "height": 3758
+    }
+  ],
+  "external_ids": {
+    "imdb": "nm12480921",
+    "tmdb": "3047804",
+    "wikidata": "Q130210684"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q130210684",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Joe Bird Sundance 2026.jpg",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Joe Bird (actor)",
+      "retrieved": "2026-12-18"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.he": {
+      "source": "wikidata"
+    },
+    "name.it": {
+      "source": "wikidata"
+    }
+  }
+}
