@@ -18,7 +18,8 @@
     "ru": "Уэбб Смит"
   },
   "gender": "male",
-  "birth_date": "1895-01-18",
+  "birth_date": "1887-01-18",
+  "death_date": "1951",
   "external_ids": {
     "imdb": "nm0810324",
     "tmdb": "5456",
@@ -28,11 +29,14 @@
     {
       "source": "wikidata",
       "id": "Q3566990",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-18"
     }
   ],
   "provenance": {
     "birth_date": {
+      "source": "wikidata"
+    },
+    "death_date": {
       "source": "wikidata"
     },
     "external_ids.imdb": {
