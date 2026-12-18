@@ -1,0 +1,40 @@
+{
+  "id": "pp-1jvk4thr",
+  "name": {
+    "en": "Kayla Fallon",
+    "ru": "Кайла Фэллон"
+  },
+  "gender": "female",
+  "external_ids": {
+    "imdb": "nm7549368",
+    "tmdb": "1544737",
+    "wikidata": "Q111718131"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q111718131",
+      "retrieved": "2026-12-18"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.ru": {
+      "source": "wikidata"
+    }
+  }
+}
