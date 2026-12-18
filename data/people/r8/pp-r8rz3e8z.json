@@ -1,0 +1,59 @@
+{
+  "id": "pp-r8rz3e8z",
+  "name": {
+    "en": "Anna Garcia",
+    "fr": "Anna Garcia"
+  },
+  "gender": "female",
+  "birth_date": "1995",
+  "birth_place": "Beverly Hills",
+  "biography": {
+    "en": "Anna Garcia (born November 29, 1995) is an American comedian and actress. She has acted in the television series Superstore, Hacks, It's Always Sunny in Philadelphia, Party Down, Very Important People, and The Rookie. Her film debut was in the Greg Berlanti film Fly Me to the Moon."
+  },
+  "external_ids": {
+    "imdb": "nm8723998",
+    "tmdb": "2581283",
+    "wikidata": "Q130548628"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q130548628",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Anna Garcia",
+      "retrieved": "2026-12-18"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.fr": {
+      "source": "wikidata"
+    }
+  }
+}
