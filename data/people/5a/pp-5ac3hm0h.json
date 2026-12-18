@@ -1,0 +1,73 @@
+{
+  "id": "pp-5ac3hm0h",
+  "name": {
+    "en": "Alex Campbell"
+  },
+  "gender": "male",
+  "birth_date": "1984-05-04",
+  "birth_place": "Toronto",
+  "biography": {
+    "en": "Alex Campbell (born May 4, 1984) is a Canadian actor and drummer. He is known for playing Emil Hoffman in the television drama Little Men (1998–1999), for roles in the films Don't Say a Word (2001) and Dreamcatcher (2003), and for his starring role in the black comedy Siblings (2004)."
+  },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Alex Campbell (actor).png",
+      "license": "CC BY-SA 4.0",
+      "author": "Sahira Sepp",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "external_ids": {
+    "imdb": "nm0132183",
+    "tmdb": "1234119",
+    "wikidata": "Q142209790"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q142209790",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Alex Campbell (actor).png",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Alex Campbell (actor)",
+      "retrieved": "2026-12-18"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
