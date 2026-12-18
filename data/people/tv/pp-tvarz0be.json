@@ -1,0 +1,44 @@
+{
+  "id": "pp-tvarz0be",
+  "name": {
+    "en": "Clara Read",
+    "nl": "Clara Read",
+    "ru": "Клара Рид"
+  },
+  "gender": "female",
+  "external_ids": {
+    "imdb": "nm7731246",
+    "tmdb": "1700998",
+    "wikidata": "Q105037736"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q105037736",
+      "retrieved": "2026-12-18"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.nl": {
+      "source": "wikidata"
+    },
+    "name.ru": {
+      "source": "wikidata"
+    }
+  }
+}
