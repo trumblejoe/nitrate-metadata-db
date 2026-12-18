@@ -1,0 +1,66 @@
+{
+  "id": "pp-4cq1npmn",
+  "name": {
+    "en": "Alvise Rigo",
+    "es": "Alvise Rigo",
+    "it": "Alvise Rigo"
+  },
+  "gender": "male",
+  "birth_date": "1992-12-12",
+  "birth_place": "Venice",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Alvise Rigo-61252.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Harald Krichel",
+      "width": 1209,
+      "height": 1814
+    }
+  ],
+  "external_ids": {
+    "imdb": "nm14261272",
+    "wikidata": "Q133865690"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q133865690",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Alvise Rigo-61252.jpg",
+      "retrieved": "2026-12-18"
+    }
+  ],
+  "provenance": {
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.es": {
+      "source": "wikidata"
+    },
+    "name.it": {
+      "source": "wikidata"
+    }
+  }
+}
