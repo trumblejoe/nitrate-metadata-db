@@ -1,0 +1,62 @@
+{
+  "id": "pp-pcmf05e2",
+  "name": {
+    "ru": "Троэльс Мунк"
+  },
+  "gender": "male",
+  "birth_date": "1944-10-19",
+  "death_date": "2023-06-23",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Hodja fra Pjort 04.jpg",
+      "license": "CC BY 3.0",
+      "author": "Gudmund Thai",
+      "width": 5457,
+      "height": 3638
+    }
+  ],
+  "external_ids": {
+    "imdb": "nm0612929",
+    "tmdb": "1127466",
+    "wikidata": "Q12343372"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q12343372",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Hodja fra Pjort 04.jpg",
+      "retrieved": "2026-12-18"
+    }
+  ],
+  "provenance": {
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "death_date": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
+    },
+    "name.ru": {
+      "source": "wikidata"
+    }
+  }
+}
