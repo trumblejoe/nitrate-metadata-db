@@ -22,6 +22,16 @@
   "gender": "male",
   "birth_date": "1959-12-04",
   "birth_place": "Heidelberg",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Nico Hofmann 2.jpg",
+      "license": "CC BY 3.0",
+      "author": "UFA FICTION",
+      "width": 997,
+      "height": 1500
+    }
+  ],
   "external_ids": {
     "imdb": "nm0389386",
     "tmdb": "10895",
@@ -32,6 +42,11 @@
       "source": "wikidata",
       "id": "Q1985940",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Nico Hofmann 2.jpg",
+      "retrieved": "2026-12-18"
     }
   ],
   "provenance": {
@@ -52,6 +67,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"
