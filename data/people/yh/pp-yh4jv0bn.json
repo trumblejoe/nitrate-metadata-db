@@ -21,6 +21,17 @@
     "sv": "Sebastian Rudolph",
     "zh": "塞巴斯蒂安·儒道夫"
   },
+  "other_names": [
+    {
+      "lang": "ru",
+      "name": "Рудольф, Себастьян"
+    },
+    {
+      "lang": "zh",
+      "name": "塞巴斯蒂安·鲁道夫"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1968-10-21",
   "birth_place": "Berlin",
   "external_ids": {
@@ -32,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q1743761",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-18"
     }
   ],
   "provenance": {
@@ -49,6 +60,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -106,6 +120,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
