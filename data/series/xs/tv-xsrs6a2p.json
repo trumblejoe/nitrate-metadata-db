@@ -10260,11 +10260,18 @@
         "imdb": "tt0653947",
         "wikidata": "Q114473297"
       },
+      "credits": [
+        {
+          "person": "pp-e09xdjn0",
+          "role": "guest_star",
+          "character": "Nurse Bruce"
+        }
+      ],
       "sources": [
         {
           "source": "wikidata",
           "id": "Q114473297",
-          "retrieved": "2026-12-12"
+          "retrieved": "2026-12-18"
         },
         {
           "source": "wikipedia:en",
@@ -10274,6 +10281,9 @@
       ],
       "provenance": {
         "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
           "source": "wikidata"
         },
         "external_ids.imdb": {
