@@ -74,6 +74,7 @@
     "zh": "《全面失控》（英語：Red Planet）是一部2000年科幻片，由安東尼·霍夫曼（Antony Hoffman）執導，查克·費瑞爾與強納森·萊姆金編劇，故事最初由費瑞爾發想。本片設定在2050年代的未來，人類在地球上面臨滅絕危機，因而採用火星地球化來因應。方·基默、凱莉-安·摩絲、湯姆·塞茲摩爾、本杰明·布拉特、西蒙·贝克與泰倫斯·史坦普飾演首批載人火星任務的成員，前去調查氧氣生成計畫失敗的原因。"
   },
   "premise": {
+    "en": "In 2057, with the Earth facing an ecological crisis caused by pollution and overpopulation, automated interplanetary missions are sent to Mars to set up outposts and seed algae to oxygenate the planet, which has become humanity's last hope. NASA decides to send the first human expedition to Mars to investigate the reasons for a sudden drop in oxygen levels that threatens the terraforming project. The crew of Mars-1 is made up of Commander Kate Bowman, pilot Santen, systems engineer Gallagher, geneticist Burchenal, philosopher Chantilas and terraforming scientist Pettengill.",
     "fr": "En 2057, face à une Terre menacée par une crise écologique en raison de la pollution et de la surpopulation, des missions interplanétaires automatisées sont envoyées sur Mars pour y installer des postes avancés et semer des algues afin d'oxygéner cette planète qui est devenue l'ultime salut de l'humanité. La NASA décide d'envoyer la première expédition humaine sur Mars pour enquêter sur les raisons d'une baisse subite du taux d'oxygène risquant de mettre en péril le projet de terraformation. L'équipage de Mars-1 est composé du commandant Kate Bowman, du pilote Santen, de l'ingénieur systèmes Gallagher, du généticien Burchenal, du philosophe Chantilas et du scientifique Pettengil spécialisé dans la terraformation.",
     "pt": "Em um futuro apocalíptico, no ano de 2045, a Terra enfrenta uma crise ecológica, como consequência da poluição e da superpopulação. Entretanto, têm missões interplanetárias à Marte, com o objetivo de produzir algas na primeira etapa de terraformação do planeta vermelho. Doze anos depois, quando a quantidade de oxigênio produzido pelas algas tem uma queda inexplicável, a tripulação da Mars-1 é enviada para verificar o que causou a queda nos níveis de oxigênio e assim continuar a missão de terraformação do planeta vermelho para a futura colonização humana."
   },
@@ -340,6 +341,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

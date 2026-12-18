@@ -74,6 +74,7 @@
     "zh": "《火箭手》（英語：The Rocketeer）是一部1991年上映的美国超级英雄历险电影，由乔·庄斯顿执导，華特迪士尼影業制作，根据戴夫·史蒂文斯的同名漫画书改编。主要演员包括比利·坎贝尔、詹妮弗·康纳利、艾伦·阿金、提摩西·道尔顿、保羅·索維諾和汀尼·罗恩·泰勒。电影的背景是在1938年的洛杉矶，讲述了一位特技飞行员克利夫·塞科德发现一个可以让他飞起来的飞行包裹的故事。他的英雄事迹随后引起了霍华德·休斯、联邦调查局及纳粹党的注意。"
   },
   "premise": {
+    "en": "After a plane crash caused by a shootout between gangsters and the FBI, young pilot Cliff Secord finds a top-secret prototype jet pack hidden by one of the crooks. Taking on the identity of the Rocketeer, Cliff runs into all kinds of villains, led by a Hollywood actor, Neville Sinclair, who is really a Nazi spy. During an air show, Cliff uses the rocket to save a friend from an accident, and the public starts calling him the Rocketeer. With his picture on the front page of every newspaper, Cliff is pursued by the FBI, gangsters and German spies, who kidnap his girlfriend, Jenny, forcing Cliff to rescue her. The young pilot faces all sorts of obstacles as he tries to defeat his enemies, who are eager to use the jet pack in their plans for world conquest.",
     "fr": "En 1938 à Los Angeles, le gang d'Eddie Valentine vole un prototype de réacteur dorsal au magnat de l'aviation Howard Hughes. La police les poursuit et le conducteur s'arrête dans un hangar d'avions et cache l'objet dans le cockpit d'un biplan. Le monoplan Gee Bee Z du pilote et cascadeur aérien Cliff Secord est détruit, ce qui ruine sa carrière de pilote de course aérienne. On apprend que le gang a été embauché par la star de cinéma Neville Sinclair qui envoie son homme de main Lothar interroger le conducteur blessé pour retrouver le jet pack perdu. Pendant ce temps, Cliff et son mécanicien Peevy, le trouvent et commencent à le tester.",
     "pt": "O jovem piloto Cliff Secord acaba encontrando, após sofrer um acidente aéreo em função de um tiroteio entre gângsters e o FBI, um protótipo ultra-secreto de um propulsor a jato escondido por um dos bandidos. Assumindo a identidade de Rocketeer, Cliff encontra todo o tipo de vilão, liderados por um ator de Hollywood, Neville Sinclair, que na verdade é um espião à serviço dos nazistas. Durante um vôo de exibição, Cliff usa o foguete para salvar um amigo de um acidente, passando a ser chamado de \"Rocketeer\" pelo público. Com sua foto nas primeiras páginas de todos os jornais, Cliff passa a ser perseguido pelo FBI, por gângsters e por espiões alemães, que sequestram Jenny, sua namorada, forçando Cliff a resgatá-la. O jovem piloto enfrentará diversas dificuldades para tentar derrotar seus adversários, que estão ansiosos em usar a mochila a jato para seus planos de conquista mundial."
   },
@@ -441,6 +442,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

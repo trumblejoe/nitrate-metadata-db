@@ -50,6 +50,7 @@
     "vi": "World's Greatest Dad là một bộ phim hài Mỹ phát hành năm 2009, đạo diễn bởi Bobcat Goldthwait. Nhân vật chính của phim do diễn viên Robin Williams thể hiện."
   },
   "premise": {
+    "en": "Lance Clayton is a single father and high-school English teacher who dreams of becoming a famous writer, but publishers have rejected his previous novels. His 15-year-old son, Kyle, is a sex-obsessed misanthrope who does poorly in class and attends the school where Lance teaches an unpopular poetry class.",
     "es": "Lance Clayton es un padre soltero y profesor de lengua inglesa de secundaria que sueña con convertirse en un escritor famoso, pero sus novelas anteriores han sido rechazadas por las editoriales. Su hijo de 15 años, Kyle, es un misántropo obsesionado con el sexo y con bajo rendimiento académico, que estudia en la escuela donde Lance enseña una impopular clase de poesía."
   },
   "release_dates": [
@@ -297,6 +298,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

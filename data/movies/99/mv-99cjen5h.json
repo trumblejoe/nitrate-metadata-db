@@ -101,6 +101,7 @@
     "uk": "«Поліцейський» («Un flic») — французько-італійський художній фільм 1972 року, знятий режисером Жан-П'єром Мельвілем, з Аленом Делоном і Катрін Денев у головних ролях."
   },
   "premise": {
+    "en": "The film opens with an epigraph from Eugène-François Vidocq: \"The only feelings that man has ever been able to inspire in a policeman are ambiguity and derision...\"",
     "fr": "Une citation d'Eugène-François Vidocq est placée en exergue du film : « Les seuls sentiments que l'homme ait jamais été capable d'inspirer au policier sont l'ambiguïté et la dérision… »",
     "pt": "Dois homens, um policial e o outro ladrão internacional, são amigos pessoais e rivais pelo amor de uma bela mulher."
   },
@@ -446,6 +447,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

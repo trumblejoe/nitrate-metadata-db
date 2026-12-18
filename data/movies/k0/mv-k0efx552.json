@@ -131,6 +131,7 @@
     "zh": "《一夜狂欢》（英語：A Hard Day's Night）是一部1964年的英国黑白音樂喜剧电影，在“披头士狂热”的高峰期由理查德·莱斯特导演，披头士乐队主演。本片编剧为阿伦·欧文，原版由美联公司发行。这部电影描写了乐队生活中的几天，被认为是史上最好、最有影响力的音乐电影之一。"
   },
   "premise": {
+    "en": "1964. With Beatlemania raging across England, the Beatles are due in London to play on a television show. The film follows three days in the lives of John, Paul, George and Ringo, who set off mass hysteria wherever they go: on the train, in the street, at a club, in rehearsal and on stage. To get to the studio, the band must overcome a host of obstacles: Norm, their highly anxious manager; Paul's hot-tempered, unruly grandfather; and, of course, hordes of screaming fans.",
     "fr": "1964. Alors que la Beatlemania fait rage en Angleterre, les Beatles sont attendus à Londres pour jouer dans une émission de télévision. Trois jours dans la vie de John, Paul, George et Ringo, qui déclenchent partout où ils passent des phénomènes d'hystérie collective. On les suit successivement dans le train, dans la rue, dans un club, en répétition ou en concert. Pour arriver aux studios, les musiciens vont devoir affronter tout un tas d’obstacles : Norm, leur manager hyper-anxieux, le grand-père de Paul au tempérament colérique et insoumis et, bien sûr, des hordes de fans hystériques."
   },
   "runtime_minutes": 87,
@@ -479,6 +480,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

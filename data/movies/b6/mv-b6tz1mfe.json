@@ -74,6 +74,7 @@
     "uk": "«Я кроку́ю по Москві» (рос. Я шагаю по Москве) — фільм радянського кінорежисера Георгія Данелії."
   },
   "premise": {
+    "en": "The film opens with a famous scene at a Moscow airport, where a young man on the tarmac comes across a girl doing a few dance steps. \"Are you arriving or leaving?\" he asks. \"I'm waiting for someone,\" she replies. \"Who?\" \"My husband.\" \"Lucky man!\"\n\nThe girl advises him to get married so that he can be just as happy.",
     "fr": "Le film commence par une scène célèbre à l'aéroport de Moscou, où un garçon sur le tarmac croise une jeune fille esquissant des pas de danse : « Tu atterris ou tu décolles ? » lui demande-t-il, « J'attends quelqu'un » répond-elle. « Qui donc ? » « Mon mari ». « Heureux homme ! »\n\nLa jeune fille lui conseille de se marier pour être aussi heureux."
   },
   "release_dates": [
@@ -302,6 +303,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

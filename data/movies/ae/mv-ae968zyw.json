@@ -58,6 +58,7 @@
     "uk": "«Джо Кідд» (англ. Joe Kidd) — американський ревізіоністський вестерн 1972 року з Клінтом Іствудом та Робертом Дювалем у головних ролях, знятий режисером Джоном Стерджесом за сценарієм Елмора Леонарда. Фільм розповідає про колишнього мисливця за головами, якого багатий землевласник Френк Гарлан наймає вистежити мексиканського революціонера Луїса Чаму, що бореться за земельну реформу."
   },
   "premise": {
+    "en": "In the early 1900s, Joe Kidd (Clint Eastwood), a former bounty hunter, is in jail for hunting on Indian land and causing trouble in the town of Sinola. Mexican revolutionary Luis Chama (John Saxon) is behind an uprising against the local landowners, who have been driving out the residents and settlers.\n\nKidd is invited to join a posse, funded by wealthy landowner Frank Harlan (Robert Duvall), to capture Chama, but turns it down so as not to get involved. Harlan insists, and Kidd finally takes the job after learning that Chama's gang has raided his land and attacked one of his employees.",
     "es": "En la ciudad de Sinola, en Nuevo México, a principios del siglo XX, Joe Kidd, un ex cazarrecompensas descontento, está en la cárcel por cazar en tierras indígenas y alterar la paz. El bandido/revolucionario mexicano Luis Chama ha organizado una revuelta campesina contra los terratenientes locales que están expulsando a los pobres de sus tierras ancestrales y asaltan el palacio de justicia de la ciudad.",
     "fr": "Dans les années 1900, au Nouveau-Mexique, Joe Kidd, un ancien chasseur de primes fraîchement libéré de prison, est engagé par un puissant propriétaire, Frank Harlan, pour débusquer Luis Chama qui aide les petits propriétaires mexicains face aux colons américains qui s'approprient leurs terres. Dégoûté par les méthodes d'Harlan, Kidd passe dans le camp de Chama.",
     "pt": "No início dos anos 1900, Joe Kidd (Clint Eastwood), um antigo caçador de recompensas está preso por caçar em terra indígena e causar problemas na cidade de Sinola. O revolucionário mexicano Luis Chama (John Saxon) está por trás de uma revolta contra os fazendeiros locais, que têm expulsado os moradores e colonos.\n\nKidd é convidado para um grupamento - financiado pelo rico fazendeiro Frank Harlan (Robert Duvall) - para capturar Chama, mas rejeita a proposta para não envolver-se na questão. Harlan insiste e Kidd finalmente aceita a missão, após saber que a gangue de Chama invadiu suas terras e atacou um de seus empregados."
@@ -384,6 +385,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

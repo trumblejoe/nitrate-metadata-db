@@ -65,6 +65,7 @@
     "zh": "《纽约的一个雨天》（英語：A Rainy Day in New York，香港译《情迷纽约下雨天》，台湾译《雨天·纽约》）是2019年美国爱情喜剧，由伍迪·艾伦执导编剧，提摩西·夏勒梅、艾丽·范宁、赛琳娜·戈麦斯、裘德·洛、狄亞哥·盧納和李佛·薛伯联袂出演。影片讲述大学生威爾斯周末在家乡纽约旅游时，与同在纽约采访著名电影导演的女友进一步发展恋爱关系的故事。"
   },
   "premise": {
+    "en": "Two young people, Ashleigh and Gatsby, arrive in New York for a weekend in which nothing will go as planned.\n\nAshleigh, who works on a student newspaper, has landed an interview with Roland Pollard, a film director she admires. Gatsby, the son of wealthy New Yorkers, wants to use the trip to show her Manhattan, and books a fine hotel overlooking Central Park. He has, after all, a large sum of money he won gambling.",
     "fr": "Deux jeunes gens, Ashleigh et Gatsby, débarquent à New York pour un week-end pendant lequel rien ne se passera comme prévu.\n\nAshleigh, qui travaille au sein d'un journal étudiant, a décroché une interview avec Roland Pollard, un réalisateur de cinéma qu'elle admire. Gatsby, fils de riches New-Yorkais, veut en profiter pour lui faire découvrir Manhattan, et réserve dans un bel hôtel avec vue sur Central Park. Il dispose en effet d'une somme d'argent importante qu'il a gagnée au jeu.",
     "pt": "Dois jovens chegam a Nova Iorque para um fim de semana onde se encontram com um mau tempo e uma série de aventuras."
   },
@@ -412,6 +413,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

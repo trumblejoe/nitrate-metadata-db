@@ -96,6 +96,7 @@
     "zh": "《窒友梅根》（英語：M3GAN，風格化為MΞGAN）是一部於2022年上映的美國科幻恐怖片，由傑拉德·約翰史東執導，阿克拉·庫柏及溫子仁擔任監製，主演陣容包括愛莉森·威廉絲、薇樂·麥格勞、钱信伊和布萊恩·喬丹·阿瓦雷斯等。電影由傑森·布倫和溫子仁分別在他們旗下的布倫屋製片公司及原子怪獸影業與分而治之製片共同製作。故事講述機器人專家潔瑪為了照顧失去父母的侄女凱蒂，特別開發出一款人工智慧玩偶「梅根」（M3GAN）與凱蒂作伴，卻延伸出連串失控且可怕的事件。"
   },
   "premise": {
+    "en": "An advertisement airs for Purrpetual Petz, furry dolls made by the toy company Funki. Crude and creepy as they are, they are billed as perfect companions for children. Cady James plays with one of her Petz, annoying her parents, Ryan and Nicole. They are on their way to a ski trip, but the roads are slippery and visibility is poor. As Ryan stops for a moment, the family's car is hit by a snowplough, killing Ryan and Nicole.",
     "fr": "Une publicité pour « Purrpetual Petz », des poupées à fourrure fabriquées par la société de jouets Funki est diffusée. Bien que grossiers et effrayants, ils sont annoncés comme étant des compagnons parfaits pour les enfants. Cady James joue avec un de ses Petz, ce qui agace ses parents, Ryan et Nicole. Ils sont en route pour un voyage de ski, mais les routes sont glissantes et difficiles à voir. Alors que Ryan s'arrête un instant, la voiture de la famille est percutée par un chasse-neige, tuant Ryan et Nicole."
   },
   "release_dates": [
@@ -471,6 +472,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -62,6 +62,7 @@
     "zh": "《壞事大飯店》（英語：Bad Times at the El Royale）是2018年美國新黑色驚悚片，由德魯·戈達德執導、編劇和監製，主要演員有傑夫·布里吉、辛西婭·艾利沃、達珂塔·強生、喬·漢姆、卡莉·史派妮、路易斯·普曼和克里斯·海姆斯沃斯。影片講述六個陌生人在1960年代晚旬帶著黑暗過往，來到加州和內華達州交界的皇家大飯店，與一名員工在這決定性的夜晚齊聚一堂。電影同時探討道德、信仰和救贖的主題，並以州界和其他可视化事物來呈現對錯概念。"
   },
   "premise": {
+    "en": "The El Royale, once popular with the wealthy until it lost its gaming licence, is an isolated hotel on the shores of Lake Tahoe, straddling the border between California and Nevada. In 1959, a robber named Felix O'Kelly hides a bag of money beneath the floorboards of his room. One of his accomplices arrives and shoots him dead.",
     "es": "Siete desconocidos, cada uno con un secreto, se reúnen en el hotel El Royale, en el lago Tahoe, un sitio ruinoso con un oscuro pasado. I’m going to Lake Tahoe for vacation.",
     "fr": "Le El Royale, autrefois populaire auprès des riches jusqu'à ce qu'il perde sa licence de jeu, est un hôtel isolé situé sur les rives du lac Tahoe. Il est au milieu de la frontière entre la Californie et le Nevada. En 1959, un braqueur nommé Felix O'Kelly cache un sac d'argent sous les planches du plancher de sa chambre. L'un de ses complices arrive et le tue par balle.",
     "pt": "Sete estranhos, cada um com um segredo, se reúnem no Hotel El Royale, no Lake Tahoe, um lugar decadente com um passado sombrio."
@@ -390,6 +391,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

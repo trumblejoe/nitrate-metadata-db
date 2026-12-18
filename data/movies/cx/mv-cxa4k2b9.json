@@ -83,6 +83,7 @@
     "zh": "《聲名狼藉》（英語：Infamous）是一部描寫楚門·柯波帝的傳記電影，2006年8月31日在威尼斯影展首度登場，2006年10月13日由華納獨立影片公司發行，普獲好評。"
   },
   "premise": {
+    "en": "After reading a news item in a paper, the writer Truman Capote takes up the case of a family's murder in Kansas. He forms a strong bond with one of the two killers, Perry Smith. After Smith is hanged, the impact on Capote is so great that he is unable to return to the life he led before.",
     "fr": "Après la lecture d'un fait divers dans un journal, l'écrivain Truman Capote se penche sur le cas du meurtre d'une famille, au Kansas. Il tisse des liens forts avec l'un des deux tueurs, Perry Smith. Après la pendaison de celui-ci, l'impact sera tellement fort pour Truman Capote qu'il est incapable de retrouver l'existence qu'il menait auparavant."
   },
   "runtime_minutes": 110,
@@ -398,6 +399,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

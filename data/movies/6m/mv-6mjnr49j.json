@@ -71,6 +71,7 @@
     "zh": "《王子復仇記》（英語：Hamlet）是一套1990年首映的電影，為莎翁著名悲劇《哈姆雷特》眾多電影版之一。"
   },
   "premise": {
+    "en": "The King of Denmark, Hamlet's father, has died, and his brother Claudius seizes the throne and marries Gertrude, the king's wife. Hamlet is furious at his uncle's marriage to his mother.",
     "fr": "Le roi du Danemark, le père d'Hamlet est décédé, Claudius, son frère, s'empare du trône et épouse Gertrude, femme du roi. Hamlet est furieux du mariage de son oncle avec sa mère."
   },
   "release_dates": [
@@ -411,6 +412,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

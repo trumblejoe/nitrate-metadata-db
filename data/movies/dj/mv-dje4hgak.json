@@ -67,6 +67,7 @@
     "uk": "«Крокодил Данді в Лос-Анджелесі» англ. Crocodile Dundee in Los Angeles — кінофільм, знятий в 2001 році і є закінченням трилогії про австралійського мисливця Майкла Данді. Фільм знімався в 2000 році в Лос-Анджелесі і в передмістях Квінсленда, Австралія."
   },
   "premise": {
+    "en": "Mick lives happily in the Australian bush. But he has to go to Los Angeles with his partner, Sue Charlton, and their young son, Mikey, to help Sue take over the running of a magazine. She discovers that her predecessor was investigating a shady affair. They are moving to the United States.",
     "fr": "Mick vit heureux dans le bush australien. Il doit cependant se rendre à Los Angeles avec sa femme Sue Charlton et leur jeune fils, Mikey. Mick doit aider Sue à reprendre la direction d'un magazine. Elle découvre que son prédécesseur enquêtait sur une affaire louche. Ils vont déménager aux États-Unis."
   },
   "runtime_minutes": 91,
@@ -391,6 +392,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

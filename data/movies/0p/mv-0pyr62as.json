@@ -95,6 +95,7 @@
     "sv": "Det brinner, min sköna (tjeckisk originaltitel: Hoří, má panenko) är en tjeckoslovakisk film från 1967 i regi av Miloš Forman. Filmen handlar om den årliga balen i en liten tjeckisk stad som frivilligbrandkåren anordnar. Forman använde sig av amatörer i filmen. Filmen kom att bli den sista som Forman gjorde i Tjeckoslovakien och hans första i färg. Den ses som en milstolpe i den tjeckoslovakiska nya vågen."
   },
   "premise": {
+    "en": "In a small town in Czechoslovakia, the volunteer fire brigade is preparing its annual ball. It will be the occasion to present a golden hatchet to the brigade's former chief, now 86. The committee has planned not only a ball but also a raffle and a beauty contest to crown Miss Fire Brigade. One by one the raffle prizes are stolen, starting with the food. The contestants for Miss Fire Brigade refuse to take part, and then a house burns down because the firemen arrive on the scene too late. On top of all this, even the golden hatchet is stolen.",
     "fr": "Dans une petite ville de Tchécoslovaquie le bal annuel du corps des pompiers volontaires se prépare. Ce sera l'occasion de remettre la Hache d'or à l'ancien chef des pompiers, âgé de 86 ans. Le comité a prévu un bal, mais également une tombola et l'élection de miss Pompiers. Les prix de la tombola sont volés peu à peu, en commençant par ceux consistant en nourriture. Les candidates à l'élection de miss Pompiers refusent de concourir, puis une maison est détruite par le feu, les pompiers étant arrivés trop tard sur les lieux. En outre, même la Hache d'or est volée."
   },
   "runtime_minutes": 73,
@@ -399,6 +400,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

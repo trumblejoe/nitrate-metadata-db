@@ -72,6 +72,7 @@
     "tr": "Notre Dame'ın Kamburu, 1939 tarihli ABD yapımı film."
   },
   "premise": {
+    "en": "Quasimodo, the reclusive and shy bell-ringer of Notre-Dame Cathedral, attends the Feast of Fools and arouses the hatred of the local authorities, including the judge Claude Frollo. Also there is Esmeralda, a gypsy whose people are coldly persecuted by the nobility of the day, and who strikes up a friendship with Quasimodo. Frollo, a cruel and deeply conservative man, tries to destroy that friendship and drive the gypsies out of Paris.",
     "fr": "Avec la fin du XVe siècle, le Moyen Âge touche à sa fin, tandis que l'Europe commence à connaître de grands changements. La France, ravagée par cent ans de guerre, retrouve enfin la paix. Sous le règne de Louis XI, le peuple se sent libre d'espérer à nouveau et rêve de progrès. Mais la superstition et les préjugés restent tenaces, et continuent d'écraser l'esprit aventureux de l'Homme.",
     "pt": "Quasímodo, o recluso e tímido sineiro da Catedral de Notre-Dame, comparece ao Festival dos Tolos e desperta o ódio das autoridades locais, incluindo o juiz Claude Frollo. Também estava presente Esmeralda, um cigana cujo povo é friamente perseguido pela nobreza da época e que estabelece uma relação de amizade com Quasímodo. Frollo, um homem cruel e extremamente conservador, tenta destruir essa amizade e eliminar os ciganos da cidade de Paris."
   },
@@ -416,6 +417,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

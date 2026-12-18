@@ -55,6 +55,7 @@
     "zh": "《茜茜公主》（德語：Sissi）是奥地利拍摄的历史题材的德语三部曲电影。第一部公映于1955年，电影讲述了奥地利皇后伊丽莎白（1837年—1898年）的早年生活，故事改编自1952年出版的玛丽·布兰克-艾斯曼（Marie Blank-Eismann）的同名小说。由于第一部《茜茜公主》在票房收入上获得了巨大成功，1956年和1957年又相继拍摄并公映了续集《茜茜公主2：年轻的皇后》（Sissi – Die junge Kaiserin）和《茜茜公主3：皇后的命运》（Sissi – Schicksalsjahre einer Kaiserin）。"
   },
   "premise": {
+    "en": "It is 1853. Fifteen-year-old Princess Elisabeth of Bavaria accompanies her mother and her older sister Helene to the Austrian court at Bad Ischl, where Helene's engagement to the young Emperor Franz Joseph I, her first cousin, is to be announced. The emperor, however, falls in love with his other cousin, Elisabeth, better known as Sissi, while she is out fishing. Sissi loves Franz Joseph too, but the marriage will face the opposition of the emperor's demanding mother, Archduchess Sophie.",
     "pt": "É o ano de 1853. A então princesa Isabel da Baviera, de 15 anos, acompanha sua mãe e irmã mais velha Helena para a corte austríaca em Bad Ischl, onde o noivado entre Helena e o jovem imperador Francisco José I, seu primo de primeiro grau, será anunciado. Este, contudo, apaixona-se pela outra prima, Isabel (mais conhecida como Sissi), enquanto ela está pescando. Sissi também ama Francisco José, mas o casamento encontrará a oposição da exigente mãe do imperador, a arquiduquesa Sofia."
   },
   "runtime_minutes": 102,
@@ -377,6 +378,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

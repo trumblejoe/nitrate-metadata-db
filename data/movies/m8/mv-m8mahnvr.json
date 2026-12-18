@@ -99,6 +99,7 @@
     "zh": "《聯合縮小軍》（英語：Fantastic Voyage）是一部1966年上映的美國科幻冒險電影，由理查德·弗萊徹執導，哈利·克萊納編劇，故事則來自奧托·克萊門特（Otto Klement）與杰羅姆·比克斯比。劇情講述一支潛艇小組被縮小至微觀尺寸，進入一名受傷科學家的體內試圖修復其大腦的損傷。在改編劇本時，克萊納保留了微縮技術的核心概念，並加入了冷戰元素。主演陣容包含史蒂芬·博伊德、拉寇兒·薇芝、艾德蒙·奥布莱恩、當奴·派辛斯、阿瑟·奧康納、威廉・雷德菲爾德及阿瑟·肯尼迪。"
   },
   "premise": {
+    "en": "Both the United States and the Soviet Union have developed technology for shrinking matter, known as miniaturisation, but its usefulness is limited because shrunken objects return to normal size after a certain time.\n\nJan Benes, a scientist working behind the Iron Curtain, has found a way to make the effect last indefinitely. With the CIA's help, he defects to the West with his secret, but an attempt on his life leaves him in a coma with a blood clot in his brain.",
     "fr": "Les États-Unis et l'Union soviétique ont chacun développé une technologie qui permet à la matière d'être miniaturisée grâce à un procédé qui rétrécit chaque atome séparément mais a un intérêt limité puisque les objets reviennent à leur taille initiale après 60 minutes au plus.",
     "pt": "Na história, tanto os Estados Unidos quanto a União Soviética desenvolveram tecnologia de encolhimento da matéria (miniaturização), mas sua utilidade era limitada pois os objetos reduzidos voltavam ao normal após um determinado período.\n\nO cientista Jan Benes que trabalhava atrás da \"Cortina de Ferro\", conseguiu descobrir um meio do resultado do processo durar indefinidamente. Com a ajuda da CIA, ele fugiu para o Ocidente com seu segredo, mas um atentado contra a sua vida o deixou em coma, com um coágulo no cérebro."
   },
@@ -406,6 +407,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

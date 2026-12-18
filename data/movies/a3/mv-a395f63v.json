@@ -88,6 +88,7 @@
     "tr": "To Wong Foo, Thanks for Everything! Julie Newmar 1995 yapımı Hollywood komedi filmi. Filmin başrolünde Wesley Snipes,Patrick Swayze ve John Leguizamo vardır.Stockard Channing, Blythe Danner, Arliss Howard, Jason London ve Chris Penn ise filmde yardımcı rollerde gözükmektedirler."
   },
   "premise": {
+    "en": "Three drag queens in search of Hollywood glory break down and find themselves stranded for the weekend in a small, out-of-the-way town in the United States.",
     "fr": "Trois drags queens en quête de gloire hollywoodienne tombent en panne et se retrouvent coincées pour le weekend dans un petit village perdu des États-Unis."
   },
   "release_dates": [
@@ -462,6 +463,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

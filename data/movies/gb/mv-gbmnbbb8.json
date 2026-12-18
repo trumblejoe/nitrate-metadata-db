@@ -62,6 +62,7 @@
     "zh": "《黑色閃電》（俄語：Черная молния）是一部於2009年上映的俄羅斯電影，由Alexandr Voitinsky與Dmitry Kiseilov合導，Grigoriy Dobrygin、Ekaterina Vilkova主演。"
   },
   "premise": {
+    "en": "Dmitry Maikov, one Moscow student among many, is in love with Anastasia Svetlova, a fellow student at Lomonosov University. From a modest family, he has a rival in his rich friend Max, who drives a Mercedes and books his flights on the latest mobile phone, while Dmitry makes do with the bus and the tram to get to university.",
     "fr": "Dimitri Maïkov, étudiant moscovite parmi tant d'autres, est amoureux d'Anastasia Svetlova, l'une de ses camarades de l'Université Lomonossov. Issu d'une famille modeste, il a pour rival son riche ami Maxime, qui roule en Mercedes, réserve ses vols sur un téléphone portable dernier cri… quand Dimitri se contente du bus et du tramway pour se rendre à l'université."
   },
   "release_dates": [
@@ -379,6 +380,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -54,6 +54,7 @@
     "zh": "《震荡效应》（英語：Concussion，香港译《震荡真相》）是一部2015年美國運動傳記劇情片，為彼德·藍德斯曼執導和編劇，改編自珍妮·瑪麗·拉斯卡斯於2009年在《GQ》上發表的文章《Game Brain》。由威爾·史密斯、艾伯特·布魯克斯、亞歷·鮑德溫、艾德瓦利·亞肯努耶-阿嘉巴傑、古古·瑪芭塔-勞、保羅·萊瑟和路克·威爾森主演。電影主要描述腦神經學醫生班奈特·奧瑪魯最先發現到運動員容易罹患一種慢性創傷性腦病（CTE），會使該運動員產生自殺念頭。"
   },
   "premise": {
+    "en": "Pittsburgh, 2002. Dr. Bennet Omalu shakes up the world of neurology when he discovers cases of chronic traumatic encephalopathy among NFL players.\n\nHe speaks out about the dangers of America's most popular sport.",
     "fr": "En 2002, à Pittsburgh, le médecin Bennet Omalu révolutionne le monde de la neurologie en découvrant des cas d'encéphalopathie traumatique chronique au sein de la NFL.\n\nIl dénonce les dangers du populaire football américain."
   },
   "release_dates": [
@@ -442,6 +443,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

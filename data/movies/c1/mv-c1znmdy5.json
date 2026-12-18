@@ -134,6 +134,7 @@
     "uk": "«Зоряні собаки: Білка та Стрілка» (рос. Белка и Стрелка. Звёздные собаки) — російський комп'ютерний анімаційний фільм 2010 року. Бюджет стрічки — 4 млн євро."
   },
   "premise": {
+    "en": "Belka is a circus dog, the star of the daily show. After a failed stunt she ends up in the middle of the city and meets Strelka, a stray. Caught by the dog catchers, the two find themselves at a training camp, competing for a place on the next Soviet space mission, the upcoming Sputnik 5.",
     "fr": "Belka est une chienne de cirque, tête d'affiche du spectacle quotidien. Après une cascade ratée, elle se retrouve en pleine ville et rencontre Strelka, une chienne de la rue. Après avoir été attrapées par la fourrière, elles se retrouvent dans un camp d'entraînement pour tenter de participer à la prochaine mission spatiale soviétique, la future mission Spoutnik 5."
   },
   "release_dates": [
@@ -492,6 +493,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

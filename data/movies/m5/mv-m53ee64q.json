@@ -103,6 +103,7 @@
     "sv": "Winchester '73 är en amerikansk western-film från 1950 med James Stewart. Filmen var det första av totalt fem Western-filmer Stewart gjorde med regissören Anthony Mann."
   },
   "premise": {
+    "en": "The Winchester Model 1873 is the gun that won the West, and every cowboy dreams of owning one. Every so often, the Winchester factory singles out one rifle whose quality surpasses all the others, and this exceptional weapon is known as \"one of one thousand\". One of them is the prize in a shooting contest held in Dodge City for the centennial celebrations of independence. That is also why Lin McAdam is heading there, though he is less interested in winning the rifle than in tracking down a man who is as fine a marksman as he is and may well be among the contestants.",
     "fr": "La Winchester modèle 1873 est l'arme qui a conquis l’Ouest. Tous les cow-boys rêvent d'en avoir une. L'usine Winchester, qui la fabrique, en distingue, de temps à autre, une en particulier dont la qualité dépasse celle de toutes les autres, et cette carabine d'exception est appelée « une sur mille ». Justement, l'une d'elles est l'enjeu du concours de tir organisé à Dodge City pour les fêtes du centenaire de l’indépendance. C'est aussi la raison pour laquelle Lin McAdam s'y rend, mais son objectif n'est pas tant de gagner la carabine que de retrouver un homme qui, tireur émérite comme lui, pourrait bien se trouver parmi les candidats.",
     "pt": "Lin McAdam e Frankie \"High Spade\" Wilson, seu melhor amigo, chegam em Dodge City (Kansas) para um concurso de tiro no aniversário da cidade, cujo prêmio é um rifle Winchester '73. Este modelo de espingarda era então uma novidade e o mais desejado da época. Aqueles que saíam mais perfeitos da fábrica eram conhecido como \"Um em Mil\". No saloon Lin se depara com Dutch Henry Brown, com quem mantém uma rivalidade de longa data, e só não duelam pois o xerife, Wyatt Earp, auxiliado por Bat Masterson(ambos figuras mitícas do Velho Oeste), não permite que ninguém ande armado pela cidade."
   },
@@ -442,6 +443,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

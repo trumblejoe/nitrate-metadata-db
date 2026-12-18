@@ -76,6 +76,7 @@
     "uk": "«Собака Баскервілів» (англ. The Hound of the Baskervilles) — англійський фільм 1959 року."
   },
   "premise": {
+    "en": "In the year 1740, Sir Hugo Baskerville, a cruel aristocrat who lords it over Devon, is attacked by an enormous hound moments after stabbing a peasant girl on the moor. So begins the legend of the hound of the Baskervilles. A curse seems to hang over his line from then on: one male heir after another dies a violent death, each one foretold and brought about by a monstrous hound.",
     "fr": "En l'an 1740, Sir Hugo Baskerville, un aristocrate cruel qui règne sur le Devon, est attaqué par un énorme chien alors qu'il vient de poignarder une paysanne sur la lande. De là naît la légende du chien des Baskerville. Une malédiction semble ensuite peser sur sa lignée. Plusieurs descendants mâles meurent de façon violente, des morts systématiquement annoncées et provoquées par un chien monstrueux."
   },
   "release_dates": [
@@ -361,6 +362,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

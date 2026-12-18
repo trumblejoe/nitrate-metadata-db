@@ -63,6 +63,7 @@
     "uk": "«Французький поцілунок» (англ. French Kiss) — американська романтична комедія 1995 року, знята режисером Лоуренсом Кезданом, з Мег Раян і Кевіном Клайном у головних ролях."
   },
   "premise": {
+    "en": "Kate (Meg Ryan), an American history teacher, lives in Toronto with her husband-to-be, Charlie (Timothy Hutton), a doctor. They are about to buy their dream house, thanks in part to Kate's savings. Charlie has to spend a few days in Paris for a conference and asks Kate to come with him. She refuses, because she cannot leave Canada while her citizenship application is pending.",
     "fr": "Kate (Meg Ryan), une Américaine, professeur d'histoire, vit à Toronto avec son futur époux Charlie (Timothy Hutton), médecin. Ils sont sur le point de s'acheter la maison de leurs rêves grâce, entre autres, aux économies de Kate. Charlie doit passer quelques jours à Paris pour un séminaire et demande à Kate de l’accompagner. Celle-ci refuse car elle ne peut quitter le territoire canadien dans l'attente de sa naturalisation."
   },
   "release_dates": [
@@ -358,6 +359,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

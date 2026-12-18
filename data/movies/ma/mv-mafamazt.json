@@ -63,6 +63,7 @@
     "zh": "《黃昏之戀》（英語：Love in the Afternoon）是比利·怀德於1957年拍成的電影，改編自當時瑞士作家Claude Anet一部非常流行的小說。據其改成的舞臺劇由蘇聯流傳到了巴黎，聯同I.A.L. Diamond 重新改編，才寫完黃昏之戀的劇本。"
   },
   "premise": {
+    "en": "Ariane Chavasse, the daughter of the private detective Claude Chavasse, learns that an adultery case her father has solved is going to end in death: the wronged husband plans to kill Frank Flannagan, the American millionaire who is his wife's lover. But when she goes to warn Frank, she finds herself drawn to him. Since Frank is known for his many love affairs, Ariane draws on her father's case files to \"invent\" a string of affairs of her own, so that she can compete with him as an equal and make him a little jealous.\n\nFrank decides to find out whether her stories are true and, without realising it, hires Ariane's father to investigate her.",
     "fr": "À Paris, ville de l'amour, légitime ou illégitime, Claude Chavasse, veuf et détective privé, spécialisé dans les affaires conjugales, habite un modeste appartement du 5e arrondissement qui lui sert également de bureau. Il y élève sa fille, Ariane, qu'il tente de protéger des turpitudes du monde auquel il se confronte professionnellement.\n\nElle étudie le violoncelle au conservatoire de musique et elle y est courtisée par Michel, un autre élève, auquel elle se refuse, bien qu'il vienne d'une famille tout à fait respectable, d'après son père, qui a utilisé ses talents professionnels pour se renseigner.",
     "pt": "Ariane Chavasse, a filha do detetive particular Claude Chavasse, descobre que um caso de infidelidade no casamento, resolvido por seu pai, vai terminar em morte, pois o marido ofendido vai matar Frank Flannagan, o milionário estadunidense amante de sua mulher. Mas quando vai avisar Frank, ela se sente atraída por ele. Como Frank é conhecido pelos seus diversos casos amorosos, Ariane inspira-se nas várias investigações feitas pelo pai para \"fabricar\" uma série de relacionamentos e, assim, sentir-se em igualdade para poder competir com ele e provocar-lhe um certo ciúme.\n\nEle decide averiguar a verdade das afirmações dela e, sem saber, contrata o pai de Ariane para investigá-la."
   },
@@ -423,6 +424,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

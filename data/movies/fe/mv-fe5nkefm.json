@@ -54,6 +54,7 @@
     "zh": "《獵人遊戲》（英語：Eden Lake），是一部2008年英國恐怖电影。由詹姆士·瓦金斯执导，凱莉·雷利、迈克尔·法斯宾德、托马斯·图尔格斯（Thomas Turgoose）主演。"
   },
   "premise": {
+    "en": "It is the end of the school year. Nursery school teacher Jenny Greengrass and her fiancé, Steve Taylor, head off to the countryside for a camping weekend.\n\nAt nightfall, the couple nearly run into some youths on bikes, and then stop at a hotel for the night.\n\nThe next day, they set up camp on the shore of a secluded lake. Nearby, they come across a boy, Adam, who is being bullied by the gang of youths they ran into the day before.",
     "fr": "C'est la fin de l'année scolaire. La maitresse d'école maternelle Jenny Greengrass et son fiancé Steve Taylor partent en week-end à la campagne faire du camping.\n\nÀ la nuit tombante, le couple manque de percuter des jeunes en vélo et s'arrête ensuite à un hôtel pour la nuit.\n\nLe lendemain, ils partent s'installer au bord d'un lac isolé. Aux abords, il croise un jeune, Adam, qui se fait persécuter par la bande de jeunes croisée la veille."
   },
   "runtime_minutes": 91,
@@ -335,6 +336,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

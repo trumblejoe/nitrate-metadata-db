@@ -87,6 +87,7 @@
     "uk": "«Версія» («Rendition») — американський політичний трилер 2007 року, знятий режисером Гевіном Гудом."
   },
   "premise": {
+    "en": "A suicide bombing targeting the chief of police takes place in Cairo. The target, Abasi Fawal, survives the blast, but a CIA officer who was there to meet him dies of his injuries. A senior agency official immediately sets an \"extraordinary rendition\" in motion. An Egyptian chemical engineer living in America, suspected of having given technical support to the terrorist cell, is seized at the airport on his way back from a conference in South Africa. He is interrogated outside any legal process, then flown to Egypt and handed over to Fawal.",
     "fr": "Un attentat kamikaze visant le chef de la police a lieu au Caire. La cible, Abassi Fawal, réchappe de l’explosion mais un correspondant de la CIA qui venait le rencontrer meurt de ses blessures. Aussitôt une responsable de l’agence déclenche le plan « rendition ». Un ingénieur chimiste égyptien vivant en Amérique, soupçonné d’avoir apporté un soutien technique à la cellule terroriste, est enlevé en plein aéroport à son retour d’une conférence en Afrique du Sud. Il est interrogé hors de toute procédure légale, puis envoyé en Égypte où il est livré à Fawal."
   },
   "release_dates": [
@@ -406,6 +407,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

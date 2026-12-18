@@ -55,6 +55,7 @@
     "zh": "《豪情本色》（英語：Michael Collins）是一部1996年的英國電影，由尼爾·喬丹執導兼編劇，連恩·尼遜、艾丹·奎因、艾倫·瑞克曼、茱莉亞·羅勃茲等演員主演。影片講述愛爾蘭獨立戰爭領袖迈克尔·柯林斯的生平，但與史實有所出入。"
   },
   "premise": {
+    "en": "At the end of the 1916 Easter Rising, the besieged rebels surrender to the British Army at the republican headquarters in Dublin. Several key figures of the Rising, among them Patrick Pearse, Thomas MacDonagh, Tom Clarke and James Connolly, are executed by firing squad. Only Éamon de Valera escapes execution, thanks to his American citizenship, but he is imprisoned alongside Michael Collins and Harry Boland.",
     "fr": "À la fin de l'insurrection de Pâques 1916, les insurgés assiégés se rendent à l'armée britannique au quartier général des républicains à Dublin. Plusieurs figures clefs de l'insurrection, dont Patrick Pearse, Thomas MacDonagh, Tom Clarke et James Connolly, sont exécutées par un peloton d'exécution. Seul Éamon de Valera échappe à l'exécution en raison de sa citoyenneté américaine, mais il est emprisonné aux côtés de Michael Collins et de Harry Boland.",
     "pt": "Preso em 1916 por participar de protestos contra o governo inglês, Michael Collins vê na guerrilha a chance de libertar a Irlanda do Norte do jugo da coroa, que remonta a sete séculos. Nesse contexto nasce o IRA, que obtém em 1921 o primeiro acordo de paz com a coroa, dando origem à República da Irlanda do Norte. O conflito com os ingleses, no entanto, está longe do fim."
   },
@@ -441,6 +442,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

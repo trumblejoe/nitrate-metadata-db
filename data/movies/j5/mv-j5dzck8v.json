@@ -96,6 +96,7 @@
     "vi": "Bác sĩ thú y 2 (tiếng Anh: Dr. Dolittle 2) là phim hài của Mỹ năm 2001, và là phần tiếp theo của Bác sĩ thú y năm 1998. Phim tiếp tục có sự tham gia của Eddie Murphy và Raven-Symoné. Phim được đạo diễn bởi Steve Carr; kịch bản được chắp bút bởi Larry Levin dựa trên tác phẩm Dr. Dolittle của Hugh Lofting."
   },
   "premise": {
+    "en": "John Dolittle is swamped, caring for humans and animals alike. Just as he is getting ready to take a holiday, the animals need him once again, this time to save a forest from being cut down. So John sets out to return to the wild a bear that has spent its whole life in captivity, which will prove no easy task.",
     "fr": "John Dolittle est débordé car il s'occupe des humains autant que des animaux. Alors qu'il se prépare à prendre des vacances, les animaux ont encore besoin de lui pour sauver la forêt de l'abattage. John va alors essayer de réintroduire à la vie sauvage un ours ayant toujours vécu en captivité, ce qui ne va pas s'avérer aisé."
   },
   "release_dates": [
@@ -428,6 +429,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

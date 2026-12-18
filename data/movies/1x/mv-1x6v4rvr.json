@@ -125,6 +125,7 @@
     "uk": "Володар сторінок — комедійний анімаційний фільм 1994 року."
   },
   "premise": {
+    "en": "Richard Tyler (Macaulay Culkin) is a shy 10-year-old boy with glasses, very fearful and something of a loner, and the other children's favourite target. One day, sheltering from a storm, he wanders into a deserted library. He is swept into an animated, magical world under the guidance of the librarian, Mr. Dewey (Christopher Lloyd). In this supernatural world, the legendary characters of classic literature come to life. Richard meets the infamous Dr. Jekyll and Mr. Hyde, encounters Moby Dick, rubs shoulders with the treacherous pirates of Treasure Island and faces a gigantic fire-breathing dragon. Guided by a trio of talking books, Adventure, Fantasy and Horror, Richard must conquer his worst fears if he hopes to return to his own world.",
     "fr": "Richard Tyler (Macaulay Culkin) est un jeune garçon timide âgé de 10 ans, binoclard, très peureux et assez solitaire. Il est le souffre-douleur des autres enfants. Pour se protéger d'un orage, il pénètre un jour dans une bibliothèque déserte. Il se retrouve alors entraîné dans un univers animé et féerique sous la houlette du bibliothécaire, M. Dewey (Christopher Lloyd). Dans ce monde surnaturel, les personnages légendaires des classiques de la littérature prennent vie. Richard fait la connaissance du tristement célèbre Dr Jekyll et M. Hyde, rencontre Moby Dick, côtoie les fourbes pirates de L'Île au trésor et affronte un gigantesque dragon cracheur de flammes. Guidé par un trio de livres parlants, l'Aventure, la Fantaisie et l'Horreur, Richard doit vaincre ses pires craintes s'il espère revenir dans son monde.",
     "pt": "Para abrigar-se de uma tempestade, um garoto pessimista, não apegado a livros e com diversas fobias, esconde-se numa biblioteca, onde encontra um bibliotecário excêntrico que o leva para uma viagem inusitada em um mundo ilustrado onde encontra diversos clássicos da literatura, através do misterioso e mágico livro \"Pagemaster\"."
   },
@@ -438,6 +439,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

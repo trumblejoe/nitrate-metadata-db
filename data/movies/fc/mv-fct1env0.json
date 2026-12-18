@@ -58,6 +58,7 @@
     "uk": "Френкі та Джоні — художній фільм 1991 року."
   },
   "premise": {
+    "en": "After 18 months in prison for forgery, during which he discovered a taste for cooking and literature, Johnny is hired as a cook at a New York restaurant. There he meets Frankie, a waitress with a solitary nature, and quickly falls in love with her. But she has had some very bad experiences with men and, wary, refuses to commit to a lasting relationship...",
     "fr": "Après avoir passé 18 mois en prison pour contrefaçon, pendant lesquels il s'est découvert un goût pour la cuisine et la littérature, Johnny est engagé comme cuisinier dans un restaurant de New York. Il y rencontre Frankie, une serveuse de nature solitaire et il en est très vite amoureux. Mais celle-ci a eu de très mauvaises expériences avec les hommes et méfiante, se refuse à s'engager dans une relation durable...",
     "pt": "Após deixar a prisão, Johnny consegue o emprego de cozinheiro em uma lanchonete de Nova Iorque. Lá ele se apaixona por Frankie, uma bela garçonete, que devido a desilusões amorosas do passado, não lhe corresponde, evitando qualquer envolvimento mais íntimo."
   },
@@ -356,6 +357,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

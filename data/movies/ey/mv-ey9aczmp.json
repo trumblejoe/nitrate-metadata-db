@@ -61,6 +61,7 @@
     "vi": "Số phận một con người (tiếng Nga: Судьба человека) là một phim chính luận của đạo diễn Sergey Bondarchuk, xuất bản ngày 12 tháng 04 năm 1959 nhân mùa kỉ niệm Chiến thắng Phát xít."
   },
   "premise": {
+    "en": "At the outbreak of the Great Patriotic War, the driver Andrei Sokolov (Sergei Bondarchuk) is forced to leave his family. In May 1942, he is taken prisoner by the Germans. Sokolov endures the hell of a Nazi concentration camp, but his courage and determination save him from execution, and he finally escapes captivity and reaches the Soviet lines. On brief leave from the front in his hometown of Voronezh, he learns that his wife and two daughters were killed when German planes bombed the city. Of everyone who meant anything to him, only his son, now an officer, remains. On the last day of the war, 9 May 1945 (Victory Day), Andrei receives word that his son has been killed too.",
     "es": "Con el comienzo de la Gran Guerra Patria, el conductor Andréi Sokolov (Serguéi Bondarchuk) se ve obligado a separarse de su familia. En mayo de 1942, es hecho prisionero por los alemanes. Sokolov soporta el infierno de un campo de concentración nazi, pero gracias a su coraje y determinación evita la ejecución, finalmente escapa del cautiverio y consigue alcanza las líneas soviéticas. En un breve permiso de la primera línea en su tierra natal, Vorónezh, se entera de que su esposa y sus dos hijas han muerto durante el bombardeo de Vorónezh por aviones alemanes. De todas las personas que significaban algo en su vida, solo quedó su hijo, quien se ha convertido en oficial. El último día de la guerra, el 9 de mayo de 1945 (día de la Victoria), Andréi recibe la noticia de que su hijo también ha muerto.",
     "fr": "Lors de l'Invasion de l'URSS par l'Allemagne nazie, le chauffeur Andreï Sokolov doit quitter sa famille. En mai 1942, il est fait prisonnier par les Allemands et endure l'enfer d'un camp de concentration nazi, échappant à l'exécution grâce à son courage, et parvenant finalement à s'évader derrière les lignes ennemies. Il apprend que sa femme et ses deux filles ont péri lors d'un bombardement aérien. Il ne lui restait plus que son fils, devenu officier, dont on lui annonce la mort le dernier jour de la guerre."
   },
@@ -317,6 +318,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

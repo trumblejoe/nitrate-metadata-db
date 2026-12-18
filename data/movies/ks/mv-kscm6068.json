@@ -86,6 +86,7 @@
     "zh": "《超能失控》（英語：Chronicle，香港、新加坡译《夺命异能》）是一部於2012年上映的美國科幻驚悚片，由喬許·特蘭克執導，麥克斯·蘭迪斯根據他與特蘭克一同構思的故事撰寫劇本，並由丹恩·德翰、艾力克斯·羅素、麥可·B·喬丹、麥可·凱利與艾希莉·英秀等人主演。該片講述三位少年在一次意外中獲得超能力，他們為了避免釀成大錯而訂下使用規則。然而，三人之中，在家被家暴、在學校被霸凌的安德魯（Andrew）在累積大量負面情緒下開始失控濫用超能力。"
   },
   "premise": {
+    "en": "In Seattle, Andrew Detmer is a shy, withdrawn teenager who is bullied every day by several classmates at his high school and mistreated and abused by his father, Richard, who became an alcoholic after losing his job as a firefighter. Andrew must also cope with his mother Karen's ongoing battle with cancer. The only friend he has ever had is his cousin, Matt Garetty. Inspired by Matt's girlfriend, Casey Letter, Andrew buys a camera to keep a video diary of his life.",
     "es": "Andrew Detmer es un adolescente marginado acosado en la escuela y abusado por su padre alcohólico Richard, mientras que también lidia con la batalla de su amada madre Karen contra el cáncer. Su único amigo es su primo, Matt Garetty. Inspirado por Casey, la novia intermitente de Matt, Andrew compra una cámara para hacer un diario en video sobre su vida.",
     "fr": "À Seattle, Andrew Detmer est un jeune étudiant timide et réservé qui est quotidiennement harcelé par plusieurs camarades du lycée et maltraité et abusé par son père, Richard, devenu alcoolique à la suite de la perte de son emploi de pompier. Andrew doit également faire face à la bataille que poursuit sa mère Karen contre le cancer. Son seul ami qu'il a eu dans sa vie est son cousin : Matt Garetty. Inspiré par Casey Letter, la petite amie de Matt, Andrew achète une caméra pour développer un journal vidéo sur sa vie."
   },
@@ -430,6 +431,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

@@ -72,6 +72,7 @@
     "zh": "《天外天》（英語：Outland）是一部1981年上映的科幻片，由彼得·海姆斯自編自導，肖恩·康纳利主演。劇情設定在木卫一的採礦基地，該基地發生幾起礦工死亡事件，剛上任的警長（康纳利飾演）決定深入調查。本片由The Ladd Company出品，在英國的松林制片厂拍攝。"
   },
   "premise": {
+    "en": "In the future, the mining station Con-Am 27, on Io, a volcanic moon of Jupiter, is home to nearly two thousand workers in a titanium mine. Living conditions on Io are harsh: gravity is a sixth of Earth's, the extremely thin atmosphere is unbreathable, the spacesuits are cumbersome and the miners depend on their own air supply. What's more, they live indoors, shut away in a place where they breathe artificial oxygen.",
     "fr": "Dans le futur, la station minière Con-Am 27, située sur Io, une lune volcanique de Jupiter, abrite près de deux mille ouvriers travaillant dans une mine de titane. Les conditions de vie sur Io sont difficiles, la gravité est un sixième de celle de la Terre, l'atmosphère n'est pas respirable et extrêmement ténue, les combinaisons spatiales sont encombrantes et les mineurs sont dépendants de leur propre alimentation en air. De plus, ils vivent à l'intérieur, cloîtrés dans un endroit où on respire de l'oxygène artificiel.",
     "pt": "Detetive do futuro investiga suicídios em série entre os mineradores de uma lua vulcânica de Júpiter."
   },
@@ -457,6 +458,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

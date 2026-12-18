@@ -72,6 +72,7 @@
     "vi": "George of the Jungle (tựa tiếng Việt: George của rừng xanh) là một bộ phim hài hước - tình cảm - tâm lý Mỹ của đạo diễn Sam Weisman thực hiện, được phát hành vào năm 1997. Phim có sự tham gia của diễn viên Brendan Fraser, Leslie Mann, Thomas Haden Church, John Bennett Perry, Holland Taylor và John Cleese."
   },
   "premise": {
+    "en": "After a plane crash, young George is taken in by the animals of the jungle. As an adult, he becomes king of the jungle, surrounded by his friends: a gorilla named Ape, and others such as Tookie the toucan and Shep, an elephant who thinks he's a dog.\n\nOne day Ursula Stanhope, a thrill-seeking American, meets him and they fall in love, but her fiancé, Lyle, is watching and looks for a fight with our hero.",
     "fr": "À la suite d'un écrasement d'avion, George alors enfant est recueilli par les animaux de la jungle. Adulte, il devient le roi de celle-ci entouré de ses amis : un gorille nommé 'Singe' et des autres, Tookie le toucan et Shep l'éléphant qui se prend pour un chien.\n\nUn jour, Ursula Stanhope, une Américaine en quête de frisson, le rencontre et ils tombent amoureux mais son fiancé Lyle veille et cherche à entrer en conflit avec le héros.",
     "pt": "O filme começa com uma animação (que alude ao antigo desenho de 1967) que mostra o acidente de avião e o sobrevivente George, ainda menino. Ele fica perdido no \"coração da África\" e 25 anos depois, se torna o \"Rei da Floresta\". Entre seus amigos animais que o ensinam e o ajudam a sobreviver na floresta está Ape (o gorila falante), o tucano Tookie, o elefante \"cão\" Shep e um pequeno macaquinho."
   },
@@ -402,6 +403,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

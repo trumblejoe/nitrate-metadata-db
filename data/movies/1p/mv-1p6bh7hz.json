@@ -67,6 +67,7 @@
     "sv": "Moby Dick är en långfilm från 1956 regisserad av John Huston, baserad på romanen med samma namn av Herman Melville. Gregory Peck spelar rollen som Kapten Ahab."
   },
   "premise": {
+    "en": "In 1841, Ishmael is a young sailor who dreams of adventure and signs on aboard the Pequod, a whaling ship. The ship is commanded by Captain Ahab, who is driven by a single obsession: to kill Moby Dick, the white sperm whale that cost him a leg. Ahab will drag his crew across every sea in pursuit of the monster, and of his own destiny.",
     "fr": "En 1841, Ismael est un jeune marin qui rêve d'aventure et s'embarque à bord du Pequod, un baleinier. Ce navire est commandé par le capitaine Achab qui est mû par une unique obsession, celle de tuer Moby Dick, un cachalot blanc, qui lui a fait perdre une jambe. Achab entraînera ainsi son équipage à le suivre à travers toutes les mers, à la poursuite du monstre mais aussi de son propre destin.",
     "pt": "A enorme baleia Moby Dick, conhecida por afundar navios, tinha agora um perseguidor obsessivo, o capitão Ahab, que mergulha numa busca desesperada contra as forças da natureza."
   },
@@ -393,6 +394,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"
