@@ -1,0 +1,36 @@
+{
+  "id": "pp-mjrz52m4",
+  "name": {
+    "en": "Jenny Cole"
+  },
+  "gender": "female",
+  "external_ids": {
+    "imdb": "nm0170601",
+    "tmdb": "140204",
+    "wikidata": "Q142118699"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q142118699",
+      "retrieved": "2026-12-18"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
