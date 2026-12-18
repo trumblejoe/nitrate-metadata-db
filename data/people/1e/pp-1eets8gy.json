@@ -19,7 +19,8 @@
     "sv": "Victor Cook",
     "th": "วิกเตอร์คุก",
     "zh": "维克托·科克",
-    "zh-Hant": "維克多·庫克"
+    "zh-Hans": "维克托·科克",
+    "zh-Hant": "維克托·科克"
   },
   "other_names": [
     {
@@ -35,12 +36,28 @@
       "name": "Vic Cook"
     },
     {
-      "lang": "zh",
+      "lang": "zh-Hans",
+      "name": "维克托·库克"
+    },
+    {
+      "lang": "zh-Hans",
+      "name": "维克多·库克"
+    },
+    {
+      "lang": "zh-Hans",
+      "name": "维克特·科克"
+    },
+    {
+      "lang": "zh-Hant",
+      "name": "維克多·庫克"
+    },
+    {
+      "lang": "zh-Hant",
       "name": "維克特·科克"
     },
     {
-      "lang": "zh",
-      "name": "维克托·库克"
+      "lang": "zh-Hant",
+      "name": "維克托·庫克"
     }
   ],
   "gender": "male",
@@ -67,7 +84,7 @@
     {
       "source": "wikidata",
       "id": "Q3557235",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-18"
     },
     {
       "source": "wikimedia-commons",
@@ -154,6 +171,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "name.zh-Hans": {
       "source": "wikidata"
     },
     "name.zh-Hant": {
