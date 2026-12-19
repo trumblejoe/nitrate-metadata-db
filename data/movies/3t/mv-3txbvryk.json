@@ -64,6 +64,7 @@
     "vi": "Tchaikovsky (tiếng Nga: Чайковский) là một bộ phim về cuộc đời nhà soạn nhạc Pyotr Ilyich Tchaikovsky của đạo diễn Igor Talankin, ra mắt năm 1970."
   },
   "premise": {
+    "en": "The film portrays many moments from the life of Pyotr Ilyich Tchaikovsky that best capture the character of his life as a composer. It places great weight on the suffering caused by his mother's death when he was very young; the sequence depicting it at the start of the film returns at the end.\n\nIt also covers his friendship, and his setbacks, with Nikolai Rubinstein, who, while remaining a helpful friend on occasion, refuses to perform his First Piano Concerto, and later becomes one of his greatest champions and interpreters once Tchaikovsky achieves international success after revising the score.",
     "fr": "Ce film met en scène de nombreux moments de la vie de Piotr Ilitch Tchaïkovski qui illustrent au mieux la tonalité de son existence de compositeur. Il accorde une grande importance à la souffrance qu'engendra la mort de sa mère alors qu'il était tout jeune ; la séquence qui l'illustre au début du film est reprise à la fin.\n\nSont évoqués son amitié mais aussi ses déboires avec Nikolaï Rubinstein qui, tout en restant un ami secourable à l'occasion, refuse d'interpréter son premier concerto pour piano et devient plus tard l'un de ses meilleurs supporters et interprètes lorsque Tchaïkovski obtient un succès international après avoir retouché la partition."
   },
   "release_dates": [
@@ -331,6 +332,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

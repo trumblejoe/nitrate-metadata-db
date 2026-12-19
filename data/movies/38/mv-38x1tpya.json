@@ -46,6 +46,7 @@
     "sv": "Keeping Mum är en brittisk långfilm från 2005 i regi av Niall Johnson, med Rowan Atkinson, Kristin Scott Thomas, Maggie Smith och Patrick Swayze i rollerna."
   },
   "premise": {
+    "en": "Rosie Jones is arrested after murdering her husband and his mistress. Pregnant, she is locked up for life, and only the minister can decide whether she is released.",
     "fr": "Rosie Jones se fait arrêter après avoir assassiné son mari et sa maîtresse. Enceinte, elle est enfermée à vie, seul le ministre pouvant décider de la remise en liberté."
   },
   "runtime_minutes": 103,
@@ -305,6 +306,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

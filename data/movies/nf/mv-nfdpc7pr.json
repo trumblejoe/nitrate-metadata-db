@@ -98,6 +98,7 @@
     "zh": "《危機解密》（英語：The Fifth Estate）是一部2013年美國和印度合拍的传记惊悚片，关于新闻泄露网站维基解密。影片由比爾·坎登执导，本尼迪克特·康伯巴奇饰演主编和创办人朱利安·阿桑奇，丹尼尔·布尔出演前发言人丹尼尔·多姆沙伊特-伯格，安东尼·麦凯、大卫·休里斯、艾莉西亞·薇坎德、史丹利·图奇和羅娜·蓮妮担任配角。影片剧本由乔许·辛格创作，部分改编自多姆沙伊特-伯格的书作《解密维基：我和朱利安·阿桑奇在世界上最危险的网站工作的日子》（2011年）及英国记者大卫·利和卢克·哈定的《维基解密：朱利安·阿桑奇与秘密的内部斗争》。影片本名第五等级指的是在主流媒体一般的限制以外，以记者的方式工作的人。"
   },
   "premise": {
+    "en": "In 2006, Daniel Domscheit-Berg and Julian Assange found WikiLeaks. As their site gains popularity and credibility with the media and governments, the young German hacker gradually comes to know his Australian colleague and his complex personality.",
     "fr": "En 2006, Daniel Domscheit-Berg et Julian Assange créent WikiLeaks. Le jeune hacker allemand va découvrir peu à peu son collègue australien et sa personnalité complexe à mesure que leur site gagne en popularité et en crédibilité aux yeux des médias et des gouvernements.",
     "pt": "A história da criação do website Wikileaks por Julian Assange, contada por seu colega Daniel Domscheit-Berg e como o crescimento e a influência do website levou a uma ruptura irreparável entre os dois amigos."
   },
@@ -527,6 +528,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

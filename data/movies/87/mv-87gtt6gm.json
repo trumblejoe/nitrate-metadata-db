@@ -54,6 +54,7 @@
     "sv": "Don't Say a Word är en film från 2001 i regi av Gary Fleder, baserad på Andrew Klavans roman Säg inte ett ord."
   },
   "premise": {
+    "en": "Nathan Conrad is a psychiatrist who lives with his wife and young daughter. One day a colleague calls him in to examine a young patient named Elisabeth Burrows, who is catatonic and about to be committed to a psychiatric hospital. Nathan's curiosity leads him to dig too deeply into the case. But what began as simple, innocent curiosity turns into a living nightmare when Nathan's daughter is kidnapped, and the ransom demanded is information about a stolen diamond, locked away in the mind of his patient, Elisabeth.",
     "fr": "En 1991, une bande de voleurs dérobe une pierre précieuse rare d'une valeur de 10 millions de dollars. Le casse ne finit pas comme prévu et deux d'entre eux trahissent leur chef, Patrick Koster, et s'enfuient avec le précieux joyau.",
     "pt": "Nathan Conrad é um psiquiatra que vive com sua esposa e a sua filha pequena. Um dia ele é chamado por um colega de trabalho para examinar uma jovem paciente chamada Elisabeth Burrows, que está em estado catatônico e prestes a ser encaminhada para um hospício. A curiosidade de Nathan leva-o a se aprofundar demais no caso. Mas o que antes era uma simples curiosidade e inocência, acaba se transformando em um verdadeiro pesadelo quando a filha de Nathan é sequestrada e o resgate exigido é justamente informações acerca de um diamante roubado, que estão na mente de sua paciente, Elisabeth."
   },
@@ -330,6 +331,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

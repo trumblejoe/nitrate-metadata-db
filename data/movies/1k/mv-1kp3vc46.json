@@ -51,6 +51,7 @@
     "zh": "《鐵達尼號》（德文：Titanic）是德國乌发电影公司攝製的一部二戰宣傳電影，於1943年9月24日首映。"
   },
   "premise": {
+    "en": "The White Star Line tells its shareholders that the value of their shares is falling. White Star's chairman, J. Bruce Ismay (E.F. Fürbringer), promises to reveal a secret during the maiden voyage of the new RMS Titanic that will change the situation. Only he knows that the ship could break the speed record and win the Blue Riband, which he believes will raise the share price. Ismay and the White Star Line's board plan to manipulate the market by short-selling their own shares and buying them back at a lower price shortly before news of the ship's speed record is released to the press.",
     "fr": "La White Star Line, compagnie maritime britannique, connaît de graves soucis financiers à cause de la construction de son dernier navire, le Titanic. Pour garantir des profits importants, son président, Bruce Ismay, décide de lancer le navire à toute vitesse dans l'Atlantique Nord pour lui faire remporter le Ruban bleu au mépris de la sécurité des passagers. Il fait donc pression sur le capitaine pour l'inciter à augmenter la vitesse du paquebot. Seul le premier officier Petersen, un Allemand, critique ouvertement cette idée.",
     "pt": "A White Star Line declara aos acionistas que o valor de suas ações está caindo. O presidente da White Star, J. Bruce Ismay (E.F. Fürbringer), promete revelar um segredo durante a viagem inaugural do novo RMS Titanic que mudará a situação. Apenas ele sabe que o navio pode quebrar o recorde de velocidade e receber a Flâmula Azul, e acredita que isso aumentará o valor das ações. Ismay e o quadro de acionistas da White Star Line planeja manipular o mercado vendendo a descoberto suas próprias ações para comprá-las novamente por um preço menor pouco antes que a notícia sobre o recorde de velocidade do navio seja revelada à imprensa."
   },
@@ -359,6 +360,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -77,6 +77,7 @@
     "sv": "De föräldralösa (engelska: Orphans of the Storm) är en amerikansk stumfilm från 1921 i regi av D.W. Griffith."
   },
   "premise": {
+    "en": "In the eighteenth century, shortly before the French Revolution, the orphan Henriette Girard takes her blind adoptive sister, Louise, to Paris, where the two young women hope to find a doctor who can cure Louise's blindness. Alas, Henriette is abducted by the Marquis de Praille, a rake who means to make her his plaything. Louise fares no better: left to fend for herself, she falls into the hands of Mother Frochard, an alcoholic harridan who humiliates and torments her endlessly to force her to beg. Everything seems to be working out thanks to the Chevalier de Vaudrey and the Countess de Linières, when the Revolution breaks out.",
     "fr": "Au XVIIIe siècle, peu avant la Révolution française, l’orpheline Henriette Gérard accompagne Louise, sa sœur adoptive aveugle, à Paris. Les deux jeunes filles espèrent bien trouver un médecin qui guérira Louise de sa cécité. Hélas, Henriette est enlevée par le marquis de Presles, un roué qui a décidé d'en faire son jouet. Louise n'a pas plus de chance que sa sœur : livrée à elle-même, elle tombe dans les mains de la mère Frochard, une mégère alcoolique qui ne cessera de l'humilier et de la tourmenter pour la forcer à mendier. Tout paraît s'arranger avec l'intervention du chevalier de Vaudrey et de la comtesse de Linières, lorsque la Révolution éclate."
   },
   "runtime_minutes": 150,
@@ -397,6 +398,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

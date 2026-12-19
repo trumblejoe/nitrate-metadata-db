@@ -83,6 +83,7 @@
     "zh": "《淡藍之眸》（英語：The Pale Blue Eye）是一部2022年美國推理驚悚片，改編自路易斯·貝亞德的2006年同名小說，由史考特·庫柏編導，克里斯汀·貝爾、哈利·米爾林、吉蓮·安德森、露西·波頓和勞勃·杜瓦主演。故事主要圍繞在1830年代發生在美國西點軍校中的一系列謀殺事件；貝爾飾演一名資深偵探，並透過一名相當注重細節的年輕學員的協助來展開調查，該名學員就是日後知名的驚悚小說家愛倫·坡。"
   },
   "premise": {
+    "en": "In 1830, veteran detective Augustus Landor is tasked with investigating a series of murders at the West Point military academy. He is helped by a young cadet at the academy who will go on to become a famous writer: Edgar Allan Poe.",
     "fr": "En 1830, l'inspecteur vétéran Augustus Landor est chargé d'enquêter sur une série de meurtres à l'Académie militaire de West Point. Il va être aidé dans sa tâche par un jeune cadet de l'académie, le futur célèbre écrivain Edgar Allan Poe."
   },
   "release_dates": [
@@ -401,6 +402,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

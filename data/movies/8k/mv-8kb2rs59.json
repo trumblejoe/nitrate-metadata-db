@@ -40,6 +40,7 @@
     "uk": "«Чингісхан» (англ. Genghis Khan) — кінофільм."
   },
   "premise": {
+    "en": "The film depicts the (fictionalized) story of Temüjin from childhood to adulthood, the man who will become the first Mongol emperor in the thirteenth century under the name Genghis Khan.",
     "fr": "Le film dépeint, de son enfance à sa vie d’adulte, l’histoire (romancée) de Temüjin qui deviendra le premier empereur mongol au XIIIe siècle sous le nom de Genghis Khan."
   },
   "runtime_minutes": 128,
@@ -299,6 +300,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -57,6 +57,7 @@
     "pt": "Barfi! é um filme de drama indiano de 2012 dirigido e escrito por Anurag Basu. Foi selecionado como representante da Índia à edição do Oscar 2013, organizada pela Academia de Artes e Ciências Cinematográficas."
   },
   "premise": {
+    "en": "The story is set in Darjeeling. Murphy, nicknamed Barfi (Ranbir Kapoor), is a young deaf-mute man known for his pranks. The film tells of his relationships with the beautiful Shruti (Ileana D'Cruz) and with Jhilmil (Priyanka Chopra), a young autistic woman. The arrival of these two young women sets off a chain of events that turns the trio's lives upside down.",
     "fr": "L'action se déroule à Darjeeling. Murphy, surnommé Barfi (Ranbir Kapoor), est un jeune sourd-muet réputé pour ses farces. Le film relate ses relations avec la belle Shruti (Ileana D'Cruz), et Jhilmil (Priyanka Chopra), une jeune autiste. L'irruption de ces deux jeunes femmes déclenche une série d’événements qui met la vie du trio sens dessus dessous."
   },
   "runtime_minutes": 151,
@@ -283,6 +284,10 @@
     },
     "overview.pt": {
       "source": "wikipedia:pt"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

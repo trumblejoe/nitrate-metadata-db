@@ -72,6 +72,7 @@
     "vi": "Été 85 (còn được biết đến với tên tiếng Anh: Summer of 85) là một bộ phim tình cảm, chính kịch năm 2020 do François Ozon đạo diễn kiêm viết kịch bản, dựa trên cuốn tiểu thuyết mang tên Dance on My Grave xuất bản năm 1982 của nhà văn Aidan Chambers. Lấy bối cảnh tại vùng biển Normandie của nước Pháp, bộ phim kể về mùa hè lãng mạn của hai chàng trai tuổi mới lớn. Tác phẩm có sự tham gia diễn xuất của Félix Lefebvre, Benjamin Voisin, Philippine Velge, Valeria Bruni Tedeschi, Melvil Poupaud và Isabelle Nanty."
   },
   "premise": {
+    "en": "At the start of the summer of 1985 in Normandy, sixteen-year-old Alexis, or Alex, takes a boat out to sea. But his boat capsizes as a storm approaches, and he is rescued by David, an eighteen-year-old. A turbulent love affair begins between the two boys.",
     "fr": "Au début de l'été 1985, en Normandie, Alexis, ou Alex, alors âgé de seize ans, fait une sortie en mer. Son bateau chavire cependant à l'approche de l'orage, et il est secouru par David, un jeune homme de dix-huit ans. Une histoire d'amour tumultueuse débute entre les deux garçons."
   },
   "runtime_minutes": 100,
@@ -326,6 +327,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

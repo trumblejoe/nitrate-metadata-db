@@ -80,6 +80,7 @@
     "zh": "《美國忍者》（英語：American Ninja）是一部1985年上映的美國武打動作片，由山姆·福斯坦保執導，麥可·杜迪考夫擔任主演。該片在美國1985年8月30日上映，取得成功的票房。續集《美國忍者2：戰鬥人》於1987年推出。"
   },
   "premise": {
+    "en": "Newly enlisted in the army, Joe, a quiet young man, is assigned to help escort army trucks loaded with weapons. It all seems like just another routine assignment in military life, until a group disguised as road workers ambushes the soldiers to steal their trucks.",
     "fr": "Joe Armstrong, un soldat américain, stationne aux Philippines. Il y affronte une organisation de ninjas, qui vole les armes de l'armée.",
     "pt": "Recém chegado ao exército, Joe, um jovem calado é convocado para ir junto na escolta de caminhões do exército carregados de armas. Tudo parece apenas mais uma atividade comum na vida de um militar, mas um grupo disfarçado de trabalhadores da estrada acaba rendendo os militares para roubar seus caminhões."
   },
@@ -321,6 +322,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

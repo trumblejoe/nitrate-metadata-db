@@ -63,6 +63,7 @@
     "zh": "《怪物》（英語：Victor Frankenstein）是一部2015年美國科学奇幻恐怖片，根据瑪莉·雪萊的1818年小說《科學怪人》改编，由保羅·麥格根執導，詹姆斯·麥艾維飾演維克多·弗蘭肯斯坦，並與丹尼爾·雷德克里夫飾演的伊果共同主演。"
   },
   "premise": {
+    "en": "In the 1800s, Dr. Victor Frankenstein, a scientist with radical methods, and his brilliant protégé Igor Strausman share a noble vision: to help humanity through their groundbreaking research into immortality. But Victor's experiments go much too far, and his obsession has terrifying consequences. Only Igor can bring his friend back to his senses and save him from his monstrous creation.",
     "fr": "Scientifique aux méthodes radicales, le docteur Victor Frankenstein et son brillant protégé Igor Strausman dans les années 1800, partagent une vision noble, aider l'humanité à travers leurs recherches innovantes sur l'immortalité. Mais les expériences de Victor vont beaucoup trop loin et son obsession engendre de terrifiantes conséquences. Seul Igor peut ramener son ami à la raison et le sauver de sa création monstrueuse.",
     "pt": "Contado a partir da perspectiva de Igor, o filme mostra as origens obscuras do jovem assistente conturbado e sua amizade redentora com o jovem estudante de medicina, Victor Von Frankenstein."
   },
@@ -385,6 +386,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

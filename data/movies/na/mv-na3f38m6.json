@@ -50,6 +50,7 @@
     "uk": "«У краю крові та меду» (англ. In the Land of Blood and Honey) — воєнна мелодрама, у якій розповідається історія кохання сербського солдата та боснійської дівчини під час Боснійської війни."
   },
   "premise": {
+    "en": "In the 1990s, amid the ruins of Sarajevo at the height of the Bosnian War, Danijel is a soldier fighting for the Bosnian Serbs. At a prison camp run by his stern father, the ruthless General Nebojša of the Yugoslav People's Army (JNA), he finds Ajla, his former love, who is a Bosniak and therefore a prisoner. The Bosnian Serbs' policy towards the Bosniaks, and the secret of their relationship before the war, could put the former lovers' lives in danger.",
     "fr": "Durant le siège de Sarajevo dans les années 1990, un Serbe de Bosnie, Danijel (Goran Kostić), retrouve Ajla (Zana Marjanović) qu'il a connue avant la guerre. Lui est le gardien d'un camp de concentration et elle, une prisonnière dans ce même camp. Pourtant, avant le conflit, l'un et l'autre partageaient d'autres sentiments...",
     "pt": "Na década de 1990, em meio aos destroços de Sarajevo durante a ira da Guerra da Bósnia, Danijel é um soldado lutando pelos sérvios bósnios. Em um campo de prisioneiros liderados por seu rigoroso pai, o implacável general Nebojša do Exército Popular Iugoslavo (JNA), ele encontra Ajla, seu ex-amor, que é uma bósnia e, portanto, uma prisioneira. A política dos sérvios da Bósnia contra os bósnios, e o segredo de seu relacionamento antes da guerra, pode colocar em risco a vida dos ex-amantes."
   },
@@ -348,6 +349,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

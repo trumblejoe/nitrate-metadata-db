@@ -85,6 +85,7 @@
     "zh": "《将军之夜》（英語：The Night of the Generals）是1967年的剧情片。叙述的是二战期间波兰首都华沙发生一件妓女丧命于房内的命案。有目击者看见凶手下楼梯时，裤子是纳粹将军穿的长裤，当时华沙城内有三位纳粹将军，情报军官格劳少校随即展开调查，查出是有精神病倾向的坦兹将军，格劳少校即决定逮捕将军，哪知逮捕前华沙遭空袭，将军竟拔出手枪击毙格劳，但最后接手案子的军官仍逮捕了将军。"
   },
   "premise": {
+    "en": "During the Second World War, a prostitute is brutally murdered in Warsaw. Major Grau is put in charge of the case, and his only lead is that a witness saw the killer wearing the uniform of a German general. Three generals are questioned, but Grau has to drop the case when he is transferred on the recommendation of one of the suspects. He nevertheless carries on his own investigation, until fate brings them together again in Paris, around D-Day. This time Grau gets help from Inspector Morand, a Resistance sympathiser with whom he strikes a deal.",
     "fr": "Varsovie, 12 décembre 1942 :",
     "pt": "Durante a Segunda Guerra Mundial, uma prostituta é brutalmente assassinada em Varsóvia. O major Grau é encarregado do caso, e sua única pista é de que uma testemunha viu o assassino usando uniforme de general alemão. Três generais são interrogados, mas Grau abandona o caso por ser transferido devido a uma indicação de um desses suspeitos. No entanto, ele faz sua própria investigação, até que o destino os reúne em Paris, próximo ao dia D. Desta vez, Grau recebe ajuda do Inspetor Morand, um simpatizante da Resistência com quem faz um acordo."
   },
@@ -425,6 +426,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

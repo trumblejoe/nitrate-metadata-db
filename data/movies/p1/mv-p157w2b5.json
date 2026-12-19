@@ -72,6 +72,7 @@
     "uk": "«Голод» (англ. Hunger) — британсько-ірландська біографічна драма режисера Стіва МакКвіна (був також сценаристом), що вийшла 2008 року. У головних ролях Майкл Фассбендер, Ліам Каннінгем."
   },
   "premise": {
+    "en": "In the 1970s, IRA and INLA prisoners stage a no-wash protest at the Maze prison in Northern Ireland, aiming to force the British government to recognise them as political prisoners. The standoff intensifies further when Bobby Sands, the leader of the movement, decides to go on hunger strike in 1981.",
     "fr": "Dans les années 1970, des prisonniers de l'IRA et de l'INLA mènent une grève de l'hygiène à la prison de Maze en Irlande du Nord. Cette action a pour but de faire reconnaître par le gouvernement britannique un statut politique à leur détention. Le rapport de force s'accentue encore quand Bobby Sands, meneur du mouvement, décide d'entamer une grève de la faim en 1981."
   },
   "release_dates": [
@@ -376,6 +377,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

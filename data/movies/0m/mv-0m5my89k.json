@@ -112,6 +112,7 @@
     "sv": "Det våras för världshistorien del 1 (engelska: History of the World, Part I) är en komedifilm från 1981, skriven och regisserad av Mel Brooks. Brooks spelar dessutom fem olika roller i filmen, som består av olika episoder som parodierar \"kostymfilmer\" om historiska händelser."
   },
   "premise": {
+    "en": "A satire of the world, from the Stone Age to the French Revolution.",
     "fr": "Satire du monde, de l'âge de la pierre à la Révolution française."
   },
   "release_dates": [
@@ -412,6 +413,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

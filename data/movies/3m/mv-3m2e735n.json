@@ -67,6 +67,7 @@
     "sv": "Great Debaters (originaltitel The Great Debaters) är en amerikansk film från 2007. I Sverige gick den aldrig på bio, men släpptes på dvd i december 2009."
   },
   "premise": {
+    "en": "In the 1930s, Professor Melvin B. Tolson decides to coach the debate team at Wiley College, a college for African Americans in Marshall, Texas. The American South at this time is marked by racial segregation, notably through the Jim Crow laws, and the country is in the grip of the Great Depression. Like other states, Texas is undergoing sweeping change.\n\nThe Wiley debate team shows such promise that it goes on to take on the team from prestigious Harvard University. Among the Wiley team is young James L. Farmer Jr., aged 14, future co-founder of the Congress of Racial Equality.",
     "fr": "Dans les années 1930, le professeur Melvin B. Tolson décide d'entraîner l'équipe de débat du Wiley College, un lycée pour Afro-Américains à Marshall au Texas. Le Sud des États-Unis est à cette époque marqué par la ségrégation raciale notamment via les lois Jim Crow. De plus, le pays subit la Grande Dépression. Comme d'autres Etats, le Texas est en pleine mutation.\n\nL'équipe de débat de Wiley semble si prometteuse qu'elle va affronter celle de la prestigieuse université Harvard. Parmi l'équipe de Wiley, le jeune James L. Farmer, Jr., 14 ans, futur cofondateur du Congress of Racial Equality."
   },
   "runtime_minutes": 123,
@@ -321,6 +322,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -97,6 +97,7 @@
     "tr": "New York Esrarı 1948 ABD yapımı kara filmdir. Özgün adı The Naked City dir. 1970'li yıllarda TRT televizyonunda özgün adının tam çevirisiyle, yani Çıplak Şehir adı ile gösterilmişti."
   },
   "premise": {
+    "en": "Jean Dexter, a young model, is found dead in the bathtub of her apartment, and all her jewellery is missing. Detectives Dan Muldoon and Jimmy Halloran are put on the case. First they need to establish the motive for her death, which may or may not be linked to the fact that, despite earning little, she owned all that jewellery. Was it a romance gone wrong? Or something more complex and sinister? Retracing the last eighteen months of the victim's life, they come across one Philip Henderson, possibly her boyfriend, and the slippery Frank Niles. But the investigation is only just beginning...",
     "es": "La película muestra la investigación policial que tiene lugar tras la muerte de una joven modelo. Un policía veterano se pone al cargo de la investigación y, junto a otros policías y detectives, intenta encontrar al asesino de la chica.",
     "fr": "New York, une nuit, une femme est attaquée chez elle par deux individus. Ils l'endorment au chloroforme, la noient dans sa baignoire, et lui dérobent ses bijoux. Quelques heures plus tard l'un des deux se débarrasse de l'autre. La police enquête sur le premier crime, convoque les suspects, en tient un, le surveille. Un jeune policier fait le lien entre les deux affaires.",
     "pt": "Jean Dexter, jovem modelo, é encontrada morta na banheira de seu apartamento. Todas suas joias desapareceram. Os detetives Daniel Muldoon e James Halloran são encarregados do caso. Primeiramente, precisam determinar o motivo da morte, que pode -- ou não -- estar ligado ao fato de, apesar de ganhar pouco, ela possuir toda aquela joalheria. Terá sido um romance que terminou mal? Ou algo mais complexo e sinistro? Ao refazer os últimos dezoito meses de vida da vítima, eles se deparam com um tal de Philip Henderson, o possível namorado da moça, e com o escorregadio Frank Niles. Mas, a investigação está apenas no começo..."
@@ -411,6 +412,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

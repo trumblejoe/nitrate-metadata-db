@@ -54,6 +54,7 @@
     "zh": "《洪水來臨前》（英語：Before the Flood）是一部由奧斯卡獎製作人費舍·斯蒂文斯所導演，與奧斯卡影帝、聯合國和平使者李奧納多·狄卡皮歐花了三年多的時間拍攝而成的記錄片，於2016年9月9日在多倫多國際電影節中首播。片中揭露了地球在近世紀來的全球暖化現象，並以科學和人性的角度來分析其影響和可能的後果，目的是希望能喚起大眾意識。"
   },
   "premise": {
+    "en": "The film sets out to show how the planet can still be saved, and how the extinction of species and the abrupt, perhaps irreversible transformation of our environment can be prevented. Could citizens' action, through the political choices they make at the ballot box, be part of the answer?",
     "fr": "Le film tente de montrer comment la planète peut encore être sauvegardée et empêcher la disparition d'espèces ou encore la modification brutale et peut-être irréversible de notre environnement. L’action citoyenne par le truchement du choix des politiques lors de consultations nationales est-il une forme de réponse ?"
   },
   "runtime_minutes": 96,
@@ -318,6 +319,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

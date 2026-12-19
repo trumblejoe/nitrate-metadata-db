@@ -70,6 +70,7 @@
     "tr": "The Candidate, başrollerini Robert Redford ve Peter Boyle'un paylaştığı ve Michael Ritchie'nin yönettiği 1972 yapımı Amerikan politik komedi-drama filmidir. Siyasi kampanyalarda yer alan çeşitli yönleri ve entrikaları inceleyen Akademi Ödüllü senaryo, McCarthy'nin 1968 Demokrat başkan adaylığı kampanyası sırasında Senatör Eugene J. McCarthy'nin konuşma yazarı olan Jeremy Larner tarafından yazılmıştır."
   },
   "premise": {
+    "en": "In a California Senate race, two views of politics collide: the idealism of a young newcomer and the cynicism of a seasoned politician. With no suitable candidate in the Democratic camp, election expert Lucas turns to McKay, the son of a former governor, with environmental and social convictions and a passing resemblance to a Kennedy, to take on the Republican incumbent, Senator Jarmon. Believing Jarmon unbeatable, Lucas tells McKay that he has little chance of winning but that, in return, he can campaign freely and say whatever he likes.",
     "fr": "Au cours des élections sénatoriales en Californie, s'affrontent deux conceptions de la politique, l'idéalisme d'un jeune débutant dans la politique et le cynisme d'un politicien d'expérience. Un spécialiste des élections, Lucas, en l'absence de personnalités adéquates dans le camp démocrate, se tourne vers le fils d'un ancien gouverneur, McKay, aux convictions écologiques et sociales, et aux faux airs de Kennedy, pour affronter le sénateur sortant, Jarmon, du Parti républicain. Pensant Jarmon imbattable, Lucas explique à McKay qu'il a peu de chances de l'emporter mais, par contre, qu'il pourra faire campagne librement, et dire ce qu'il veut.",
     "pt": "Bill McKay, advogado esquerdista da Califórnia, filho do ex-governador John J. McKay, é inscrito por Marvin Lucas, chefe da campanha, para uma cadeira no Senado. McKay concorda, com a condição de que possa dizer exatamente o que pensa. Sem chances no começo, sua honestidade aos poucos foi conquistando o eleitorado. Logo, Lucas e equipe começam a fazer de tudo para vencer e McKay vai perdendo os escrúpulos, o que o leva a refletir sobre o porquê de ter mudado tanto."
   },
@@ -405,6 +406,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

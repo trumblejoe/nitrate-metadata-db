@@ -58,6 +58,7 @@
     "sv": "Korpen är en fransk dramafilm med thrillerinslag från 1943 i regi av Henri-Georges Clouzot. Filmen blev vid premiären hårt kritiserad av såväl Vichyregimen, som franska motståndsrörelsen och katolska kyrkan. 1944 blev filmen totalförbjuden i Frankrike, men fick åter visas 1947."
   },
   "premise": {
+    "en": "The leading citizens of Saint-Robin, a small French town somewhere in the provinces or the outer suburbs of Paris, begin receiving slanderous anonymous letters signed \"Le Corbeau\" (the Raven).\n\nThe slander targets first Dr. Rémi Germain, accused of performing abortions and of carrying on an adulterous affair with Laura Vorzet (the wife of Dr. Michel Vorzet, a psychiatrist and an expert on anonymous letters), and then other people in town.\n\nThings take a turn for the worse when François, one of Dr. Germain's cancer patients, kills himself with a razor in his hospital bed after a letter reveals to him that his cancer is terminal.",
     "fr": "Les notables de Saint-Robin, petite ville française de la province ou de la grande banlieue parisienne, commencent à recevoir des lettres anonymes signées « Le Corbeau » au contenu calomnieux.\n\nCes calomnies se portent d'abord sur le docteur Rémi Germain, accusé de pratiques abortives et d'entretenir une liaison adultère avec Laura Vorzet (l'épouse du docteur Michel Vorzet, un psychiatre expert en anonymographie), puis sur d'autres personnes de la ville.\n\nLes choses se gâtent lorsque François, l'un des patients cancéreux du docteur Germain, se suicide d'un coup de rasoir sur son lit d'hôpital, une lettre lui ayant révélé que son cancer était en phase terminale."
   },
   "runtime_minutes": 92,
@@ -314,6 +315,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

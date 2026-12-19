@@ -79,6 +79,7 @@
     "uk": "«Прощавай, зброє!» (англ. A Farewell to Arms) — американський художній фільм 1957 року режисера Чарльза Відора. Екранізація однойменного роману Ернеста Гемінгвея про кохання солдата і санітарки під час Першої світової війни."
   },
   "premise": {
+    "en": "In 1917, the First World War enters a decisive year. At the front, British nurse Catherine Barkley falls in love with American lieutenant Frederic Henry, who is serving in an ambulance unit of the Italian army and recovering from a wound. They begin an affair. Routed at Caporetto, the Italian army retreats.",
     "fr": "En 1917, la Première Guerre mondiale vit une année décisive. Sur le front, l'infirmière britannique Catherine Bakley tombe amoureuse du lieutenant américain Frédéric Henry, servant dans une unité d'ambulance de l'armée italienne, qui se remet d'une blessure. Ils entament une liaison. Mise en déroute à Caporetto, l'armée italienne recule."
   },
   "runtime_minutes": 152,
@@ -384,6 +385,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

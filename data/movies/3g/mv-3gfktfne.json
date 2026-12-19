@@ -55,6 +55,7 @@
     "uk": "«Пригоди Форда Ферлейна» (англ. The Adventures of Ford Fairlane) — американська комедія 1990 року, знята режисером Ренні Харліном за сценарієм Девіда Арнотта, Джеймса Кеппа та Деніела Уотерса на основі історії Арнотта та Кеппа. Головну роль у фільмі зіграв комік Ендрю Дайс Клей."
   },
   "premise": {
+    "en": "Los Angeles, 1989. Ford Fairlane is a private detective who leads a thoroughly dissolute life and uses outlandish, unorthodox methods. His clients come exclusively from the world of show business, such as INXS and Neil Young.",
     "fr": "Los Angeles, 1989. Ford Fairlane est un détective privé évoluant dans une vie des plus dissolues et aux méthodes extravagantes et peu orthodoxes. Sa clientèle n'appartient exclusivement qu'au monde du show-business, comme INXS ou encore Neil Young."
   },
   "release_dates": [
@@ -377,6 +378,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

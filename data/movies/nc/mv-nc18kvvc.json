@@ -83,6 +83,7 @@
     "zh": "《无畏上将高尔察克》（俄語：Адмиралъ，英語：The Admiral）是2008年俄罗斯的一部电影，以俄国著名海军上将高尔察克为主人公，讲述他传奇的军旅生涯和爱情生活。"
   },
   "premise": {
+    "en": "Alexander Vasilyevich Kolchak has a brilliant career in the Russian Navy and a fulfilling family life. But one day he meets Anna Timiryova, the wife of a fellow naval officer and friend, and she becomes the great love of his life. Though war and fate keep them apart, their love endures beyond death.",
     "fr": "Alexandre Vassilievitch Koltchak a une carrière brillante dans la Marine russe et une vie de famille accomplie. Mais un jour il rencontre Anna Timireva, la femme de l'un de ses amis officier de marine : elle deviendra le grand amour de sa vie. Malgré la guerre et le destin qui les séparent, leur amour perdurera au-delà de la mort."
   },
   "release_dates": [
@@ -441,6 +442,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

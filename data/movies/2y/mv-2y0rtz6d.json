@@ -58,6 +58,7 @@
     "sv": "Serial Mom är en amerikansk satirisk komedithriller från 1994 i regi av John Waters."
   },
   "premise": {
+    "en": "Beverly appears to be a respectable mother, loving and caring. But she has one little flaw: she doesn't like anyone crossing her, her husband or her children. And so members of the neighbourhood begin to disappear, murdered in mysterious circumstances.",
     "fr": "Beverly est en apparence une respectable mère de famille, aimante et attentionnée. Mais elle a un petit défaut : Beverly n'aime pas qu'on la contrarie, elle, son mari ou ses enfants. C'est ainsi que des membres du voisinage vont disparaître, assassinés dans des conditions mystérieuses.",
     "pt": "Beverly, Eugene e seus dois filhos formam uma família aparentemente feliz e perfeita, até que aparecem cadáveres na vizinhança, justamente quando Beverly começa a mostrar sua verdadeira face."
   },
@@ -329,6 +330,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

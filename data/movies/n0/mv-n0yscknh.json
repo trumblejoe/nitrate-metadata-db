@@ -93,6 +93,7 @@
     "zh": "《艾哈邁德王子歷險記》（德語：Die Abenteuer des Prinzen Achmed）是一部於1926年上映的德國童话動畫電影，由洛特·赖尼格編劇並執導。由於早期由奎里諾·克里斯蒂亞尼製作的兩部動畫長片已佚失，因此本片被廣泛認為是現存最早的動畫長片之一。影片的情節取材自《一千零一夜》中的多個故事，包括〈阿拉丁〉、〈艾哈邁德與帕里巴努〉以及〈烏木馬〉等。"
   },
   "premise": {
+    "en": "An African sorcerer creates a flying horse and offers it to a caliph, who agrees to buy it in exchange for whatever the sorcerer wants from his treasures. The sorcerer chooses the caliph's daughter, Princess Dinarsade, but Achmed, the princess's brother, refuses to let the sorcerer carry his sister off by force. The sorcerer then shows Achmed how to make the horse rise. The prince tries it and immediately flies off, but the sorcerer has not shown him how to bring the horse down.",
     "fr": "Un magicien africain crée un cheval volant, et le propose à un calife, qui lui achète contre ce qu'il voudra parmi ses trésors. Le magicien choisit la fille du calife, la princesse Dinarsade, mais Ahmed, le frère de la princesse, refuse que le magicien emmène sa sœur de force. Le magicien montre ensuite à Ahmed, comment faire monter le cheval. Le prince l'essaie et s'envole aussitôt, mais le magicien ne lui a pas montré comment faire descendre le cheval."
   },
   "runtime_minutes": 65,
@@ -299,6 +300,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

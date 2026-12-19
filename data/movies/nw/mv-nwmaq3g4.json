@@ -61,6 +61,7 @@
     "zh": "《数字中的真相？一切，根据维基百科》（英語：Truth in Numbers? Everything, According to Wikipedia）是一部2010年的美國紀錄片。該片探索了維基百科的歷史與文化影響，探討是否應讓所有人或只讓專家參與編輯一部百科全書。"
   },
   "premise": {
+    "en": "The film explores, above all, the extraordinary human capacity for communication and how it has developed. It looks at the recording of history and its purpose, and examines how the media capture current events and convey them to their audiences. The film then turns to the organised archives of information we call encyclopedias. It looks at the challenge to the old way of writing them, and at how the mass adoption of the internet as a means of communication has shaped that challenge. It introduces the web-based communities that have built vast networks of knowledge that constantly put the traditional media in check. Wikipedia is presented as the best example of this relatively new phenomenon: the first site to unlock the internet's true potential by letting anyone on the planet produce knowledge, for free.",
     "es": "La película explora, ante todo, la extraordinaria habilidad humana de la comunicación y cómo esta se ha desarrollado. Nos muestra el registro de la historia y su propósito. Por otra parte, examina cómo los medios de comunicación capturan los acontecimientos contemporáneos y los comunican a sus consumidores. A continuación, la película hace hincapié en los archivos de información organizada que llamamos enciclopedias. Plantea el desafío a la antigua forma de escribirlas y explica también cómo la adopción masiva de Internet como instrumento de comunicación ha influido en dicho desafío. La película nos presenta aquellos grupos de personas basados en la Web que han creado vastas redes de conocimiento que continuamente ponen en jaque a los medios tradicionales de comunicación. Wikipedia es entonces presentada como el mejor ejemplo de este relativamente nuevo fenómeno, al ser el primer sitio que moviliza el verdadero potencial de Internet mediante la producción de conocimiento por parte de cualquier persona del planeta de forma gratuita."
   },
   "runtime_minutes": 85,
@@ -355,6 +356,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

@@ -47,6 +47,7 @@
     "zh": "《慈母多惡兒》（英語：Mommy）是一部由薩維·杜蘭執導的加拿大劇情片。影片入圍了2014年第67屆康城影展的主競賽單元，並最終與尚盧·高達的《告別言語》一同奪得評審團獎，導演杜蘭在次年成為了康城影展的主競賽單元評審。"
   },
   "premise": {
+    "en": "In a near-future Canada, after the 2015 federal election, a new law, Bill S-14, allows the parents of severely troubled children to place them in a state institution, a kind of psychiatric hospital for minors.",
     "fr": "Dans un Canada du futur proche, après les élections fédérales de 2015, une nouvelle loi, la loi S-14, autorise les parents d'enfants très difficiles à confier ceux-ci à une institution d’État de type hôpital psychiatrique pour mineurs."
   },
   "release_dates": [
@@ -371,6 +372,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -45,6 +45,7 @@
     "zh": "《迴轉時光機》（英語：Primer）是一部2004年美國獨立科幻片，由薛恩·卡魯斯身兼執導、監製、編劇、作曲、剪輯並與大衛·蘇利文共同擔任主演；該片同時也是卡魯斯的導演處女作。故事描述四名創業的友人在自家車庫發明一台神秘機器，但他們卻因其設計而產生了爭執，這使其中兩人決定私下完成機器並展開實驗，但其後果卻是他們始料未及的。"
   },
   "premise": {
+    "en": "Two engineers, Aaron and Abe, carry out technological experiments in their spare time in Aaron's garage, aiming to build a machine that reduces the weight of objects using an electromagnetic field. During one of these experiments, they discover a side effect: objects exposed to the field inside a box follow a closed time loop. From the moment the field is switched on (time A) until it is switched off (time B), the object moves forward normally, then goes back from B to A, over and over. On leaving the field, an object can reappear at moment A or B, depending on when it leaves.",
     "fr": "Deux ingénieurs, Aaron et Abe, mènent des experiences technologiques sur leur temps libre dans le garage d’Aaron, dans le but de construire une machine visant à réduire le poids des objets par un champ électromagnétique. Lors d'une de ces expériences, ils découvrent un effet secondaire : les objets exposés à ce champ dans une boîte suivent une boucle temporelle fermée. De l’activation du champ (temps A) jusqu’à son extinction (temps B), l’objet évolue normalement, puis revient en arrière de B à A, indéfiniment. En sortant du champ, un objet peut réapparaître à l’instant A ou B, selon le moment de sortie."
   },
   "release_dates": [
@@ -274,6 +275,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

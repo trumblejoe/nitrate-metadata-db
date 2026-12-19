@@ -65,6 +65,7 @@
     "sv": "Den djävulska jakten (originaltitel: The Chase) är en amerikansk film från 1966 i regi av Arthur Penn. I huvudrollerna ses Marlon Brando, Jane Fonda och Robert Redford."
   },
   "premise": {
+    "en": "The film is set in a small Texas town rife with suspicion, gossip and adultery.",
     "fr": "Le film met en scène une petite ville du Texas où méfiance, indiscrétions et adultère vont bon train."
   },
   "release_dates": [
@@ -379,6 +380,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

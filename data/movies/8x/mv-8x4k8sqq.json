@@ -67,6 +67,7 @@
     "uk": "«Роллербол» (англ. Rollerball) — американський фантастичний фільм 1975 року за однойменним оповіданням англійського письменника-фантаста Вільяма Гаррісона."
   },
   "premise": {
+    "en": "In 2018, in a futuristic, dystopian world, the nations of the earth have disappeared, replaced by global economic cartels: the corporations. They have divided human activity into six departments: Food, Communications, Energy, Housing, Luxury and Transport. Under this social order, humanity now enjoys unmatched material comfort.",
     "fr": "En 2018, dans un monde futuriste de type dystopique, les nations du monde ont disparu, remplacées par des cartels économiques planétaires, les corporations. Celles-ci ont regroupé les activités humaines en six départements : Alimentation, Communications, Énergie, Logement, Luxe et Transports. Avec cette organisation de la société, la population humaine jouit désormais d'un confort matériel inégalé.",
     "pt": "Em 2018 o mundo se tornou uma distopia, governado por um Estado Corporativo. Uma das entidades governamentais é a Corporação Energia, que detém o monopólio global da energia e cuja sede fica em Houston, Texas. As outras corporações controlam todo o transporte, comunicação, alimentação e as fontes de recursos globais."
   },
@@ -435,6 +436,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

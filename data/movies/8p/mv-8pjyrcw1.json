@@ -60,6 +60,7 @@
     "uk": "«Сіссі — молода імператриця» — австрійський фільм 1956, режисера Ернста Марішки в якому знялися Ромі Шнайдер та Карлгайнц Бем. Це друга частина трилогії фільмів про життя знаменитої імператриці Австрії і королеви Угорщини, Єлизавети Баварської, що також відома під іменем «Сіссі»."
   },
   "premise": {
+    "en": "After her wedding to Emperor Franz Joseph in Vienna, Sissi runs up against the problems and inconveniences of court protocol and a difficult relationship with her mother-in-law. When her first daughter is born, her mother-in-law takes the child away from her, judging Sissi unfit to give her daughter a proper upbringing. Unhappy and hurt, Sissi goes back to her parents' home, but the Emperor follows her and asks her to return. Sissi then resolves to prove that she is the true empress, and goes back with her husband to Hungary, where they are crowned.",
     "pt": "Depois do casamento com o imperador Francisco José, em Viena, Sissi se depara com os problemas e inconvenientes do protocolo e com o mau relacionamento com a sogra. Quando nasce sua primeira filha, a criança lhe é retirada pela sogra, que não considera Sissi a pessoa adequada para dar uma boa educação à filha. Descontente e magoada, Sissi retorna à casa dos pais, mas o Ímperador a segue e pede-lhe que retorne. Sissi então decide provar que é a verdadeira imperatriz, e volta com o marido para a Hungria, onde eles são coroados."
   },
   "runtime_minutes": 101,
@@ -392,6 +393,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

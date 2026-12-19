@@ -78,6 +78,7 @@
     "uk": "Робот 2.0 (англ. 2.0) — індійський науково-фантастичний фільм тамільською мовою 2018 року. Сиквел фільму «Робот» 2010 року. Режисер — Шанкар, продюсер — Аліраджа Субаскаран. У головних ролях знялися Раджінікант, Акшай Кумар, Емі Джексон. Бюджет фільму становив 76 млн дол. На момент виходу «Робот 2.0» став другим найдорожчим фільмом в історії індійського кінематографу, після «Бахубалі: Завершення» (2017 року) з бюджетом 350 млн дол."
   },
   "premise": {
+    "en": "In Chennai, Dr. Vaseegaran reactivates his robot Chitti to investigate mobile phones that are flying out of their owners' hands.",
     "fr": "À Chennai, le Dr. Vaseegaran réveille son robot Chitti pour enquêter sur des téléphones portables qui s'envolent des mains de leurs propriétaires."
   },
   "runtime_minutes": 147,
@@ -282,6 +283,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

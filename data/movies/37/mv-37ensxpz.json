@@ -64,6 +64,7 @@
     "zh": "《白虎》（俄語：Белый тигр，英語：White Tiger）是2012年的电影，由卡伦·沙赫纳扎罗夫执导，阿列克谢·维特科夫主演。该电影在2013年的第85屆奧斯卡金像獎中获得奥斯卡最佳外语片奖提名。"
   },
   "premise": {
+    "en": "After a tank battle in the Second World War, a Red Army tank crewman is found in the wreck of his tank, alive despite burns to 90% of his body. He is treated but cannot remember who he is. He is given a new name, Naydenov (\"found\"), and makes a miraculous recovery from his wounds.\n\nMeanwhile, rumours spread along the front of an invulnerable, mysterious German tank that appears out of nowhere and vanishes just as suddenly, destroying dozens of Soviet tanks. The tank resembles a VK 45.01 (P), also known as the Tiger P.",
     "fr": "Après une bataille de chars pendant la Seconde Guerre mondiale, un tankiste de l'Armée rouge est découvert dans la carcasse de son char, en vie quoique brûlé à 90 %. Il est soigné, mais ne se souvient pas de son identité. On lui donne alors un nouveau nom, Naïdenov (« trouvé »), et il récupère miraculeusement de ses blessures.\n\nPendant ce temps, sur le front, des rumeurs font état de l'existence d'un char allemand invulnérable et mystérieux qui apparaît soudainement et disparaît aussi soudainement, en réussissant à détruire des dizaines de chars soviétiques. Ce char, qui ressemble à un VK 45.01 (P) appelé aussi (Tiger P)."
   },
   "release_dates": [
@@ -323,6 +324,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

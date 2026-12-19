@@ -84,6 +84,7 @@
     "vi": "Người cá (tiếng Nga: Человек-амфибия) là một phiên bản điện ảnh của cuốn tiểu thuyết khoa học viễn tưởng cùng tên của nhà văn Liên Xô Aleksandr Romanovich Belyaev."
   },
   "premise": {
+    "en": "Doctor Salvator has operated on his son, young Ichthyander, who can now live underwater. The people of the coastal town who glimpse him from afar have nicknamed him the Sea Devil.",
     "fr": "Le docteur Salvator a opéré son fils, le jeune Ichtyandre qui peut désormais vivre sous l'eau. Les habitants de la ville côtière qui le voient au loin l'ont surnommé « le diable des mers »."
   },
   "release_dates": [
@@ -304,6 +305,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

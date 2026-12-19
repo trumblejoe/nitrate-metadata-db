@@ -82,6 +82,7 @@
     "uk": "Чаклун (англ. Sorcerer) — американський пригодницьки бойовик 1977 року."
   },
   "premise": {
+    "en": "In Veracruz, Mexico, the mysterious and elegant Nilo murders a man in an apartment and flees. In Jerusalem, a group of Palestinian terrorists sets off a large explosion near the Damascus Gate. They flee but are soon tracked down by the authorities; only one of them, Kassem, manages to escape. In Paris, Victor Manzon, a Second World War veteran, is a banker who learns he faces prison for speculation. He is given 24 hours to prove his innocence, but has no way of doing so. In Elizabeth, New Jersey, a gang of Irish crooks robs the basement of their Italian rivals' Catholic church. The Irishmen make their getaway in a car driven by Jackie Scanlon. After a fight breaks out inside the car, the four men have a violent crash, and Jackie is the only survivor. As the police arrive on the scene, he manages to escape. But the Italians are on his trail.",
     "fr": "À Veracruz au Mexique, le mystérieux et élégant Nilo assassine un homme dans un appartement avant de prendre la fuite. À Jérusalem, un groupe de terroristes palestiniens provoque une importante explosion près de la porte de Damas. Ils prennent la fuite mais sont vite retrouvés par les autorités. Seul l'un d'eux, nommé Kassem, parvient à s'échapper. À Paris, Victor Manzon, vétéran de la Seconde Guerre mondiale, est banquier. Il apprend qu'il risque la prison pour cause de spéculation. On lui laisse 24 heures pour prouver son innocence, mais il n'a aucun moyen de le faire. Dans la ville d'Elizabeth dans le New Jersey, un groupe de malfrats irlandais braque les sous-sols de l'église catholique de leurs rivaux italiens. Les Irlandais prennent la fuite au volant d'une voiture conduite par Jackie Scanlon. À la suite d'une altercation à bord du véhicule, les quatre hommes ont un violent accident de la route. Jackie est le seul survivant. Alors que la police arrive sur les lieux, il parvient à prendre la fuite. Cependant, les Italiens sont à ses trousses.",
     "pt": "Jackie Scanlon, Victor Manzon, Nilo e Kassem, por motivos variados, não podem retornar a seus países. Acabam se encontrando em uma triste cidadezinha em algum lugar da América do Sul. Ali, uma companhia petrolífera americana precisa de quatro corajosos motoristas dispostos a transportar uma carga de nitroglicerina através de 500 quilômetros de uma terra inóspita e deserta. Os quatro nada têm a perder, pois, além de dez mil dólares para cada um, ainda terão a cidadania regularizada -- desde que sobrevivam, naturalmente. Portanto, colocam o pé na estrada e passam por situações de um suspense insustentável..."
   },
@@ -466,6 +467,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

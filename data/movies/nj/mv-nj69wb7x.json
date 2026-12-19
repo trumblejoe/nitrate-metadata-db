@@ -79,6 +79,7 @@
     "uk": "«Наркоз» (англ. Awake) — американський драматичний трилер режисера Джобі Гарольда (був також сценаристом), що вийшов 2007 року. У головних ролях Хайден Крістенсен, Джессіка Альба, Терренс Говард, Лена Олін."
   },
   "premise": {
+    "en": "On the operating table, Clay, a wealthy New York heir, comes to and becomes aware of his situation. Although he is awake, the anaesthetic leaves him paralysed, and he can only listen helplessly to the conversations between the surgeons and doctors.",
     "fr": "Alors qu'il est sur la table d'opération, Clay, un riche héritier new-yorkais, revient à lui et prend conscience de sa situation. Il a beau être réveillé, il demeure paralysé par le produit et assiste, impuissant, aux conversations entre chirurgiens et médecins."
   },
   "runtime_minutes": 84,
@@ -361,6 +362,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

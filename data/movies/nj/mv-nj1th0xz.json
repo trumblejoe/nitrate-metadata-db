@@ -53,6 +53,7 @@
     "vi": "Sexmission (tiếng Ba Lan:Seksmisja) là một bộ phim hài khoa học viến tưởng của điện ảnh Ba Lan. Phim do Juliusz Machulski đạo diễn, thu hút hơn 11 triệu lượt khán giả, xếp thứ 7 trong số các phim Ba Lan ăn khách nhất nước này giai đoạn trước 1989, chiếu rạp và trên VTV ở Việt Nam cuối thập niên 1980."
   },
   "premise": {
+    "en": "The two protagonists, Max and Albert, played by Jerzy Stuhr and Olgierd Łukaszewicz, volunteer for the first human hibernation experiment. Instead of being woken a few years later as planned, they wake up in the middle of the twenty-first century in a post-nuclear world. By then, humans have retreated to live in underground facilities, and as a result of exposure to a particular kind of radiation, all the males have died out.",
     "es": "Los dos protagonistas, Max y Albert, interpretados por Jerzy Stuhr y Olgierd Łukaszewicz respectivamente, se presentan al primer experimento de hibernación humana. En lugar de ser despertados unos cuantos años después como estaba planeado, se despiertan a mediados del siglo XXI en un mundo post-nuclear. Para entonces, los seres humanos se han retirado a vivir en instalaciones bajo tierra y, como resultado de su sometimiento a una clase específica de radiación, todos los varones se han extinguido."
   },
   "release_dates": [
@@ -390,6 +391,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

@@ -72,6 +72,7 @@
     "tr": "The Search, yönetmenliği Fred Zinnemann tarafından gerçekleştirilen, başrollerinde Montgomery Clift, Aline MacMahon, Jarmila Novotná, Wendell Corey ve Ivan Jandl'ın yer aldığı 1948 çıkışlı Amerika-İsviçre ortak yapımı sinema filmi."
   },
   "premise": {
+    "en": "In 1946, in defeated and devastated Germany, an American soldier, Ralph Stevenson, takes in Karel Malik, a 9-year-old Czech boy whom the war has made distrustful. Karel has just run away from a center for lost children, where he refused to reveal who he was. Ralph eventually wins Karel's trust and teaches him English. A deep friendship grows between the soldier and his young charge, whom he names Jim. The soldier has to return to America and would like to adopt the boy. Meanwhile, Karel's mother, who was separated from him when they were deported to Auschwitz, keeps searching for him, while the center Karel ran away from believes he drowned as he fled.",
     "fr": "En 1946, dans l'Allemagne vaincue et détruite, Ralph Stevenson, un soldat américain, recueille un garçon tchèque de 9 ans, Karel Malik, que la guerre a rendu méfiant et qui vient de s'enfuir d'un centre de regroupement des enfants perdus où il n'avait pas voulu révéler son identité. Ralph finit par gagner la confiance de Karel et lui apprend l'anglais. Une grande amitié naît entre le soldat et son jeune protégé qu'il baptise Jim. Le soldat doit retourner en Amérique et voudrait adopter l'enfant. Parallèlement, la mère de Karel, séparée de lui alors qu'ils étaient déportés à Auschwitz, continue de le rechercher alors que le centre duquel Karel s'était échappé le croit noyé lors de sa fuite.",
     "pt": "Em um centro de refugiados das Nações Unidas, na Alemanha da pós-guerra, órfãos encontrados vagando pelas cidades em ruínas recebem alimentação e abrigo temporários. Entre os muitos que padeceram em campos de concentração, está o tcheco Karel, sobrevivente de Auschwitz. Aos nove anos de idade, traumatizado, ele não consegue mais falar. Enquanto isso, sua mãe, de quem se desgarrou, procura-o tenazmente, de centro em centro, de cidade em cidade.\n\nUm dia, Karel e outros companheiros fogem de uma ambulância. O soldado Ralph Stevenson encontra-o e tenta ajudá-lo, ensinando-lhe inglês e outros tipos de comunicação."
   },
@@ -338,6 +339,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"
