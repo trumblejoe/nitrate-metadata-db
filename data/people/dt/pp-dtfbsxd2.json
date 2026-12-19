@@ -1,0 +1,55 @@
+{
+  "id": "pp-dtfbsxd2",
+  "name": {
+    "en": "Richard Brown",
+    "nl": "Richard Brown",
+    "ru": "Ричард Браун"
+  },
+  "gender": "male",
+  "biography": {
+    "en": "Richard Brown is a Scottish film and television producer based in New York and London whose credits include True Detective, Catch-22, Outlaw King, This England and 44 Inch Chest."
+  },
+  "external_ids": {
+    "imdb": "nm1231159",
+    "tmdb": "1060534",
+    "wikidata": "Q105676200"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q105676200",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Richard Brown (producer)",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.nl": {
+      "source": "wikidata"
+    },
+    "name.ru": {
+      "source": "wikidata"
+    }
+  }
+}
