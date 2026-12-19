@@ -1,0 +1,40 @@
+{
+  "id": "pp-47hndhxx",
+  "name": {
+    "en": "Jimmy Galeota"
+  },
+  "gender": "male",
+  "birth_date": "1986-03-06",
+  "external_ids": {
+    "imdb": "nm0301979",
+    "tmdb": "1405380",
+    "wikidata": "Q15838165"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q15838165",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "provenance": {
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
