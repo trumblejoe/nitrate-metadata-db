@@ -27,11 +27,26 @@
     "zh-Hans": "亚历克斯·安克吕罗",
     "zh-Hant": "亞歷克斯·安克呂羅"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Alex Angulo"
+    },
+    {
+      "lang": "ja",
+      "name": "アレクス・アングロ"
+    },
+    {
+      "lang": "es",
+      "name": "Alejandro Angulo León"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1953-04-12",
   "death_date": "2014-07-20",
   "birth_place": "Erandio",
   "biography": {
-    "en": "Alejandro Angulo León (12 April 1953 – 20 July 2014), better known as  Álex Angulo, was a Spanish actor who performed in over sixty films during his career spanning more than 30 years."
+    "en": "Alejandro Angulo León (12 April 1953 – 20 July 2014), better known as Álex Angulo, was a Spanish actor who performed in over sixty films during his career spanning more than 30 years."
   },
   "images": [
     {
@@ -52,7 +67,7 @@
     {
       "source": "wikidata",
       "id": "Q3178500",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-19"
     },
     {
       "source": "wikimedia-commons",
@@ -62,7 +77,7 @@
     {
       "source": "wikipedia:en",
       "id": "Álex Angulo",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-19"
     }
   ],
   "provenance": {
@@ -85,6 +100,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "images": {
@@ -163,6 +181,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
