@@ -1,0 +1,36 @@
+{
+  "id": "pp-6z98jjr3",
+  "name": {
+    "en": "Cindy Carver"
+  },
+  "gender": "female",
+  "external_ids": {
+    "imdb": "nm5470732",
+    "tmdb": "67100",
+    "wikidata": "Q140089943"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q140089943",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
