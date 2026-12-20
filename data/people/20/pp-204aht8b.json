@@ -1,7 +1,7 @@
 {
   "id": "pp-204aht8b",
   "name": {
-    "cs": "Dioucounda Koma",
+    "cs": "Diouc Koma",
     "da": "Diouc Koma",
     "de": "Diouc Koma",
     "en": "Diouc Koma",
@@ -24,8 +24,13 @@
     "zh": "迪乌克·科马",
     "zh-Hant": "狄烏克·寇馬"
   },
+  "other_names": [
+    {
+      "lang": "fr",
+      "name": "Dioucounda Koma"
+    }
+  ],
   "gender": "male",
-  "birth_date": "1980",
   "birth_place": "Bamako",
   "external_ids": {
     "imdb": "nm0464505",
@@ -36,13 +41,10 @@
     {
       "source": "wikidata",
       "id": "Q3028817",
-      "retrieved": "2026-12-15"
+      "retrieved": "2026-12-20"
     }
   ],
   "provenance": {
-    "birth_date": {
-      "source": "wikidata"
-    },
     "birth_place": {
       "source": "wikidata"
     },
@@ -122,6 +124,9 @@
       "source": "wikidata"
     },
     "name.zh-Hant": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
