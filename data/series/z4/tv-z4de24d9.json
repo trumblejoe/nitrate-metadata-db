@@ -55,6 +55,10 @@
     {
       "lang": "he",
       "title": "אמהותינו, אבותינו"
+    },
+    {
+      "lang": "ja",
+      "title": "ジェネレーション・ウォー 独ソ戦の死闘"
     }
   ],
   "overview": {
@@ -77,6 +81,9 @@
     "uk": "Наші матері, наші батьки (нім. Unsere Mütter, unsere Väter) — німецький трьохсерійний телевізійний фільм, прем'єрний показ якого відбувся 17 березня 2013 року на телеканалах ZDF і ORF. У картині розкрито події Другої світової війни очима п'ятьох молодих німців.",
     "zh": "《我們的父辈》（德語：Unsere Mütter, unsere Väter，直译：「我們的母親，我們的父親」），是一部關於二戰的德國迷你電視劇，且只有三集，顯得格外簡潔而凝練。以五個好友各不一樣的故事遭遇穿插做為主線，凸顯人性與反思。該劇也從德國人的角度冷靜客觀描繪了第二次世界大戰中蘇德戰爭與猶太人大屠殺等情節。"
   },
+  "premise": {
+    "en": "There are three 90-minute parts: A Different Time (Eine andere Zeit), A Different War (Ein anderer Krieg), and A Different Country (Ein anderes Land)."
+  },
   "type": "miniseries",
   "status": "ended",
   "first_aired": "2013-03-01",
@@ -94,6 +101,16 @@
     "drama"
   ],
   "runtime_minutes": 90,
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Generation War.jpg",
+      "license": "Public domain",
+      "author": "Directed by Philipp Kadelbach (ZDF / ORF)",
+      "width": 398,
+      "height": 374
+    }
+  ],
   "external_ids": {
     "imdb": "tt1883092",
     "tmdb": "46849",
@@ -144,11 +161,134 @@
       "role": "producer"
     }
   ],
+  "episodes": [
+    {
+      "id": "ep-vh9mm4g0",
+      "overview": {
+        "en": "Berlin in the summer of 1941: The five friends Wilhelm, his beautiful spiritual brother Friedhelm, Charlotte, Viktor and Greta meet to say goodbye. Wilhelm and Friedhelm are ordered to the Eastern Front, Charlotte will go there as a field nurse. They promise to meet again after the war and are convinced that it will be over by Christmas."
+      },
+      "aired": "2013-03-17",
+      "runtime_minutes": 90,
+      "external_ids": {
+        "tvmaze": "108231"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "108231",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-18fq6zkc",
+      "overview": {
+        "en": "After the initial great military successes, the German army push on towards Moscow. The longer the war in the East, war-veteran Lieutenant Wilhelm Winter and his brother Friedhelm, experiences the horrors of the Russian campaign. When the two witnesses of a pogrom in a Ukrainian farming village will in which a German SS-officer shoots a 14 year old girl despite the intervention of Wilhelm, their previous notions of war comes to a falter. In the hospital, Charlotte also meets the disillusioning reality of war. Greta is getting closer to becoming a celebrated singer and uses her \"charm\" to help Viktor get out of Germany."
+      },
+      "aired": "2013-03-18",
+      "runtime_minutes": 90,
+      "external_ids": {
+        "tvmaze": "108232"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "108232",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-mckwb8gm",
+      "overview": {
+        "en": "Sent to the eastern front for troop entertainment, Greta meets Willhelm, Friedhelm and Charlotte again in distant Russia, two years after their last meeting. The war has changed the friends. It is on the eve of the biggest German armoured offensive,\"Operation Citadel\", near the Russian city of Kursk. The offensive is going to shift the balance of power in the East again, in favour of the Wehrmacht. Greta missed her plane to Germany and are stranded at the front. Viktor escapes the transport train to a concentration camp in Poland together with the Polish woman, Alina. They end up with the Polish partisans. Wilhelm's unit is wiped out in the Battle of Kursk and Friedhelm, the sole returning survivor of the unit, believes that his brother has fallen. But Willhelm, who confused and wounded wandered off from the battle and found shelter in a deserted hut, is caught by MPs and condemned to death by firing squad for desertion."
+      },
+      "aired": "2013-03-20",
+      "runtime_minutes": 90,
+      "external_ids": {
+        "tvmaze": "108233"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "108233",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        }
+      }
+    }
+  ],
+  "orderings": {
+    "aired": {
+      "type": "aired",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            "ep-vh9mm4g0",
+            "ep-18fq6zkc",
+            "ep-mckwb8gm"
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
+    {
+      "source": "tvmaze",
+      "id": "1224",
+      "retrieved": "2026-12-20"
+    },
     {
       "source": "wikidata",
       "id": "Q7903650",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-20"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Generation War.jpg",
+      "retrieved": "2026-12-20"
     },
     {
       "source": "wikipedia:cs",
@@ -168,7 +308,7 @@
     {
       "source": "wikipedia:en",
       "id": "Generation War",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-20"
     },
     {
       "source": "wikipedia:es",
@@ -272,11 +412,17 @@
     "genres": {
       "source": "wikidata"
     },
+    "images": {
+      "source": "wikimedia-commons"
+    },
     "last_aired": {
       "source": "wikidata"
     },
     "networks": {
       "source": "wikidata"
+    },
+    "orderings.aired": {
+      "source": "tvmaze"
     },
     "original_language": {
       "source": "wikidata"
@@ -334,6 +480,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en"
     },
     "runtime_minutes": {
       "source": "wikidata"

@@ -37,6 +37,16 @@
   "gender": "male",
   "birth_date": "1973-10-29",
   "birth_place": "Zurich",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Fabian Römer 01 (23505143725).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Jens Best from Mallorca, Baleares/España",
+      "width": 2949,
+      "height": 3929
+    }
+  ],
   "external_ids": {
     "imdb": "nm0753946",
     "tmdb": "6676",
@@ -47,6 +57,11 @@
       "source": "wikidata",
       "id": "Q1390297",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Fabian Römer 01 (23505143725).jpg",
+      "retrieved": "2026-12-20"
     }
   ],
   "provenance": {
@@ -67,6 +82,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"
