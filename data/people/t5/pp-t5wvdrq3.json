@@ -1,0 +1,55 @@
+{
+  "id": "pp-t5wvdrq3",
+  "name": {
+    "en": "Peter Dager",
+    "sv": "Peter Dager"
+  },
+  "gender": "male",
+  "birth_place": "Miami",
+  "biography": {
+    "en": "Peter Dager is an American actor. He is known for portraying the character Santi in the Apple TV+ sports comedy television series Stick. Born and raised in Miami, Dager moved to New York at eighteen to pursue an acting career."
+  },
+  "external_ids": {
+    "imdb": "nm7084095",
+    "tmdb": "3651651",
+    "wikidata": "Q120798326"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q120798326",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Peter Dager",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.sv": {
+      "source": "wikidata"
+    }
+  }
+}
