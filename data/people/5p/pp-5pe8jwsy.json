@@ -1,0 +1,32 @@
+{
+  "id": "pp-5pe8jwsy",
+  "name": {
+    "en": "Tom Ramsbottom"
+  },
+  "gender": "male",
+  "external_ids": {
+    "imdb": "nm3307074",
+    "wikidata": "Q111609126"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q111609126",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}

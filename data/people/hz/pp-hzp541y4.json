@@ -1,0 +1,40 @@
+{
+  "id": "pp-hzp541y4",
+  "name": {
+    "en": "Ryan Day",
+    "ru": "Райан Дэй"
+  },
+  "gender": "male",
+  "external_ids": {
+    "imdb": "nm2078113",
+    "tmdb": "1127818",
+    "wikidata": "Q111609079"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q111609079",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.ru": {
+      "source": "wikidata"
+    }
+  }
+}

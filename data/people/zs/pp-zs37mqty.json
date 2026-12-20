@@ -1,0 +1,40 @@
+{
+  "id": "pp-zs37mqty",
+  "name": {
+    "en": "John Savage",
+    "ru": "Джон Сэвидж"
+  },
+  "gender": "male",
+  "external_ids": {
+    "imdb": "nm3145738",
+    "tmdb": "3424801",
+    "wikidata": "Q111609116"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q111609116",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.ru": {
+      "source": "wikidata"
+    }
+  }
+}

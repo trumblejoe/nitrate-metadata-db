@@ -1,0 +1,40 @@
+{
+  "id": "pp-54bxw4dg",
+  "name": {
+    "en": "Mark Cameron",
+    "ru": "Марк Кэмерон"
+  },
+  "gender": "male",
+  "external_ids": {
+    "imdb": "nm0131671",
+    "tmdb": "208558",
+    "wikidata": "Q111609118"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q111609118",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.ru": {
+      "source": "wikidata"
+    }
+  }
+}
