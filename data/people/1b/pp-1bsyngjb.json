@@ -20,6 +20,7 @@
   },
   "gender": "male",
   "birth_date": "1968-07-27",
+  "birth_place": "Los Angeles",
   "biography": {
     "en": "Glen Murakami is a Japanese-American animator, artist, character designer, director and producer best known for his work on Teen Titans, Batman Beyond, The Batman, Beware the Batman, Ben 10: Alien Force and Ben 10: Ultimate Alien. Murakami is the creator and producer of the Cartoon Network series Teen Titans."
   },
@@ -42,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q659802",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-20"
     },
     {
       "source": "wikimedia-commons",
@@ -60,6 +61,9 @@
       "source": "wikipedia:en"
     },
     "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
       "source": "wikidata"
     },
     "external_ids.imdb": {
