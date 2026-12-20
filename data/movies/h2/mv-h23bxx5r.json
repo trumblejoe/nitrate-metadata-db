@@ -74,6 +74,9 @@
     "vi": "Thor (công chiếu ở Việt Nam với tên Thần Sấm) là một bộ phim nói về nhân vật siêu anh hùng cùng tên trong Marvel Comics. Được sản xuất bởi Marvel Studios và phân phối bởi Paramount Pictures, đây là bộ phim thứ 4 trong Vũ trụ Điện ảnh Marvel. Nó được đạo diễn bởi Kenneth Branagh, được viết bởi đội ngũ viết kịch bản của Ashley Edward Miller và Zack Stentz cùng với Don Payne, và Chris Hemsworth đóng vai nhân vật chính cùng với Natalie Portman, Tom Hiddleston, Stellan Skarsgård, Colm Feore, Ray Stevenson, Idris Elba, Kat Dennings, Rene Russo và Anthony Hopkins. Sau khi tham gia một cuộc chiến không cần thiết, Thor (Chris Hemsworth) bị trục xuất khỏi Asgard đến Trái đất, bị tước bỏ sức mạnh và chiếc búa Mjölnir. Khi em trai Loki (Tom Hiddleston) âm mưu chiếm ngai vàng Asgard, Thor phải chứng tỏ mình xứng đáng.",
     "zh": "《雷神》（英語：Thor，香港译《雷神奇侠》，新加坡、台湾译《雷神索尔》）是一部於2011年上映的美國超級英雄電影，改編自漫威漫畫旗下的超級英雄雷神索爾的故事，本片由漫威影業製作，並由派拉蒙影業發行，為漫威电影宇宙系列中的第四部作品。本片由肯尼斯·布萊納執導，艾許利·米勒、柴克·史坦茲與唐·佩恩撰寫劇本，並由克里斯·漢斯沃、娜塔莉·波曼、湯姆·希德斯頓、安東尼·霍普金斯和伊卓瑞斯·艾巴等人主演，劇情講述神界阿斯嘉的王儲索爾在重新點燃一場古老戰役後，被剝奪一切並放逐到地球，其繼弟洛基則企圖趁機篡奪王位，索爾必須證明自己配得上雷神之鎚，重拾雷神的力量。"
   },
+  "premise": {
+    "fr": "En 965, les Géants des Glaces et leur roi Laufey lancèrent une invasion de la Terre à Tønsberg en Norvège. Ils menacèrent de plonger la Terre dans une nouvelle ère glaciaire grâce au Coffre des Anciens Hivers, la source de leur pouvoir. Mais Odin, roi d'Asgard, arriva avec son armée pour les combattre. Durant la bataille, Laufey éborgna l'œil droit d'Odin. L'armée d'Asgard repoussa les Géants des Glaces jusqu'à leur monde : Jötunheim. Les pertes furent lourdes, mais Odin parvint à battre Laufey et s'empara du Coffre. Au terme de cette dernière grande guerre, Odin et son armée retournèrent à Asgard. Aux yeux des hommes, tous ces êtres venus d'ailleurs devinrent des mythes et des légendes."
+  },
   "release_dates": [
     {
       "country": "FR",
@@ -121,6 +124,16 @@
       "key": "JOddp-nlNvQ"
     }
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Thor 2011 png logo.png",
+      "license": "CC BY-SA 4.0",
+      "author": "Marvel Studios",
+      "width": 800,
+      "height": 241
+    }
+  ],
   "collection": {
     "name": {
       "ar": "سلسلة أفلام ثور",
@@ -141,6 +154,20 @@
       "tmdb": "131296",
       "wikidata": "Q88306753"
     }
+  },
+  "content_ratings": {
+    "BR": "10",
+    "DE": "12",
+    "DK": "11",
+    "ES": "7",
+    "FR": "U",
+    "GB": "12",
+    "IE": "12A",
+    "JP": "G",
+    "MX": "A",
+    "NL": "12",
+    "RO": "AG",
+    "US": "PG-13"
   },
   "external_ids": {
     "imdb": "tt0800369",
@@ -297,7 +324,12 @@
     {
       "source": "wikidata",
       "id": "Q217020",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-20"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Thor 2011 png logo.png",
+      "retrieved": "2026-12-20"
     },
     {
       "source": "wikipedia:ar",
@@ -342,7 +374,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Thor (film)",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-20"
     },
     {
       "source": "wikipedia:he",
@@ -442,6 +474,42 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.ES": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.IE": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.RO": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -462,6 +530,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -546,6 +617,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"
