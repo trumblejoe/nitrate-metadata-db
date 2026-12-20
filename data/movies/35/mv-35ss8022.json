@@ -69,6 +69,7 @@
     "tr": "İki Hınzır Adam (Grumpy Old Men) 1993 yapımı bir Amerikan komedi filmidir. Filmin kahramanları daha önce birçok filmde başrolü paylaşmış olan Jack Lemmon ve Walter Matthau ikilisidir. Kadın yıldız Ann-Margret, yönetmen Donald Petrie’dir. Filmin devamı da çekilmiştir."
   },
   "premise": {
+    "en": "Widowed retirees John Gustafson, a former high school history teacher, and Max Goldman, a television repairman, are childhood friends, longtime rivals and neighbours in Wabasha, Minnesota. Their rivalry began decades earlier, when John married Max's girlfriend, May. John and May had two children, a daughter, Melanie, and a son, Brian, who was killed in Vietnam, but May's infidelity led John to divorce her after twenty years. Max married a woman named Amy and had a son, Jacob, who eventually became mayor of Wabasha. Max never regretted marrying Amy and thought their marriage was the best thing that ever happened to him.",
     "fr": "John Gustavson et Max Goldman sont voisins depuis leur enfance. Ils sont les meilleurs amis du monde mais s'insultent et se bagarrent à longueur de journée. Lorsque Ariel, une superbe et excentrique femme d'âge mûr emménage dans leur quartier, la guerre des deux grincheux atteint son apogée.",
     "pt": "Os aposentados viúvos John Gustafson, ex-professor de história do ensino médio, e Max Goldman, técnico de televisão, são amigos de infância, rivais de longa data e vizinhos de Wabasha, Minnesota. Sua rivalidade começou décadas antes, quando John se casou com a namorada de Max, May. John e May tiveram dois filhos, a filha Melanie e o filho Brian, morto no Vietnã, mas a infidelidade de May levou John a se divorciar dela depois de vinte anos. Max se casou com uma mulher Amy e teve um filho, Jacob, que acabou se tornando prefeito de Wabasha. Max nunca se arrependeu de se casar com Amy e pensou que o casamento deles era a melhor coisa que já havia acontecido com ele."
   },
@@ -359,6 +360,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

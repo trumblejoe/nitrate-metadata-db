@@ -53,6 +53,7 @@
     "tr": "Aashiqui 2, 2013 yapımı aşk ve müzikal konulu bir Hint filmi."
   },
   "premise": {
+    "en": "Rahul (Aditya Kapoor) is a talented, successful singer with drink and drug problems. One evening he meets Arohi (Shraddha Kapoor), a young bar singer, and is captivated by her performance, a cover of one of his own songs. A new life begins for the young singer when Rahul suggests she quit her job and follow him to Mumbai so he can make her the star she dreams of being. But things change very quickly when Rahul realises he has feelings for the beautiful young woman. The budding relationship between the two artists doesn't go as planned, as Rahul's bad habits resurface. Will their relationship survive in spite of everything?",
     "fr": "Le film narre l'histoire de Rahul (Aditya Kapoor), un chanteur talentueux qui connaît le succès mais a des problèmes d'alcool et de drogue. Un soir, il fait la rencontre d'Arohi (Shraddha Kapoor), jeune chanteuse de bar. Rahul tombe sous le charme de son interprétation (une reprise d'un de ses titres) . Alors commence une nouvelle vie pour la jeune chanteuse, car Rahul lui propose de quitter son travail et de le suivre à Mumbai pour qu'il fasse d'elle cette star qu'elle rêve d'être. Mais les choses vont très vite changer quand Rahul comprend qu'il a des sentiments pour la belle jeune fille. La relation naissante entre les deux artistes ne se passe pas comme prévu, car les mauvaises habitudes de Rahul resurgissent. Leur relation va-t-elle tenir malgré tout ?"
   },
   "runtime_minutes": 132,
@@ -218,6 +219,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

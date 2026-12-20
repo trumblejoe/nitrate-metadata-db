@@ -71,6 +71,7 @@
     "tr": "Sokağın Sonundaki Ev, yönetmenliğini Mark Tonderai'nin yaptığı ve başrolünde Jennifer Lawrence'ın oynadığı 2012 yapımı bir Amerikan psikolojik gerilim filmidir. Filmin konusu, yeni boşanmış annesi Sarah ile birlikte yeni bir mahalleye taşınan Elissa adlı genç bir kızın, sokağın sonundaki evin, dört yıl önce iz bırakmadan ortadan kaybolan Carrie Anne adlı 17 yaşındaki bir kız tarafından işlenen korkunç bir çifte cinayetin yeri olduğunu keşfetmesi etrafında dönüyor. Elissa daha sonra Carrie Anne'in aynı evde yaşayan ağabeyi Ryan ile bir ilişkiye başlar, ancak hiçbir şey göründüğü gibi değildir."
   },
   "premise": {
+    "en": "Elissa and her mother move to Woodshire. They can only afford it because the house next door was the scene of a double murder: the Jacobsons were killed by their own daughter 4 years earlier. The only survivor, their elder son Ryan, still lives there. But the story surrounding Ryan is more complicated than it seems.",
     "fr": "Elissa et sa mère emménagent à Woodshire. Si elles peuvent se le permettre, c'est parce que la maison d'à côté a été le témoin d'un double crime. Les Jacobson ont été assassinés par leur propre fille, 4 ans plus tôt. Seul rescapé, le fils aîné Ryan habite encore les lieux. Mais l'histoire autour de Ryan est plus complexe qu’il n’y paraît .",
     "pt": "Após se mudarem para uma pequena cidade, uma mãe divorciada e sua filha passam a presenciar eventos estranhos, até que descobrem um segredo sobre o local."
   },
@@ -337,6 +338,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -72,6 +72,7 @@
     "sv": "Harper – En kille på hugget är en amerikansk långfilm från 1966 med Paul Newman i huvudrollen som privatdeckaren Lew Harper. Filmen bygger på Ross Macdonalds roman Rörligt mål från 1949, fast i boken heter privadetektiven Lew Archer."
   },
   "premise": {
+    "en": "Lew Harper (Paul Newman) is a Los Angeles private detective whose marriage to Susan Harper (Janet Leigh), whom he still loves, is ending in an imminent divorce, as she can no longer stand coming second to his work, which often takes him away at the most inconvenient moments.\n\nHis latest client is Elaine Sampson (Lauren Bacall), a woman with attitude and a physical disability, who hires him to find her wealthy, kidnapped husband, missing for twenty-four hours since he vanished at Van Nuys airport just after arriving from Las Vegas.",
     "fr": "La richissime Elaine Sampson (Lauren Bacall) demande au détective privé Lew Harper (Paul Newman) d'enquêter sur la disparition de son mari Ralph. Très vite Harper constate que Ralph fréquentait des gens douteux, et que les suspects sont nombreux.",
     "pt": "Lew Harper (Paul Newman) é um detetive particular de Los Angeles cujo casamento com Susan Harper (Janet Leigh), a quem ele ainda ama, está chegando ao fim em um divórcio iminente, já que ela não suporta mais ser deixada em segundo plano em relação ao trabalho dele, que frequentemente o leva embora nos momentos mais inconvenientes.\n\nSua mais recente cliente é Elaine Sampson (Lauren Bacall), uma mulher com atitude e com uma incapacidade física, que o contrata para localizar seu marido rico sequestrado, desaparecido há vinte e quatro horas, desde que sumiu no aeroporto de Van Nuys, após ter acabado de chegar de Las Vegas."
   },
@@ -342,6 +343,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

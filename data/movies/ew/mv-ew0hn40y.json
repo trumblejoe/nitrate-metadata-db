@@ -67,6 +67,7 @@
     "zh": "《一代鮮師》（日語：まあだだよ，羅馬化：Mādadayo）乃日本知名電影導演黑澤明在1993年執導的電影，也是他生前最後一部作品。"
   },
   "premise": {
+    "en": "The film is based on the true story of Professor Hyakken Uchida, who retired after 30 years of teaching German literature to become a writer. With his great charisma and peculiar sense of humour, he won the respect and friendship of his students, expressed in a celebration: every year on his birthday they held the \"Maadha-kai\", at which the students would ask \"Mada kai?\" (\"Ready yet?\") and he, after downing an enormous glass of beer, would reply \"Mada dayo!\" (\"Not yet!\"), meaning his students would have to put up with him for another year.",
     "fr": "Les élèves d'un vieux professeur organisent chaque année un repas en son honneur ; celui-ci donne lieu à un rituel immuable : mimant les enfants qui jouent à cache-cache, les élèves demandent « maadakai », (« êtes-vous prêt ? »), sous-entendu « à nous quitter », et le professeur répond « madadayo » (« pas encore ») ; cette cérémonie traverse les années, la guerre.",
     "pt": "O filme é baseado na história real do professor Uchida Hyakken, que se aposentou depois de 30 anos lecionando literatura alemã para se tornar escritor. Com grande carisma e humor peculiar, conquistou o repeito e a amizade de seus alunos na forma de comemoração: todos os anos, no dia de seu aniversário, era comemorado o \"Madakai\", quando os alunos perguntam \"Mada kai?\" (Pronto?), e ele depois de uma imensa taça de cerveja respondia \"Mada dayo!\" (Ainda não!) significando que seus alunos teriam que \"agüentá-lo\" por mais um ano."
   },
@@ -323,6 +324,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

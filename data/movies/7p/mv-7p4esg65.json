@@ -84,6 +84,7 @@
     "zh": "深淵為黑澤明於1957年所拍攝的電影(中國譯為低下層)，內容主要講述江戶時代低下階層的生活,題材根據蘇俄現實主義作家高爾基作品《在底層》改編。主要演員有三船敏郎。"
   },
   "premise": {
+    "en": "In a rundown Edo-period lodging house, an old man named Rokubei and his embittered wife rent out rooms and beds to the poor. The tenants are gamblers, prostitutes, petty thieves and drunken layabouts, all struggling to survive. The landlady's younger sister, who helps the couple run the place, brings in an old man and rents him a bed. Kahei, who dresses as a Buddhist pilgrim, quickly takes on the role of mediator and grandfather, though there is an air of mystery about him and some tenants suspect his past is far from spotless.",
     "fr": "Dans une auberge délabrée de l'époque d'Edo, un vieil homme nommé Rokubei et sa femme aigrie louent des chambres et des lits aux pauvres. Les locataires sont des joueurs, des prostituées, des petits voleurs et des fainéants ivres, tous luttant pour survivre. La sœur cadette de la propriétaire, qui aide le couple à entretenir les lieux, fait venir un vieil homme et lui loue un lit. Kahei, qui s'habille en pèlerin bouddhiste, assume rapidement le rôle de médiateur et de grand-père, bien qu'il y ait un air de mystère autour de lui et que certains locataires soupçonnent que son passé n'est pas sans tache.",
     "pt": "Num cortiço precário em Edo, Rokubei, um homem idoso, e Osugi, sua amarga esposa, alugam quartos aos mais pobres. Os inquilinos são jogadores de azar, prostitutas, ladrões e bêbados, todos lutando para sobreviver na cidade. Okayo, a irmã mais nova da senhoria e que ajuda os proprietários na manutenção geral, traz um homem idoso e aluga uma quarto a ele. Kahei, que se veste como um peregrino budista, rapidamente assume o papel de mediador e figura de avô, embora haja um ar de mistério sobre ele e alguns dos inquilinos suspeitem que seu passado não seja imaculado."
   },
@@ -341,6 +342,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

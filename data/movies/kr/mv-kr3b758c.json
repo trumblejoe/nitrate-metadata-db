@@ -78,6 +78,7 @@
     "zh": "战场上的布谷鸟（Кукушка/Cuckoo，又译为春天的杜鵑）是在2002年由亚历山大·罗戈日金执导的电影。"
   },
   "premise": {
+    "en": "In September 1944, near the end of the Continuation War, a Finnish sniper and a Soviet captain are taken in by a Sámi farm woman. Each speaks his or her own language without understanding those of the other two.",
     "fr": "En septembre 1944 vers la fin de la Guerre de Continuation, un sniper finlandais et un capitaine soviétique sont recueillis par une fermière Sami. Chacun parle dans sa langue sans comprendre celle des deux autres."
   },
   "release_dates": [
@@ -316,6 +317,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

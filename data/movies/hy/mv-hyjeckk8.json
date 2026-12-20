@@ -29,6 +29,7 @@
     "uk": "«Зіта і Гіта» — (оригінальна назва:Seeta Aur Geeta, гінді सीता और गीता, урду سیتا اور گیتا) — кінофільм, знятий у Боллівуді, вийшов у прокат 1972 року. Фільм мав велику популярність у СРСР. Історія про двох сестер-близнючок, розлучених у ранньому дитинстві."
   },
   "premise": {
+    "en": "In the manner of the novel The Prince and the Pauper, twin sisters swap places.",
     "fr": "À la manière du roman Le Prince et le Pauvre, deux jumelles échangent leur place."
   },
   "runtime_minutes": 162,
@@ -196,6 +197,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

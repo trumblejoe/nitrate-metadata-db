@@ -61,6 +61,7 @@
     "sv": "Oklahoma! är en amerikansk musikalfilm från 1955 i regi av Fred Zinnemann. Filmen är baserad på musikalen med samma namn från 1943 av Richard Rodgers och Oscar Hammerstein II. I huvudrollerna ses Gordon MacRae, Shirley Jones (i hennes filmdebut), Rod Steiger, Charlotte Greenwood, Gloria Grahame, Gene Nelson, James Whitmore och Eddie Albert."
   },
   "premise": {
+    "en": "In the Oklahoma Territory at the start of the twentieth century, in an idealised vision of a simpler time and life, a tender romance and a violent passion unfold between Curly, an honest, cheerful and good-natured ranch hand, and Laurey Williams, the rancher's daughter, whom he has chosen as the girl of his heart. Standing between them is the menacing Jud, who relentlessly tries to drive them apart, even putting the ranch's future at risk.",
     "es": "En el territorio de Oklahoma en el cambio del siglo XX, dos chicos vaqueros compiten por un rancho y un viajero por el corazón de una mujer que aman.",
     "fr": "À la fin du XIXe siècle, le territoire indien de l'Oklahoma est ouvert à la colonisation. C'est dans ce contexte que se déroule le récit qui concerne les problèmes de cœur que rencontrent les cow-boys Curly et Will avec deux demoiselles, Laurey et Annie.",
     "pt": "No território do Oklahoma nos inícios do século XX, numa visão idealizada dum tempo e duma vida mais simples, vive-se a história de um terno romance e de uma violenta paixão, vivida entre Curly, honrado trabalhador de rancho, alegre e de bom carácter/caráter, e Laurey Williams, a filha do dono do rancho, que ele elegeu como a dona do seu coração. No meio está o ameaçador Jud, que tenta separá-los de uma maneira implacável, chegando a pôr em risco o futuro do rancho."
@@ -327,6 +328,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

@@ -74,6 +74,7 @@
     "sv": "Cleopatra är en amerikansk historisk dramafilm från 1917 i regi av J. Gordon Edwards. Filmen är bland annat baserad på William Shakespeares pjäs Antonius och Cleopatra. I huvudrollerna ses Theda Bara, Fritz Leiber och Thurston Hall. Filmen anses vara förlorad, endast fragment finns bevarade."
   },
   "premise": {
+    "en": "The story of Cleopatra, Queen of Egypt, and her romances with Julius Caesar and Antony.",
     "fr": "L'histoire de Cléopâtre, reine d'Égypte, et la romance la liant à Jules César et à Antoine."
   },
   "runtime_minutes": 125,
@@ -329,6 +330,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

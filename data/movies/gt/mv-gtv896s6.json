@@ -131,6 +131,7 @@
     "sv": "Katastroflarm (engelska: Airport 1975) är en amerikansk långfilm som hade biopremiär i USA den 18 oktober 1974. Svensk premiär den 13 januari 1975. Filmen är uppföljare till Airport – flygplatsen från 1970."
   },
   "premise": {
+    "en": "Columbia Airlines Flight 409, a Boeing 747, leaves Washington Dulles International Airport bound for Los Angeles International Airport. To avoid the thick blanket of fog over Los Angeles, Captain Stacy (Efrem Zimbalist Jr.) is ordered to land at Salt Lake City. During the descent, a collision with a small private plane, whose pilot has just died of a heart attack, throws the co-pilot out and kills the flight engineer in the cockpit. The only survivor among them, Captain Stacy is badly injured and unable to stay at the controls.",
     "fr": "Le Boeing 747 du vol 409 de la compagnie Columbia Airlines quitte l'aéroport international de Washington-Dulles pour rejoindre l'aéroport international de Los Angeles. Afin d'éviter l'épaisse nappe de brouillard qui recouvre Los Angeles, le commandant Stacy (Efrem Zimbalist Jr.) reçoit l'ordre d'atterrir à Salt Lake City. Lors de la descente vers l’aéroport, une collision avec un petit avion de tourisme dont le pilote vient de mourir d'une crise cardiaque éjecte le copilote et tue le mécanicien navigant se trouvant dans le poste de pilotage de l'appareil. Seul survivant, le commandant Stacy est gravement blessé et incapable de se maintenir aux commandes.",
     "pt": "Um pequeno avião particular se choca com um Boeing 747 e o acidente acaba matando ou incapacitando a tripulação do avião comercial. Para evitar uma tragédia maior, uma aeromoça tem que assumir o comando da aeronave, seguindo instruções pelo rádio. Um plano é elaborado em terra e um piloto é enviado para entrar no avião através de um buraco na cabine de comando e, assim, resgatar o avião danificado e salvar os sobreviventes."
   },
@@ -521,6 +522,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

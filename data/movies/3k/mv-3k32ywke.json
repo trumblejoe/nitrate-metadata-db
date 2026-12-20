@@ -75,6 +75,7 @@
     "uk": "Приховане життя (англ. A hidden life) — драматичний фільм режисера Терренса Маліка, заснований на фактах життя Франца Єгерштеттера. Фільм вперше представлений 19 травня 2019 року на Каннському кінофестивалі."
   },
   "premise": {
+    "en": "In 1938, after Hitler's troops enter Austria, Franz Jägerstätter stands alone in his village against the Anschluss. The young man refuses to fight for Nazi Germany, but the consequences for this conscientious objector are immediate: he is imprisoned in Linz and then in Berlin.",
     "es": "En 1938, tras la entrada de las tropas de Hitler en Austria, Franz Jägerstätter se halla solo en su pueblo para luchar contra el Anschluss. El joven se va a negar a combatir para la Alemania nazi, pero las consecuencias para este objetor de conciencia serán inmediatas: va a ser encarcelado en Linz y después en Berlín.",
     "fr": "En 1938, après l'arrivée des troupes d'Hitler en Autriche, Franz Jägerstätter est le seul de son village, St. Radegund, à s'opposer au régime nazi allemand. Il refuse ensuite catégoriquement de combattre pour le Troisième Reich et devient objecteur de conscience. Il est alors emprisonné à Linz, puis à Berlin."
   },
@@ -393,6 +394,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

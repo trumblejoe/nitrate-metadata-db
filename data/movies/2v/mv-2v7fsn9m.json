@@ -47,6 +47,7 @@
     "uk": "«Люті створіння» («Fierce Creatures») — кінокомедія 1997 року, знята режисерами Фредом Скепсі і Робертом Янгом."
   },
   "premise": {
+    "en": "Rod McCain, head of a powerful multinational, buys Marwood Zoo and puts Rollo Lee in charge of filling its coffers. Following his boss's instructions, Rollo aims for a 20% profit. Reasoning that violence draws the crowds, he decides to keep only the wildest and most dangerous animals and get rid of all the others. The zoo staff fight back and try to pass off every animal in the zoo, even the most unlikely, as a fierce creature.",
     "fr": "À la tête d'une puissante multinationale, Rod McCain acquiert le zoo de Marwood. Pour cela, il charge Rollo Lee de renflouer les caisses. Celui-ci suit les consignes de son chef, et vise 20 % de bénéfice. Partant du constat que la violence attire le public, il décide de ne garder que les animaux les plus sauvages et dangereux, et d'éliminer tous les autres. Le personnel du zoo entre alors en résistance et tente de faire passer tous les animaux du zoo, même les plus improbables, pour des créatures féroces."
   },
   "runtime_minutes": 89,
@@ -288,6 +289,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

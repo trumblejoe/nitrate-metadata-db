@@ -96,6 +96,7 @@
     "tr": "Olağanüstü Bir Hayat, yönetmenliğini Danny Boyle'ın üstlendiği başrollerinde Ewan McGregor, Cameron Diaz, Holly Hunter, Delroy Lindo, Ian Holm ve Dan Hedaya'nın yer aldığı 1997 çıkışlı Birleşik Krallık yapımı sinema filmi."
   },
   "premise": {
+    "en": "In Heaven (which looks like a modern police headquarters), angels are charged with making sure that mortals on Earth find love. The \"Captain\", Gabriel, is unhappy as he reviews the file of angel partners O'Reilly and Jackson, whose recent cases have ended in divorce or misery. Under pressure to get results, Gabriel introduces a radical new incentive: if their latest case isn't \"cracked\" (meaning the couple in question doesn't fall, and stay, in love), O'Reilly and Jackson must remain on Earth forever, a prospect that holds no appeal for them. They open their case file to learn their assignment.",
     "es": "Un hombre que limpia en Los Ángeles toma como rehén a la hija de su jefe tras ser despedido y reemplazado por un robot. Dos \"ángeles\" que están a cargo de las relaciones humanas en la Tierra ofrecen ayuda no solicitada para esta pareja.",
     "fr": "Robert Lewis est technicien de surface dans l'immeuble d'une entreprise. Sa petite amie vient de le quitter et il écrit un roman auquel personne ne croit. Le jour où il est licencié, il décide de kidnapper Celine Naville, la fille de son ancien patron. Enfant gâtée n'ayant jamais manqué de rien, Celine s'ennuie autant que Robert.\n\nDe son côté, l’ange Gabriel envoie deux anges sur Terre, avec pour mission de réussir au moins une histoire d’amour, sous peine de ne jamais remonter au Paradis.",
     "pt": "No céu (que se assemelha a uma sede da polícia moderna), os anjos são encarregados de garantir que os mortais na terra encontrem amor. O \"Capitão\", Gabriel, está chateado ao revisar o arquivo de parceiros de anjo O'Reilly e Jackson, cujos casos recentes acabaram em divórcio ou miséria. Gabriel está sendo pressionado por resultados, então ele introduz um novo incentivo radical: se o último caso não é \"rachado\" - o significado, se o par em questão não cair e ficar, apaixonado, O'Reilly e Jackson devem permanecer na Terra para sempre, o que não atrai para eles. Eles abrem seu arquivo de caso para aprender suas tarefas."
@@ -385,6 +386,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

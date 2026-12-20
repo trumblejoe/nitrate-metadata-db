@@ -64,6 +64,7 @@
     "tr": "Pygmalion 1938 Britanya yapımı romantik komedi filmidir. Dünyanın birçok ülkesinde olduğu gibi Türkiye'de de özgün adı ile gösterilmiştir."
   },
   "premise": {
+    "en": "Studying from a distance the manners of a poor street hawker at Piccadilly Circus, Professor Henry Higgins bets a colleague that, given a little time and as an experiment, he can completely transform her bearing and her speech and turn her into a lady of high society.",
     "fr": "Le professeur Henry Higgins, alors qu'il étudie de loin les manières d'une pauvre vendeuse à la sauvette de Piccadilly Circus, parie avec un collègue qu'il peut, en quelque temps et à titre d'expérience, complètement corriger l'allure et le langage de celle-ci, pour en faire une femme de la haute société.",
     "pt": "Henry Higgins é um professor de fonética que, juntamente com o seu amigo, o Coronel Pickering, resolve transformar Eliza Doolitle, uma florista de rua inculta e sem o mínimo de educação exigido pela sociedade, numa grande dama, no espaço de três meses."
   },
@@ -369,6 +370,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

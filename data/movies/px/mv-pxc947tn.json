@@ -54,6 +54,7 @@
     "zh": "《神劍》（英語：Excalibur），1981年電影，由約翰·鮑曼執導，主要描述亞瑟王的生平事蹟與遭遇。曾獲得奧斯卡金像獎最佳攝影獎項提名，並獲得其他影展包括最佳導演的九項大獎。"
   },
   "premise": {
+    "en": "In medieval times, King Uther Pendragon receives the mystical sword Excalibur from the wizard Merlin. Uther falls in love with Igrayne, the wife of one of his allies (Titangel), and Merlin helps him to have her. In return, Merlin demands that the child born of their union be handed over to him at birth. After various conflicts, Uther is mortally wounded, and before he dies he drives the sword into a stone, leaving England without a king. Only the one who pulls the sword from the stone can become the new king.\n\nWith England divided for want of a king, many nobles vie for the sword, but only young Arthur, Uther's son, aided by Merlin, manages to draw it out.",
     "pt": "Durante a era medieval, o rei Uther Pendragon recebe do mago Merlin a mística espada Excalibur. Uther se apaixona por Igrayne, esposa de um dos seus aliados (Titangel), e é auxiliado por Merlin para possuí-la. Em troca, Merlin exige a criança, fruto desse relacionamento, seja entregue a ele quando nascer. Após varios conflitos, Uther é ferido mortalmente, e antes de falecer enterra a espada em uma pedra, deixando a Inglaterra sem um rei. Apenas quem retirar a espada da pedra poderá se tornar o novo rei.\n\nCom a Inglaterra dividida pela ausência de um rei, vários nobres disputam a posse da espada, mas apenas o jovem Arthur, filho de Uther, auxiliado por Merlin, consegue retirá-la."
   },
   "release_dates": [
@@ -493,6 +494,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

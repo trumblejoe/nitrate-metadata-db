@@ -60,6 +60,7 @@
     "zh": "《太空孤航》（英語：Spaceman）是一部2024年美國科幻劇情片，改編自捷克小說家雅羅斯拉夫·卡爾法（Jaroslav Kalfař）的2017年作品《波西米亞太空人》，講述當一名太空人被派往銀河系邊緣收集神秘的遠古塵埃時，發現自己在地球家鄉的人生支離破碎；一直潛伏在飛船陰影中的生物成為他唯一的求助對象，該生物在此期間不斷地與他對話。電影由喬漢·倫克執導，科比·戴（Colby Day）執筆改編劇本，亞當·山德勒、保羅·迪諾、凱莉·墨里根、昆瑙·纳亚尔、莉娜·歐琳及伊莎貝拉·羅塞里尼主演。"
   },
   "premise": {
+    "en": "Czech astronaut Jakub Procházka has spent six months on a space mission to investigate a mysterious cloud of dust and particles, called Chopra, beyond Jupiter. The Czech mission arrived shortly before the South Korean astronauts, the first to set out to explore Chopra. Jakub struggles with loneliness and misses his wife Lenka, who has recently stopped talking to him after leaving him, without his knowing.",
     "fr": "L'astronaute tchèque Jakub Procházka effectue depuis six mois une mission spatiale visant à enquêter sur un mystérieux nuage de poussière et de particules, appelé Chopra, situé au-delà de Jupiter. La mission tchèque est arrivée peu avant les astronautes sud-coréens, étant la première à se lancer pour explorer Chopra. Jakub lutte contre la solitude et sa femme, Lenka, lui manque, elle qui a récemment cessé de lui parler après l'avoir laissé derrière elle, sans qu'il soit informé.",
     "pt": "O astronauta tcheco Jakub Procházka está há seis meses na nave espacial Jan Hus 1 em uma missão para investigar uma misteriosa nuvem de poeira e partículas, chamada Chopra, situada além da órbita de Júpiter. A missão tcheca chega pouco antes de uma missão sul-coreana concorrente. Jakub enfrenta a solidão e sente falta de sua esposa, Lenka, que recentemente parou de falar com ele depois que ele a deixou, junto com sua filha ainda não nascida, para embarcar na missão."
   },
@@ -318,6 +319,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

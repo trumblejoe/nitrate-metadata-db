@@ -44,6 +44,7 @@
     "zh": "《爱疯了》（英語：Like Crazy）是一部2011年美国浪漫剧情片，由德雷克·多雷穆斯导演，安东·尤金、菲丽希缇·琼斯及詹妮佛·劳伦斯出演。电影获得了2011年圣丹斯电影节评审团大奖，并包括完全未经排练的对话。"
   },
   "premise": {
+    "en": "Anna is British, Jacob is American. They have been madly in love since they met, but when her visa runs out, she decides to stay anyway, breaking the law. She is then banned from the United States, which puts their love to the test.",
     "fr": "Anna est britannique, Jacob américain. Ils s'aiment « à la folie » depuis leur rencontre, mais alors que le visa de la jeune femme expire, elle décide de rester, allant ainsi contre la loi. Il s'ensuit une interdiction de séjour aux États-Unis qui met leur amour à mal."
   },
   "runtime_minutes": 86,
@@ -298,6 +299,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

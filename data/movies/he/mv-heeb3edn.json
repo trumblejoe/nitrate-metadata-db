@@ -62,6 +62,7 @@
     "zh": "《澳洲奇谈》是一部1971年的澳大利亚电影，尼古拉斯·罗伊格导演，珍妮·艾格特主演，改编自詹姆斯·马歇尔的同名小说。影片讲述一对姐弟被精神病父亲遗弃在澳洲内陆的沙漠。他们迷失了方向，直到遇上一位正在进行成年仪式的原住民青年，他给两姐弟水喝，并与他们共同始一段旅程。姐姐和原住民青年语言不通，但二人之间还是产生了微妙的感情，狩猎、游泳是这段旅途的重要组成部分。最终，姐弟二人找到了村庄，重回文明世界，而原住民青年却在跳了一段奇异的舞蹈之后自杀了。"
   },
   "premise": {
+    "en": "A Western brother and sister (a teenage girl and a small boy) are left stranded in the bush after their father kills himself and sets fire to their car. Barely surviving in the hostile desert, they meet a young Aboriginal boy in the middle of his \"walkabout\", a ritual wandering rite of passage.",
     "fr": "Deux frère et sœur occidentaux (une adolescente et un jeune enfant) se retrouvent abandonnés dans le bush après le suicide de leur père et l'incendie de leur voiture. Survivant tant bien que mal dans le désert hostile, ils rencontrent un jeune Aborigène en plein «Walkabout », une errance initiatique rituelle."
   },
   "runtime_minutes": 100,
@@ -278,6 +279,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

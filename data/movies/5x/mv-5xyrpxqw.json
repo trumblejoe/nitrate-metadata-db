@@ -56,6 +56,7 @@
     "uk": "Ритуàл (англ. The Ritual) — британський фільм жахів, знятий режисером Девідом Брукнер за однойменним романом Адама Невілла. Прем'єра відбулася 9 лютого 2017 року на інтернет-сервісі Netflix."
   },
   "premise": {
+    "en": "Five longtime friends are discussing where to go on their next holiday. Luke and Robert then go into an off-licence to buy alcohol while Phil, Dom and Hutch wait for them in the street. But a robbery is under way in the shop, and Robert is killed while Luke stays hidden inside.",
     "fr": "Cinq amis de longue date discutent de la destination de leurs prochaines vacances. Luke et Robert vont ensuite dans une épicerie de nuit acheter de l'alcool pendant que Phil, Dom et Hutch les attendent dans la rue. Mais un braquage est en cours dans le commerce et Robert est tué pendant que Luke demeure caché dans le magasin."
   },
   "runtime_minutes": 95,
@@ -284,6 +285,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

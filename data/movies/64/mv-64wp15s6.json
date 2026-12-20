@@ -59,6 +59,7 @@
     "uk": "Мерія — американський драматичний фільм 1996 року режисера Гарольда Бекера з Аль Пачіно, Джоном К'юсаком, Бріджит Фондою та Денні Аєлло в головних ролях. Цей фільм став другим спільним проєктом для Бекера та Пачіно, які раніше разом працювали над фільмом «Море кохання» (1989)."
   },
   "premise": {
+    "en": "The death of a six-year-old Black boy, hit by a stray bullet during a shootout between a police officer and a drug dealer, sparks a crisis at New York City Hall. Mayor John Pappas tries to handle the problem as best he can, but the deputy mayor, an idealist, decides to look into the facts.",
     "fr": "Le maire de New York et son jeune adjoint gèrent habilement les affaires de la ville. Ils jouissent d'une grande popularité jusqu'au jour où au cours d'un échange de coups de feu entre un policier et un trafiquant de drogue un enfant noir de six ans est tué.",
     "pt": "A morte de um menino negro de seis anos de idade, vítima de uma bala perdida durante um tiroteio entre um policial e um traficante, é o estopim para uma crise que atinge a prefeitura de Nova Iorque. John Papas, o prefeito, busca contornar o problema da melhor forma possível, mas o vice-prefeito, que é um idealista, resolve averiguar os fatos."
   },
@@ -352,6 +353,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

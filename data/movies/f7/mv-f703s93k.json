@@ -76,6 +76,7 @@
     "uk": "«Через Париж» (фр. La Traversée de Paris) — франко-італійська драматична комедія режисера Клода Отан-Лара 1956 р. За участю Бурвіля, Жана Габена і Луї де Фюнеса. Екранізація твору письменника Марселя Еме."
   },
   "premise": {
+    "en": "Paris in 1942, under the Occupation during the Second World War. The German army requisitions buildings, vehicles, goods and even food. Daily life is hard for the French, who have to bear the consequences of defeat and above all the presence of the occupying army.",
     "fr": "Paris en 1942, lors de l'Occupation pendant la Seconde Guerre mondiale. L'armée allemande réquisitionne les immeubles, véhicules, biens et même les vivres. La vie quotidienne des Français est donc difficile, car ceux-ci doivent subir les conséquences de la défaite et notamment la présence de l'armée d'occupation."
   },
   "release_dates": [
@@ -364,6 +365,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

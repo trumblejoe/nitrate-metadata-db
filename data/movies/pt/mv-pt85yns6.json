@@ -71,6 +71,7 @@
     "sv": "Vägen till Cairo (engelska: Five Graves to Cairo) är en amerikansk krigsfilm från 1943 i regi av Billy Wilder. Filmen är baserad på Lajos Bírós pjäs Hotel Imperial från 1917, som bland annat filmats 1927 av Mauritz Stiller. I huvudrollerna ses Franchot Tone och Anne Baxter."
   },
   "premise": {
+    "en": "In 1942, the British army retreats before a victorious Rommel, leaving a single survivor on the Egyptian border: John J. Bramble, a soldier who takes refuge in a hotel at a Sahara desert oasis that has become a German headquarters.\n\nTo stay alive, Bramble assumes a dangerous identity, for the hotel's new guest is Rommel, whose strategy hinges on something called the \"five graves\". Britain's fate in Egypt depends on this soldier uncovering the secret Rommel is hiding.",
     "fr": "Dans un hôtel au fin fond du désert, où logent Erwin Rommel et ses soldats, un soldat britannique, John J. Bramble, est recueilli par les deux hôteliers. Le Britannique décide de prendre la fausse identité d'un espion allemand pour livrer les secrets de l'armée allemande à son pays.",
     "pt": "Em 1942, o exército inglês retira-se diante de Rommel que sai vitorioso, deixando um único sobrevivente na fronteira com o Egipto, John J. Bramble, um militar que se refugia num hotel situado num oásis no deserto do Saara, que se tornou o quartel-general alemão.\n\nPara não morrer, Bramble assume uma identidade que é perigosa, pois o novo hóspede é Rommel, que tem como estratégia algo chamado de \"cinco sepulturas\". O destino da Inglaterra no Egito depende deste militar descobrir qual é o segredo que Rommel esconde."
   },
@@ -331,6 +332,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

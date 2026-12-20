@@ -52,6 +52,7 @@
     "zh": "《1944》是一部於2015年上映的愛沙尼亞戰爭劇情片，由Elmo Nüganen導演。該片於2015年2月在德國柏林首映，之後在愛沙尼亞和其他北歐國家上映。"
   },
   "premise": {
+    "en": "Based on real events of the Second World War, 1944 follows the soldiers of the Estonian army trapped between the German and Soviet lines and forced to choose a side.\n\nSplit into two camps, the soldiers, once brothers in arms, are now forced to fight each other.",
     "fr": "Basé sur des faits réels de la Seconde Guerre mondiale, 1944 (Frères Ennemis) met en avant les soldats de l'armée estonienne piégés entre les lignes allemandes et soviétiques et obligés de choisir un camp.\n\nSe divisant alors en deux camps, les soldats, autrefois frères d'armes, sont maintenant contraints de s'affronter."
   },
   "runtime_minutes": 100,
@@ -269,6 +270,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

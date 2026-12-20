@@ -98,6 +98,7 @@
     "uk": "«Реальні кабани» (англ. Wild Hogs) — американська кінокомедія 2007 року про чотирьох чоловіків середнього віку, які вирішили згадати молодість і вирушити в подорож на мотоциклах."
   },
   "premise": {
+    "en": "Four men in their fifties decide to set off on a motorcycle trip across the United States, biker-gang style. All goes well until they run into a real gang, the Del Fuegos.",
     "fr": "Ce film relate l'aventure de quatre quinquagénaires qui décident de partir faire une virée à moto à travers les États-Unis dans le style « bande de motards ». Tout se passe bien jusqu'à ce qu'ils croisent une bande réelle, les Del Fuegos."
   },
   "release_dates": [
@@ -468,6 +469,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

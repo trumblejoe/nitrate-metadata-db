@@ -64,6 +64,7 @@
     "sv": "Denna artikel handlar om en amerikansk dramafilm. För en Pokémon-film, se Pokémon 2 - Ensam är stark."
   },
   "premise": {
+    "en": "A film about apartheid.\n\nIt portrays the life of an English boy in South Africa in the '30s, from his birth to his coming of age. In doing so it shows a little-known side of life in the country: the curious segregation among the whites themselves, between the Afrikaners, descendants of the Dutch, French and Germans who make up the ruling class, and the English.",
     "es": "Es una película sobre el apartheid.\n\nRetrata la vida de un muchacho inglés en la Sudáfrica de los años 30, desde su nacimiento hasta la mayoría de edad. Se muestra así un aspecto poco conocido de la vida de este país: la curiosa segregación existente dentro de los propios blancos, entre los afrikáneres -descendientes de holandeses, franceses y alemanes, que constituyen la clase dirigente- y los ingleses.",
     "fr": "Dans les années 1930, le jeune sud-africain P. K. découvre la ségrégation envers les minorités et prend fait et cause pour la communauté noire."
   },
@@ -345,6 +346,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

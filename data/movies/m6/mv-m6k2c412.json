@@ -44,6 +44,7 @@
     "sv": "Kicking and Screaming är en amerikansk film från 2005 i regi av Jesse Dylan med Robert Duvall och Will Ferrell i huvudrollerna."
   },
   "premise": {
+    "en": "Phil Weston had to endure the competitiveness of his father, Buck, throughout his childhood and upbringing, and it has left lasting scars. Now an adult, he is married with a son, Sam. He runs a small shop, while his father runs a local chain of sporting goods stores and also coaches a successful soccer team on which his grandson plays.",
     "fr": "Phil Weston a dû endurer la compétitivité de son père Buck durant toute son enfance, ainsi que dans son éducation, ce qui a laissé des séquelles permanentes. Devenu adulte, il est marié et père d'un garçon, Sam. Il gère un petit magasin, tandis que son père, quant à lui, dirige une chaîne locale de magasin de sports et est également l'entraîneur d'un club de football à succès, dans lequel évolue son petit-fils."
   },
   "release_dates": [
@@ -331,6 +332,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

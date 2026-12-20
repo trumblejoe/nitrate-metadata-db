@@ -54,6 +54,7 @@
     "zh": "《空战英豪》（英語：Flyboys，香港译《傲气蓝天》）是一部在2006年上映的美國歷史電影。電影中講述第一次世界大戰法軍的飛行戰鬥隊伍：拉法業中隊，和在拉法耶飛行隊服役的美國士兵（當時，美國還是中立國，所以美國人只可以在英國或者法國軍隊服役）。"
   },
   "premise": {
+    "en": "In 1916, while the United States has not yet officially entered the war, young Blaine Rawlings (James Franco) and a few fellow Americans volunteer to fight Germany by joining the French army's military aviation (there is no air force yet).\n\nCommanded by Captain Thenault (Jean Reno), these pilots form the Lafayette Escadrille.",
     "fr": "En 1916, alors que les États-Unis ne sont pas encore entrés officiellement en guerre, le jeune Blaine Rawlings (James Franco) et quelques-uns de ses concitoyens américains se portent volontaires pour aller combattre l'Allemagne en intégrant l'aviation militaire de l'armée française (l'armée de l'air n'existe pas encore).\n\nCommandés par le capitaine Thénault (Jean Reno), ces pilotes constituent l'escadrille La Fayette."
   },
   "release_dates": [
@@ -348,6 +349,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -76,6 +76,7 @@
     "uk": "«Поїзд» (англ. The Train) — військовий бойовик 1964 року."
   },
   "premise": {
+    "en": "France, 1944. With the Allied forces approaching, Colonel Franz von Waldheim sets out to ship the most valuable paintings in Paris to Germany. A train is to carry them, and Mademoiselle Villard, the museum's curator, tries to persuade Labiche, a railway inspector, to sabotage the Nazis and save the works of art. Labiche, however, has commitments to the Resistance, which wants to destroy the train. The death of someone close to him and the arguments of Christine, a young hotel keeper, change his mind.",
     "fr": "En août 1944, le colonel nazi Franz von Waldheim, amateur d'art et spoliateur, fait évacuer vers l'Allemagne les fruits de son pillage artistique en raison de l'avance alliée sur le territoire français. Parmi eux figurent indistinctement des tableaux de maîtres appartenant à la galerie nationale du Jeu de Paume et des œuvres dites « dégénérées », prises aux Juifs.",
     "pt": "França, 1944. Com a aproximação das Forças Aliadas, o Coronel Franz von Waldheim procura enviar para a Alemanha as mais valiosas pinturas de Paris. Um trem será usado para o transporte e Mademoiselle Villard, gerente do museu, tenta convencer Labiche, um inspetor de ferrovias, a sabotar os nazistas e salvar as obras de arte. Labiche, porém, tem compromissos com a Resistência, que deseja destruir o trem. A morte de uma pessoa próxima e os argumentos da jovem hoteleira Christine fazem com que ele mude de ideia."
   },
@@ -433,6 +434,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

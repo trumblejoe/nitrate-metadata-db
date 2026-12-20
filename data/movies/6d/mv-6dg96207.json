@@ -106,6 +106,7 @@
     "uk": "«Черевики рибалки» (англ. The Shoes of the Fisherman) — фільм-драма 1968 року на основі роману австралійського письменника Моріса Уеста."
   },
   "premise": {
+    "en": "The Russian bishop Kiril Pavlovich Lakota (Ukrainian in the novel) has been a political prisoner in Siberia for 20 years when he is set free thanks to an agreement between the Russian premier and the Vatican. Russia is facing an international crisis, with an invasion looming from China, whose huge population is starving and desperate. Such an invasion could drag both countries and the United States into a new world war.",
     "pt": "O bispo russo (no livro era ucraniano) Kiril Pavlovich Lakota é prisioneiro político na Sibéria quando, após 20 anos, recebe a liberdade graças a um acordo do premiê russo com o Vaticano. A Rússia vive um momento de crise internacional, com a iminência de uma invasão da China cuja enorme população encontra-se faminta e desesperada. Essa invasão pode arrastar os dois países e os EUA ao que seria uma nova Guerra Mundial."
   },
   "release_dates": [
@@ -385,6 +386,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

@@ -84,6 +84,7 @@
     "zh": "三面夏娃是根据美国作家Corbett H. Thigpen同名作品改编的电影，由二十世纪福克斯公司摄制，影片反映了一名深受人格分离障碍影响的妇女在精神科医生帮助下逐渐恢复正常生活。影片由瓊安·伍華德、Lee J. Cobb等演出。"
   },
   "premise": {
+    "en": "Eve White, a wife and mother, is a shy, self-effacing woman who suffers from headaches and occasional blackouts. She is sent to a renowned psychiatrist, Dr Luther, and under hypnosis another personality emerges: Eve Black, a wild young woman who thinks only of having fun. Eve Black knows everything about Eve White, while Eve White has no idea what Eve Black does. Faced with this, Eve White's husband leaves her, also abandoning their daughter, Bonnie. After Eve Black tries to kill the girl, Eve White is sent to an asylum.",
     "es": "En 1951, Eve White es una esposa y madre tímida y humilde que tiene dolores de cabeza severos y cegadores y desmayos ocasionales. Finalmente, va a ver al psiquiatra Dr. Luther, y mientras mantiene una conversación, emerge una «nueva personalidad», la salvaje y divertida Eve Black. Eve Black lo sabe todo sobre Eve White, pero Eve White no conoce a Eve Black.",
     "fr": "Mère et épouse, Eve White est une femme timide et effacée qui souffre de maux de tête et de trous de mémoire occasionnels. On l'envoie consulter un psychiatre renommé, le Dr Luther et, pendant qu'elle est sous hypnose, se découvre en elle une « autre personnalité », c'est Eve Black, une sauvageonne qui ne songe qu'à s'amuser. Eve Black sait tout sur Eve White, alors qu'Eve White ignore ce que fait Eve Black. Devant cette situation, le mari d'Eve White la quitte en abandonnant aussi leur fille, Bonnie. Eve Black ayant essayé de tuer cette dernière on envoie Eve White dans un asile."
   },
@@ -342,6 +343,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

@@ -112,6 +112,7 @@
     "zh": "永远的犹太人（德語：Der ewige Jude）是1940年纳粹德国以纪录片形式出品的反犹太宣传片，该片的德语名称来自于“流浪的犹太人”（德語：Ewiger Jude）这一说法并加上特定用的冠词。该片由弗里茨·希普勒在纳粹宣传部长戈培尔的要求下拍摄。该片台词的作者是艾伯哈德·陶伯特。《永远的犹太人》全片由剧情片段与纪录片素材混合剪辑而成，并结合了纳粹占领波兰后不久拍摄的影像资料。当时，波兰的犹太人口约为三百万人，约占该国总人口的百分之十。"
   },
   "premise": {
+    "en": "The Eternal Jew is a contribution to Nazi ideology. It puts forward the idea of an international conspiracy hatched by Eastern Jews (many scenes were filmed in Poland) and Western Jews. It goes to every length to portray Jews as subhuman, denouncing their way of life, their history and their customs. Through various devices (distortion of reality, fallacious rhetoric...), it also seeks to show that they are a people of parasites and murderers whose threat cannot be contained, thereby justifying the Final Solution.",
     "fr": "Le Juif éternel est une contribution à l’idéologie nazie. Il dépeint l’idée d’un complot international ourdi par les Juifs de l’Est (de nombreuses scènes ont été tournées en Pologne) et les Juifs de l’Ouest. Il met tout en œuvre pour dépeindre les Juifs comme des sous-hommes en dénonçant leur façon de vivre, leur histoire, leurs coutumes… Par divers artifices (travestissement de la réalité, rhétorique fallacieuse...), il vise également à démontrer qu’ils sont un peuple de parasites et d'assassins, dont la menace est impossible à contenir, justifiant ainsi la Solution finale."
   },
   "runtime_minutes": 65,
@@ -399,6 +400,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

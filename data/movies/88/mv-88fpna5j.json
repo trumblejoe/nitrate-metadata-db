@@ -45,6 +45,7 @@
     "zh": "《浮士德》（英語：Faust）是一部2011年俄罗斯导演亚历山大·索科洛夫执导的德语电影。背景是19世纪早期的欧洲，根据歌德的戏剧《浮士德》自由改编而成。获得了第68届威尼斯电影节最佳影片金獅獎。"
   },
   "premise": {
+    "en": "Thinker, rebel and pioneer though he is, Dr Heinrich Faust is nonetheless an anonymous man of flesh and blood, driven by lust, greed and urges.",
     "fr": "Bien que penseur, rebelle et pionnier, le docteur Heinrich Faust n'en demeure pas moins un homme anonyme fait de chair et de sang conduit par la luxure, la cupidité et les pulsions."
   },
   "release_dates": [
@@ -390,6 +391,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

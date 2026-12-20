@@ -82,6 +82,7 @@
     "sv": "Sista vittnet (engelska: The Parallax View) är en amerikansk thrillerfilm från 1974 i regi av Alan J. Pakula."
   },
   "premise": {
+    "en": "Senator Charles Carroll, a Democratic candidate in the 1972 presidential election, is assassinated on Independence Day 1971 during a press conference at Seattle's Space Needle. The killer, disguised as a waiter, is shot dead in the chase that follows, while his presumed accomplice, also disguised as a waiter, manages to escape. Lee Carter, a local television reporter, witnessed the killing.",
     "fr": "Candidat démocrate à l'élection présidentielle de 1972, le sénateur Charles Carroll est assassiné le Jour de l'Indépendance 1971, lors d'une conférence de presse dans le Space Needle de Seattle. Le tueur, déguisé en serveur, est abattu au cours de la poursuite qui s'ensuit, tandis que son complice présumé, également déguisé en serveur, parvient à s'enfuir. Lee Carter, une journaliste de télévision locale, a assisté à la scène."
   },
   "release_dates": [
@@ -403,6 +404,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

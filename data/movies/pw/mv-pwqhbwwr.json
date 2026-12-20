@@ -84,6 +84,7 @@
     "sv": "Ali G Indahouse är en brittisk-fransk-tysk film från 2002 i regi av Mark Mylod, med Sacha Baron Cohen i huvudrollen."
   },
   "premise": {
+    "en": "Ali G lives in Staines, a residential suburb west of London populated mostly by pensioners. He lives there with his grandmother and his dog, 2pac.\n\nHe divides his time between the John Nike Leisure Centre in Staines (where he teaches kids the \"Ali G attitude\"), his girlfriend Julie and his West Staines crew (Ricky C, Dave and Jezzy F), with whom he races Super 5s against the rival East Side crew.\n\nHis life changes when he learns that the leisure centre is to close. In protest, he decides to go on hunger strike... a selective one!",
     "fr": "Ali G est un habitant du quartier résidentiel de Staines, à l'ouest de Londres, principalement peuplé de personnes du troisième âge. Il y vit avec sa grand-mère et son chien nommé 2pac.\n\nIl partage son temps entre le centre de loisirs John Nike de Staines (où il enseigne aux enfants la « Ali G attitude »), sa copine Julie et sa bande du quartier ouest (Ricky C, Dave et Jezzy F) avec laquelle il organise des courses de Super 5 contre la bande rivale du quartier Est.\n\nSa vie va changer lorsqu'il apprend que le centre de loisirs doit fermer. Pour protester, il décide d'entamer une grève de la faim… sélective !"
   },
   "release_dates": [
@@ -369,6 +370,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -56,6 +56,7 @@
     "uk": "Бен Ікс (англ. Ben X) — бельгійський фільм 2007 року про молодого хлопця з синдромом Аспергера, замкнутого у фентезійному світі MMORPG ArchLord, причиною чого є знущання з боку однолітків. Назва фільму є leet-версією фрази нідерландською мовою «(ik) ben niks», що перекладається як «(я) ніщо». Ґрунтується на романі «Нічого — це все, що він казав» Ніка Бальтазара, якого надихнула реальна історія про хлопчика-аутиста, що скоїв самогубство через знущання. Світова прем'єра відбулася 26 серпня 2007 року."
   },
   "premise": {
+    "en": "Ben is a 17-year-old who cannot lie and constantly feels assaulted by the outside world. He spends much of his time online, playing a massively multiplayer online combat and strategy game called \"Archlord\", which helps him find his bearings and thrive in life. In the game, where he is a respected hero under the name \"Ben X\", he meets a girl who becomes his friend both in the game and by email: Scarlite. Sometimes Ben imagines Scarlite and sees her in his real life.",
     "fr": "Ben est un adolescent de 17 ans qui ne sait pas mentir et se sent sans cesse agressé par le monde extérieur. Il passe beaucoup de temps sur internet, où il joue à un jeu de combat et de stratégie en ligne massivement multijoueur nommé « Archlord », qui l'aide à se repérer et à s'épanouir dans la vie. Dans le jeu virtuel où il est un héros respecté sous le pseudonyme « Ben X », il rencontre une jeune fille qui devient son amie dans le jeu et par mails : Scarlite. Parfois Ben imagine et visualise Scarlite dans sa vie réelle."
   },
   "release_dates": [
@@ -343,6 +344,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

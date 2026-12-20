@@ -58,6 +58,7 @@
     "vi": "The Fourth Kind (tên tiếng Việt tại một số trang phát hành phim trực tuyến là Bốn cấp độ đối đầu) là một phim điện ảnh Hoa Kỳ thuộc thể loại khoa học viễn tưởng của đạo diễn Olantunde Osunsanmi. Phim có sự tham gia của các diễn viên Milla Jovovich, Charlotte Milchard, Elias Koteas, Corey Johnson, Will Patton và Mia McKenna-Bruce. Tiêu đề của bộ phim bắt nguồn từ sự phát triển thể loại phim nói về các cuộc gặp gỡ với người ngoài hành tinh của J. Allen Hynek. Nhan đề The Fourth Kind có nghĩa là những vụ bắt cóc của người ngoài hành tinh."
   },
   "premise": {
+    "en": "In the town of Nome, Alaska, residents are suffering from strange visions, and psychologist Dr Abigail Tyler begins asking questions. Putting her patients under hypnosis, she discovers that they all have the same nightmare. A terrible reality soon dawns on her: the town is the scene of alien abductions.",
     "fr": "Dans la ville de Nome, située en Alaska, les habitants souffrent d'étranges visions et le Dr Abigail Tyler, psychologue, se pose des questions. En mettant ses patients sous hypnose, elle découvre qu'ils font tous le même cauchemar. Une terrible réalité s'impose bientôt à elle : la ville est le théâtre d'enlèvements extraterrestres.",
     "pt": "Alasca, década de 1960: a polícia registra grande número de pessoas desaparecidas misteriosamente. Anos depois, a dra. Abigail Tyler, psicóloga, ao gravar as sessões de seus pacientes, acaba descobrindo indícios perturbadores de abduções por seres alienígenas."
   },
@@ -337,6 +338,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

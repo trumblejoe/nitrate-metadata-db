@@ -79,6 +79,7 @@
     "sv": "Wayne's World 2 är en amerikansk film från 1993 i regi av Stephen Surjik."
   },
   "premise": {
+    "en": "Wayne Campbell and Garth Algar have finally moved out of their parents' homes. Wayne is blissfully in love with Cassandra, who has hired a new manager, Bobby, whose arrival Wayne views with suspicion... One night, Jim Morrison and a \"weird half-naked Indian\" in the desert appear to him in a dream and reveal the true meaning of his life: he must organise a rock festival, \"Waynestock\", in his hometown of Aurora...",
     "fr": "Wayne Campbell et Garth Algar ont enfin quitté le domicile parental. Wayne file le parfait amour avec Cassandra, qui a engagé un nouvel agent, Bobby. Wayne voit l'arrivée de celui-ci d'un mauvais œil… Une nuit, Jim Morrison et un « indien zarbi à moitié à poil » dans le désert lui apparaissent en rêve, et lui révèlent le véritable sens de sa vie ; il devra organiser, dans sa ville d'Aurora, le festival rock « Waynestock »..."
   },
   "release_dates": [
@@ -412,6 +413,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

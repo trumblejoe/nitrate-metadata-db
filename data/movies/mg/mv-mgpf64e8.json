@@ -58,6 +58,7 @@
     "vi": "Trò chơi sòng phẳng (tựa gốc tiếng Anh: Fair Game) là phim điện ảnh chính trị tiểu sử chính kịch Mỹ năm 2010 do Doug Liman đạo diễn, với sự tham gia của Naomi Watts và Sean Penn. Phim dựa trên cuốn hồi ký Fair Game của Valerie Plame và cuốn hồi ký The Politics of Truth của Joseph C. Wilson. Phim khởi chiếu tại Việt Nam vào ngày 25 tháng 2 năm 2011."
   },
   "premise": {
+    "en": "Valerie Plame, a CIA officer in the counter-proliferation division, is assigned to investigate whether Iraq has a nuclear weapons programme. Her husband, the diplomat Joseph C. Wilson, an expert on African affairs, is sent on a mission to establish whether Iraq has bought enriched uranium from Niger. His report's conclusions are clear: no uranium could have left Niger for Iraq without the American authorities knowing. But when he hears George W. Bush justify the Iraq War by Saddam Hussein's purchase of uranium from Niger, Joe Wilson decides to reveal the truth of his report in America's biggest newspapers. So begins a media lynching of Joe and his wife, whose real identity is leaked by the Bush administration. Her cover blown, Valerie is forced to leave the CIA and begins a fight to restore her name, save her contacts in Iraq and save her family.",
     "fr": "Valerie Plame, agent de la CIA au département chargé de la non-prolifération des armes, est chargée d'une enquête sur l'existence ou non d'un programme d'armement nucléaire en Irak. Son mari, le diplomate Joseph C. Wilson, spécialiste des questions africaines, se voit confier une mission qui doit prouver si l'Irak a acheté de l'uranium enrichi au Niger. Les conclusions de son rapport sont claires : il est impossible que de l'uranium ait pu quitter le Niger pour l'Irak sans que les autorités américaines ne le sachent. Mais lorsqu'il entend que George W. Bush justifie la Guerre en Irak par l'achat d'uranium en provenance du Niger par Saddam Hussein, Joseph Wilson décide de révéler la vérité de son rapport dans les plus grands journaux américains. C'est alors le début d'un lynchage médiatique de Joe et sa femme, dont la véritable identité est révélée par l'administration Bush. Son identité étant révélée, Valerie est contrainte de quitter la CIA et commence alors pour elle un combat pour réhabiliter son identité, pour sauver ses contacts en Irak et pour sauver sa famille.",
     "pt": "Em 2003, a agente da CIA Valerie Plame (Naomi Watts) trabalha para o Departamento contra a proliferação de armas e sua nova missão é investigar as armas do Iraque. Seu marido, o diplomata Joseph Wilson (Sean Penn), concluí em um de seus estudos que é impossível para o urânio enriquecido ter saido do Níger para o Iraque sem o conhecimento do governo dos Estados Unidos. Então, quando a administração George W. Bush declarou a guerra do Iraque com essa desculpa, decidiu publicá-lo no New York Times, para que toda a gente sabe que é uma mentira. Mas esse fato não é bem visto pelo governo estadunidense e da vida e do casamento e da família corre perigo."
   },
@@ -410,6 +411,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

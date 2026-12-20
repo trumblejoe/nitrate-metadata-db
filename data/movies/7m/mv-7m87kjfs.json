@@ -82,6 +82,7 @@
     "zh": "《电力之战》（英語：The Current War，香港译《电流战争》，新加坡、台湾译《电流大战》）是一部2017年的美國傳記歷史電影，由艾方索·戈梅茲-雷瓊執導，麥可·米特尼克編劇，並由班尼迪克·康柏拜區、麥可·夏儂、尼可拉斯·霍特、凱薩琳·華特斯頓與湯姆·霍蘭德等人擔綱主演。該片講述湯瑪斯·愛迪生（班尼迪克·康柏拜區飾演）與喬治·威斯汀豪斯（麥可·夏儂飾演）之間的「電流戰爭」。馬田·史高西斯擔任該片的執行製作人。"
   },
   "premise": {
+    "en": "In the late 1880s, the war of the currents pits the two giants of electricity against each other: Thomas Edison and George Westinghouse. The former champions direct current, while the latter prefers alternating current.",
     "fr": "À la fin des années 1880, la guerre des courants oppose les deux géants de l'électricité : Thomas Edison et George Westinghouse. Le premier est partisan de l'utilisation du courant continu le second, préfère l'utilisation du courant alternatif."
   },
   "release_dates": [
@@ -409,6 +410,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -111,6 +111,7 @@
     "zh": "《原子怪獸》（英語：The Beast from 20,000 Fathoms）是一部1953年上映的美國科幻動作恐怖片，由英吉·藍陵執導，雷·哈利豪森負責特效。電影的主演包括保羅·霍布施米特、寶拉·雷蒙、西席爾·凱拉維、肯尼斯·托比，電影改編自雷·布萊伯利於1951年的短篇小說《濃霧號角》描述了一隻名為羅德龍的恐龍，牠在一次北極圈的核试验中從冰凍的冬眠狀態中被喚醒，然後向南行進，最終抵達其古老的產卵地，其中包括紐約市。"
   },
   "premise": {
+    "en": "In the 1950s, a nuclear test, Operation Experiment, is carried out beyond the Arctic Circle. But the blast awakens a gigantic reptile that has slept beneath the ice for 100 million years, and it starts heading for the East Coast of the United States, sinking many ships and a lighthouse on its way.",
     "fr": "Dans les années 1950, un test nucléaire, Operation Experiment, est conduit au-delà du cercle Arctique. Mais l'explosion réveille un gigantesque reptile, endormi sous la glace depuis 100 millions d'années, qui commence à se diriger vers la côte est des États-Unis, coulant de nombreux navires et un phare sur son passage."
   },
   "release_dates": [
@@ -383,6 +384,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

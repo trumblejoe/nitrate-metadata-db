@@ -67,6 +67,7 @@
     "uk": "Сила волі (англ. Race) – спортивна біографічна драма режисера Стівена Гопкінса. Фільм вийшов у прокат 19 лютого 2016."
   },
   "premise": {
+    "en": "In 1933, at the height of racial segregation, Jesse Owens arrives at Ohio State University to work with the best coaches of the day. Owens, the grandson of a slave, develops a remarkable relationship with a white coach, Larry Snyder. A groundbreaking coach obsessed with success, Snyder, unlike his colleagues, makes no distinction of colour among his athletes. The two men have only one goal: the 1936 Summer Olympics in Berlin.",
     "fr": "En 1933, en pleine période de ségrégation raciale, Jesse Owens arrive à l'université d'État de l'Ohio pour travailler avec les meilleurs entraîneurs de l'époque. Owens, petit‐fils d'esclave, développe une relation étonnante avec un entraîneur blanc, Larry Snyder. Devenu entraîneur d'avant‐garde, obsédé par la réussite, il ne fait aucune distinction de couleur entre ses protégés, contrairement à ses collègues. Les deux athlètes n'ont qu'un objectif : les Jeux olympiques d'été de 1936 à Berlin."
   },
   "release_dates": [
@@ -409,6 +410,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

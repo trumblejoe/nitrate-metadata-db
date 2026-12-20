@@ -68,6 +68,7 @@
     "uk": "«Мосьє Вінсент» (фр. Monsieur Vincent) — французький історично-біографічний фільм-драма 1947 року, поставлений режисером Морісом Клошем з П'єром Френе в головній ролі. Фільми є життєписом Вінсента де Поля, який своїм прикладом і безустанною діяльністю в усіх куточках Франції зумів переконати владу в тому, що доброчинність — обов'язок кожної держави."
   },
   "premise": {
+    "en": "The film tells the story of Saint Vincent de Paul, a seventeenth-century priest canonised in the eighteenth century, who devoted his life to the poor.",
     "fr": "Ce film raconte l'histoire de Saint Vincent de Paul, prêtre du XVIIe siècle canonisé au XVIIIe siècle, qui a consacré sa vie aux pauvres."
   },
   "runtime_minutes": 111,
@@ -350,6 +351,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -52,6 +52,7 @@
     "uk": "Хай живе Вілья! (англ. Viva Villa!) — американський вестерн режисера Джека Конуея 1934 року."
   },
   "premise": {
+    "en": "After killing one of the men responsible for his father's death, young Pancho flees to the mountains, where he forms a gang of bandits. In 1910, hated by the elite and adored by the poor, Pancho befriends the American reporter Johnny Sykes, who makes him famous around the world. He then allies himself with Francisco Madero, leader of the peasants rising up against President Porfirio Díaz in what becomes known as the Mexican Revolution. After the victory, Madero takes power and gets rid of Villa, but is killed by General Pascal. With that, Villa returns, carried by the people, to fight the new tyrant.",
     "es": "Después de matar a un supervisor en venganza por la muerte de su padre, el joven Villa conquista unas colinas. Por otro lado, en 1910, traba amistad con el reportero estadolunidense Johnny Sykes.",
     "fr": "Biographie romancée de Pancho Villa. Au Mexique, en 1880, Pancho Villa venge son père tué par un riche propriétaire et prend le maquis. Quelques années plus tard, sa réputation de défenseur des pauvres lui permet de lever une armée pour libérer le peuple opprimé.",
     "pt": "Após liquidar um dos responsáveis pela morte do pai, o jovem Pancho foge para as montanhas, onde forma um bando de assaltantes. Em 1910, odiado pelas elites e adorado pelos pobres, Pancho trava amizade com o repórter norte-americano Johnny Sykes, que o torna conhecido no mundo todo. Em seguida, alia-se a Francisco Madero, o chefe dos peões que se revoltam contra o presidente Porfirio Diaz, no que ficou conhecido como Revolução Mexicana. Com a vitória, Madero assume o governo e se livra de Villa, mas é morto pelo General Pascal. Com isso, Villa retorna nos braços do povo para lutar contra o novo tirano."
@@ -372,6 +373,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

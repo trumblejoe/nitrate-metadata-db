@@ -67,6 +67,7 @@
     "uk": "«Кавказький бранець» — художній фільм режисера Сергія Бодрова (старшого) за мотивами одноіменного оповідання Льва Толстого , спільне виробництво Росії та Казахстану. У 1997 році був номінований на премії «Оскар» та «Золотий глобус» у категорії «Кращий фільм іноземною мовою»."
   },
   "premise": {
+    "en": "Two Russian soldiers captured by Chechens while on patrol are held hostage by the village chief, who wants to trade them for his son, who is himself being held by the Russians.",
     "fr": "Deux soldats russes capturés par des Tchétchènes lors d'une patrouille sont retenus en otage par le chef du village qui veut les échanger contre son fils, lui-même retenu par les Russes."
   },
   "release_dates": [
@@ -358,6 +359,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -99,6 +99,7 @@
     "zh": "《風暴剋星》（英語：Stormbreaker，在美國記作Alex Rider: Operation Stormbreaker）是一部2006年英國、美國和德國合拍的動作間諜片，由傑佛瑞·薩克斯執導，改編自暢銷同名小說的英国电影作品。电影描述14歲少年艾列克·雷德（亞歷克斯·帕蒂弗飾）在叔叔意外身亡之後，一夕之間從平凡的中學生，成為拯救世界的超級情報員的冒險過程。"
   },
   "premise": {
+    "en": "Alex Rider is an ordinary teenager whose life is transformed by the death of his uncle Ian. In fact, his uncle has been training him without his realising it, and he is recruited by the British secret service to infiltrate billionaire Darrius Sayle's organisation undercover. Armed with all kinds of gadgets to accomplish his mission, he must race to defeat his first enemy.",
     "fr": "Alex Rider est un orphelin de 14 ans qui vit avec son oncle Ian Rider et leur gouvernante Jack Starbright. Ian est censé être directeur de banque et, au grand regret d'Alex, il est souvent loin de chez lui. Un jour, on apprend à Alex qu'Ian est mort dans un accident de voiture, mais il découvre rapidement que son oncle était en fait un espion travaillant pour le MI6 et qu'il a été assassiné.",
     "pt": "Alex Rider é um adolescente normal, que tem a vida transformada após a morte de seu tio, Ian. Na verdade, o jovem foi treinado pelo tio sem se dar conta disto e é recrutado pelo Serviço Secreto Britânico para se infiltrar, sem ser reconhecido, na organização do bilionário Darrius Sayle. Armado das mais variadas invenções para cumprir sua meta, ele precisa correr para vencer o primeiro inimigo."
   },
@@ -427,6 +428,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

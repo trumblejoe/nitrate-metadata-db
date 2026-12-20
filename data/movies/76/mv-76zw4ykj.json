@@ -111,6 +111,7 @@
     "tr": "Inherit the Wind, Jerome Lawrence ve Robert Edwin Lee tarafından yazılan aynı adlı 1955 tarihli tiyatro oyununa dayanan 1960 Amerika yapımı filmdir. Film, Stanley Kramer tarafından yönetildi. Spencer Tracy avukat Henry Drummond'u ve Fredric March ise onun arkadaşı ve rakibi Matthew Harrison Brady'yi canlandırıyor. Ayrıca Gene Kelly, Dick York, Harry Morgan, Donna Anderson, Claude Akins, Noah Beery Jr., Florence Eldridge ve Jimmy Boyd rol almıştır."
   },
   "premise": {
+    "en": "In 1925, in the American state of Tennessee, a teacher, Bertram T. Cates, goes on trial, accused of breaking a state law that forbids teaching Darwinism in public schools. Known as the \"Monkey Trial\", the case made headlines around the world, with a battle between the prosecution and the defence, which the judge barred from calling scientists as witnesses for the theory of evolution. The trial lasted 11 days and was the first to be broadcast on the radio.",
     "es": "En una pequeña ciudad sureña del estado de Tennessee, un profesor es juzgado por enseñarle a sus alumnos la teoría de la evolución de las especies. El darwinismo se enfrenta a una burda y fundamentalista teoría del creacionismo en una batalla judicial entre el abogado que lo defiende, Henry Drummond (Tracy), y el líder ultraconservador Matthew Harrison Brady (March).",
     "fr": "Aux États-Unis, le professeur Bertram Cates est attaqué par le procureur fondamentaliste Matthiew Brady pour avoir enfreint la loi en enseignant les théories de Darwin tandis qu’il est défendu par le célèbre avocat Henry Drummond.",
     "pt": "Ocorre um julgamento em 1925, no estado norte-americano do Tennessee, em que um professor, Bertram T. Cates, é acusado de desrespeitar uma lei estadual que proíbe o ensino do Darwinismo em escolas públicas. \"Monkey Trial\" (O Julgamento do Macaco), como ficou conhecido, teve repercussão mundial, mediante uma batalha travada entre os advogados de acusação e a defesa, que foi impedida pelo juiz de apresentar cientistas como testemunhas em favor da teoria da evolução. O julgamento durou 11 dias e foi o primeiro a ser transmitido pelo rádio."
@@ -459,6 +460,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

@@ -86,6 +86,7 @@
     "sv": "Conspiracy.com (originaltitel: Antitrust), även kallad Startup, är en amerikansk thriller (technothriller) från 2001. Filmen hade amerikansk biopremiär den 12 januari 2001, samt svensk biopremiär den 1 juni 2001. Filmen är skriven av Howard Franklin, med Peter Howitt som regissör. Filmens huvudroller spelas av Ryan Phillippe, Rachael Leigh Cook, Claire Forlani och Tim Robbins."
   },
   "premise": {
+    "en": "Milo Hoffman, a young computer prodigy, is about to launch a start-up when Gary Winston, the all-powerful boss of NURV, invites him to join his team of programmers. He soon notices some questionable practices...",
     "fr": "Milo Hoffman, jeune prodige de l'informatique, est sur le point de créer une start-up lorsque Gary Winston, le tout-puissant patron de NURV, lui propose de rejoindre son équipe de programmeurs. Il va rapidement constater des pratiques douteuses..."
   },
   "release_dates": [
@@ -372,6 +373,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

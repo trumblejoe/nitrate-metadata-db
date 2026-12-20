@@ -54,6 +54,7 @@
     "zh": "《彗星来的那一夜》（英語：Coherence）是一部美国科幻驚悚电影，为导演詹姆斯·沃德·布柯特的初作，在2013年9月19日于奇幻电影节首映，主要讲述主演艾米丽·芭尔多尼必需面对彗星出现后的奇怪经历。"
   },
   "premise": {
+    "en": "Eight friends gather for dinner at Mike and Lee's place as a comet passes overhead. Emily is unsure whether to go with her boyfriend Kevin on a long business trip abroad. Amir has brought Laurie, Kevin's ex-girlfriend, who flirts inappropriately with Kevin.",
     "fr": "Huit amis se réunissent pour un dîner chez Mike et Lee alors qu'une comète passe. Emily hésite à accompagner son petit ami Kevin lors d'un long voyage d'affaires à l'étranger. Amir a amené Laurie, l'ex-petite amie de Kevin, qui flirte de manière inappropriée avec Kevin."
   },
   "release_dates": [
@@ -286,6 +287,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"
