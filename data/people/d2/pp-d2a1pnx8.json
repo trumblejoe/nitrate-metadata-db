@@ -1,0 +1,70 @@
+{
+  "id": "pp-d2a1pnx8",
+  "name": {
+    "en": "Andrea Dolente",
+    "fr": "Andrea Dolente",
+    "ko": "안드레아 돌렌테"
+  },
+  "gender": "male",
+  "birth_date": "1983",
+  "birth_place": "Grottaglie",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "AndreaDolente pic.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "AntoineCiccillo",
+      "width": 4187,
+      "height": 2907
+    }
+  ],
+  "external_ids": {
+    "imdb": "nm4339252",
+    "tmdb": "1423769",
+    "wikidata": "Q117168285"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q117168285",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:AndreaDolente pic.jpg",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "provenance": {
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.fr": {
+      "source": "wikidata"
+    },
+    "name.ko": {
+      "source": "wikidata"
+    }
+  }
+}
