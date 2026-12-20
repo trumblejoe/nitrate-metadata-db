@@ -6,6 +6,7 @@
   },
   "gender": "female",
   "birth_date": "1968",
+  "birth_place": "London",
   "biography": {
     "en": "Georgia Pritchett (born 1968) is a British producer, screenwriter, and author. She is best known for her work on Veep and Succession, as well as her book My Mess Is a Bit of a Life: Adventures in Anxiety. The Guardian described Pritchett as \"one of the country’s most successful screenwriters\"."
   },
@@ -28,7 +29,7 @@
     {
       "source": "wikidata",
       "id": "Q112503216",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-20"
     },
     {
       "source": "wikimedia-commons",
@@ -46,6 +47,9 @@
       "source": "wikipedia:en"
     },
     "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
       "source": "wikidata"
     },
     "external_ids.imdb": {
