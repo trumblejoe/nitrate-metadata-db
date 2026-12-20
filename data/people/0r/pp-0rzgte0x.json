@@ -1,0 +1,51 @@
+{
+  "id": "pp-0rzgte0x",
+  "name": {
+    "en": "Antony Coleman",
+    "nl": "Antony Coleman"
+  },
+  "gender": "male",
+  "biography": {
+    "en": "Blood Diamond is a 2006 American war drama film directed and co-produced by Edward Zwick and starring Leonardo DiCaprio, Jennifer Connelly and Djimon Hounsou. The title refers to blood diamonds, which are diamonds mined in war zones and sold to finance conflicts, thereby profiting warlords and diamond companies around the world."
+  },
+  "external_ids": {
+    "imdb": "nm0170924",
+    "tmdb": "16744",
+    "wikidata": "Q108886163"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q108886163",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Antony Coleman",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.nl": {
+      "source": "wikidata"
+    }
+  }
+}
