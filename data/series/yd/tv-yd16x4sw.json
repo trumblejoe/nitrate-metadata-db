@@ -1538,213 +1538,11 @@
           "source": "wikipedia:en"
         }
       }
-    },
-    {
-      "id": "ep-dz812593",
-      "title": {
-        "en": "The Recruit"
-      },
-      "overview": {
-        "en": "X-wing pilot Kazuda Xiono is recruited for the Resistance, but finds himself in over his head when Poe Dameron assigns him to a remote fueling station to spy on the First Order. Then, after Kaz boasts about being the best pilot around, he is forced to compete in a dangerous sky race."
-      },
-      "aired": "2018-10-07",
-      "runtime_minutes": 60,
-      "external_ids": {
-        "tvmaze": "1507803"
-      },
-      "sources": [
-        {
-          "source": "tvmaze",
-          "id": "1507803",
-          "retrieved": "2026-12-21"
-        }
-      ],
-      "provenance": {
-        "aired": {
-          "source": "tvmaze"
-        },
-        "external_ids.tvmaze": {
-          "source": "tvmaze"
-        },
-        "overview.en": {
-          "source": "tvmaze"
-        },
-        "runtime_minutes": {
-          "source": "tvmaze"
-        },
-        "title.en": {
-          "source": "tvmaze"
-        }
-      }
-    },
-    {
-      "id": "ep-49p85q8j",
-      "title": {
-        "en": "The Escape"
-      },
-      "overview": {
-        "en": "Kaz and Yeager attempt to rescue Tam from the First Order while trying to evade capture on a Star Destroyer; the Colossus is in trouble and faces an impossible choice."
-      },
-      "aired": "2020-01-26",
-      "runtime_minutes": 60,
-      "external_ids": {
-        "tvmaze": "1770421"
-      },
-      "sources": [
-        {
-          "source": "tvmaze",
-          "id": "1770421",
-          "retrieved": "2026-12-21"
-        }
-      ],
-      "provenance": {
-        "aired": {
-          "source": "tvmaze"
-        },
-        "external_ids.tvmaze": {
-          "source": "tvmaze"
-        },
-        "overview.en": {
-          "source": "tvmaze"
-        },
-        "runtime_minutes": {
-          "source": "tvmaze"
-        },
-        "title.en": {
-          "source": "tvmaze"
-        }
-      }
     }
   ],
   "orderings": {
     "aired": {
       "type": "aired",
-      "seasons": [
-        {
-          "number": 0,
-          "episodes": [
-            "ep-8cnvrmb7",
-            "ep-7gbd0afc",
-            "ep-qyna789z",
-            "ep-cwtt6vnq",
-            "ep-gxpht2zv",
-            "ep-v9f14a88",
-            "ep-8njxfbq0",
-            "ep-wmnk2y81",
-            "ep-atyhpg2p",
-            "ep-wsdyw75w",
-            "ep-q9vdr0d9",
-            "ep-t3k3n426"
-          ]
-        },
-        {
-          "number": 1,
-          "episodes": [
-            "ep-dz812593",
-            "ep-5g82585p",
-            "ep-80rnhhdk",
-            "ep-8ksdgfdb",
-            "ep-7n4t0xw5",
-            "ep-q25kg25t",
-            "ep-p1czd7t1",
-            "ep-fn5s31cw",
-            "ep-hfvevges",
-            "ep-m5c978yd",
-            "ep-y9kfj0k0",
-            "ep-7rg04ebn",
-            "ep-m9sg9fc6",
-            "ep-n733jr1q",
-            "ep-djta43ea",
-            "ep-7pheb0ye",
-            "ep-gceg9fxk",
-            "ep-7ab63yc3",
-            "ep-z5nq7v19",
-            "ep-djbqd6m9"
-          ]
-        },
-        {
-          "number": 2,
-          "episodes": [
-            "ep-x3frnnp6",
-            "ep-tg5nhj93",
-            "ep-7hknbg0p",
-            "ep-xt1k8awm",
-            "ep-j7aqpn65",
-            "ep-4fc86w7m",
-            "ep-31q42c3k",
-            "ep-nxcx9y7g",
-            "ep-c2vrfzaj",
-            "ep-eyq6p1cw",
-            "ep-bxhb6cdy",
-            "ep-dtcwaes3",
-            "ep-pmjgs2pw",
-            "ep-vgt4gvbs",
-            "ep-ftbt07rm",
-            "ep-h01xryag",
-            "ep-ztn1nzbr",
-            "ep-49p85q8j"
-          ]
-        }
-      ],
-      "specials": {
-        "ep-7gbd0afc": {
-          "airs_before_season": 1,
-          "airs_before_episode": 11
-        },
-        "ep-8cnvrmb7": {
-          "airs_before_season": 1,
-          "airs_before_episode": 11
-        },
-        "ep-8njxfbq0": {
-          "airs_before_season": 1,
-          "airs_before_episode": 11
-        },
-        "ep-atyhpg2p": {
-          "airs_before_season": 1,
-          "airs_before_episode": 11
-        },
-        "ep-cwtt6vnq": {
-          "airs_before_season": 1,
-          "airs_before_episode": 11
-        },
-        "ep-gxpht2zv": {
-          "airs_before_season": 1,
-          "airs_before_episode": 11
-        },
-        "ep-q9vdr0d9": {
-          "airs_before_season": 1,
-          "airs_before_episode": 11
-        },
-        "ep-qyna789z": {
-          "airs_before_season": 1,
-          "airs_before_episode": 11
-        },
-        "ep-t3k3n426": {
-          "airs_before_season": 1,
-          "airs_before_episode": 11
-        },
-        "ep-v9f14a88": {
-          "airs_before_season": 1,
-          "airs_before_episode": 11
-        },
-        "ep-wmnk2y81": {
-          "airs_before_season": 1,
-          "airs_before_episode": 11
-        },
-        "ep-wsdyw75w": {
-          "airs_before_season": 1,
-          "airs_before_episode": 11
-        }
-      }
-    },
-    "as-listed": {
-      "type": "alternate",
-      "name": {
-        "en": "As listed on Wikipedia"
-      },
-      "description": {
-        "en": "Counts long episodes, or stories told in parts, as Wikipedia's episode list does."
-      },
       "seasons": [
         {
           "number": 0,
@@ -1867,11 +1665,6 @@
     }
   },
   "sources": [
-    {
-      "source": "tvmaze",
-      "id": "36483",
-      "retrieved": "2026-12-21"
-    },
     {
       "source": "wikidata",
       "id": "Q52346040",
@@ -2029,9 +1822,6 @@
       "source": "wikidata"
     },
     "orderings.aired": {
-      "source": "tvmaze"
-    },
-    "orderings.as-listed": {
       "source": "wikipedia:en"
     },
     "original_language": {

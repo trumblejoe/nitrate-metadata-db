@@ -1,6 +1,6 @@
 # Series whose aired order takes TVmaze's numbering instead of Wikipedia's (docs/importing.md), because
-# Wikipedia counts their episodes differently from how they're released and how files are numbered.
+# Wikipedia lists whole stories where each part was released as an episode of its own.
 # Wikipedia's count is kept as the ordering "as-listed".
-series Q28787     # Star Wars Rebels: long episodes counted as two
-series Q52346040  # Star Wars Resistance: long episodes counted as two
+# The rule: a two-part episode is two episodes, also when both parts aired together as one long
+# broadcast. So don't add a series here just because TVmaze counts such a pair as one.
 series Q32816     # The Sarah Jane Adventures: stories, not the half-hour episodes
