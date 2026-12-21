@@ -727,11 +727,18 @@
         "imdb": "tt7879834",
         "wikidata": "Q58843137"
       },
+      "credits": [
+        {
+          "person": "pp-e09xdjn0",
+          "role": "guest_star",
+          "character": "Tire Store Employee"
+        }
+      ],
       "sources": [
         {
           "source": "wikidata",
           "id": "Q58843137",
-          "retrieved": "2026-12-06"
+          "retrieved": "2026-12-21"
         },
         {
           "source": "wikipedia:en",
@@ -742,6 +749,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "credits": {
+          "source": "wikidata"
         },
         "external_ids.imdb": {
           "source": "wikidata"
