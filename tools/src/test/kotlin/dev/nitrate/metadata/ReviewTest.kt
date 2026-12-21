@@ -127,4 +127,25 @@ class ReviewTest {
         assertTrue(warns.any { "ordering removed" in it }, "$warns")
         assertTrue(report.markdown().contains("Needs a look"))
     }
+
+    @Test
+    fun `the report names what changed, and says the same thing about several entries once`() {
+        val warn = { f: String -> Finding(Severity.WARN, f, "overview.en: changed by boss") }
+        val files = listOf("Fog" to "tv-aaaaaaa1", "Bell [x](y)" to "tv-aaaaaaa2").map { (n, id) -> FileChange("data/series/aa/$id.json", "modified", id, n) } +
+            FileChange("data/people/bb/pp-bbbbbbb1.json", "added", "pp-bbbbbbb1", "Ann Example") + FileChange("docs/x.md", "modified")
+        val text = ReviewReport("t", "a", "b", "boss", "owner", null, files, listOf(warn(files[0].file), warn(files[1].file))).markdown()
+        assertTrue("**Series (2):** Bell \\[x](y), Fog\n" in text, text)
+        assertTrue("**People (1):** Ann Example" in text, text)
+        assertTrue("| ⚠️ | Fog, Bell \\[x](y) | overview.en: changed by boss |" in text, text)
+        assertTrue("| Fog | `tv-aaaaaaa1` | modified |" in text, text)
+    }
+
+    @Test
+    fun `an entry is shown by its English title and year`() {
+        fun name(json: String) = displayName(DataJson.parseToJsonElement(json) as kotlinx.serialization.json.JsonObject)
+        assertEquals("Fog (2019)", name("""{"title":{"de":"Nebel","en":"Fog"},"first_aired":"2019-02-01"}"""))
+        assertEquals("Nebel (2003)", name("""{"title":{"fr":"Brume","de":"Nebel"},"original_language":"de","release_dates":[{"date":"2004-01-01"},{"date":"2003-05"}]}"""))
+        assertEquals("Ann Example", name("""{"name":{"en":"Ann Example"}}"""))
+        assertEquals(null, displayName(null))
+    }
 }
