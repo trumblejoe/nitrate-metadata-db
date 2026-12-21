@@ -1,8 +1,11 @@
 {
   "id": "tv-9t85w80c",
   "title": {
+    "ar": "الأعظم (مسلسل)",
     "en": "The Greatest",
-    "pl": "Najwspanialszy"
+    "es": "The Greatest (serie de televisión)",
+    "pl": "Najwspanialszy",
+    "ru": "Величайший"
   },
   "original_language": "en",
   "overview": {
@@ -361,7 +364,7 @@
     {
       "source": "wikidata",
       "id": "Q134412025",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-21"
     },
     {
       "source": "wikipedia:ar",
@@ -425,10 +428,19 @@
     "premise.en": {
       "source": "wikipedia:en"
     },
+    "title.ar": {
+      "source": "wikidata"
+    },
     "title.en": {
       "source": "wikidata"
     },
+    "title.es": {
+      "source": "wikidata"
+    },
     "title.pl": {
+      "source": "wikidata"
+    },
+    "title.ru": {
       "source": "wikidata"
     }
   }
