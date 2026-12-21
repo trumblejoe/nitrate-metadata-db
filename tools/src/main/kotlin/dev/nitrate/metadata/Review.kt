@@ -30,6 +30,8 @@ data class FileChange(
     /** added, modified, deleted */
     val status: String,
     val entry: String? = null,
+    /** What a person knows the entry by: "The Lighthouse Keepers (2019)", or a person's name. */
+    val name: String? = null,
     val added: Int = 0,
     val removed: Int = 0,
     val changed: Int = 0,
@@ -247,7 +249,17 @@ private fun reviewEntry(
         if (key.startsWith("orderings.") && !key.contains("episodes.")) findings += Finding(Severity.WARN, file, "$key: ordering removed; libraries may have it chosen")
     }
     val fields = (changed + added + removed).take(40)
-    return FileChange(file, status, entry, added.size, removed.size, changed.size, fields)
+    return FileChange(file, status, entry, displayName(new ?: old), added.size, removed.size, changed.size, fields)
+}
+
+/** A title or name to show for an entry, in English if it has one, with the year it came out. */
+internal fun displayName(entry: JsonObject?): String? {
+    if (entry == null) return null
+    val names = (entry["title"] ?: entry["name"]) as? JsonObject ?: return null
+    val name = (names["en"] ?: names[entry["original_language"]?.string()] ?: names.values.firstOrNull())?.string() ?: return null
+    val released = entry["release_dates"].orEmptyArray().mapNotNull { (it as? JsonObject)?.get("date")?.string() }.minOrNull()
+    val year = (entry["first_aired"]?.string() ?: released)?.take(4)
+    return if (year == null) name else "$name ($year)"
 }
 
 /**
@@ -277,7 +289,16 @@ private fun aiTextFinding(key: String, entry: JsonObject, ai: AiTextCheck, actor
     return "$key: AI-written from $source, but $missing ${if (article == null) "isn't in the text kept (the article couldn't be read)" else "isn't in its source"}; check it wasn't written from memory (added by $actor)"
 }
 
-/** The report as Markdown, for a pull request or a run's summary. */
+/** How many names a line of the report lists before "and N more". */
+private const val NAMES_SHOWN = 12
+
+private fun listed(names: List<String>, shown: Int = NAMES_SHOWN): String =
+    names.take(shown).joinToString() + if (names.size > shown) " and ${names.size - shown} more" else ""
+
+/**
+ * The report as Markdown, for a pull request, a run's summary or an alert (which GitHub emails):
+ * what changed by name first, then the findings, the same one about several entries on one line.
+ */
 fun ReviewReport.markdown(): String = buildString {
     append("## Review of ${files.size} changed file(s) by $actor ($role)\n\n")
     val blocks = findings.count { it.severity == Severity.BLOCK }
@@ -290,20 +311,27 @@ fun ReviewReport.markdown(): String = buildString {
         },
     )
     append("\n\n")
+    val entries = files.filter { it.entry != null }
+    listOf("series" to "Series", "movies" to "Movies", "people" to "People").forEach { (folder, heading) ->
+        val names = entries.filter { it.file.substringAfter('/').startsWith("$folder/") }.map { escapeMarkdown(it.name ?: it.entry!!) }.sorted()
+        if (names.isNotEmpty()) append("**$heading (${names.size}):** ${listed(names)}\n\n")
+    }
     if (findings.isNotEmpty()) {
-        append("| | File | Finding |\n| --- | --- | --- |\n")
-        findings.forEach { f ->
-            val mark = when (f.severity) { Severity.BLOCK -> "⛔"; Severity.WARN -> "⚠️"; Severity.INFO -> "ℹ️" }
-            append("| $mark | `${f.file}` | ${escapeMarkdown(f.message)} |\n")
+        val byFile = entries.associateBy { it.file }
+        append("| | What | Finding |\n| --- | --- | --- |\n")
+        findings.groupBy { f -> f.severity to (byFile[f.file]?.entry?.let { f.message.replace(it, "the entry") } ?: f.message) }.forEach { (key, same) ->
+            val (severity, message) = key
+            val mark = when (severity) { Severity.BLOCK -> "⛔"; Severity.WARN -> "⚠️"; Severity.INFO -> "ℹ️" }
+            val what = same.map { f -> byFile[f.file]?.name?.let(::escapeMarkdown) ?: "`${f.file}`" }.distinct()
+            append("| $mark | ${listed(what)} | ${escapeMarkdown(message)} |\n")
         }
         append("\n")
     }
-    val entries = files.filter { it.entry != null }
     if (entries.isNotEmpty()) {
         append("<details><summary>${entries.size} entr${if (entries.size == 1) "y" else "ies"} changed</summary>\n\n")
-        append("| Entry | Status | Added | Changed | Removed | Fields |\n| --- | --- | --- | --- | --- | --- |\n")
+        append("| Name | Entry | Status | Added | Changed | Removed | Fields |\n| --- | --- | --- | --- | --- | --- | --- |\n")
         entries.take(300).forEach { c ->
-            append("| `${c.entry}` | ${c.status} | ${c.added} | ${c.changed} | ${c.removed} | ${escapeMarkdown(c.fields.take(8).joinToString())}${if (c.fields.size > 8) "…" else ""} |\n")
+            append("| ${escapeMarkdown(c.name.orEmpty())} | `${c.entry}` | ${c.status} | ${c.added} | ${c.changed} | ${c.removed} | ${escapeMarkdown(c.fields.take(8).joinToString())}${if (c.fields.size > 8) "…" else ""} |\n")
         }
         append("\n</details>\n")
     }
@@ -311,5 +339,5 @@ fun ReviewReport.markdown(): String = buildString {
 
 /** Text from the data, made safe to put in a Markdown table (it's shown on GitHub). */
 private fun escapeMarkdown(text: String): String =
-    text.replace("\\", "\\\\").replace("|", "\\|").replace("<", "&lt;").replace(">", "&gt;").replace("`", "\\`")
+    text.replace("\\", "\\\\").replace("|", "\\|").replace("<", "&lt;").replace(">", "&gt;").replace("`", "\\`").replace("[", "\\[").replace("*", "\\*")
         .replace("@", "@\u200B").replace("\n", " ").take(500)

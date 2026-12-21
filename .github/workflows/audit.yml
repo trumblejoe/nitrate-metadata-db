@@ -111,4 +111,6 @@ jobs:
         run: |
           gh label create audit-alert --repo "$GITHUB_REPOSITORY" --color B60205 --description "A change to main the audit flagged" 2>/dev/null || true
           { echo "The audit flagged a change to main: $RUN"; echo; head -c 60000 "$RUNNER_TEMP/review.md"; } > "$RUNNER_TEMP/issue.md"
-          gh issue create --repo "$GITHUB_REPOSITORY" --label audit-alert --title "Audit alert: change ${GITHUB_SHA::7} on main" --body-file "$RUNNER_TEMP/issue.md"
+          # What changed, by name, for the email's subject: the report's first line of names.
+          names=$(sed -nE 's/^\*\*(Series|Movies|People) \([0-9]+\):\*\* //p' "$RUNNER_TEMP/review.md" | head -1 | tr -d '\\' | LC_ALL=C.UTF-8 sed -E '/^.{101}/{s/^(.{1,100}),.*/\1, …/;s/^(.{120}).*/\1…/}')
+          gh issue create --repo "$GITHUB_REPOSITORY" --label audit-alert --title "Audit alert: ${names:-change} (${GITHUB_SHA::7})" --body-file "$RUNNER_TEMP/issue.md"
