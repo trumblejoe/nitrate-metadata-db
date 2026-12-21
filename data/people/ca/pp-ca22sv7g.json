@@ -28,9 +28,10 @@
     }
   ],
   "gender": "male",
+  "birth_date": "1972-12",
   "birth_place": "Calgary",
   "biography": {
-    "en": "Joel H. Cohen is a Canadian producer and writer. He is best known for his work on Saturday Night Live, Suddenly Susan, and The Simpsons. He is the younger brother of one-time Simpsons writer Robert Cohen, who wrote the season three episode \"Flaming Moe's\". Cohen was born in Calgary, Alberta. He received a Bachelor of Science degree in 1988 from the University of Alberta and an MBA from the Schulich School of Business in 1992."
+    "en": "Joel H. Cohen is a Canadian screenwriter and producer, best known for creating the adult animated series Super Team Canada. He is best known for his work on Saturday Night Live, Suddenly Susan, and The Simpsons. He is the younger brother of one-time Simpsons writer Robert Cohen, who wrote the season three episode \"Flaming Moe's\". Cohen was born in Calgary, Alberta. He received a Bachelor of Science degree in 1988 from the University of Alberta and an MBA from the Schulich School of Business in 1992."
   },
   "external_ids": {
     "imdb": "nm1121389",
@@ -41,17 +42,20 @@
     {
       "source": "wikidata",
       "id": "Q2169969",
-      "retrieved": "2026-12-15"
+      "retrieved": "2026-12-21"
     },
     {
       "source": "wikipedia:en",
       "id": "Joel H. Cohen",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-21"
     }
   ],
   "provenance": {
     "biography.en": {
       "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
     },
     "birth_place": {
       "source": "wikidata"
