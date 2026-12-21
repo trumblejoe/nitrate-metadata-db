@@ -1,0 +1,40 @@
+{
+  "id": "pp-pz4rbn2a",
+  "name": {
+    "en": "Gary Gerani"
+  },
+  "gender": "male",
+  "birth_date": "1953",
+  "external_ids": {
+    "imdb": "nm0313927",
+    "tmdb": "1077586",
+    "wikidata": "Q62664056"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q62664056",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "provenance": {
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
