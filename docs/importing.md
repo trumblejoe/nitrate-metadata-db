@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | [Wikidata](https://www.wikidata.org) | CC0 | Titles in many languages, original language, dates, countries, networks and production companies, genres, runtimes, official websites, trailers (YouTube videos marked as trailers), posters, logos and people's photos on Wikimedia Commons (the file names; see below), content ratings in 16 countries (`Ratings.kt`: the US, Britain, Germany, France, Spain, the Netherlands, Japan, Brazil, South Korea, Mexico, Denmark, India, New Zealand, Ireland, Hungary and Romania, as Jellyfin's words for them), film series, ids in other databases, cast and crew (with their other names and gender), episode lists with seasons |
 | [Wikipedia](https://www.wikipedia.org) | CC BY-SA 4.0 | Summaries: the first paragraph of each article, as overviews (and English biographies for people). Premises: the premise section of series and film articles (Premise or Synopsis in English, the same headings in Spanish, French, Portuguese, Italian, German and Dutch), or for an English series without one, the first paragraph of its Overview or Plot section; never a film's Plot, which retells the whole story. English episode lists ("List of … episodes", or for series without one, the article of each season Wikidata lists, as for The Amazing Race): episode summaries, titles and air dates, and the numbering of seasons Wikidata has incomplete |
-| [TVmaze](https://www.tvmaze.com) | CC BY-SA 4.0 | Episodes (seasons, titles, air dates, runtimes, summaries) for series neither Wikipedia nor Wikidata gives any, and summaries for episodes Wikipedia has none for. Matched by the TVmaze id Wikidata gives, never by searching; never its ids for other databases or its pictures |
+| [TVmaze](https://www.tvmaze.com) | CC BY-SA 4.0 | Episodes (seasons, titles, air dates, runtimes, summaries) for series neither Wikipedia nor Wikidata gives any, the seasons and episodes their lists lack, and summaries for episodes Wikipedia has none for. Matched by the TVmaze id Wikidata gives, never by searching; never its ids for other databases or its pictures |
 
 ```bash
 ./gradlew :tools:run --args="import series Q29647346"          # one or more Wikidata items
@@ -34,7 +34,7 @@ It writes the entries and everyone they credit into `data/`, lists notes for a p
   - Placeholder titles ("Episode 3", "1. epizód") are dropped, as are labels that only repeat the original title in another language.
   - Genres are matched to `data/genres.json` by name; ones with no match are noted. "Film noir" and "silent film" become style tags (`film_noir`, `silent_film`) credited to Wikidata.
 - Credits are capped at 20 cast members and 10 people per crew role on a series or movie, and 10 guest stars per episode.
-- **Only the aired order is imported.** Other cuts (DVD, streaming versions, fan cuts) are added by people.
+- **Only the aired order is imported** (and, for series numbered by TVmaze, Wikipedia's count beside it; see below). Other cuts (DVD, streaming versions, fan cuts) are added by people.
 
 ## Notes to look at
 
@@ -110,13 +110,15 @@ adds pictures to entries already in `data/` that have none, without importing th
 TVmaze's [public API](https://www.tvmaze.com/api) is licensed CC BY-SA 4.0, with a link back to TVmaze as credit (each entry records its TVmaze show and episodes as sources, which the release credits), at up to 20 requests every 10 seconds; the importer makes two a second. Every series import asks TVmaze, by the TVmaze id Wikidata gives (P8600), for:
 
 - the episodes of a series that has none from Wikipedia or an earlier import: its regular episodes in their seasons as the aired order, and the specials TVmaze counts as significant in season 0 (minor ones, such as featurettes, are left out). Names are kept only for English-language series (TVmaze's names for others mix languages) and never placeholders such as "Episode 12";
+- the seasons and episodes an incomplete list lacks (`TvMazeSeasons.kt`). A season that's short is completed only when every episode it has is found in TVmaze's season, in the same order, by title or air date. A season that's missing is added only when its dates fall between its neighbours' and the two lists number some other season alike. Where the lists split the seasons differently nothing is added, and the import notes it. Episodes keep their ids, and an order a contributor edited is left alone;
+- the aired order itself, for the few series in `imports/numbering/tvmaze.txt`: those whose Wikipedia list counts episodes differently from how they're released, such as a long episode counted as two, or a story told in parts counted as one. Wikipedia's count stays as the ordering `as-listed` (type `alternate`). Add a series by its Wikidata item; add one only after checking both lists, since anyone whose files follow the old numbers sees them shift;
 - summaries for episodes that have none, matched by season and number in the aired order and only when the air date (within two days) or the title agrees too.
 
 ```bash
 ./gradlew :tools:run --args="fill-tvmaze"
 ```
 
-does both for series already in `data/`, without importing them again (locked series are left alone), then validates. TVmaze's site asks AI-training and dataset crawlers to keep away from its pages (robots.txt); the importer uses only the public API, which TVmaze offers for any use under CC BY-SA.
+does all of this for series already in `data/`, without importing them again (locked series are left alone), then validates; `--only=tv-…,tv-…` does just those series. TVmaze's site asks AI-training and dataset crawlers to keep away from its pages (robots.txt); the importer uses only the public API, which TVmaze offers for any use under CC BY-SA.
 
 ## Content ratings
 
