@@ -132,6 +132,9 @@
   "content_ratings": {
     "DE": "12",
     "FR": "U",
+    "GB": "U",
+    "JP": "G",
+    "KR": "12",
     "NL": "12",
     "US": "G"
   },
@@ -223,7 +226,7 @@
     {
       "source": "wikidata",
       "id": "Q425992",
-      "retrieved": "2026-12-16"
+      "retrieved": "2026-12-21"
     },
     {
       "source": "wikimedia-commons",
@@ -349,6 +352,15 @@
       "source": "wikidata"
     },
     "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
       "source": "wikidata"
     },
     "content_ratings.NL": {
