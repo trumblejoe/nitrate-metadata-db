@@ -3,25 +3,14 @@
   "title": {
     "ar": "الجناية في البناية",
     "cs": "Jen vraždy v budově",
-    "de": "Only Murders in the Building",
-    "el": "Only Murders in the Building",
     "en": "Only Murders in the Building",
     "es": "Solo asesinatos en el edificio",
-    "fi": "Only Murders in the Building",
-    "fr": "Only Murders in the Building",
     "he": "רק רציחות בבניין",
     "hu": "Gyilkos a házban",
-    "id": "Only Murders in the Building",
-    "it": "Only Murders in the Building",
     "ja": "マーダーズ・イン・ビルディング",
     "ko": "아파트 이웃들이 수상해",
-    "nl": "Only Murders in the Building",
-    "pl": "Only Murders in the Building",
-    "pt": "Only Murders in the Building",
     "ru": "Убийства в одном здании",
-    "sv": "Only Murders in the Building",
     "th": "โอนลีเมอร์เดอส์อินเดอะบิลดิง",
-    "tr": "Only Murders in the Building",
     "uk": "Вбивства в одній будівлі",
     "zh": "破案三人行",
     "zh-Hant": "破案三人行"
@@ -77,7 +66,7 @@
     "hu": "A Gyilkos a házban (eredeti cím: Only Murders in the Building) 2021-től vetített amerikai krimisorozat, amelyet Steve Martin és John Hoffman alkotott. A főszerepben Steve Martin, Martin Short és Selena Gomez látható.",
     "id": "Only Murders in the Building adalah serial televisi misteri drama komedi Amerika Serikat, yang dibuat oleh Steve Martin dan John Hoffman. Seri ini berfokus pada tiga orang asing (diperankan oleh Steve Martin, Martin Short dan Selena Gomez) dengan minat yang sama pada siniar kejahatan nyata, yang menjadi teman saat menyelidiki serangkaian pembunuhan mencurigakan di Arconia, gedung apartemen tempat mereka tinggal, di Upper West Side Manhattan, dan memproduksi siniar mereka sendiri tentang kasus-kasus tersebut, yang berjudul Only Murders in the Building. Lima musimnya yang masing-masing berisi sepuluh episode ditayangkan perdana di Hulu pada Agustus 2021, Juni 2022, Agustus 2023, Agustus 2024 dan September 2025. Pada Oktober 2025, serial ini diperbarui untuk musim keenam.",
     "it": "Only Murders in the Building è una serie televisiva statunitense ideata da Steve Martin e John Robert Hoffman. La prima stagione della serie, composta da 10 episodi, è stata resa disponibile sulla piattaforma streaming Hulu a partire dal 31 agosto 2021.",
-    "ja": "『マーダーズ・イン・ビルディング』（原題:Only　 Murders in the Building）は、スティーブ・マーティンとジョン・ホフマンが制作したアメリカのコメディミステリーテレビシリーズである。全10話の4シーズンは、 2021年8月、2022年6月、2023年8月、2024年8月にHuluで初公開された。2025年シーズン5が公開予定。",
+    "ja": "『マーダーズ・イン・ビルディング』（原題:Only Murders in the Building）は、スティーブ・マーティンとジョン・ホフマンが制作したアメリカのコメディミステリーテレビシリーズである。5シーズン（各全10話）が、2021年8月、2022年6月、2023年8月、2024年8月、2025年9月にHuluで配信開始され、第6シーズンにあたる『Only Murders in London』が、2026年12月8日に配信開始。",
     "ko": "《아파트 이웃들이 수상해》(영어: Only Murders in the Building)는 훌루에서 2021년 8월부터 방영된 미국의 미스터리 코미디 드라마이다.",
     "nl": "Only Murders in the Building is een Amerikaanse misdaad- en dramedyserie die is bedacht door Steve Martin en John Hoffman. De serie werd voor het eerst uitgezonden op 31 augustus 2021 op streamingdienst Hulu.",
     "pl": "Zbrodnie po sąsiedzku (oryg. Only Murders in the Building) – amerykański kryminalny serial komediowy z 2021 roku stworzony przez Steve’a Martina i Johna Hoffmana. W głównych rolach wystąpili: Steve Martin, Martin Short, Selena Gomez, Aaron Dominguez, Amy Ryan, Cara Delevingne i Michael Cyril Creighton.",
@@ -2391,8 +2380,16 @@
     },
     {
       "id": "ep-a6vgve7p",
+      "overview": {
+        "en": "A notorious paparazzo offers the trio a tantalizing lead on Cinda's murder – but only at a steep price. Forced to think outside the box, Charles, Oliver, and Mabel dive into the murkiness of tabloid journalism, where every photograph tells a story… depending on the angle it's taken from."
+      },
       "aired": "2026-12-22",
       "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3714473",
+          "retrieved": "2026-12-21"
+        },
         {
           "source": "wikipedia:en",
           "id": "List of Only Murders in the Building episodes",
@@ -2402,6 +2399,9 @@
       "provenance": {
         "aired": {
           "source": "wikipedia:en"
+        },
+        "overview.en": {
+          "source": "tvmaze"
         }
       }
     },
@@ -2587,7 +2587,7 @@
     {
       "source": "wikidata",
       "id": "Q104007235",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-21"
     },
     {
       "source": "wikimedia-commons",
@@ -2657,7 +2657,7 @@
     {
       "source": "wikipedia:ja",
       "id": "マーダーズ・イン・ビルディング",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-21"
     },
     {
       "source": "wikipedia:ko",
@@ -2838,22 +2838,10 @@
     "title.cs": {
       "source": "wikidata"
     },
-    "title.de": {
-      "source": "wikidata"
-    },
-    "title.el": {
-      "source": "wikidata"
-    },
     "title.en": {
       "source": "wikidata"
     },
     "title.es": {
-      "source": "wikidata"
-    },
-    "title.fi": {
-      "source": "wikidata"
-    },
-    "title.fr": {
       "source": "wikidata"
     },
     "title.he": {
@@ -2862,37 +2850,16 @@
     "title.hu": {
       "source": "wikidata"
     },
-    "title.id": {
-      "source": "wikidata"
-    },
-    "title.it": {
-      "source": "wikidata"
-    },
     "title.ja": {
       "source": "wikidata"
     },
     "title.ko": {
       "source": "wikidata"
     },
-    "title.nl": {
-      "source": "wikidata"
-    },
-    "title.pl": {
-      "source": "wikidata"
-    },
-    "title.pt": {
-      "source": "wikidata"
-    },
     "title.ru": {
       "source": "wikidata"
     },
-    "title.sv": {
-      "source": "wikidata"
-    },
     "title.th": {
-      "source": "wikidata"
-    },
-    "title.tr": {
       "source": "wikidata"
     },
     "title.uk": {
