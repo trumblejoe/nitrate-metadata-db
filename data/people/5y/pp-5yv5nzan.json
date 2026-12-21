@@ -1,0 +1,40 @@
+{
+  "id": "pp-5yv5nzan",
+  "name": {
+    "en": "Ethan Rose",
+    "nl": "Ethan Rose"
+  },
+  "gender": "male",
+  "external_ids": {
+    "imdb": "nm1646374",
+    "tmdb": "984304",
+    "wikidata": "Q130563750"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q130563750",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.nl": {
+      "source": "wikidata"
+    }
+  }
+}
