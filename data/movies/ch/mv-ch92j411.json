@@ -62,6 +62,9 @@
     "vi": "Amadeus là một phim điện ảnh chính kịch cổ trang của Mỹ năm 1984 do Miloš Forman đạo diễn và Peter Shaffer viết kịch bản, chuyển thề từ vở kịch Amadeus của Peter Shaffer. Nội dung của vở kịch lấy bối cảnh tại Vienna, Áo vào nửa sau của thế kỉ 18, là một câu chuyện tiểu sử hư cấu về Wolfgang Amadeus Mozart. Âm nhạc của Mozart được phát rất nhiều trong nhạc nền phim. Nội dung phim nói về sự đố kị tài năng của nhà soạn nhạc người Ý Antonio Salieri với Mozart dưới triều đại của Hoàng đế Joseph II.",
     "zh": "《莫扎特传》（英語：Amadeus，马来西亚、台湾译《阿玛迪斯》）是美國導演米洛斯·福曼於1984年所執導的電影，編劇是英國劇作家彼得·謝弗爵士，改編自謝弗於1979年的舞台劇《阿瑪迪斯》。描述音樂神童沃爾夫岡·阿瑪迪斯·莫扎特傳奇的一生。"
   },
+  "premise": {
+    "fr": "Vienne, novembre 1823. Au beau milieu de la nuit, un vieil homme égaré crie : « Pardonne, Mozart, pardonne à ton assassin ! ». La chambre étant verrouillée, ses serviteurs tentent de l'en faire sortir en l'alléchant avec des pâtisseries, mais n'entendent que des sons étouffés, suivis d'un cri tranchant. Ils enfoncent la porte et tombent sur leur maître tenant un couteau dans la main et la gorge ruisselante de sang. Cet homme n'est autre qu'Antonio Salieri, jadis musicien réputé et compositeur de la Cour. Sa tentative de suicide le conduit tout droit à l'hôpital psychiatrique, où il est entendu en confession par un prêtre, le père Vogler."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -97,6 +100,18 @@
     "drama",
     "history"
   ],
+  "content_ratings": {
+    "BR": "14",
+    "DE": "12",
+    "DK": "7",
+    "FR": "U",
+    "GB": "PG",
+    "HU": "12",
+    "JP": "PG12",
+    "KR": "12",
+    "NL": "12",
+    "US": "PG"
+  },
   "external_ids": {
     "imdb": "tt0086879",
     "tmdb": "279",
@@ -228,7 +243,7 @@
     {
       "source": "wikidata",
       "id": "Q190956",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-21"
     },
     {
       "source": "wikipedia:ar",
@@ -273,7 +288,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Amadeus (film)",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-21"
     },
     {
       "source": "wikipedia:he",
@@ -363,6 +378,36 @@
   ],
   "provenance": {
     "aliases": {
+      "source": "wikidata"
+    },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.HU": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
       "source": "wikidata"
     },
     "countries": {
@@ -463,6 +508,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

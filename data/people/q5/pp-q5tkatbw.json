@@ -32,6 +32,16 @@
   "gender": "female",
   "birth_date": "1950-03-17",
   "birth_place": "Prague",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Jitka Molavcová, Praha (2016).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jindřich Nosek (NoJin)",
+      "width": 1280,
+      "height": 1024
+    }
+  ],
   "external_ids": {
     "imdb": "nm0596440",
     "tmdb": "1349159",
@@ -42,6 +52,11 @@
       "source": "wikidata",
       "id": "Q12024953",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Jitka Molavcová, Praha (2016).jpg",
+      "retrieved": "2026-12-21"
     }
   ],
   "provenance": {
@@ -62,6 +77,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.cs": {
       "source": "wikidata"

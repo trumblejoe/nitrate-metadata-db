@@ -52,6 +52,16 @@
   "biography": {
     "en": "Antonio Salieri (18 August 1750 – 7 May 1825) was an Italian composer and teacher of the classical period."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Antonio Salieri painted by Joseph Willibrord Mähler.jpg",
+      "license": "Public domain",
+      "author": "Joseph Willibrord Mähler",
+      "width": 2737,
+      "height": 3543
+    }
+  ],
   "external_ids": {
     "imdb": "nm0758283",
     "tmdb": "1618799",
@@ -62,6 +72,11 @@
       "source": "wikidata",
       "id": "Q51088",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Antonio Salieri painted by Joseph Willibrord Mähler.jpg",
+      "retrieved": "2026-12-21"
     },
     {
       "source": "wikipedia:en",
@@ -93,6 +108,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"
