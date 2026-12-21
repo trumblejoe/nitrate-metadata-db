@@ -125,4 +125,13 @@ class TvMazeSeasonsTest {
             assertEquals(listOf(0, 1), placesOnTvMaze(listOf(ep("ep-eeeeeee1", titles.first, "2019-01-01"), ep("ep-eeeeeee2", titles.second, "2019-01-01")), listed))
         }
     }
+
+    @Test
+    fun `an episode imported again is found by title, then place, then date`() {
+        val there = listOf(ep("ep-aaaaaaa1", "Trap", "2019-01-01"), ep("ep-aaaaaaa2", "Trap", "2019-01-01"), ep("ep-aaaaaaa3", "Key", "2019-01-08"))
+        assertEquals("ep-aaaaaaa3", likeRow("Key", "2019-02-02", there, "ep-aaaaaaa1"))
+        assertEquals("ep-aaaaaaa2", likeRow("Trap", "2019-01-01", there, "ep-aaaaaaa2")) // two alike: the place decides
+        assertEquals("ep-aaaaaaa3", likeRow("Renamed", "2019-01-08", there, "ep-aaaaaaa1"))
+        assertNull(likeRow("New", "2020-01-01", there, "ep-aaaaaaa1"))
+    }
 }
