@@ -1,0 +1,36 @@
+{
+  "id": "pp-pqgcsv1v",
+  "name": {
+    "nl": "Patrick Ryan"
+  },
+  "gender": "male",
+  "external_ids": {
+    "imdb": "nm3122423",
+    "tmdb": "1428990",
+    "wikidata": "Q131994265"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q131994265",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.nl": {
+      "source": "wikidata"
+    }
+  }
+}
