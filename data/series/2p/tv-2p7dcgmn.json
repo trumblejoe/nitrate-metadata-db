@@ -6,6 +6,7 @@
     "en": "Sacred Jewel",
     "es": "Joya sagrada",
     "fr": "Sacred Jewel",
+    "hu": "A szent ékszer",
     "id": "Marble of God",
     "it": "La sacra reliquia",
     "ja": "神の玉",
@@ -14,6 +15,12 @@
     "zh": "神之珠"
   },
   "original_language": "ko",
+  "aliases": [
+    {
+      "lang": "hu",
+      "title": "Sacred Jewel"
+    }
+  ],
   "overview": {
     "ar": "الجوهرة المقدسة ((الكورية: 신의 구슬)) مسلسل تاريخي كوري جنوبي، من نوع الأكشن تاريخي، من بطولة آن بو هيون، لي سونغ مين، كلوديا كيم، ها يون كيونغ، يون كيون سانغ، عرض على قناة جي تي بي سي في 5 ديسمبر 2026، ويبث فترة السبت والأحد الساعة بتوقيت 10:30، وهو متاح على أمازون برايم دولياً.",
     "de": "Das heilige Juwel (Originaltitel koreanisch 신의 구슬 RR Sineui Guseul deutsch etwa „Die Perle Gottes“) ist eine südkoreanische Miniserie, die von Jung Hyun-min geschrieben und von Jung Dae-yoon inszeniert wurde. Die erste Episode wurde am 24. April 2026 im Rahmen der 9. Ausgabe des Canneseries-Festivals in der Sektion Rendez-Vous uraufgeführt. Die Erstausstrahlung der Miniserie erfolgte am 5. Dezember 2026 auf dem südkoreanischen Fernsehsender JTBC. Im deutschsprachigen Raum werden die einzelnen Episoden nach ihrer Ausstrahlung in Südkorea über Prime Video veröffentlicht.",
@@ -40,6 +47,7 @@
   "genres": [
     "fantasy"
   ],
+  "runtime_minutes": 70,
   "homepage": "https://tv.jtbc.co.kr/sacredjeuel",
   "external_ids": {
     "imdb": "tt41939482",
@@ -477,7 +485,7 @@
     {
       "source": "wikidata",
       "id": "Q131443249",
-      "retrieved": "2026-12-15"
+      "retrieved": "2026-12-21"
     },
     {
       "source": "wikipedia:ar",
@@ -521,6 +529,9 @@
     }
   ],
   "provenance": {
+    "aliases": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -593,6 +604,9 @@
     "premise.fr": {
       "source": "wikipedia:fr"
     },
+    "runtime_minutes": {
+      "source": "wikidata"
+    },
     "title.ar": {
       "source": "wikidata"
     },
@@ -606,6 +620,9 @@
       "source": "wikidata"
     },
     "title.fr": {
+      "source": "wikidata"
+    },
+    "title.hu": {
       "source": "wikidata"
     },
     "title.id": {
