@@ -5418,6 +5418,13 @@
         "imdb": "tt0629749",
         "wikidata": "Q14500277"
       },
+      "credits": [
+        {
+          "person": "pp-n044rv6y",
+          "role": "guest_star",
+          "character": "Daniel Lester"
+        }
+      ],
       "sources": [
         {
           "source": "tvmaze",
@@ -5427,11 +5434,14 @@
         {
           "source": "wikidata",
           "id": "Q14500277",
-          "retrieved": "2026-12-06"
+          "retrieved": "2026-12-21"
         }
       ],
       "provenance": {
         "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
           "source": "wikidata"
         },
         "external_ids.imdb": {
