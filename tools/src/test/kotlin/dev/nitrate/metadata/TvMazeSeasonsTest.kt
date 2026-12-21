@@ -134,4 +134,40 @@ class TvMazeSeasonsTest {
         assertEquals("ep-aaaaaaa3", likeRow("Renamed", "2019-01-08", there, "ep-aaaaaaa1"))
         assertNull(likeRow("New", "2020-01-01", there, "ep-aaaaaaa1"))
     }
+
+    @Test
+    fun `a season numbered as planned is put in the order it aired when TVmaze agrees`() {
+        val planned = listOf(ep("ep-aaaaaaa1", "Harbour", "2019-01-01"), ep("ep-aaaaaaa2", "Lantern", "2019-01-15"), ep("ep-aaaaaaa3", "Compass", "2019-01-08"))
+        val shown = listOf(tm(1, 1, 1, "Harbour", "2019-01-01"), tm(3, 1, 2, "Compass", "2019-01-08"), tm(2, 1, 3, "Lantern", "2019-01-15"))
+        val s = series(1 to planned)
+        val done = inAiredOrder(s, null, shown, record)
+        assertEquals(listOf("ep-aaaaaaa1", "ep-aaaaaaa3", "ep-aaaaaaa2"), done.season(1))
+        assertEquals(s.episodes, done.episodes)
+        done.assertValid()
+        assertSame(done, inAiredOrder(done, done, shown, record))
+        assertEquals(done.season(1), inAiredOrder(s, done, null, record).season(1)) // TVmaze can't be read: stays settled
+        // Imported again, each row keeps its episode's id rather than its old place's.
+        assertEquals(planned.map { it.id }, movedRows(planned.map { it.title["en"] }, done.season(1).map { id -> done.episodes.first { it.id == id } }))
+        assertNull(movedRows(listOf("Harbour", "Lantern", "Other"), planned))
+        assertNull(movedRows(planned.map { it.title["en"] }, planned))
+    }
+
+    @Test
+    fun `dates out of order are left alone when TVmaze doesn't confirm them`() {
+        val s = series(1 to listOf(ep("ep-aaaaaaa1", "Harbour", "2029-01-01"), ep("ep-aaaaaaa2", "Lantern", "2019-01-08"))) // a mistyped year
+        val notes = mutableListOf<String>()
+        assertSame(s, inAiredOrder(s, null, oneListed, record) { notes += it })
+        assertEquals(1, notes.size)
+        assertSame(s, inAiredOrder(s, null, null, record))
+    }
+
+    @Test
+    fun `an episode list from other years is another series'`() {
+        assertTrue(isAnotherSeries("1996-09-08", null, listOf("1978-03-10", null, "1982-05-12")))
+        assertEquals(false, isAnotherSeries("1996-09-08", null, listOf("1996-09-08", "1997-11-23")))
+        assertTrue(isAnotherSeries("1978-09-17", "1979-04-29", listOf("2004-10-18")))
+        assertEquals(false, isAnotherSeries("2000-08-14", null, listOf("2003-01-01"))) // only its beginning is missing
+        assertEquals(false, isAnotherSeries(null, null, listOf("1978-03-10")))
+        assertEquals(false, isAnotherSeries("1996-09-08", null, listOf(null)))
+    }
 }

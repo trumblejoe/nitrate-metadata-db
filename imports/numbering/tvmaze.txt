@@ -1,6 +1,9 @@
 # Series whose aired order takes TVmaze's numbering instead of Wikipedia's (docs/importing.md), because
-# Wikipedia lists whole stories where each part was released as an episode of its own.
+# Wikipedia lists whole stories where each part was released as an episode of its own, or groups the
+# episodes into seasons by how they were made rather than when they aired.
 # Wikipedia's count is kept as the ordering "as-listed".
 # The rule: a two-part episode is two episodes, also when both parts aired together as one long
 # broadcast. So don't add a series here just because TVmaze counts such a pair as one.
 series Q32816     # The Sarah Jane Adventures: stories, not the half-hour episodes
+series Q40761969  # Freedom Fighters: The Ray: each season listed as one, not its six episodes
+series Q1340065   # X-Men (1992): seasons 3 to 5 grouped by production, some episodes missing

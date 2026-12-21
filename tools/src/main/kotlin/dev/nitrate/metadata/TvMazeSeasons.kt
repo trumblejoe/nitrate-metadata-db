@@ -87,6 +87,63 @@ internal fun placesOnTvMaze(season: List<Episode>, listed: List<TvMazeEpisode>):
     return places.takeIf { it.size == season.size && it.zipWithNext().all { (a, b) -> a < b } }
 }
 
+private fun inOrder(dates: List<String?>) = dates.filterNotNull().zipWithNext().all { (a, b) -> a <= b }
+
+/**
+ * [fresh] with its aired order in the order episodes first aired. Wikidata and Wikipedia number some
+ * seasons as they were planned or made, not as shown (an episode swapped with the next at the last
+ * minute). Dates alone aren't trusted, since many that look out of order are typing mistakes or
+ * another country's: a season is put in order only when TVmaze has the same episodes, by title, in
+ * date order, and agrees on the date of each one that moves. Any other is noted and left as it is.
+ * When TVmaze can't be read, the order an earlier import settled ([old]) stays.
+ */
+internal fun inAiredOrder(fresh: Series, old: Series?, listed: List<TvMazeEpisode>?, record: EntrySource, note: (String) -> Unit = {}): Series {
+    val aired = fresh.orderings["aired"] ?: return fresh
+    val episodes = fresh.episodes.associateBy { it.id }
+    val theirs = tvMazeSeasons(listed.orEmpty())
+    val settled = old?.orderings?.get("aired")?.seasons.orEmpty().associate { it.number to it.episodes }
+    val seasons = aired.seasons.associate { s ->
+        val here = s.episodes.map(episodes::getValue)
+        if (s.number < 1 || inOrder(here.map { it.aired })) return@associate s.number to s.episodes
+        if (listed == null) {
+            val kept = settled[s.number]?.takeIf { it.toSet() == s.episodes.toSet() && inOrder(it.map { id -> episodes.getValue(id).aired }) }
+            return@associate s.number to (kept ?: s.episodes)
+        }
+        val list = theirs[s.number]?.takeIf { it.size == here.size && inOrder(it.map { t -> t.airdate }) }
+        val places = list?.let { t ->
+            val titled = pairedByTitle(here, t)
+            val rest = here.indices.filter { it !in titled && it !in titled.values && (daysApart(here[it].aired, t[it].airdate) ?: 99) <= 2 }
+            (titled + rest.associateWith { it }).takeIf { it.size == here.size && it.all { (i, at) -> i == at || (daysApart(here[i].aired, t[at].airdate) ?: 99) <= 2 } }
+        }
+        val order = places?.entries?.sortedBy { it.value }?.map { here[it.key] }?.takeIf { sorted -> inOrder(sorted.map { it.aired }) }
+        if (order == null) note("season ${s.number}'s air dates are out of order, and TVmaze doesn't settle it; please check")
+        else if (order != here) note("season ${s.number} put in the order it aired (${order.indices.count { order[it] != here[it] }} episodes moved)")
+        s.number to (order?.map { it.id } ?: s.episodes)
+    }
+    if (aired.seasons.all { seasons[it.number] == it.episodes }) return fresh
+    return fresh.copy(orderings = fresh.orderings + ("aired" to aired.withSeasons(seasons, episodes)), sources = withRecord(fresh, record))
+}
+
+/**
+ * Where each row of a source's season was last time, by id, when the season holds the same titles in
+ * another order (so [inAiredOrder] moved them); null when it doesn't, and places can be trusted.
+ */
+internal fun movedRows(titles: List<String?>, season: List<Episode>): List<String>? {
+    val rows = titles.map { plain(it) ?: return null }
+    val stored = season.associate { (plain(it.title["en"]) ?: return null) to it.id }
+    if (stored.size != season.size || rows.size != season.size || rows.toSet() != stored.keys) return null
+    return rows.map(stored::getValue).takeIf { it != season.map { e -> e.id } }
+}
+
+/**
+ * Whether an episode list is an older or newer series' of the same name: it starts well before this
+ * one did, or after this one ended. (One starting late in this one's run may only lack its beginning.)
+ */
+internal fun isAnotherSeries(started: String?, ended: String?, episodes: List<String?>): Boolean {
+    val first = episodes.filterNotNull().minOrNull() ?: return false
+    return (started != null && first < started && (daysApart(started, first) ?: 0) > 550) || (ended != null && first > ended)
+}
+
 /**
  * [fresh], as Wikidata and Wikipedia have it, with the seasons and episodes they lack from TVmaze's
  * list ([listed]; null when it couldn't be read, or wasn't needed). An unfinished season is completed only when every
@@ -235,7 +292,7 @@ internal fun withTvMazeSeasons(fresh: Series, old: Series?, listed: List<TvMazeE
         // Already done (when filling in place, [fresh] is what's stored).
         LISTED_ORDERING in fresh.orderings -> fresh
         byTvMaze -> numberedByTvMaze(fresh, old, listed, record)
-        else -> completedFromTvMaze(fresh, old, listed, record, note)
+        else -> completedFromTvMaze(inAiredOrder(fresh, old, listed, record, note), old, listed, record, note)
     }
 }
 
