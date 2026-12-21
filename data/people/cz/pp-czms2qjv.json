@@ -29,6 +29,7 @@
     "zh-Hant": "布魯克·布魯姆"
   },
   "gender": "female",
+  "birth_date": "1978-09-29",
   "birth_place": "Los Angeles",
   "biography": {
     "en": "Brooke Bloom is an American actress. She is best known for her starring role as Ronah in the drama film She's Lost Control (2014)."
@@ -42,7 +43,7 @@
     {
       "source": "wikidata",
       "id": "Q23021033",
-      "retrieved": "2026-12-15"
+      "retrieved": "2026-12-21"
     },
     {
       "source": "wikipedia:en",
@@ -53,6 +54,9 @@
   "provenance": {
     "biography.en": {
       "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
     },
     "birth_place": {
       "source": "wikidata"
