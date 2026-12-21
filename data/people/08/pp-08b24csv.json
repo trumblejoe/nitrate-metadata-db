@@ -1,0 +1,55 @@
+{
+  "id": "pp-08b24csv",
+  "name": {
+    "de": "Oliver Finnegan",
+    "en": "Oliver Finnegan",
+    "sv": "Oliver Finnegan"
+  },
+  "gender": "male",
+  "biography": {
+    "en": "Oliver Finnegan is an Irish actor."
+  },
+  "external_ids": {
+    "imdb": "nm9148177",
+    "tmdb": "2710312",
+    "wikidata": "Q126734836"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q126734836",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Oliver Finnegan",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.de": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.sv": {
+      "source": "wikidata"
+    }
+  }
+}
