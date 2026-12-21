@@ -2910,11 +2910,17 @@
         "imdb": "tt3273920",
         "wikidata": "Q114509740"
       },
+      "credits": [
+        {
+          "person": "pp-ja3b54fb",
+          "role": "director"
+        }
+      ],
       "sources": [
         {
           "source": "wikidata",
           "id": "Q114509740",
-          "retrieved": "2026-12-07"
+          "retrieved": "2026-12-21"
         },
         {
           "source": "wikipedia:en",
@@ -2924,6 +2930,9 @@
       ],
       "provenance": {
         "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
           "source": "wikidata"
         },
         "external_ids.imdb": {
