@@ -21,8 +21,9 @@ private val USAGE = """Nitrate Metadata DB tools
                              into out (default build/release): core (data/, English and Japanese
                              text), or with --full the full database (data/ and full/, every language);
                              --all-languages keeps every language in core (the plugin's test database)
-  nmdb fill-tvmaze            add TVmaze's episodes to series that have none, and its summaries to
-                             episodes that have none, without importing them again
+  nmdb fill-tvmaze [--only=tv-...,tv-...]
+                             add TVmaze's episodes to series that have none or lack some, and its summaries
+                             to episodes that have none, without importing them again
   nmdb fill-ratings           add the content ratings Wikidata records (16 countries) to series and
                              movies that have none, without importing them again
   nmdb fill-images            add the posters, logos and photos Wikidata names on Wikimedia Commons
@@ -101,7 +102,7 @@ fun main(all: Array<String>) {
         "fill-premises" -> exitProcess(runFillPremises(args.drop(1)))
         "fill-images" -> exitProcess(runFillImages())
         "fill-ratings" -> exitProcess(runFillRatings())
-        "fill-tvmaze" -> exitProcess(runFillTvMaze())
+        "fill-tvmaze" -> exitProcess(runFillTvMaze(args.drop(1)))
         "patch" -> exitProcess(runPatch(args.getOrNull(1), args.getOrNull(2), tier))
         "build" -> exitProcess(runBuild(root, args.getOrNull(2)?.let { Path(it) } ?: root.resolve("build/release"), tier, allLanguages))
         "new-id" -> exitProcess(runNewId(args.getOrNull(1)))
@@ -444,9 +445,10 @@ private fun runImport(all: List<String>): Int {
     return runValidate(root)
 }
 
-private fun runFillTvMaze(): Int {
-    val r = fillTvMaze(Path("."))
-    println("From TVmaze: ${r.episodesAdded} episodes for ${r.seriesBuilt} series that had none, ${r.summariesAdded} summaries for episodes of ${r.seriesSummarised} series.")
+private fun runFillTvMaze(args: List<String>): Int {
+    val only = args.firstOrNull { it.startsWith("--only=") }?.substringAfter('=')?.split(',')?.map { it.trim() }?.toSet().orEmpty()
+    val r = fillTvMaze(Path("."), only = only)
+    println("From TVmaze: ${r.episodesAdded} episodes (${r.seriesBuilt} series had none), ${r.summariesAdded} summaries for episodes of ${r.seriesSummarised} series.")
     println("Checking the result:")
     return runValidate(Path("."))
 }

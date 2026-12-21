@@ -115,6 +115,7 @@ class Importer(
     private val wikipedia = Wikipedia(http, episodeLists)
     private val commons = Commons(http)
     private val tvMaze = TvMaze(http)
+    private val byTvMaze = numberedByTvMazeItems(root)
     private val today = LocalDate.now(ZoneOffset.UTC).toString()
     private val data = root.resolve("data")
     private val existing = validate(root).database
@@ -181,18 +182,34 @@ class Importer(
         val unplaced = episodes.size - placedItems.size
         if (unplaced > 0) note("$item ($name): $unplaced of ${episodes.size} episodes on Wikidata couldn't be numbered and were left out")
 
+        // Episodes an earlier import took from another series' list aren't this one's: their ids aren't used again.
+        val before = old?.takeUnless { s -> s.sources.any { it.source == "wikipedia:en" && it.id in othersLists } }
         // Episode ids: kept for episodes already here, matched by Wikidata item, or for Wikipedia-only
         // episodes by their place in the aired order last time.
-        val oldEpisodeByItem = old?.episodes.orEmpty().mapNotNull { ep -> ep.externalIds[WIKIDATA]?.let { it to ep.id } }.toMap()
-        val oldByPlace = old?.orderings?.get("aired")?.seasons.orEmpty().flatMap { s -> s.episodes.mapIndexed { i, id -> (s.number to i + 1) to id } }.toMap()
-        val withoutItem = old?.episodes.orEmpty().filter { WIKIDATA !in it.externalIds }.map { it.id }.toSet()
+        val oldEpisodeByItem = before?.episodes.orEmpty().mapNotNull { ep -> ep.externalIds[WIKIDATA]?.let { it to ep.id } }.toMap()
+        // One TVmaze gave (TvMazeSeasons.kt) is matched by its title or date only: the places around it
+        // may have been filled since.
+        val oldPlaces = before?.listedOrdering()?.seasons.orEmpty()
+        val oldByPlace = oldPlaces.flatMap { s -> s.episodes.mapIndexed { i, id -> (s.number to i + 1) to id } }.toMap()
+        val withoutItem = before?.episodes.orEmpty().filter { WIKIDATA !in it.externalIds }.map { it.id }.toSet()
+        val seasonsWithTvMaze = before?.episodes.orEmpty().filter { it.isFromTvMazeOnly() }.map { it.id }.toSet().let { added -> oldPlaces.filter { s -> s.number >= 1 && s.episodes.any { it in added } }.map { it.number }.toSet() }
+        val oldEpisodesById = before?.episodes.orEmpty().associateBy { it.id }
+        fun oldLike(number: Int, place: Int, slot: Slot, taken: Set<String>): String? {
+            val row = slot.row ?: return null
+            val there = oldPlaces.firstOrNull { it.number == number }?.episodes.orEmpty().filter { it in withoutItem && it !in taken }.map(oldEpisodesById::getValue)
+            return likeRow(row.title, row.aired, there, oldByPlace[number to place])
+        }
         val freshEpisodes = mutableListOf<Episode>()
         val seasonIds = sortedMapOf<Int, List<String>>()
         slots.forEach { (number, row) ->
+            val takenHere = hashSetOf<String>()
+            val moved = movedRows(row.map { it.row?.title }, oldPlaces.firstOrNull { it.number == number }?.episodes.orEmpty().map(oldEpisodesById::getValue))
             seasonIds[number] = row.mapIndexed { i, slot ->
                 val id = slot.item?.let { oldEpisodeByItem[it] }
-                    ?: oldByPlace[number to i + 1]?.takeIf { slot.item == null && it in withoutItem }
+                    ?: moved?.get(i)?.takeIf { slot.item == null && it in withoutItem }
+                    ?: (if (number in seasonsWithTvMaze) oldLike(number, i + 1, slot, takenHere) else oldByPlace[number to i + 1]?.takeIf { slot.item == null && it in withoutItem })?.takeIf { it !in takenHere }
                     ?: newId(Kind.EPISODE)
+                takenHere += id
                 val fromWikidata = slot.item?.let { episode(episodes.getValue(it), id, language) }
                 freshEpisodes += withWikipedia(fromWikidata ?: Episode(id), slot.row, list?.pageFor(number), language)
                 id
@@ -205,8 +222,8 @@ class Importer(
         // are kept for specials already here: by Wikidata item, else by title, else by place.
         val specialPlacements = sortedMapOf<String, SpecialPlacement>()
         if (list != null && list.specials.isNotEmpty() && 0 !in seasonIds && seasonIds.isNotEmpty()) {
-            val oldSpecials = old?.orderings?.get("aired")?.seasons?.firstOrNull { it.number == 0 }?.episodes.orEmpty()
-            val oldById = old?.episodes.orEmpty().associateBy { it.id }
+            val oldSpecials = before?.listedOrdering()?.seasons?.firstOrNull { it.number == 0 }?.episodes.orEmpty()
+            val oldById = before?.episodes.orEmpty().associateBy { it.id }
             val oldByTitle = oldSpecials.mapNotNull { id -> oldById[id]?.title?.get("en")?.let { normalize(it) to id } }.toMap()
             val taken = seasonIds.values.flatten().toMutableSet()
             val placed = placedItems.toMutableSet()
@@ -301,7 +318,7 @@ class Importer(
         ).let { it.copy(sources = p.records, provenance = p.provenance) }.let { s ->
             val taken = claimed(Kind.SERIES, s.id, "$item ($name)", s.externalIds)
             s.copy(externalIds = s.externalIds - taken, provenance = s.provenance - taken.map { "external_ids.$it" }.toSet())
-        }.let { withTvMaze(it, old) }
+        }.let { withTvMaze(it, before) }
         if (fresh.lastAired == null && lastAired != null) note("$item ($name): end date before start date on Wikidata, left out")
 
         if (dryRun) {
@@ -574,6 +591,9 @@ class Importer(
             (if (usedSpecials) specials.map { it.second }.toSet() + extraPages else emptySet())
     }
 
+    /** Episode lists found to be another series' of the same name. */
+    private val othersLists = hashSetOf<String>()
+
     /** One place in a season: the Wikidata episode there, Wikipedia's row for it, or both. */
     private class Slot(val item: String?, val row: WpEpisode?)
 
@@ -584,9 +604,12 @@ class Importer(
      */
     private fun episodeList(e: WdEntity, name: String, item: String): EpisodeList? {
         val article = e.sitelinks["enwiki"]
+        val guessed = article?.let { "List of ${it.replace(Regex(" \\((.* )?TV series\\)$"), "")} episodes" }
+        val started = (e.times("P580") + e.times("P577")).mapNotNull { it.day() }.minOrNull()
+        val ended = e.times("P582").mapNotNull { it.day() }.maxOrNull()
         val candidates = buildList {
             e.items("P1811").firstNotNullOfOrNull { wikidata.entity(it)?.sitelinks?.get("enwiki") }?.let { add(it) }
-            article?.let { add("List of ${it.replace(Regex(" \\((.* )?TV series\\)$"), "")} episodes") }
+            guessed?.let { add(it) }
             article?.let { add(it) }
         }.distinct()
         for (page in candidates) {
@@ -604,6 +627,12 @@ class Importer(
             val specials = mutableListOf<WpEpisode>()
             val checked = checkedSeasons(seasons, problems, specials)
             problems.forEach { note("$item ($name): Wikipedia's \"$page\": $it") }
+            // "List of X episodes" may be about another series called X: the 1978 Hulk, not the 1996 one.
+            if (article != null && page != article && page == guessed && isAnotherSeries(started, ended, checked.values.flatten().map { it.aired })) {
+                note("$item ($name): Wikipedia's \"$page\" is about another series of the same name, not used")
+                othersLists += page
+                continue
+            }
             if (checked.isNotEmpty()) return EpisodeList(page, checked, specials = specials.map { it to page })
         }
         return seasonArticles(name, item)
@@ -825,18 +854,19 @@ class Importer(
 
     /**
      * What TVmaze adds (TvMaze.kt): the episodes of a series that neither Wikipedia nor an earlier
-     * import gave any, and summaries for episodes Wikipedia has none for.
+     * import gave any, the seasons and episodes an incomplete list lacks, TVmaze's numbering for the
+     * series listed for it, and summaries for episodes Wikipedia has none for.
      */
     private fun withTvMaze(fresh: Series, old: Series?): Series {
         val show = fresh.externalIds[TVMAZE] ?: return fresh
         val record = EntrySource(TVMAZE, show, today.toString())
-        return when {
-            fresh.episodes.isEmpty() && old?.episodes.isNullOrEmpty() ->
-                tvMaze.episodes(show)?.let { episodesFromTvMaze(fresh, it, record) } ?: fresh
-            fresh.episodes.any { "en" !in it.overview } ->
-                tvMaze.episodes(show)?.let { summariesFromTvMaze(fresh, it, record).first } ?: fresh
-            else -> fresh
+        if (fresh.episodes.isEmpty()) {
+            return if (old?.episodes.isNullOrEmpty()) tvMaze.episodes(show)?.let { episodesFromTvMaze(fresh, it, record) } ?: fresh else fresh
         }
+        val listed = tvMaze.episodes(show)
+        val item = fresh.externalIds[WIKIDATA]
+        val whole = withTvMazeSeasons(fresh, old, listed, record, item in byTvMaze) { note("$item: $it") }
+        return if (listed == null) whole else summariesFromTvMaze(whole, listed, record).first
     }
 
     /** Pictures Wikidata names, with their license and author from Commons. */
@@ -1118,7 +1148,7 @@ internal class ImportMerger(
         // Wikipedia no longer lists) go; anything a contributor added to stays.
         val gone = episodes.filter { e ->
             e.id() in oldIds && e.id() !in placedIds && e.id() !in freshById &&
-                e["provenance"].orEmptyObject().let { p -> p.isNotEmpty() && p.values.all { isImportSource(it.jsonObject["source"]?.string()) } } &&
+                e["provenance"].orEmptyObject().let { p -> p.isNotEmpty() && p.values.all { v -> v.jsonObject["source"]?.string().let { isImportSource(it) || it == TVMAZE } } } &&
                 provenanceKeys(e).all { it in e["provenance"].orEmptyObject() }
         }
         if (gone.isNotEmpty()) note("$what: ${gone.size} episode(s) no longer in the sources were removed")

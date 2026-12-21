@@ -13872,6 +13872,76 @@
           "source": "wikipedia:en"
         }
       }
+    },
+    {
+      "id": "ep-639vj9fm",
+      "title": {
+        "en": "The Real Me"
+      },
+      "overview": {
+        "en": "The cat-and-mouse game between Voight and Calvin Booker intensifies. Charlie Boyden completes his audit report."
+      },
+      "aired": "2027-01-06",
+      "runtime_minutes": 60,
+      "external_ids": {
+        "tvmaze": "3816053"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3816053",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-f2nds6fm",
+      "title": {
+        "en": "Hunted"
+      },
+      "aired": "2027-01-13",
+      "runtime_minutes": 60,
+      "external_ids": {
+        "tvmaze": "3849306"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "3849306",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
     }
   ],
   "orderings": {
@@ -14217,13 +14287,20 @@
             "ep-vbfdexpp",
             "ep-4btz17x7",
             "ep-x8khy7ge",
-            "ep-zb66qz50"
+            "ep-zb66qz50",
+            "ep-639vj9fm",
+            "ep-f2nds6fm"
           ]
         }
       ]
     }
   },
   "sources": [
+    {
+      "source": "tvmaze",
+      "id": "56",
+      "retrieved": "2026-12-21"
+    },
     {
       "source": "wikidata",
       "id": "Q13218686",

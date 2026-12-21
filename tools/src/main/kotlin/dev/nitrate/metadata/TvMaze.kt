@@ -15,7 +15,8 @@ import kotlinx.serialization.json.jsonPrimitive
 // credit (each entry records its TVmaze show, from which the plugin and the release name it). Series
 // are matched by the TVmaze id Wikidata gives (P8600), never by searching. Used for what Wikipedia
 // lacks: the episodes of series that have none (soaps, reality shows, dramas without an English
-// episode list), and summaries for episodes that have none. Only TVmaze's own fields are taken: never
+// episode list), the seasons and episodes an incomplete list lacks (TvMazeSeasons.kt), and summaries
+// for episodes that have none. Only TVmaze's own fields are taken: never
 // the ids it holds for other databases, nor its pictures.
 
 internal const val TVMAZE = "tvmaze"
@@ -77,22 +78,23 @@ data class TvMazeReport(val seriesBuilt: Int, val episodesAdded: Int, val series
 
 /**
  * Fills series in data/ from TVmaze, without importing them again: the episodes of series that have
- * none, and summaries for episodes that have none. Locked series are left alone.
+ * none, the seasons and episodes an incomplete list lacks (TvMazeSeasons.kt), and summaries for
+ * episodes that have none. Locked series are left alone. [only]: just these series (their ids).
  */
-fun fillTvMaze(root: Path, http: Http = Http()): TvMazeReport {
+fun fillTvMaze(root: Path, http: Http = Http(), only: Set<String> = emptySet()): TvMazeReport {
     val db = validate(root).database
     val tvMaze = TvMaze(http)
 
     val today = LocalDate.now().toString()
+    val byTvMaze = numberedByTvMazeItems(root)
     var built = 0
     var added = 0
     var summarised = 0
     var summaries = 0
     db.series.values.sortedBy { it.id }.forEach { s ->
+        if (only.isNotEmpty() && s.id !in only) return@forEach
         val show = s.externalIds[TVMAZE] ?: return@forEach
         if (s.id in db.governance.lockedIds) return@forEach
-        val missingSummaries = s.episodes.any { "en" !in it.overview }
-        if (s.episodes.isNotEmpty() && !missingSummaries) return@forEach
         val listed = tvMaze.episodes(show) ?: return@forEach
         val path = entryFile(root, s.id)
         val current = DataJson.decodeFromString(Series.serializer(), path.readText())
@@ -100,10 +102,12 @@ fun fillTvMaze(root: Path, http: Http = Http()): TvMazeReport {
         val updated = if (current.episodes.isEmpty()) {
             episodesFromTvMaze(current, listed, record).also { if (it != null) { built++; added += it.episodes.size } }
         } else {
-            summariesFromTvMaze(current, listed, record).also { (u, n) -> if (n > 0) { summarised++; summaries += n } }.first.takeIf { it !== current }
+            val whole = withTvMazeSeasons(current, current, listed, record, s.externalIds[WIKIDATA] in byTvMaze) { println("${s.id}: $it") }
+            if (whole !== current) added += whole.episodes.size - current.episodes.size
+            summariesFromTvMaze(whole, listed, record).also { (_, n) -> if (n > 0) { summarised++; summaries += n } }.first.takeIf { it !== current }
         } ?: return@forEach
         path.writeText(canonical(Series.serializer(), updated))
-        println("${s.id}: ${if (current.episodes.isEmpty()) "${updated.episodes.size} episodes" else "summaries"} from TVmaze show $show")
+        println("${s.id}: ${if (current.episodes.isEmpty()) "${updated.episodes.size} episodes" else "additions"} from TVmaze show $show")
     }
     return TvMazeReport(built, added, summarised, summaries)
 }
@@ -119,28 +123,7 @@ internal fun episodesFromTvMaze(s: Series, listed: List<TvMazeEpisode>, record: 
     val titled = s.originalLanguage == "en" // TVmaze's names for other shows mix languages: kept only for English ones.
     val episodes = mutableListOf<Episode>()
     val seasons = sortedMapOf<Int, MutableList<String>>()
-    fun episode(e: TvMazeEpisode, kind: SpecialKind? = null): Episode {
-        val title = tvMazeTitle(e.name)?.takeIf { titled }
-        val overview = tvMazeText(e.summary)
-        val provenance = buildMap {
-            if (title != null) put("title.en", Provenance(TVMAZE))
-            if (overview != null) put("overview.en", Provenance(TVMAZE))
-            if (e.airdate != null) put("aired", Provenance(TVMAZE))
-            if (e.runtime != null) put("runtime_minutes", Provenance(TVMAZE))
-            put("external_ids.tvmaze", Provenance(TVMAZE))
-        }
-        return Episode(
-            id = ids(),
-            title = title?.let { mapOf("en" to it) }.orEmpty(),
-            overview = overview?.let { mapOf("en" to it) }.orEmpty(),
-            aired = e.airdate,
-            runtimeMinutes = e.runtime,
-            kind = kind,
-            externalIds = mapOf(TVMAZE to e.id.toString()),
-            sources = listOf(EntrySource(TVMAZE, e.id.toString(), record.retrieved)),
-            provenance = provenance.toSortedMap(),
-        )
-    }
+    fun episode(e: TvMazeEpisode, kind: SpecialKind? = null) = fromTvMaze(e, ids(), titled, record.retrieved, kind)
     regular.forEach { e -> episode(e).also { episodes += it; seasons.getOrPut(e.season) { mutableListOf() } += it.id } }
     specials.forEach { e -> episode(e, SpecialKind.SPECIAL).also { episodes += it; seasons.getOrPut(0) { mutableListOf() } += it.id } }
     val ordering = Ordering(OrderingType.AIRED, seasons = seasons.map { (n, list) -> Season(n, if (n == 0) mapOf("en" to "Specials") else emptyMap(), episodes = list) })
@@ -149,6 +132,30 @@ internal fun episodesFromTvMaze(s: Series, listed: List<TvMazeEpisode>, record: 
         orderings = s.orderings + ("aired" to ordering),
         sources = (s.sources + record).distinctBy { it.source to it.id }.sortedWith(compareBy({ it.source }, { it.id })),
         provenance = s.provenance + ("orderings.aired" to Provenance(TVMAZE)),
+    )
+}
+
+/** An episode as TVmaze has it, with the id [id]; its name only when [titled] (see [episodesFromTvMaze]). */
+internal fun fromTvMaze(e: TvMazeEpisode, id: String, titled: Boolean, retrieved: String, kind: SpecialKind? = null): Episode {
+    val title = tvMazeTitle(e.name)?.takeIf { titled }
+    val overview = tvMazeText(e.summary)
+    val provenance = buildMap {
+        if (title != null) put("title.en", Provenance(TVMAZE))
+        if (overview != null) put("overview.en", Provenance(TVMAZE))
+        if (e.airdate != null) put("aired", Provenance(TVMAZE))
+        if (e.runtime != null) put("runtime_minutes", Provenance(TVMAZE))
+        put("external_ids.tvmaze", Provenance(TVMAZE))
+    }
+    return Episode(
+        id = id,
+        title = title?.let { mapOf("en" to it) }.orEmpty(),
+        overview = overview?.let { mapOf("en" to it) }.orEmpty(),
+        aired = e.airdate,
+        runtimeMinutes = e.runtime,
+        kind = kind,
+        externalIds = mapOf(TVMAZE to e.id.toString()),
+        sources = listOf(EntrySource(TVMAZE, e.id.toString(), retrieved)),
+        provenance = provenance.toSortedMap(),
     )
 }
 

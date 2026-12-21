@@ -1995,6 +1995,120 @@
           "source": "wikipedia:en"
         }
       }
+    },
+    {
+      "id": "ep-bs75eqx6",
+      "title": {
+        "en": "Starcrossed (1)"
+      },
+      "overview": {
+        "en": "After Earth is attacked by a Gordanian battleship, the League is aided by an army of hawkmen from Hawkgirl's home planet of Thanagar. The Thanagarians offer to help Earth build a shield to defend against the Gordanians, but Batman discovers that this is just a ruse. Hawkgirl finds herself torn between her allegiance to Thanagar and her commitment to the Justice League, as well as between her betrothal to the Thanagarian commander Hro Talak and her deep budding romantic love for Green Lantern, John Stewart."
+      },
+      "aired": "2004-05-29",
+      "runtime_minutes": 25,
+      "external_ids": {
+        "tvmaze": "961436"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "961436",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-kw4ac8ab",
+      "title": {
+        "en": "Starcrossed (2)"
+      },
+      "overview": {
+        "en": "After Earth is attacked by a Gordanian battleship, the League is aided by an army of hawkmen from Hawkgirl's home planet of Thanagar. The Thanagarians offer to help Earth build a shield to defend against the Gordanians, but Batman discovers that this is just a ruse. Hawkgirl finds herself torn between her allegiance to Thanagar and her commitment to the Justice League, as well as between her betrothal to the Thanagarian commander Hro Talak and her deep budding romantic love for Green Lantern, John Stewart."
+      },
+      "aired": "2004-05-29",
+      "runtime_minutes": 25,
+      "external_ids": {
+        "tvmaze": "961437"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "961437",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
+    },
+    {
+      "id": "ep-tarejzv1",
+      "title": {
+        "en": "Starcrossed (3)"
+      },
+      "overview": {
+        "en": "After Earth is attacked by a Gordanian battleship, the League is aided by an army of hawkmen from Hawkgirl's home planet of Thanagar. The Thanagarians offer to help Earth build a shield to defend against the Gordanians, but Batman discovers that this is just a ruse. Hawkgirl finds herself torn between her allegiance to Thanagar and her commitment to the Justice League, as well as between her betrothal to the Thanagarian commander Hro Talak and her deep budding romantic love for Green Lantern, John Stewart."
+      },
+      "aired": "2004-05-29",
+      "runtime_minutes": 25,
+      "external_ids": {
+        "tvmaze": "961438"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "961438",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
     }
   ],
   "orderings": {
@@ -2065,7 +2179,10 @@
             "ep-rj2ns13d",
             "ep-hvhmj5f2",
             "ep-q4nyrp4v",
-            "ep-z3cw9g4g"
+            "ep-z3cw9g4g",
+            "ep-bs75eqx6",
+            "ep-kw4ac8ab",
+            "ep-tarejzv1"
           ]
         }
       ],
@@ -2077,12 +2194,18 @@
           "airs_after_season": 1
         },
         "ep-gg7y5n8w": {
-          "airs_after_season": 2
+          "airs_before_season": 2,
+          "airs_before_episode": 24
         }
       }
     }
   },
   "sources": [
+    {
+      "source": "tvmaze",
+      "id": "22040",
+      "retrieved": "2026-12-21"
+    },
     {
       "source": "wikidata",
       "id": "Q250036",

@@ -1709,6 +1709,44 @@
           "source": "wikidata"
         }
       }
+    },
+    {
+      "id": "ep-e7gp647t",
+      "title": {
+        "en": "Gay"
+      },
+      "overview": {
+        "en": "Edina is still trying to lose weight while also attempting to properly train Bubble as her PA. However Mother lets it slip that Eddy's long lost son Serge is not studying at the bottom of the ocean, but living in the party capital of America - New York."
+      },
+      "aired": "2002-12-27",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "101598"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "101598",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
     }
   ],
   "orderings": {
@@ -1722,8 +1760,8 @@
             "ep-8q7a7gz5",
             "ep-kxhbtc48",
             "ep-db8e3xhf",
-            "ep-pm6t9zc4",
-            "ep-ycmdgnhf"
+            "ep-ycmdgnhf",
+            "ep-pm6t9zc4"
           ]
         },
         {
@@ -1756,7 +1794,8 @@
             "ep-cr7517tk",
             "ep-1w0sx1an",
             "ep-mex5daz8",
-            "ep-9y8wkfb8"
+            "ep-9y8wkfb8",
+            "ep-e7gp647t"
           ]
         },
         {
@@ -1776,6 +1815,11 @@
     }
   },
   "sources": [
+    {
+      "source": "tvmaze",
+      "id": "1054",
+      "retrieved": "2026-12-21"
+    },
     {
       "source": "wikidata",
       "id": "Q332554",

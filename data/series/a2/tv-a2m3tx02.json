@@ -11145,6 +11145,44 @@
           "source": "wikipedia:en"
         }
       }
+    },
+    {
+      "id": "ep-77mytbky",
+      "title": {
+        "en": "Mayhem from Mutant Island"
+      },
+      "overview": {
+        "en": "During a night of showing off their extreme sports gear, the Turtles are attacked by a monster from beneath the Earth. They trace the beast to a remote island where they uncover their old foe, Dr. Baxter Stockman, who has created vicious monstrosities to unleash on the unsuspecting public."
+      },
+      "aired": "2009-03-07",
+      "runtime_minutes": 30,
+      "external_ids": {
+        "tvmaze": "1342374"
+      },
+      "sources": [
+        {
+          "source": "tvmaze",
+          "id": "1342374",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "provenance": {
+        "aired": {
+          "source": "tvmaze"
+        },
+        "external_ids.tvmaze": {
+          "source": "tvmaze"
+        },
+        "overview.en": {
+          "source": "tvmaze"
+        },
+        "runtime_minutes": {
+          "source": "tvmaze"
+        },
+        "title.en": {
+          "source": "tvmaze"
+        }
+      }
     }
   ],
   "orderings": {
@@ -11200,8 +11238,8 @@
             "ep-xq5y18ws",
             "ep-ccvtytaw",
             "ep-j5aytq6d",
-            "ep-2z7ks9n5",
             "ep-8fnxvmj9",
+            "ep-2z7ks9n5",
             "ep-59pt1pzf",
             "ep-r7pqy1ww",
             "ep-1cgz66xg",
@@ -11233,9 +11271,9 @@
             "ep-4e66f7qn",
             "ep-mn9hz5zy",
             "ep-0wh2jsw9",
-            "ep-amkdmx5k",
             "ep-tmjde5xm",
             "ep-5095f73g",
+            "ep-amkdmx5k",
             "ep-1z6rwn0r",
             "ep-3y93xvv7",
             "ep-f16jdz2n",
@@ -11345,7 +11383,8 @@
             "ep-b0651sp4",
             "ep-18ae2eav",
             "ep-rcncb01z",
-            "ep-j2qkbgt9"
+            "ep-j2qkbgt9",
+            "ep-77mytbky"
           ]
         }
       ],
@@ -11357,6 +11396,11 @@
     }
   },
   "sources": [
+    {
+      "source": "tvmaze",
+      "id": "736",
+      "retrieved": "2026-12-21"
+    },
     {
       "source": "wikidata",
       "id": "Q158869",
