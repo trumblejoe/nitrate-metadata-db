@@ -239,6 +239,19 @@ internal fun withTvMazeSeasons(fresh: Series, old: Series?, listed: List<TvMazeE
     }
 }
 
+/**
+ * Which of a season's stored episodes ([there]) a source's row is, by id: the only one with its
+ * title or, where several share it or none has it, the one at its old place ([atPlace]) if the title
+ * or date is the same, else the only one with its date.
+ */
+internal fun likeRow(title: String?, aired: String?, there: List<Episode>, atPlace: String?): String? {
+    fun titled(e: Episode) = plain(title) != null && plain(e.title["en"]) == plain(title)
+    fun dated(e: Episode) = aired != null && e.aired == aired
+    return (there.filter(::titled).singleOrNull()
+        ?: there.firstOrNull { it.id == atPlace && (titled(it) || dated(it)) }
+        ?: there.filter(::dated).singleOrNull())?.id
+}
+
 /** Whether only TVmaze gave the episode anything, so it's one an import added from there. */
 internal fun Episode.isFromTvMazeOnly(): Boolean = TVMAZE in externalIds && provenance.isNotEmpty() && provenance.values.all { it.source == TVMAZE }
 

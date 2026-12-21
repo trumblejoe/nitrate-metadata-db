@@ -192,11 +192,10 @@ class Importer(
         val withoutItem = old?.episodes.orEmpty().filter { WIKIDATA !in it.externalIds }.map { it.id }.toSet()
         val seasonsWithTvMaze = old?.episodes.orEmpty().filter { it.isFromTvMazeOnly() }.map { it.id }.toSet().let { added -> oldPlaces.filter { s -> s.number >= 1 && s.episodes.any { it in added } }.map { it.number }.toSet() }
         val oldEpisodesById = old?.episodes.orEmpty().associateBy { it.id }
-        fun oldLike(number: Int, slot: Slot): String? {
+        fun oldLike(number: Int, place: Int, slot: Slot, taken: Set<String>): String? {
             val row = slot.row ?: return null
-            val there = oldPlaces.firstOrNull { it.number == number }?.episodes.orEmpty().filter { it in withoutItem }.map(oldEpisodesById::getValue)
-            return (there.filter { e -> row.title != null && e.title["en"]?.let(::normalize) == normalize(row.title) }.singleOrNull()
-                ?: there.filter { e -> row.aired != null && e.aired == row.aired }.singleOrNull())?.id
+            val there = oldPlaces.firstOrNull { it.number == number }?.episodes.orEmpty().filter { it in withoutItem && it !in taken }.map(oldEpisodesById::getValue)
+            return likeRow(row.title, row.aired, there, oldByPlace[number to place])
         }
         val freshEpisodes = mutableListOf<Episode>()
         val seasonIds = sortedMapOf<Int, List<String>>()
@@ -204,7 +203,7 @@ class Importer(
             val takenHere = hashSetOf<String>()
             seasonIds[number] = row.mapIndexed { i, slot ->
                 val id = slot.item?.let { oldEpisodeByItem[it] }
-                    ?: (if (number in seasonsWithTvMaze) oldLike(number, slot) else oldByPlace[number to i + 1]?.takeIf { slot.item == null && it in withoutItem })?.takeIf { it !in takenHere }
+                    ?: (if (number in seasonsWithTvMaze) oldLike(number, i + 1, slot, takenHere) else oldByPlace[number to i + 1]?.takeIf { slot.item == null && it in withoutItem })?.takeIf { it !in takenHere }
                     ?: newId(Kind.EPISODE)
                 takenHere += id
                 val fromWikidata = slot.item?.let { episode(episodes.getValue(it), id, language) }
