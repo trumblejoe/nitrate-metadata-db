@@ -1,0 +1,77 @@
+{
+  "id": "pp-9hvt9wr5",
+  "name": {
+    "en": "Sam Lansky",
+    "zh": "萨姆·兰斯基",
+    "zh-Hans": "萨姆·兰斯基",
+    "zh-Hant": "薩姆·蘭斯基"
+  },
+  "gender": "male",
+  "birth_date": "1988",
+  "biography": {
+    "en": "Sam Lansky is an American journalist, author and screenwriter."
+  },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Sam Lansky.png",
+      "license": "CC0",
+      "author": "Unknown author Unknown author",
+      "width": 1088,
+      "height": 1378
+    }
+  ],
+  "external_ids": {
+    "imdb": "nm8609631",
+    "wikidata": "Q29452734"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q29452734",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Sam Lansky.png",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Sam Lansky",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.zh": {
+      "source": "wikidata"
+    },
+    "name.zh-Hans": {
+      "source": "wikidata"
+    },
+    "name.zh-Hant": {
+      "source": "wikidata"
+    }
+  }
+}
