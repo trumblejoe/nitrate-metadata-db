@@ -59,6 +59,7 @@
     "zh": "《赤裸》（英語：Naked）是一部1993年英国电影，迈克·李导演。"
   },
   "premise": {
+    "en": "In a Manchester alley, Johnny Fletcher rapes a woman. When her family arrives and chases him off, he steals a car and heads for London, where he takes refuge with his ex-girlfriend Louise, who is not very happy to see him again.",
     "fr": "Dans une ruelle de Manchester, Johnny Fletcher viole une femme. La famille de celle-ci arrive et le chasse. Il vole alors une voiture et part pour Londres. Il se réfugie chez son ex petite-amie Louise, pas très heureuse de le revoir."
   },
   "release_dates": [
@@ -300,6 +301,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

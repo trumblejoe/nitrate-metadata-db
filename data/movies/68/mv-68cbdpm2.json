@@ -59,6 +59,7 @@
     "zh": "《鐵拉瑪九壯士》（英語：The Heroes of Telemark）是部1965年英國戰爭片，改編自第二次世界大戰真實軍事行動「破壞挪威德軍重水廠」，描述挪威反抗軍9人突擊隊破壞位於鐵拉瑪的德軍重水廠，成功阻止德軍製作出世界第一顆核武器的故事。"
   },
   "premise": {
+    "en": "During the Second World War, the Germans are producing heavy water at Rjukan, in Telemark, Norway, with the aim of building an atomic bomb. British forces send in a small commando team, whose mission is to infiltrate the Telemark plant and destroy the enemy's dangerous output.",
     "fr": "Durant la Seconde Guerre mondiale, les Allemands produisent de l'eau lourde à Rjukan,Télémark en Norvège dans le but de fabriquer la bombe atomique. Les forces britanniques délèguent un petit commando qui a pour mission de s'introduire dans l'usine de Télémark afin de détruire la dangereuse production ennemie.",
     "pt": "Em 1942, na Noruega, membros da resistência lutam para destruir uma usina alemã de deutério."
   },
@@ -347,6 +348,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

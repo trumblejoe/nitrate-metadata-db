@@ -62,6 +62,7 @@
     "sv": "En yankee med takter i (engelska: G.I. Blues) är en amerikansk Elvis-film från 1960 i regi av Norman Taurog, med Elvis Presley, Juliet Prowse, Robert Ivers och James Douglas i rollerna."
   },
   "premise": {
+    "en": "Edward McLean (Elvis Presley) is an American soldier stationed in Germany after the Second World War. He is also a musician and forms a rock 'n' roll band with two other draftees. To earn some money, he takes on a bet that he can spend a whole night with Lili (Juliet Prowse), who is known for her coldness toward men. After many twists and turns, the two fall in love.",
     "fr": "Edward McLean (Elvis Presley) est un soldat américain en mission en Allemagne après la Seconde Guerre mondiale. Il est aussi musicien et forme un groupe de rock 'n' roll avec deux autres conscrits. Pour gagner de l'argent, il tient le pari de passer une nuit entière avec Lili (Juliet Prowse), connue pour sa froideur envers les hommes. Après moult péripéties, les deux tombent amoureux.",
     "pt": "Tulsa McLean é um soldado cujo maior sonho é ser dono de um \"Night Club\". Para conseguir o valor em dinheiro para que ele possa abrir o seu empreendimento, ele aceita participar de uma aposta, onde, na qual, ele deve passar uma noite com uma bailarina famosa no local, porém, os dois acabam se apaixonando."
   },
@@ -330,6 +331,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

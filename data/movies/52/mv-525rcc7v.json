@@ -68,6 +68,7 @@
     "uk": "«Джейн Ейр» («Jane Eyre») — американська романтична кінодрама 1943 року, знята режисером Робертом Стівенсоном, з Орсоном Веллсом і Джоан Фонтейн у головних ролях."
   },
   "premise": {
+    "en": "The little orphan Jane Eyre has a hard life, neglected by her cruel Aunt Reed and mistreated at Mr. Brocklehurst's grim boarding school. Ten years later, now a governess, she accepts a position at Thornfield Hall looking after little Adèle. She soon meets the master of the house, Edward Rochester. But he is hiding secrets.",
     "fr": "La petite orpheline Jane Eyre vit une existence difficile, négligée par sa méchante tante Reed et sujette aux mauvais traitements de la sombre pension de Mr Brocklehurst. Dix ans plus tard, devenue gouvernante, elle accepte un emploi au manoir de Thornfield pour s'occuper de la petite Adèle. Elle rencontre bientôt le maître des lieux, Edward Rochester. Mais ce dernier cache des secrets.",
     "pt": "Órfã desprezada pela tia é mandada a um colégio interno, onde consegue alguns momentos de tranquilidade. Tempos depois, ela acaba se tornando governanta da pequena Adele Rochester, por cujo pai Jane se apaixona, sem saber que ele esconde terríveis segredos."
   },
@@ -376,6 +377,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

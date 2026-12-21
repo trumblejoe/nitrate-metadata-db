@@ -68,6 +68,7 @@
     "zh": "《地動天驚》（英語：Sphere）是一部1998年美國科幻心理驚悚片，改編自麥可·克萊頓的1987年小說《神秘之球》。電影由巴瑞·李文森執導，達斯汀·霍夫曼、莎朗·史東、山繆·傑克森、彼得·柯尤特和李佛·薛伯主演。劇情講述秘密政府機構正在調查一艘埋在太平洋海底的外星飛船，一名心理學家意外加入調查團隊。該片1998年2月13日在美國上映；口碑票房雙敗。"
   },
   "premise": {
+    "en": "A group of experts made up of a psychologist, an astrophysicist, a mathematician and a biochemist is summoned by the United States government to examine a spacecraft lying three hundred meters deep in the Pacific Ocean. Ironically, the group was put together on the basis of a rather fanciful report by the psychologist, who only wrote it to help pay for his house. And so these experts, who have never worked together, are tasked with a top-secret mission and come face to face with a mysterious sphere, which begins to influence their lives, awakening their greatest fears and making them come true.",
     "fr": "Un vaisseau spatial immergé depuis trois cents ans est découvert au fond de l'eau. Une équipe de scientifiques américains est alors créée pour une expédition sous-marine. Cette équipe est constituée de la biologiste Beth Halperin, du mathématicien Harry Adams, de l'astrophysicien Ted Fielding et du psychologue Norman Goodman. Ces scientifiques sont accompagnés par un capitaine de l'US Navy, Harold Barnes. Ils vont découvrir dans le vaisseau une immense sphère dorée luisante, qu'ils pensent être venue de l'espace. La sphère s'ouvre alors mystérieusement.",
     "pt": "Um grupo de especialistas formado por um psicólogo, um astrofísico, um matemático e uma bioquímica é convocado pelo governo dos Estados Unidos para analisar uma espaçonave, que está a trezentos metros de profundidade no Oceano Pacífico. Ironicamente este grupo de especialistas foi formado com base em um relatório bastante fantasioso elaborado pelo psicólogo, que apenas o escreveu para ajudar a pagar sua casa. Dessa forma, este grupo, que nunca trabalhou junto, tem a tarefa de participar de uma missão ultra-secreta e se defronta com uma misteriosa esfera, que passa a influir nas suas vidas, despertando e fazendo tornar realidade seus maiores temores."
   },
@@ -391,6 +392,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

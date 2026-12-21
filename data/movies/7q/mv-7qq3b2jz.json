@@ -64,6 +64,7 @@
     "tr": "Nazarín, yönetmenliğini Luis Buñuel' in yaptığı 1959 yapımı bir Meksika filmidir."
   },
   "premise": {
+    "en": "Father Nazario, who was educated in Spain, lives among the poor in a squalid tenement in Mexico City at the beginning of the twentieth century, during the period of rule known as the Porfiriato. He doesn't mind being constantly robbed there, and practises charity by both giving and receiving alms. One night he takes in Andara, a mentally unstable prostitute who has stabbed another woman for stealing from her. The two are reported to the authorities, and as Andara flees with the help of her cousin Beatriz, she sets the tenement on fire. The priest is blamed and stripped of his cassock. He decides to wander the countryside as a pilgrim, continuing to live by charity and practise it. In a village he meets Andara and Beatriz again and, at their request, helps a sick child recover. Regarding him as a \"saint\", the two women begin to follow him and help with his charitable works. But the police soon learn about Andara, and she is taken prisoner along with the priest.",
     "pt": "Padre Nazário foi educado na Espanha e vive entre os pobres, morando num cortiço miserável na Cidade do México no início do século XX, no período de governo conhecido como \"Porfirismo\". Ele não se importa de ser ali constantemente roubado, praticando a caridade dando e recebendo esmolas. Numa noite ele acolhe a mentalmente instável prostituta Andara que esfaqueou outra que a roubara. Os dois são denunciados e Andara ao fugir, com a ajuda da prima Beatriz, causa o incêndio do cortiço. O padre acaba sendo acusado e perde a batina. Ele decide então peregrinar pelos campos, continuando a viver e praticar a caridade. Num povoado ele reencontra Andara e Beatriz e, a pedido delas, ajuda uma criança enferma a se recuperar. Considerado um \"santo\", as duas mulheres começam a segui-lo e ajudá-lo em suas ações caridosas, mas logo a polícia descobre sobre Andara e ela é feita prisioneira juntamente com o padre."
   },
   "runtime_minutes": 94,
@@ -313,6 +314,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

@@ -69,6 +69,7 @@
     "uk": "«Історія Луї Пастера» (англ. The Story of Louis Pasteur) — біографічна драма 1936 року про життя французького мікробіолога та хіміка Луї Пастера."
   },
   "premise": {
+    "en": "Claiming that certain diseases are caused by microbes, Louis Pasteur comes up against a skeptical scientific community. His discovery of a vaccine against anthrax and rabies will win it over.",
     "fr": "Affirmant que certaines maladies sont provoquées par des microbes, Louis Pasteur se heurte à une communauté scientifique sceptique. Sa découverte d'un vaccin contre la maladie du charbon et la rage la convaincra.",
     "pt": "Biografia romanceada do químico Louis Pasteur."
   },
@@ -352,6 +353,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

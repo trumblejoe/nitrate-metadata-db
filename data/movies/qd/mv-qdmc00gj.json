@@ -61,6 +61,7 @@
     "uk": "Гаррі та Тонто — дорожній фільм 1974 року, написаний Полом Мазурським та Джошем Грінфельдом та режисером Мазурським. У ньому представлений Арт Карні, зігравши роль Гаррі, за яку і отримав Оскар. Тонто - його домашня кішка."
   },
   "premise": {
+    "en": "Harry Coombes (Art Carney) is an elderly widower who is forced to leave his apartment in New York. At first he stays with his son's family, but then he decides to travel across the country by car with his pet cat, Tonto. Along the way, Harry gives a lift to Ginger (Melanie Mayron), a 16-year-old girl who becomes involved with Harry's grandson Norman (Josh Mostel), visits his daughter (Ellen Burstyn) in Chicago and, finally, meets up with his youngest son in Los Angeles.",
     "fr": "Harry est veuf et âgé de 70 ans. Il vit reclus avec son chat Tonto à New York. Mais ils sont expulsés. Il part alors vivre chez son fils Burt. Devenant gênant, il décide alors de rejoindre sa fille Shirley à Chicago avec son fidèle chat.",
     "pt": "Harry Coombes (Art Carney) é um viúvo idoso que é forçado a partir de seu apartamento em Nova York. Inicialmente, ele permanece com a família de seu filho, mas então ele decide viajar pelo país com seu gato de estimação, Tonto, em um carro. Durante sua jornada, Harry acaba dando carona para Ginger (Melanie Mayron), uma jovem de 16 anos que acaba se envolvendo com Norman (Josh Mostel), o neto de Harry, visita sua filha (Ellen Burstyn) em Chicago, e finalmente, encontra o seu filho mais novo em Los Angeles."
   },
@@ -417,6 +418,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -45,6 +45,7 @@
     "sv": "Sherlock Holmes och det hemliga vapnet är en amerikansk/brittisk film från 1942 i regi av Roy William Neill. I huvudrollerna ses Basil Rathbone och Nigel Bruce."
   },
   "premise": {
+    "en": "During the Second World War, Sherlock Holmes travels to neutral Switzerland to rescue Tobel, a scientist who has invented a new bomb and has become a target of the Nazis because of it. Holmes succeeds in getting him to England, but once there the scientist refuses to hand over the secret of the bomb: he intends to work independently, build the bombs himself and control their supply to the Allies. He devises an intricate plan that involves splitting the secret into four parts and using four different people. Tobel also writes a message in code and leaves it in the care of his English girlfriend, asking her to take it to Holmes should anything happen to him. Sure enough, Tobel is kidnapped by the notorious criminal genius Professor Moriarty, who plans to sell the secret to the Nazis, and in doing so to challenge Holmes to yet another duel of brilliant minds, with the solution to Tobel's code at its heart.",
     "es": "La película trata sobre el secuestro de un científico suizo por parte de su némesis, el profesor Moriarty, para robar una nueva bomba y vendérsela a la Alemania nazi. Sherlock Holmes y el Dr. John Watson tienen que descifrar un código secreto para salvar el país.",
     "fr": "Pendant la Seconde Guerre mondiale, Sherlock Holmes favorise la fuite du docteur Franz Tobel, inventeur d'un viseur novateur, et le protège des nazis qui le recherchent.\n\nLe docteur part se réfugier à Londres, et inquiet de la portée de son invention, décide de confier à quatre scientifiques connus par lui seul, une partie de son œuvre et remet à sa fiancée Charlotte une codification des noms de ces quatre hommes avant de disparaître. Holmes se met à sa recherche et très vite comprend que l’immonde Moriarty est sur les traces des quatre scientifiques.",
     "pt": "Sherlock Holmes vai para a neutra Suíça durante a II Guerra Mundial, resgatar o cientista americano Tobel que inventou uma nova bomba e que devido a isso tornou-se alvo dos nazistas. Sherlock é bem-sucedido e consegue levar Tobel para a Inglaterra mas ao chegar lá o cientista se nega a entregar o segredo da bomba pois pretende trabalhar de forma independente e fabricá-las ele mesmo e controlar o fornecimento aos aliados. Ele elabora um intrincado plano que consiste em dividir o segredo da bomba em quatro partes, usando quatro pessoas diferentes. Além disso Tobel escreve uma mensagem em código e a deixa aos cuidados da sua namorada inglesa, pedindo-lhe que a leve para Holmes caso algo aconteça com ele. De fato, Tobel acaba sendo raptado pelo famigerado gênio do crime Professor Moriarty, que pretende vender o segredo aos nazistas. E também com isso desafiar Holmes para mais um duelo de mentes brilhantes, tendo a solução do código de Tobel como o principal elemento."
@@ -310,6 +311,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

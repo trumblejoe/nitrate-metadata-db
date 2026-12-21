@@ -48,6 +48,7 @@
     "uk": "Картуш (фр. Cartouche) — французька пригодницька кінокомедія 1962 року, знята Філіппом де Брокою, з Жаном-Полем Бельмондо і Клаудією Кардінале у головних ролях."
   },
   "premise": {
+    "en": "A brawler, but a charming one with a big heart, Cartouche steals the pay of the regiment in which he had enlisted with La Douceur and La Taupe. Joined by the lovely Vénus, they reach Paris, where they take control of Malichot's gang. They rob the rich and powerful with a certain good cheer, until Cartouche falls in love with the wife of the Lieutenant General of Police, which leads him to take ever greater risks. One day, during an ambush, Vénus sacrifices herself to save Cartouche, and after her burial he and his gang resolve to avenge her.",
     "fr": "Bagarreur mais charmeur et avec un grand cœur, Cartouche vole la paye du régiment où il avait été enrôlé avec La Douceur et La Taupe, et, accompagnés de la charmante Vénus, ils arrivent à Paris où ils vont prendre le contrôle de la bande de Malichot. Ils détroussent les riches et les puissants avec une certaine bonne humeur, jusqu'à ce que Cartouche tombe amoureux de la femme du Lieutenant général de police, ce qui va lui faire prendre des risques de plus en plus grands. Un jour, lors d'une embuscade, Vénus se sacrifie pour sauver Cartouche et, après son enterrement, il décide avec sa bande de la venger."
   },
   "runtime_minutes": 114,
@@ -335,6 +336,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

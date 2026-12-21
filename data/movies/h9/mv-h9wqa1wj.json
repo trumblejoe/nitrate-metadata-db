@@ -57,6 +57,7 @@
     "zh": "《神采飛揚》（英語：Career Opportunities）是一部1991年美國浪漫喜剧片，由法蘭克‧華利、珍妮佛·康納莉主演，約翰·休斯編寫和製作，布萊恩·高登執導。片中華利飾演一位能言善道但不負責任的青年吉姆·道奇，他在當地的目標百貨找到一份夜間清潔工的工作。當班第一天，他發現自己被和受到虐待的富家千金喬西·麥克萊倫（康納莉飾）鎖在店內。"
   },
   "premise": {
+    "en": "Jim Dodge is a dreamer and self-proclaimed \"people person\" who is seen as lazy and good for nothing. After he is fired from several low-paying jobs, his father, Bud Dodge, offers him a choice: a job at Target or a bus to St. Louis.",
     "fr": "Jim Dodge est un rêveur et un « homme du peuple » autoproclamé, perçu comme paresseux et bon à rien. Après avoir été renvoyé de plusieurs emplois mal payés, Jim se voit offrir par son père, Bud Dodge, le choix entre un emploi chez Target ou un bus pour Saint-Louis."
   },
   "runtime_minutes": 83,
@@ -310,6 +311,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

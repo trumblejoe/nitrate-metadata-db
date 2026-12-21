@@ -107,6 +107,7 @@
     "sv": "Dr. Mabuses testamente är en tysk skräckfilm från 1933 i regi av Fritz Lang. Filmen förbjöds i Tredje riket och hade därför premiär i Frankrike 12 april 1933."
   },
   "premise": {
+    "en": "Confined to a psychiatric asylum, Dr. Mabuse manages to control its director and a gang of criminals through his hypnotic powers. Meanwhile, Inspector Karl Lohmann and the repentant gangster Kent each try to bring the network down.",
     "fr": "Le film raconte comment le Dr Mabuse, interné dans un asile psychiatrique, parvient à contrôler son directeur et un gang de malfaiteurs grâce à des pouvoirs hypnotiques. Le commissaire Karl Lohmann et le bandit repenti Kent tentent de leur côté de démanteler le réseau."
   },
   "release_dates": [
@@ -428,6 +429,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

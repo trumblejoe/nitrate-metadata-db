@@ -88,6 +88,7 @@
     "uk": "«Філадельфійський експеримент» (англ. The Philadelphia Experiment) — американський фантастичний фільм 1984 року, заснований на легенді про однойменний експеримент."
   },
   "premise": {
+    "en": "In 1943, the US Navy tests an innovation by Dr. James Longstreet in Philadelphia, designed to make Allied ships vanish from enemy radar. During a trial on the USS Eldridge something goes wrong: two sailors, David and Jim, are hurled into 1984.",
     "fr": "En 1943, la marine américaine expérimente à Philadelphie l'innovation du docteur James Longstreet, destinée à faire disparaître les bateaux alliés des radars ennemis. Alors qu'un test est effectué sur l’USS Eldridge un incident survient : deux matelots, David et Jim, sont projetés en 1984.",
     "pt": "Com base em um \"evento real\" de um projeto secreto americano que aconteceu em 1943, sobre um destróier de escolta da Marinha dos Estados Unidos que desapareceu do Estaleiro Naval da Filadélfia e enviou dois homens quarenta anos para o futuro até 1984."
   },
@@ -354,6 +355,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

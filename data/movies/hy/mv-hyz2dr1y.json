@@ -59,6 +59,7 @@
     "vi": "Một năm Mặt Trời yên tĩnh (tiếng Ba Lan: Rok spokojnego słońca) là bộ phim điện ảnh Ba Lan, có sự hợp tác với Đức và Mỹ, do Krzysztof Zanussi viết kịch bản và đạo diễn, hoàn thiện năm 1984. Phim giành giải Sư tử vàng tại Liên hoan phim Venice và được đề cử giải Quả cầu vàng phim ngoại ngữ hay nhất. Bộ phim nói về thời hậu Thế chiến II."
   },
   "premise": {
+    "en": "During the Second World War, a romance blossoms in Poland between a Polish woman and an American soldier.",
     "fr": "Pendant la Seconde Guerre mondiale, une romance nait entre une femme polonaise et un soldat américain en Pologne."
   },
   "runtime_minutes": 106,
@@ -306,6 +307,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

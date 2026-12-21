@@ -30,6 +30,7 @@
     "ru": "«Мистер Индия» (англ. Mr India) — кинофильм режиссёра Шекхара Капура, вышедший на экраны в 1987 году."
   },
   "premise": {
+    "en": "Arun Verma discovers a machine built by his father that can turn a person invisible, and becomes a superhero.",
     "fr": "Arun Verma découvre une machine permettant de se rendre invisible conçue par son père et devient un super-héros."
   },
   "runtime_minutes": 179,
@@ -217,6 +218,10 @@
     },
     "overview.ru": {
       "source": "wikipedia:ru"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

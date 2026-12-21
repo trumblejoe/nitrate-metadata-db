@@ -69,6 +69,7 @@
     "uk": "«Сьомий континент» — австрійська драматична стрічка, яка стала дебютню для режисера Міхаеля Ганеке. Прем'єра фільму відбулась на Мюнхенському кінофестивалі."
   },
   "premise": {
+    "en": "The film is divided into three parts. The first two, titled 1987 and 1988, each describe a day in the life of the family, showing their everyday activities in detail. These scenes convey a certain unease at the sterile routines of middle-class couples. At the start of each part, the wife, Anna, reads a letter to the parents of her husband, Georg, telling them of his success at work.",
     "fr": "Le film est divisé en trois parties. Les deux premières, intitulée 1987 et 1988, décrivent chacune une journée dans la vie de la famille, montrant en détail leurs activités quotidiennes. Ces scènes traduisent un certain inconfort face aux routines stériles des couples de la classe moyenne. Au début de chaque partie, l'épouse, Anna, lit une lettre destinée aux parents de son mari, Georg, les informant de sa réussite au travail."
   },
   "runtime_minutes": 104,
@@ -322,6 +323,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -80,6 +80,7 @@
     "uk": "«Домашня робота» (англ. The Art of Getting By) — американська мелодрама режисера Гевіна Вьесена, знята за його власним сценарієм. У головних ролях — Фредді Хаймор і Емма Робертс. Прем'єра відбулася 23 січня 2011 року на кінофестивалі «Санденс»"
   },
   "premise": {
+    "en": "George, an intelligent and solitary teenager, has made it to his senior year of high school despite never having handed in a single piece of homework. He meets Sally, the school's beauty queen, who hides her melancholy behind a mask of popularity. A strange bond forms between them.",
     "fr": "George, un adolescent intelligent et solitaire a poursuivi ses études jusqu'en terminale, et ce malgré le fait qu'il n'ait jamais rendu un seul de ses devoirs. Il rencontre Sally, la reine de beauté de l'école qui cache sa mélancolie derrière le masque de la popularité. Un étrange lien va se nouer entre eux."
   },
   "release_dates": [
@@ -363,6 +364,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

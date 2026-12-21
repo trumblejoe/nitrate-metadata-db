@@ -54,6 +54,7 @@
     "uk": "«Ас із асів» (фр. L'As des as) — французький комедійний художній фільм 1982 року, знятий режисером Жераром Урі, з Жаном-Полем Бельмондо у головній ролі. «Ас із асів» зібрав у Франції 5.4 мільйони глядачів, ставши 2-м найкасовішим фільмом 1982 року."
   },
   "premise": {
+    "en": "In 1916, during the First World War, two pilots, the Frenchman Jo Cavalier and the German Günther von Beckmann, face each other in aerial combat. After crash-landing, the two men fight, but end up saving each other's lives. Twenty years later, in 1936, Jo is the coach of the French boxing team, which is due to travel to Berlin to compete in the Olympic Games, in a Germany living under the Nazi regime of Adolf Hitler.",
     "fr": "En 1916, durant la Première Guerre mondiale, deux pilotes, le Français Jo Cavalier et l’Allemand Günther von Beckmann, s’affrontent en combat aérien. Après s’être posés en catastrophe, les deux hommes se battent, mais se sauvent mutuellement la vie. Vingt ans plus tard, en 1936, Jo est devenu l’entraîneur de l’équipe française de boxe, équipe qui doit se rendre à Berlin pour participer aux Jeux olympiques, dans une Allemagne vivant sous le régime nazi d’Adolf Hitler."
   },
   "release_dates": [
@@ -308,6 +309,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -66,6 +66,7 @@
     "sv": "The Glimmer Man är en amerikansk actionfilm från 1996 i regi av John Gray med Steven Seagal i huvudrollen."
   },
   "premise": {
+    "en": "Jack Cole (Steven Seagal), a former American agent who carried out missions in which his country was not officially involved, is now a detective in New York. In Los Angeles, a serial killer begins to spread panic among the public. He is known as the \"Family Man\" because he has killed six families in eight months, always following the same ritual. The police have no leads and ask Cole to use his knowledge and skill to solve this intricate case. When Cole begins to investigate, the first victims he finds are his ex-wife and her current husband, which makes him a suspect in the crime.",
     "fr": "Cole était autrefois le meilleur tueur des services secrets. Il a changé de vie et est devenu criminologue à New York. Appelé à Los Angeles pour résoudre une vague de meurtres, il se voit obligé de faire équipe avec Campbell. Mais tout oppose les deux hommes.",
     "pt": "Um ex-agente americano, Jack Cole (Steven Seagal), que executava missões nas quais seu país não estava oficialmente envolvido, é atualmente um detetive em Nova York. Em Los Angeles um serial killer conhecido como \"Homem de Família\", pois matou seis famílias em oito meses e sempre seguindo o mesmo ritual, começa a provocar pânico na população. A polícia não tem pista do criminoso e pede a Cole que use seu conhecimento e habilidade para resolver este intrincado caso. Quando Cole começa a investigar a 1ª vítima que encontra é sua ex-mulher e seu atual marido, o que faz com que ele seja considerado suspeito do crime."
   },
@@ -343,6 +344,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -57,6 +57,7 @@
     "vi": "An Unfinished Life (tạm dịch: Một cuộc đời dang dở) là một bộ phim chính kịch Mỹ năm 2005 do Lasse Hallström đạo diễn và dựa trên tiểu thuyết cùng tên của Mark Spragg. Phim có sự tham gia của Robert Redford, Jennifer Lopez và Morgan Freeman. Bộ phim là một câu chuyện về Einar (Redford), một chủ trang trại cộc cằn ở tiểu bảng Wyoming, người phải hàn gắn mối quan hệ với người con dâu đang gặp khó khăn của mình (Lopez) và đứa cháu gái mà ông chưa hề biết đến, sau khi họ xuất hiện bất ngờ tại trang trại của ông để xin được ở nhờ cùng ông và người hàng xóm, cũng là người bạn thân bị tật."
   },
   "premise": {
+    "en": "Jean and her daughter, Griff, leave their home in Iowa because Jean's boyfriend, Gary, beats them. Jean decides to seek refuge in Wyoming, where Einar, the father of her late husband, owns a ranch. Einar lives with Mitch, whom he has been caring for since Mitch was attacked by a wild grizzly. Einar does not take kindly to Jean's arrival, because he holds her responsible for the death of his son.",
     "fr": "Jean (Jennifer Lopez) et sa fille Griff (Becca Gardner) quittent leur foyer de l'Iowa car le petit ami de Jean, Gary (Damian Lewis) les frappe. Jean décide de se réfugier dans le Wyoming où le père de son défunt mari possède une ferme. Ce dernier se nomme Einar (Robert Redford). Einar vit avec Mitch (Morgan Freeman) et le soigne depuis que celui-ci a été attaqué par un grizzli sauvage. Einar accepte mal l’arrivée de Jean car il la considère comme responsable de la mort de son fils.",
     "pt": "É a história de um rancheiro de Wyoming (Redford) que deve reconciliar seu relacionamento com sua nora (Lopez) e sua neta antes desconhecida para ele, depois que eles aparecem inesperadamente em seu rancho e pedem para ficar com ele e seu melhor amigo e vizinho deficiente (Freeman)."
   },
@@ -326,6 +327,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

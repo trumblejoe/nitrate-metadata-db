@@ -71,6 +71,7 @@
     "uk": "Тюряга (англ. Lock Up) — американський художній фільм 1989 року, знятий режисером Джоном Флінном."
   },
   "premise": {
+    "en": "Frank Leone, a mechanic from Hoboken, New Jersey, is a model prisoner nearing the end of his sentence at Norwood, a low-security prison. He occasionally spends time outside the prison to repair cars, play football and see his girlfriend, Melissa.",
     "fr": "Frank Leone, un mécanicien à Hoboken New Jersey, est un prisonnier modèle qui approche de la fin de sa peine à Norwood, une prison à faible sécurité. Il passe occasionnellement du temps à l'extérieur de la prison pour réparer des voitures, jouer au football et voir sa petite amie Melissa."
   },
   "release_dates": [
@@ -371,6 +372,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

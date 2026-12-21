@@ -53,6 +53,7 @@
     "zh": "《科爾貝格》（德语：Kolberg）是1945年发行的一部纳粹宣传历史片，由维特·哈兰（Veit Harlan）担任编剧和导演。这是第三帝国最后拍摄的电影之一，其旨在增强德国民众抵抗盟军的意志。"
   },
   "premise": {
+    "en": "In 1813, after the German campaign, Landwehr regiments and Prussian volunteers march through the streets of Breslau amid an enthusiastic crowd. King Frederick William III of Prussia then talks with Count August von Gneisenau, who explains that the siege of Kolberg taught the importance of citizen armies, and that kings who cannot lead must abdicate. The scene then flashes back to Vienna in 1806 and the abdication of the last Holy Roman Emperor, Francis II of Austria.",
     "fr": "En 1813, après la campagne d'Allemagne, des régiments Landwehr et des volontaires prussiens défilent dans les rues de Breslau au milieu d'une foule enthousiaste. Suit un dialogue entre le roi Frédéric-Guillaume III de Prusse et le comte August von Gneisenau, dans lequel Gneisenau explique que le siège de Kolberg a enseigné l'importance des armées citoyennes et que les rois qui ne peuvent pas diriger doivent abdiquer. La scène passe alors à un flash back montrant Vienne en 1806 lors de l'abdication du dernier empereur du Saint-Empire romain germanique, François II d'Autriche."
   },
   "runtime_minutes": 111,
@@ -333,6 +334,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -85,6 +85,7 @@
     "sv": "Gladiatorerna, amerikansk film från 1954 regisserad av Delmer Daves."
   },
   "premise": {
+    "en": "Demetrius, the freed Greek slave who served the martyr Marcellus, is entrusted by the apostle Peter with keeping Christ's robe safe. But the emperor Caligula seizes the relic, and Demetrius is condemned to the arena to fight in the gladiatorial games. The alluring Messalina, wife of Caligula's uncle Claudius, will put Demetrius's mission to a severe test, whether to ruin him or to save him from the cruel fate of single combat.",
     "fr": "Demetrius, l'esclave grec affranchi qui servait le martyr Marcellus, est chargé de conserver la tunique du Christ, remise par l'apôtre Pierre. Mais l'empereur Caligula s'empare de la relique et Demetrius est condamné à l'arène dans les jeux des gladiateurs. La troublante Messaline, l’épouse de Claude et l’oncle de Caligula, mettront à rude épreuve la mission de Demetrius, pour le perdre ou le sauver du destin cruel des combats singuliers.",
     "pt": "Em Roma, pouco tempo depois da morte de Jesus, jovem gladiador se envolve numa intriga palaciana para obter o manto que pertencera ao nazareno. Enquanto isso, um cristão (Victor Mature) cai em tentação e se deixa seduzir por Messalina."
   },
@@ -374,6 +375,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

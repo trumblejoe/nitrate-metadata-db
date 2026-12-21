@@ -76,6 +76,7 @@
     "zh": "《汉密尔顿夫人》（英語：That Hamilton Woman）是1941年的黑白历史电影剧，由亚历山大·科达为其美国公司在美国流亡期间制作和执导。 这部电影讲述了在拿破仑战争期间嫁给英国驻那不勒斯王国大使威廉·汉密尔顿爵士的妓女艾玛·汉密尔顿的兴起与衰落的故事。 她后来成为了海军上将霍拉蒂奥·纳尔逊的情妇。"
   },
   "premise": {
+    "en": "In 1786, Emma Hart marries Sir William Hamilton, the ambassador to Naples. Seven years later, she meets Admiral Horatio Nelson, who has come to obtain the support of the city's king for the war against Napoleon Bonaparte. The two fall in love and, on returning to England, set up home together. But the admiral's wife, Lady Frances Nelson, refuses to grant him a divorce. When defeat by France becomes a possibility, Emma persuades Nelson to resume command of the British forces. He wins a memorable victory at Trafalgar but is mortally wounded. After his death, Emma sinks into depression and despair.",
     "fr": "À Calais, une Anglaise est attrapée alors qu'elle volait une bouteille de vin. Mise en prison, elle déclare à une autre prisonnière, Mary Smith, qu'elle est la célèbre « Lady Hamilton ».",
     "pt": "Em 1786, Emma Hart casa-se com Sir William Hamilton, embaixador em Nápoles. Sete anos depois, ela conhece o Almirante Horatio Nelson, que viera obter a anuência do rei da[cidade para a guerra contra Napoleão Bonaparte. Os dois se apaixonam e, ao retornar para a Inglaterra, passam a morar juntos. Todavia, Lady Frances Nelson, a esposa do almirante, recusa o divórcio. Quando a derrota para a França se torna uma possibilidade, Emma convence Nelson a reassumir o comando das forças britânicas. Ele alcança memorável vitória em Trafalgar, mas é mortalmente ferido. Após seu falecimento, Emma cai em depressão e desespero."
   },
@@ -391,6 +392,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

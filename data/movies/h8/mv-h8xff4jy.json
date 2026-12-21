@@ -73,6 +73,7 @@
     "vi": "Yamakasi (tiếng Pháp: Yamakasi - Les samouraïs des temps modernes) là bộ phim Pháp được ra mắt năm 2001 với kịch bản của Luc Besson."
   },
   "premise": {
+    "en": "The Yamakasi are seven young people from the suburban housing projects who have created their own discipline: l'art du déplacement, the art of movement. They brave every danger but make sure to stay mentally strong. They climb buildings and make dizzying leaps. Each member has a specialty: Baseball is an ace thrower, Spider moves like the superhero of the same name, the Weasel is as slippery as an eel, Zicmu, whose name is back slang for \"music\", draws his energy from music, Rocket is as fast as a rocket, Tango is a dancer, and Sitting Bull is the leader.",
     "fr": "Les Yamakasi sont sept jeunes de banlieue qui ont créé leur propre discipline : l'art du déplacement (ADD). Ils bravent tous les dangers, mais s'assurent de garder un mental fort. Ils escaladent les immeubles, effectuent des sauts vertigineux. Chacun des membres a sa spécialité : « Baseball » est un lanceur d'élite, « l'Araignée » se déplace tel le super-héros homonyme, la Belette est une véritable anguille, « Zicmu » (« musique » en verlan) puise son énergie dans la musique, « Rocket » est aussi rapide qu'une fusée, « Tango » est un danseur et « Sitting Bull » est le leader."
   },
   "runtime_minutes": 90,
@@ -347,6 +348,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

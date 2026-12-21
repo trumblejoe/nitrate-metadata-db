@@ -91,6 +91,7 @@
     "sv": "Den lena huden (franska: La Peau douce) är en fransk-portugisisk dramafilm från 1964 i regi av François Truffaut."
   },
   "premise": {
+    "en": "Pierre Lachenay, a respected writer and the editor of a literary magazine, is married to Franca and has a young daughter, Sabine. Running late for his flight to Lisbon, he is driven to the airport by a friend and manages to board just in time. On the plane his eyes meet those of Nicole, a beautiful flight attendant, with whom he poses for a photograph as they disembark.",
     "fr": "Pierre Lachenay, écrivain reconnu et rédacteur d'une revue littéraire, mari de Franca et père de la petite Sabine, est en retard pour son vol qui le mène à Lisbonne. Accompagné en voiture par un ami, il parvient à embarquer juste à temps. Il croise le regard de Nicole, une ravissante hôtesse de l'air, avec laquelle il pose pour une photographie à la descente de l'avion."
   },
   "runtime_minutes": 113,
@@ -340,6 +341,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

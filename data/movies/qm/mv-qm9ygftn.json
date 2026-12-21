@@ -70,6 +70,7 @@
     "zh": "《魔鬼毀滅者》（英語：Eraser）是一部1996年的美國動作片，由查克·羅素執導，東尼·波雷爾（Tony Puryear）和華倫·格林撰寫劇本，主演包括阿諾·史瓦辛格、詹姆士·肯恩、凡妮莎·威廉斯、詹姆士·柯本和羅伯特·帕斯托萊利。故事描述美國聯邦證人保護計劃（WITSEC）的一名法警必須保護為非法武器交易作證的證人的安全，但突然發現威脅自己和證人的竟然是自己的前同事，而使這場計劃變得更加困難。"
   },
   "premise": {
+    "en": "John Kruger (Arnold Schwarzenegger) is a US Marshal working for WITSEC, the witness protection program. He is assigned to protect Lee Cullen, a woman employed by Cyrez, an arms manufacturer that supplies the US Department of Defense. Kruger's work begins when Cullen uncovers evidence of illegal arms trafficking by the FBI. Cyrez wants to conceal the creation of a secret electric gun, which is to be sold on the black market. Kruger must protect Cullen by erasing every trace of her identity and neutralizing every threat against her.",
     "fr": "John Kruger (Arnold Schwarzenegger) est un US marshal travaillant pour WITSEC, le programme de protection des témoins. Il est désigné pour protéger Lee Cullen, une femme travaillant pour l'entreprise Cyrez, un fabricant d'armes, fournisseur du département de la Défense des États-Unis. Le travail de Kruger commence lorsque Cullen découvre une preuve d'un trafic d'armes illégal du FBI. Cyrez veut cacher la création d'un canon électrique secret, qui sera vendu au marché noir. Kruger doit alors la protéger en effaçant toutes les traces de son identité et en neutralisant toutes menaces contre elle."
   },
   "release_dates": [
@@ -441,6 +442,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

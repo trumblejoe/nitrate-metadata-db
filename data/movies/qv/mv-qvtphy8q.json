@@ -59,6 +59,7 @@
     "zh": "《画圣梵高》（法語：Van Gogh）是一部1991年电影，莫里斯·皮亚拉编导。片中由雅克·迪特龙饰演梵高，他凭该角色获1992年凯撒奖最佳演员奖。影片设定于1890年，展现梵高生命的最后67天，表现了他与弟弟特奥·梵高、医生保罗·加谢、以及他的女人们（包括加谢的女儿玛格丽特）之间的关系。"
   },
   "premise": {
+    "en": "In 1890, Vincent van Gogh arrives by train at the station in Auvers-sur-Oise. He lodges at the Ravoux inn, opposite the town hall, and is treated and protected by Dr. Gachet. Though at the height of his art, the painter is in a very bad way: his mental state is deteriorating fast. He is often under the influence of absinthe, and his relationships with women are very complicated. He imagines a love story with Marguerite, Dr. Gachet's daughter. He paints several pictures of the young woman, including Marguerite Gachet at the Piano and Mademoiselle Gachet in Her Garden at Auvers-sur-Oise.",
     "fr": "En 1890, Vincent van Gogh, arrive en chemin de fer à la gare d'Auvers-sur-Oise. Il loge à l'auberge Ravoux face à la mairie et est soigné et protégé par le docteur Gachet. Pourtant au sommet de son art, le peintre va très mal : son état mental est en pleine détérioration. Il est souvent sous l'emprise de l'absinthe et ses rapports avec les femmes sont très compliqués. Il imagine une histoire d'amour avec Marguerite, la fille du docteur Gachet. Il réalise plusieurs tableaux mettant en scène la jeune femme, Marguerite Gachet au piano ou encore Mademoiselle Gachet dans son jardin à Auvers-sur-Oise."
   },
   "release_dates": [
@@ -328,6 +329,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

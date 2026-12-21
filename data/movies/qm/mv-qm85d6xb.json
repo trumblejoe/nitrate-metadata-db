@@ -67,6 +67,7 @@
     "zh": "《烈火戰將》（英語：Fire Down Below）是一部1997年美國動作片，由菲立斯·安立奎茲·艾爾卡拉執導，史蒂芬·席格主演。劇情講述席格飾演的美国国家环境保护局（EPA）探員調查肯塔基州的一座礦山，幫助當地人免受惡劣財團的威脅及環境汙染。電影1997年9月5日美國上映，差評如潮，入圍四項金酸莓獎。"
   },
   "premise": {
+    "en": "Three FBI agents have mysteriously disappeared, one after another, while working on the same investigation in an Appalachian mining town. An anonymous letter had reported strange goings-on: toxic waste is said to be being dumped in the surrounding hills, endangering the region's ecological balance. Now it is the turn of Jack Taggert, a federal agent with the Environmental Protection Agency, to be sent in to solve the mystery.",
     "fr": "Trois agents du FBI ont mystérieusement disparu l'un après l'autre, alors qu'ils suivaient une même enquête dans une ville minière des Appalaches. Une lettre anonyme avait dénoncé des événements étranges : des déchets toxiques seraient déversés dans les collines des environs, mettant en péril l'équilibre écologique de la région. À son tour, Jack Taggert, agent fédéral du Bureau de l'Environnement, est envoyé sur les lieux pour résoudre l'énigme."
   },
   "runtime_minutes": 100,
@@ -347,6 +348,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

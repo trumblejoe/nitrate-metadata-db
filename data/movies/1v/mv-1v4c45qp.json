@@ -88,6 +88,7 @@
     "zh": "《太空救援》（俄語：Салют-7）是一部2017年上映的俄罗斯电影。由克里姆·斯彭科执导，是一部取材真实事件（礼炮七号1985年2月失联事故）的剧情片。電影獲得俄羅斯金像獎的「最佳電影」及「最佳剪接」獎項。"
   },
   "premise": {
+    "en": "On February 11, 1985, the Soviet space station Salyut 7, which has been orbiting without a crew for the past six months, unexpectedly goes out of control and stops responding to signals from Mission Control. The likely fall to Earth of a station that is the pride of Soviet science and space exploration threatens not only the country's reputation but also a tragedy with human casualties. The crippled station could come down anywhere on the planet and destroy anything, even a city. And all of this is happening against the backdrop of the Cold War, which makes the situation more complicated still.",
     "es": "El 11 de febrero de 1985, la estación orbital soviética Saliut 7, que había estado en órbita sin tripulación durante los últimos seis meses, perdió el control inesperadamente y dejó de responder a las señales enviadas desde el Centro de Control de Misión. La probable caída a la Tierra de una estación que era el orgullo de la ciencia y la cosmonáutica soviéticas, puede provocar no solo la pérdida de la reputación del país, sino también una tragedia con víctimas humanas. La estación averiada podría caer en cualquier parte del planeta, destruir cualquier cosa, incluso una ciudad, y todo esto sucedía en el contexto de la Guerra Fría, lo que complicaba aún más la situación.",
     "fr": "En février 1985, la station spatiale soviétique Saliout 7, inoccupée depuis six mois, cesse de répondre aux signaux envoyés depuis le Centre de contrôle des vols spatiaux TsUP et ne parvient visiblement plus à contrôler son orientation. Les autorités redoutent la chute de l'installation sur la Terre, ce qui peut produire de nombreuses victimes et causer des ennuis importants à l'Union soviétique dans le contexte de la guerre froide."
   },
@@ -411,6 +412,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

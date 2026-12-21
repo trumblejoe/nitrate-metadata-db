@@ -56,6 +56,7 @@
     "sv": "Oliver Twist är en brittisk dramafilm från 1948 i regi av David Lean, baserad på Charles Dickens roman Oliver Twist från 1838. I huvudrollerna ses Alec Guinness, Robert Newton, Kay Walsh, John Howard Davies och Anthony Newley."
   },
   "premise": {
+    "en": "A young woman in labour walks alone through a storm and seeks shelter at a remote workhouse. She dies giving birth to a boy, Oliver, and the only clue to her identity is a gold locket around her neck, which is stolen by one of the women who work there. Nine years later, Oliver, given the random surname Twist, does hard labour and is treated with indifference by the couple in charge, Mr. Bumble and the matron, Mrs. Corney. Oliver ends up angering the pair by asking for a little more food, with the words \"Please sir, I want some more\", and is sold to an undertaker, where he suffers further mistreatment.",
     "fr": "Lors d'une nuit orageuse, une jeune fille se réfugie dans une workhouse. Elle y accouche d'un petit garçon et meurt peu après. L'enfant est baptisé Oliver Twist. Il grandit dans un orphelinat à la discipline drastique. À l'âge de 9 ans, il est envoyé pour servir d’apprenti chez un fabricant de cercueils. Maltraité par le patron M. Sowerberry et très malheureux, Oliver s’enfuit alors à Londres. Perdu et seul, il va alors intégrer une bande d’enfants.",
     "pt": "Uma jovem mulher em trabalho de parto, caminha sozinha sob uma tempestade e pede abrigo num reformatório afastado. Ela morre ao dar à luz o menino Oliver, e a única pista sobre a identidade dela é um medalhão de ouro em seu pescoço que é roubado por uma das ajudantes do lugar. Nove anos depois, chamado com o nome aleatório de Twist, Oliver faz trabalhos pesados e é tratado com indiferença pelo casal de responsáveis pelo lugar, Senhor Bumble e a matrona Madame Corney. Oliver acaba por irritar o casal (ele pede um pouco mais de comida, com a frase \"Please sir, I want some more\") e é vendido a um coveiro, quando sofrerá mais mal tratos."
   },
@@ -354,6 +355,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

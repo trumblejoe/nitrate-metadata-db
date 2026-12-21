@@ -99,6 +99,7 @@
     "uk": "«Пофарбуй свій фургон» (англ. Paint Your Wagon) — американський вестерн та мюзикл 1969 року режисера Джошуа Логана за адаптацією Педді Чаєфскі та сценарієм продюсера Алана Джея Лернера за однойменним сценічним мюзиклом 1951 року Лернера і Лоу. У головних ролях — Лі Марвін, Клінт Іствуд, Джин Сіберг, Рей Волстон та Гарв Преснелл. Сюжет обертається навколо любовного трикутника в шахтарському таборі в Каліфорнії часів золотої лихоманки."
   },
   "premise": {
+    "en": "During the California Gold Rush, around 1850, Ben Rumson, a hard-drinking brawler, and Pardner, a romantic young farmer from Michigan, discover gold and become partners.\n\nMany adventures await the pair, who will buy a woman at auction, hijack a stagecoach and kidnap six prostitutes, while gambling, singing and drinking heavily along the way.",
     "fr": "À l'époque de la ruée vers l'or en Californie vers 1850, Ben Rumson, un bagarreur alcoolique, et Pardner, un jeune agriculteur romantique du Michigan, découvrent de l'or et s'associent.\n\nDe nombreuses péripéties attendent les deux héros qui achèteront une femme aux enchères, détourneront une diligence et kidnapperont six prostituées, tout en jouant, chantant et buvant beaucoup."
   },
   "runtime_minutes": 158,
@@ -379,6 +380,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

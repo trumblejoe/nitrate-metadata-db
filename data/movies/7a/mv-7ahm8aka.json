@@ -80,6 +80,7 @@
     "uk": "«Мерзла земля» (англ. The Frozen Ground) — американський трилер 2013 року сценариста і режисера Скотта Вокера, заснований на реальних подіях 1980-х рр. на Алясці. У фільмі розповідається про полювання на серійного вбивцю Роберта Гансена. Гансен переслідував і вбивав молодих жінок від 17 до 21 років, викрадав їх, відвозив в пустелю Аляски та полював на них. У фільмі герою Ніколаса Кейджа, поліцейському Джеку Галкомбу, вдається знайти дівчину, Сінді Полсон (Ванесса Гадженс), яка втекла від маніяка, і він з її допомогою розкриває справу."
   },
   "premise": {
+    "en": "In Anchorage, Alaska, a police officer is hunting a serial killer who abducts and rapes women, then takes them into the forest to hunt them down. His only lead is a young prostitute who escaped the killer.",
     "fr": "À Anchorage (Alaska), un policier traque un tueur en série qui enlève des femmes, les viole, puis les emmène en forêt pour les chasser. Sa seule piste est une jeune prostituée qui a échappé au tueur."
   },
   "release_dates": [
@@ -379,6 +380,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

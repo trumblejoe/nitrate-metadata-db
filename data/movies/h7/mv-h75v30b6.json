@@ -55,6 +55,7 @@
     "ru": "«Аме́лия» (англ. Amelia) — биографический фильм Миры Наир о жизни Амелии Эрхарт. Главные роли в фильме исполняют Хилари Суонк, Ричард Гир, Юэн Макгрегор и Вирджиния Мэдсен."
   },
   "premise": {
+    "en": "The American Amelia Earhart (1897-1937) is a pioneer of aviation and an exceptional woman. The first woman to cross the Atlantic by plane, she is one of the most famous and most admired figures of her time.",
     "es": "Una mirada a la vida de la legendaria piloto estadounidense Amelia Earhart, que desapareció mientras volaba en el Océano Pacífico en 1937 en un intento de hacer un vuelo alrededor del mundo.",
     "fr": "L’Américaine Amelia Earhart (1897-1937) est une pionnière de l’aviation et une femme d’exception. Première femme à traverser l’Atlantique en avion, elle fut l’une des personnalités les plus célèbres et les plus admirées de son temps."
   },
@@ -300,6 +301,10 @@
     },
     "overview.ru": {
       "source": "wikipedia:ru"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

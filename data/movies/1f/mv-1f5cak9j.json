@@ -51,6 +51,7 @@
     "uk": "«Наречена монстра» (робоча назва — «Наречена Атома») — американський фільм 1955 року режисера Еда Вуда-молодшого."
   },
   "premise": {
+    "en": "For three months, stormy nights have been a constant in a small, remote region of the United States. For three months, too, disappearances have been mounting at an alarming rate. The press talks of a monster said to prowl around a marsh. Not far from that marsh stands an old house, which two walkers trapped by the storm believe to be abandoned.",
     "fr": "Depuis trois mois, les nuits d'orage sont légion dans une petite région reculée des États-Unis. Depuis trois mois, ce sont aussi des disparitions qui s'additionnent de façon inquiétante. La presse parle d'un monstre, qui rôderait dans les environs d'un marais ; non loin de ce marais, se dresse une vieille maison, que deux promeneurs piégés par l'orage croient abandonnée."
   },
   "runtime_minutes": 68,
@@ -277,6 +278,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

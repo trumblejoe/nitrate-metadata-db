@@ -56,6 +56,7 @@
     "uk": "«Високоповажний джентльмен» (англ. The Distinguished Gentleman) — американська сатирична комедія 1992 року режисера Джонатана Лінна з Едді Мерфі у головній ролі."
   },
   "premise": {
+    "en": "Thomas Jefferson Johnson is a small-time con man who quickly becomes a big-time politician by somewhat dubious means, winning himself a seat in the US Congress. There he sets out to expose a political scheme and make a huge amount of money, with no need for his talents as a swindler: his newly acquired power is all it takes!",
     "fr": "Thomas Jefferson Johnson est un petit escroc qui devient vite un grand politicien, par des méthodes un peu douteuses. Il obtient donc un siège au congrès américain. C'est alors qu'il va dénoncer une intrigue politique et se faire énormément d'argent sans avoir besoin d'user de ses dons d'escrocs et uniquement grâce à son pouvoir nouvellement acquis !",
     "pt": "Um pequeno trapaceiro acredita que tirou a sorte grande quando consegue se passar por um conceituado político, morto recentemente. Parte para o Congresso, em Washington DC, planejando grandes golpes."
   },
@@ -384,6 +385,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -88,6 +88,7 @@
     "vi": "O. Henry's Full House là một bộ phim tuyển tập của Mỹ năm 1952 do 20th Century Fox thực hiện, bao gồm năm phim, mỗi phim dựa trên một câu chuyện của O. Henry."
   },
   "premise": {
+    "en": "Five short tales, each with no connection to the others, are adapted from five short stories by the writer O. Henry (1862-1910).",
     "fr": "Le film est composé de cinq historiettes adaptées de cinq nouvelles de l'écrivain O. Henry (1862-1910).\n\n(Voir ci-dessous les sections détaillées, les histoires n'ayant aucun rapport entre elles)"
   },
   "runtime_minutes": 117,
@@ -411,6 +412,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

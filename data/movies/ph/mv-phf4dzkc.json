@@ -70,6 +70,7 @@
     "tr": "Temmuz'da (Özgün adı: Im Juli), yönetmenliğini Fatih Akın'ın yaptığı, başrollerde Moritz Bleibtreu,Christiane Paul,"
   },
   "premise": {
+    "en": "Daniel is a young teacher in Hamburg who plans to stay in the city for the summer. At a market, a young jewellery seller, Juli, promises him that he will find love that very day if he wears the sun-shaped ring she sells him. She also invites him to join her that evening. Unfortunately for her, Daniel falls for Melek, an attractive young Turkish woman who is a little lost in Hamburg and about to leave for Istanbul, and he decides to go after her.\n\nJuli then decides to hitchhike and go wherever the first person to stop will take her. And it is with Daniel that she sets off on a road trip to the Bosphorus…",
     "es": "Daniel, un profesor en prácticas que procede de Hamburgo, se encuentra \"en algún lugar de Bulgaria\" a un conductor alemán, Isa, de origen turco que ha parado al borde de la carretera para rociar con un spray el maletero de su coche y así disimular el olor que desprende un cadáver. Cuando Daniel le pregunta si le puede llevar, el conductor se asusta, lo golpea y huye. Pero poco después regresa, por temor a haber matado a Daniel y lo coloca en el asiento de atrás. Cuando se despierta, Daniel le cuenta a Isa la historia que le ha llevado a ese apartado lugar de Bulgaria.",
     "fr": "Daniel est un jeune professeur à Hambourg. Il a prévu de rester en ville pour l’été. Dans un marché, une jeune vendeuse de bijoux, Juli, lui promet qu’il rencontrera l'amour dans la journée s’il porte la bague en forme de soleil qu’elle lui vend. Elle l’invite en même temps à la rejoindre pour la soirée. Malheureusement pour elle, Daniel tombe amoureux d'une séduisante jeune Turque, Melek, un peu perdue à Hambourg qui va partir à Istanbul ; Daniel décide de partir la rejoindre.\n\nJuli décide alors de partir en stop où la première personne à s’arrêter l’emportera. Et c’est avec Daniel qu’elle embarque pour un road-movie vers le Bosphore…",
     "pt": "No início das férias de verão, um ingênuo professor estagiário Daniel (Moritz Bleibtreu) compra um anel em uma barraca administrada por uma vizinha, a aspirante a artista e vendedora ambulante Juli (em alemão, \"Juli\" não seria apenas o mês de julho mas também um apelido comum para alguém chamado \"Julia\"; Christiane Paul). O anel traz um símbolo do sol maia, que, segundo Juli, tem o poder de conduzi-lo à mulher dos seus sonhos, que ele reconhecerá por um símbolo do sol semelhante. Como Juli tem a contraparte do anel e está apaixonada por ele, ela convida Daniel para uma festa naquela noite, na esperança de que se encontrem."
@@ -310,6 +311,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

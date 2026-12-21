@@ -53,6 +53,7 @@
     "sv": "Valentine är en amerikansk skräckfilm från 2001 som utspelar sig runt Alla hjärtans dag. Filmen handlar om ett kompisgäng unga kvinnor som blir färre och färre."
   },
   "premise": {
+    "en": "In 1988, a San Francisco school holds its Valentine's Day dance. Jeremy Melton, a scrawny, shy and unpopular sixth grader, asks the girls in his class he has a crush on, one after another, to dance with him. He is scornfully rejected by Shelley, Paige and then Lily. Kate, embarrassed, politely answers, \"Maybe later.\" Finally he asks Dorothy, a plump girl sitting bored and apart from the others, and she says yes. Later, they kiss under the bleachers. The bigger, more confident boys catch them and make fun of them. Wanting to escape the humiliation, Dorothy accuses Jeremy of having attacked her. The bullies grab him, strip him and drag him onto the dance floor in front of everyone. Terrified, Jeremy starts to bleed from the nose. They knock him to the ground and kick him as the crowd cheers them on.",
     "fr": "En 1988, le bal de la Saint-Valentin à lieu dans une école de San Francisco. Jeremy Melton, élève en 6e, efflanqué, timide et marginalisé, demande successivement aux filles de sa classe dont il est épris, de danser avec lui. Il est rejeté avec mépris par Shelley, Paige, puis Lily. Kate, gênée, lui répond poliment « Peut-être plus tard. ». Il demande finalement à Dorothy, enrobée, qui s'ennuie à l'écart des autres, qui accepte. Plus tard, ils s'embrassent sous les gradins. Les garçons plus musclés et dégourdis les surprennent et se moquent d'eux. Dorothy, voulant échapper à l'humiliation, accuse Jeremy de l'avoir agressée. Les brutes s'emparent de lui, le déshabillent et le trainent sur la piste de danse devant l'assemblée. Jeremy, terrifié, se met à saigner du nez. Ils le font tomber à terre et le frappent à coups de pied sous les cris d'encouragement."
   },
   "runtime_minutes": 96,
@@ -340,6 +341,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

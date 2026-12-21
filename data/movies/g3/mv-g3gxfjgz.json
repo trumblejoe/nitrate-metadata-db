@@ -53,6 +53,7 @@
     "uk": "«Джек-стрибунець» (англ. Jumpin' Jack Flash) — американська шпигунська комедія 1986 року режисера Пенні Маршалл з Вупі Голдберг у головній ролі."
   },
   "premise": {
+    "en": "Terry works for a bank and uses its computers to communicate with clients all over the world. One day she receives a coded message from an unknown source. After decoding it, Terry becomes entangled in a spy ring. People are killed, and Terry is hunted. Throughout, she stays in contact with the unknown person, who needs her help to save his life.",
     "fr": "Une employée de banque impulsive mais téméraire est plongée malgré elle dans une mystérieuse affaire d'espionnage lorsqu'un agent des Services Secrets britanniques sollicite son aide via son terminal de contrôle.",
     "pt": "Terry trabalha para um banco, e usa os computadores para se comunicar com clientes em todo o mundo. Um dia ela recebe uma mensagem codificada de uma fonte desconhecida. Após a decodificação da mensagem, Terry torna-se envolvido em um anel de espionagem. As pessoas estão mortas, e Terry é perseguida. Durante todo momento ela continua em contato com essa pessoa desconhecida, que precisa de Terry para ajudar a salvar sua vida."
   },
@@ -357,6 +358,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

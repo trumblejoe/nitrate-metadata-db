@@ -114,6 +114,7 @@
     "zh": "《戰爭迷霧》（英語：The Fog of War，另譯《越戰回憶錄》），全名《戰爭迷霧：羅伯特·麥克納馬拉生命中的11堂課》（The Fog of War: Eleven Lessons from the Life of Robert S. McNamara），是一部於2003年的美國紀錄片，由埃洛·莫里斯執導並由菲利普·葛拉斯創作配樂，由前美国国防部长罗伯特·麦克纳马拉講述他的一生，以及表達他對現代戰爭本質的見解。本片的標題取自於軍事術語「战争迷雾」，即在戰爭時，要在情報不足的情況下做出決策的困難。"
   },
   "premise": {
+    "en": "The film mainly covers its subject's role during World War II, President Kennedy's rise to power and the Cuban Missile Crisis, and the deployment of American forces in Vietnam.",
     "fr": "Sont principalement évoqués son rôle pendant la Seconde Guerre mondiale, l'accession au pouvoir du président Kennedy puis la crise des missiles de Cuba, et le déploiement de l'armée américaine au Vietnam."
   },
   "release_dates": [
@@ -355,6 +356,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

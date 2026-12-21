@@ -93,6 +93,7 @@
     "uk": "Наша гостинність (англ. Our Hospitalit) — американська німа кінокомедія 1923 року з Бастером Кітоном у головній ролі."
   },
   "premise": {
+    "en": "The Canfields and the McKays are rival clans. When the heads of both families are killed in a shootout, McKay's widow leaves the village for New York with her baby. Twenty years later, Willie McKay inherits his ancestral home and sets out for it by train. On board he meets Virginia Canfield, who is headed for the same place. He strikes up a friendship with her and accepts her invitation to dinner at her home. As long as Willie stays in the Canfield house, the laws of hospitality forbid his sworn enemies from harming a guest, but should he step outside the door, no one can answer for his life.",
     "es": "Los Canfield y los McKay han ganado por herencia una fuerte enemistad por generaciones. Durante una noche tormentosa en 1810, el patriarca de la familia John McKay y su rival James Canfield se asesinan mutuamente. Para evitar que su hijo sufra el mismo destino, la esposa de John se lo lleva a Nueva York, donde es cuidado por su tía tras la muerte de la madre.",
     "fr": "Les clans Canfield et McKay sont rivaux. Lors d'une fusillade, les deux chefs de famille sont tués et la veuve McKay part alors du village pour New York avec son bébé. Vingt années plus tard, Willie McKay hérite de la maison de ses ancêtres et s'y rend en train. Il y rencontre Virginie Canfield qui a la même destination. Il sympathise avec elle et accepte son invitation à dîner chez elle. Tant que Willie reste dans la maison des Canfield, les lois de l'hospitalité interdisent à ses ennemis jurés de faire du mal à un invité, mais si Willie McKay venait à franchir le pas de la porte, personne ne répondra de sa vie."
   },
@@ -379,6 +380,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

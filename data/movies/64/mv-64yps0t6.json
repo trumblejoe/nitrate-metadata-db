@@ -54,6 +54,7 @@
     "uk": "«Боксе́р» (англ. The Boxer) — фільм ірландського режисера Джима Шерідана. У головних ролях знялися Деніел Дей-Льюїс і Емілі Вотсон, у фільмі розповідається про життя боксера і колишнього члена ІРА, Денні Флінна, якого грає Дей-Льюїс, він намагається почати життя з чистого аркуша, після звільнення з в'язниці. Цей фільм став третім (два інших — «Моя ліва нога», «В ім'я батька»), у співпраці між Шеріданом і Дей-Льюїсом, і продемонстрував зростання розкольницьких угруповань всередині ІРА."
   },
   "premise": {
+    "en": "In Belfast, a boxer and former member of the Irish Republican Army (IRA) has served fourteen years in prison for a bombing he did not commit, though he has never named those responsible. On his release, he intends to devote himself entirely to boxing. But his old friends in the IRA are watching him.",
     "fr": "À Belfast, un boxeur, ancien membre de l'Armée républicaine irlandaise (IRA), a purgé quatorze années de prison pour un attentat qu'il n'a pas commis. Il n'en a toutefois jamais dénoncé les auteurs. À sa sortie, il entend se consacrer entièrement à la boxe. Mais ses anciens amis de l'IRA le surveillent."
   },
   "release_dates": [
@@ -325,6 +326,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

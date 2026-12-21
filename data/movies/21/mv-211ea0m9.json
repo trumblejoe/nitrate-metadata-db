@@ -63,6 +63,7 @@
     "uk": "«Антураж» (англ. Entourage) — американська кінокомедія режисера, продюсера і сценариста Даґа Елліна, що вийшла 2015 року. У головних ролях Кевін Конноллі, Адріан Ґреньє, Кевін Діллон. Стрічка є продовженням однойменного телесеріалу (2004–2011)."
   },
   "premise": {
+    "en": "Ari Gold has now been running a major film studio for 6 months...",
     "fr": "Ari Gold est désormais patron d'un grand studio de cinéma depuis 6 mois..."
   },
   "release_dates": [
@@ -393,6 +394,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

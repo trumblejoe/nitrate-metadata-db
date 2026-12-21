@@ -60,6 +60,7 @@
     "zh": "《亡命賽車2000》（英語：Death Race 2000）是一部1975年美國政治諷刺動作片，由保羅·巴特爾執導，改編自伊卜·梅契爾的短篇小說《賽車手》（The Racer）。由大衛·卡拉定、賽蒙妮·葛瑞費斯（Simone Griffeth）和席維斯·史特龍主演。故事設定於2000年、社會動盪和經濟崩潰的美國，敘述「死亡賽車」是一項受全國歡迎的公路運動競賽，參賽者會在與其他車手競爭的同時將無辜的路人撞倒來得分。"
   },
   "premise": {
+    "en": "In the year 2000, Mr. President, leader of the single Bipartisan Party, reigns supreme over all the United Provinces of America, following the World Crash of 1979. For 20 years, the biggest sporting event has been the Transcontinental Road Race. This heavily televised spectacle sees five cars set off from the East Coast of the United States for New Los Angeles, in California, by way of St. Louis, Missouri, and then Albuquerque, New Mexico. Each contestant scores as many points as possible by running over pedestrians. Each car is decorated and driven by a matching team of driver and navigator: the Midwestern bull by Calamity Jane (Mary Woronov), the Roman lion by Nero, the Nazi rocket by Matilda, and so on. The most serious contenders, however, are \"Machine Gun\" Joe Viterbo (Sylvester Stallone) and above all Frankenstein (David Carradine), a survivor of previous races rebuilt with multiple transplants. He has a new navigator, all the others being dead. The regime's opponents, the Army of the Resistance, are led by Thomasina Paine, a descendant of the revolutionary hero Thomas Paine. They are preparing to sabotage the race.",
     "fr": "En l'an 2000, Monsieur Président, chef du Parti Unique Bipartisan, règne en maitre sur l'ensemble des Provinces Unies d'Amérique, après le krach mondial de 1979. Depuis 20 ans, l'événement sportif majeur est la course automobile transcontinentale. Ce spectacle, très médiatisé, voit cinq bolides partant de la côte est des États-Unis pour rejoindre New Los Angeles en Californie, en passant par Saint-Louis (Missouri) puis par Albuquerque (Nouveau-Mexique). Chaque participant marque un maximum de points en écrasant des piétons. Chaque voiture est décorée et conduite par un couple pilote-navigateur assorti : le taureau du Midwest par Calamity Jane (Mary Woronov), le lion romain par Néron, la fusée nazie par Matilda, etc. Les concurrents les plus sérieux sont cependant « Mitraillette » Joe Vitarbo (Sylvester Stallone) et surtout Frankenstein (David Carradine), rescapé multi-greffé des courses précédentes. Celui-ci a une nouvelle navigatrice, toutes les autres étant mortes. Des opposants, l'Armée de la Résistance, sont menés par Thomasina Paine (descendante du héros révolutionnaire Thomas Paine). Ils se préparent à saboter la course.",
     "pt": "Nos Estados Unidos do futuro, regidos por um governo totalitário e fascista, o esporte nacional é uma corrida transcontinental na qual um dos quesitos mais importantes para apontar o vencedor é o número de pessoas que cada piloto conseguiu atropelar pelo caminho. O grande herói desse esporte é Frankenstein (David Carradine), um piloto supostamente reconstruído ciberneticamente após sucessivos desastres automobilísticos. Enquanto pilota velozmente numa nova edição da corrida, Frankenstein precisa ficar de olho não apenas nos seus violentos rivais, mas também nos frequentes atentados provocados por um grupo rebelde que intenciona derrubar o governo, sabotando o seu esporte oficial."
   },
@@ -456,6 +457,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

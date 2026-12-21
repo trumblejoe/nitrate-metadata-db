@@ -59,6 +59,7 @@
     "zh": "《官方机密》（英語：Official Secrets，香港译《官谎真相》，新加坡、台湾译《瞒天机密》）是一部於2019年英美合拍的政治驚悚片傳記電影、採用文獻紀錄片的形式拍攝，由蓋文·胡德執導。電影主演包括馬修·古迪、綺拉·奈特莉、雷夫·范恩斯及馬特·史密斯。劇本以一本改編自英國知名政府通訊總部翻譯員凱薩琳·甘恩的工作生涯的小説為藍本作二次改編。講述凱薩琳·甘恩曝光美國國家安全局及中央情報局要求英國GCHQ提供監聽信息，聯合對聯合國安理會成員進行非法間諜活動，企圖影響表決結果的祕密情事，以干涉2003年伊拉克戰爭決議內容，達成出兵伊拉克推翻薩達姆·海珊政權的決定。"
   },
   "premise": {
+    "en": "In early 2003, GCHQ analyst Katharine Gun obtains a memo detailing a joint operation by the United States and Britain to spy on diplomats from several non-permanent member states of the United Nations Security Council, namely Cameroon, Chile, Bulgaria and Guinea, in order to dig up dirt on them and influence the Security Council into passing a resolution in support of the invasion of Iraq. Angry that the UK is being led into a war on false pretenses, Katharine leaks the memo to a friend involved in the anti-war movement, who passes it to the anti-war activist Yvonne Ridley, who in turn passes it to Martin Bright, a journalist at The Observer.",
     "es": "Se trata de la verdadera historia de la empleada de GCHQ, Katharine Gun, quien filtró un memorando secreto exponiendo una operación de espionaje ilegal por parte de los Estados Unidos de América, en busca de información para posiblemente chantajear a los diplomáticos de las Naciones Unidas encargados de votar una resolución sobre la invasión de Irak de 2003.",
     "pt": "No início de 2003, a analista do GCHQ Katharine Gun obtém um memorando detalhando uma operação conjunta dos Estados Unidos e da Grã-Bretanha para espionar diplomatas de vários estados membros não permanentes do Conselho de Segurança das Nações Unidas, Camarões, Chile, Bulgária e Guiné, a fim de \"cavar sujeira\" neles e influenciar o Conselho de Segurança a aprovar uma resolução apoiando a invasão do Iraque. Irritada porque o Reino Unido está sendo levado a uma guerra sob falsos pretextos, Katharine vaza o memorando para uma amiga envolvida no movimento anti-guerra, que o passa para a ativista anti-guerra Yvonne Ridley, que por sua vez o passa para o jornalista do The Observer Martin Bright."
   },
@@ -439,6 +440,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

@@ -51,6 +51,7 @@
     "sv": "Happiness är en amerikansk dramakomedifilm från 1998 med element av svart humor. Filmen regisserades och skrevs av Todd Solondz och har Jane Adams och Philip Seymour Hoffman i huvudrollerna."
   },
   "premise": {
+    "en": "Joy Jordan is a frustrated woman in her thirties. She has just broken up with her latest boyfriend and, after he kills himself, she decides to quit her job. Joy is something of the black sheep of her family.\n\nHer sister Trish, by contrast, has a well-ordered life, with a beautiful house, a psychiatrist husband and lively children. Their other sister, Helen, is a successful novelist who goes from one lover to the next. Their parents, meanwhile, live in a fine retirement community.",
     "fr": "Joy Jordan est une trentenaire frustrée, elle vient encore de rompre avec son dernier petit ami et à la suite du suicide de celui-ci, elle décide de démissionner de son travail. Joy est un peu le mouton noir de sa famille.\n\nÀ l'inverse, sa sœur Trish a elle une vie bien rangée, une belle maison, un mari psychiatre et des enfants pleins de vie. De même, leur autre sœur Helen mène une vie de romancière à succès et multiplie les amants. Leurs parents eux, vivent dans une belle résidence pour retraités."
   },
   "release_dates": [
@@ -344,6 +345,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -85,6 +85,7 @@
     "uk": "Чорна скринька (фр. Boîte noire) — французько-бельгійський детективний трилер 2021 року. Режисер Ян Гозлан; сценаристи Ян Гозлан та Ніколас Бове. Продюсери Вассім Беджі і Тібо Гаст. Світова прем'єра відбулася 5 березня 2021 року; прем'єра в Україні — 9 грудня 2021-го."
   },
   "premise": {
+    "en": "Mathieu Vasseur (Pierre Niney) is an investigator with the BEA, the French bureau that investigates civil aviation accidents. An aeronautical engineer who graduated from ENAC, he is married to Noémie (Lou de Laâge). She is an engineer at ASSA, the Aeronautic & Space Safety Agency, which is responsible for certifying aircraft. In the next few days she will leave her job for a promising position at the aircraft manufacturer Atrian.",
     "fr": "Mathieu Vasseur (Pierre Niney) est un agent du Bureau d'enquêtes et d'analyses pour la sécurité de l'aviation civile (BEA). Ingénieur en aéronautique diplômé de l'ENAC, il est marié à Noémie (Lou de Laâge). Elle est ingénieure à l'ASSA (Aeronautic & Space Safety Agency, agence chargée de la certification des avions). Elle va quitter son travail dans les jours qui viennent, pour un poste prometteur chez Atrian, le constructeur d'avions."
   },
   "release_dates": [
@@ -410,6 +411,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -53,6 +53,7 @@
     "tr": "Enigma, Tom Stoppard'ın senaryosundan Michael Apted tarafından yönetilen 2001 yapımı bir casusluk gerilimi filmidir. Senaryo, Robert Harris'in İkinci Dünya Savaşı'nda Bletchley Park'ın Enigma kod kırıcılarını konu alan 1995 tarihli Enigma adlı romanından uyarlanmıştır."
   },
   "premise": {
+    "en": "In March 1943, England's elite team of codebreakers faces a monumental responsibility: cracking Enigma, an ultra-secure code the Nazis use to send messages to their submarines. The challenge grows even greater when it emerges that a large fleet of merchant ships is about to cross the Atlantic, and that some ten thousand men will be in danger unless the German submarines are located soon, which can only happen once Enigma is deciphered. Tom Jericho (Dougray Scott), a mathematical genius able to accomplish tasks the experts consider impossible, is called in to lead the work. But as Jericho becomes ever more absorbed in breaking Enigma, he must also keep an eye on his girlfriend Claire (Saffron Burrows), a seductive and mysterious woman who may be spying for the Germans.",
     "fr": "L'action tourne autour du déchiffrage par les services secrets britanniques, à Bletchley Park, du code de la machine de chiffrement Enigma utilisée par l'armée allemande au cours de la Seconde Guerre mondiale.",
     "pt": "Em março de 1943, a equipe de elite dos decodificadores da Inglaterra tem uma responsabilidade monumental: decifrar o Enigma, um código ultra seguro utilizado pelos nazistas para enviar mensagens aos seus submarinos. O desafio fica ainda maior quando se sabe que uma grande esquadra de navios mercantis está prestes a cruzar o Atlântico e cerca de dez mil homens correrão perigo caso a localização dos submarinos alemães não seja logo descoberta, o que apenas poderá ocorrer quando o Enigma for decifrado. Para liderar este trabalho é chamado Tom Jericho (Dougray Scott), um gênio da matemática que consegue realizar tarefas consideradas impossíveis pelos especialistas. Porém, ao mesmo tempo em que Jericho se envolve cada vez mais com a decodificação do Enigma ele precisa estar atento à sua namorada Claire (Saffron Burrows), uma sedutora e misteriosa mulher que pode estar trabalhando como espia para os alemães."
   },
@@ -386,6 +387,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"
