@@ -1,0 +1,63 @@
+{
+  "id": "pp-xq8szm20",
+  "name": {
+    "en": "Henry Hobson",
+    "nl": "Henry Hobson",
+    "ru": "Генри Хобсон"
+  },
+  "gender": "male",
+  "birth_date": "1981",
+  "birth_place": "Salisbury",
+  "biography": {
+    "en": "Henry Hobson is an English film director, known for the 2015 film Maggie."
+  },
+  "external_ids": {
+    "imdb": "nm3918746",
+    "tmdb": "1354171",
+    "wikidata": "Q113489031"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q113489031",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Henry Hobson (director)",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.nl": {
+      "source": "wikidata"
+    },
+    "name.ru": {
+      "source": "wikidata"
+    }
+  }
+}
