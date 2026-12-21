@@ -25,6 +25,16 @@
     }
   ],
   "gender": "male",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Opening ceremony of the Deauville Festival — Padraic McKinley for the premiere of The Weight (crop).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elyot Boudart",
+      "width": 1366,
+      "height": 1771
+    }
+  ],
   "external_ids": {
     "imdb": "nm0571828",
     "tmdb": "36619",
@@ -35,6 +45,11 @@
       "source": "wikidata",
       "id": "Q60229363",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Opening ceremony of the Deauville Festival — Padraic McKinley for the premiere of The Weight (crop).jpg",
+      "retrieved": "2026-12-21"
     }
   ],
   "provenance": {
@@ -49,6 +64,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.de": {
       "source": "wikidata"
