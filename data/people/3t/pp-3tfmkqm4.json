@@ -17,6 +17,7 @@
     "zh": "理查德·克拉克"
   },
   "gender": "male",
+  "birth_date": "1947",
   "biography": {
     "en": "Richard Clark is a British television director."
   },
@@ -29,7 +30,7 @@
     {
       "source": "wikidata",
       "id": "Q7324759",
-      "retrieved": "2026-12-15"
+      "retrieved": "2026-12-21"
     },
     {
       "source": "wikipedia:en",
@@ -40,6 +41,9 @@
   "provenance": {
     "biography.en": {
       "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
     },
     "external_ids.imdb": {
       "source": "wikidata"
