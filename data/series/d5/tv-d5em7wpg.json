@@ -3038,11 +3038,18 @@
         "imdb": "tt1636177",
         "wikidata": "Q124733437"
       },
+      "credits": [
+        {
+          "person": "pp-e09xdjn0",
+          "role": "guest_star",
+          "character": "Rink Official"
+        }
+      ],
       "sources": [
         {
           "source": "wikidata",
           "id": "Q124733437",
-          "retrieved": "2026-12-07"
+          "retrieved": "2026-12-21"
         },
         {
           "source": "wikipedia:en",
@@ -3052,6 +3059,9 @@
       ],
       "provenance": {
         "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
           "source": "wikidata"
         },
         "external_ids.imdb": {
