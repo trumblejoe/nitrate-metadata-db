@@ -1,0 +1,65 @@
+{
+  "id": "pp-6ztt2rys",
+  "name": {
+    "ar": "هوغني إيغيلسون",
+    "en": "Högni Egilsson"
+  },
+  "gender": "male",
+  "birth_date": "1985-10-03",
+  "biography": {
+    "en": "Högni Egilsson (born 3 October 1985) is an Icelandic musician. He is the lead singer and guitarist of the band Hjaltalín, and he performs solo under the name Högni."
+  },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Högni Hjaltalín.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Schorle",
+      "width": 1944,
+      "height": 2592
+    }
+  ],
+  "external_ids": {
+    "wikidata": "Q115869708"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q115869708",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Högni Hjaltalín.JPG",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Högni Egilsson",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
+    },
+    "name.ar": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
