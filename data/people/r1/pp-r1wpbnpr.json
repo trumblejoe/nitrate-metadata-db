@@ -1,0 +1,44 @@
+{
+  "id": "pp-r1wpbnpr",
+  "name": {
+    "en": "Gerald Caesar",
+    "nb": "Gerald Caesar",
+    "nl": "Gerald Caesar"
+  },
+  "gender": "male",
+  "external_ids": {
+    "imdb": "nm11925037",
+    "tmdb": "3151572",
+    "wikidata": "Q119703628"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q119703628",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.nb": {
+      "source": "wikidata"
+    },
+    "name.nl": {
+      "source": "wikidata"
+    }
+  }
+}
