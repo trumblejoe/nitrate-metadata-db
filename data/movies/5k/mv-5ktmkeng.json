@@ -53,6 +53,7 @@
     "uk": "Кокосові горішки (англ. The Cocoanuts) — американський комедійний мюзикл Роберта Флорі 1929 року з братами Маркс в головній ролі."
   },
   "premise": {
+    "en": "A dishonest real estate agent and his two accomplices wreak havoc in Cocoanut Grove as they try to sell off swampland.",
     "fr": "Un agent immobilier malhonnête et ses deux complices sèment le désordre à Cocoanut Grove en essayant de vendre des terrains marécageux."
   },
   "runtime_minutes": 93,
@@ -312,6 +313,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

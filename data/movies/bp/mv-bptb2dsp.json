@@ -66,6 +66,7 @@
     "zh": "《神鬼拍檔》（英語：Bad Company）是一部2002年喜劇動作片，由乔·舒马赫執導，基斯·洛克與安東尼·霍普金斯領銜主演。本片講述一名受過哈佛教育的中情局探員在任務中喪生，該機構於是招募他那位精明的街頭混混雙胞胎兄弟來完成計畫，並派出一名資深探員訓練這位雙胞胎。"
   },
   "premise": {
+    "en": "When a mission to recover a stolen suitcase containing a nuclear weapon goes wrong, Central Intelligence Agency (CIA) agent Kevin Pope (Rock) is killed. Pope had been working undercover as an antiques dealer under the name Michael Turner. Desperate to complete the mission, the CIA discovers that he had a twin brother, Jake Hayes (also Rock), from whom he was separated at birth. Their mother died in childbirth, and Hayes suffered a severe lung infection that led the doctors to split the two up, as they thought he was unlikely to live long.\n\nHayes is a street hustler in Jersey City, New Jersey, who gets by on ill-gotten money. Meanwhile his girlfriend, Julie (Kerry Washington), is tired of waiting for him to grow up and decides to move to Seattle, Washington.",
     "fr": "À Prague, un agent de la CIA, Kevin Pope (Chris Rock), est abattu au cours d'une mission de grande ampleur en sauvant son ami et collègue l'agent Gaylord Oakes (Anthony Hopkins). Il ne peut être remplacé par un autre agent pour la réussite de l'opération. La CIA décide donc de le remplacer par son frère jumeau, Jake Hayes, petit délinquant, qui ignore qu'il avait un frère jumeau. Oakes doit le former alors qu'il n'a aucun point commun avec Kevin, excepté son physique et leur talent au jeu d'échecs. Entre la République tchèque et les États-Unis, ils doivent récupérer un objet qui compromet la sécurité des États-Unis.",
     "pt": "Quando uma missão para recuperar uma mala roubada com uma arma nuclear não termina bem, o agente da Agência de Inteligência Central (CIA), Kevin Pope (Rock) é morto. Pope estava trabalhando disfarçado como traficante de antiguidades sob o nome Michael Turner. A CIA, que está desesperada para completar a missão, descobre que o agente Pope tinha um irmão gêmeo, Jake Hayes (também Rock), de quem ele foi separado no nascimento; sua mãe morreu ao dar à luz e Hayes sofreu uma infecção pulmonar grave que levou os médicos a separá-los porque achavam que era improvável que Hayes vivesse por muito tempo. Hayes é um malandro de rua de Jersey City, Nova Jersey, para sobreviver, vive de dinheiro ilícito. Enquanto isso, a namorada de Hayes, Julie (Kerry Washington) se cansa de esperar que ele cresça e decide se mudar para Seattle, Washington."
   },
@@ -401,6 +402,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

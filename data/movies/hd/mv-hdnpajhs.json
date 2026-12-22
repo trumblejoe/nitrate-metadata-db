@@ -58,6 +58,7 @@
     "vi": "Hiệp sĩ (tiếng Ba Lan: Krzyżacy) là bộ phim lịch sử của điện ảnh Ba Lan, do Aleksander Ford đạo diễn, dựa theo tiểu thuyết nổi tiếng của Henryk Sienkiewicz, công chiếu vào ngày 15 tháng 7 năm 1960 nhân dịp kỷ niệm 550 của trận Grunwald trong chiến tranh Teutonic giữa Ba Lan và Lítva. Phim được đề cử giải Oscar phim ngoại ngữ hay nhất, và là phim lập kỷ lục ở Ba Lan về lượng người xem (32.315.695 lượt - năm 1960, cao hơn dân số Ba Lan khi đó)."
   },
   "premise": {
+    "en": "In fourteenth-century Poland, Zbyszko of Bogdaniec, a young Polish knight, is travelling with his uncle Maćko on the road to Kraków when he meets young Danusia, lady-in-waiting to Duchess Anna of Mazovia and daughter of the famous Jurand of Spychów, sworn enemy of the Teutonic Knights. Seeking revenge for the repeated humiliations Jurand has inflicted on them, the Knights abduct Danusia.",
     "fr": "En Pologne, au XIVe siècle, Zbyszko de Bogdaniec, un jeune chevalier polonais, voyage avec son oncle Mathieu sur la route de Cracovie quand il rencontre la jeune Danusia, suivante de la duchesse Anne de Mazovie et fille du célèbre Jurand de Spychow, ennemi juré des chevaliers Teutoniques. Ceux-ci, qui cherchent à se venger des humiliations répétées que leur a fait subir Jurand, enlèvent Danusia."
   },
   "release_dates": [
@@ -336,6 +337,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

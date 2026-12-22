@@ -49,6 +49,7 @@
     "uk": "«Місячні гори» (англ. Mountains of the Moon) — американський біографічний фільм 1990 року режисера Боба Рафелсона за мотивами роману Вільяма Гаррісона «Burton and Speke» 1982 року. Головні ролі виконали Патрік Бергін та Ієн Глен."
   },
   "premise": {
+    "en": "In 1854, two men meet in Aden: Richard Francis Burton, an adventurer, poet, ethnologist and translator of erotic texts, and John Hanning Speke, a man driven by boundless ambition. In London, they decide to return to Africa to solve a mystery that has long intrigued the English: the exact location of the source of the Nile.",
     "fr": "En 1854, deux hommes se rencontrent à Aden : Richard Francis Burton, aventurier, poète, ethnologue et traducteur de textes érotiques et John Hanning Speke, animé d'une ambition effrénée. À Londres, ils décident de retourner en Afrique afin de résoudre un mystère qui, depuis longtemps, intrigue les Anglais : l'emplacement exact des sources du Nil."
   },
   "release_dates": [
@@ -350,6 +351,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

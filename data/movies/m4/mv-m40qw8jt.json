@@ -51,6 +51,7 @@
     "zh": "《同等族群》（英語：Equals，香港译《热血新世纪》，新加坡、台湾译《禁爱世界》）是2015年美国科幻爱情剧情片，由德瑞克·多雷穆斯導演，迈克尔·普鲁斯、奇普·迪金斯、安·卢克、迈克尔·谢弗、雷德利·斯科特和杰·斯特恩制片，内森·派克根据多雷穆斯创作故事编剧。电影讲述了尼古拉斯·霍尔特和克里斯汀·斯图尔特饰演的两位病人在无所谓情感的反乌托邦世界中恢复人类的恻隐之心和七情六欲的历程。"
   },
   "premise": {
+    "en": "In a futuristic, post-apocalyptic society, all feelings and emotions have been banished and strictly forbidden: like diseases, they are considered a danger and are suppressed. Silas and Nia are in love, and to escape that suppression they must keep their relationship hidden.",
     "fr": "Dans une société futuriste postapocalyptique, tous les sentiments et émotions ont été bannis et strictement interdits, car comme des maladies, ils représentent un danger et sont donc réprimés. Silas et Nia sont amoureux et pour échapper à la répression, ils doivent cacher leur relation."
   },
   "runtime_minutes": 101,
@@ -302,6 +303,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

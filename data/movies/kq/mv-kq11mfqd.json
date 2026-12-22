@@ -101,6 +101,7 @@
     "sv": "Airport 80 - Concorde (engelska: The Concorde ... Airport '79) är en amerikansk katastroffilm från 1979 i regi av David Lowell Rich."
   },
   "premise": {
+    "en": "A talented engineer and shrewd businessman, Kevin Harrison is a wealthy man, admired in American society for the powerful weapons systems he designs for the military. But he is also a man without scruples, who doesn't hesitate to enrich himself by selling his sophisticated weapons to countries hostile to the United States.\n\nCompromising information about his dealings reaches his own mistress, a journalist, who slips away from him by boarding the Concorde newly acquired by Eli Sands's airline, bound for Moscow in the run-up to the 1980 Summer Olympics.",
     "fr": "Ingénieur talentueux et homme d'affaires avisé, Kevin Harrison est un homme riche, apprécié de la société américaine pour les puissants systèmes d'armes qu'il conçoit à l'intention de l'armée. Mais Kevin Harrison est aussi un homme sans scrupules qui n'hésite pas, pour s'enrichir, à vendre ses armes sophistiquées à des pays peu favorables aux États-Unis.\n\nDes informations compromettantes sur ses agissements parviennent à sa propre maîtresse, une journaliste qui lui échappe en embarquant sur le Concorde nouvellement acquis par la société aérienne d’Eli Sands, et qui effectue une liaison vers Moscou à l'approche des Jeux olympiques d'été de 1980.",
     "pt": "Kevin Harrison é um negociante de armas que tenta destruir um Concorde para evitar que um dos passageiros, a repórter e namorada Maggie Whelan, denuncie suas transações ilegais com os países comunistas durante a Guerra Fria. O avião escapa do primeiro ataque, mas Harrison não desiste e acaba causando um pouso forçado nos Alpes."
   },
@@ -481,6 +482,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

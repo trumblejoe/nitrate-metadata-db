@@ -47,6 +47,7 @@
     "uk": "«Дон Кіхот» (рос. «Дон Кихот») — російський радянський повнометражний кольоровий художній фільм, поставлений на кіностудії «Ленфільм» у 1957 році режисером Григорієм Козінцевим. Екранізація однойменної п'єси Євгенія Шварца за мотивами роману Мігеля де Сервантеса «Дон Кіхот»."
   },
   "premise": {
+    "en": "The hidalgo Alonso Quejano, a lover of chivalric romances, decides to become a knight himself and set off in search of adventure. Accompanied by Sancho Panza, who serves as his squire, he goes out to perform great deeds in defence of the underprivileged and for the glory of his Dulcinea. But these exploits turn out to be senseless and ridiculous acts, and although people mock him and beat him, Don Quixote keeps his faith in justice and innate human kindness.",
     "fr": "Hidalgo Alonso Quejano, amoureux des romans chevaleresques, décide de devenir lui-même un chevalier et de partir à l'aventure. Il est accompagné de Sancho Panza, qui lui sert d'écuyer et va accomplir des exploits pour la défense des défavorisés et pour la gloire de sa dulcinée. Mais ces exploits s'avèrent être des actes insensés et ridicules et malgré le fait que les gens se moquent de lui et le battent, Don Quichotte conserve la foi en la justice et la gentillesse humaine innée."
   },
   "release_dates": [
@@ -254,6 +255,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

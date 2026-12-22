@@ -57,6 +57,7 @@
     "zh": "《一曲相思未了情》（英語：Song Without End）是1960年由哥倫比亞影業出品的美國傳記電影。該片由查爾斯·維多與喬治·丘克共同執導，主演包括狄·保加第（Dirk Bogarde）、嘉寶仙（Capucine）及珍妮芙·庇芝（Geneviève Page）。電影以匈牙利作曲家李斯特·費倫茨（Franz Liszt）為題材，講述他在音樂創作、宗教信仰與愛情之間的內心掙扎與矛盾。"
   },
   "premise": {
+    "en": "A talented young pianist acclaimed by the critics, Franz Liszt is nonetheless a man tormented by loneliness. During a European tour, the young artist meets Princess Carolyne zu Sayn-Wittgenstein. The two begin a romance that proves a double-edged sword, as the new relationship has a negative effect on Franz's performances.",
     "fr": "Jeune pianiste de talent et salué par la critique, Franz Lizst n'en reste pas moins un personnage torturé par la solitude. À l'occasion d'une tournée européenne, le jeune artiste fait la rencontre de la princesse Carolyne de Sayn-Wittgenstein. Tous deux entament une idylle à double tranchant puisque cette nouvelle relation a une conséquence négative sur les performances de Franz.",
     "pt": "Liszt se apaixona e deseja casar-se com a princesa russa Carolyne Wittgenstein, que já é casada. Para conseguir seu intento, ele precisa terminar o relacionamento que mantém com a Condessa Marie D'Agoult."
   },
@@ -329,6 +330,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

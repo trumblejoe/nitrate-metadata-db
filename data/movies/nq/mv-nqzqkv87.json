@@ -55,6 +55,7 @@
     "zh": "《科学怪人的复仇》（英語：The Revenge of Frankenstein）是一部1958年英国恐怖片，由咸马公司出品，彼得·库欣等人参与演出，是《科学怪人的诅咒》的续篇。本片改编自玛丽·雪莱的同名小说《科学怪人》。"
   },
   "premise": {
+    "en": "Baron Frankenstein (Peter Cushing) escapes his sentence of death by guillotine and takes the name Victor Stein. Working as the director of a psychiatric institution, and with the help of Dr. Kleve (Francis Matthews), he finds in its patients the material for new research. Various experiments follow, including brain transplants, and they are not always successful.",
     "fr": "Victor Frankenstein échappe à la mort par guillotine. On le retrouve plus tard en Allemagne où il continue ses travaux.",
     "pt": "O Barão Frankenstein (Peter Cushing) escapa de sua condenação na guilhotina, e adota o nome de Victor Stein. Atuando como diretor de uma instituição psiquiátrica, e com o auxílio do Dr. Kleve (Francis Matthews), ele encontra nos pacientes internados o material para a realização de novas pesquisas. Experiências diversas ocorrem, inclusive transplantes de cérebro, que nem sempre são bem sucedidas."
   },
@@ -310,6 +311,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -75,6 +75,7 @@
     "sv": "Rika vänner (engelska: Friends with Money) är en amerikansk långfilm från 2006 i regi av Nicole Holofcener, med Jennifer Aniston, Catherine Keener, Frances McDormand och Joan Cusack i rollerna."
   },
   "premise": {
+    "en": "Frannie (Joan Cusack), Jane (Frances McDormand), Olivia (Jennifer Aniston) and Christine (Catherine Keener) have been friends since they became adults. Frannie, Jane and Christine are better off, which allows them to live in greater comfort. Olivia, on the other hand, has money problems and seems incapable of finding stability in a job or even in her relationships. Their friendship keeps the four of them together, with Olivia avoiding the subject of money as much as she can and sometimes even accepting her friends' generosity. The gap between their lifestyles grows wider still when Olivia quits her job as a teacher and starts cleaning houses to make ends meet.",
     "fr": "Une jeune femme de ménage, ancienne professeur d'école, retrouve ses trois copines de lycée, elles très riches.",
     "pt": "Frannie (Joan Cusack), Jane (Frances McDormand), Olivia (Jennifer Aniston) e Christine (Catherine Keener) são amigas desde que se tornaram adultas. Frannie, Jane e Christine vivem em uma situação financeira melhor, que lhes possibilita viver com um maior conforto. Já Olivia enfrenta problemas com dinheiro, parecendo ser incapaz de conseguir estabilidade em um emprego e até mesmo em seus relacionamentos. A amizade faz com que as quatro sempre andem juntas, com Olivia evitando ao máximo o assunto dinheiro e às vezes até mesmo aceitando a generosidade das amigas. A diferença de estilo de vida entre elas se torna ainda maior quando Olivia deixa seu emprego de professora e passa a limpar casas como meio de sobrevivência."
   },
@@ -395,6 +396,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

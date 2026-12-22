@@ -66,6 +66,7 @@
     "sv": "Une histoire simple är en fransk-tysk dramafilm från 1978 i regi av Claude Sautet."
   },
   "premise": {
+    "en": "Marie, aged thirty-nine, works as a design draftswoman alongside her colleagues Anna, Esther, Francine and Gabrielle at a Paris company that specializes in designing medical X-ray equipment. Divorced from Georges and already the mother of a sixteen-year-old son, Martin, she sees her gynecologist and explains that she has decided not to keep the child she is expecting by Serge, the lover she wants to break away from.",
     "fr": "Àgée de trente-neuf ans, Marie travaille comme « dessinatrice-projeteuse » avec ses collègues Anna, Esther, Francine et Gabrielle, au sein d'une société parisienne spécialisée dans la conception des appareils de radiologie médicale. Divorcée de Georges et déjà mère d'un adolescent de seize ans nommé Martin, elle consulte sa gynécologue et lui explique qu'elle a décidé de ne pas garder l'enfant qu'elle attend de Serge, son amant dont elle souhaite se détacher.",
     "pt": "Mulher de 40 anos que se dedica apenas ao trabalho e ao filho de 6 anos tem sua vida completamente mudada quando engravida."
   },
@@ -332,6 +333,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

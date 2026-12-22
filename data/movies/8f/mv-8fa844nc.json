@@ -53,6 +53,7 @@
     "uk": "«Дізраелі» (англ. Disraeli) — американський чорно-білий художній фільм, байопік режисера Альфреда Гріна, що вийшов в 1929 році. У головній ролі задіяний Джордж Арлісс. Екранізація однойменної п'єси Луї Н. Паркера."
   },
   "premise": {
+    "en": "Disraeli, Prime Minister of the United Kingdom, believes the Suez Canal is the key to the British Empire keeping its dominions in the East, but his attempt to buy it is thwarted by his Liberal opponents. Having retired to his country house, he devises a new plan, aware that Russia is also interested in the canal.",
     "fr": "Biographie de l'ancien premier ministre de Grande-Bretagne Benjamin Disraeli.",
     "pt": "Disraeli, Primeiro Ministro do Reino Unido, acredita que o Canal de Suez é a chave para que o Império Britânico mantenha seus domínios no Oriente, porém sua tentativa de comprá-lo é frustrada pelos seu adversários liberais. Recolhido à sua casa no campo, ele traça um novo plano, ciente de que a Rússia também tem interesse no canal."
   },
@@ -299,6 +300,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

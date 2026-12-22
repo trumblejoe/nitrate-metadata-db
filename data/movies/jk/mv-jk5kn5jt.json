@@ -50,6 +50,7 @@
     "tr": "Bir Bisikletlinin Ölümü 1955 İspanya - İtalya ortak yapımı dramatik filmdir. Özgün adı Muerte de un Ciclista olan film uluslararası festivallerde Death of a Cyclist adıyla gösterime sunulmuştur. Çevrildikten üç yıl sonra ABD'de gösterim şansı bulan film, bu ülke sinemalarında \"Age of Infidelity\" (İhanet Çağı) adıyla gösterilmiştir."
   },
   "premise": {
+    "en": "María José, a young lady of Madrid's bourgeoisie, and her lover Juan, a university professor, accidentally run over a cyclist. They stop to check on his condition. Juan goes up to the dying man, crouches down and says, \"He's alive.\" But pressed by María José, who stands there unmoved, they both return to the car and flee, suddenly tormented by remorse and by a fear that will pursue them at every moment until they discover that no one knows anything about what happened. But in Juan it is grief that will prevail, and in her, fear.",
     "es": "María José, una joven dama de la burguesía madrileña, y su amante Juan, un profesor universitario, atropellan accidentalmente a un ciclista. Se detienen para comprobar su estado. Juan se acerca al moribundo, se agacha y dice: \"Está vivo\", pero, apremiado por ella —que se mantiene de pie con dureza—, ambos vuelven al coche, y huyen repentinamente atormentados por el remordimiento y el miedo, que les perseguirá a cada momento hasta que descubren que nadie sabe nada de lo sucedido. Pero en Juan predominará el dolor y en ella el miedo."
   },
   "release_dates": [
@@ -284,6 +285,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

@@ -79,6 +79,7 @@
     "uk": "«Час перших» — російський історичний фільм про перший вихід у відкритий космос, знятий режисером Дмитром Кисельовим . Головні ролі зіграли Євген Миронов та Костянтин Хабенський . Головний герой, космонавт Олексій Леонов, був консультантом фільму."
   },
   "premise": {
+    "en": "In the 1960s, in the midst of the Cold War and the space race, the USSR has already sent a man into space and now plans to reach a new milestone: the first spacewalk in human history. Military pilots Pavel Belyayev and Alexei Leonov are selected for the mission, but they will have to face many obstacles and dangers.",
     "fr": "Dans les années 1960, durant la guerre froide et la course à l'espace, l'URSS a déjà envoyé un homme dans l'espace et prévoit cette fois de franchir une nouvelle étape : effectuer la première sortie de l'Homme dans l'espace. Les pilotes de l'armée Pavel Beliaïev et Alexeï Leonov sont sélectionnés pour cette mission mais ils devront affronter de nombreux obstacles et dangers."
   },
   "release_dates": [
@@ -371,6 +372,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

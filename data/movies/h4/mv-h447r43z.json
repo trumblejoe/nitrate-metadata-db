@@ -54,6 +54,7 @@
     "uk": "Баскія (англ. Basquiat) — американський біографічний драматичний фільм 1996 року, знятий Джуліаном Шнабелем, який став його повнометражним режисерським дебютом. Фільм заснований на реальних подіях узятих з життя американського художника постмодерніста та нео-експресіоніста Жана-Мішеля Баскія. Фільм є першим про американського художника, написаний і знятий іншим художником."
   },
   "premise": {
+    "en": "Jean-Michel Basquiat, born in Brooklyn in the United States, is to become the pioneer of free figuration and the first Black artist to enjoy exceptional success in the Western contemporary art world.",
     "fr": "Jean-Michel Basquiat, né à Brooklyn (États-Unis), va devenir le pionnier de la figuration libre et premier artiste de type africain à connaitre une réussite exceptionnelle dans le monde de l'Art Contemporain occidental."
   },
   "release_dates": [
@@ -368,6 +369,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

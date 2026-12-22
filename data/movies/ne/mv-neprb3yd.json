@@ -67,6 +67,7 @@
     "vi": "Giờ phút sinh tử (tựa gốc: The Angriest Man in Brooklyn) là một phim hài-chính kịch của Mỹ năm 2014 đạo diễn bởi Phil Alden Robinson. Đây là bản làm lại của phim The 92 Minutes of Mr. Baum (1997) của Isarel do Assi Dayan đạo diễn kiêm viết kịch bản. Phim có sự tham gia của Robin Williams, Mila Kunis, Peter Dinklage và Melissa Leo."
   },
   "premise": {
+    "en": "Dr. Sharon Gill, who is filling in for a colleague, mistakenly tells her patient Henry Altmann that he has only ninety minutes left to live. She then tries desperately to track him down, while he sets off on an absurd adventure across the city, trying to put right all the mistakes he has made in his life.",
     "es": "La doctora Sharon Gill, que está haciendo una sustitución, le comunica por error al paciente Henry Altmann que le quedan solo noventa minutos de vida. Ella entonces trata de localizar desesperadamente a este hombre, que se ha lanzado en una absurda aventura por la ciudad, en la que tratará de enmendar todos los errores que ha cometido en su vida.",
     "fr": "Henry Althmann est un New-Yorkais énervant. À la suite d'un entretien avec un médecin, il utilise ce qu'il croit être ses 90 dernières minutes à vivre."
   },
@@ -333,6 +334,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

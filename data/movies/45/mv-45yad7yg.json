@@ -55,6 +55,7 @@
     "uk": "Знахар (англ. Medicine Man) — американський пригодницький фільм 1992 року."
   },
   "premise": {
+    "en": "Dr. Rae Crane is sent to the Amazon rainforest by a pharmaceutical company's foundation. Her mission is to find Dr. Robert Campbell, who had given no sign of life for three years but has now contacted the foundation again because he needs equipment. Dr. Crane meets the peculiar scientist, who has settled in a village. Campbell claims he can cure cancer with a substance found in the trees of the forest. But the construction of a road through the heart of the forest threatens his plans.",
     "fr": "Le docteur Rae Crane est envoyée par la fondation d'une société pharmaceutique dans la forêt amazonienne. Elle a pour mission de retrouver le professeur Robert Campbell, qui n'avait plus donné signe de vie depuis trois ans mais qui a recontacté la fondation pour des besoins en matériel. Le docteur Crane rencontre alors ce curieux scientifique, installé dans un village. Campbell prétend pouvoir guérir le cancer grâce à une substance contenue dans des arbres de la forêt. Mais la construction d'une route au cœur de la forêt va mettre en péril les projets de Campbell."
   },
   "release_dates": [
@@ -285,6 +286,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

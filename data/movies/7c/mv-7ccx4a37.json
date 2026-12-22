@@ -92,6 +92,7 @@
     "uk": "«Агенти Сокіл і Сніговик» (англ. The Falcon and the Snowman) — фільм."
   },
   "premise": {
+    "en": "Chris Boyce and Daulton Lee are 23 in 1974, in an America traumatized by the Watergate scandal. Childhood friends, they have chosen completely opposite paths: Lee has become a small-time drug dealer, while Chris, having given up on the priesthood, devotes himself to training his falcon. Thanks to his father, Chris is hired by TRW, a major electronics company.",
     "fr": "Chris Boyce et Daulton Lee ont 23 ans en 1974, dans une Amérique que le scandale du Watergate traumatise. Amis d'enfance, ils ont choisi des voies totalement opposées : Lee est devenu un petit dealer, tandis que Chris, après avoir renoncé à la prêtrise, se consacre au dressage de son faucon. Grâce à son père, il est embauché dans une importante compagnie d'électronique, la TRW."
   },
   "release_dates": [
@@ -379,6 +380,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -53,6 +53,7 @@
     "uk": "Повсталий з пекла 6: Пошуки пекла (англ. Hellraiser: Hellseeker) — американський фільм жахів 2002 року."
   },
   "premise": {
+    "en": "Trevor (Dean Winters) survives a car accident that kills his wife, Kirsty Cotton (Ashley Laurence). After a swerve of the wheel, their car ends up in a river below a bridge. Trevor manages to escape but is unable to save Kirsty.",
     "fr": "Trevor (Dean Winters) survit à un accident de voiture qui tue sa femme Kristy Cotton (Ashley Laurence). Leur voiture finit dans une rivière en contrebas d'un pont après un coup de volant. Trevor parvient à s'échapper, mais n'arrive pas à sauver Kristy."
   },
   "runtime_minutes": 89,
@@ -292,6 +293,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

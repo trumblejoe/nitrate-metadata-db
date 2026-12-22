@@ -40,6 +40,7 @@
     "zh": "《情聖西哈諾》（英語：Cyrano）是一部2021年美國、英國和加拿大合拍的歌舞愛情劇情片，由喬·萊特執導，艾莉卡·史密德（Erica Schmidt）編寫劇本，彼得·汀克萊傑、海莉·班奈特、小凱爾文·哈里遜、巴希爾·薩拉赫丁及班·曼德森主演。改編自史密德的2018年同名音樂劇，該音樂劇則改編自1897年埃德蒙·罗斯丹戲劇《大鼻子情聖》；劇情講述文學大師西哈諾·德·貝傑拉克（汀克萊傑飾演）過於自我意識，不敢向心儀對象蘿珊（Roxanne，班奈特）表白，反透過情書來幫助年輕的克里斯汀（Christian，哈里遜飾演）追求蘿珊。"
   },
   "premise": {
+    "en": "Cyrano de Bergerac, who has dwarfism, is in love with the beautiful Roxanne, who loves another soldier in his unit, Christian de Neuvillette. Aware that his physical appearance leaves him no hope of winning her love, Cyrano offers Christian his talents as a poet to declare his feelings to Roxanne, who is also coveted by the rich old Duke De Guiche.",
     "fr": "Le nain Cyrano de Bergerac est amoureux de la belle Roxanne, qui aime un autre soldat de son unité, Christian de Neuvillette. Conscient que son apparence physique ne lui permet pas de prétendre à son amour, il offre ses talents de poète à Christian pour faire sa déclaration à Roxanne, convoitée par le vieux et riche Duc de Guiche."
   },
   "release_dates": [
@@ -325,6 +326,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

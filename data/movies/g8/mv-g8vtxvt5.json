@@ -76,6 +76,7 @@
     "vi": "Ziegfeld Girl là một bộ phim âm nhạc Mỹ năm 1941, với các diễn viên chính James Stewart, Judy Garland, Hedy Lamarr, và Lana Turner cùng với Tony Martin, Jackie Cooper, và Eve Arden. Phát hành bởi MGM, bộ phim được đạo diễn bởi Robert Z. Leonard."
   },
   "premise": {
+    "en": "Unlike the film The Great Ziegfeld, Ziegfeld Girl approaches the figure of Ziegfeld indirectly; in fact, he never appears. Instead, the film traces the story of three dancers who meet three different fates. Susan Gallagher (Judy Garland) finds fame and becomes the star of the show; Sandra Kolter (Hedy Lamarr) retires to devote herself to married life with a violinist, Franz; and Sheila Regan (Lana Turner) sinks into depravity and alcoholism, dragging her fiancé, Gil (James Stewart), down with her.",
     "fr": "À la différence du film Le Grand Ziegfeld, La Danseuse des Folies Ziegfeld aborde de manière indirecte le personnage de Ziegfeld — qui n'apparaît d'ailleurs jamais. Ce film retrace en effet l'histoire de trois danseuses qui sont autant de destinées différentes. Susan Gallagher (Judy Garland) connaît la gloire et devient la vedette du spectacle, Sandra Kolter (Hedy Lamarr) se retire pour privilégier sa vie de femme mariée avec un violoniste Franz et Sheila Regan (Lana Turner) sombre dans la dépravation et l'alcoolisme entraînant son fiancé Gil (James Stewart) dans son sillage."
   },
   "runtime_minutes": 132,
@@ -351,6 +352,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

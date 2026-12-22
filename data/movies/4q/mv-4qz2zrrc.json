@@ -83,6 +83,7 @@
     "uk": "«Фред Клаус, брат Санти» (англ. Fred Claus) — американська різдвяна кінокомедія 2007 року режисера Девіда Добкіна з Вінсом Воном, Полом Джаматті, Кевіном Спейсі, Рейчел Вайс, Кеті Бейтс і Мірандою Річардсон у головних ролях."
   },
   "premise": {
+    "en": "Santa Claus, also known as Nick, has an older brother named Fred, who has always lived in his brother's shadow and has held something of a grudge about it. But one day, faced with debts and other troubles, Fred decides to turn to Nick. Nick eventually agrees to help him, on condition that he come and lend a hand in the toy factory. But the arrival at the North Pole of an efficiency expert whose only goal is to shut down Santa's operations could well become a problem.",
     "fr": "Le Père Noël (alias Nick) a un frère aîné nommé Fred. Ce dernier a toujours vécu dans l'ombre de son frère et en a gardé une certaine rancune. Pourtant, un jour, face à ses endettements et autres ennuis, Fred décide de faire appel à Nick. Il décidera finalement de l'aider à condition qu'il vienne lui donner un coup de main dans la fabrique de jouets. Mais l'arrivée d'un expert en rendement au pôle Nord dont le seul objectif est de mettre un terme aux opérations du père Noël pourrait bien devenir problématique.",
     "pt": "O Papai Noel (conhecido nos Estados Unidos como Santa Claus) tem um irmão. Fred Claus, que viveu sua vida inteira atrás da grande sombra de seu irmão. Ele tentou, mas nunca poderia preencher as expectativas do exemplo deixado pelo mais novo Papai Noel. Agora o trambiqueiro Fred acabou na cadeia e após ter sua fiança paga, ele precisa ir para o polo Norte pagar sua dívida fabricando brinquedos."
   },
@@ -367,6 +368,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

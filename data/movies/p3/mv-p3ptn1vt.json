@@ -78,6 +78,7 @@
     "zh": "《战争与冒险》（英語：Young Winston）是一部于1972年上映的英国电影。该电影以著名英国政治家丘吉尔的早年生活及其自传《My Early Life》为素材，讲述了曾不爱上学的丘吉尔及其在印度和苏丹担任骑兵军官的经历，最后以其26岁担任英国国会议员作为结束。"
   },
   "premise": {
+    "en": "In 1897, Winston Churchill, a junior officer stationed in India, is determined to make a name for himself and become a Member of Parliament. He recounts events going back to his childhood. As a young boy, he is sent to a preparatory boarding school, but he is unhappy there, and his parents take him out after a particularly vicious beating by the headmaster. Later, in the entrance examination for Harrow School, he hands in a blank paper. The headmaster, James Welldon, nevertheless sees his potential and accepts him. One evening, he recites a long poem of 1,000 lines at a Harrow performance. His nanny comes to hear him, but his parents do not. Churchill will later describe her as the only person who never let him down.",
     "fr": "En 1897, Winston Churchill, officier subalterne basé en Inde, est déterminé à se faire un nom et à devenir député. Il raconte des événements qui remontent à son enfance. Jeune garçon, il est envoyé dans un internat préparatoire mais y est malheureux et est renvoyé par ses parents après un châtiment corporel particulièrement vicieux de la part du directeur des lieux. Plus tard, lors de l'examen d'entrée à la Harrow School, Winston Churchill soumet une copie vierge. Le directeur James Welldon voit cependant son potentiel et l'accepte. Un soir, il récite un long poème de 1000 vers lors d'une présentation à Harrow. Sa nounou vient l'écouter mais ses parents ne le font pas. Churchill la décrira plus tard comme la seule personne à ne jamais l'avoir laissé tomber.",
     "pt": "Na Índia, em 1896, o jovem Winston Churchill se torna correspondente de guerra, e adquire vivência como jornalista. Winston passa por problemas pessoais com seus pais e, na África do Sul, demonstra atos de heroísmos na Guerra dos Bôeres. No início do século 20 é eleito para o Parlamento do Reino Unido, que seria o começo da sua ascensão na política, e que o tornaria o maior líder britânico até então."
   },
@@ -448,6 +449,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

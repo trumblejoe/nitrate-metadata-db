@@ -51,6 +51,7 @@
     "sv": "Get on Up är en amerikansk långfilm från 2014 i regi av Tate Taylor. Filmen utgör en biografi över James Browns liv, från uppväxten i en fattig familj till att bli en av de mest inflytelserika artisterna någonsin. Filmens soundtrack består av originalinspelningar med Brown."
   },
   "premise": {
+    "en": "James Joseph Brown Jr. is born on May 3, 1933, in South Carolina. After a difficult youth marked by abandonment, sexual abuse, reform schools and prison, James channels his hard knocks first into boxing and then into singing, until he becomes \"The Godfather of Soul\".",
     "fr": "James Joseph Brown Jr. nait le 3 mai 1933 en Caroline du Sud. Après une jeunesse difficile émaillée d'abandon, d'abus sexuel, d'écoles de redressement et de prison, James canalisera ses coups durs d'abord dans la boxe puis dans la chanson, jusqu'à devenir « Le Parrain de la Soul » (« The Godfather of Soul »)."
   },
   "release_dates": [
@@ -347,6 +348,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

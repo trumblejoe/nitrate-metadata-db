@@ -45,6 +45,7 @@
     "sv": "Whip It är en amerikansk film från 2009 i regi av Drew Barrymore."
   },
   "premise": {
+    "en": "Bliss Cavendar is a jaded 17-year-old living in Bodeen, a small backwater town in Texas. She waits tables part-time at a diner to earn some pocket money. With no bright future in sight within such narrow horizons, she reluctantly lets her mother enter her in a beauty pageant.",
     "fr": "Bliss Cavendar est une jeune fille de 17 ans blasée, habitant à Bodeen, une petite ville reculée du Texas. Elle travaille comme serveuse à temps partiel dans un diner pour gagner de l’argent de poche. Faute d’avoir des perspectives d’avenir radieuses dans cet horizon limité, elle accepte à contrecœur que sa mère l’inscrive à un concours de beauté."
   },
   "release_dates": [
@@ -315,6 +316,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

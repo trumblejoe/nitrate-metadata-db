@@ -78,6 +78,7 @@
     "uk": "Срібна стріла — трилер 1976 року."
   },
   "premise": {
+    "en": "George, a shy publishing executive, boards a train to Chicago expecting a quiet, relaxing trip. He begins a romance with Hilly, an art expert's secretary, and things start to get strange when he sees the expert thrown from the train. It appears the man had evidence that would expose a gang of forgers led by the genteel criminal Devereau. As a witness to the crime, George is thrown off the train too, but he manages to chase it, sometimes by car and sometimes by plane, in the company of Grover, a con man who got him out of the jail where a sheriff had landed him.",
     "fr": "George Caldwell, éditeur, traverse les États-Unis à bord du Transamerica Express, un train qui relie Los Angeles à Chicago. À bord, il va connaître une romance avec Hilly Burns. Après avoir été témoin du meurtre du patron de Hilly et accusé du meurtre de l'agent Bob Sweet du FBI, George fait la connaissance du voleur/filou Grover Muldoon qui l'aide à sauver Hilly.",
     "pt": "George, tímido executivo do ramos de livros, toma o trem com destino a Chicago, na expectativa de uma viagem sossegada e relaxante. Ele inicia um romance com Hilly, secretária de um especialista em arte, e as coisas começam a ficar estranhas quando presencia o especialista ser expelido do comboio. Ao que tudo indica, o sujeito possuía provas que exporiam uma quadrilha de falsificadores, liderada pelo gentil criminoso Devereau. Testemunha do crime, George é atirado para fora do trem, mas consegue persegui-lo ora por automóvel ora por avião, tendo por companhia o vigarista Grover que o tirara da prisão onde fora parar graças a um xerife."
   },
@@ -360,6 +361,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

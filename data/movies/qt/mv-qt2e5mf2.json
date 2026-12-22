@@ -90,6 +90,7 @@
     "uk": "«Троє чоловіків та немовля в люльці» (фр. Trois Hommes Et Un Couffin) — французька кінокомедія 1985 року поставлена режисеркою Колін Серро. Фільм отримав три премії «Сезар», включаючи за найкращий сценарій та найкращий фільм, увійшов до сотні найбільш відвідуваних зарубіжних фільмів радянського прокату (33.5 млн переглядів), був номінований на «Оскара» та «Золотий глобус»"
   },
   "premise": {
+    "en": "Three bachelors, Jacques, Pierre and Michel, live together in a very large apartment in the center of Paris.",
     "fr": "Jacques, Pierre et Michel, trois célibataires, vivent ensemble dans un très grand appartement au centre de Paris."
   },
   "release_dates": [
@@ -373,6 +374,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

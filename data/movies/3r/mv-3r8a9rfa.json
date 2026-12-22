@@ -55,6 +55,7 @@
     "tr": "Othello William Shakespeare'in aynı adlı oyunundan uyarlanan 1965 yapımı bir filmdir. Başrollerde Laurence Olivier, Maggie Smith, Frank Finlay ve Joyce Redman oynamıştır. John Kelek tarafından, 1964-66 yılları arasında, Ulusal Kraliyet Tiyatrosu'nda sahnelenen oyunun film hâlidir. Hatta film için özel dekor yaratmak yerine, sahnede kullanılan dekorların büyütülmüş kopyaları kullanılmıştır. Olivier'i daha önceden destekleyen hiç kimse, 1965 yılına gelindiğinde hayatta değildi. Bu nedenle tam anlamıyla film yapacak büyük miktarda para bulmak mümkün değildi. Olivier Macbeth 'i film yapmak istiyordu fakat filmin ana destekçisi Alexander Korda bir önceki yıl ölmüştü."
   },
   "premise": {
+    "en": "Deceived by Iago, Othello decides to kill his wife, Desdemona.",
     "fr": "Trompé par Iago, Othello décide de tuer sa femme Desdémone."
   },
   "runtime_minutes": 165,
@@ -318,6 +319,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

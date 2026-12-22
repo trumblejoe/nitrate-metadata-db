@@ -48,6 +48,7 @@
     "sv": "Tungviktarna (originaltitel: Heavyweights) är en amerikansk långfilm från år 1995 i regi av Steven Brill."
   },
   "premise": {
+    "en": "When school lets out for the summer, Gerald Garner (Aaron Schwartz) is sent by his parents to Camp Hope, a weight-loss camp for obese boys. Although he is worried at first, Gerry makes friends easily at the camp and learns that it is actually a lot of fun and not nearly as bad as he thought. He also discovers that the camp's management hides the most fattening food so that the boys can lose weight more easily.",
     "fr": "Un garçon obèse est envoyé dans un centre spécial pour personnes de son acabit mais doit faire face dès son arrivée à un entraîneur physique quelque peu dérangé. Avec ses amis, il décide de ne pas se laisser faire.",
     "pt": "Como a escola termina para o verão, Gerald Garner (Aaron Schwartz) é enviado por seus pais para o Acampamento Esperança, um acampamento para meninos obesos perderem peso. Apesar de preocupante, em primeiro lugar, Gerry faz amigos facilmente no acampamento e aprende que é realmente muito divertido e não será quase tão mau como ele pensa. Ele também descobre que a direção do acampamento esconde as comidas mais calóricas para que os meninos possam perder peso mais facilmente."
   },
@@ -307,6 +308,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

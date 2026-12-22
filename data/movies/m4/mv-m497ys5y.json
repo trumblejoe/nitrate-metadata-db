@@ -61,6 +61,7 @@
     "tr": "49. Paralel, 1941 Birleşik Krallık yapımı dramatik savaş filmidir. Özgün adı 49th Parallel olan film ABD'de The Invaders (Türkçesi: İstilâcılar), İngiltere'de Forty-Ninth Parallel alternatif adlarıyla da gösterime sunuldu. 'Propaganda Sineması' nın tipik örneklerinden biridir."
   },
   "premise": {
+    "en": "During World War II, a German submarine sinks a ship near the Canadian coast. It immediately attempts a strategic retreat toward Hudson Bay, but is spotted and bombed. Six surviving German sailors find themselves alone in the vast expanse of Canada. They must cross the country and reach the still-neutral United States, in the hope of escaping the continent and returning to Nazi Germany.",
     "fr": "Pendant la Seconde Guerre mondiale, un sous-marin allemand coule un navire près des côtes canadiennes. Aussitôt, il tente un repli stratégique vers la baie d'Hudson mais il est repéré et bombardé. Six marins allemands survivants se retrouvent seuls sur le gigantesque territoire canadien. Ils doivent traverser le pays, rejoindre les États-Unis encore neutres, et espérer ainsi s'échapper du continent pour retourner en Allemagne nazie."
   },
   "release_dates": [
@@ -289,6 +290,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

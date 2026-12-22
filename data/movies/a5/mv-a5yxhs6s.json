@@ -102,6 +102,7 @@
     "sv": "Don Juans äventyr är en amerikansk film från 1948 i regi av Vincent Sherman. Filmen tilldelades en Oscar för bästa kläddesign."
   },
   "premise": {
+    "en": "Don Juan de Mañara, a figure who recalls both the Don Juan legend and its probable inspiration, Miguel de Mañara, is a Spanish gentleman. After causing a romantic scandal that wrecks a marriage of convenience imposed by the queen, he is expelled and returns to the Spanish court.\n\nBack in his homeland, Don Juan takes a post as fencing master at the Royal College of Noble Guards, which restores him in everyone's eyes and wipes the details of his dark past from memory. But given his quarrelsome nature, it isn't long before trouble finds him again.",
     "es": "Don Juan de Mañara (una referencia al mito de Don Juan y a su probable inspirador, Miguel de Mañara) es un caballero español que después de provocar un escándalo amoroso que da al traste con un matrimonio de conveniencia impuesto por la reina, es expulsado, regresando a la corte de España.\n\nDe nuevo en su patria, don Juan se emplea como un maestro de esgrima en el Real Colegio de Guardias Nobles, lo que le rehabilita a los ojos de todos y borra del recuerdo los detalles de su oscuro pasado. Pero dado su carácter pendenciero los problemas no tardan en llegar de nuevo.",
     "fr": "Au XVIIe siècle, don Juan part sauver la reine Margaret."
   },
@@ -358,6 +359,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

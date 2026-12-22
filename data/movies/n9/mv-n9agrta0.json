@@ -43,6 +43,7 @@
     "zh": "《大衛王》（英語：King David） 是一部1985年由Bruce Beresford執導的美國電影，講述以色列第二任國王大衛王的故事，並由李察·基爾飾演主演大衛王一角。"
   },
   "premise": {
+    "en": "Toward the end of the 11th century BC, David slays the giant Goliath. As a sign of gratitude, Saul, the king of Israel, gives him the hand of his daughter Michal, but David eventually falls from his favor. He takes refuge among the Philistines, before becoming king and capturing Jerusalem.",
     "fr": "Vers la fin du XIe siècle av. J.-C., David terrasse Goliath le géant. En signe de gratitude, Saül, le roi d'Israël, lui donne la main de sa fille Mikhal, mais finit par le mettre en disgrâce. David trouve refuge chez les Philistins, avant de devenir roi et de prendre Jérusalem.",
     "pt": "No final do século XI a.C., Davi derrota Golias, o gigante. Em agradecimento, Saul, o rei de Israel, dá-lhe a mão da filha, mas acaba por desonrá-lo. Davi encontra refúgio entre os filisteus, antes de tornar-se rei e tomar Jerusalém."
   },
@@ -345,6 +346,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

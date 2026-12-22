@@ -73,6 +73,7 @@
     "sv": "Flykten till Athena (engelska: Escape to Athena) är en brittisk krigsfilm från 1979 i regi av George P. Cosmatos."
   },
   "premise": {
+    "en": "During World War II, a camp for Allied prisoners of war on a Greek island is run by Major Otto Hecht, an anti-Nazi Austrian who used to be an art dealer. The prisoners are put to work digging up archaeological treasures, officially destined for Germany, though the Major actually sells the finest pieces on the black market. The prisoners are well treated, but they nevertheless join forces with the Greek resistance to seize the camp and attack a monastery that has been turned into a secret missile-launching base. They will have the help of a brothel madam.",
     "fr": "Pendant la Seconde Guerre mondiale, sur une île en Grèce, un camp de prisonniers de guerre alliés est dirigé par le major Otto Hecht, un Autrichien anti-nazi auparavant marchand d'art. Le travail des prisonniers consiste à déterrer des trésors archéologiques, normalement destinés à l'Allemagne, mais dont les plus belles pièces sont en fait revendues au marché noir par le Major. Les prisonniers sont bien traités mais s'allient néanmoins avec la résistance grecque pour prendre le camp et attaquer un monastère transformé en base secrète de lancement de missiles. Ils vont être aidés par une tenancière de bordel."
   },
   "release_dates": [
@@ -337,6 +338,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

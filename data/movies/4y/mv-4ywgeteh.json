@@ -46,6 +46,7 @@
     "uk": "«Втікачі» (фр. Les Fugitifs) — французька кінокомедія за участю комічного дуета П'єр Рішар і Жерар Депардьє. Фільм знято у 1986 Франсісом Вебером. У 1989 ідею фільму запозичено в США, де Вебер зняв цей же фільм з таким же сюжетом, але з американськими акторами та під назвою «Три втікачі»."
   },
   "premise": {
+    "en": "Jean Lucas (Gérard Depardieu), an ex-convict arrested for the armed robbery of fourteen banks, is released after five years in prison. He is determined to change his ways and lead an honest life, though Commissioner Duroc (Maurice Barrier) has his doubts. Once out, Lucas sells the jewels that were returned to him on his release, then goes to a bank to deposit the check the jeweler gave him.",
     "es": "Jean Lucas (Gerard Depardieu), un antiguo presidiario, arrestado por el robo de catorce bancos a mano armada, es liberado después de cinco años en prisión. Jean Lucas está decidido a \"cambiar\" y llevar una vida honrada, lo que no deja de ser cuestionado por el Comisario Duroc (Maurice Barrier). Cuando sale de prisión, vende las joyas que le devolvieron cuando salió de la cárcel, luego va a un banco para depositar el cheque que recibió del joyero.",
     "fr": "Jean Lucas (Gérard Depardieu), repris de justice pour de nombreux braquages de banques, est libéré après cinq ans de prison. Lucas est bien décidé à « se ranger » et à mener une vie honnête, ce qui ne manque pas de laisser dubitatif le commissaire Duroc (Maurice Barrier). À sa sortie de prison, il vend les bijoux qui lui ont été restitués lors de sa levée d'écrou, puis se rend dans une banque pour y déposer le chèque qu'il a reçu du bijoutier."
   },
@@ -322,6 +323,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

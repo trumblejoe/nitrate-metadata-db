@@ -98,6 +98,7 @@
     "uk": "«Коли світи зіштовхнуться» (англ. When Worlds Collide) — науково-фантастичний фільм 1951 року американського режисера Рудольфа Мате, знятий на основі однойменного роману 1932 року. Отримав премію Оскар 1952 року за найкращі спеціальні ефекти."
   },
   "premise": {
+    "en": "According to the calculations of Professor Bronson in Cape Town, the planet Bellus is hurtling toward Earth. Alerted by Bronson, Professor Hendron of the New York observatory confirms the prediction: less than eight months remain before the inevitable collision with Bellus, which is twelve times larger than Earth, and the end of the world is near. Yet the incredulous United Nations refuses to take any action. With funding from the banker Sydney Stanton, a small group led by Hendron decides to build a spaceship and colonize Zyra, a satellite of Bellus whose atmosphere is similar to Earth's and which should survive the impact between the two planets. If this interplanetary \"Noah's Ark\" is finished in time, forty men and women, drawn by lot from a pool of selected candidates (engineers, technicians, farmers and so on), will be able to escape the catastrophe and carry on the human race on Zyra.",
     "fr": "D'après les calculs du professeur Bronson du Cap, la planète Bellus fonce vers la Terre. Alerté par le savant, le professeur Hendron de l'observatoire de New York confirme ses prévisions : il reste moins de huit mois avant l'inévitable collision avec Bellus, douze fois plus grosse que la Terre, et la fin du monde est proche. Pourtant les Nations unies, incrédules, refusent d'engager la moindre action. Grâce aux capitaux du banquier Sydney Stanton, un petit groupe dirigé par Hendron décide alors de construire un vaisseau spatial afin de coloniser le satellite de Bellus, Zyra, dont l'atmosphère est similaire à celle de la Terre et qui devrait réchapper du choc entre la Terre et Bellus. Si cette « Arche de Noé spatiale » interplanétaire est achevée à temps, quarante hommes et femmes, tirés au sort parmi des profils sélectionnés (ingénieurs, techniciens, agriculteurs, etc.), pourront échapper à la catastrophe et perpétuer l'espèce sur Zyra."
   },
   "runtime_minutes": 81,
@@ -341,6 +342,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

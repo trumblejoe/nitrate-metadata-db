@@ -120,6 +120,7 @@
     "zh": "《親愛的，我把孩子縮小了》是一部1989年的美國科幻喜劇電影，由迪士尼影業所製作，也是喬·強斯頓的首部指導作品。由李克·莫拉尼斯、馬特·福里爾、瑪西婭·史墜斯曼和克莉絲汀·薩瑟蘭所主演。劇情大致為一名科學家所發明的縮小機器意外將他、和鄰居們的孩子縮小到四分之一英吋後、他無意間將這些孩子們和垃圾一起放到車道上，這四名縮小的孩子們必須冒險穿過他自家的後院回到家中。"
   },
   "premise": {
+    "en": "Wayne Szalinski is an eccentric scientist. He has turned his house into a veritable laboratory, to the despair of his neighbors, the Thompsons, who can no longer stand the daily noise of his welding equipment. Szalinski's latest invention is a machine that can miniaturize matter, which he keeps in his attic, away from his wife Diane and their two children, Amy and Nick.",
     "fr": "Wayne Szalinski est un savant excentrique. Il a transformé sa maison en véritable laboratoire au grand désespoir de ses voisins, les Thompson, qui ne supportent plus le bruit quotidien du poste à souder. La dernière invention de Szalinski est une machine capable de miniaturiser la matière qu'il garde dans son grenier, à l'écart de sa femme Diane et de leurs deux enfants, Amy et Nick."
   },
   "release_dates": [
@@ -490,6 +491,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

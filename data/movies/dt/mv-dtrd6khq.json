@@ -68,6 +68,7 @@
     "uk": "Регтайм бенд Олександра (англ. Alexander's Ragtime Band) — американський мюзикл режисера Генрі Кінга 1938 року."
   },
   "premise": {
+    "en": "In San Francisco in 1915, Roger Grant scandalizes the high society he comes from by choosing to pursue popular music rather than serious music.",
     "fr": "En 1915 à San Francisco, Roger Grant scandalise la bonne société dont il est issu en souhaitant poursuivre la musique populaire plutôt que la musique sérieuse."
   },
   "runtime_minutes": 108,
@@ -337,6 +338,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -57,6 +57,7 @@
     "uk": "Джейн Ейр (англ. Jane Eyre) — американсько-британсько-французький фільм 1996 року, створений Франко Дзефіреллі за однойменним романом Шарлотти Бронте. У головних ролях Шарлотта Генсбур і Вільям Герт."
   },
   "premise": {
+    "en": "Jane Eyre is an orphan, rejected by an aunt who mistreated her, who ends up in a boarding school in England at a time when living conditions there are terrible.\n\nShe spends ten years of her life there before becoming governess to Adèle, the ward of Mr. Rochester, a mysterious man to whom Jane is drawn. As a sincere love very slowly grows between them, a terrible secret comes to light and seems to hang over the mansion.",
     "fr": "Jane Eyre est une enfant orpheline, rejetée par sa tante, qui la maltraitait, et se retrouve dans un pensionnat d'Angleterre, où à l'époque les conditions de vie sont terribles.\n\nElle y passera dix années de sa vie, avant de devenir la préceptrice d'Adèle, la protégée de M. Rochester, homme mystérieux, qui attirera Jane. À mesure que naît entre eux, très lentement, un amour sincère, un terrible secret se fait jour et semble peser sur le château.",
     "pt": "Jane Eyre é uma jovem órfã que, depois de ser muito maltratada por sua tia, vai viver em um colégio interno. Anos depois, ela sai do colégio e começa a trabalhar como governanta na casa do sr. Rochester, o que muda sua vida para sempre."
   },
@@ -350,6 +351,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

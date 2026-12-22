@@ -65,6 +65,7 @@
     "uk": "«Голуб» (англ. The Dove) — американська мелодрама режисера Роланда Веста 1927 року. Фільм одержав премію «Оскар» за найкращу роботу художника-постановника."
   },
   "premise": {
+    "en": "Don José falls in love with Dolores, but she rejects him, as her true love is Johnny Powell. Unwilling to accept this and bent on getting rid of his rival, Don José accuses Powell of murder, and Powell is arrested and later sentenced to death. In exchange for her beloved's freedom, Dolores agrees to marry Don José.",
     "pt": "Don José se apaixona por Dolores, porém ela o rejeita, pois seu verdadeiro amor é Johnny Powell. Inconformado, visando se livrar de seu rival, Don José acusa Powell de assassinato, sendo ele preso e posteriormente condenado a morte. Em troca da liberdade de seu amado, Dolores aceita se casar com Don José."
   },
   "runtime_minutes": 90,
@@ -320,6 +321,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

@@ -85,6 +85,7 @@
     "zh": "《辦公室大狂殺》（英語：The Belko Experiment）是一部2016年美國恐怖電影，由葛格·麥克林執導，詹姆斯·岡恩編劇并與彼得·沙佛朗共同製作。影片由小约翰·加拉赫、托尼·戈德溫、安卓·亞霍娜、約翰·C·麥金利、梅朗妮·狄亞茲、喬許·布雷納和迈克尔·鲁克主演，講述了哥伦比亚波哥大貝爾科工業80名美國员工的故事，一天他們上班时被鎖在大樓裡，一個神秘的聲音宣布他們必須開始自相殘殺，否則後果自行負責。"
   },
   "premise": {
+    "en": "In a large, isolated office building in Bogotá, Colombia, a workday like any other begins for the employees of the company Belko. But the building is suddenly sealed, and a mysterious voice comes over its loudspeakers. The voice presents the 83 American expatriates with a crucial dilemma: they must kill one another within a set time. If they refuse, they will each die at random.",
     "fr": "Dans un grand building isolé de tout à Bogotá en Colombie, une journée de travail ordinaire comme toutes les autres commence pour les employés de l'entreprise Belko. Pourtant, le bâtiment est soudainement scellé et une mystérieuse voix surgit des haut-parleurs du bâtiment. La voix soumet un dilemme crucial aux 83 expatriés américains : ils doivent s'entretuer dans un temps imparti. S'ils refusent, ils mourront chacun de manière aléatoire.",
     "pt": "Tudo corria bem nas Indústrias Belko, mais um dia normal de trabalho. No entanto, tudo muda repentinamente para os funcionários da empresa quando eles descobrem que, na verdade, são cobaias humanas e que terão que seguir as ordens de uma misteriosa voz, que se anuncia apenas através dos alto-falantes instalados no prédio, mesmo que isso signifique matar os colegas de trabalho para sobreviver."
   },
@@ -390,6 +391,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

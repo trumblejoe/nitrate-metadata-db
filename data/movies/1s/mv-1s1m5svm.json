@@ -79,6 +79,7 @@
     "uk": "«Сім днів у травні» (англ. Seven Days in May) — американський політичний трилер про близьке майбутнє. Вийшов на екрани у 1964 році."
   },
   "premise": {
+    "en": "In 1970, the Cold War is still a major security and political problem, leading US President Jordan Lyman to sign a nuclear disarmament treaty with the Soviet Union. But the treaty's subsequent ratification by the US Senate sets off a wave of discontent, particularly among Lyman's political opponents and the military, who believe the Russians can't be trusted. Lyman's popularity sinks to its lowest point as riots break out in front of the White House. Later, a doctor warns the president that he has a dangerous heart condition. Lyman cheerfully ignores the warning, too busy and beleaguered to take the two weeks of vacation he has been ordered to take.",
     "fr": "En 1970, la guerre froide reste un problème sécuritaire et politique majeur, ce qui conduit le président américain Jordan Lyman à signer un traité de désarmement nucléaire avec l'Union soviétique. Cependant, la ratification ultérieure du traité par le Sénat américain produit une vague de mécontentement, en particulier parmi l'opposition politique de Lyman ainsi que parmi les militaires, qui pensent qu'on ne peut pas faire confiance aux Russes. La popularité de Lyman atteint son niveau le plus bas alors que des émeutes éclatent devant la Maison-Blanche. Plus tard, un médecin avertit le président qu'il souffre d'un dangereux problème cardiaque, ce qu'il ignore allègrement, étant trop occupé et assiégé pour prendre les deux semaines de vacances qui lui ont été ordonnées.",
     "pt": "O Coronel Martin 'Jiggs' Casey suspeita que o General James Mattoon Scott planeja um golpe contra o governo norte-americano porque o Presidente Jordan Lyman assinou um tratado de paz com a União Soviética. Encontrar as evidências esbarram na burocracia, erros humanos e mortes acidentais, até que o Senador Raymond Clark, preso pelo ambicioso general em uma base militar do Texas, consegue escapar com os documentos do plano. O presidente, então, recorre ao Coronel Martin Casey para desbaratar a conspiração e prender os culpados."
   },
@@ -385,6 +386,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

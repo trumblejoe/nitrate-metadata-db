@@ -83,6 +83,7 @@
     "sv": "Slaktaren (franska: Le boucher) är en fransk thrillerfilm från 1970, regisserad av Claude Chabrol."
   },
   "premise": {
+    "en": "In Trémolat, in the Périgord, the wedding of the schoolteacher Léon Hamel and a young woman from the village is being celebrated. Among the guests are the teacher's young colleague Hélène Davile, who is also the head of the school, and Paul Thomas, known as \"Popaul\", the village butcher.",
     "fr": "À Trémolat, dans le Périgord, on célèbre le mariage de l'instituteur Léon Hamel avec une jeune femme du village. Parmi les invités de la cérémonie, la jeune collègue de l'enseignant, Hélène Davile, qui est également la directrice de l'établissement scolaire, et Paul Thomas, surnommé « Popaul », le boucher du village."
   },
   "runtime_minutes": 94,
@@ -278,6 +279,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

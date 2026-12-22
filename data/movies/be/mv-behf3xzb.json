@@ -79,6 +79,7 @@
     "ru": "«Высший балл» (англ. The Perfect Score) — фильм-ограбление американо-немецкого производства."
   },
   "premise": {
+    "en": "High school student Kyle (Chris Evans) needs a high SAT score to get into the architecture program of his choice at Cornell University. He constantly compares himself to his older brother, Larry (Matthew Lillard), who now lives above their parents' garage. Kyle's best friend, Matty (Bryan Greenberg), wants a high score so that he can go to the same college as his girlfriend, but he is an underachiever who has already done poorly on his PSAT. Both believe that the SAT is standing in the way of their futures.",
     "fr": "Un groupe de six adolescents décide de voler les résultats du test SAT. Ils ont chacun une raison qui leur est propre de vouloir voler ces résultats mais visent tous un même but : accéder à l'université de leur choix.",
     "pt": "O filme gira em torno de estudante de escola superior Kyle (Chris Evans) , que precisa de uma alta pontuação no SAT para entrar em seu programa preferido arquitetura na Universidade Cornell. Ele constantemente se compara a seu irmão mais velho Larry (Matthew Lillard), que está agora a viver acima da garagem de seus pais. O melhor amigo de Kyle, Matty (Bryan Greenberg), quer obter uma pontuação elevada para que ele possa ir para o mesmo colégio como sua namorada, mas ele é um fracassado, que já havia recebido uma pontuação baixa em seu PSAT. Ambos acreditam que o SAT é que estava no caminho de seus futuros."
   },
@@ -370,6 +371,10 @@
     },
     "overview.ru": {
       "source": "wikipedia:ru"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

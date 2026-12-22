@@ -52,6 +52,7 @@
     "sv": "Min middag med André (engelska: My Dinner with Andre) är en amerikansk dramakomedi från 1981 i regi av Louis Malle."
   },
   "premise": {
+    "en": "Wally, an unsuccessful New York playwright, reluctantly agrees to have dinner at a smart restaurant with Andre, an old acquaintance who is also a playwright. Andre tells him about the various mystical experiences he has had in recent years in hippie communities in Poland, Scotland and Tibet. Little by little, the monologue becomes a genuine conversation between the two writers, who exchange views on death, love, the place and role of theater, and the meaning of life in our Western societies.",
     "fr": "Wally, un dramaturge new-yorkais sans succès, accepte à contre-cœur de dîner dans un restaurant chic avec Andre, une vieille connaissance également dramaturge. Andre lui raconte alors les différentes expériences mystiques qu'il a connues ces dernières années en Pologne, en Écosse et au Tibet dans des communautés hippies. Peu à peu, le monologue devient une véritable conversation entre les deux auteurs, qui échangent leur point de vue sur la mort, l'amour, la place et le rôle du théâtre et le sens de la vie dans nos sociétés occidentales.",
     "pt": "Dois velhos amigos de personalidades opostas, um realista e outro sonhador, jantam juntos num caríssimo restaurante francês em Manhattan. Após anos sem se encontrarem, o ator e o diretor teatral discutem filosoficamente temas como teatro experimental, a natureza do teatro, assim como a natureza da realidade, e estranhas experiências de vida."
   },
@@ -310,6 +311,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

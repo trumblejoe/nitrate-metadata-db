@@ -92,6 +92,7 @@
     "tr": "In Which We Serve, Noël Coward ve David Lean’in yönettiği 1942 Birleşik Krallık yapımı vatanseverlik savaş filmidir. II. Dünya Savaşı sırasında Bilgi Bakanlığı'nın yardımı ile yapıldı. Girit Savaşı sırasında battığındaki HMS Kelly destroyerinin komutanı olan Kaptan Lord Louis Mountbatten'in kahramanlıklarından ilham aldı."
   },
   "premise": {
+    "en": "This is the story of a warship, the British destroyer HMS Torrin, from the laying of her keel before Britain and France jointly declare war on Germany to her destruction in German air attacks. Clinging to an inflatable life raft, the survivors look back on their past lives.",
     "fr": "C'est l'histoire d'un bâtiment de guerre, le destroyer britannique HMS Torrin, depuis sa mise en chantier avant la déclaration de guerre conjointe de la Grande-Bretagne et de la France à l'Allemagne, jusqu'à sa destruction à la suite des attaques aériennes allemandes. Les survivants, accrochés à un bateau de sauvetage pneumatique, se souviennent de leur vie passée.",
     "pt": "O contratorpedeiro Torrin resiste bravamente a um ataque das potências do Eixo, porém precisa retornar às praias inglesas para reparos. De volta à ativa, ele participa da retirada de Dunquerque e acaba por soçobrar em Creta, vitimado pelo inimigo. Enquanto aguardam socorro, os sobreviventes revelam porque e para quem continuam a lutar."
   },
@@ -390,6 +391,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

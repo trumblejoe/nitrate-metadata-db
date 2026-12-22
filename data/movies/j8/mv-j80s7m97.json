@@ -54,6 +54,7 @@
     "uk": "«Караваджо» (англ. Caravaggio) — британський художній фільм 1986 року режисера Дерека Джармена, знятий за мотивами життя італійського художника Караваджо."
   },
   "premise": {
+    "en": "The film explores the love triangle between Caravaggio, Lena and Ranuccio. Caravaggio was in the habit of using people from the street, drunkards and prostitutes, as models for his religious paintings.",
     "fr": "Le film s'intéresse au triangle amoureux entre Caravage, Lena et Rannuccio. Caravage avait l'habitude de prendre pour modèles de ses tableaux religieux des gens de la rue, ivrognes et prostituées."
   },
   "release_dates": [
@@ -354,6 +355,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -43,6 +43,7 @@
     "zh": "《危機》（瑞典語：Kris）是一部1946年的瑞典电影，由英格玛·伯格曼執導並編劇。這部電影是伯格曼擔任導演的第一部長片，劇本由他本人撰寫，改編自列克·費舍爾的丹麥廣播劇《Moderhjertet》。"
   },
   "premise": {
+    "en": "Jenny, who owns a beauty salon in Stockholm, arrives in a small provincial town to reclaim her daughter Nelly, now 18 years old, whom she had entrusted at birth to another woman, Ingeborg Johnson... Ingeborg, who has just discovered that she is seriously ill, lives modestly by giving a few piano lessons and renting a room to Ulf, a young veterinarian who is in love with Jenny.",
     "fr": "Jenny, patronne d'un institut de beauté à Stockholm, arrive dans une petite ville de province pour récupérer sa fille Nelly, maintenant âgée de 18 ans, qu'elle avait confiée à une autre femme, Ingeborg Johnson, dès sa naissance... Celle-ci, qui vient de découvrir qu'elle est gravement malade, vit modestement, de quelques cours de piano et en louant une chambre à Ulf, un jeune vétérinaire amoureux de Jenny."
   },
   "runtime_minutes": 93,
@@ -293,6 +294,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

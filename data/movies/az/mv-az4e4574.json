@@ -58,6 +58,7 @@
     "uk": "«Taxidermia» (укр. Таксидермія) — угорський сюрреалістичний комедійно-драматичний фільм жахів 2006 року, режисером та співавтором якого є Дьєрдь Пальфі. Міжнародне копродукція Угорщини, Австрії та Франції, фільм представляє метафоричний соціально-політичний переказ історії Угорщини від Другої світової війни до наших днів."
   },
   "premise": {
+    "en": "An anthology film about three generations of the same family: the grandfather is an officer, the father is a \"sport eater\" obsessed with success, and the son is a taxidermist obsessed with immortality.",
     "fr": "Taxidermie est un film à sketches racontant l'histoire de trois générations d'une même famille : le grand-père est officier, le père est un \"sportif de la bouffe\" obsédé par le succès et le fils est un taxidermiste obsédé par l'immortalité."
   },
   "release_dates": [
@@ -320,6 +321,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

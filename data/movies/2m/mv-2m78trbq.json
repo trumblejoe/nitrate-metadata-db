@@ -54,6 +54,7 @@
     "zh": "《校园蓝调》（Varsity Blues）是一部1999年美国運動片，由布莱恩·罗宾斯执导，讲述了一支来自虚构德克萨斯小镇高中橄榄球队的经历。尽管评论褒贬不一，该片美国国内票房大卖，北美首映周末票房排名第一，成为一部邪典电影。"
   },
   "premise": {
+    "en": "A football team and its authoritarian coach go through a tumultuous season. The players must cope with the pressures of adolescence and of their football-obsessed community, all while dealing with a tough coach.",
     "es": "Sigue a un equipo de fútbol y a su entrenador autoritario a través de una temporada tumultuosa. Los jugadores deben lidiar con las presiones de la adolescencia y su comunidad obsesionada al fútbol mientras tienen a un entrenador duro.",
     "fr": "À West Canaan, petite ville du Texas, l'équipe de football américain du lycée local est reine. Et la défaite est interdite."
   },
@@ -322,6 +323,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

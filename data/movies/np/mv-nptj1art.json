@@ -70,6 +70,7 @@
     "uk": "«Я ніколи не співав своєму батькові» («I Never Sang for My Father») — американський кінодрама 1970 року, знята режисером Гілбертом Кейтсом."
   },
   "premise": {
+    "en": "Gene Garrison, a teacher in New York, announces that he is going to get married and move to California. His mother approves of his decision, but warns him that it could have a bad effect on his father, who grows more bitter by the day. On the eve of the wedding, his mother dies, and Gene has to help the old man through this difficult time. The question is: will the two of them, who have always been distant from each other, manage to accept one another?",
     "fr": "La relation complexe entre un homme vieillissant et son fils qui, en dépit des années et de l'invalidité de son père, reste sous l'emprise de celui-ci",
     "pt": "Gene Garrison, professor em Nova Iorque, anuncia que vai casar-se e passar a viver na Califórnia. A mãe aprova sua decisão, mas o adverte de que isso poderia ter um efeito negativo em seu pai, que está cada dia mais amargo. Às vésperas do casamento, a mãe morre e Gene precisa ajudar o velho a atravessar aquela fase difícil. A questão é: os dois conseguirão aceitar-se mutuamente, eles que sempre foram distantes um do outro?"
   },
@@ -284,6 +285,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

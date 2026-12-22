@@ -70,6 +70,7 @@
     "uk": "Відкрите море (англ. Open Water) — американський трилер жахів про виживання 2003 року."
   },
   "premise": {
+    "en": "Susan and Daniel set off on vacation to the Caribbean. Once there, they decide to board a boat with other passengers to go scuba diving on a reef. When the dive is over, all the tourists return to the vessel except Susan and Daniel, and neither crew nor passengers notice on the journey back. The couple are left to their fate in the middle of the sea, in shark-infested waters.",
     "es": "Susan y Daniel salen de vacaciones rumbo al Caribe. Una vez en el lugar deciden abordar un bote, junto a otros pasajeros, para practicar buceo en un arrecife. Realizada la exploración, todos los turistas retornan a la nave excepto Susan y Daniel, sin que los tripulantes y pasajeros se dieran cuenta en el viaje de retorno. La pareja es dejada a su suerte en medio del mar en un sitio infestado de tiburones.",
     "fr": "Susan Watkins et Daniel Kintner, écrasés par le travail, s'apprêtent à prendre un repos bien mérité dans un hôtel au bord d'une plage des Bahamas. Leur séjour démarre, prometteur, bien que la tension dans leur couple soit déjà présente.",
     "pt": "Casal de mergulhadores amadores em excursão é esquecido em alto-mar. Conforme eles percebem que o resgate não virá, a tensão aumenta, assim como os tubarões ao redor."
@@ -352,6 +353,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

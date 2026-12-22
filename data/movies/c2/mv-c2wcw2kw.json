@@ -54,6 +54,7 @@
     "uk": "Справедливий суд — американський кримінальний трилер 1995 року, режисером якого став Арне Глімчер, а в головних ролях — Шон Коннері та Лоренс Фішберн. Він заснований на однойменному романі Джона Катценбаха."
   },
   "premise": {
+    "en": "Paul Armstrong (Sean Connery), a distinguished Harvard academic and opponent of the death penalty, is approached by an elderly woman who begs him to take up the defense of her grandson, Bobby Earl Ferguson (Blair Underwood), sentenced to death for the kidnapping, rape and murder of 11-year-old Joanie Shriver.\n\nIt seems obvious that the young man is the victim of a miscarriage of justice compounded by the anti-Black conservatism of the Southern states. But the statements of another inmate, serial killer Blair Sullivan (Ed Harris), will have dramatic consequences.",
     "fr": "Opposant à la peine capitale, Paul Armstrong (Sean Connery), éminent docteur à l'université Harvard, est abordé par une dame âgée le priant de prendre la défense de son petit-fils Bobby Earl Ferguson (Blair Underwood), condamné à la peine de mort pour l'enlèvement, le viol et le meurtre de Joanie Shriver, 11 ans.\n\nIl semble évident que le jeune condamné est victime d'une bavure judiciaire conjuguée au conservatisme anti-noirs des États du Sud. Mais les déclarations du tueur en série Blair Sullivan (Ed Harris), autre détenu, vont avoir des conséquences dramatiques.",
     "pt": "Um conceituado professor de Harvard (Sean Connery), que não advoga há 25 anos e é contra a pena de morte, é convencido, após uma relutância inicial, em tentar obter provas que provem a inocência de um jovem negro, que está no corredor da morte acusado de ter estuprado e assassinado de forma extremamente brutal uma jovem. À medida que ele investiga uma série de revelações surpreendentes vem à tona."
   },
@@ -326,6 +327,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

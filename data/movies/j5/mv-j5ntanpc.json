@@ -68,6 +68,7 @@
     "zh": "《捍衛真相》（英語：The Company You Keep）是一部2012年美國政治驚悚片，由勞勃·瑞福自導自演，改編自尼爾·戈登的暢銷同名小說。電影講述一個單身爸爸、人權律師，曾是極左翼激進團體「地下氣象人」的成員。當身份被一位年輕記者揭露時，不得不過著逃亡的生活。"
   },
   "premise": {
+    "en": "Jim Grant is a lawyer who has recently lost his wife and lives alone with his eleven-year-old daughter. His past resurfaces and disrupts his hitherto quiet life when Benjamin Shepard, a young journalist, starts investigating him following the arrest of Sharon Solarz, a former member of the protest group Weather Underground.",
     "fr": "Jim Grant est un avocat, ayant récemment perdu sa femme, et qui vit seul avec sa fille de onze ans. Il voit son passé ressurgir et troubler son existence jusque-là tranquille quand Benjamin Shepard, un jeune journaliste, se met à enquêter sur lui, à la suite de l'arrestation de Sharon Solarz, ancienne membre du groupe contestataire Weather Underground."
   },
   "release_dates": [
@@ -381,6 +382,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

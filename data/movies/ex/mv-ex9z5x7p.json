@@ -64,6 +64,7 @@
     "zh": "《毕业会考》（羅馬尼亞語：Bacalaureat）是一部2016年克里斯蒂安·蒙久编剧并执导的罗马尼亚电影，Adrian Titieni主演。获得2016年戛纳电影节最佳导演奖。"
   },
   "premise": {
+    "en": "Romeo, a doctor living in a Transylvanian town, and his wife have pinned great hopes on their daughter Eliza going to university abroad. An excellent student, she still has to pass her baccalaureate, but the day before the exam she is assaulted. Her father is approached to help a patient get a transplant, and that patient can in turn help his daughter obtain her diploma. Corruption is endemic in Romania, but as bad luck would have it, the police are about to learn of these illegal arrangements.",
     "fr": "Vivant dans une ville de Transylvanie, Romeo, médecin, et sa femme, ont mis de grands espoirs en leur fille Eliza pour qu'elle puisse faire des études supérieures à l'étranger. Excellente élève, elle doit encore passer son baccalauréat, mais la veille de l'examen elle est agressée. Son père est approché pour favoriser une greffe pour un patient qui peut par ricochet aider sa fille à obtenir le diplôme. La corruption est endémique en Roumanie, mais par malchance, la police va être au courant de ces arrangements hors-la-loi."
   },
   "runtime_minutes": 128,
@@ -315,6 +316,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -50,6 +50,7 @@
     "tr": "Sarı Otomobil (The Yellow Rolls Royce) 1964 yapımı bir İngiliz filmidir. Film aynı arabanın kullanıldığı birbirini izleyen üç değişik hikâyeyi anlatmaktadır. Hikâyeler İkinci Dünya Savaşı öncesi ve ilk yıllarında geçer ve o dönemin atmosferini yansıtır. Yönetmen Antony Asquith’tir. Film çok güçlü kadrosuyla dikkati çeker"
   },
   "premise": {
+    "en": "From the 1930s to the beginning of the Second World War, a yellow Rolls-Royce bears witness to three illicit love affairs among its successive occupants.",
     "fr": "Des années 1930 jusqu’au début de la Seconde Guerre mondiale, une Rolls-Royce jaune est témoin de trois histoires d'amour illégitime de ses occupants successifs."
   },
   "runtime_minutes": 122,
@@ -288,6 +289,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

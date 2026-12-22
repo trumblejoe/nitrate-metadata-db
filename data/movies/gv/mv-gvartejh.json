@@ -40,6 +40,7 @@
     "ko": "스토리(Kahaani, Story)는 인도에서 제작된 수조이 고쉬 감독의 2012년 드라마, 스릴러 영화이다. 비드야 발란 등이 주연으로 출연하였다."
   },
   "premise": {
+    "en": "Vidya Bagchi (Vidya Balan), a pregnant software engineer living in London, travels to Kolkata in search of her missing husband. With the help of a policeman, Satyoki Sinha (Parambrata Chatterjee), she soon discovers that her husband is unknown at the National Data Center (NDC), where he was supposed to be working. However, the company's head of human resources tells them that he closely resembles one of its former employees, Milan Damji, whose file is kept in the company's old offices.",
     "fr": "Vidya Bagchi (Vidya Balan), ingénieure en informatique enceinte vivant à Londres, part pour Calcutta à la recherche de son mari disparu. Aidée d'un policier, Satyoki Sinha (Parambrata Chatterjee), elle découvre bientôt que son époux est inconnu du National Data Center (NDC) censé l'employer. Cependant, la DRH de la société leur indique qu'il ressemble beaucoup à un de leurs ex-salariés, Milan Damji dont le dossier est conservé dans d'anciens bureaux de l'entreprise."
   },
   "release_dates": [
@@ -236,6 +237,10 @@
     },
     "overview.ko": {
       "source": "wikipedia:ko"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

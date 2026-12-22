@@ -80,6 +80,7 @@
     "uk": "Армія одинака (англ. Army of One, англ. Joshua Tree) — американський бойовик 1993 року."
   },
   "premise": {
+    "en": "Having given up motor racing after a bad blow on the track, Wellman Santee drives a huge truck across the Mojave Desert. His cargo: superb sports cars, all of them stolen! Everything would be going perfectly for Santee and his friend Eddie if a meticulous motorcycle cop didn't pull them over. The encounter turns to tragedy. Eddie falls to the ground, struck down by a bullet. A split second later, the police officer collapses, executed as well. The only witness is Santee. Seriously wounded, he is unjustly given a long prison sentence for the murder. While being transferred to a high-security prison, he gives his guards the slip...",
     "fr": "Ayant abandonné la compétition automobile après un coup dur sur un circuit, Wellman Santee conduit un énorme camion à travers le désert mojave. Il transporte de superbes voitures de sport... volées ! Tout irait pour le mieux pour Santee et son ami Eddie si un motard méticuleux ne les interceptait. L'affaire tourne au drame. Eddie tombe à terre, foudroyé par une balle. Une fraction de seconde après, le policier s'effondre, exécuté lui aussi. Seul témoin, Santee. Gravement blessé, Santee écope injustement d'une lourde peine de prison pour ce meurtre. Lors de son transfert dans une prison de haute sécurité, il échappe à la vigilance de ses gardes..."
   },
   "runtime_minutes": 93,
@@ -322,6 +323,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -63,6 +63,7 @@
     "sv": "Fruarna i Stepford (originaltitel: The Stepford Wives) är en amerikansk film från 1975 i regi av Bryan Forbes och manus av William Goldman, efter romanen Fruarna i Stepford från 1972 av Ira Levin."
   },
   "premise": {
+    "en": "In the small town of Stepford, the women are completely submissive to their lazy husbands: they happily take care of all the household chores and show a glaring lack of intelligence, while the men make all the decisions. Troubled by this state of affairs, Joanna and her friend Bobbie start to investigate. They have plenty of surprises ahead of them.",
     "fr": "Dans la petite ville de Stepford, les femmes sont entièrement soumises à leurs paresseux maris : elles s'occupent volontiers de toutes les tâches ménagères et font preuve d'un manque flagrant d'intelligence, alors que les hommes prennent toutes les décisions. Joanna (Katharine Ross) et son amie Bobbie (Paula Prentiss), s'inquiétant de cet état de fait, commencent à mener l'enquête. Elles ne sont pas au bout de leurs surprises."
   },
   "runtime_minutes": 110,
@@ -313,6 +314,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

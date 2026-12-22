@@ -61,6 +61,7 @@
     "uk": "Робін Гуд (англ. Robin Hood) — британський фільм 1991 року."
   },
   "premise": {
+    "en": "England, the twelfth century. With King Richard away on crusade, the Norman lord Folcanet and his men tyrannize the Saxons. Robert Hode, Earl of Huntingdon, organizes the resistance with a band of Saxon rebels hiding in the forest. He will call himself Robin Hood.",
     "fr": "Au XIIe siècle, en Angleterre. Le seigneur normand Folcanet et ses hommes exercent leur tyrannie sur les Saxons en l'absence du roi Richard, parti en croisade. Robert Hode, comte de Huntingdon, va organiser la résistance avec un groupe de Saxons rebelles cachés dans la forêt. Il se fera appeler Robin des Bois."
   },
   "release_dates": [
@@ -338,6 +339,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

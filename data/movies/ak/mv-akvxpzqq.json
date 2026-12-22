@@ -37,6 +37,7 @@
     "uk": "Сахара — американський бойовий воєнний фільм 1943 року, режисера Золтана Корди, з Гамфрі Боґартом у ролі американського командира танка в Лівії, який разом із жменькою солдатів союзників намагається захистити ізольовану криницю з обмеженим запасом води від батальйону лівійського Африканського корпусу під час Кампанії в Західній пустелі Другої світової війни."
   },
   "premise": {
+    "en": "In 1942, a small detachment of American soldiers joins the British Eighth Army in North Africa to gain experience. During a battle, the Americans are ordered by radio to retreat, and the only way out of the enemy's encirclement is south, through the Libyan desert. Traveling in an M3 tank named Lulubelle, they are joined along the way by a group of British soldiers in the same situation, a Sudanese sergeant with his Italian prisoner, and a German airman they have shot down. The search for water becomes their priority, and they find it trickling in drops in the ruins of Bir Acroma. But a thirsty German detachment means to take it.",
     "fr": "Pendant la campagne d'Afrique, un petit groupe de soldats alliés retranché dans une oasis résiste de manière acharnée aux assauts d'une division allemande assoiffée.",
     "pt": "Em 1942 um pequeno destacamento de soldados americanos uniu-se ao 8º Exército Britânico no Norte da África para ganhar experiência. Durante uma batalha, o destacamento americano é informado por rádio a retirar-se, e o único caminho livre do cerco inimigo é pelo sul, pelo deserto líbio. Utilizando um M3 - chamado de Lulubelle, se juntam a eles no caminho um grupo de soldados ingleses na mesma situação, assim como um sargento sudanês com seu prisioneiro italiano e um aviador alemão derrubado por eles. A busca por água torna-se prioridade para eles, que encontram gotas escorrendo nas ruínas de Bir Acroma. Porém um destacamento alemão sedento tem a intenção de toma-lo."
   },
@@ -258,6 +259,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

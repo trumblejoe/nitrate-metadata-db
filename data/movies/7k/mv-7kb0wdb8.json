@@ -55,6 +55,7 @@
     "zh": "《馬爾梅第戰役》（英語：Saints and Soldiers）是一部2003年的戰爭劇情片，由瑞安·利托執導，利托和亞當·阿貝爾製作，大致改编自突出部之役期間馬爾梅迪大屠殺之後发生的事情，讲述由柯賓·阿爾瑞德、亞歷山大·波林斯基、賴瑞·貝格比和彼得·荷頓主演的四名美國士兵將一名擁有重要情報的英國飛行員送回盟軍前線的故事。"
   },
   "premise": {
+    "en": "In December 1944, the German army pushes into the forests of the Ardennes. American prisoners are massacred. Corporal Nathan Greer and his friend Gordon Gunderson are among the survivors. Five Allied soldiers, four Americans and an Englishman, must cross the German lines to the Malmedy area to deliver a message of the utmost importance that only the Englishman knows.",
     "fr": "En décembre 1944, l'armée allemande pénètre dans les forêts des Ardennes. Des prisonniers américains sont massacrés. Le caporal Nathan Greer et son ami Gordon Gunderson font partie des rescapés du massacre. Cinq soldats alliés, quatre Américains et un Anglais, doivent traverser les lignes allemandes jusqu'aux environ de Malmedy pour aller délivrer un message de la plus haute importance que seul l'Anglais connaît."
   },
   "runtime_minutes": 88,
@@ -282,6 +283,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

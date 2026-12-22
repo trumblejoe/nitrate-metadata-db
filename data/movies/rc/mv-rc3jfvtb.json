@@ -92,6 +92,7 @@
     "uk": "Дракула: Князь пітьми (англ. Dracula: Prince of Darkness) — англійський фільм жахів 1966 року."
   },
   "premise": {
+    "en": "Even after Count Dracula's destruction at the hands of Dr. Van Helsing (in the film Horror of Dracula), his legend still terrifies the local people. Young couples on vacation in the Carpathian Mountains are advised by locals to give up their plans, because a curse lies hidden deep in the forest. Taking this for mere superstition, the travelers ignore the warning and set off into the unknown. Abandoned by their coachman in the middle of the forest, they come to a castle.",
     "fr": "Deux couples s'aventurent en Transylvanie. Malgré le tabou qui règne chez les autochtones, les aventuriers se retrouvent contraints de s'arrêter dans un mystérieux château. Il s'agit du château du comte Dracula, qu'on croyait disparu à jamais.",
     "pt": "Mesmo depois que o conde Drácula foi destruído pelo dr. Van Helsing (no filme Horror of Dracula), sua lenda ainda amedronta a população local. Jovens casais em férias na região dos montes Cárpatos são aconselhados por moradores a desistir de seus planos, pois uma maldição vive escondida no interior da floresta. Julgando tratar-se de mera superstição, os viajantes ignoram o aviso e partem em direção ao desconhecido. Abandonados pelo cocheiro em plena floresta, eles chegam a um castelo."
   },
@@ -370,6 +371,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"
