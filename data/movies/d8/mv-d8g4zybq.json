@@ -233,6 +233,9 @@
     "vi": "Bố già phần III (tiếng Anh: The Godfather Part III) là một bộ phim hình sự sản xuất năm 1990, đây là phần 3 và cũng là phần cuối cùng của loạt phim Bố già (The Godfather) do Mario Puzo, Francis Ford Coppola viết kịch bản và đạo diễn bởi Francis Coppola. Tập phim này là đoạn kết cho câu chuyện về Michael Corleone, một bố già Mafia tìm cách hợp pháp hóa cho đế chế tội ác của ông ta. Bố già phần III cũng đề cập tới một số chi tiết liên quan đến sự kiện có thực về cái chết của Giáo hoàng Gioan Phaolô I và vụ phá sản của Ngân hàng Banco Ambrosiano những năm 1981-1982. Bộ phim có sự tham gia của các ngôi sao Al Pacino, Diane Keaton, Talia Shire, Andy Garcia, Bridget Fonda và Sofia Coppola.",
     "zh": "《教父3》（英語：The Godfather Part III，港台译《教父第三集》）是一部1990年的美國黑幫電影，是繼1974年《教父2》之後十六年的1990年才上映的《教父》三部曲完結篇。本片由法蘭西斯·柯波拉再次執導，劇情完整敘述第二代教父麥可·柯里昂的後段人生，並且影射兩項真實事件─1978年，教宗若望·保祿一世驟逝；1982年，義大利安保信银行案（Banco Ambrosiano scandal）。安保信是建立在意大利的一家银行，被发现从事为政治家提供献金，为黑手党提供洗钱服务，为梵蒂冈提供金融管道资助东欧天主教反对派，以及资助尼加拉瓜桑迪诺武装阵线等。该银行主席罗伯托·卡尔维Roberto Calvi在调查的高潮时被发现被吊死在伦敦黑兄弟桥下。由艾爾·帕西諾、安迪·賈西亞和蘇菲亞·柯波拉等主演。"
   },
+  "premise": {
+    "pt": "A história do filme começa em 1979, com um breve flashback sobre os momentos trágicos da Família Corleone. Michael Corleone está com 59 anos de idade e ainda se sente culpado pelo desenrolar dos acontecimentos. Seu irmão adotivo, Tom Hagen, está morto. A propriedade dos Corleone em Lago Tahoe está abandonada. Michael e Kay haviam se divorciado em 1959 e ela ficou com a custódia dos dois filhos, Anthony e Mary. Michael retorna a Nova Iorque, onde usa sua energia e poder para restaurar sua dignidade e reputação."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -264,6 +267,16 @@
     "thriller",
     "mystery"
   ],
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Godfather 3 logo.svg",
+      "license": "Public domain",
+      "author": "Paramount Pictures",
+      "width": 613,
+      "height": 557
+    }
+  ],
   "collection": {
     "name": {
       "ar": "ثلاثية العراب",
@@ -291,6 +304,17 @@
       "tmdb": "230",
       "wikidata": "Q3225260"
     }
+  },
+  "content_ratings": {
+    "BR": "14",
+    "DE": "16",
+    "FR": "U",
+    "GB": "15",
+    "JP": "R15+",
+    "KR": "19",
+    "MX": "B-15",
+    "NL": "16",
+    "US": "R"
   },
   "external_ids": {
     "imdb": "tt0099674",
@@ -426,7 +450,12 @@
     {
       "source": "wikidata",
       "id": "Q202326",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-22"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Godfather 3 logo.svg",
+      "retrieved": "2026-12-22"
     },
     {
       "source": "wikipedia:ar",
@@ -521,7 +550,7 @@
     {
       "source": "wikipedia:pt",
       "id": "The Godfather Part III",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-22"
     },
     {
       "source": "wikipedia:ru",
@@ -566,6 +595,33 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -583,6 +639,9 @@
     },
     "genres": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -664,6 +723,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.pt": {
+      "source": "wikipedia:pt"
     },
     "release_dates": {
       "source": "wikidata"
