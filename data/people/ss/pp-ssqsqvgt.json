@@ -1,0 +1,32 @@
+{
+  "id": "pp-ssqsqvgt",
+  "name": {
+    "en": "Jerry Lane"
+  },
+  "gender": "male",
+  "external_ids": {
+    "imdb": "nm3161604",
+    "wikidata": "Q141629745"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q141629745",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
