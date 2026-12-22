@@ -116,6 +116,8 @@ class Importer(
     private val commons = Commons(http)
     private val tvMaze = TvMaze(http)
     private val byTvMaze = numberedByTvMazeItems(root)
+    private val ends = seriesEnds(root)
+    private val tvMazeIds = tvMazeIds(root)
     private val today = LocalDate.now(ZoneOffset.UTC).toString()
     private val data = root.resolve("data")
     private val existing = validate(root).database
@@ -168,15 +170,20 @@ class Importer(
         println("Series $item, $name")
 
         val episodeIds = wikidata.query("SELECT ?item WHERE { ?item wdt:P179 wd:$item; wdt:P31/wdt:P279* wd:Q1983062 }")
-        val episodes = wikidata.entities(episodeIds)
+        val end = ends[item]
+        val episodes = wikidata.entities(episodeIds).filterValues { ep -> end == null || ep.times("P577").mapNotNull { it.day() }.minOrNull().let { it == null || it <= end } }
         prefetchReferences(listOf(e) + episodes.values, listOf("P136", "P449", "P272", "P495", "P364", "P161", "P57", "P58", "P170", "P86", "P162", "P4908"))
         prefetchSummaries(listOf(e) + episodes.values)
 
-        val language = originalLanguage(e) ?: return note("$item ($name): no original language on Wikidata, skipped")
+        // A series Wikidata says little about, linked to TVmaze by hand: what's missing comes from there.
+        val linked = tvMazeIds[item]?.let { id -> tvMaze.show(id)?.let { id to it } }
+        fun fromTvMaze(key: String) { p.from(TVMAZE, key); p.record(TVMAZE, linked!!.first) }
+
+        val language = originalLanguage(e)?.also { p.wd("original_language") } ?: linked?.second?.language?.also { fromTvMaze("original_language") } ?: return note("$item ($name): no original language on Wikidata, skipped")
         val title = titles(e, language, p, "title") ?: return note("$item ($name): no title in its original language ($language), skipped")
         val overview = overviews(e, p)
         val wikidataSeasons = seasons(item, name, episodes.values)
-        val list = if ("en" in editions) episodeList(e, name, item) else null
+        val list = if ("en" in editions) episodeList(e, name, item)?.until(end) else null
         val slots = reconcile(item, name, wikidataSeasons, episodes, list?.seasons.orEmpty()) { list?.usedForNumbering = true }
         val placedItems = slots.values.flatten().mapNotNull { it.item }.toSet()
         val unplaced = episodes.size - placedItems.size
@@ -282,6 +289,7 @@ class Importer(
         }
 
         val firstAired = (e.times("P580") + e.times("P577")).mapNotNull { it.day() }.minOrNull()?.also { p.wd("first_aired") }
+            ?: linked?.second?.premiered?.also { fromTvMaze("first_aired") }
         val lastAired = e.times("P582").mapNotNull { it.day() }.maxOrNull()?.also { p.wd("last_aired") }
         val status = when {
             lastAired != null -> SeriesStatus.ENDED
@@ -293,7 +301,7 @@ class Importer(
         val fresh = Series(
             id = seriesId,
             title = title,
-            originalLanguage = language.also { p.wd("original_language") },
+            originalLanguage = language,
             aliases = aliases(e, title).also { if (it.isNotEmpty()) p.wd("aliases") },
             overview = overview,
             premise = premises(e, p, series = true),
@@ -311,7 +319,8 @@ class Importer(
             genres = genres(e, item).also { if (it.isNotEmpty()) p.wd("genres") },
             tags = genreTags(e),
             runtimeMinutes = runtime(e)?.also { p.wd("runtime_minutes") },
-            externalIds = externalIds(e, Kind.SERIES, mapOf("tvdb" to "P4835", "tmdb" to "P4983", "imdb" to "P345", "anidb" to "P5646", "tvmaze" to "P8600"), p),
+            externalIds = externalIds(e, Kind.SERIES, mapOf("tvdb" to "P4835", "tmdb" to "P4983", "imdb" to "P345", "anidb" to "P5646", "tvmaze" to "P8600"), p)
+                .let { ids -> if (TVMAZE in ids || linked == null) ids else ids + (TVMAZE to linked.first).also { fromTvMaze("external_ids.tvmaze") } },
             credits = credits(e, p, cast = true, guests = false, "P170" to Role.CREATOR, "P57" to Role.DIRECTOR, "P58" to Role.WRITER, "P86" to Role.COMPOSER, "P162" to Role.PRODUCER),
             episodes = uniqueEpisodeIds(freshEpisodes, old?.id ?: seriesId, item, name),
             orderings = orderings,
@@ -575,6 +584,11 @@ class Importer(
         /** Specials (season 0), each with the article it came from, in page order. */
         val specials: List<Pair<WpEpisode, String>> = emptyList(),
     ) {
+        /** The list without what aired after [end] (see [seriesEnds]). */
+        fun until(end: String?): EpisodeList? =
+            if (end == null) this
+            else EpisodeList(page, seasonsUntil(end, seasons) { it.aired }, seasonPages, specials.filter { (row, _) -> row.aired.let { it == null || it <= end } }).takeIf { it.seasons.isNotEmpty() }
+
         /** Set when a season's numbering, or the specials, came from the list rather than Wikidata. */
         var usedForNumbering = false
 

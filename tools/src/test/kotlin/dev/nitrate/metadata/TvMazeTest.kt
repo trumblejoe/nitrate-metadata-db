@@ -65,4 +65,11 @@ class TvMazeTest {
         assertNull(tvMazeTitle("Capítulo 3"))
         assertEquals("Winter Is Coming", tvMazeTitle("Winter Is Coming"))
     }
+
+    @Test
+    fun `a show's language and first day are read, and the hand-made links to shows`() {
+        assertEquals(TvMazeShow("ja", "2019-02-01"), tvMazeShow("""{"id":5,"language":"Japanese","premiered":"2019-02-01"}"""))
+        assertEquals(TvMazeShow(null, null), tvMazeShow("""{"id":5,"language":null,"premiered":""}"""))
+        assertEquals(mapOf("Q1" to "72"), tvMazeIds("# about\nseries Q1  72  # Lamp Post\nseries Q2\n"))
+    }
 }
