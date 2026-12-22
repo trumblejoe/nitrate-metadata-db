@@ -61,6 +61,9 @@
     "sv": "Doc Martin är en brittisk TV-serie från 2004 producerad av ITV Studios. Den består av tio säsonger med totalt 79",
     "zh": "《怪醫馬丁博士》（英语：Doc Martin）是一部有关医疗的英国电视连续喜剧，马丁·克伦斯 (Martin Clunes) 饰演主角全科医生马丁·埃林咸 ( Docter Martin Ellingham)。本剧集由杜明尼·明格拉（Dominic Minghella）[1] 根据马丁·班福德（Martin Bamford）医生在2000 年的喜剧电影《拯救恩典》(Saving Grace) [2] 中的角色所创作。故事设定是一个虚构的海滨村庄波特温（Portwenn），拍摄地点位于英国康沃尔郡风景优美的打渔小镇艾萨克港，而大部分室内场景在当地的谷仓里摄制。"
   },
+  "premise": {
+    "en": "Dr Martin Ellingham (Martin Clunes), a brilliant and successful vascular surgeon at Imperial College London, develops haemophobia – a fear of blood – forcing him to stop practising surgery. He obtains a post as the sole general practitioner (GP) in the sleepy Cornish village of Portwenn, where he had spent childhood holidays with his Aunt Joan (Stephanie Cole), who owns a local farm. Upon arriving in Portwenn – where, to his frustration, the locals address him as \"Doc Martin\" – he finds the surgery in chaos and inherits an incompetent receptionist, Elaine Denham (Lucy Punch). In series 2–4, she is replaced by Pauline Lamb (Katherine Parkinson), a new receptionist, and later also a phlebotomist. In Series 5, Morwenna Newcross (Jessica Ransom) takes up the post."
+  },
   "type": "scripted",
   "status": "ended",
   "first_aired": "2004-09-02",
@@ -77,6 +80,16 @@
   ],
   "runtime_minutes": 50,
   "homepage": "https://www.itv.com/hub/doc-martin/26104",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Doc Martin logo.png",
+      "license": "Public domain",
+      "author": "Unknown author Unknown author",
+      "width": 300,
+      "height": 169
+    }
+  ],
   "external_ids": {
     "imdb": "tt0408381",
     "tmdb": "2430",
@@ -2007,6 +2020,11 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Doc Martin logo.png",
+      "retrieved": "2026-12-22"
+    },
+    {
       "source": "wikipedia:ar",
       "id": "دكتور مارتن",
       "retrieved": "2026-12-12"
@@ -2029,12 +2047,12 @@
     {
       "source": "wikipedia:en",
       "id": "Doc Martin",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-22"
     },
     {
       "source": "wikipedia:en",
       "id": "List of Doc Martin episodes",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-22"
     },
     {
       "source": "wikipedia:fi",
@@ -2126,6 +2144,9 @@
     "homepage": {
       "source": "wikidata"
     },
+    "images": {
+      "source": "wikimedia-commons"
+    },
     "last_aired": {
       "source": "wikidata"
     },
@@ -2185,6 +2206,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:en"
     },
     "runtime_minutes": {
       "source": "wikidata"
