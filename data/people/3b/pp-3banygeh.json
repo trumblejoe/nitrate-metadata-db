@@ -1,0 +1,40 @@
+{
+  "id": "pp-3banygeh",
+  "name": {
+    "en": "Simon Shackleton",
+    "ru": "Саймон Шеклтон"
+  },
+  "gender": "male",
+  "external_ids": {
+    "imdb": "nm0787132",
+    "tmdb": "112022",
+    "wikidata": "Q111288691"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q111288691",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.ru": {
+      "source": "wikidata"
+    }
+  }
+}
