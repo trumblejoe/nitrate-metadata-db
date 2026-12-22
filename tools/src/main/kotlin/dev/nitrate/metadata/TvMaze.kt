@@ -112,6 +112,7 @@ fun fillTvMaze(root: Path, http: Http = Http(), only: Set<String> = emptySet()):
 
     val today = LocalDate.now().toString()
     val byTvMaze = numberedByTvMazeItems(root)
+    val withSpecials = specialsFromTvMazeItems(root)
     var built = 0
     var added = 0
     var summarised = 0
@@ -128,6 +129,7 @@ fun fillTvMaze(root: Path, http: Http = Http(), only: Set<String> = emptySet()):
             episodesFromTvMaze(current, listed, record).also { if (it != null) { built++; added += it.episodes.size } }
         } else {
             val whole = withTvMazeSeasons(current, current, listed, record, s.externalIds[WIKIDATA] in byTvMaze) { println("${s.id}: $it") }
+                .let { if (s.externalIds[WIKIDATA] in withSpecials) withTvMazeSpecials(it, current, listed, record) else it }
             if (whole !== current) added += whole.episodes.size - current.episodes.size
             summariesFromTvMaze(whole, listed, record).also { (_, n) -> if (n > 0) { summarised++; summaries += n } }.first.takeIf { it !== current }
         } ?: return@forEach

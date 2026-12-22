@@ -28,9 +28,43 @@ internal fun seriesEnds(text: String): Map<String, String> =
 internal fun seriesEnds(root: Path): Map<String, String> =
     root.resolve("imports/numbering/ends.txt").let { if (it.exists()) seriesEnds(it.readText()) else emptyMap() }
 
-/** [seasons] without those that began after [end]. */
-internal fun <T> seasonsUntil(end: String?, seasons: Map<Int, List<T>>, aired: (T) -> String?): Map<Int, List<T>> =
-    if (end == null) seasons else seasons.filterValues { season -> season.mapNotNull(aired).minOrNull().let { it == null || it <= end } }
+/** [seasons] up to the first that began after [end]: a later one without dates goes too. */
+internal fun <T> seasonsUntil(end: String?, seasons: Map<Int, List<T>>, aired: (T) -> String?): Map<Int, List<T>> {
+    if (end == null) return seasons
+    val next = seasons.filterValues { season -> season.mapNotNull(aired).minOrNull()?.let { it > end } == true }.keys.minOrNull() ?: return seasons
+    return seasons.filterKeys { it < next }
+}
+
+/** The series (Wikidata items) that take their specials from TVmaze when Wikipedia's list gives none: imports/numbering/tvmaze-specials.txt. */
+internal fun specialsFromTvMazeItems(root: Path): Set<String> =
+    root.resolve("imports/numbering/tvmaze-specials.txt").let { if (it.exists()) listItems(it.readText()).toSet() else emptySet() }
+
+/** A special shorter than this many minutes is a short made for the web or between seasons. */
+private const val SHORT_SPECIAL = 15
+
+/**
+ * [fresh] with TVmaze's significant specials as season 0, in the order they aired, when it has none
+ * of its own. One with an episode's title is taken to be that episode. Those added earlier ([old])
+ * keep their ids, and stay when TVmaze can't be read ([listed] null).
+ */
+internal fun withTvMazeSpecials(fresh: Series, old: Series?, listed: List<TvMazeEpisode>?, record: EntrySource, ids: () -> String = { newId(Kind.EPISODE) }): Series {
+    val aired = fresh.orderings["aired"] ?: return fresh
+    if (aired.seasons.any { it.number == 0 && it.episodes.isNotEmpty() }) return fresh
+    val known = fresh.episodes.mapTo(hashSetOf()) { it.id }
+    val earlier = old?.orderings?.get("aired")?.seasons?.firstOrNull { it.number == 0 }?.episodes.orEmpty()
+        .mapNotNull { id -> old!!.episodes.firstOrNull { it.id == id } }.filter { it.isFromTvMazeOnly() && it.id !in known }
+    val specials = if (listed == null) earlier else {
+        val idOf = earlier.associate { it.externalIds[TVMAZE] to it.id }
+        listed.filter { t -> t.type == "significant_special" && t.airdate != null && fresh.episodes.none { sameTitle(it, t) } }.sortedBy { it.airdate }.map { t ->
+            val kind = if ((t.runtime ?: SHORT_SPECIAL) < SHORT_SPECIAL) SpecialKind.WEBISODE else SpecialKind.SPECIAL
+            fromTvMaze(t, idOf[t.id.toString()] ?: ids(), fresh.originalLanguage == "en", record.retrieved, kind).let { it.copy(provenance = (it.provenance + ("kind" to Provenance(TVMAZE))).toSortedMap()) }
+        }
+    }
+    if (specials.isEmpty()) return fresh
+    val episodes = (fresh.episodes + specials).associateBy { it.id }
+    val seasons = (aired.seasons.associate { it.number to it.episodes } + (0 to specials.map { it.id })).toSortedMap()
+    return fresh.copy(episodes = episodes.values.toList(), orderings = fresh.orderings + ("aired" to aired.withSeasons(seasons, episodes)), sources = withRecord(fresh, record))
+}
 
 /** The ordering holding the places Wikidata and Wikipedia gave a series' episodes. */
 internal fun Series.listedOrdering(): Ordering? = orderings[LISTED_ORDERING] ?: orderings["aired"]

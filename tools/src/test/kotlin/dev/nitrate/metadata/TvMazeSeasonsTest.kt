@@ -177,5 +177,22 @@ class TvMazeSeasonsTest {
         val seasons = mapOf(1 to listOf("1963-11-23", null), 2 to listOf(null), 27 to listOf("2005-03-26"))
         assertEquals(setOf(1, 2), seasonsUntil("1996-12-31", seasons) { it }.keys)
         assertEquals(seasons, seasonsUntil(null, seasons) { it })
+        assertEquals(setOf(1, 2), seasonsUntil("1996-12-31", seasons + (28 to listOf(null))) { it }.keys)
+    }
+
+    @Test
+    fun `specials come from TVmaze when there are none`() {
+        val s = series(1 to one)
+        val listed = oneListed + tm(8, 1, null, "Winter Night", "2019-12-25", "significant_special") + tm(9, 1, null, "Lantern", "2019-01-08", "significant_special") +
+            tm(10, 1, null, "Making of", "2019-02-01", "insignificant_special") + tm(11, 1, null, "Short", "2019-01-05", "significant_special").copy(runtime = 4)
+        val done = withTvMazeSpecials(s, null, listed, record, ids)
+        val specials = done.season(0).map { id -> done.episodes.first { it.id == id } }
+        assertEquals(listOf("Short" to SpecialKind.WEBISODE, "Winter Night" to SpecialKind.SPECIAL), specials.map { it.title["en"] to it.kind })
+        assertEquals(SpecialPlacement(airsAfterSeason = 1), done.orderings.getValue("aired").specials[specials[1].id])
+        done.assertValid()
+        // Again, or when TVmaze can't be read: the same, with the same ids. And its own specials stay as they are.
+        assertEquals(done, withTvMazeSpecials(s, done, listed, record, ids))
+        assertEquals(done.season(0), withTvMazeSpecials(s, done, null, record, ids).season(0))
+        assertSame(done, withTvMazeSpecials(done, done, listed, record, ids))
     }
 }

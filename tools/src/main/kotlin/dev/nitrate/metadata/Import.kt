@@ -118,6 +118,7 @@ class Importer(
     private val byTvMaze = numberedByTvMazeItems(root)
     private val ends = seriesEnds(root)
     private val tvMazeIds = tvMazeIds(root)
+    private val tvMazeSpecials = specialsFromTvMazeItems(root)
     private val today = LocalDate.now(ZoneOffset.UTC).toString()
     private val data = root.resolve("data")
     private val existing = validate(root).database
@@ -171,7 +172,12 @@ class Importer(
 
         val episodeIds = wikidata.query("SELECT ?item WHERE { ?item wdt:P179 wd:$item; wdt:P31/wdt:P279* wd:Q1983062 }")
         val end = ends[item]
-        val episodes = wikidata.entities(episodeIds).filterValues { ep -> end == null || ep.times("P577").mapNotNull { it.day() }.minOrNull().let { it == null || it <= end } }
+        fun day(ep: WdEntity?) = ep?.times("P577")?.mapNotNull { it.day() }?.minOrNull()
+        val every = wikidata.entities(episodeIds)
+        val everySeason = seasons(item, name, every.values)
+        val wikidataSeasons = seasonsUntil(end, everySeason) { day(every[it]) }
+        val later = (everySeason - wikidataSeasons.keys).values.flatten().toSet()
+        val episodes = if (end == null) every else every.filter { (id, ep) -> id !in later && day(ep).let { it == null || it <= end } }
         prefetchReferences(listOf(e) + episodes.values, listOf("P136", "P449", "P272", "P495", "P364", "P161", "P57", "P58", "P170", "P86", "P162", "P4908"))
         prefetchSummaries(listOf(e) + episodes.values)
 
@@ -182,7 +188,6 @@ class Importer(
         val language = originalLanguage(e)?.also { p.wd("original_language") } ?: linked?.second?.language?.also { fromTvMaze("original_language") } ?: return note("$item ($name): no original language on Wikidata, skipped")
         val title = titles(e, language, p, "title") ?: return note("$item ($name): no title in its original language ($language), skipped")
         val overview = overviews(e, p)
-        val wikidataSeasons = seasons(item, name, episodes.values)
         val list = if ("en" in editions) episodeList(e, name, item)?.until(end) else null
         val slots = reconcile(item, name, wikidataSeasons, episodes, list?.seasons.orEmpty()) { list?.usedForNumbering = true }
         val placedItems = slots.values.flatten().mapNotNull { it.item }.toSet()
@@ -880,6 +885,7 @@ class Importer(
         val listed = tvMaze.episodes(show)
         val item = fresh.externalIds[WIKIDATA]
         val whole = withTvMazeSeasons(fresh, old, listed, record, item in byTvMaze) { note("$item: $it") }
+            .let { if (item in tvMazeSpecials) withTvMazeSpecials(it, old, listed, record) else it }
         return if (listed == null) whole else summariesFromTvMaze(whole, listed, record).first
     }
 
