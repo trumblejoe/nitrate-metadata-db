@@ -1,0 +1,59 @@
+{
+  "id": "pp-m5gdbfxc",
+  "name": {
+    "en": "Larry Owens",
+    "fr": "Larry Owens",
+    "sv": "Larry Owens"
+  },
+  "gender": "male",
+  "birth_place": "Baltimore",
+  "biography": {
+    "en": "Larry Owens is an American comedian, actor, writer, and singer. He received a Lucille Lortel Award and a Drama Desk Award for his leading performance in the off-Broadway musical A Strange Loop. He has acted on television shows including Search Party, High Maintenance, Modern Love and Abbott Elementary."
+  },
+  "external_ids": {
+    "imdb": "nm8699836",
+    "tmdb": "2462879",
+    "wikidata": "Q111952573"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q111952573",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Larry Owens (actor)",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.fr": {
+      "source": "wikidata"
+    },
+    "name.sv": {
+      "source": "wikidata"
+    }
+  }
+}
