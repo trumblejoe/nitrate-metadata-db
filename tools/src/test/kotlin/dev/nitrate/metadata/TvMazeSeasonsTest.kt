@@ -170,4 +170,12 @@ class TvMazeSeasonsTest {
         assertEquals(false, isAnotherSeries(null, null, listOf("1978-03-10")))
         assertEquals(false, isAnotherSeries("1996-09-08", null, listOf(null)))
     }
+
+    @Test
+    fun `a series can end where its revival has an entry of its own`() {
+        assertEquals(mapOf("Q1" to "1996-12-31"), seriesEnds("# about\nseries Q1  1996-12-31  # Lamp Post\nseries Q2\n"))
+        val seasons = mapOf(1 to listOf("1963-11-23", null), 2 to listOf(null), 27 to listOf("2005-03-26"))
+        assertEquals(setOf(1, 2), seasonsUntil("1996-12-31", seasons) { it }.keys)
+        assertEquals(seasons, seasonsUntil(null, seasons) { it })
+    }
 }

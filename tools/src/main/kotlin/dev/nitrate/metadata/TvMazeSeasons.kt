@@ -17,6 +17,21 @@ internal const val LISTED_ORDERING = "as-listed"
 internal fun numberedByTvMazeItems(root: Path): Set<String> =
     root.resolve("imports/numbering/tvmaze.txt").let { if (it.exists()) listItems(it.readText()).toSet() else emptySet() }
 
+/**
+ * The day a series ends here though Wikidata and Wikipedia carry on, by Wikidata item:
+ * imports/numbering/ends.txt ("series Q34316 1996-12-31"). What aired later is another entry's (a
+ * revival with a listing of its own).
+ */
+internal fun seriesEnds(text: String): Map<String, String> =
+    text.lines().mapNotNull { Regex("^\\s*series\\s+(Q[0-9]+)\\s+(\\d{4}-\\d{2}-\\d{2})\\s*$").find(it.substringBefore('#'))?.destructured?.let { (item, day) -> item to day } }.toMap()
+
+internal fun seriesEnds(root: Path): Map<String, String> =
+    root.resolve("imports/numbering/ends.txt").let { if (it.exists()) seriesEnds(it.readText()) else emptyMap() }
+
+/** [seasons] without those that began after [end]. */
+internal fun <T> seasonsUntil(end: String?, seasons: Map<Int, List<T>>, aired: (T) -> String?): Map<Int, List<T>> =
+    if (end == null) seasons else seasons.filterValues { season -> season.mapNotNull(aired).minOrNull().let { it == null || it <= end } }
+
 /** The ordering holding the places Wikidata and Wikipedia gave a series' episodes. */
 internal fun Series.listedOrdering(): Ordering? = orderings[LISTED_ORDERING] ?: orderings["aired"]
 

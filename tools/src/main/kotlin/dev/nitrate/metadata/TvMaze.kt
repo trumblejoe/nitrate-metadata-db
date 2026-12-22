@@ -1,5 +1,6 @@
 package dev.nitrate.metadata
 
+import kotlin.io.path.exists
 import java.nio.file.Path
 import java.time.LocalDate
 import kotlin.io.path.readText
@@ -33,12 +34,36 @@ internal data class TvMazeEpisode(
     val summary: String?,
 )
 
+/** A show's original language (as a tag) and the day it began. */
+internal data class TvMazeShow(val language: String?, val premiered: String?)
+
+internal fun tvMazeShow(body: String): TvMazeShow {
+    val o = DataJson.parseToJsonElement(body).jsonObject
+    fun str(key: String) = o[key]?.let { runCatching { it.jsonPrimitive.contentOrNull }.getOrNull() }
+    // TVmaze names languages in English ("Japanese").
+    val language = str("language")?.let { name -> java.util.Locale.getISOLanguages().firstOrNull { java.util.Locale.of(it).getDisplayLanguage(java.util.Locale.ENGLISH) == name } }
+    return TvMazeShow(language, str("premiered")?.takeIf { Regex("^[0-9]{4}-[0-9]{2}-[0-9]{2}$").matches(it) })
+}
+
+/** TVmaze's shows for series Wikidata gives no TVmaze id, by Wikidata item: imports/numbering/tvmaze-ids.txt ("series Q126960117 72724"). */
+internal fun tvMazeIds(text: String): Map<String, String> =
+    text.lines().mapNotNull { Regex("^\\s*series\\s+(Q[0-9]+)\\s+([1-9][0-9]{0,8})\\s*$").find(it.substringBefore('#'))?.destructured?.let { (item, show) -> item to show } }.toMap()
+
+internal fun tvMazeIds(root: Path): Map<String, String> =
+    root.resolve("imports/numbering/tvmaze-ids.txt").let { if (it.exists()) tvMazeIds(it.readText()) else emptyMap() }
+
 class TvMaze(private val http: Http) {
     /** A show's episodes, specials included, or null if TVmaze has no such show. */
     internal fun episodes(showId: String): List<TvMazeEpisode>? {
         if (!Regex("^[1-9][0-9]{0,8}$").matches(showId)) return null
         val body = http.get("https://api.tvmaze.com/shows/$showId/episodes?specials=1") ?: return null
         return DataJson.parseToJsonElement(body).jsonArray.mapNotNull { parse(it.jsonObject) }
+    }
+
+    /** What TVmaze says of a show itself, or null if it has no such show. */
+    internal fun show(showId: String): TvMazeShow? {
+        if (!Regex("^[1-9][0-9]{0,8}$").matches(showId)) return null
+        return http.get("https://api.tvmaze.com/shows/$showId")?.let(::tvMazeShow)
     }
 
     private fun parse(o: JsonObject): TvMazeEpisode? {

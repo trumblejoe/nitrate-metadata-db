@@ -35,6 +35,8 @@ It writes the entries and everyone they credit into `data/`, lists notes for a p
   - Placeholder titles ("Episode 3", "1. epizód") are dropped, as are labels that only repeat the original title in another language.
   - Genres are matched to `data/genres.json` by name; ones with no match are noted. "Film noir" and "silent film" become style tags (`film_noir`, `silent_film`) credited to Wikidata.
 - Credits are capped at 20 cast members and 10 people per crew role on a series or movie, and 10 guest stars per episode.
+- **A revival with an entry of its own**: Wikidata and Wikipedia count Doctor Who from 1963 to today as one series, where everyone else has three. `imports/numbering/ends.txt` gives the day such a series ends here; what aired later is left out of it. Add a line only when the later series has its own Wikidata item, and import that one after it.
+- **A series Wikidata says too little about** (no original language, no TVmaze id) can be linked to its TVmaze show by hand in `imports/numbering/tvmaze-ids.txt`; its language, first air date and episodes then come from TVmaze, credited to it.
 - **Only the aired order is imported** (and, for series numbered by TVmaze, Wikipedia's count beside it; see below). Other cuts (DVD, streaming versions, fan cuts) are added by people.
 
 ## Notes to look at
