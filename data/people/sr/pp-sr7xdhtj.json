@@ -1,0 +1,36 @@
+{
+  "id": "pp-sr7xdhtj",
+  "name": {
+    "en": "Emma Floria"
+  },
+  "gender": "female",
+  "external_ids": {
+    "imdb": "nm0282998",
+    "tmdb": "2918973",
+    "wikidata": "Q111893751"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q111893751",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
