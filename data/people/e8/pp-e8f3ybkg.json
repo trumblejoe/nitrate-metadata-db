@@ -1,24 +1,42 @@
 {
   "id": "pp-e8f3ybkg",
   "name": {
+    "da": "Robert Morgan",
+    "de": "Robert Morgan",
     "en": "Robert Morgan",
+    "es": "Robert Morgan",
+    "fr": "Robert Morgan",
     "he": "רוברט מורגן",
+    "id": "Robert Morgan",
+    "ja": "ロバート・モーガン",
+    "nb": "Robert Morgan",
+    "nl": "Robert Morgan",
     "ru": "Роберт Морган",
+    "sv": "Robert Morgan",
+    "uk": "Роберт Морґан",
     "zh": "勞勃·摩根"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Bobby Morgan"
+    }
+  ],
   "gender": "male",
+  "birth_place": "Wales",
   "biography": {
     "en": "Robert Morgan is an Australian actor. He was nominated for the 1996 AFI Award for Best Actor in a Supporting Role for his role as Snakey in Life."
   },
   "external_ids": {
     "imdb": "nm0604989",
-    "wikidata": "Q117599007"
+    "tmdb": "75264",
+    "wikidata": "Q7347796"
   },
   "sources": [
     {
       "source": "wikidata",
       "id": "Q117599007",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-21"
     },
     {
       "source": "wikipedia:en",
@@ -30,7 +48,13 @@
     "biography.en": {
       "source": "wikipedia:en"
     },
+    "birth_place": {
+      "source": "wikidata"
+    },
     "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
       "source": "wikidata"
     },
     "external_ids.wikidata": {
@@ -39,16 +63,49 @@
     "gender": {
       "source": "wikidata"
     },
+    "name.da": {
+      "source": "wikidata"
+    },
+    "name.de": {
+      "source": "wikidata"
+    },
     "name.en": {
+      "source": "wikidata"
+    },
+    "name.es": {
+      "source": "wikidata"
+    },
+    "name.fr": {
       "source": "wikidata"
     },
     "name.he": {
       "source": "wikidata"
     },
+    "name.id": {
+      "source": "wikidata"
+    },
+    "name.ja": {
+      "source": "wikidata"
+    },
+    "name.nb": {
+      "source": "wikidata"
+    },
+    "name.nl": {
+      "source": "wikidata"
+    },
     "name.ru": {
       "source": "wikidata"
     },
+    "name.sv": {
+      "source": "wikidata"
+    },
+    "name.uk": {
+      "source": "wikidata"
+    },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
