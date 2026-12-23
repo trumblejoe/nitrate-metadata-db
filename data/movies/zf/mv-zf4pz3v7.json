@@ -116,6 +116,9 @@
     "vi": "Điệp vụ Boston (tiếng Anh: The Departed) là một bộ phim điện ảnh Mỹ thuộc thể loại tội phạm – giật gân – chính kịch ra mắt vào năm 2006 do Martin Scorsese làm đạo diễn, với phần kịch bản do William Monahan viết dựa trên kịch bản Vô gian đạo, tác phẩm ăn khách của điện ảnh Hồng Kông năm 2002. Lấy bối cảnh là thành phố Boston, Massachusetts, bộ phim nói về cuộc đối đầu kịch tính giữa hai điệp viên của cảnh sát và băng đảng gốc Ireland được cài vào tổ chức đối phương để hoạt động.",
     "zh": "《无间行者》（英語：The Departed，新加坡译《双面刑警》，港澳译《无间道风云》，台湾译《神鬼无间》）是美國電影導演馬丁·史柯西斯執導的2006年美國犯罪電影。本片改編自劉偉強跟麥兆輝聯合執導的2002年香港電影《無間道》。主演是李奧納多·狄卡皮歐、麥特·戴蒙、傑克·尼克遜和馬克·華伯格，配角有馬丁·辛、雷·溫斯頓、薇拉·法蜜嘉、安東尼·安德森和亞歷·鮑德溫。"
   },
+  "premise": {
+    "fr": "À Boston, une lutte sans merci oppose la police à la mafia irlandaise dirigée par Frank Costello, parrain des quartiers sud. Ce dernier va racketter une épicerie et repère un enfant, Colin Sullivan. Il lui fait comprendre comment, selon lui, le monde marche."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -157,6 +160,27 @@
     }
   ],
   "homepage": "https://www.warnerbros.com/departed",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "The Departed logo.svg",
+      "license": "Public domain",
+      "author": "Original: Warner Bros. Pictures Vectorization: Logovectorizer",
+      "width": 974,
+      "height": 430
+    }
+  ],
+  "content_ratings": {
+    "BR": "18",
+    "DE": "16",
+    "DK": "15",
+    "FR": "U",
+    "GB": "18",
+    "KR": "15",
+    "MX": "C",
+    "NL": "16",
+    "US": "R"
+  },
   "external_ids": {
     "imdb": "tt0407887",
     "tmdb": "1422",
@@ -286,7 +310,12 @@
     {
       "source": "wikidata",
       "id": "Q172975",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-23"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:The Departed logo.svg",
+      "retrieved": "2026-12-23"
     },
     {
       "source": "wikipedia:ar",
@@ -331,7 +360,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Les Infiltrés",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-23"
     },
     {
       "source": "wikipedia:he",
@@ -428,6 +457,33 @@
     "aliases": {
       "source": "wikidata"
     },
+    "content_ratings.BR": {
+      "source": "wikidata"
+    },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -448,6 +504,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -532,6 +591,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"
