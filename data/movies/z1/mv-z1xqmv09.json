@@ -1,6 +1,7 @@
 {
   "id": "mv-z1xqmv09",
   "title": {
+    "ar": "هيرشي",
     "de": "Hershey",
     "en": "Hershey",
     "es": "Hershey",
@@ -19,7 +20,6 @@
     "uk": "«Херші» (англ. Hershey) — американський біографічний драматичний фільм режисера Марка Вотерса, сценарій до якого написали Шерон Пол і Тімоті Майкл Гейз."
   },
   "premise": {
-    "en": "The film depicts the history of The Hershey Company, built by its founder Milton S. Hershey and his wife Kitty, and the many failures Milton endured before hitting paydirt and building then selling the Lancaster Caramel Company. Milton ultimately builds his Company Town and the Formation of the Milton Hershey School.",
     "es": "La película narra la historia de The Hershey Company, construida por su fundador Milton S. Hershey y su esposa Kitty.",
     "fr": "Dans les années 1880, Milton S. Hershey fonde la Hershey Chocolate Company, avec l'aide de sa femme Catherine, dite \"Kitty\". Ne pouvant avoir d'enfants, le couple fait tout pour aider les orphelins. En 1909, ils créent la Milton Hershey School, qui offre une éducation et un logement gratuits à des orphelins ou enfants défavorisés. Grand philanthrope, Milton Hershey passe sa vie à aider les nécessiteux et lèguera une majeure partie de sa fortune à un trust."
   },
@@ -105,7 +105,7 @@
     {
       "source": "wikidata",
       "id": "Q134545992",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-23"
     },
     {
       "source": "wikipedia:de",
@@ -115,7 +115,7 @@
     {
       "source": "wikipedia:en",
       "id": "Hershey (film)",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-23"
     },
     {
       "source": "wikipedia:es",
@@ -181,9 +181,6 @@
     "overview.uk": {
       "source": "wikipedia:uk"
     },
-    "premise.en": {
-      "source": "wikipedia:en"
-    },
     "premise.es": {
       "source": "wikipedia:es"
     },
@@ -191,6 +188,9 @@
       "source": "wikipedia:fr"
     },
     "release_dates": {
+      "source": "wikidata"
+    },
+    "title.ar": {
       "source": "wikidata"
     },
     "title.de": {
