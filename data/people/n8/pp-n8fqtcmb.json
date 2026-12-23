@@ -77,8 +77,18 @@
   "birth_date": "1945-04-20",
   "birth_place": "Brooklyn",
   "biography": {
-    "en": "Michael Brandon (born Michael Feldman; April 20, 1945) is an American actor. He is known for his role as James Dempsey on the British drama series Dempsey and Makepeace (1985–86) and narrating the American dub of the children's television series Thomas & Friends (2004–12). His theatre credits include the original Broadway production of Does a Tiger Wear a Necktie? (1969), and Jerry Springer in the West End production of Jerry Springer: The Opera (2003–2004)."
+    "en": "Michael Brandon (born Michael Feldman; April 20, 1945) is an American actor. He is known for his role as James Dempsey on the British drama series Dempsey and Makepeace (1985–86) and narrating the American dub of the children's television series Thomas & Friends (2003–2012). His theatre credits include the original Broadway production of Does a Tiger Wear a Necktie? (1969), and Jerry Springer in the West End production of Jerry Springer: The Opera (2003–2004)."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Michael Brandon William Devane Red Alert 1977.jpg",
+      "license": "Public domain",
+      "author": "CBS",
+      "width": 747,
+      "height": 955
+    }
+  ],
   "external_ids": {
     "imdb": "nm0104787",
     "tmdb": "131814",
@@ -91,9 +101,14 @@
       "retrieved": "2026-12-12"
     },
     {
+      "source": "wikimedia-commons",
+      "id": "File:Michael Brandon William Devane Red Alert 1977.jpg",
+      "retrieved": "2026-12-23"
+    },
+    {
       "source": "wikipedia:en",
       "id": "Michael Brandon",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-23"
     }
   ],
   "provenance": {
@@ -117,6 +132,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"
