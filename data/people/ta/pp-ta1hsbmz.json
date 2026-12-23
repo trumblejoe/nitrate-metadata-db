@@ -1,0 +1,40 @@
+{
+  "id": "pp-ta1hsbmz",
+  "name": {
+    "en": "Patrick Kelley"
+  },
+  "gender": "male",
+  "death_date": "1999-10-21",
+  "external_ids": {
+    "imdb": "nm0445967",
+    "tmdb": "1412008",
+    "wikidata": "Q142366017"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q142366017",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "provenance": {
+    "death_date": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
