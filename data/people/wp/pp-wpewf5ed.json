@@ -5,6 +5,7 @@
     "sv": "Tomi Egbowon-Ogunjobi"
   },
   "gender": "female",
+  "birth_date": "1970-07-18",
   "external_ids": {
     "imdb": "nm1714878",
     "wikidata": "Q113333707"
@@ -13,10 +14,13 @@
     {
       "source": "wikidata",
       "id": "Q113333707",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-23"
     }
   ],
   "provenance": {
+    "birth_date": {
+      "source": "wikidata"
+    },
     "external_ids.imdb": {
       "source": "wikidata"
     },
