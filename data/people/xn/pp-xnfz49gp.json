@@ -81,6 +81,16 @@
   "biography": {
     "en": "Thomas Edward Lawrence (16 August 1888 – 19 May 1935) was a British Army officer, archaeologist, diplomat, and writer known for his role during the Arab Revolt and Sinai and Palestine campaign against the Ottoman Empire in the First World War. The breadth and variety of his activities and associations, and Lawrence's ability to describe them vividly in writing, earned him international fame as Lawrence of Arabia, a title used for the 1962 film based on his wartime activities."
   },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Te lawrence.jpg",
+      "license": "Public domain",
+      "author": "Harris & Ewing",
+      "width": 4072,
+      "height": 5162
+    }
+  ],
   "external_ids": {
     "imdb": "nm0493042",
     "tmdb": "14367",
@@ -91,6 +101,11 @@
       "source": "wikidata",
       "id": "Q170596",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Te lawrence.jpg",
+      "retrieved": "2026-12-23"
     },
     {
       "source": "wikipedia:en",
@@ -122,6 +137,9 @@
     },
     "gender": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "name.ar": {
       "source": "wikidata"
