@@ -6,6 +6,7 @@
   },
   "gender": "female",
   "birth_date": "1967",
+  "birth_place": "Roxbury",
   "biography": {
     "en": "DeMane Davis (born 1967 or 1968) is an American film and television director and producer."
   },
@@ -18,7 +19,7 @@
     {
       "source": "wikidata",
       "id": "Q121200066",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-23"
     },
     {
       "source": "wikipedia:en",
@@ -31,6 +32,9 @@
       "source": "wikipedia:en"
     },
     "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
       "source": "wikidata"
     },
     "external_ids.imdb": {
