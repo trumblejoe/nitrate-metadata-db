@@ -1,0 +1,36 @@
+{
+  "id": "pp-3s7fwmqq",
+  "name": {
+    "en": "Jonez Cain"
+  },
+  "gender": "female",
+  "external_ids": {
+    "imdb": "nm4229305",
+    "tmdb": "1209799",
+    "wikidata": "Q122662317"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q122662317",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
