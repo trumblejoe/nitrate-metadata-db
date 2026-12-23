@@ -1,0 +1,36 @@
+{
+  "id": "pp-f5b8gsaf",
+  "name": {
+    "ru": "Роджер Криптон"
+  },
+  "gender": "male",
+  "external_ids": {
+    "imdb": "nm3275516",
+    "tmdb": "1633163",
+    "wikidata": "Q135521350"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q135521350",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.ru": {
+      "source": "wikidata"
+    }
+  }
+}
