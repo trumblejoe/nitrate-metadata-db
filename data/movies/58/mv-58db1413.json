@@ -31,6 +31,7 @@
     "th": "ดอน (อังกฤษ: Don; ฮินดี: डॉन; อูรดู: ڈان) เป็นภาพยนตร์แอ็คชันระทึกขวัญภาษาฮินดีของอินเดียปี ค.ศ. 1978 กำกับโดย จันทระ พาโนฏ เขียนบทโดย สะลีม-จาเวด และอำนวยการสร้างโดย นรีมัน อีรานี ภาพยนตร์เรื่องนี้มี อมิตาภ บัจจัน รับบทนำสองบท ร่วมด้วย ซีนัต อมาน, ปราณ, อิฟเตขาร์, โอม ศิวปุรี และ สัตเยน กัปปู ในบทบาทสมทบ ดนตรีประกอบโดย กัลยาณจี–อานันท์จี และเนื้อร้องโดย อันชาน และ อินทีวัร"
   },
   "premise": {
+    "en": "Don, the leader of an international gang, is hunted down and killed by a police officer, D'Silva, who decides not to tell anyone that Don is dead. When he meets Vijay, Don's exact double, he offers him a deal: Vijay will pass himself off as Don and infiltrate the gang, and in return D'Silva will give him the material help he needs to raise the two children he has taken in. Vijay accepts and succeeds in fooling Don's accomplices. Unfortunately, D'Silva dies. Vijay is left on his own, hunted both by the police and by Don's accomplices, who have finally noticed the switch.",
     "fr": "Don, chef d'un gang international, est traqué puis tué par un officier de police, le commissaire D'Silva. Celui-ci décide de ne révéler à personne la mort de Don. Lorsqu'il rencontre Vijay, parfait sosie de Don, il lui propose un marché. Vijay se fera passer pour Don et infiltrera le gang. En retour, D'Silva apportera à Vijay l'aide matérielle qui lui permettra d'élever les deux enfants qu'il a recueillis. Vijay accepte et parvient à berner les complices de Don. Malheureusement, D'Silva meurt. Vijay se retrouve alors seul, traqué à la fois par la police et par les complices de Don qui ont fini par s'apercevoir de la substitution."
   },
   "runtime_minutes": 175,
@@ -219,6 +220,10 @@
     },
     "overview.th": {
       "source": "wikipedia:th"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

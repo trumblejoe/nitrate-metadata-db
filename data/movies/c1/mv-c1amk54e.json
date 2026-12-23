@@ -65,6 +65,7 @@
     "tr": "South Pacific, Joshua Logan'ın yönettiği romantik müzikal türünde 1958 yapımı bir ABD filmi. Rodgers ve Hammerstein müzikali South Pacific'ten uyarlandı. Başrollerinde Rossano Brazzi, Mitzi Gaynor, John Kerr ve Ray Walston yer aldı."
   },
   "premise": {
+    "en": "On an American-occupied island in the South Pacific, two love stories unfold: between Nellie Forbush, a young Navy nurse, and Emile de Becque, a not-so-young French planter; and between Joseph Cable, a young soldier, and Liat, a native girl.",
     "pt": "O filme mostra as histórias de amor entre Nellie Forbush, uma jovem enfermeira da Marinha, e Emile de Becque, um não tão jovem fazendeiro francês; e Joseph Cable, um jovem soldado, e Liat, uma garota nativa, que se conhecem em uma ilha ocupada pelos estadunidenses no Pacífico Sul."
   },
   "runtime_minutes": 171,
@@ -308,6 +309,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

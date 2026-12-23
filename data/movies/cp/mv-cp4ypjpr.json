@@ -53,6 +53,7 @@
     "sv": "Ishtar är en amerikansk actionkomedi från 1987 i regi av Elaine May."
   },
   "premise": {
+    "en": "Two singer-songwriters dream of being the new Simon and Garfunkel, but they don't have anything like the talent. They end up accepting a gig at a hotel in Morocco and find themselves caught up against their will in a CIA operation in the (imaginary) country of Ishtar.",
     "fr": "Deux auteurs-compositeurs-interprètes rêveraient d'être les nouveaux Simon et Garfunkel, mais ils sont loin d'en avoir le talent. Ils finissent par accepter un engagement dans un hôtel au Maroc et vont se retrouver mêlés contre leur gré à une opération de la CIA dans le pays (imaginaire) d'Ishtar."
   },
   "release_dates": [
@@ -334,6 +335,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

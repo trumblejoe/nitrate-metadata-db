@@ -61,6 +61,7 @@
     "uk": "«Тріумфальна арка» — американський фільм, знятий Enterprise Productions у 1948 році. Фільм був створений Льюїсом Майлстоуном за романом Еріха Марії Ремарка. Кінозірки Інгрід Бергман, Чарльз Бойер і Чарльз Лотон з Луї Калерном."
   },
   "premise": {
+    "en": "On the eve of the Second World War, Ravic, a renowned surgeon, is tortured by Haake, a Gestapo agent. He leaves his country and takes refuge illegally in Paris. There he meets Joan Madou, whom he saves from suicide. They fall in love and make it to the French Riviera. But Ravic is discovered by the police and deported. After several months, however, he manages to return to France.",
     "fr": "À la veille de la Seconde Guerre mondiale, Ravic, un chirurgien de renom, est torturé par Haake, un agent de la Gestapo. Il quitte son pays et se réfugie illégalement à Paris. Il y fait la connaissance de Joan Madou, qu'il sauve du suicide. Ils tombent amoureux l'un de l'autre et parviennent à atteindre la Côte d'azur. Mais Ravic est découvert par la police et extradé. Il parvient cependant à retourner en France après plusieurs mois."
   },
   "runtime_minutes": 120,
@@ -279,6 +280,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

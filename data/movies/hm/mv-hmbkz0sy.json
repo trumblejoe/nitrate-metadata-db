@@ -70,6 +70,7 @@
     "tr": "Aşk Denen Şey, 1993 tarihli bir Peter Bogdanovich filmidir. Başrollerin River Phoenix, Sandra Bullock, Samantha Mathis bulunmaktadır."
   },
   "premise": {
+    "en": "In Nashville, Tennessee, country music is in the blood. The Bluebird Cafe, a bar that never empties, has become a legendary country venue where fans meet for a beer and listen to new talent trying its luck. Being a hit at the Bluebird, in front of a room full of connoisseurs, is an almost guaranteed passport to success. James Wright, a young rebel, pulls it off one night and enchants his audience. Quite the opposite of Miranda Presley, who has rather flunked her audition. But when their eyes meet, the two of them know they will travel the road to glory together.",
     "fr": "À Nashville, Tennessee, on a la musique country dans le sang. Le Bluebird Cafe, un bar qui ne désemplit jamais, est devenu un lieu mythique de la country, où les amateurs se retrouvent pour boire une bière en écoutant les nouveaux talents tenter leur chance. Faire un tabac au Bluebird, devant une salle de connaisseurs, est un passeport quasi assuré pour le succès. James Wright, un jeune rebelle, a réussi son pari ce soir-là en enchantant son auditoire. Tout le contraire de Miranda Presley qui, elle, a plutôt raté son audition. Mais quand les regards de ces deux-là se croisent, ils savent qu'ils vont faire la route ensemble sur le chemin de la gloire…",
     "pt": "Miranda Presley é uma aspirante a cantora/compositora de Nova York, que adora música country e decide ter suas chances em Nashville, Tennessee, onde ela espera se tornar uma estrela. Depois de chegar na cidade da música depois de uma longa viagem de ônibus, Miranda faz o seu caminho para o Bluebird Cafe, um bar local com uma reputação como uma vitrine para novos talentos. A dona do bar, Lucy, tem um brilho para a recém-chegada corajosa e dá-lhe um emprego como garçonete."
   },
@@ -293,6 +294,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

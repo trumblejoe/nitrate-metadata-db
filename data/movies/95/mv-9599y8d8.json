@@ -46,6 +46,7 @@
     "ru": "«Двадцать восемь панфиловцев» — российский художественный фильм Андрея Шальопы и Кима Дружинина о легендарном подвиге советских бойцов при обороне Москвы в 1941 году."
   },
   "premise": {
+    "en": "USSR, late November 1941. Based on journalist Vasily Koroteev's account in the Red Army newspaper Krasnaya Zvezda, published shortly after the Battle of Moscow, this is the story of Panfilov's Twenty-Eight: a group of twenty-eight soldiers from the Red Army's 316th Rifle Division, under the command of General Ivan Panfilov, who for several days halt the advance on Moscow of a column of fifty-four German tanks and the hundreds of infantrymen guarding the flanks of the 11th Panzer Division's armor. Although they are armed only with Mosin-Nagant infantry rifles and DP and PM M1910 machine guns, all useless against tanks, plus RPG-40 anti-tank grenades and PTRD-41 anti-tank rifles, they fight relentlessly, with uncommon bravery and unshakeable devotion, to protect Moscow and their homeland.",
     "fr": "URSS, fin novembre 1941. D'après le récit du journaliste Vassili Koroteïev paru dans le journal de l'Armée rouge, Krasnaïa Zvezda, peu après la bataille de Moscou, voici l'histoire des Vingt-huit de Panfilov, un groupe de vingt-huit soldats de la 316e division de fusiliers de l'Armée rouge, sous le commandement du général Ivan Panfilov, qui a stoppé l'avancée sur Moscou d'une colonne de cinquante-quatre chars allemands et de centaines de fantassins qui gardaient les flancs des chars de la 11e Panzerdivision pendant plusieurs jours. Bien qu'ils ne soient armés que de fusils d'infanterie Mosin-Nagant et de mitrailleuses DP et PM-M1910, tous inutiles contre les chars, de grenades antichars RPG-40 et de fusils antichars PTRD-41, ils se sont battus sans relâche avec une bravoure peu commune et un dévouement inébranlable, pour protéger Moscou et leur patrie."
   },
   "release_dates": [
@@ -275,6 +276,10 @@
     },
     "overview.ru": {
       "source": "wikipedia:ru"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

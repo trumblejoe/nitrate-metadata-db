@@ -66,6 +66,7 @@
     "zh": "《天堂的孩子》（波斯語：بچه‌های آسمان）是1997年伊朗拍的一部家庭戏剧电影，由马基德·马基迪执导。电影的内容是关于一对兄妹的冒险故事，由一双丢失了的鞋子引发。1998年，这部电影被提名为奥斯卡最佳外语片奖。"
   },
   "premise": {
+    "en": "Ali is a nine-year-old boy who lives with his family in a poor neighbourhood of Tehran, Iran. One day he takes his little sister Zahra's shoes to the cobbler to be mended, but loses the parcel on the way home. Back at the house, he doesn't dare say anything to his parents, who are poor and barely have enough money to pay the rent. His sister agrees to keep the secret but refuses to go to school in slippers. So they decide to share Ali's sneakers: Zahra wears them to school in the morning and Ali in the afternoon.",
     "fr": "Ali est un garçon de neuf ans qui habite avec sa famille dans un quartier pauvre de Téhéran, en Iran. Un jour, il va faire réparer les chaussures de sa petite sœur Zahra chez le cordonnier, mais perd le paquet sur le chemin du retour. Rentré à la maison, il n'ose rien dire à ses parents, qui sont pauvres et ont à peine assez d'argent pour payer le loyer. Sa sœur consent à garder le secret, mais refuse d'aller en pantoufle à l'école. Ils décident alors de partager la paire de baskets d'Ali pour aller à l'école. Zahra la porte le matin et Ali l'après-midi.",
     "pt": "Ali é um garoto de 9 anos que perde os sapatos que sua irmã lhe emprestara. Para que seus pais não fiquem zangados, passam a revezar o uso dos sapatos de Ali para ir à escola."
   },
@@ -327,6 +328,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

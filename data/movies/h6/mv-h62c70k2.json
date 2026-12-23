@@ -47,6 +47,7 @@
     "uk": "Рука мумії (англ. The Mummy's Hand) — американський пригодницький фільм жахів режисера Крісті Кебенна 1940 року. Сюжет цього фільму ніяк не перетинається з сюжетом Мумії (1932), тому не можна вважати «Руку мумії» продовженням цього фільму."
   },
   "premise": {
+    "en": "A pair of unemployed archaeologists (Dick Foran and Wallace Ford) in Egypt discover evidence of the burial place of the ancient Egyptian princess Ananka.",
     "pt": "Uma dupla de arqueólogos desempregados (Dick Foran e Wallace Ford) no Egito descobrem evidências do cemitério da antiga princesa egípcia Ananka."
   },
   "release_dates": [
@@ -308,6 +309,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

@@ -91,6 +91,7 @@
     "zh": "《國王與我》（英語：The King and I）是一套1956年的美國歌舞片，由二十世紀福斯出版，華特·朗執導，狄波拉·嘉及尤·伯連納等主演。電影以理察·羅傑斯及奧斯卡·漢默斯坦二世的同名音樂劇為藍本（音樂劇則改編自瑪格麗特·蘭登的傳記《安娜與暹邏王》，而此書就根據安娜·李奧諾文斯的自傳《安娜與國王：曼谷皇宮六年回憶錄》而寫），描述安娜被邀到暹邏曼谷王朝國王拉玛四世的王室教導其子女的同時，她和拉玛四世的互動。"
   },
   "premise": {
+    "en": "Anna Leonowens, a young English widow, travels with her young son, Louis, to Siam (now Thailand) to become governess to the children of King Mongkut. Unfortunately, the king refuses to give her the house he had promised her and makes her live in the palace. Displeased, Anna decides to leave Siam, but Lady Thiang, the king's first wife, changes her mind. She resolves instead to help Mongkut, who takes to having her woken at all hours of the night to ask her questions. An English ambassador, Sir Edward, is due in Siam to find out whether the king really is a barbarian. With Anna's help, the king succeeds in proving that his country is civilized and hosts a splendid celebration. All seems to be going well.",
     "fr": "Une jeune veuve anglaise, Anna Leonowens (Deborah Kerr), part avec son jeune fils Louis (Rex Thompson) au Siam (aujourd'hui la Thaïlande) afin de devenir la gouvernante des enfants du roi Mongkut (Yul Brynner). Malheureusement, ce dernier refuse de lui donner la maison qu'il lui avait promise et l'oblige à vivre dans le palais. Mécontente, Anna décide de quitter le Siam, mais Lady Thiang (Terry Saunders), la première femme du souverain, la fait changer d'avis. Elle décide alors d'aider Mongkut qui prend l'habitude de la faire réveiller à des heures tardives pour lui poser des questions. Un ambassadeur d'Angleterre, sir Edward, doit venir au Siam pour se rendre compte si le roi est réellement barbare. Avec l'aide d'Anna, le roi réussira à prouver que son pays est civilisé et offrira une fête très réussie. Tout semble aller bien."
   },
   "runtime_minutes": 133,
@@ -405,6 +406,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

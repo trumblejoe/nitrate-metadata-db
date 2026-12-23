@@ -54,6 +54,7 @@
     "uk": "Руїни (англ. The Ruins) — американсько-австралійський фільм жахів 2008 року. Режисер кінофільму — Сартер Сміт. У головних ролях знялися Джонатан Такер, Джена Мелоун, Шон Ешмор, Лаура Ремзі, Джо Андерсон. Сюжет базується на однойменному романі американського письменника Скотта Сміта."
   },
   "premise": {
+    "en": "A group of friends ventures into the Mexican jungle and comes across the remains of an ancient Mayan temple, where they witness strange phenomena.",
     "fr": "Une bande d'amis s'aventure dans la jungle mexicaine et tombe sur les vestiges d'un ancien temple Maya. Ils seront témoins d'étranges phénomènes..."
   },
   "release_dates": [
@@ -298,6 +299,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

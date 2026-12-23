@@ -55,6 +55,7 @@
     "sv": "4 för Texas (engelska: 4 for Texas) är en amerikansk västernkomedi från 1963 i regi av Robert Aldrich."
   },
   "premise": {
+    "en": "Zack Thomas and Joe Jarrett, two passengers on a stagecoach, manage to fight off the bandit Matson and his gang of robbers, then fall out over the $100,000 in the coach's strongboxes. Zack and Joe are by turns friends and enemies, in the company of two gorgeous women, Elya and Maxine.",
     "fr": "Jack Thomas et Joe Jarrett, deux passagers voyageant en diligence, parviennent à repousser la bande de voleurs du bandit Matson, puis se disputent les 100 000 dollars contenus dans les coffres du véhicule. Jack et Joe seront tour à tour amis et ennemis, accompagnés de deux superbes femmes, Elya et Maxime.",
     "pt": "Com o dinheiro roubado de Zack Thomas (Frank Sinatra), Joe Jarrett (Dean Martin) abre um cassino num barco."
   },
@@ -325,6 +326,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -77,6 +77,7 @@
     "sv": "Slaghöken (originaltitel: The Sea Hawk) är en amerikansk film från 1940 i regi av Michael Curtiz. Filmen utspelar sig på 1500-talet under kriget mellan Spanien och England och följer piraten Geoffrey Thorpe. Filmen nominerades till 4 Oscars, bland annat för bästa musik och bästa effekter."
   },
   "premise": {
+    "en": "Geoffrey Thorpe, a character loosely based on Francis Drake, sets out to attack Spanish ships laden with gold from the Americas on behalf of the English crown. Captured by the Spanish, Thorpe uncovers their plot to kill Elizabeth I, England's queen at the time, in the 16th century.\n\nThe film includes a speech in which the queen urges free men not to let the world be ruled by a single empire, a single man. Her words apply equally to the United Kingdom of 1940, then fighting Hitler and his allies in World War II.",
     "fr": "Geoffrey Thorpe, capitaine du navire L'Aigle des mers, est un corsaire mandaté par la reine Élisabeth Ire d'Angleterre pour attaquer les navires espagnols. Capturé, il découvre que le roi Philippe II d'Espagne, son ambassadeur, ainsi que Lord Wolfingham veulent lancer secrètement l'Invincible Armada contre l'Angleterre.",
     "pt": "Geoffrey Thorpe, uma adaptação livre de Francis Drake, decide atacar, para a coroa britânica, navios espanhóis carregados de ouro da América. Capturado por eles, Thorpe descobre um plano espanhol para matar Elizabeth I, rainha britânica na ocasião, no século XVI.\n\nO filme contém uma fala da rainha encorajando os homens livres a não permitirem que o mundo seja dominado por um único império, um único homem. Essa fala também se aplica ao Reino Unido de 1940, então na Segunda Guerra Mundial, contra Hitler e seus aliados."
   },
@@ -387,6 +388,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

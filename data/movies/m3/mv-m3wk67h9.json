@@ -67,6 +67,7 @@
     "uk": "«Поручик Кіже» (рос. «Поручик Киже») — білоруський радянський художній фільм 1934 року режисера Олександра Файнциммера. Екранізація оповідання Юрія Тинянова, заснованого на збереженому з часів Павла I анекдоті."
   },
   "premise": {
+    "en": "The story takes place during the reign of Paul I, in the Russian Empire.",
     "fr": "L'histoire se déroule sous le règne de Paul Ier, dans l'Empire russe."
   },
   "release_dates": [
@@ -271,6 +272,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

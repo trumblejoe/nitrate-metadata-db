@@ -90,6 +90,7 @@
     "tr": "İrlandalı Kız 1970 Birleşik Krallık yapımı epik bir aşk filmidir. Özgün adı Ryan's Daughter olan film çevrildikten üç yıl sonra, Şubat 1973'te Türkiye'de \"Emek Sineması\"'nda gösterilmiş ve tam 6 ay vizyonda kalarak bir rekor kırmıştı. Bu rekorda bir filmin Türkiye'de ilk kez 70 mm formatta ve 6 kanallı ses sistemiyle gösterilmiş olmasının da payı vardır."
   },
   "premise": {
+    "en": "During World War I, the people of Kirrary, a small village on the Dingle Peninsula in County Kerry, Ireland, recognize only one authority, that of their priest, and give the cold shoulder to the English garrison occupying a camp just outside the village.",
     "fr": "Durant la Première Guerre mondiale, les habitants de Kirarry, petit village de la péninsule de Dingle, dans le comté de Kerry en Irlande, ne reconnaissent qu'une seule autorité, celle de leur curé, et battent froid la garnison anglaise qui occupe un camp tout près du village."
   },
   "runtime_minutes": 189,
@@ -338,6 +339,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

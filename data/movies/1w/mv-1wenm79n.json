@@ -86,6 +86,7 @@
     "zh": "《中国姑娘》（法語：La Chinoise）是法國導演尚盧·高達拍攝的一部政治電影。該片攝製於1967年，“五月風暴”的一年之前，被視為新左派運動的預演。該片並不在高達最受關注的影片之列，然而部分影評人，包括寶琳·凱爾、安德魯·薩里斯和雷納塔·阿德勒等人將其列為高達最好的影片之一。詩人路易·阿拉貢為此寫了一篇《論拼貼》的論文。讚揚高達在片中運用的電影拼貼手法，不僅就人們對高達影片中“七拼八凑”、“尋章摘句”的指責進行辯護，還認為《中國姑娘》的“新的小說結構”是他的一大發明、以文學性副標題把影片分成若干章節使人耳目一新。"
   },
   "premise": {
+    "en": "Five young people spend their summer vacation in an apartment they have been lent. Véronique is a philosophy student at the University of Nanterre. Her boyfriend, Guillaume, is an actor. Kirilov is a painter from the USSR. Yvonne is a country girl. Henri is a scientist with ties to the French Communist Party, and his comrades routinely call him a \"revisionist\". Two people appear as themselves: Omar Blondin Diop, a comrade from the university who speaks at one of the classes held in the apartment, and Francis Jeanson. The young people have filled the apartment with political slogans, written on the blackboards and walls, but the only book on the shelves seems to be Mao Zedong's Little Red Book, in multiple copies.",
     "fr": "Cinq jeunes gens passent leurs vacances d'été dans un appartement qu'on leur a prêté. Véronique (Anne Wiazemsky) est étudiante en philosophie à l'université de Nanterre. Son compagnon, Guillaume (Jean-Pierre Léaud), est acteur. Kirilov (Lex de Bruijn) est peintre et vient d'URSS. Yvonne (Juliet Berto) est paysanne. Henri (Michel Séméniako) est scientifique et proche du Parti communiste français - ses camarades le surnomment communément « révisionniste ». Deux personnages jouent leur propre rôle : Omar Blondin Diop (camarade de l'université qui intervient dans l'un des cours donnés à l'appartement) et Francis Jeanson. Les jeunes ont rempli l'appartement de slogans politiques inscrits sur les tableaux et les murs, mais le seul livre sur les étagères de la bibliothèque semble être le Petit Livre rouge de Mao Tsé-toung en plusieurs exemplaires."
   },
   "runtime_minutes": 96,
@@ -303,6 +304,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -101,6 +101,7 @@
     "tr": "Sahtekar 2006 yapımı bir film."
   },
   "premise": {
+    "en": "In the early 1970s, the writer Clifford Irving is about to have a manuscript published by McGraw-Hill. It all seems a mere formality until, at the last moment, Andrea Tate tells him that publication has been cancelled because of an influential literary critic's unfavourable opinion. Bitterly disappointed, Irving announces to Andrea that he is going to write the book of the century: the autobiography of the eccentric billionaire Howard Hughes, a man he doesn't know at all.",
     "fr": "Au début des années 1970, l'écrivain Clifford Irving est sur le point de faire publier un manuscrit chez l'éditeur McGraw-Hill. Tout semble n'être plus qu'une formalité, mais au dernier moment Andrea Tate lui apprend que la publication est annulée en raison de l'avis négatif d'un critique littéraire influent. Terriblement déçu, Irving annonce à Andrea qu'il va écrire le bouquin du siècle : l'autobiographie du milliardaire excentrique Howard Hughes, qu'il ne connaît absolument pas.",
     "pt": "No início dos anos 1970, o escritor Clifford Irving está prestes a publicar um manuscrito para a editora McGraw-Hill. Tudo parece ser uma formalidade, mas no último momento Andrea Tate diz-lhe que a publicação é cancelada devido ao parecer negativo de um crítico literário influente. Terrivelmente desapontado, Irving anuncia para Andrea que vai escrever o livro do século: a autobiografia do excêntrico bilionário Howard Hughes."
   },
@@ -398,6 +399,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

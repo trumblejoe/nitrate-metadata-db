@@ -46,6 +46,7 @@
     "uk": "«Ейфель» (фр. Eiffel) — історична мелодрама Мартіна Бурбулона, головні ролі в якій виконали Ромен Дюріс і Емма Маккі. Дія фільму розгортається в Парижі в кінці XIX століття. Сюжет розкриває подробиці запаморочливого роману французького інженера Гюстава Ейфеля, що надихнув його на створення Ейфелевої вежі."
   },
   "premise": {
+    "en": "In the late 1880s, Gustave Eiffel has just finished working on the construction of the Statue of Liberty. He now faces pressure from the French government, which wants him to design something spectacular for the 1889 World's Fair in Paris.\n\nWhile the engineer is interested only in the metro project, he crosses paths again with Adrienne Bourgès, the love of his youth, whom he met while building a footbridge over the Garonne in 1860. This forbidden, secret relationship (she is now married to his friend Antoine de Restac) will inspire him.",
     "fr": "À la fin des années 1880, Gustave Eiffel vient de collaborer à la construction de la statue de la Liberté. Il doit alors faire face à la pression du gouvernement français qui souhaite qu'il conçoive quelque chose de spectaculaire pour l'Exposition universelle de Paris de 1889.\n\nAlors que l'ingénieur ne s’intéresse qu’au projet du métropolitain, il recroise Adrienne Bourgès, son amour de jeunesse, rencontrée lors de la construction d'une passerelle au-dessus de la Garonne en 1860. Cette relation interdite et secrète — elle est alors mariée à son ami Antoine de Restac — va l'inspirer."
   },
   "release_dates": [
@@ -390,6 +391,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

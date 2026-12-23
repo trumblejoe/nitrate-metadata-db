@@ -55,6 +55,7 @@
     "uk": "«Одні неприємності» (англ. Nothing but Trouble) — американська кінокомедія 1991 року, знята Деном Ейкройдом, він же зіграв головні ролі разом з Джоном Кенді, Демі Мур і Чеві Чейзом."
   },
   "premise": {
+    "en": "A shortcut through the countryside, a missed stop sign, and four New Yorkers find themselves at the mercy of the judge of the small town of Valkenvania, a cantankerous old man of a hundred and six who isn't in the habit of letting you go if he doesn't like your face. To their horror, the four unfortunates discover a town haunted by inbred lunatics, a kind of ramshackle amusement park where the bones of previous offenders pile up. Our heroes are none too keen on the idea of ending their lives as a sideshow for halfwits.",
     "fr": "Un raccourci coupant par la campagne, un stop grillé et voilà quatre New-Yorkais à la merci du juge de la petite ville de Valkenvania. Un vieillard caractériel de cent six ans qui a l'habitude de ne pas vous relâcher si votre tête ne lui revient pas. Les quatre malheureux découvrent avec horreur une bourgade hantée par des tarés congénitaux, une sorte de parc d'attractions déglingué où s'entassent les os des précédents contrevenants. L'idée de finir leurs vies comme attraction pour attardés ne plaît que moyennement à nos héros."
   },
   "runtime_minutes": 94,
@@ -273,6 +274,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

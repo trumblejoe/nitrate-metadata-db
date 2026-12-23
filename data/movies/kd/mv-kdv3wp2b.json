@@ -60,6 +60,7 @@
     "uk": "Зниклий загін (англ. Lost Command) — американський художній фільм 1966 року режисера Марка Робсона. Екранізація роману Жана Лартегі «Центуріони». Зниклий загін — це емоційний та напружений фільм, який показує жорстокість війни та диверсій. Цей фільм не залишить байдужим жодного глядача, який шанує воєнні стрічки."
   },
   "premise": {
+    "en": "War is daily life for Pierre Raspeguy, a lieutenant colonel in the French army. At the head of a regiment of colonial paratroopers, he is given the task of finding the leader of the Algerian rebellion, a former officer of his from the Battle of Dien Bien Phu.",
     "fr": "La guerre est le quotidien de Pierre Raspeguy, un lieutenant-colonel de l'armée française. À la tête d'un régiment de parachutistes coloniaux, il est chargé de retrouver le chef de la rébellion algérienne, un ancien officier de son équipe durant la bataille de Diên Biên Phu.",
     "pt": "Após a derrota na Indochina, tropa de paraquedistas franceses é enviada a Argélia onde enfrentam violentos grupos nacionalistas."
   },
@@ -331,6 +332,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

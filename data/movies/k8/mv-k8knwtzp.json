@@ -66,6 +66,7 @@
     "uk": "«Великий Карузо» (англ. The Great Caruso) — американський музичний біографічний фільм 1951 року режисера Річарда Торпа. Головну роль Енріко Карузо (1873—1921) зіграв американський співак і актор Маріо Ланца (1921—1959). Сценарій фільму написаний на основі книги спогадів дружини Карузо та інших матеріалів."
   },
   "premise": {
+    "en": "The life and career of the tenor Enrico Caruso (1873-1921), from his childhood to his death.",
     "fr": "La vie et la carrière du ténor Enrico Caruso (1873-1921), depuis son enfance jusqu'à sa mort."
   },
   "runtime_minutes": 109,
@@ -332,6 +333,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

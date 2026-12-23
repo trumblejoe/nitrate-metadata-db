@@ -61,6 +61,7 @@
     "sv": "Man mot man (engelska: The Tall Men) är en amerikansk västernfilm från 1955 i regi av Raoul Walsh."
   },
   "premise": {
+    "en": "In 1866, two discharged Confederate soldiers, the brothers Ben and Clint Allison, are traveling through Montana in search of gold. They meet a rich businessman, Nathan Stark, and kidnap him to rob him. But he proposes a partnership: to buy a gigantic herd of cattle in Texas and, with Ben's former soldiers, drive it to Montana along the Bozeman Trail, to be sold there at a good price.",
     "fr": "En 1866, deux soldats sudistes démobilisés, les frères Ben et Clint Allison voyagent dans le Montana, à la recherche d'or. Ils rencontrent un riche homme d'affaires, Nathan Stark, qu'ils kidnappent pour le détrousser. Mais celui-ci leur propose de s'associer pour acheter un gigantesque troupeau au Texas et le convoyer avec les anciens soldats de Ben jusqu'au Montana par la piste Bozeman, afin de les revendre à un bon prix."
   },
   "runtime_minutes": 122,
@@ -297,6 +298,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

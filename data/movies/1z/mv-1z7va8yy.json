@@ -111,6 +111,7 @@
     "zh": "《微軟英雄》（英語：Pirates of Silicon Valley）是一部1999年的美國傳記電視电影，由馬汀·伯克執導。主演諾亞·懷利飾演史提夫·喬布斯，安東尼·麥可·霍爾飾演比爾·蓋茨。本片改編自Paul Freiberger與Michael Swaine所撰寫的1984年書籍《Fire in the Valley: The Making of the Personal Computer》，故事描述早期喬布斯（蘋果公司）與蓋茨（微軟公司）的商戰鬥爭歷史。本片於1999年6月20日在特納電視網播出。"
   },
   "premise": {
+    "en": "Set between the early 1970s and the late 1980s, Pirates of Silicon Valley recounts the beginnings of personal computing in the United States and the rivalry between two duos: Steve Jobs and Steve Wozniak, and Bill Gates and Paul Allen. The first two are the co-founders and heads of Apple, who launch the first Apple I and then the Macintosh, based largely on research from Xerox's Palo Alto Research Center. The other two are the co-founders of Microsoft, who program the first Altair BASIC for the Altair 8800 and go on to distribute MS-DOS and then Windows, office software such as Word and Multiplan, and many versions of the BASIC language for the IBM PC and its compatibles.",
     "fr": "Les Pirates de la Silicon Valley relate les débuts de la micro-informatique individuelle aux États-Unis du début des années 1970 à la fin des années 1980 et met en scène la rivalité entre les duos Steve Jobs et Steve Wozniak, et Bill Gates et Paul Allen. Les premiers étaient les cofondateurs et PDG d'Apple, qui ont lancé les premiers Apple I et puis les Macintosh, largement basé sur les recherches du Palo Alto Research Center de Xerox. Les seconds étaient les cofondateurs de la société Microsoft, programmeurs du premier Altair Basic sur Altair 8800 puis diffuseur de MS-DOS puis de Windows et de logiciels de bureautique, comme Word et Multiplan et de nombreuses implémentations du langage BASIC sur IBM PC puis compatible PC."
   },
   "release_dates": [
@@ -446,6 +447,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

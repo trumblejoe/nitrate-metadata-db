@@ -68,6 +68,7 @@
     "zh": "《小曼哈顿》（英語：Little Manhattan）是一部2005年的美國電影，由Mark Levin執導，Josh Hutcherson、Charlie Ray、Bradley Whitford、Cynthia Nixon主演。"
   },
   "premise": {
+    "en": "Gabe, a 10-year-old boy, tells the story of his life. His father is teaching him to play football... To slim down, he asks his father if he can take karate lessons, and his father agrees. At karate he meets Rosemary, a girl from his class, and falls in love with her.",
     "fr": "Gabe (Josh Hutcherson) est un garçon de 10 ans qui raconte l'histoire de sa vie. Son père lui apprend à jouer au football américain... Pour mincir, il demande à son père s'il peut prendre des cours de karaté, celui-ci accepte. Lors de ses cours de karaté, il rencontre Rosemary (une fille de sa classe) dont il tombe amoureux."
   },
   "release_dates": [
@@ -327,6 +328,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -56,6 +56,7 @@
     "uk": "«Ельвіра Мадіґан» (швед. Elvira Madigan) — шведський художній фільм, знятий у 1967 році за баладою Йохана Ліндстрема Саксона «В пам'ять про любов і трагічну смерть прекрасної циркової акторки, наїзниці Ельвіри Мадіґан». Балада і фільм розповідають про реальні події — історії кохання і смерті датської циркової акторки Ельвіри Мадіґан (1867-1889). Вона і її коханий, шведський лейтенант, граф Сікстен Спарре (1854—1889) є найбільш відомим в Скандинавії прикладом трагічної любові."
   },
   "premise": {
+    "en": "Sweden, June 1889. The young Count Sixten Sparre, an army lieutenant, abandons his wife and children for a passionate life with a young Danish circus performer, Elvira Madigan, who flees her own family and troupe for the sake of their love. Their affair scandalizes society, which hunts them down and condemns them.",
     "fr": "En juin 1889, en Suède, le jeune comte Sixten Sparre, lieutenant de l'armée, abandonne femme et enfants pour vivre passionnément avec une jeune artiste de cirque danoise, Elvira Madigan, qui fuit aussi sa famille et sa troupe pour vivre cet amour. Leur aventure scandalise la société qui les pourchasse et les condamne.",
     "pt": "Narra a história de amor trágico entre Elvira Madigan e Sixten Sparre."
   },
@@ -280,6 +281,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

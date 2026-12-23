@@ -77,6 +77,7 @@
     "uk": "\"Весела вдова \"(англ. The Merry Widow) — американський комедійний мюзикл Ернста Любіча 1934 року."
   },
   "premise": {
+    "en": "1885. King Achmet is trying to protect the economic interests of Marshovia, his tiny landlocked country in Central Europe. When Sonia, the richest widow in the land, leaves for Paris, Achmet sends his greatest ladies' man, Count Danilo, after her to seduce and marry her, and so bring her back along with her fortune. If he fails, he will be imprisoned. In the City of Light, the count is soon distracted by other women, but one of them is Sonia herself, disguised as a courtesan. They fall in love and set a wedding date, but at the last minute Sonia refuses to go to the altar and Danilo is arrested. Later she visits him in prison, and the two finally settle their differences.",
     "fr": "Surpris par le roi dans le boudoir de la reine, le prince Danilo est contraint pour se racheter d’aller séduire une jeune et jolie veuve émigrée à Paris, dont l’immense fortune est nécessaire au rétablissement des finances du royaume. Évidemment, rien ne se passera comme prévu.",
     "pt": "1885. O Rei Achmed tenta proteger os interesses econômicos da Marchóvia, seu pequeno país encravado na Europa Central. Quando Sonia, a viúva mais rica da nação, vai para Paris, Achmed manda atrás o Príncipe Danilo, seu maior conquistador, para seduzi-la e casar-se com ela (e assim levá-la de volta com toda sua fortuna) -- do contrário, será feito prisioneiro. Na Cidade Luz, o príncipe acaba por distrair-se com outras mulheres... mas uma delas é a própria Sonia, disfarçada de cortesã. Apaixonam-se e marcam o casamento, porém no último minuto Sonia recusa-se a subir ao altar e Danilo é preso. Depois, ela vai visitá-lo na prisão e os dois finalmente acertam os ponteiros."
   },
@@ -372,6 +373,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

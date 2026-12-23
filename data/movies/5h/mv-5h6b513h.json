@@ -53,6 +53,7 @@
     "uk": "Казки з темного боку: Фільм (англ. Tales from the Darkside: The Movie) — американський фільм жахів-антологія 1990 року."
   },
   "premise": {
+    "en": "Three separate stories are linked by a fourth, in which a boy reads the three tales of terror while a woman plans to cook him for dinner. In the first story, adapted from a short story by Arthur Conan Doyle, a student resurrects a mummy, which starts attacking students. The second, Cat from Hell, is adapted from a Stephen King story about a cat that can't be killed and claims several victims. In the third, a penniless artist promises to keep his encounter with a monster secret and, in exchange, is allowed to go on living. The three stories are episodes of the TV series.",
     "fr": "Pour éviter de finir dans l’assiette d’une cannibale, un petit garçon raconte à son bourreau trois histoires d’horreurs : une momie ressuscitée pour les besoins d’une vengeance, un chat noir maléfique traqué par un tueur à gages, et un pacte conclu entre un monstre ailé et un artiste paumé.",
     "pt": "Três histórias separadas, ligadas por uma quarta história onde um garoto lê os três contos de terror, enquanto uma mulher planeja cozinhá-lo para o jantar. Na primeira história, adaptação de um conto de Arthur Conan Doyle, um estudante ressucita uma múmia, que passa a atacar estudantes. A segunda história, Um Gato do Inferno, é adaptação de um conto de Stephen King sobre um gato que não pode ser morto e faz várias vítimas. Na terceira história, um artista falido promete guardar segredo do encontro com um monstro e, em troca, poderá continuar vivo. As três histórias são episódios da série de TV."
   },
@@ -333,6 +334,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

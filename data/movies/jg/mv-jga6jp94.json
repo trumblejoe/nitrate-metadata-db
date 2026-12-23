@@ -71,6 +71,7 @@
     "sv": "Bostonstryparen (engelska: The Boston Strangler) är en amerikansk biografisk kriminalfilm från 1968 i regi av Richard Fleischer."
   },
   "premise": {
+    "en": "In the 1960s, Albert DeSalvo, a workman and plumber, suffers from a split personality. He goes on to murder many women in and around Boston. Massachusetts Attorney General Edward Brooke appoints John S. Bottomly to head a special bureau to try to coordinate the investigation, which spans several jurisdictions.",
     "fr": "Dans les années 1960, Albert DeSalvo, ouvrier-plombier, est victime d'un dédoublement de la personnalité. Il va assassiner de nombreuses femmes à Boston et ses environs. Le procureur général du Massachusetts Edward Brooke nomme John S. Bottomly à la tête d'un bureau spécial pour tenter de coordonner l'enquête qui s'étend sur plusieurs juridictions.",
     "pt": "Boston está aterrorizada: um serial killer está atacando suas mulheres — já matou treze delas. Investigações levam a polícia a capturar o encanador Albert DeSalvo, mas suas falhas de memória dificultam a apuração dos crimes."
   },
@@ -390,6 +391,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

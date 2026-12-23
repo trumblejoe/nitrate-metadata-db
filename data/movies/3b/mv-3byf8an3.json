@@ -78,6 +78,7 @@
     "zh": "《輪舞》（法語：La Ronde）是一部由德國導演馬克思·歐弗斯執導的1950年法國電影，改編自亞瑟·史尼茲勒的劇作《輪舞》。電影榮獲英國電影學院獎最佳影片，並提名兩項奧斯卡金像獎：奧斯卡最佳改編劇本獎和奧斯卡最佳藝術指導獎。"
   },
   "premise": {
+    "en": "A narrator, the \"master of ceremonies\", presents a series of stories about romantic, or amorous, encounters. The \"round\" passes from the prostitute to the soldier, from the soldier to the chambermaid, from the chambermaid to the young man of good family, from him to Emma, the married lady, from Emma to her husband, Charles, and from Charles to the shopgirl Anna, who reaches out to the poet, who leaves her for the actress, who can't resist the count, who, going slumming with the prostitute, closes the circle.",
     "fr": "Un narrateur, le « meneur de jeu », présente une série d'histoires tournant autour de rencontres amoureuses ou « galantes ». La « ronde » passe de la prostituée au soldat, du soldat à la femme de chambre, de la femme de chambre au fils de famille, de celui-ci à Emma, la dame mariée, d'Emma à Charles son mari, de Charles à la grisette Anna qui tend la main au poète, qui l'abandonne pour la comédienne qui ne résiste pas au comte, lequel, retournant s'encanailler avec la prostituée, boucle le cercle."
   },
   "runtime_minutes": 110,
@@ -361,6 +362,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

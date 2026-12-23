@@ -77,6 +77,7 @@
     "uk": "Запитання та відповіді (англ. Q & A) — американська кримінальна драма 1990 року."
   },
   "premise": {
+    "en": "One night, NYPD lieutenant Mike Brennan shoots and kills the Puerto Rican gangster Tony Vasquez. A good many witnesses say it was self-defense. But Al Reilly, who is charged with drawing up the official report, begins to have doubts about this version of events.",
     "fr": "Une nuit, le lieutenant du NYPD Mike Brennan abat le gangster porto-ricain Tony Vasquez. Bon nombre de témoins affirme qu'il s'agit d'un acte de légitime défense. Pourtant le juge Al Reilly, qui est chargé de la rédaction du procès-verbal, commence à avoir des doutes sur la version des faits."
   },
   "release_dates": [
@@ -395,6 +396,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

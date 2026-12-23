@@ -44,6 +44,7 @@
     "uk": "Бічні удари (англ. Sidekicks) — американський фільм режисера Аарона Норріса."
   },
   "premise": {
+    "en": "Barry Gabrewski is a dreamy young man and a fan of Chuck Norris and martial arts, but he is also his classmates' favorite target for mockery. Barry has asthma and can't exert himself, so he often finds himself left on the sidelines in gym class. Only Lauren, one of his friends, understands him and believes that he can do just as much as his classmates.",
     "fr": "Barry Gabrewsky est un jeune homme rêveur, fan de Chuck Norris et d'art martiaux, mais il est le sujet favori de moquerie des autres membres de sa classe. Asthmatique de son état, le jeune Barry ne peut faire d'effort physique et se retrouve donc souvent mis à l'écart lors des cours de sport. Seule Lauren, une de ses amies, le comprend et croit qu'il peut en faire autant que ses autres camarades."
   },
   "release_dates": [
@@ -269,6 +270,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

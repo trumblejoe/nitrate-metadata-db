@@ -68,6 +68,7 @@
     "sv": "Katharina Blums förlorade heder är en västtysk film från 1975 efter Heinrich Bölls roman med samma namn."
   },
   "premise": {
+    "en": "A somewhat austere young woman takes in for the night a young man she has fallen in love with, who is also a conscientious objector wanted by the police for possible offenses and labeled a \"terrorist\" by them. The next day, the police search the young woman's home, arrest her and interrogate her, looking for the man she briefly sheltered.",
     "fr": "Une jeune femme un peu austère accueille chez elle, pour une nuit, un jeune homme dont elle est tombée amoureuse, et qui par ailleurs est un objecteur de conscience recherché par la police pour d'éventuels délits, et qualifiée par cette police de « terroriste ». Le lendemain, la police perquisitionne le logement de la jeune femme, l'arrête et l'interroge, à la recherche de l'homme qu'elle a accueilli temporairement."
   },
   "release_dates": [
@@ -337,6 +338,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

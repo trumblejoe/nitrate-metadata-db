@@ -51,6 +51,7 @@
     "uk": "«Річард III» (англ. Richard III) — фільм, історична драма британського режисера Лоуренса Олів'є. Екранізація однойменної драми Вільяма Шекспіра, яка визнається багатьма критиками наймасштабнішою та найуспішнішою. Стрічка отримала більше десяти престижних кінематографічних нагород, включаючи премію BAFTA за Найкращий фільм та премію Срібний ведмідь Берлінського кінофестивалю."
   },
   "premise": {
+    "en": "Culminating in the defeat of the demonic King Richard III at the Battle of Bosworth in the final act, Richard III dramatizes real events that came to an end in 1485 with a change of dynasty, as the Plantagenets (Lancaster and York) gave way to the Tudor monarchy after the Wars of the Roses.",
     "fr": "Pièce culminant avec la défaite du démoniaque roi Richard III à la bataille de Bosworth dans le dernier acte, Richard III est la théâtralisation d'évènements réels qui prirent fin en 1485, avec un changement de dynastie, les Plantagenêts (Lancastre et York) laissant place à la monarchie Tudor à la suite de la guerre des Deux-Roses.",
     "pt": "Depois de colocar o irmão Eduardo no trono da Inglaterra, Ricardo agora o quer para si. Para tanto, desenvolve um plano onde não faltam a manipulação, a fraude e o assassinato. As consequências, todavia, são trágicas."
   },
@@ -350,6 +351,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

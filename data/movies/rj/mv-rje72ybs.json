@@ -41,6 +41,7 @@
     "uk": "Частини тіла є автобіографічним фільмом 1997 року написаний Леном Блумом і Майклом Колесніко. Головну роль зіграв сам Говард Стерн, Мері Мак-Кормак, Пол Джаматті, Керол Альт, Еллісон Дженні, Робін Сагайдаки і Фред Норріс. Режисер Бетті Томас виробництва Іван Рейтман, Фільм є адаптацією бестселерів 1993 року Говарда Стерна, його однойменної автобіографії. З яких стає зрозумілим його успіх на радіо."
   },
   "premise": {
+    "en": "Howard Stern has suffered from aphasia since childhood, but despite his disability he becomes a genuine star of American television and radio.",
     "es": "Howard Stern, afectado de afasia desde su infancia, se convierte a pesar de su discapacidad en una auténtica estrella de la televisión y de la radio de los Estados Unidos.",
     "fr": "Howard Stern, atteint d'aphasie depuis son enfance, devient malgré son handicap une véritable star de la télévision et de la radio aux États-Unis."
   },
@@ -315,6 +316,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

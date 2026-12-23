@@ -42,6 +42,7 @@
     "ru": "«Кто там поёт?» (серб. Ко то тамо пева) — фильм режиссёра Слободана Шияна, снятый в СФРЮ в 1980 году. Обладатель нескольких международных кинонаград. В 1996 году Совет Академии киноискусства и науки Югославии (AFUN) признал ленту лучшей сербской картиной, снятой за 50 лет (в период с 1947 по 1995 годы)."
   },
   "premise": {
+    "en": "In April 1941, on the eve of the invasion of Yugoslavia, a group of people are on a bus, trying to get to Belgrade.",
     "fr": "En avril 1941 à la veille de l'Invasion de la Yougoslavie, plusieurs personnes sont dans un bus pour tenter de rejoindre Belgrade."
   },
   "release_dates": [
@@ -235,6 +236,10 @@
     },
     "overview.ru": {
       "source": "wikipedia:ru"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -64,6 +64,7 @@
     "uk": "«Полювання Ганта» — пригодницький фільм Річарда Шепарда, головні ролі в якому виконали Річард Гір, Терренс Говард, Джессі Айзенберг. Світова прем'єра стрічки відбулась на Венеційському кінофестивалі 3 вересня 2007 року."
   },
   "premise": {
+    "en": "Simon Hunt is a war correspondent in Bosnia and Herzegovina. The day he loses it live on air, he is fired by the television network he works for. He carries on as a freelancer for worse and worse outlets.",
     "fr": "Simon Hunt est correspondant de guerre en Bosnie-Herzégovine. Le jour où il pète les plombs en direct, il est remercié par la chaîne de télévision pour laquelle il travaille. Il continue pigiste pour des médias de pire en pire."
   },
   "release_dates": [
@@ -334,6 +335,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -56,6 +56,7 @@
     "zh": "《英伦战火》（英語：Fire Over England）是一部1937年由伦敦电影公司出品的电影，由威廉·K·霍华德执导，克莱芒斯·达内编剧，改编自阿佛列·愛德華·伍德利·麥森的小说《英伦战火》。主演是劳伦斯·奥利维尔和费雯·丽，这是这对著名情侣首次合作的电影。费雯·丽在电影中的表现有助于使大卫·O·塞尔兹尼克确信她能够在《乱世佳人》中扮演郝思嘉。这部电影是伊丽莎白一世统治时期的一部历史剧，聚焦于英格兰对西班牙无敌舰队的胜利。"
   },
   "premise": {
+    "en": "In the 16th century, England faces the prospect of a naval conflict with the mighty Spanish Armada. A young officer in the navy of Elizabeth I is sent to the Iberian Peninsula to find out when the attack will come and who among the English aristocrats is betraying the crown.",
     "fr": "Sous le règne d'Élisabeth Ire, les Britanniques annihilent la flotte espagnole.",
     "pt": "No Século 16, a Inglaterra enfrenta a possibilidade de um conflito naval com a poderosa armada espanhola. um jovem oficial da marinha de Elizabeth I é enviado à Península Ibérica para descobrir quando será o ataque e quem, dentre os aristocratas ingleses, está traindo a coroa."
   },
@@ -340,6 +341,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

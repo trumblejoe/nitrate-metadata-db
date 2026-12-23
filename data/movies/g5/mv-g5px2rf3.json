@@ -49,6 +49,7 @@
     "sv": "Instinct är en amerikansk dramafilm från 1999 i regi av Jon Turteltaub."
   },
   "premise": {
+    "en": "Dr. Ethan Powell (Anthony Hopkins) is an anthropologist who went to Uganda to study the lives of gorillas and spent some time there living as \"an accepted member\" of a group of the apes. But events take a turn that sees Ethan accused of environmental crimes and extradited to the United States.\n\nBack in the United States, he is locked up in a prison notorious for housing the most dangerous psychopathic criminals. There, the ambitious Dr. Theo Caulder (Cuba Gooding Jr.) sees Ethan as excellent material for his research, and a way to make his name in psychiatry. In the meantime, things take a very different course, as \"patient\" and \"therapist\" come to share a single role.",
     "es": "El Dr. Ethan Powell (Anthony Hopkins), un renombrado antropólogo, es encontrado en Ruanda después de haber estado desaparecido durante varios años. Al ser repatriado a Estados Unidos, se lo interna en una institución psiquiátrica tras ser acusado de asesinar a varios guardabosques. Powell se comporta de manera salvaje y no responde a los intentos de comunicación.\n\nEl joven psiquiatra Dr. Theo Caulder (Cuba Gooding Jr.) es asignado para evaluarlo con el objetivo de determinar su estado mental y esclarecer los motivos detrás de los asesinatos. En el proceso, Caulder intenta romper la aparente desconexión de Powell con el mundo humano y ganar su confianza.",
     "fr": "Ethan Powell est un primatologue exilé au Ouganda pour une étude sur un groupe de gorilles des montagnes. En Afrique de l'Est, il se retrouve prisonnier, pour le meurtre de deux officiers rwandais. Lors de son transfert dans une prison fédérale des États-Unis, à son arrivée à l'aéroport, il agresse deux officiers de police chargés de le surveiller.\n\nAsocial, violent et enfermé dans un mutisme profond, le primatologue est alors séquestré dans une prison de haute sécurité, parmi les malades mentaux.",
     "pt": "Dr.Ethan Powell (Anthony Hopkins) é um antropólogo que foi pra Uganda pesquisar a vida dos gorilas e lá passou um tempo vivendo como “um integrante aceito” no grupo desses antropóides. Mas acontece uma trama onde Ethan é acusado de crimes ambientais e acaba sendo extraditado para os Estados Unidos.\n\nNos Estados Unidos ele é encarcerado em uma prisão famosa por abrigar criminosos psicopatas do mais alto potencial. Na prisão, o ambicioso Dr.Theo Caulder (Cuba Gooding Jr.) vê em Ethan um grande material para desenvolver sua pesquisa para assim se consagrar no campo da psiquiatria. Nesse ínterim as coisas tomam rumos bem diferentes, onde “paciente” e “terapeuta” fazem parte de um papel só."
@@ -296,6 +297,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

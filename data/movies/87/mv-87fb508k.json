@@ -62,6 +62,7 @@
     "uk": "«Річард говорить „Прощавай“» (англ. The Professor) — американська трагікомедія 2018 року про професора коледжу Річарда, який після діагнозу рак переосмислює своє життя та починає жити на повну."
   },
   "premise": {
+    "en": "A literature professor at a New England university decides to break free of all constraints the day he is diagnosed with terminal lung cancer. For the six months he has left to live, he turns into a rebellious party animal and, to the delight of his students, wages a crusade against authority and hypocrisy.",
     "fr": "Un professeur de littérature d'une université de Nouvelle-Angleterre décide de se libérer des carcans le jour où on lui diagnostique un cancer des poumons en phase terminale. Pour le reste des six mois à vivre, il se transforme en fêtard rebelle, et au grand plaisir de ses étudiants, il mène une croisade contre l'autorité et l'hypocrisie."
   },
   "release_dates": [
@@ -299,6 +300,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

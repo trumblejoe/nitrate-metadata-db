@@ -72,6 +72,7 @@
     "pt": "Reap the Wild Wind (bra Vendaval de Paixões) é um filme estadunidense de 1942, do gênero aventura, dirigido por Cecil B. DeMille e estrelado por Ray Milland, John Wayne e Paulette Goddard. Ao custo de dois milhões de dólares, a superprodução oferece excitantes sequências subaquáticas, que lhe valeram o Oscar de Efeitos Especiais. O climax do filme, inclusive, é uma luta entre os astros Milland e Wayne contra uma lula-gigante."
   },
   "premise": {
+    "en": "In the middle of the 19th century, before the arrival of the railroad, only the great sailing ships can link the northeastern United States with the Mississippi Valley. But they have to reckon with the reefs of Florida, where many a vessel runs aground. There, wreckers and salvagers do battle.",
     "fr": "Au milieu du XIXe siècle, seuls les grands voiliers ont la possibilité, avant l'arrivée du chemin de fer, d'assurer la liaison entre le Nord-Est des États-Unis et la vallée du Mississippi. Mais il faut tenir compte des récifs de Floride, où s'échouent les navires. Pilleurs d'épaves et sauveteurs s'affrontent."
   },
   "runtime_minutes": 123,
@@ -324,6 +325,10 @@
     },
     "overview.pt": {
       "source": "wikipedia:pt"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -73,6 +73,7 @@
     "uk": "Звідки ти знаєш? (англ. How Do You Know?) — американська комедія 2010 року."
   },
   "premise": {
+    "en": "Lisa Jorgenson is a softball player with a passion for sport. Cut from the national team, she is completely at a loss. She then meets Matty Reynolds, a pitcher for the Washington Nationals professional baseball team. But Matty is an incorrigible, self-centred womanizer. George Madison, meanwhile, is also going through a difficult time. The businessman is accused of financial wrongdoing and could go to prison, and he has a very complicated relationship with his father, Charles. Just when each of them is going through the worst time of their life, George and Lisa meet.",
     "es": "Lisa (Reese Witherspoon), jugadora estrella de softbol, ha sido dada de baja de la selección nacional; George (Paul Rudd), académico hombre de negocios, acaba de ser expulsado de la compañía de su padre. Cuando todo lo que conocen les es quitado, Lisa y George intentarán encontrar un romance. Sus actuales relaciones no marchan bien y, tras ser presentados por amigos en común, Lisa y George intentarán formar una amistad, que los ayude a salir de las pilas de limones que la vida les ha dado.",
     "fr": "Lisa Jorgenson est une passionnée de sport et pratiquante de softball. Exclue de l'équipe nationale, elle est totalement désemparée. Elle fait alors la connaissance de Matty Reynolds, lanceur de l'équipe professionnelle de baseball des Nationals de Washington. Mais Matty est un séducteur invétéré et égocentrique. De son côté, George Madison, vit lui aussi une période compliquée. L'homme d’affaires est accusé de malversations financières et risque la prison. Il entretient par ailleurs une relation très compliquée avec son père, Charles. Alors qu'ils connaissent chacun la pire période de leur vie, George et Lisa se rencontrent.",
     "pt": "Lisa (Reese Witherspoon), jogadora estrela de softbol, foi removida da seleção; George (Paul Rudd), acadêmico empresário, acaba de ser expulso da empresa de seu pai. Quando tudo que eles conhecem é tirado deles, Lisa e George tentam encontrar romance. Seus relacionamentos atuais não estão indo bem e depois de ser apresentado por amigos em comum, Lisa e George fazem uma tentativa de formar uma amizade, ou mais, para ajudá-los a sair das pilhas de limões que a vida lhes deu."
@@ -420,6 +421,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

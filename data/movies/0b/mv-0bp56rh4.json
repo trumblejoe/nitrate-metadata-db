@@ -43,6 +43,7 @@
     "uk": "«Любовний напій № 9» (англ. Love Potion No. 9) — американський романтичний комедійний фільм 1992 року з Сандрою Буллок і Тейтом Донованом у головних ролях. Натхненний знаменитою ду-вуп піснею з однойменною назвою, де мова йде про спеціальний еліксир (Love Potion № 8), що дозволяє людині змусити людей протилежної статі закохуватися у неї; причому люди тієї ж статі ненавидять того, хто використовує еліксир, або навіть агресивно нападають на нього."
   },
   "premise": {
+    "en": "Paul Matthews, a biochemist who has no luck with women, lets his friends talk him into going to see a gypsy, Madame Ruth. She gives him \"Love Potion No. 8\", an elixir that can make anyone fall in love with him.",
     "fr": "Tate Donovan, un biochimiste qui n'a pas de chance avec les femmes, se laisse persuader par des amis d'aller voir une bohémienne, Madame Ruth. Celle-ci lui donne la \"Love Potion No. 8\", un élixir capable de faire tomber n'importe qui amoureux de lui."
   },
   "runtime_minutes": 92,
@@ -278,6 +279,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

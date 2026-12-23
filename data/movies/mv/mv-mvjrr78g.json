@@ -57,6 +57,7 @@
     "uk": "Це (стилізований у лапках) — американський німий фільм 1927 року режисерів Кларенса Г. Баджера та Йозефа фон Штернберга з Кларою Боу в головній ролі. ФІльм заснований на однойменній серіалізованій новелі, перевиданій у «Воно» та інших оповіданнях» (1927) Елінор Глін, яка адаптувала історію та з’являється у фільмі як вона сама."
   },
   "premise": {
+    "en": "An attractive shopgirl (an \"It girl\") tries to seduce a playboy.",
     "fr": "Une vendeuse attirante (une It girl) tente de séduire un playboy."
   },
   "release_dates": [
@@ -335,6 +336,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

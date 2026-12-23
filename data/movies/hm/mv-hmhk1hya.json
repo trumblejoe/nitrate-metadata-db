@@ -42,6 +42,7 @@
     "sv": "Det femte offret (While the City Sleeps) är en amerikansk film från 1956 i regi av Fritz Lang. Filmen hade svensk premiär 28 januari 1957."
   },
   "premise": {
+    "en": "As the \"Lipstick Killer\" terrorizes the city, Walter Kyne, the new head of a big newspaper, offers a top position to whichever of his three department heads unmasks him. To pull it off, the best reporter working for one of them considers using his own girlfriend as bait.",
     "fr": "Alors que le « tueur au rouge à lèvres » terrorise la ville, Walter Kyne, nouveau patron d'un grand journal, propose un poste à haute responsabilité à celui de ses trois chefs de service qui le confondra. Pour y parvenir, le meilleur journaliste de l'un d'entre eux envisage d'utiliser sa compagne comme appât…"
   },
   "release_dates": [
@@ -300,6 +301,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

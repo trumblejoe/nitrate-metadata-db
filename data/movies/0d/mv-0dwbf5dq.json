@@ -55,6 +55,7 @@
     "sv": "Attack i sol (engelska: A Walk in the Sun) är en amerikansk krigsfilm från 1945 i regi av Lewis Milestone."
   },
   "premise": {
+    "en": "During the Allied invasion of Italy in the Second World War, Sergeant Bill Tyne orders his squad to attack a fortified farmhouse, in a film notable for its highly realistic portrayal of tactics.",
     "es": "Durante la invasión aliada de Italia de Segunda Guerra Mundial, el sargento Bill Tyne (Dana Andrews) ordena a su escuadrón que ataque una granja fortificada. El film se caracteriza por su gran realismo en el aspecto táctico.",
     "fr": "En 1943, dans la tête de pont de Salerne, une section de soldats américains débarque, puis progresse vers une ferme..."
   },
@@ -319,6 +320,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

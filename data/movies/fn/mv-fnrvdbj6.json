@@ -49,6 +49,7 @@
     "tr": "Serçelerin Şarkısı, (Farsça: آواز گنجشک‌ها), yönetmenliğini Mecid Mecidi'nin yaptığı 2008 yapımı İran filmi."
   },
   "premise": {
+    "en": "Karim lives a humble but happy life with his wife and children in a village in the Tehran region. He works on an ostrich farm but loses his job when one of the birds escapes. At the same time, his deaf daughter's hearing aid breaks, and he has to ride his motorcycle to the capital to have it repaired. There he is mistaken for a motorcycle taxi driver, and so discovers a new, if far more precarious, way of earning a living, carrying goods and people through the bustle of the big city. While his wife and children do all kinds of jobs in the village to make ends meet, with the help of relatives and neighbors, Karim's new work gradually changes his generous, good-natured character, drawing him away from the principles of solidarity that govern the villagers' lives.",
     "es": "Karim vive una vida humilde pero feliz con su mujer y sus hijos en una aldea rural de la región de Teherán. Trabaja en un criadero de avestruces pero pierde su trabajo cuando se le escapa una. Al mismo tiempo se estropea el audífono de su hija sorda y tiene que desplazarse en moto a la capital para que lo arreglen. Pero allí le toman por un mototaxi y descubre así una nueva manera de ganarse la vida, aunque mucho más precaria, transportando mercancías y personas en el bullicio de la gran ciudad. Mientras su mujer y sus hijos, para ganarse el sustento, se dedican en la aldea a múltiples trabajos con ayuda de familiares y vecinos, el nuevo trabajo de Karim poco a poco le va cambiando su carácter generoso y afable, alejándose de los principios solidarios que gerentan la vida de los aldeanos.",
     "fr": "Un éleveur d'autruches cherche à remplacer l'audioprothèse alors que celle-ci doit passer ses examens scolaires."
   },
@@ -212,6 +213,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

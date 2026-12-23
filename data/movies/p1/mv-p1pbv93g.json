@@ -65,6 +65,7 @@
     "sv": "Den sista dalen (engelska: The Last Valley) är en brittisk-amerikansk historisk krigsfilm från 1970 i regi av James Clavell."
   },
   "premise": {
+    "en": "In the autumn of 1637, Vogel, an intellectual and former teacher, wanders through a Germany ravaged by the Thirty Years' War. Bernard of Saxe-Weimar's mercenaries, paid by France, are fighting Johann von Werth's Bavarians, and all of them live off the land. In the utter chaos, Vogel tries to escape marauders of every stripe, famine and the plague. Crossing a forest, he stumbles upon an Alpine valley that appears untouched. But he is followed into it by a company of mercenaries, led by their chief, the Captain.",
     "fr": "À l'automne 1637, Vogel, un intellectuel, ancien professeur, erre dans l'Allemagne ravagée par la guerre de Trente Ans : les mercenaires de Bernard de Saxe-Weimar (payés par la France) s'opposent aux bavarois de Jean de Werth, et tous « vivent sur le pays »... C'est la confusion totale ; Vogel essaye d'échapper aux maraudeurs de tous bords, à la famine et à la peste. Traversant une forêt, il arrive par hasard dans une vallée alpine apparemment intacte. Mais il est suivi par une compagnie de mercenaires qui entre également dans la vallée, menée par leur chef, « le Capitaine »."
   },
   "release_dates": [
@@ -331,6 +332,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

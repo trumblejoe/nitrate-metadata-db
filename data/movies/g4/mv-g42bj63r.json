@@ -59,6 +59,7 @@
     "sv": "Pirater är en fransk-tunisisk piratfilm från 1986 i regi av Roman Polanski."
   },
   "premise": {
+    "en": "In 1672, adrift on a makeshift raft in the middle of the Atlantic, the English Captain Red and his French sidekick, the Frog, have run out of water and food. While the former is a gruff, greedy man who thinks only of gold, the latter is a fiery youth who fights for honor. In short, they are opposites in every way.",
     "fr": "En 1672, perdus au beau milieu de l'Atlantique sur un radeau de fortune, le capitaine anglais Red et son comparse français La Grenouille sont à court d'eau et de vivres. Si le premier est un homme bourru et avare ne pensant qu'à l'or, l'autre est un jeune fougueux qui se bat pour l'honneur. En bref, tout les oppose."
   },
   "release_dates": [
@@ -320,6 +321,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

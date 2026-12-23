@@ -58,6 +58,7 @@
     "sv": "På väg mot Marseille (originaltitel: Passage to Marseille) är en amerikansk krigs-dramafilm från 1944 i regi av Michael Curtiz, som här återförenat flera av de skådespelare som medverkade i hans film Casablanca 1942."
   },
   "premise": {
+    "en": "During the Second World War, Captain Freycinet tells the story of Jean Matrac to a war correspondent intrigued by the taciturn man's behavior. Matrac, a French journalist opposed to the Munich Agreement, was sentenced to hard labor and deported to Devil's Island. He escapes with four other prisoners in a small boat, and they are picked up in the middle of the Atlantic by Captain Freycinet's ship, bound for Marseille. It is on board that they learn from the radio that France has asked for an armistice, and that the openly collaborationist Vichy government has been formed.",
     "fr": "Au cours de la Seconde Guerre mondiale, le capitaine Freycinet raconte l'histoire de Jean Matrac à un correspondant de guerre intrigué par le comportement de cet homme taciturne. Matrac, journaliste français opposant aux accords de Munich, a été condamné au bagne et déporté à l'Île du Diable. Il s’évade avec quatre autres prisonniers qui s'enfuient dans une barque et sont recueillis en plein océan Atlantique par le navire du capitaine Freycinet voguant vers Marseille. C’est à son bord qu’ils apprennent par la radio que la France a demandé l’armistice. Et la création du Gouvernement de Vichy, ouvertement collaborationniste."
   },
   "runtime_minutes": 109,
@@ -289,6 +290,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

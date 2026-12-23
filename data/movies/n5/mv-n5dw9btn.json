@@ -43,6 +43,7 @@
     "zh": "《玩命大臨演》（英語：The Man from Toronto）是一部2022年美國動作喜劇電影，由派屈克·休斯執導，凱文·哈特、伍迪·哈里遜、凱莉·庫柯和艾倫·芭金主演。劇情講述世上最致命的刺客和紐約業務員在小木屋中被誤認為對方。"
   },
   "premise": {
+    "en": "Teddy Jackson is a loser living in Yorktown, Virginia. Having just been fired, he tries to impress his partner, Lori, by taking her away for the weekend. But thanks to a mix-up over an Airbnb in Onancock, he accidentally swaps identities with a fearsome killer known as the Man from Toronto. The two men could hardly be more different, and they have very different ways of dealing with the killers on the trail of the Man from Toronto.",
     "fr": "Teddy Jackson est un loser vivant à Yorktown en Virginie. Alors qu'il vient de se faire renvoyer de son emploi, il cherche à épater sa compagne Lori en l'emmenant en week-end. Il va alors échanger par erreur son identité avec un redoutable tueur surnommé The Man from Toronto, à cause d'un logement Airbnb à Onancock. Les deux hommes, évidemment très différents, ne vont pas gérer de la même façon les tueurs aux trousses de « l'homme de Toronto ».",
     "pt": "Um azarão nova-iorquino é confundido com o assassino mais mortal do mundo em um Airbnb."
   },
@@ -301,6 +302,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

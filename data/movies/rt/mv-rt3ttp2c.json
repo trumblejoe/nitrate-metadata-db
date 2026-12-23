@@ -62,6 +62,7 @@
     "sv": "Thomas and the Magic Railroad är en brittisk-amerikansk fantasy äventyrsfilm som hade världspremiär den 14 juli 2000. Filmen är regisserad av Britt Allcroft med bland annat Peter Fonda, Mara Wilson, Alec Baldwin, Didi Conn, Russell Means, Cody McMains och Michael E. Rodgers i rollerna. Filmen är baserad på TV-serien Thomas och vännerna."
   },
   "premise": {
+    "en": "Thomas the Tank Engine and Mr. Conductor set out in search of the lost gold dust.",
     "fr": "Thomas la locomotive et M. Conductor partent à la recherche de la poussière d'or perdu."
   },
   "release_dates": [
@@ -326,6 +327,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

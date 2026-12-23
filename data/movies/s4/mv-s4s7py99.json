@@ -59,6 +59,7 @@
     "uk": "«Алігатор» — американський фільм жахів 1980 року, створений режисером Льюїсом Тігом за сценарієм Джона Сейлза. Головні ролі виконали Роберт Форстер, Робін Райкер, Майкл В. Гаццо та Дін Джаггер. Сюжет бере за основу популярну міську легенду про алігаторів з каналізації, та розповідає про поліцейського та експерта з рептилій, які полюють на величезного алігатора-людожера, що завівся в Чикаго."
   },
   "premise": {
+    "en": "In the 1960s, a little girl on holiday in Florida takes in a baby alligator. Back in Chicago, her father, who has a phobia of animals, throws it down the drain, and it ends up in the sewer system. Twelve years later, in 1980, the alligator has grown a great deal, not least by eating the carcasses of animals used in scientific tests. Now it is drawn to the outside world, which it finds more to its taste.",
     "es": "Un cocodrilo gigante ataca Chicago. Todo comienza cuando una cría de cocodrilo va a parar el sistema de alcantarillado de la ciudad tras ser arrojada a un inodoro. A lo largo de los 12 años siguientes irá creciendo en ese entorno hasta que una compañía química decide deshacerse de unas hormonas del crecimiento con las que había estado experimentando.",
     "fr": "Dans les années 1960, une petite fille en vacances en Floride recueille un bébé alligator. De retour à Chicago, son père — phobique des animaux — le jette dans les égouts. L'animal se retrouve alors dans le réseau séparatif. Douze ans plus tard, en 1980, l'alligator a bien grandi notamment en mangeant des cadavres d'animaux ayant servi à des tests scientifiques. Il est alors attiré par le monde extérieur qu'il va trouver plus à son goût.",
     "pt": "Uma adolescente chamada Marisa Kendall compra um bebê de jacaré-americano, durante férias com sua família na Flórida. Depois que a família volta para casa em Chicago, seu pai descobre e querendo se livrar do problema de criar um jacaré, joga o filhote na privada, não imaginando que o réptil se transformaria em um monstro gigantesco."
@@ -399,6 +400,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

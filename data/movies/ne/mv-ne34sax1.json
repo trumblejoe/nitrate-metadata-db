@@ -46,6 +46,7 @@
     "sv": "Meteor är en amerikansk katastroffilm från 1979 i regi av Ronald Neame."
   },
   "premise": {
+    "en": "Knocked out of its orbit by a comet, an enormous asteroid fragment is heading for Earth at 50,000 km/h.\n\nAmerican scientist Dr. Paul Bradley and his associate Harry Sherwood, along with Russian scientist Dr. Alexei Dubov and his interpreter, Tatiana Nikolaevna Donskaya, battle the bureaucracy of the US and Soviet governments to put their plan to counter the threat into action: realigning the military satellites that launch nuclear missiles so that they point at the meteor, and so preventing the complete destruction of the Earth.",
     "fr": "Un énorme fragment d'astéroïde, détourné de son orbite par une comète, se dirige vers la Terre à une vitesse de 50 000 km/h.\n\nUn savant américain, le docteur Paul Bradley et son associé Harry Sherwood, ainsi que le savant russe le docteur Alexei Dubov accompagné de son interprète Tatiana Nikolaevna Donskaya, luttent contre la bureaucratie des gouvernements des États-Unis et de l'URSS afin de mettre en œuvre leur plan d'action pour parer la menace : réaligner les satellites militaires de lancement de fusées nucléaires pour qu'ils pointent en direction du météore, afin d' empêcher la destruction complète de la Terre.",
     "pt": "Cientistas detectam um gigantesco asteroide em rota de colisão com a Terra e mostra o empenho internacional em evitar a catástrofe dos governos americano e soviético, em plena Guerra Fria."
   },
@@ -335,6 +336,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -63,6 +63,7 @@
     "uk": "«Влада» («Power») — американська політична кінодрама 1986 року, знята режисером Сідні Люметом, з Річардом Гіром у головній ролі."
   },
   "premise": {
+    "en": "Two political consultants who were once the best of friends find themselves at odds over their own ideas, their morals and their choices.",
     "fr": "Deux conseillers politiques s'opposent, après avoir été les meilleurs amis du monde, sur leurs propres idées, leurs morales, leurs choix."
   },
   "runtime_minutes": 111,
@@ -299,6 +300,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

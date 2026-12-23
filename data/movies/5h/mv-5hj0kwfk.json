@@ -61,6 +61,7 @@
     "sv": "Det fjärde protokollet (engelska: The Fourth Protocol) är en brittisk-australisk spionthriller från 1987 i regi av John Mackenzie."
   },
   "premise": {
+    "en": "In 1968, an East-West agreement is reached to halt nuclear proliferation. One of its clauses, the Fourth Protocol, forbids the delivery of a nuclear weapon to a target by unconventional means.",
     "fr": "En 1968, un accord Est-Ouest est établi pour stopper la prolifération nucléaire. L'une de ses clauses, le Quatrième Protocole, interdit le lancement non conventionnel d'une arme nucléaire sur une cible."
   },
   "release_dates": [
@@ -314,6 +315,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

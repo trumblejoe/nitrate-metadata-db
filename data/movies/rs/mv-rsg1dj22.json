@@ -76,6 +76,7 @@
     "zh": "《绝密飞行》（英語：Stealth）是一部2005年軍事科幻動作電影，由罗布·科恩執導，於2005年5月29日上映，由哥倫比亞電影公司發行。該片票房未如理想，全球票房僅7700萬美元，相較預算為1.4億美元被視為票房炸彈。"
   },
   "premise": {
+    "en": "In the near future, the US Navy develops the F/A-37 Talon, a single-seat fighter-bomber with pulse detonation engines that combines a heavy payload, very long range, hypersonic speed and stealth. Three pilots, Lieutenants Ben Gannon (Talon 1), Kara Wade (Talon 2) and Henry Purcell (Talon 3), are selected by Captain George Cummings and assigned to the USS Abraham Lincoln, which is sailing the Philippine Sea under the command of Captain Dick Marshfield. Cummings announces a \"fourth wingman\": EDI, an artificial intelligence installed in an unmanned combat aircraft capable of vertical take-off.",
     "es": "El capitán George Cummings (Sam Shepard) dirige un equipo de pilotos de la Marina de Estados Unidos, una división de élite de pruebas de aviones de combate de alto secreto, conocidos sólo como Talons. Al frente del comando está el teniente Gannon (Josh Lucas), acompañado por los pilotos Wade (Jessica Biel) y Purcell (Jamie Foxx). Pero ahora tienen un nuevo compañero: UCAV (Unmanned combat air vehicle/Vehículo aéreo de combate no tripulado) de inteligencia artificial apodado \"EDI\", un prototipo de avión controlado por computadora.",
     "fr": "Dans un futur proche, l’aéronavale américaine développe le F/A-37 Talon, un chasseur-bombardier monoplace à détonation pulsée conjuguant charge utile élevée, très longue portée, vitesse hypersonique et furtivité. Trois pilotes — les lieutenants Ben Gannon (Ergot 1), Kara Wade (Ergot 2) et Henry Purcell (Ergot 3) — sont sélectionnés par le capitaine George Cummings et ralliés à l'USS Abraham Lincoln, commandé par le capitaine Dick Marshfield et vogant alors dans la mer des Philippines. Cummings annonce un « quatrième ailier » : EDI, une intelligence artificielle installée dans un ACSP à décollage vertical.",
     "pt": "Tropa de elite da Marinha dos Estados Unidos é convocada para testar um superbombardeiro, mas logo percebem que não dá pra confiar na inteligência artificial do artefato."
@@ -399,6 +400,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

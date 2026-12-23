@@ -75,6 +75,7 @@
     "sv": "Frisco Kid är en amerikansk västernkomedi från 1979 i regi av Robert Aldrich."
   },
   "premise": {
+    "en": "In 1850, a Polish rabbi by the name of Avram sets out for the United States with a mission: to go to San Francisco and found a synagogue. In Philadelphia, he misses the boat that is to take him to California and is promptly robbed by three bandits. Penniless, Avram has to cross the entire country. Early in his journey he meets Tommy, a bank robber, who accompanies him all the way to his destination.",
     "fr": "En 1850, un rabbin polonais répondant au prénom d'Avram part pour les États-Unis avec pour mission de se rendre à San Francisco afin de fonder une synagogue. À Philadelphie, il rate le bateau qui doit le mener en Californie et se fait aussitôt détrousser par trois bandits. Sans le sou, Avram doit traverser tout le pays. Au début de son périple, il rencontre Tommy, un braqueur de banque, qui va l'accompagner jusqu'à destination."
   },
   "release_dates": [
@@ -410,6 +411,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

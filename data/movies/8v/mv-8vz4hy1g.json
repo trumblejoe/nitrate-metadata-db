@@ -30,6 +30,7 @@
     "sv": "Dark Side of the Sun är en Amerikansk-jugoslavisk dramafilm från 1988. Brad Pitt spelar en ung man som letar efter ett botemedel mot en fruktad hudsjukdom som gör honom känslig mot solljus. Filmen spelades in under 1988 men på grund av kriget så försvann mycket material. Efter långt sökande så återfanns filmen till sist och gavs ut 1997."
   },
   "premise": {
+    "en": "Rick is a young American with a very rare skin disease that prevents him from being exposed to sunlight. His father takes him to Yugoslavia to see a healer, but the treatment doesn't work. Rick meets Frances, a young actress, and falls in love with her. At first, he approaches her wearing the motorcycle helmet that protects him from the sun's rays. Later, he decides to live life to the full and expose his bare face to the sun, even if it kills him. The young actress then confides in him her growing interest in the mysterious masked biker.",
     "fr": "Rick est un jeune américain qui souffre d'une maladie de la peau très rare l'empêchant de s'exposer à la lumière du soleil. Son père l'emmène en Yougoslavie pour rencontrer un guérisseur mais le traitement ne fonctionne pas. Rick rencontre Frances, une jeune actrice, dont il tombe amoureux. Dans un premier temps, il l'aborde couvert de son casque de moto servant à le protéger des rayons du soleil. Dans un second temps, Rick décide de profiter de la vie au maximum et de s'exposer au soleil visage nu, même s'il doit en mourir. La jeune actrice lui confie alors son intérêt grandissant pour le mystérieux motard masqué."
   },
   "runtime_minutes": 97,
@@ -231,6 +232,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -58,6 +58,7 @@
     "sv": "Det hände i Skottland är en brittisk film från 1945 med manus och regi av Michael Powell och Emeric Pressburger. Filmen hade svensk premiär den 21 maj 1946."
   },
   "premise": {
+    "en": "Joan Webster, a materialistic young woman who has been used to getting what she wants ever since childhood, tells her father, a banker, that she is off to marry Sir Robert Bellinger, an older industrialist who has made his fortune in chemicals. She is to join him on the island of Kiloran, in the Hebrides, in Scotland.",
     "fr": "Joan Webster, jeune femme matérialiste habituée depuis son enfance à obtenir ce qu’elle veut, annonce à son père banquier qu'elle part épouser Sir Robert Gellinger, un industriel plus âgé ayant fait fortune dans les produits chimiques. Elle doit le rejoindre sur l'île de Kiloran, située dans les Hébrides, en Écosse."
   },
   "release_dates": [
@@ -303,6 +304,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

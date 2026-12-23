@@ -60,6 +60,7 @@
     "zh": "《莫娣》（英語：Maudie，台湾译《彩绘心天地》）是一部2016年的傳記片，由艾斯靈·華許執導，莎莉·霍金斯和伊森·霍克主演。該部電影由愛爾蘭和加拿大聯合製作，講述了居住在新斯科舍的民間藝術家莫德·路易斯的生平。"
   },
   "premise": {
+    "en": "The true story of painter Maud Lewis, a housekeeper who one day becomes famous in Nova Scotia for her naive paintings, and marries Everett Lewis, a fish seller who is none other than the great love of her life.",
     "fr": "L'histoire vraie de la peintre Maud Lewis, une femme de ménage qui, un jour, devient célèbre en Nouvelle-Écosse pour ses peintures naïves et se marie avec Everett Lewis, un vendeur de poissons qui n'est autre que le grand amour de sa vie."
   },
   "release_dates": [
@@ -319,6 +320,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"
