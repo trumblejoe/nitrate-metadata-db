@@ -1,0 +1,75 @@
+{
+  "id": "pp-4cynq3kq",
+  "name": {
+    "ru": "Гота Андерсен"
+  },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Oskar Johannes Gotha Andersen"
+    }
+  ],
+  "gender": "male",
+  "birth_date": "1921-01-29",
+  "death_date": "1984-03-12",
+  "birth_place": "Copenhagen",
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Gotha-andersen.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "SilasMercier",
+      "width": 200,
+      "height": 266
+    }
+  ],
+  "external_ids": {
+    "imdb": "nm0026146",
+    "tmdb": "105907",
+    "wikidata": "Q5553217"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q5553217",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Gotha-andersen.jpg",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "provenance": {
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "death_date": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
+    },
+    "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
+      "source": "wikidata"
+    }
+  }
+}
