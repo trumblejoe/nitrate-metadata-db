@@ -1,0 +1,77 @@
+{
+  "id": "pp-9efrc0m1",
+  "name": {
+    "ar": "ميا موريسي",
+    "en": "Mia Morrissey",
+    "sv": "Mia Morrissey"
+  },
+  "gender": "female",
+  "birth_place": "Sydney",
+  "biography": {
+    "en": "Mia Morrissey is an Australian actress, model, and singer."
+  },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "Mia Morrissey (cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Eva Rinaldi",
+      "width": 506,
+      "height": 585
+    }
+  ],
+  "external_ids": {
+    "imdb": "nm5083174",
+    "tmdb": "1871887",
+    "wikidata": "Q119027058"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q119027058",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Mia Morrissey (cropped).jpg",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Mia Morrissey",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
+    },
+    "name.ar": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.sv": {
+      "source": "wikidata"
+    }
+  }
+}
