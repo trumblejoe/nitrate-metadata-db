@@ -127,11 +127,12 @@
     "zh": "《紙房子》（西班牙語：La casa de papel，英語：Money Heist）是一部西班牙搶劫犯罪影集。由艾力克斯·平納開創，影集最初打算分為兩部分作為迷你影集，在西班牙電視台Antena 3於2017年5月2日至11月23日播出。同年底，Netflix取得了全球播映版權，並將西班牙電視台Antena 3 22集版本重新剪輯為較短的15集在全球上線，於2017年12月20日發佈第1部，並於2018年4月6日接著發佈第2部。2018年4月，Netflix續訂了16集，並大幅增加預算。2019年7月19日發佈第3部，共8集。2020年4月3日發佈第4部，共8集，關於製片人和演員的紀錄片《紙房子現象》也在同一天發佈。最终的第5部分成两部分，于2021年9月3日和12月3日发布。"
   },
   "premise": {
-    "en": "The Professor leads two long-prepared heists, one on the Royal Mint of Spain and one on the Bank of Spain, told from the perspective of one of the robbers, Tokyo.",
+    "en": "Set in Madrid, a mysterious man known as the \"Professor\" recruits a group of eight people, who choose city names as their aliases for anonymity, to carry out an ambitious plan that involves entering the Royal Mint of Spain, and escaping with €984 million. After taking 67 people hostage inside the Mint, the team plans to remain inside for 11 days to print the money as they deal with elite police forces. In the events following the initial heist, the group members are forced out of hiding and prepare for a second heist, with some additional members, this time aiming to escape with gold from the Bank of Spain and rescuing an old friend and member of the heist, as they again deal with hostages and police forces.",
     "es": "Un misterioso hombre conocido como «el Profesor» ha pasado toda su vida planeando el mayor de los atracos de la historia: entrar en la Fábrica Nacional de Moneda y Timbre e imprimir 2,400 millones de euros. Para llevar a cabo este ambicioso plan, el Profesor recluta a un equipo de ocho personas con ciertas habilidades y que no tienen nada que perder. Estos, junto al Profesor, planean cada paso del atraco durante cinco meses. Este equipo, con nombres de diferentes ciudades del mundo, requiere de 11 días de reclusión en la Fábrica, durante los cuales tiene que lidiar con las fuerzas de élite de la policía y 67 rehenes.",
     "fr": "Un homme mystérieux, surnommé le Professeur, planifie le braquage le plus audacieux jamais réalisé. Pour exécuter son plan, il recrute huit des meilleurs malfaiteurs en Espagne qui n'ont rien à perdre.",
     "pt": "A narrativa da série gira em torno de um assalto de vários dias preparado contra a Casa da Moeda Real, localizada na cidade de Madrid, na Espanha. Um homem misterioso, conhecido como \"O Professor\", tinha por objetivo realizar o maior assalto da história. Para executar esse plano ambicioso, recrutou uma equipe formada por oito pessoas com habilidades específicas em suas áreas de atuação, e que por suas histórias pessoais, não teriam nada a perder. O plano previa invadir o local e imprimir 2,4 bilhões de euros. Para isso alcançar tal façanha, os assaltantes precisariam passar 11 dias dentro da Casa da Moeda, e nesse período, além das atribuições relacionadas à produção das cédulas, também precisariam lidar com as forças policiais de elite e 67 reféns."
   },
+  "type": "scripted",
   "status": "ended",
   "first_aired": "2017-05-02",
   "last_aired": "2021-12-03",
@@ -140,6 +141,11 @@
   ],
   "networks": [
     "Antena 3"
+  ],
+  "studios": [
+    "Atresmedia",
+    "Vancouver Media",
+    "Netflix"
   ],
   "genres": [
     "action",
@@ -2898,7 +2904,7 @@
     {
       "source": "wikidata",
       "id": "Q29647346",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-23"
     },
     {
       "source": "wikimedia-commons",
@@ -2938,12 +2944,12 @@
     {
       "source": "wikipedia:en",
       "id": "List of Money Heist episodes",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-23"
     },
     {
       "source": "wikipedia:en",
       "id": "Money Heist",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-23"
     },
     {
       "source": "wikipedia:es",
@@ -3179,8 +3185,7 @@
       "source": "wikipedia:zh"
     },
     "premise.en": {
-      "source": "wikipedia:en",
-      "ai_generated": true
+      "source": "wikipedia:en"
     },
     "premise.es": {
       "source": "wikipedia:es"
@@ -3195,6 +3200,9 @@
       "source": "wikidata"
     },
     "status": {
+      "source": "wikidata"
+    },
+    "studios": {
       "source": "wikidata"
     },
     "title.ar": {
@@ -3279,6 +3287,9 @@
       "source": "wikidata"
     },
     "title.zh-Hant": {
+      "source": "wikidata"
+    },
+    "type": {
       "source": "wikidata"
     }
   }

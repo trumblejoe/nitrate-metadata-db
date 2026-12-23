@@ -1,0 +1,40 @@
+{
+  "id": "pp-cpc05jwv",
+  "name": {
+    "en": "Cindy Katz",
+    "fr": "Cindy Katz"
+  },
+  "gender": "female",
+  "external_ids": {
+    "imdb": "nm0441654",
+    "tmdb": "161939",
+    "wikidata": "Q141938512"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q141938512",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.fr": {
+      "source": "wikidata"
+    }
+  }
+}

@@ -18,6 +18,13 @@
     "sv": "Juan José Ramírez Mascaró",
     "tr": "Juan José Ramírez Mascaró"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Juan Jose Ramirez Mascaro"
+    }
+  ],
+  "gender": "male",
   "birth_place": "Seville",
   "external_ids": {
     "imdb": "nm2423855",
@@ -28,7 +35,7 @@
     {
       "source": "wikidata",
       "id": "Q5687392",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-23"
     }
   ],
   "provenance": {
@@ -42,6 +49,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.cs": {
@@ -90,6 +100,9 @@
       "source": "wikidata"
     },
     "name.tr": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

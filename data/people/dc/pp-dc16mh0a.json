@@ -16,6 +16,13 @@
     "ru": "Хавьер Гомес",
     "sv": "Javier Gómez"
   },
+  "other_names": [
+    {
+      "lang": "en",
+      "name": "Javier Gomez"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1983",
   "birth_place": "Santander",
   "external_ids": {
@@ -27,7 +34,7 @@
     {
       "source": "wikidata",
       "id": "Q2881201",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-23"
     }
   ],
   "provenance": {
@@ -44,6 +51,9 @@
       "source": "wikidata"
     },
     "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
       "source": "wikidata"
     },
     "name.ar": {
@@ -86,6 +96,9 @@
       "source": "wikidata"
     },
     "name.sv": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

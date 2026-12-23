@@ -9,6 +9,13 @@
     "ru": "Эстер Мартинес Лобато",
     "zh": "以斯帖·馬丁內斯·洛巴托"
   },
+  "other_names": [
+    {
+      "lang": "zh",
+      "name": "伊斯特·馬丁內斯·洛巴托"
+    }
+  ],
+  "gender": "female",
   "birth_date": "1976",
   "birth_place": "Soria",
   "biography": {
@@ -33,7 +40,7 @@
     {
       "source": "wikidata",
       "id": "Q104920866",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-23"
     },
     {
       "source": "wikimedia-commons",
@@ -65,6 +72,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "images": {
       "source": "wikimedia-commons"
     },
@@ -87,6 +97,9 @@
       "source": "wikidata"
     },
     "name.zh": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }

@@ -7,6 +7,13 @@
     "nl": "Álex Rodrigo",
     "ru": "Алекс Родриго"
   },
+  "other_names": [
+    {
+      "lang": "es",
+      "name": "Alex Rodrigo"
+    }
+  ],
+  "gender": "male",
   "birth_date": "1988-04-07",
   "birth_place": "Zaragoza",
   "images": [
@@ -27,7 +34,7 @@
     {
       "source": "wikidata",
       "id": "Q108418862",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-23"
     },
     {
       "source": "wikimedia-commons",
@@ -48,6 +55,9 @@
     "external_ids.wikidata": {
       "source": "wikidata"
     },
+    "gender": {
+      "source": "wikidata"
+    },
     "images": {
       "source": "wikimedia-commons"
     },
@@ -64,6 +74,9 @@
       "source": "wikidata"
     },
     "name.ru": {
+      "source": "wikidata"
+    },
+    "other_names": {
       "source": "wikidata"
     }
   }
