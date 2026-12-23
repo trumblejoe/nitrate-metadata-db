@@ -7,6 +7,7 @@
     "ru": "Джеймс Крессантис"
   },
   "gender": "male",
+  "birth_place": "Philadelphia",
   "external_ids": {
     "imdb": "nm0159607",
     "tmdb": "59969",
@@ -16,10 +17,13 @@
     {
       "source": "wikidata",
       "id": "Q115172886",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-23"
     }
   ],
   "provenance": {
+    "birth_place": {
+      "source": "wikidata"
+    },
     "external_ids.imdb": {
       "source": "wikidata"
     },
