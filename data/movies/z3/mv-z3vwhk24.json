@@ -118,6 +118,9 @@
     "vi": "Tia chớp (tên gốc tiếng Anh: Bolt) là bộ phim hoạt hình dàn dựng bằng máy tính sản xuất bởi xưởng phim hoạt hình Walt Disney và là bộ phim hoạt hình thứ 48 của xưởng phim này.",
     "zh": "《雷霆戰狗》（英語：Bolt），由華特迪士尼製作並於2008年發行的美國電腦動畫喜劇電影，它是第48部華特迪士尼經典動畫長片，同時也是迪士尼的第4部3D電影。這部電影是由曾參與過《花木蘭》以及《變身國王》製作的克里斯·威廉斯（Chris Williams），以及曾參與過《星際寶貝》以及《熊的傳說》製作的拜倫·霍華德（Byron Howard）兩人共同執導，同時也是他們兩人的第一部導演作品。其英文原版的配音員包括了約翰·屈伏塔、麥莉·希拉、狄爾里奇·巴德（Diedrich Bader）、尼克·史威森（Nick Swardson）、葛瑞格·杰曼（Greg Germann）、蘇茜·伊斯曼（Susie Essman）、麥坎·邁道爾（Malcolm McDowell）、克萊兒·荷特（Claire Holt）和馬克·華爾頓（Mark Walton）等人。台灣版本則安排了王偉忠及林郁智（藝名「納豆」）等人配音，香港版本則有張學友、王祖藍等人負責配音。"
   },
+  "premise": {
+    "fr": "Penny et son chien Volt sont les personnages principaux d'une série à succès, Volt, où ils passent leur temps à échapper aux plans du diabolique Docteur Calico. Pour que cela soit le plus réaliste possible, les producteurs de l'émission ont trompé Volt toute sa vie, en lui faisant croire que tout ce qui se passe dans la série est réel, y compris ses différents superpouvoirs (super-force, vitesse, vision laser, super-ouah créant une énorme onde de choc...). Les distributeurs de la série trouvent le scénario trop prévisible, suivant un schéma classique où l'héroïne est en danger puis sauvée in extremis par le chien héros. D'ailleurs, dans les groupes de discussions, la tranche d'âge 18-35 ans affirme ne pas aimer que cela se termine systématiquement bien. Ils décident alors que dans l'épisode suivant Penny sera enlevée par le Docteur Calico. Une fois le tournage de cet épisode terminé, l'agent de Penny ne la laisse pas aller voir Volt pour le calmer afin qu'il continue de croire qu'elle est entre les mains du Docteur Calico."
+  },
   "release_dates": [
     {
       "country": "US",
@@ -139,6 +142,16 @@
     "adventure"
   ],
   "homepage": "https://movies.disney.com/bolt",
+  "images": [
+    {
+      "kind": "logo",
+      "file": "Bolt (2008 film) logo.svg",
+      "license": "Public domain",
+      "author": "The Walt Disney Company",
+      "width": 300,
+      "height": 284
+    }
+  ],
   "collection": {
     "name": {
       "ar": "أفلام استديوهات والت ديزني للرسوم المتحركة",
@@ -156,6 +169,17 @@
     "external_ids": {
       "wikidata": "Q56070713"
     }
+  },
+  "content_ratings": {
+    "DE": "6",
+    "DK": "7",
+    "FR": "U",
+    "GB": "PG",
+    "JP": "G",
+    "KR": "ALL",
+    "MX": "AA",
+    "NL": "6",
+    "US": "PG"
   },
   "external_ids": {
     "imdb": "tt0397892",
@@ -200,7 +224,12 @@
     {
       "source": "wikidata",
       "id": "Q212792",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-23"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:Bolt (2008 film) logo.svg",
+      "retrieved": "2026-12-23"
     },
     {
       "source": "wikipedia:ar",
@@ -245,7 +274,7 @@
     {
       "source": "wikipedia:fr",
       "id": "Volt, star malgré lui",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-23"
     },
     {
       "source": "wikipedia:he",
@@ -345,6 +374,33 @@
     "collection": {
       "source": "wikidata"
     },
+    "content_ratings.DE": {
+      "source": "wikidata"
+    },
+    "content_ratings.DK": {
+      "source": "wikidata"
+    },
+    "content_ratings.FR": {
+      "source": "wikidata"
+    },
+    "content_ratings.GB": {
+      "source": "wikidata"
+    },
+    "content_ratings.JP": {
+      "source": "wikidata"
+    },
+    "content_ratings.KR": {
+      "source": "wikidata"
+    },
+    "content_ratings.MX": {
+      "source": "wikidata"
+    },
+    "content_ratings.NL": {
+      "source": "wikidata"
+    },
+    "content_ratings.US": {
+      "source": "wikidata"
+    },
     "countries": {
       "source": "wikidata"
     },
@@ -365,6 +421,9 @@
     },
     "homepage": {
       "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
     },
     "original_language": {
       "source": "wikidata"
@@ -449,6 +508,9 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.fr": {
+      "source": "wikipedia:fr"
     },
     "release_dates": {
       "source": "wikidata"

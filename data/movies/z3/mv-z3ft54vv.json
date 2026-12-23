@@ -6,7 +6,8 @@
   },
   "original_language": "en",
   "overview": {
-    "en": "April X is a 2025 science fiction thriller film directed by Michel K. Parandi and written by Parandi and Jack Coulton. It stars Connor Storrie and Lilly Krug as twins Bax and April. The film was shot on location in Bucharest, Romania, and is Parandi's feature directorial debut."
+    "en": "April X is a 2025 science fiction thriller film directed by Michel K. Parandi and written by Parandi and Jack Coulton. It stars Connor Storrie and Lilly Krug as twins Bax and April. The film was shot on location in Bucharest, Romania, and is Parandi's feature directorial debut.",
+    "it": "April X è un film del 2025 diretto da Michel K. Parandi."
   },
   "release_dates": [
     {
@@ -60,6 +61,11 @@
       "source": "wikipedia:en",
       "id": "April X",
       "retrieved": "2026-12-12"
+    },
+    {
+      "source": "wikipedia:it",
+      "id": "April X",
+      "retrieved": "2026-12-23"
     }
   ],
   "provenance": {
@@ -86,6 +92,9 @@
     },
     "overview.en": {
       "source": "wikipedia:en"
+    },
+    "overview.it": {
+      "source": "wikipedia:it"
     },
     "release_dates": {
       "source": "wikidata"
