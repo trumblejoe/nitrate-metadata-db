@@ -70,7 +70,7 @@
   ],
   "studios": [
     "Nickelodeon Productions",
-    "Warner Bros. Television Studios"
+    "Paramount Television Studios"
   ],
   "genres": [
     "comedy",
@@ -416,11 +416,17 @@
         "imdb": "tt4411436",
         "wikidata": "Q114461452"
       },
+      "credits": [
+        {
+          "person": "pp-ja3b54fb",
+          "role": "director"
+        }
+      ],
       "sources": [
         {
           "source": "wikidata",
           "id": "Q114461452",
-          "retrieved": "2026-12-13"
+          "retrieved": "2026-12-23"
         },
         {
           "source": "wikipedia:en",
@@ -430,6 +436,9 @@
       ],
       "provenance": {
         "aired": {
+          "source": "wikidata"
+        },
+        "credits": {
           "source": "wikidata"
         },
         "external_ids.imdb": {
@@ -627,15 +636,76 @@
         "en": "After their victory at Battle of the Bands, they still have to keep their band a secret. Unexpectedly, Mrs. Calpakis returns and Mr. Finn was released from duty. The class gets bored by Mrs. Calpakis' strict guide-ridden teaching style. Then they realize they would rather have Mr. Finn as their teacher and they plan to get Mr. Finn back. Principal Mullins agrees to rehire Mr. Finn as a regular teacher for kindergarteners, where he gets tortured by them. When the kids discovers that Mrs. Calpakis could discipline the kindergarteners more, Summer made a deal with them to exchange their respective teachers. Mr. Finn finally becomes their regular and permanent teacher. Guest star: Vernee Watson"
       },
       "aired": "2016-09-17",
+      "runtime_minutes": 22,
       "external_ids": {
         "imdb": "tt4689700",
         "wikidata": "Q114490830"
       },
+      "credits": [
+        {
+          "person": "pp-txxwek05",
+          "role": "guest_star",
+          "character": "Tomika"
+        },
+        {
+          "person": "pp-a42bmtad",
+          "role": "guest_star",
+          "character": "Freddy Huerta"
+        },
+        {
+          "person": "pp-5hsq09wp",
+          "role": "guest_star",
+          "character": "Summer Hathaway"
+        },
+        {
+          "person": "pp-ef8b7vpx",
+          "role": "guest_star",
+          "character": "Zack Kwan"
+        },
+        {
+          "person": "pp-gwcd545z",
+          "role": "guest_star",
+          "character": "Lawrence Dooley"
+        },
+        {
+          "person": "pp-s685md3s",
+          "role": "guest_star",
+          "character": "Dewey Finn"
+        },
+        {
+          "person": "pp-s2k20rgs",
+          "role": "guest_star",
+          "character": "Principal Mullins"
+        },
+        {
+          "person": "pp-65ad75z8",
+          "role": "guest_star",
+          "character": "Mrs. Calpakis"
+        },
+        {
+          "person": "pp-02zh10ca",
+          "role": "guest_star",
+          "character": "Connor Hall"
+        },
+        {
+          "person": "pp-jmnsa1fw",
+          "role": "guest_star",
+          "character": "Oscar"
+        },
+        {
+          "person": "pp-d9d9tavx",
+          "role": "director"
+        },
+        {
+          "person": "pp-88y71m0k",
+          "role": "writer"
+        }
+      ],
       "sources": [
         {
           "source": "wikidata",
           "id": "Q114490830",
-          "retrieved": "2026-12-13"
+          "retrieved": "2026-12-23"
         },
         {
           "source": "wikipedia:en",
@@ -647,6 +717,9 @@
         "aired": {
           "source": "wikidata"
         },
+        "credits": {
+          "source": "wikidata"
+        },
         "external_ids.imdb": {
           "source": "wikidata"
         },
@@ -655,6 +728,9 @@
         },
         "overview.en": {
           "source": "wikipedia:en"
+        },
+        "runtime_minutes": {
+          "source": "wikidata"
         },
         "title.en": {
           "source": "wikidata"
@@ -2109,7 +2185,7 @@
     {
       "source": "wikidata",
       "id": "Q20016120",
-      "retrieved": "2026-12-13"
+      "retrieved": "2026-12-23"
     },
     {
       "source": "wikimedia-commons",
