@@ -1,0 +1,51 @@
+{
+  "id": "pp-c0gswbzr",
+  "name": {
+    "en": "Toya Turner"
+  },
+  "gender": "female",
+  "birth_date": "1990",
+  "biography": {
+    "en": "Toya Turner is an American film and television actress. She is best known for playing Kiana Cook in the twelfth season of the American police procedural television series Chicago P.D."
+  },
+  "external_ids": {
+    "imdb": "nm2623841",
+    "tmdb": "228364",
+    "wikidata": "Q97406867"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q97406867",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Toya Turner",
+      "retrieved": "2026-12-24"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
