@@ -1,0 +1,67 @@
+{
+  "id": "pp-3ah1nrn7",
+  "name": {
+    "en": "London Brown",
+    "es": "London Brown",
+    "fr": "London Brown",
+    "nl": "London Brown"
+  },
+  "gender": "male",
+  "birth_date": "1981-05-14",
+  "birth_place": "Los Angeles",
+  "biography": {
+    "en": "London Brown is an American actor, dancer, comedian, radio host, and impressionist. Born in Los Angeles, California, Brown is best known for his appearance on the HBO series Ballers (2015–2019). Brown also starred in the Starz television drama, Power Book III: Raising Kanan as Marvin Thomas."
+  },
+  "external_ids": {
+    "imdb": "nm5023615",
+    "tmdb": "1777316",
+    "wikidata": "Q27656585"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q27656585",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "London Brown",
+      "retrieved": "2026-12-24"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.es": {
+      "source": "wikidata"
+    },
+    "name.fr": {
+      "source": "wikidata"
+    },
+    "name.nl": {
+      "source": "wikidata"
+    }
+  }
+}
