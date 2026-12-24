@@ -1,0 +1,36 @@
+{
+  "id": "pp-a6jgcvkk",
+  "name": {
+    "fr": "Thea Rose"
+  },
+  "gender": "female",
+  "external_ids": {
+    "imdb": "nm1612155",
+    "tmdb": "60463",
+    "wikidata": "Q139665533"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q139665533",
+      "retrieved": "2026-12-24"
+    }
+  ],
+  "provenance": {
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.fr": {
+      "source": "wikidata"
+    }
+  }
+}
