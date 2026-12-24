@@ -45,6 +45,7 @@
     "uk": "«Сакко і Ванцетті» (італ. Sacco e Vanzetti) — італійський фільм-драма 1971 року, поставлений режисером Джуліано Монтальдо. Музику до стрічки, з баладами у виконанні Джоан Баез, написав Енніо Морріконе. Фільм брав участь в конкурсній програмі 24-го Каннського міжнародного кінофестивалю, де Ріккардо Куччолла отримав приз за найкраще виконання чоловічої ролі."
   },
   "premise": {
+    "en": "A bloody robbery is committed in Massachusetts on April 15, 1920. Two anarchists of Italian origin, Nicola Sacco and Bartolomeo Vanzetti, are arrested. Despite the lack of hard evidence, they are sentenced to death and sent to the electric chair.",
     "fr": "Un hold-up sanglant est commis le 15 avril 1920, dans le Massachusetts. Deux anarchistes d'origine italienne, Nicola Sacco et Bartolomeo Vanzetti sont arrêtés. Malgré le manque de preuves formelles, ils sont condamnés à mort et envoyés à la chaise électrique."
   },
   "runtime_minutes": 120,
@@ -297,6 +298,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

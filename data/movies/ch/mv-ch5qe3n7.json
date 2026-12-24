@@ -65,6 +65,7 @@
     "tr": "Test Pilotu, Victor Fleming'in yönettiği, Clark Gable, Myrna Loy ve Spencer Tracy'nin oynadığı ve Lionel Barrymore'un yer aldığı 1938 yapımı filmdir. Film, gözüpek bir test pilotunun (Gable), karısının (Loy) ve en iyi arkadaşının (Tracy) hikâyesini anlatıyor."
   },
   "premise": {
+    "en": "Jim, a whimsical and rather irresponsible test pilot, loves to spend his time flying. When he makes a forced landing near a farm, he meets Ann Barton and her family. Ann and Jim quickly fall in love and get married.\n\nGunner Morse is a long-standing friend of Jim's who shares his good times and his passion for planes. When an accident happens and a pilot dies, Jim falls into a depression. Gunner forces him to pull himself together, reminding him that he has a wife.",
     "fr": "Un pilote d'essai fantaisiste et plutôt irresponsable aime passer son temps à voler. Lors d'un atterrissage forcé près d'une ferme, il fait la connaissance d'Ann Barton et de sa famille. Très vite, Ann et Jim s'éprennent l'un de l'autre et se marient.\n\nGunner Morse est un ami de longue date de Jim avec qui il passe du bon temps et partage sa passion des avions. Un accident se produit et un pilote meurt. Jim fait une dépression. Son ami Gunner le force à se reprendre tout en lui rappelant qu'il a une femme.",
     "pt": "Temerário e amante da boa vida, o piloto de testes Jim faz um pouso forçado em uma fazenda, onde se apaixona pela bela Ann. Eles se casam, mas Ann descobre que Jim dá mais importância à carreira que a ela. Jim tem um grande amigo, seu mecânico Gunner, que o salva quando é despedido pelo patrão Drake e quando Ann resolve deixá-lo. Finalmente, Jim e Gunner vão testar um poderoso bombardeiro, mas alguma coisa dá errado..."
   },
@@ -325,6 +326,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

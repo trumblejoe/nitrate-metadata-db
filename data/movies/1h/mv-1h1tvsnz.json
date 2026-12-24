@@ -58,6 +58,7 @@
     "uk": "Це клятий бронепоїзд! (італ. Quel maledetto treno blindato!, англ. The Inglorious Bastards) — італійський військовий фільм 1978 року режисера Енцо Кастелларі, написаний Сандро Контіненцой та Серхіо Гріко. В головних ролях Бо Свенсон, Пітер Хутен, Фред Вільямсон та інші. Фільм розповідає про групу військовополонених, які взяли участь у таємній спецоперації в 1944 році. Стрічка є бюджетним рімейком американського фільму «Брудна дюжина» (1967)."
   },
   "premise": {
+    "en": "France, 1944. Four unruly American soldiers and a lieutenant who refused to carry out an order he considered inhuman escape from the military police. They try to make it to Switzerland, and after several serious skirmishes with German troops, they kill, in circumstances no one could have foreseen, the members of an American commando unit disguised as German soldiers.",
     "fr": "Quatre soldats indisciplinés de l'armée américaine et un lieutenant qui a refusé d'exécuter un ordre qui lui semblait inhumain échappent à la police militaire. C'est la campagne de France, 1944. Ils tentent de passer en Suisse et après quelques accrochages sérieux avec les troupes allemandes, ils tuent, dans des circonstances imprévisibles, les membres d'un commando américain déguisés en soldats allemands."
   },
   "release_dates": [
@@ -376,6 +377,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

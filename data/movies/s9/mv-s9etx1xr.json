@@ -91,6 +91,7 @@
     "uk": "«Сутінки» («Twilight») — американський кінофільм-трилер 1998 року, знятий режисером Робертом Бентоном, з Полом Ньюманом і Джином Гекменом у головних ролях."
   },
   "premise": {
+    "en": "Harry Ross is a former policeman who, in the twilight of his life, is reduced to being the handyman of Jack Ames, a former movie star, and his wife, whose friend and would-be lover he has become. While trying to do Jack a favor, Harry finds himself plunged into a tortuous investigation of a very old murder that leads him to uncover his employers' past. He ends up compromising himself and questioning his principles about love, truth and honor...",
     "fr": "Harry Ross est un ancien policier qui, au crépuscule de sa vie, n’est plus que l’homme à tout faire de Jack Ames, ancienne star de cinéma, et de son épouse dont il est devenu l’ami et amant potentiel. En voulant rendre service à Jack, Harry se retrouve plongé dans une tortueuse enquête sur un meurtre très ancien qui l'amènera à mettre au jour le passé de ses employeurs. Il en viendra à se compromettre et à remettre en question ses principes sur l’amour, la vérité et l’honneur…",
     "pt": "Um policial aposentado e detetive particular, que vive na casa de um rico ator, o qual está morrendo de câncer, e de sua esposa — que também é uma atriz, envolve-se num assassinato quando lhe é conferida uma tarefa: entregar dinheiro de extorsão. Ele acaba se dirigindo para um caso de vinte anos relacionado com o desaparecimento misterioso do ex-marido da esposa de seu chefe e resolve solucioná-lo."
   },
@@ -384,6 +385,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

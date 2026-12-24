@@ -54,6 +54,7 @@
     "sv": "Miljondollarhjärnan (engelska: Billion Dollar Brain) är en brittisk spionfilm från 1967 i regi av Ken Russell, baserad på en roman av Len Deighton. Filmen är den tredje delen med Michael Caine i rollen som Harry Palmer. Den följer på Fallet Ipcress och Begravning i Berlin."
   },
   "premise": {
+    "en": "A former British spy becomes entangled in a plot to overthrow communism with the help of a supercomputer.",
     "fr": "Un ancien espion britannique se retrouve mêlé à un complot visant à renverser le communisme avec l'aide d'un superordinateur."
   },
   "release_dates": [
@@ -299,6 +300,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

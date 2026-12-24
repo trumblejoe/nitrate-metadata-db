@@ -59,6 +59,7 @@
     "uk": "«Поганий вплив» — художній фільм кримінального жанру режисера Кертіса Хенсона."
   },
   "premise": {
+    "en": "Michael Boll is a brilliant young computer analyst, but he is timid, naive and weak. One day he meets the mysterious Alex, who offers to help him. Before long, Alex's harmful influence on Michael's character begins to show.",
     "fr": "Michael Boll, est un brillant et jeune analyste en informatique mais il est timide, naïf et faible. Mais un jour il fait la connaissance du mystérieux Alex qui lui propose son aide. Très vite l'influence néfaste de celui-ci sur le caractère de Michael se manifeste."
   },
   "release_dates": [
@@ -307,6 +308,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

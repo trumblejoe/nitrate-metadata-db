@@ -38,6 +38,7 @@
     "sv": "Funny Lady är en amerikansk film från 1975 i regi av Herbert Ross. Filmen är en uppföljare till Funny Girl med Barbra Streisand i huvudrollen som Fanny Brice."
   },
   "premise": {
+    "en": "In 1930s New York, the famous singer Fanny Brice divorces her first husband. With the Great Depression under way, she struggles to find work as a performer, but she meets an outsider who writes songs and owns his own nightclub.",
     "fr": "Biographie romancée de la comédienne américaine Fanny Brice et de son mariage avec l'imprésario et homme de spectacle Billy Rose.",
     "pt": "Nos anos 1930, em Nova Iorque, a famosa cantora Fanny Brice se divorcia de seu primeiro marido. Na época da Grande Depressão, ela encontra dificuldade para encontrar trabalho como artista, mas conhece um forasteiro que escreve músicas e possui o seu próprio clube noturno."
   },
@@ -277,6 +278,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

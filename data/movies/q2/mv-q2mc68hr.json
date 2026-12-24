@@ -50,6 +50,7 @@
     "sv": "Dårfinkarna (engelska: Stir Crazy) är en amerikansk komedifilm från 1980 i regi av Sidney Poitier. I huvudrollerna ses Gene Wilder och Richard Pryor."
   },
   "premise": {
+    "en": "In New York, two friends, Skip Donahue and Harry Monroe, have both just been fired from their jobs. They decide to head west to California, where they hope to find a better life, and land a small job at a bank. But more surprises await them when the police arrive to arrest them, accusing them of robbing the bank. Having expected to find sunshine in California, they instead find themselves facing a long, long stretch of 125 years in prison.",
     "es": "Skip Donahue y Harry Monroe son un dramaturgo y un actor fracasados que se cansan de la vida rutinaria y ruidosa en Nueva York. Deciden entonces emprender un viaje por carretera hacia Los Ángeles, haciendo una parada en un pequeño pueblo de Arizona, donde por accidente son confundidos con un par de ladrones de bancos y reciben la increíble condena de 125 años de prisión.",
     "fr": "À New York, deux amis, Skip Donahue et Harry Monroe, viennent tous deux de se faire virer de leur travail. Ils décident alors de partir pour l'ouest, en Californie, où ils espèrent avoir une vie meilleure. Ils trouvent alors un petit travail dans une banque. Mais ils ne sont pas au bout de leurs surprises, lorsque la police arrive pour les arrêter, les accusant du braquage de la banque. Eux qui croyaient trouver le soleil en Californie, se retrouvent avec un long, long, séjour de 125 ans en prison."
   },
@@ -316,6 +317,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

@@ -54,6 +54,7 @@
     "ru": "«Подвиги Геракла: Геракл и царица Лидии» (итал. Ercole e la regina di Lidia) — итальянский приключенческий фильм 1959 года, поставленный режиссёром Пьетро Франчиши по мотивам трагедий Софокла «Эдип в Колоне» и Эсхила «Семеро против Фив». Премьера фильма состоялась 14 февраля 1959 года в Италии."
   },
   "premise": {
+    "en": "Returning with his wife, Iole, and his young friend Ulysses, Hercules finds the road to his city, Thebes, blocked by the giant Antaeus, who won't let him pass. Hercules easily defeats his opponent, who nevertheless regains his strength each time he falls to the ground, as he is the son of Gaia, the goddess of the earth. The clever Ulysses then suggests that Hercules keep his opponent off the ground, and the hero rids himself of the giant by hurling him from the top of a cliff into the sea.",
     "fr": "Hercule, revenant avec sa femme Iole et Ulysse, son jeune ami, trouve la route de Thèbes, sa ville, barrée par le géant Antée, qui l'empêche d'avancer. Hercule vainc facilement son adversaire qui, cependant, reprend des forces chaque fois qu'il tombe à terre, étant le fils de Gaïa, la déesse de la terre. L'astucieux Ulysse suggère alors à Hercule d'éloigner son adversaire du sol : le héros, pour se débarrasser de son adversaire, le jette à la mer en le précipitant du haut d'une falaise."
   },
   "runtime_minutes": 105,
@@ -341,6 +342,10 @@
     },
     "overview.ru": {
       "source": "wikipedia:ru"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

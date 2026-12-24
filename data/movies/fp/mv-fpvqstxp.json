@@ -64,6 +64,7 @@
     "uk": "«Казино Джек» (англ. Casino Jack) — канадська біографічна кримінальна комедія режисера Джорджа Гікенлупера, що вийшла 2010 року. У головних ролях Кевін Спейсі, Келлі Престон."
   },
   "premise": {
+    "en": "In the United States of the 2000s, during the Bush era, Jack Abramoff is a highly influential lobbyist in the world of politics who finds himself caught up in a case of corruption and fraudulent deals.",
     "fr": "Le film se passe dans les États-Unis des années 2000 et de l'ère Bush, il raconte l'histoire de Jack Abramoff, lobbyiste très influent dans le monde de la politique qui se retrouve mêlé à une affaire de corruption et de transactions frauduleuses."
   },
   "runtime_minutes": 104,
@@ -312,6 +313,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

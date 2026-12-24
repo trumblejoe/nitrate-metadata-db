@@ -39,6 +39,7 @@
     "uk": "«Мій улюблений марсіанин» (My Favorite Martian) — американський науково-фантастичний комедійний фільм 1999 року, режисер Дональд Петрі; за сценарієм Шеррі Стоунер та Діанни Олівер. Фільм є вільною адаптацією однойменного телесеріалу 1960-х років."
   },
   "premise": {
+    "en": "An alien from Mars crash-lands on a California beach and finds himself stranded there. A reporter discovers him and decides to put him up in his house, hoping to write a sensational story about him.",
     "fr": "Un extraterrestre venant de Mars s'écrase sur une plage californienne et s'y retrouve prisonnier. Un journaliste le découvre et décide de l'héberger dans sa maison, espérant écrire une histoire sensationnelle sur lui."
   },
   "release_dates": [
@@ -295,6 +296,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -71,6 +71,7 @@
     "sv": "Striden i gryningen (engelska: Zulu Dawn) är en amerikansk-brittisk krigsfilm från 1979 i regi av Douglas Hickox."
   },
   "premise": {
+    "en": "In 1879, in Pietermaritzburg, Natal (South Africa), the British leadership plans the conquest of the Zulu Kingdom, which it believes will be easy to defeat militarily. But the British Army, 1,700 men strong, is taken by surprise by a powerful Zulu impi of 23,000 warriors at the Battle of Isandlwana. The British general had refused to heed the advice of the Boers, who suggested protecting the camp, on open ground, with a circle of wagons.\n\nIt will be the British Army's worst defeat in Africa.",
     "fr": "En 1879, à Pietermaritzburg au Natal (Afrique du Sud), les dirigeants britanniques envisagent la conquête du Royaume zoulou, qu'ils estiment pouvoir aisément défaire militairement. Mais la British Army, forte de 1700 hommes, se fait surprendre par un puissant impi zoulou de 23 000 guerriers lors de la bataille d'Isandhlwana. Le général britannique avait refusé de suivre les conseils des boers qui suggéraient de protéger le camp, en terrain découvert, par un cercle de chariot.\n\nCe sera la pire défaite de l'armée britannique en Afrique."
   },
   "runtime_minutes": 113,
@@ -338,6 +339,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

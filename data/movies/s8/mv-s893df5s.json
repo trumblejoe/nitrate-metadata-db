@@ -60,6 +60,7 @@
     "tr": "Piknik (İngilizce: Picnic), Joshua Logan tarafından yönetilmiş 1955 yılı yapımı sinema filmi."
   },
   "premise": {
+    "en": "Returning to his native soil with neither ties nor fortune, Hal upsets the routine and the marriage prospects of a small Kansas town where the summer vacation is drawing to a close. Is it better to be handsome or smart, rich or honest, loved or promoted?",
     "fr": "En revenant sur le sol natal sans attaches ni fortune, Hal bouleverse la routine et les perspectives conjugales dans une petite ville du Kansas où les vacances d'été touchent à leur fin. Vaut-il mieux être beau ou intelligent, riche ou honnête, aimé ou promu ?"
   },
   "runtime_minutes": 115,
@@ -334,6 +335,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -46,6 +46,7 @@
     "uk": "Перехід (англ. The Passage) — британський фільм 1979 року."
   },
   "premise": {
+    "en": "During the Second World War, the French Resistance strikes a deal with a Basque shepherd (Anthony Quinn) to guide a scientist, Professor Bergson (James Mason), and his family across the Pyrenees from occupied France to neutral Spain. The crossing is arduous, and dangerous too, because the fanatical German captain Von Berkow (Malcolm McDowell) is on their trail.",
     "es": "Durante la Segunda Guerra Mundial, la Resistencia francesa llega a un trato con un pastor vasco (Anthony Quinn) para que sirva de guía a un científico, el profesor Bergson (James Mason) y su familia en el cruce de los Pirineos, de la Francia ocupada a la neutral España. El cruce es penoso y además peligroso, ya que el fanático capitán alemán Von Berkow (Malcolm McDowell) les está persiguiendo.",
     "fr": "Pendant la Seconde Guerre mondiale, la résistance française engage un Basque espagnol pour faire traverser la frontière au professeur Bergson et sa famille. Très vite, ils sont poursuivis par un dangereux nazi sadique du nom de Von Berkow."
   },
@@ -263,6 +264,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

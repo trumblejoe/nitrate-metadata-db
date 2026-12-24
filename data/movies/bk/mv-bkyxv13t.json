@@ -56,6 +56,7 @@
     "vi": "Cháy bỏng dưới ánh mặt trời 2: Di tản (tiếng Nga: Утомлённые солнцем 2: Предстояние) là phần tiếp theo của bộ phim Cháy bỏng dưới ánh mặt trời."
   },
   "premise": {
+    "en": "The story begins on June 22, 1942, when former Red Army commander Sergei Kotov escapes from a Gulag camp with his comrade Ivan, taking advantage of a Luftwaffe air raid.",
     "fr": "L'histoire commence le 22 juin 1942, lorsque l'ancien commandant de l'Armée rouge Sergueï Kotov s'évade d'un camp du Goulag, en compagnie de son camarade Ivan, profitant d'une attaque aérienne de la Luftwaffe."
   },
   "release_dates": [
@@ -359,6 +360,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

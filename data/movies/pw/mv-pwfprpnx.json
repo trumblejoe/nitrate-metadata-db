@@ -80,6 +80,7 @@
     "tr": "Şeytan ve Daniel Webster, 1941 tarihli bir fantastik filmdir. 1840'ların New Hampshire kırsalında geçen Faust efsanesinin bir versiyonu olan film, Alman doğumlu aktör-yönetmen William Dieterle (orijinal adı Wilhelm Dieterle) tarafından yönetildi. Bernard Herrmann, En İyi Müzik, Dramatik Film dalında Akademi Ödülü'nü kazandı ve Walter Huston, En İyi Erkek Oyuncu dalında Akademi Ödülü'ne aday gösterildi."
   },
   "premise": {
+    "en": "In a moment of despair, the luckless farmer Jabez Stone says he would sell his soul for money and a good harvest. The Devil appears, they seal the deal, and the farmer grows rich, but he also becomes a cold and greedy tyrant. When the Devil comes to collect, a desperate Jabez turns for help to the region's greatest orator and legal mind: Daniel Webster.",
     "pt": "Jabez Stone, fazendeiro azarado, em momento de desespero diz que venderia a alma em troca de dinheiro e uma boa colheita. O diabo aparece, eles selam o acordo e o fazendeiro fica rico—mas também torna-se um tirano frio e ganancioso. Quando o diabo vem cobrar a conta, Jabez fica desesperado e pede a ajuda do maior orador e entendido em leis da região: Daniel Webster."
   },
   "runtime_minutes": 105,
@@ -309,6 +310,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

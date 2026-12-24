@@ -47,6 +47,7 @@
     "uk": "Дон К'ю, син Зорро (англ. Don Q Son of Zorro) — американський пригодницький вестерн режисера Дональда Кріспа 1925 року."
   },
   "premise": {
+    "en": "Don Cesar is a young man highly skilled with both sword and whip. While in Spain to complete his education, he falls in love with the beautiful Dolores, as does Don Sebastian, an officer of the Queen. Archduke Paul of Austria supports Don Cesar in his courtship, but when he mocks Don Sebastian, the officer kills him and frames Don Cesar for the murder.\n\nDon Cesar is arrested and offered the chance to take his own life to avoid tarnishing his family's name. He accepts and plunges a dagger into his body as he falls into a torrent flowing at the foot of the palace where the tragedy took place.",
     "fr": "Don César est un jeune homme très doué tant à l'épée qu'au fouet. Alors qu'il est en Espagne pour parfaire son éducation, il tombe amoureux de la belle Dolores en même temps que Don Sebastian, officier de la Reine. L'archiduc d'Autriche, Paul, soutient Don César dans son approche amoureuse mais alors qu'il se moque de Don Sebastian, ce dernier le tue et maquille le meurtre en faisant accuser Don César.\n\nDon César est arrêté et il lui est proposé de se suicider pour éviter de salir le nom de sa famille. Don César accepte et s'enfonce une dague dans le corps en même temps qu'il tombe dans un torrent coulant au pied du palais où a eu lieu le drame."
   },
   "runtime_minutes": 111,
@@ -268,6 +269,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

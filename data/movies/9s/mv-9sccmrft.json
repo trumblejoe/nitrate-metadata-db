@@ -52,6 +52,7 @@
     "tr": "The Last Supper, yönetmenliğini Stacy Title'ın üstlendiği başrollerinde Cameron Diaz, Ron Eldard, Annabeth Gish, Jonathan Penner ve Courtney B. Vance'in yer aldığı 1995 çıkışlı Amerikan yapımı sinema filmi."
   },
   "premise": {
+    "en": "Jude, Pete, Paulie, Marc and Luke are graduate students sharing a house in Iowa. Marc hopes to become a painter, Pete is a law student from a well-off family, Paulie is studying social work, Jude psychology, and Luke is finishing a doctorate in political science.\n\nAfter Zack, a Gulf War veteran and truck driver, helps Pete move his car, the group invites him to dinner. But Zack turns out to be a racist, a xenophobe and a Holocaust denier who goes so far as to praise Adolf Hitler, sparking a tense political argument with the liberal students.",
     "fr": "Jude, Pete, Paulie, Marc et Luke sont étudiants en master et vivent en colocation dans l'Iowa. Marc aspire à devenir peintre, Pete est étudiant en droit et issu d'une famille aisée, Paulie étudie le travail social, Jude la psychologie et Luke termine un doctorat en sciences politiques.\n\nAprès que Zack, un vétéran de la guerre du Golfe et chauffeur routier, a aidé Pete à déménager sa voiture, le groupe l'invite à dîner. Cependant, Zack se révèle raciste, xénophobe et négationniste, allant jusqu'à faire l'éloge d'Adolf Hitler, ce qui provoque un débat politique tendu avec les étudiants libéraux.",
     "pt": "Um dos cinco moradores de uma casa, em Iowa, convida para jantar um homem que lhe deu uma carona, mas a noite sofre uma reviravolta quando o recém-chegado, com forte inclinação nazista ataca um dos seus anfitriões e acaba sendo morto pelos amigos destes. Após este episódio, os cinco concluem que deixarão o mundo melhor matando pessoas com algum desvio moral no julgamento deles, e passam a rotineiramente convidar para jantar pessoas com tendências radicais, sendo que se elas não apresentarem bons argumentos para suas teses são envenenadas durante a refeição."
   },
@@ -282,6 +283,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

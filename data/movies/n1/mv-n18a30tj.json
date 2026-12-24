@@ -91,6 +91,7 @@
     "sv": "Skräckdagar i Prag är en amerikansk film från 1943 i regi av Fritz Lang. Filmen är den enda Hollywoodfilm som Bertolt Brecht krediterades för som manusförfattare. Filmen bygger på, men är inte en helt korrekt beskrivning av, händelserna kring mordet på Reinhard Heydrich, dåvarande riksprotektor för det av Nazityskland ockuperade Böhmen-Mähren. Filmen nominerades senare till Oscars i kategorierna bästa musik och bästa ljud. Den svenska premiären dröjde fram till maj 1945, samma månad som Nazityskland kapitulerade inför de allierade styrkorna."
   },
   "premise": {
+    "en": "On May 27, 1942, during the Nazi occupation of Czechoslovakia, surgeon Franticek Svoboda assassinates Reichsprotektor Reinhard Heydrich in the streets of Prague. When the driver of his getaway car is arrested, Svoboda flees on foot. Hiding in a doorway, he sees a young woman deliberately point the Germans in the wrong direction, then go into her home just steps away. With curfew approaching and nowhere to take shelter, Svoboda rings at the door of the young woman, Mascha, and her family takes him in for the night. The next day, the Gestapo arrests Mascha's father along with some young students, to serve as hostages who will be shot day after day until Heydrich's killer is found. Meanwhile, the Resistance network to which Svoboda belongs has been infiltrated by a rich brewer, Emil Czaka. Through a complex series of events and with the active complicity of many of Prague's citizens, the Resistance manages to make it appear that Czaka assassinated Heydrich, but not before the Nazis have executed a great many hostages.",
     "fr": "Le 27 mai 1942, pendant l'occupation nazie de la Tchécoslovaquie, le chirurgien Franticek Svoboda assassine le Reichsprotektor Reinhard Heydrich dans les rues de Prague. Mais le chauffeur de la voiture dans laquelle il devait prendre la fuite est appréhendé, Svoboda fuit à pied, se cachant sous un porche, il voit une jeune femme indiquer volontairement aux Allemands une fausse direction, puis rentrer chez elle à deux pas. Ne sachant où s'abriter alors que l'heure du couvre-feu approche, Svoboda sonne chez la jeune femme (Macha) et sa famille l'accueille pour la nuit. Le lendemain, la Gestapo appréhende le père de Macha ainsi que des jeunes étudiants dans le but d'en faire des otages qui seront fusillés tous les jours tant que le meurtrier de Heydrich ne sera pas retrouvé. Parallèlement, le réseau de Résistance auquel appartient Svoboda est noyauté par un riche brasseur, Emil Czaka. Grâce à une série complexe d'événements et à la complicité active de nombreux Pragois, la Résistance parvient à faire croire que c'est Czaka qui a assassiné Heydrich, mais pas avant l'exécution par les nazis d'un grand nombre d'otages.",
     "pt": "Praga, Segunda Guerra Mundial. O Reichsprotektor Reinhard Heydrich, apelidado de “O Carrasco”, foi assassinado pelo Doutor Franticek Svoboda, membro da resistência tcheca. Ferido e perseguido pela Gestapo, é ajudado por uma jovem, Mascha Novotny, em cuja família rapidamente se refugia sob uma identidade falsa. Mas, através da repressão e para forçar o povo de Praga a denunciar o assassino, a Gestapo captura várias centenas de reféns que ameaça executar. Entre eles, o professor Novotny, pai de Mascha. Eles serão mortos, a menos que o assassino se entregue."
   },
@@ -396,6 +397,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

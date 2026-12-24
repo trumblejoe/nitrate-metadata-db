@@ -68,6 +68,7 @@
     "uk": "«Незвичайні пригоди містера Веста в країні більшовиків» (інша назва: «Чим це скінчиться?») — радянська ексцентрична кінокомедія режисера Льва Кулєшова, знята за оригінальним сценарієм Миколи Асєєва в 1924 році."
   },
   "premise": {
+    "en": "Mr. West is a wealthy American capitalist sent on a mission to Bolshevik Russia. He braces himself to meet mustachioed Russians armed with hammers and sickles, the very caricature of the Bolshevik.\n\nOn arriving in Moscow, he proudly unfurls an American flag and finds himself pursued by a gang of crooks.\n\nIn the end, Mr. West discovers the beauties of the Soviet regime and falls in love with it, so much so that he sends his secretary a telegram asking her to hang a portrait of Lenin in his office.",
     "fr": "Mr West est un riche américain capitaliste qui est envoyé en mission dans la Russie bolchévique. Il se prépare à rencontrer des russes moustachus armés de marteaux et de faucilles (caricature du bolchevik).\n\nÀ son arrivée à Moscou, il déploie fièrement un drapeau des États-Unis et se fait prendre en chasse par un gang de malfrats.\n\nDans la scène finale, Mr West découvre les beautés du régime soviétique et en tombe amoureux, au point qu'il envoie un télégramme à sa secrétaire, lui demandant d'accrocher un portrait de Lénine à son bureau."
   },
   "runtime_minutes": 86,
@@ -261,6 +262,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

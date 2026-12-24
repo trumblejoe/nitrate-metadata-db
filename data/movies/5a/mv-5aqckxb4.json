@@ -52,6 +52,7 @@
     "zh": "《自由路上》（英語：Emancipation）是一部2022年美國歷史動作驚悚片，由安東尼·法奎執導，威廉·N·柯爾艾吉（Willam N. Collage）編劇，威爾·史密斯、班·佛斯特和夏曼·賓格瓦主演。劇情講述黑奴彼得遭受嚴重的鞭打後從路易斯安那州的種植園逃脫，智勝冷血獵人、一路向北，並加入了联邦军。"
   },
   "premise": {
+    "en": "In 1863, Peter is a slave on a plantation in Louisiana. After being savagely beaten by an overseer, he decides to flee north. With the Civil War raging, he joins the Union Army as it battles the Confederate forces. The photographs of the wounds inflicted on Peter will be published in the press and serve the abolitionists as a symbol of the atrocities committed in the Southern states.",
     "fr": "En 1863, Peter est esclave dans une plantation en Louisiane. Après avoir été sauvagement frappé par un contremaître, l'homme décide de s'enfuir vers le nord. En pleine guerre de Sécession, il rejoint l'Armée de l'Union qui affronte les troupes confédérées. Les photographies des blessures infligées à Peter seront publiées par la presse et serviront aux abolitionnistes de symbole des atrocités commises dans les États sudistes."
   },
   "runtime_minutes": 132,
@@ -260,6 +261,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

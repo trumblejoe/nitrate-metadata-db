@@ -61,6 +61,7 @@
     "sv": "Colors är en amerikansk actionfilm från 1988 i regi av Dennis Hopper. I huvudrollerna ses Sean Penn och Robert Duvall. Trinidad Silva har en biroll."
   },
   "premise": {
+    "en": "In Los Angeles, a merciless struggle pits the local police forces (the LAPD and LASD) against the city's gangs, in particular the African American Crips and Bloods. Each of the two forces has its own special unit: CRASH (Community Resources Against Street Hoodlums) and OSS (Operation Safe Streets). While the head of CRASH, Melindez, reminds his men of the usual instructions, new recruit Danny McGavin is made to patrol the streets with Bob Hodges, a Vietnam veteran.",
     "fr": "À Los Angeles, une lutte sans merci oppose les services de police locaux (LAPD et LASD) aux gangs locaux, en particulier les bandes afro-américaines Crips et Bloods. Dans ce contexte, les deux forces de l'ordre disposent chacune d'une section spéciale : le CRASH (Community Resources Against Street Hoodlums, un programme de lutte contre les voyous des rues) et l'OSS (Operation Safe Streets soit « opération rues sûres »). Alors que le chef du CRASH, Melindez, rappelle les consignes d'usage à ses hommes, Danny McGavin, une nouvelle recrue, est contraint de faire des rondes dans les rues en compagnie de Bob Hodges, un vétéran du Viêt Nam."
   },
   "release_dates": [
@@ -419,6 +420,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

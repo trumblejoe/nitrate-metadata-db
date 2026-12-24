@@ -52,6 +52,7 @@
     "uk": "«Анна Кареніна» (рос. «Анна Каренина») — російський радянський широкоформатний художній фільм режисера Олександра Зархі в двох частинах за однойменним романом Льва Миколайовича Толстого."
   },
   "premise": {
+    "en": "Anna Karenina, a young married woman in 19th-century Russian high society, is in love with Vronsky, a seductive and conceited young man. She runs away with him, abandoning her children and her dull, important husband. Society turns its back on Anna, who finds it harder and harder to hold on to her lover. In the end, she throws herself under a train.",
     "fr": "Anna Karénine, une jeune femme mariée de la haute société russe du XIXe siècle, est amoureuse de Vronski, un jeune homme séducteur et fat. Elle prend la fuite avec lui, abandonnant ses enfants et son mari, ennuyeux et important. Les gens du monde se détournent d'Anna qui a de plus en plus de mal à retenir son amant. Elle finit par se jeter sous un train."
   },
   "release_dates": [
@@ -273,6 +274,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

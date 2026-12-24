@@ -74,6 +74,7 @@
     "sv": "Den mörka spegeln är en amerikansk film från 1946 i regi av Robert Siodmak. Vladimir Pozner som var upphovsman till historien nominerades till en Oscar för bästa berättelse. Olivia de Havilland gör en dubbelroll i filmen som tvillingar."
   },
   "premise": {
+    "en": "Ruth Collins (Olivia de Havilland) is the prime suspect in the murder of a prominent society doctor, but the fact that she has a twin sister, Theresa \"Terry\" Collins (Olivia de Havilland), complicates the case. When eyewitnesses are unable to tell the two women apart, both appeal and manage to be released. The case attracts the interest of Dr. Scott Elliott (Lew Ayres), a psychiatrist specializing in the study of twins, who persuades the sisters to undergo a psychiatric evaluation as a routine case study. But both sisters fall in love with him, and a period of jealousy sets in as the psychosis of one of them threatens the lives of all three. One of the two thinks she is going mad, while the other already is. The question at the heart of it all is: which one is which?",
     "fr": "Une jeune femme est accusée du meurtre d'un médecin : on l'a vue près du lieu du crime au moment où celui-ci a été commis, et pourtant elle a un alibi indiscutable. La police découvre, en se rendant chez elle, la présence de sœurs jumelles, aucune n'avouant ni ne dénonçant l'autre. L’enquête tourne court, la procédure avorte et les deux sœurs sont remises en liberté. Un lieutenant de police arrive à convaincre un psychiatre (passionné par ce cas et amoureux de l’une des deux jeunes femmes) de l’aider à déterminer, au péril de sa vie, qui est la meurtrière.",
     "pt": "Ruth Collins (Olivia de Havilland) é a principal suspeita de assassinar um médico proeminente da sociedade, mas o fato de ela ter uma irmã gêmea, Theresa \"Terry\" Collins (Olivia de Havilland), acaba complicando o caso. Quando testemunhas oculares não conseguem distinguir as duas mulheres, ambas apelam e conseguem ser soltas. O caso desperta o interesse do Dr. Scott Elliott (Lew Ayres), um psiquiatra especializado no estudo de gêmeos, que convence as irmãs a submeterem-se a uma avaliação psiquiátrica, como um caso rotineiro de estudo. Porém, ambas as irmãs se apaixonam por ele, e emerge um período de ciúme, enquanto a psicose de uma delas ameaça a vida dos três. Uma das duas pensa que está enlouquecendo, enquanto a outra já é louca. A principal pergunta que cerca todos os problemas é: afinal, quem é quem?"
   },
@@ -281,6 +282,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -55,6 +55,7 @@
     "vi": "Bao tay vàng (tiếng Đức: Der Goldene Handschuh) là một phim tâm lý tội phạm của đạo diễn Fatih Akin, phát hành năm 2019."
   },
   "premise": {
+    "en": "In 1970s Hamburg, Germany, a bar called the Golden Glove counts among its regulars Fritz Honka, who, for all his harmless appearance, is a true monster, prowling the night in search of lonely women...",
     "fr": "L'histoire se passe dans les années 1970 à Hambourg en Allemagne. Un bar, le « Golden Glove » (« Gant d'or »), accueille un habitué Fritz Honka qui malgré son air inoffensif est un véritable monstre traînant la nuit à la recherche de femmes seules…"
   },
   "release_dates": [
@@ -347,6 +348,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

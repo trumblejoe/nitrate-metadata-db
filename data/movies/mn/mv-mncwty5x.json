@@ -77,6 +77,7 @@
     "uk": "«Меморандум Квіллера» (англ. The Quiller Memorandum) — британський політичний трилер, поставлений в 1966 році режисером Майклом Андерсоном."
   },
   "premise": {
+    "en": "The British secret service sends one of its men, Quiller, to West Berlin to investigate the murder of two of its agents by a neo-Nazi organization led by \"Oktober,\" who presents himself as a German aristocrat. Used to working alone, Quiller shakes off the man assigned to protect him and contacts a ravishing young woman, Inge, a teacher and colleague of a member of the organization who hanged himself after being arrested. She gives him some information, but the Englishman is abducted, roughed up and interrogated about the British secret service, then finds himself in a sorry state beside a canal. His boss wants to know where the neo-Nazis have their headquarters. Quiller spends a night with Inge, who says she knows someone who can help him.",
     "fr": "Les services secrets britanniques envoient un de leurs hommes, Quiller, à Berlin-Ouest afin d'enquêter sur le meurtre de deux de leurs agents par une organisation néo-nazie dirigée par \"Oktober\", qui se présente comme un aristocrate allemand. Quiller, habitué à travailler seul, sème l'homme chargé de le protéger et contacte une ravissante jeune femme, Inge, professeur et collègue d'un des membres de l'organisation qui, arrêté, s'est pendu. Elle lui livre quelques informations mais l'anglais est enlevé, malmené et interrogé sur les services secrets britanniques, puis se retrouve en piteux état au bord d'un canal. Son chef veut savoir où se trouve le siège de ces néo-nazis. Quiller passe une nuit avec Inge qui dit connaître quelqu'un pouvant le renseigner."
   },
   "runtime_minutes": 100,
@@ -319,6 +320,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

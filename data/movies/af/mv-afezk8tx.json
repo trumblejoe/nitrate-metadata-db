@@ -73,6 +73,7 @@
     "tr": "Sıcak Çikolata (Özgün adı: Merci pour le Chocolat), Claude Chabrol'un yönettiği ve Isabelle Huppert'in başrol oynadığı 2000 Fransız gerilim filmidir. Charlotte Armstrong'un The Chocolate Cobweb adlı romanından beyaz perdeye aktarıldı."
   },
   "premise": {
+    "en": "André Polonski (Jacques Dutronc) is a virtuoso pianist of international renown. First married to Mika (Isabelle Huppert), the head of a large Swiss chocolate company, he left her for Lisbeth, with whom he had a son, Guillaume (Rodolphe Pauly). When Lisbeth died in a car accident, it was almost as a matter of course that he married Mika again.",
     "fr": "André Polonski (Jacques Dutronc) est un pianiste virtuose, de renommée internationale. D'abord marié avec Mika (Isabelle Huppert), directrice d'une grande entreprise de chocolat suisse, il l'a quittée pour Lisbeth, avec qui il a eu un fils, Guillaume (Rodolphe Pauly). Lorsque Lisbeth est morte dans un accident de voiture, c'est presque naturellement qu'il s'est remarié avec Mika."
   },
   "release_dates": [
@@ -303,6 +304,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

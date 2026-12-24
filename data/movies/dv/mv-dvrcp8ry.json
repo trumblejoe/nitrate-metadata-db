@@ -43,6 +43,7 @@
     "id": "Tanhaji: The Unsung Warrior adalah sebuah film aksi periode biografi berbahasa Hindi India 2020 yang dibintangi oleh Ajay Devgn, Saif Ali Khan, dan Kajol. Disutradarai oleh Om Raut, film ini berlatarkan pada abad ke-17 dan didasarkan pada kehidupan Tanaji Malusare, yang merupakan pemimpin kemiliteran Shivaji, pendiri Kekaisaran Maratha."
   },
   "premise": {
+    "en": "The story of the military commander Tanaji Malusare.",
     "fr": "L'histoire du commandant militaire Tanaji Malusare."
   },
   "countries": [
@@ -162,6 +163,10 @@
     },
     "overview.id": {
       "source": "wikipedia:id"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

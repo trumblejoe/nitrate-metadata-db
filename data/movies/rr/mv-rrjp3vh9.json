@@ -61,6 +61,7 @@
     "ru": "«Кража в музее» (англ. The Maiden Heist, букв. «Похищение Девы») — фильм 2009 года Питера Хьюитта о трёх охранниках музея искусств."
   },
   "premise": {
+    "en": "Three elderly guards at a Boston museum devise a plan to steal the works of art they have grown attached to, just as these are about to be transferred to a museum in Denmark.",
     "fr": "Trois vieux gardiens d'un musée de Boston conçoivent un plan afin de voler les œuvres d'art auxquelles ils se sont attachés, alors qu'elles vont être transférées dans un musée Danois."
   },
   "runtime_minutes": 87,
@@ -258,6 +259,10 @@
     },
     "overview.ru": {
       "source": "wikipedia:ru"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

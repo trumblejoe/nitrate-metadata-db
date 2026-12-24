@@ -58,6 +58,7 @@
     "uk": "«Аероград» — український радянський чорно-білий художній кінофільм режисера Олександра Довженка, що вийшов 1935 року."
   },
   "premise": {
+    "en": "In the future, Japanese agents travel to Siberia to prevent the construction of the city of Aerograd.",
     "fr": "Dans le futur, des agents japonais se rendent en Sibérie pour empêcher la construction de la ville d'Aerograd."
   },
   "runtime_minutes": 77,
@@ -251,6 +252,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

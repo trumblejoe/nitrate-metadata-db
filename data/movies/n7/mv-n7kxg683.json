@@ -33,6 +33,7 @@
     "pt": "Hey Ram é um filme de drama indiano de 2000 dirigido por Kamal Haasan."
   },
   "premise": {
+    "en": "Saket Ram, aged 89, is dying at his home in Madras, watched over by his grandson. He recalls the time of Independence, one of the most violent periods in his country's history and in his own life.",
     "fr": "Saket Ram âgé de 89 ans se meurt dans sa maison de Madras veillé par son petit-fils. Il se rappelle la période de l'Indépendance qui fut l'une des plus violentes de l'histoire de son pays et de sa vie."
   },
   "runtime_minutes": 186,
@@ -215,6 +216,10 @@
     },
     "overview.pt": {
       "source": "wikipedia:pt"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

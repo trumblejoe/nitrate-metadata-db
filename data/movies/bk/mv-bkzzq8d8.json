@@ -44,6 +44,7 @@
     "sv": "Prins Valiant (engelska: Prince Valiant) är en amerikansk äventyrsfilm från 1954 i regi av Henry Hathaway."
   },
   "premise": {
+    "en": "King Aguar and his Viking family have become Christians, and for that they are betrayed and flee into exile, under the protection of King Arthur and the Knights of the Round Table. When Aguar's son, Prince Valiant, comes of age, his father sends him to King Arthur's court to become a knight. On reaching the shore, he is attacked by a mysterious Black Knight. He manages to escape and make his way to Camelot, where he speaks to the king. When he asks to be made a knight, the king places him in the care of Sir Gawain, to train as a squire.",
     "fr": "Un traître veut aider les envahisseurs nordiques à s'emparer du royaume du roi Arthur. Un jeune prince s'y oppose.",
     "pt": "O rei Aguar e sua família viquingue se tornaram cristãos e por isso são vítimas de traição e fogem para o exílio, ficando sob a proteção do Rei Artur e dos Cavaleiros da Távola Redonda. Quando atinge a maioridade, o filho de Aguar, Príncipe Valente, é enviado pelo seu pai à corte do rei Artur, para se tornar cavaleiro. Ao chegar à praia, ele é atacado por um misterioso Cavaleiro Negro. Consegue fugir e chegar até Camelot, onde fala com o rei. Pedindo para ser cavaleiro, o rei lhe põe aos cuidados de Sir Gawain, para treinar como escudeiro."
   },
@@ -335,6 +336,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -63,6 +63,7 @@
     "sv": "Tvillingsystrar är en nederländsk film från 2002 i regi av Ben Sombogaart"
   },
   "premise": {
+    "en": "Twin sisters Lotte and Anna, who have grown up very differently since the death of their parents, must face the hardships of World War II together.",
     "fr": "Deux sœurs jumelles, Lotte et Anne, ayant ont grandi très différemment depuis la mort de leurs parents, vont devoir affronter ensemble les épreuves de la Seconde Guerre mondiale."
   },
   "release_dates": [
@@ -352,6 +353,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -83,6 +83,7 @@
     "zh": "《赤色黎明》（英語：Red Dawn）是一部1984年美国战争片，由约翰·米利厄斯导演兼编剧，凯文·雷诺兹编剧，派屈克·史威茲、C·托马斯·豪威尔、莉亞·湯普遜、查理·辛和詹妮弗·盖雷出演。2012年，重拍改編為赤色黎明。"
   },
   "premise": {
+    "en": "In 1989, the Greens win the elections in West Germany and secure the withdrawal of American forces and their nuclear weapons from Western Europe, leading to the dissolution of NATO. Cuba invades Central America, and Mexico joins the Soviet bloc following a civil war. World War III begins.",
     "fr": "En 1989, les Verts remportent les élections en Allemagne de l'Ouest et obtiennent le retrait des forces américaines et de leurs armes nucléaires d'Europe occidentale conduisant à la dissolution de l'OTAN. Cuba envahit l'Amérique centrale, et le Mexique rejoint le bloc soviétique à la suite d'une guerre civile. La Troisième Guerre mondiale débute."
   },
   "release_dates": [
@@ -436,6 +437,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

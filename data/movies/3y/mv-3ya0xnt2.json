@@ -90,6 +90,7 @@
     "sv": "Ormens ägg är en film av Ingmar Bergman från 1977. Filmen, som var en tysk-amerikansk samproduktion var den första Bergman gjorde efter en mycket uppmärksammad tvist med Skatteverket vilket gjorde att han i vredesmod lämnade Sverige för Tyskland 1977. Det var också hans första internationella film. Den utspelar sig i Berlin i depressionens 1920-tal och handlar om ett fattigt par som ovetande blir utsatta för medicinska experiment."
   },
   "premise": {
+    "en": "Berlin, November 1923. Germany is in chaos, brought on by the lost war, political strife and inflation, and Hitler is preparing his coup. In this climate, Abel Rosenberg returns to his boarding house one night to find that his brother, Max, has shot himself dead.",
     "es": "Berlín, noviembre de 1923. Alemania está en el caos a causa de la guerra perdida, las luchas políticas y la inflación y Hitler está preparando el golpe de Estado. En ese ambiente Abel Rosenberg llega a su pensión por la noche y se encuentra con que su hermano Max se ha matado de un tiro."
   },
   "release_dates": [
@@ -440,6 +441,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

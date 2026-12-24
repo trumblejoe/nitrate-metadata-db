@@ -64,6 +64,7 @@
     "tr": "Pinokyo (özgün adı: Pinocchio), oyuncu-yönetmen Roberto Benigni'nin yönettiği ve başrolü oynadığı 2002 yılında çekilmiş bir İtalyan filmidir. Filmin senaryosu Carlo Collodi'nin çocuk romanı Pinokyo'yu temel almıştır."
   },
   "premise": {
+    "en": "Geppetto is an old carpenter with no family. He spends his free time making wooden puppets, and he has made a very handsome one that he has named Pinocchio. But Geppetto feels very lonely. Taking pity on him, the Blue Fairy turns Pinocchio into a child.",
     "fr": "Adaptation de l'histoire de Pinocchio de Carlo Collodi.",
     "pt": "Gepeto é um velho carpinteiro que não tem família. Ele passa o tempo livre construindo bonecos de madeira, e construiu um boneco muito bonito e o chamou de Pinocchio. Mas Gepeto se sentia muito só. A fada azul, com pena dele, transformou Pinocchio em uma criança."
   },
@@ -362,6 +363,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

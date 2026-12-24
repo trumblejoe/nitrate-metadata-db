@@ -63,6 +63,7 @@
     "ru": "«Белль» (англ. Belle) — британская биографическая драма 2013 года, о жизни в XVIII веке Дайду Элизабет Белль — незаконнорождённой дочери английского адмирала Джона Линдси и чернокожей женщины по имени Мария Белль. В фильме показаны нравы английского высшего общества того времени, затрагиваются проблемы расизма, работорговли, показано растущее аболиционистское движение. Важной сюжетной линией фильма является расследование обстоятельств массового убийства рабов на судне «Зонг», известное как «бойня на «Зонге»»."
   },
   "premise": {
+    "en": "Belle is a mixed-race girl born in England in the 18th century, the child of an illegitimate relationship between a Black slave and a Royal Navy admiral. When her father goes off to war, he entrusts her to his uncle, a member of the aristocracy, who will bring her up.",
     "fr": "Belle est une petite fille métisse. Elle est née en Angleterre au XVIIIe siècle, conçue d'une relation illégitime entre une esclave noire et un amiral de la Royal Navy. Son père s'en va en guerre et la confie à son oncle. Ce dernier fait partie de l'aristocratie et va élever l'enfant."
   },
   "release_dates": [
@@ -320,6 +321,10 @@
     },
     "overview.ru": {
       "source": "wikipedia:ru"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

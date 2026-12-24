@@ -70,6 +70,7 @@
     "uk": "«День триффідів» (англ. The Day of the Triffids) — британський науково-фантастичний фільм жахів 1962 року. В головних ролях — Говард Кіл та Ніколь Море. Знятий за однойменним романом Джона Уіндема."
   },
   "premise": {
+    "en": "One night, a solar flare creates a magnificent spectacle in the sky, but blinds everyone who watches it: 99% of the Earth's population. Plants from outer space that had fallen to Earth earlier, the Triffids, take advantage of humanity's affliction and begin to move about and attack the helpless survivors.",
     "fr": "Une nuit, une éruption solaire crée un spectacle magnifique dans le ciel, mais rend aveugle toute personne qui la regarde, soit 99 % de la population terrestre. Des plantes (les Triffides) venant de l'espace et tombées sur la terre précédemment profitent de cette infirmité humaine pour se mettre à se déplacer et à attaquer les hommes désemparés.",
     "pt": "Os poucos não atingidos pela cegueira, ocasionada por uma chuva de meteoros ao redor do mundo, tentam sobreviver a ameaça trazida por eles, indestrutíveis plantas carnívoras rastejantes que se proliferam rapidamente."
   },
@@ -285,6 +286,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

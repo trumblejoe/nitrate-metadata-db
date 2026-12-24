@@ -45,6 +45,7 @@
     "zh": "囚车驶向圣地或译为快乐在逃中（英語：Train of Life，法语：Train de Vie）是由法国、以色列、荷兰和比利时合作拍摄的一部悲情喜剧片，于1998年9月5日上映。电影讲述了一群在欧洲的犹太人为了躲避纳粹德国的屠杀，决定乘火车逃往耶路撒冷的故事。"
   },
   "premise": {
+    "en": "In the summer of 1941, in a shtetl, an Eastern European village inhabited entirely by Jews, Schlomo, the village fool, comes running, breathless and distraught. He tells the village elders that he has seen the German army and its henchmen round up all the inhabitants of a neighboring shtetl and deport them by train to an unknown destination. After this terrible account, the villagers are in a panic, dreading that the same fate will soon befall them. On the spur of the moment, Schlomo suggests that they must act before the Germans do: the village should organize its own deportation train, which will cross the German lines and take them to the promised land, Palestine.",
     "fr": "Durant l'été 1941, dans un shtetl — village entièrement peuplé de juifs d'Europe de l'Est —, Schlomo, le fou du village, accourt essoufflé et catastrophé. Il annonce aux notables qu'il a vu l'armée allemande et ses sbires rafler tous les habitants d'un shtetl voisin, puis qu'ils les ont déportés en train, pour une destination inconnue. Après ce terrible témoignage, les villageois sont complètement affolés, redoutant de subir prochainement le même sort. Au débotté, Schlomo suggère qu'il faut anticiper l'acte des Allemands et que le village doit donc organiser son propre train de déportation qui traversera les lignes allemandes et les mènera vers la terre promise, la Palestine."
   },
   "release_dates": [
@@ -362,6 +363,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

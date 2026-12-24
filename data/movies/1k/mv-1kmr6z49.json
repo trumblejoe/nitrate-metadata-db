@@ -52,6 +52,7 @@
     "zh": "《集体》（羅馬尼亞語：Colectiv，香港译《医官同谋》，台湾译《一场大火之后》，或音译为《科采莱夫》）是2019年罗马尼亚纪录电影，由亚历山大·讷讷乌执导、编剧、剪辑。影片讲述罗马尼亚一家报社的调查记者揭露该国医疗体系的腐败丑闻。"
   },
   "premise": {
+    "en": "After a fire at a Bucharest nightclub, dozens of people die even though their injuries should not have been life-threatening. A group of journalists takes up the case and launches an investigation that brings to light widespread corruption in Romania's public health system.",
     "es": "En Bucarest, Rumania, un incendio estalló en octubre de 2015 y envolvió un club llamado Colectiv, matando inmediatamente a 27 personas e hiriendo a 180. Durante los meses siguientes, 37 víctimas más mueren, en parte debido a la corrupción del sistema público de salud y la consecuente falta de atención médica adecuada en los hospitales públicos.",
     "fr": "À la suite d'un incendie survenu dans une boîte de nuit de Bucarest, des dizaines de personnes vont mourir alors que leurs blessures n'auraient pas dû les mettre en danger. Un groupe de journaliste va décider de prendre cette affaire en main et de faire une investigation qui va mettre en lumière de nombreux problèmes de corruption dans le système de santé publique roumain."
   },
@@ -260,6 +261,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

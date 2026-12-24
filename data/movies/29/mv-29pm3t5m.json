@@ -84,6 +84,7 @@
     "tr": "Penny Serenade , George Stevens tarafından yönetilen, Irene Dunne ve Cary Grant'in, evliliklerini sürdürmek ve bir çocuk yetiştirmek için zorlukların üstesinden gelmesi gereken sevgi dolu bir çifti oynadığı 1941 Amerika yapımı melodram filmidir. Grant, performansıyla En İyi Erkek Oyuncu Akademi Ödülü'ne aday gösterildi."
   },
   "premise": {
+    "en": "A young man passes a record store and sees a beautiful woman. He goes in and finds a way to charm her, and later they marry. He is a journalist and is posted to Japan. She wants to go with him, he agrees, and they have a beautiful house there. She wants a child, while he doesn't seem to like children, but he eventually agrees. She becomes pregnant, but an earthquake tragically causes her to miscarry, and she can no longer have children.\n\nThey return to the United States.",
     "fr": "Un jeune homme (Cary Grant) passe devant un magasin de disques et voit une belle femme. Il entre, et trouve un moyen pour la charmer. Plus tard ils se marient. Il est journaliste et est muté au Japon. Elle veut le suivre, il accepte, et ils y ont une belle maison. Elle veut un enfant, tandis que lui n’a pas l’air de les aimer. Il finit par accepter. Elle tombe enceinte, mais un malheureux tremblement de terre lui fait faire une fausse couche. Elle ne peut plus avoir d’enfant.\n\nIls retournent aux États-Unis."
   },
   "runtime_minutes": 119,
@@ -311,6 +312,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

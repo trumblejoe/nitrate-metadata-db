@@ -84,6 +84,7 @@
     "sv": "Det var en gång en skog (originaltitel: Once Upon a Forest) är en amerikansk animerad film från 1993 av 20th Century Fox, baserad på Rae Lamberts berättelser om Furlings. Filmen är regisserad av Charles Grosvenor och har ett manus skrivet av Mark Young och Kelly Ward. Originalrösterna görs bland annat av Michael Crawford, Ben Vereen, Ellen Blain och Benji Gregory. Den svenska dubbningen är gjord av bland andra Tommy Nilsson och Bert-Åke Varg."
   },
   "premise": {
+    "en": "Edgar is a little mole who leads a quiet life in the forest, going to school with his friends to learn about life. Then one day their routine is shattered by humans: a truck on the nearest road has an accident and spills its toxic chemicals into the forest. Edgar and his friends Abigail, a mouse, and Russell, a hedgehog, set off on a great adventure through the surrounding countryside to find and bring back a flower, the only remedy that can save Michelle, a young badger poisoned by the toxic gas and the little girl of their badger teacher, Cornelius.",
     "fr": "Edgar est une petite taupe qui mène une vie tranquille dans la forêt, allant à l'école avec ses amis pour apprendre la vie. Jusqu'au jour où leur quotidien est perturbé par les humains. Un camion circulant sur la route la plus proche a un accident et déverse ses produits chimiques toxiques dans la forêt. Edgar et ses amis Abigail (une souris) et Russell (un hérisson) partent alors pour une formidable aventure dans la campagne alentour afin de trouver et ramener une fleur, seule remède capable de sauver Michelle (une blairelle), la petite fille de leur professeur Cornelius (un blaireau), contaminée par les gaz toxiques.",
     "pt": "A história começa numa floresta conhecida como Dapplewood onde \"Furlings\", um prazo para animais crianças, a convivência com seu professor Cornelius. Os quatro Furlings central para a história são Abigail, uma ratinha, Russell, um ouriço, Edgar, um toupeira, e Michelle, um texugo, que é sobrinha de Cornélio."
   },
@@ -273,6 +274,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

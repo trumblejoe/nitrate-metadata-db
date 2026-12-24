@@ -77,6 +77,7 @@
     "uk": "«Знедолені» (фр. Les Miserables) — кінофільм режисера Клода Лелуша, що вийшов на екрани у 1995 році. Сюжет стрічки засновано на однойменному романі Віктора Гюго (1862), дія якого перенесена в першу половину XX століття. Фільм отримав премію «Золотий глобус» як найкращий фільм іноземною мовою та низку інших кінематографічних нагород ."
   },
   "premise": {
+    "en": "In 1900, Henri's father, a chauffeur also named Henri, is falsely accused of murdering his employer, the Count of Villeneuve, who in fact killed himself. He is sentenced to hard labor, while his wife finds work in a tavern on a beach in Normandy. She is forced into prostitution to raise money in the hope of paying for a lawyer for her husband. After several failed escape attempts, Henri's father dies while trying yet again, and on hearing the news, Henri's mother takes her own life. Henri is taken in and raised by the tavern keeper, who teaches him to box in place of going to school. By the time World War I comes to an end, Henri has been crowned French boxing champion.",
     "fr": "En 1900, le père d'Henri, un chauffeur également nommé Henri, est faussement accusé d’avoir assassiné son patron, le comte de Villeneuve, qui s'est suicidé. Il est condamné au bagne; quant à sa femme, elle trouve un emploi dans une taverne sur une plage de Normandie. Elle sera obligée de se prostituer pour trouver de l'argent dans l'espoir de payer un avocat pour son époux. Après quelques tentatives d'évasion qui échouent, le père d’Henri meurt en tentant une énième sortie et en apprenant la nouvelle, la mère d’Henri se suicide. Henri grandit en étant recueilli par le tavernier qui lui apprend la boxe à défaut d'aller à l'école. Lorsque sonne la fin de la Première Guerre mondiale, Henri est sacré champion de boxe française."
   },
   "runtime_minutes": 175,
@@ -381,6 +382,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

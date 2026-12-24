@@ -81,6 +81,7 @@
     "zh": "《最后一个莫西干人》（英語：The Last of the Mohicans）是一部1920年的美国电影，改编自詹姆斯·菲尼莫尔·库珀的同名小说《最後的摩根戰士》，由莫里斯·都纳尔和克拉伦斯·布朗导演，華理士·勃利主演。本片讲述了一对英国姐妹在美国殖民地的边界遭遇危险的故事。1995年，本电影因其在“文化、历史和审美方面的显著成就”，被美国国会图书馆列入国家电影登记部下属的国家电影保存委员会保护电影名单。"
   },
   "premise": {
+    "en": "The year is 1757, in New France, in North America, during the conflict between the English and the French. The Mohican tribe, represented by Chief Chingachgook and his son Uncas, is allied with the English, while the Hurons have sided with the French.",
     "fr": "L'action se déroule en 1757, en Nouvelle-France (Amérique du Nord), pendant le conflit qui oppose Anglais et Français. La tribu indienne des Mohicans (le chef Chingachgook et son fils Uncas) est l'alliée des Anglais, et celle des Hurons a fait alliance avec les Français."
   },
   "release_dates": [
@@ -355,6 +356,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

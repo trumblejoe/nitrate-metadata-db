@@ -54,6 +54,7 @@
     "uk": "Захист Лужина – (англ. The Luzhin Defence) романтична драма режисера Марлен Горріс. Прем’єра фільму, знятого за мотивами однойменного роману Володимира Набокова, відбулася 8 вересня 2000 року."
   },
   "premise": {
+    "en": "Alexander Luzhin is a chess grandmaster who travels to Italy in the late 1920s for the most important contest of his life. Since childhood he has used his talent for chess as an escape from a troubled family life. Reclusive by temperament, he is interested in nothing beyond the board. But in the days leading up to the competition, he meets Natalia Katarov, whose mother wants her to become engaged to Count Jean de Stassard. Natalia, however, is fascinated by the genius and eccentricity of the chess player who, through their romance, begins to experience a new reality.",
     "fr": "L'étrange Alexandre Loujine est un grand maître du jeu d'échecs de premier plan. Il participe à un tournoi dans une station balnéaire d'Italie, où il fait la rencontre de la jeune Natalia (Emily Watson), une aristocrate russe que ses parents destinent à un mariage avec le fortuné comte Jean de Stassard, qui assiste au tournoi.",
     "pt": "Alexandre Luzhin é um grande mestre do xadrez que, no final da década de 1920, vai para a Itália para a disputa mais importante de sua vida. Desde a infância ele usa seu talento para o xadrez como fuga de uma vida familiar tumultuada. De temperamento recluso, nada o interessa além do tabuleiro. No entanto, nos dias que antecedem a competição, ele conhece Natalia Katarov, cuja mãe quer que ela fique noiva do Conde Jean de Stassard. Porém, Natalia fica fascinada pela genialidade e excentricidade do enxadrista que, com o romance, passa a vivenciar uma nova realidade."
   },
@@ -280,6 +281,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

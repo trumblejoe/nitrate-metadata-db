@@ -87,6 +87,7 @@
     "zh": "《碧海藍天》（法語：Le Grand Bleu）是法國電影導演盧·貝松於1988年完成與首映的經典作品。"
   },
   "premise": {
+    "en": "In 1965, on the Greek island of Amorgos, Jacques Mayol and Enzo Molinari are growing up together as children. One day, Enzo dares Jacques to retrieve a coin from the seabed, but he refuses. Jacques's father, a professional diver who gathers shellfish using a crude diving suit and an air hose, is diving nearby. His equipment gets caught in the rocks, is punctured and drags him to the bottom. He drowns while Jacques and his uncle Louis can do nothing to help.",
     "fr": "En 1965, sur l'île d'Amorgós en Grèce, les enfants Jacques Mayol et Enzo Molinari grandissent ensemble. Un jour, Enzo défie Jacques de récupérer une pièce au fond de la mer, mais ce dernier refuse. Le père de Jacques, plongeur professionnel récoltant des coquillages avec un scaphandre rudimentaire et un tuyau d'air, plonge à proximité. Son équipement se coince dans les rochers, se perce et l'entraîne vers le fond. Il se noie sans que Jacques et son oncle Louis ne puissent rien y faire.",
     "pt": "Os mergulhadores Jacques Mayol (Jean-Marc Barr) e Enzo Molinari (Jean Reno) se conhecem desde a infância e são, ao mesmo tempo, amigos e rivais. Já adultos, competem entre si no campeonato mundial de mergulho ao mesmo tempo em que Jacques tem um romance com a jornalista estadunidense que cobre a competição, Johana Baker (Rosanna Arquette), que fica grávida dele."
   },
@@ -439,6 +440,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

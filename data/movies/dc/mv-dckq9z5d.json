@@ -92,6 +92,7 @@
     "uk": "«Смерть пана Лазареску» (рум. Moartea domnului Lăzărescu) — трагікомедія румунського кінорежисера Крісті Пую про поневіряння вмираючого літнього пана лікарнями Бухареста. Перший і найбільш авторитетний зразок «нової румунської хвилі»."
   },
   "premise": {
+    "en": "Mr Lazarescu, 63, lives in an apartment with his three cats. One Saturday night he feels unwell. While waiting for the ambulance, he tries to ease the pain with whatever medicine he has to hand, but when he runs out of pills he calls on his neighbours for help.\n\nSandu and Miki, interrupted in their household chores, come to his aid. What seemed to be a headache caused by too much alcohol turns out to be something more serious when Mr Lazarescu vomits blood.",
     "fr": "Monsieur Lazarescu, 63 ans, vit dans un appartement avec ses trois chats. Un samedi soir, ce dernier ne se sent pas bien. Jusqu'à l'arrivée de l'ambulance, il essaye d'apaiser son mal avec les médicaments qu'il a sous la main mais, n'ayant plus de pilules, il appelle ses voisins à l'aide.\n\nSandu et Miki, ses voisins interrompus dans leur activité domestique, se portent à son secours. Ce qui semblait être un mal de tête, causé par l'abus d'alcool, s'avère être une infection plus sérieuse quand M. Lazarescu vomit du sang."
   },
   "release_dates": [
@@ -363,6 +364,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

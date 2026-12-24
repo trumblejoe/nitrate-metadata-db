@@ -36,6 +36,7 @@
     "sv": "Till glädje är en svensk dramafilm från 1950 i regi av Ingmar Bergman. Filmen hade premiär den 20 februari 1950 på biograf Spegeln i Stockholm och spelades in sommaren 1949."
   },
   "premise": {
+    "en": "Stig and Marta are both violinists in the orchestra conducted by old Sönderby. They marry, but Stig's ambition knows no bounds and his pride is immense. The strains of married life and his failure to make a career as a soloist leave him bitter. He spends time with Mikael Bro, an old friend and a hedonist who, with his wife, Nelly, makes up a scandalous couple.",
     "fr": "Stig et Martha sont tous deux violonistes dans l'orchestre dirigé par le vieux Sönderby. Ils se marient mais l'ambition de Stig est débordante et son orgueil démesuré. Les accrocs rencontrés dans la vie du ménage, son incapacité à embrasser une carrière de soliste le rendent amer. Il fréquente Mikael Bro, un vieil ami noceur qui forme avec sa femme Nelly un couple sulfureux."
   },
   "runtime_minutes": 98,
@@ -236,6 +237,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

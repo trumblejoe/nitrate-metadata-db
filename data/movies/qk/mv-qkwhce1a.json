@@ -73,6 +73,7 @@
     "tr": "The Tin Star, Anthony Mann tarafından yönetilen senaryosunu Dudley Nichols'un kaleme aldığı başrollerinde Henry Fonda ve Anthony Perkins'in yer aldığı 1957 Amerikan yapımı Western filmi"
   },
   "premise": {
+    "en": "Morgan Hickman (Henry Fonda) is a bounty hunter. He arrives in a town in the American West with an outlaw's corpse slung over one of his horses, intending to collect the reward. But the townspeople are hostile toward him: bounty hunters are respected, not liked.\n\nHe meets a boy of about ten and befriends his mother, Nona Mayfield. She had a relationship with a Native American man, and their son's mixed heritage arouses the racism of some of the townspeople.",
     "fr": "Morgan Hickmann (Henry Fonda) est un chasseur de primes. Il arrive dans une ville de l'Ouest américain en transportant le cadavre d'un bandit sur l’un de ses chevaux afin de percevoir la prime. Néanmoins les habitants de la ville sont hostiles à son égard : on respecte les chasseurs de primes, mais on ne les aime pas.\n\nIl fait la connaissance d'un garçon d'une dizaine années, et se lie d'amitié avec sa mère. Celle-ci, Nona Mayfield, avait eu une liaison avec un Indien, et leur fils est métis, ce qui engendre un sentiment de racisme de certains habitants du village à son encontre."
   },
   "runtime_minutes": 93,
@@ -333,6 +334,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

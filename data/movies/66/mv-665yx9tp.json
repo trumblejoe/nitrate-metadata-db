@@ -57,6 +57,7 @@
     "zh": "《哈勃望远镜3D》（英語：Hubble 3D，或稱為IMAX: Hubble 3D），是一部2010年上映的紀錄片，紀錄關於哈伯太空望遠鏡維修任務的過程。以IMAX技術拍攝，並由知名美國好萊塢影星李奧納多·狄卡皮歐擔任旁白。"
   },
   "premise": {
+    "en": "May 2009: the space shuttle Atlantis sets off with seven astronauts on board on a mission to repair and upgrade the Hubble Space Telescope. Over 13 days, they install a wide-field camera (WFC-3) and the Cosmic Origins Spectrograph (COS), repair the ACS and STIS instruments, and replace batteries, gyroscopes and the FGS instrument. An IMAX 3D camera on board allows the crew to film the mission.",
     "fr": "Mai 2009 : La navette Atlantis, avec à son bord sept astronautes part pour une mission de réparation et de mise à niveau du télescope spatial Hubble. D'une durée de 13 jours, cette mission permet l'installation d'une caméra à grand champ (WFC-3) et d'un spectrographe des origines cosmiques (COS) ; la réparation des instruments ACS et de l'instrument STIS ; ainsi que le remplacement des batteries, gyroscopes et de l'instrument FGS. À bord de l'appareil, une caméra IMAX 3D a permis à l'équipe de filmer la mission."
   },
   "runtime_minutes": 45,
@@ -222,6 +223,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

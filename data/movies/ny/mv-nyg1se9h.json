@@ -57,6 +57,7 @@
     "sv": "Djävulsbrigaden (engelska: The Devil's Brigade) är en amerikansk krigsfilm från 1968 i regi av Andrew V. McLaglen."
   },
   "premise": {
+    "en": "During World War II, an officer is given the mission of training a special commando unit, the 1st Special Service Force, nicknamed the Devil's Brigade.\n\nThe greatest difficulty will be getting its members to live together, as half of the unit is made up of exuberant, undisciplined Americans and the other half of stiff, starchy Canadians.",
     "fr": "Pendant la Seconde Guerre mondiale, un officier se voit confier la mission de former un commando spécial, le 1st Special Service Force, surnommé La Brigade du diable.\n\nLa difficulté majeure sera de faire cohabiter les membres de ce commando composé pour moitié d'Américains exubérants et indisciplinés et pour moitié de Canadiens raides et guindés.",
     "pt": "Durante a Segunda Guerra Mundial, um coronel tem a missão de treinar um desajustado batalhão americano e um grupo de comandos canadenses para transformá-los numa efetiva unidade de combate."
   },
@@ -305,6 +306,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

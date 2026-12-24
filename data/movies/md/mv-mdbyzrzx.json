@@ -70,6 +70,7 @@
     "ru": "«Ураган» (англ. The Hurricane) — фильм-катастрофа режиссёра Джона Форда, вышедший на экраны в 1937 году. Экранизация романа Чарльза Нордхоффа и Джеймса Нормана Холла. Картина получила премию «Оскар» за лучшую запись звука (Томас Т. Моултон), а также была номинирована в категориях «лучшая мужская роль второго плана» (Томас Митчелл) и «лучшая музыка» (Альфред Ньюман)."
   },
   "premise": {
+    "en": "As his ship passes a deserted, ruined island in the South Seas, the French doctor Dr. Kersaint tells a friend the tragic story of the disaster that destroyed the place. The island is Manukura, a French colony governed by De Laage. He was in conflict with the islanders for refusing to intercede on behalf of Terangi, a local hero who served as first mate on a merchant ship and was married to the beautiful Marama. Terangi had been jailed for striking an important white man in a bar in Tahiti and had escaped after eight years, reuniting with his family after sailing more than a thousand kilometers on a raft. That moment coincides with the arrival of a terrible hurricane that will devastate the island.",
     "fr": "Une petite île du Pacifique. Deux indigènes, Marama et Terangi, se marient. Lors d'une escale à Tahiti, Terangi frappe un homme blanc qui l'insulte et est condamné à six mois de prison. Par six fois il tente de s'évader, chaque tentative le condamnant à deux années supplémentaires ; finalement sa légère peine initiale s'est transformée en 16 ans de prison. Il parvient lors d'une ultime tentative à s'enfuir.\n\nLorsqu'il rejoint son épouse, il trouve son enfant qu'il n'avait jamais vu et qui est déjà âgé de 8 ans. C'est alors qu'un terrible ouragan ravage la petite île où il s'était réfugié. Terangi se porte au secours de la population...",
     "pt": "Ao passar de navio por uma ilha dos Mares do Sul deserta e em ruínas, o médico francês, Dr. Kersaint, conta a uma amiga a trágica história do desastre que destruiu o lugar. O nome da ilha é Manukura, uma colônia francesa governada pelo Senhor De Laage. Ele estava em conflito com os nativos pois se recusava a interceder em favor de Terangi, um herói local que servia como imediato em um navio mercante e era casado com a bela Marama. Terangi fora preso ao bater em um importante homem branco num bar no Taiti e fugira depois de oito anos, reencontrando a família após navegar em uma balsa por mais de mil quilômetros. Esse momento coincide com a chegada de um terrível furacão que vai devastar a ilha."
   },
@@ -307,6 +308,10 @@
     },
     "overview.ru": {
       "source": "wikipedia:ru"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

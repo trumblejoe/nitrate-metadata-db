@@ -33,6 +33,7 @@
     "ko": "에어리프트(Airlift)는 인도에서 제작된 라자 메논 감독의 2016년 드라마, 스릴러 영화이다. 님랏 카우르 등이 주연으로 출연하였다."
   },
   "premise": {
+    "en": "Ranjit Katyal, a businessman based in Kuwait, mounts a major civilian operation to evacuate the Indians living there during the war between Iraq and Kuwait, under the dictatorship of Iraqi president Saddam Hussein.",
     "fr": "Ranjit Katyal, un homme d'affaires basé au Koweït, monte une grande opération civile pour évacuer les Indiens basés au Koweït pendant la guerre Irak-Koweït sous la dictature du président irakien Saddam Hussein."
   },
   "countries": [
@@ -182,6 +183,10 @@
     },
     "overview.ko": {
       "source": "wikipedia:ko"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

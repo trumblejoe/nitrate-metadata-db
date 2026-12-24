@@ -46,6 +46,7 @@
     "zh": "《向政府說不》（英語：No）是一部2012年智利電影，由巴勃羅·拉臘因执导、蓋爾·賈西亞·貝納主演。获得第85届奥斯卡金像奖最佳外语片提名，为首部获得奥斯卡最佳外语片提名的智利作品。"
   },
   "premise": {
+    "en": "No tells the story of René Saavedra (Gael García Bernal), an adman used to creating countless campaigns for the agency where he works. When the Chilean people are called to vote in a referendum on whether General Augusto Pinochet should remain in power, and while his boss is working on the \"Yes\" campaign, René is invited to join the \"No\" team. His mission is to create films and promotional materials that will persuade the majority of Chileans to vote \"No\", thereby ending the country's dictatorship.",
     "fr": "En 1988, sous la pression internationale, Augusto Pinochet est contraint de consulter le peuple par référendum au sujet de son maintien au pouvoir pour huit années supplémentaires. Pour la première fois depuis le coup d'État du 11 septembre 1973, l'opposition peut s'exprimer librement à la télévision durant 15 minutes par jour dans le cadre de la campagne officielle.",
     "pt": "No narra a história de René Saavedra (Gael García Bernal), publicitário acostumado a criar inúmeras peças para a agência que trabalha. No momento em que o povo chileno é chamado para votar em um referendo pela permanência do General Augusto Pinochet no poder, e seu chefe está trabalhando na campanha do \"Sim\", René recebe o convite para integrar a equipe do \"Não\". Sua missão: criar filmes e materiais promocionais que convençam a maioria do povo chileno a votar \"No\" \", interrompendo dessa forma a ditadura no país. Para dar início ao processo revolucionário é chamado o Comandante Cadera, um famoso membro do Exército que, pela bravura demonstrada em combate e por ser um extremoso pai de família, fica responsável por ser o homem do leme conduzindo o país rumo à Independência e à Liberdade."
   },
@@ -401,6 +402,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

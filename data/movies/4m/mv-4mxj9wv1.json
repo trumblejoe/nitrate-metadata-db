@@ -54,6 +54,7 @@
     "sv": "Fjorton timmar (engelska: Fourteen Hours) är en amerikansk film från 1951, i regi av Henry Hathaway."
   },
   "premise": {
+    "en": "Robert Cosick is a young man who can't connect with his parents and doesn't even believe that his girlfriend, Virginia, still loves him. In despair, he climbs to the top of a building and threatens to kill himself. For the next fourteen hours, police officer Charlie Dunnigan tries to talk him out of it, because life, after all, is worth living. A crowd gathers and curious things happen, such as the meeting between Danny and Ruth, who discover that they have a lot in common. Meanwhile, in the building next door, another young woman, Louise, is on the verge of divorce, but as she watches Robert's drama unfold, she begins to have doubts about ending her marriage.",
     "fr": "Désespéré, Robert Cosick menace de mettre fin à ses jours en se jetant du haut d'un immeuble new-yorkais. La police, alertée, établit autour de l'immeuble un cordon de sécurité et tente de l'en dissuader. Charlie Dunningan parvient à entrer en contact avec le malheureux et cherche à dénouer la situation. Le temps passe et l'évènement prend de l'ampleur.",
     "pt": "Robert Cosick é um jovem que não consegue se conectar com os pais e nem acredita que sua namorada Virginia ainda o ama. Desesperado, sobe ao alto de um edifício e ameaça matar-se. Pelas 14h seguintes, o policial Charlie Dunnigan tenta demovê-lo dessa ideia, porque, afinal, a vida vale a pena. Forma-se uma multidão e coisas singulares acontecem, como o encontro entre Danny e Ruth, que descobrem ter muito em comum. Enquanto isso, no prédio vizinho, outra jovem, Louise, está à beira do divórcio, mas ao presenciar o drama de Robert fica em dúvida sobre acabar com o casamento."
   },
@@ -317,6 +318,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

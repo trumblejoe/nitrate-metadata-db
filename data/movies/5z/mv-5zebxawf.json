@@ -55,6 +55,7 @@
     "vi": "Three Fugitives (Ba kẻ đào tẩu) là một bộ phim hài Mỹ năm 1989 được viết kịch bản và đạo diễn bởi Francis Veber, với sự tham gia của Nick Nolte và Martin Short trong vai chính, và Sarah Rowland Doroff, James Earl Jones, Alan Ruck đóng vai phụ. Đây là phiên bản làm lại của Les Fugitifs, một bộ phim hài năm 1986 của Pháp với sự tham gia của Gérard Depardieu và Pierre Richard cũng do Veber đạo diễn."
   },
   "premise": {
+    "en": "Lucas has been in prison for armed robbery. On the day he is released, he is taken hostage by Ned Perry, an incompetent first-time criminal who is robbing a bank to pay for the care of his sick daughter, Meg. Convinced that the two are accomplices, Detective Duggan starts hunting them down. Several chases, an accidental shooting, treatment by a crazy veterinarian and other escapades follow, as Lucas tries to ditch his idiotic companion and prove his innocence. While dodging the law, the two form an unlikely partnership to help the silent Meg get better and to make good their escape. They rescue Meg from the care home where she is living, although Perry's clumsiness nearly ruins the whole thing, and flee for Canada, posing as a married couple with a son.",
     "fr": "Lucas est en prison pour vol à main armée. Le jour où il est libéré, il se fait prendre en otage par Ned Perry, un criminel novice incompétent qui vole une banque (pour pouvoir soigner sa fille malade, Meg). Le détective Duggan pense qu'ils sont complices et se met à les rechercher. Plusieurs poursuites, un tir accidentel, le traitement d'un vétérinaire fou et d'autres péripéties s’ensuivent. Pendant ce temps-là, Lucas essaye d’abandonner son compagnon idiot et de prouver son innocence. Tout en évitant la justice, les deux forment un partenariat improbable pour aider à guérir la silencieuse Meg et à réussir leur évasion. Ils sauvent Meg de la maison de soins dans laquelle elle est (où Perry manque de ruiner toute l'affaire avec sa maladresse) et fuient pour le Canada, se faisant passer pour un couple marié avec un fils.",
     "pt": "Lucas esteve na prisão por assalto à mão armada. No dia em que é libertado, ele é feito refém por Ned Perry, um criminoso incompetente e novato que rouba um banco (para conseguir dinheiro para o tratamento de mutismo seletivo de sua filha doente, Meg) no momento em que Lucas simplesmente está lá.\n\nO detetive Dugan supõe que eles devam estar juntos e começa a rastreá-los. Várias perseguições, um tiro acidental, tratamento de um veterinário louco que pensa que ele é um cachorro e outras situações cômicas seguem, o tempo todo Lucas tentando abandonar seu companheiro idiota e provar sua própria inocência."
   },
@@ -293,6 +294,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

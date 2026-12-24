@@ -58,6 +58,7 @@
     "uk": "Нація прозаку (англ. Prozac Nation) — художній фільм 2001 року. Заснований на однойменній автобіографії журналістки Елізабет Вурцель, в якій описано досвід боротьби Елізабет з атиповою депресією. Назва є відсиланням до «Прозаку», торгової марки приписаного їй антидепресанту."
   },
   "premise": {
+    "en": "In the 1980s, Elizabeth, a young woman who wants to become a writer, is pushed along the road to success by her mother. She enters the prestigious Harvard University after winning a scholarship in journalism.\n\nAt first everything goes as well as it possibly could, but Elizabeth eventually sinks into depression.",
     "fr": "Dans les années 1980, Elizabeth, une jeune femme qui veut devenir écrivain est poussée sur la voie de la réussite par sa mère. Elle entre à la prestigieuse université Harvard après avoir obtenu une bourse en journalisme.\n\nSi au départ les choses se passent pour le mieux, Elizabeth finit par sombrer dans la dépression."
   },
   "runtime_minutes": 99,
@@ -303,6 +304,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

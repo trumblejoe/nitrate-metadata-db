@@ -70,6 +70,7 @@
     "sv": "Kompis kompis (engelska: Buddy Buddy) är en amerikansk komedifilm från 1981 i regi av Billy Wilder."
   },
   "premise": {
+    "en": "Trabucco, an ageing hitman holed up in a hotel to carry out his last contract, meets Victor Clooney, the man in the next room. Victor, a depressed husband whose wife is cheating on him, drags Trabucco into his suicide attempts. He is a terrible pest who will land the hitman in the worst of misadventures.",
     "fr": "Trabucco, vieux tueur à gage enfermé dans un hôtel pour exécuter son dernier contrat, rencontre Victor Clooney, son voisin de chambre. Ce dernier, mari cocu et dépressif l'implique dans ses tentatives de suicide. C'est un redoutable emmerdeur qui va entraîner Trabucco dans la pire des aventures."
   },
   "release_dates": [
@@ -318,6 +319,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

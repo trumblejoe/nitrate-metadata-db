@@ -76,6 +76,7 @@
     "uk": "Людина Макінтоша (англ. The MacKintosh Man) — британсько-американський трилер 1973 року."
   },
   "premise": {
+    "en": "Secret agent Joseph Rearden is assigned by his superior, Mackintosh, to steal a package containing a diamond that is being sent by post. The real stakes, of course, lie elsewhere: Rearden has spent months perfecting his cover as an Australian crook. He carries out the job by knocking out the postman, shakes off any pursuers and hands the package to Mrs Smith, another agent, as they pass on a moving walkway in the London Underground. Back at his hotel, Rearden is arrested by the police. Despite his denials, he is charged with theft and assault, sentenced to 20 years and sent to a high-security prison. After a few weeks he is contacted by a mysterious organisation that offers to break him out in return for a large sum of money. Rearden, who has a secret numbered account, accepts and escapes along with Slade, a KGB agent.",
     "fr": "L'agent secret Joseph Rearden se voit confier par Mackintosh, son supérieur hiérarchique, une mission consistant à subtiliser un colis contenant un diamant acheminé par voie postale. Évidemment les enjeux sont ailleurs : cela fait des mois que Rearden peaufine sa couverture de malfrat australien. Il exécute sa mission en assommant le facteur, sème ses poursuivants éventuels et remet le colis à Mrs Smith, un autre agent, lors d'un croisement de tapis roulant dans le métro de Londres. Rentré à son hôtel, Rearden est arrêté par la police ; malgré ses dénégations, il est inculpé pour vol et coups et blessures, condamné à 20 ans de prison et se retrouve dans une prison de haute sécurité. Au bout de quelques semaines, il est contacté par une mystérieuse organisation qui lui propose de le faire évader contre une grosse somme d'argent. Rearden possédant un compte secret à numéro accepte et s'évade en compagnie de Slade, un agent du KGB."
   },
   "release_dates": [
@@ -400,6 +401,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

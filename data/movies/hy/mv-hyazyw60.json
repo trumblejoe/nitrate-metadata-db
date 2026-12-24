@@ -67,6 +67,7 @@
     "zh": "《天眼救援》（英語：Land of Bad）是一部2024年美國動作驚悚片，由威廉·尤班克執導並與大衛·弗里傑里奧共同編劇，連恩·漢斯沃、羅素·克洛、路克·漢斯沃、瑞奇·惠特爾和米洛·文提米利亞主演；劇情講述當美國陸軍三角洲部隊在菲律賓的任務出錯時，只能依靠一名新晉的JTAC軍官與一名資深的無人機飛行員，共同協助部隊進行撤離行動。"
   },
   "premise": {
+    "en": "Captain Eddie \"Reaper\" Grimm, a United States Air Force drone pilot, provides air support from a General Atomics MQ-9 Reaper to a US Army Delta Force team on the ground in the southern Philippines. After a mishap, Sergeant JJ \"Playboy\" Kinney, a young Air Force TACP officer attached to the drone team as its JTAC, finds himself part of an extraction team that depends entirely on Reaper's remote air support.",
     "es": "El capitán Eddie \"Reaper\" Grimm, piloto de drones Fuerza Aérea de los Estados Unidos, brinda apoyo aéreo desde un MQ-9 Reaper de General Atomics a un equipo de la Fuerza Delta del Ejército de los Estados Unidos en tierra, en el sur de Filipinas. Después de un percance, el sargento JJ \"Playboy\" Kinney, un joven oficial TACP de la fuerza aérea adjunto al equipo de drones como su JTAC, se encuentra como parte de un equipo de extracción que depende únicamente del apoyo aéreo remoto de Reaper.",
     "fr": "Eddie \"Reaper\" Grimm, un pilote de drone de l'US Air Force, soutient une équipe d'opérations spéciales dans le sud des Philippines alors qu'une mission de sauvetage qui a mal tourné se transforme en une brutale bataille de 48 heures pour la survie.",
     "pt": "Um piloto de drone Reaper da Força Aérea apoia uma equipe de operações especiais no sul das Filipinas enquanto uma missão de resgate que deu errado se transforma em uma batalha brutal de 48 horas pela sobrevivência."
@@ -386,6 +387,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

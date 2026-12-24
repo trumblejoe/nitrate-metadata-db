@@ -34,6 +34,7 @@
     "sv": "Gummo är en amerikansk film från 1997 i regi av Harmony Korine."
   },
   "premise": {
+    "en": "The lives of the people of Xenia, Ohio, who were traumatized by a tornado that struck their town, an event inspired by the Super Outbreak of tornadoes in April 1974. One of the first shots shows a dead dog hanging from a television antenna on the roof of a house.",
     "fr": "Le film raconte la vie des habitants de Xenia, dans l'Ohio, qui furent traumatisés par une tornade qui frappa leur ville, événement inspiré de l'éruption de tornades du Super Outbreak d'avril 1974. Un des premiers plans du film montre un chien mort accroché à une antenne de télévision, sur le toit d'une maison."
   },
   "release_dates": [
@@ -243,6 +244,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -51,6 +51,7 @@
     "zh": "《两亩地》（印地语：Do Bigha Zamin）是印度1953年1月1日上映的印地语电影，导演兼制片人比马尔·罗伊（Bimal Roy，1955年上译翻译为“比·洛埃”），Balraj Sahni与Nirupa Roy主演。这部电影开创了印度的现实主义题材电影题材。也是上海电影译制片厂的第一部译制片作品，于1955年与1979年两次在中国公映，都获得了巨大的社会反响。"
   },
   "premise": {
+    "en": "Shambhu, a farmer, lives with his wife and son in a village hard hit by famine. He decides to go to Calcutta to find work, and his young son goes with him. Shambhu becomes a rickshaw puller and his son a shoeshine boy. After Shambhu is injured in an accident, his son falls in with a young thief.",
     "fr": "Un fermier, Shambhu, sa femme et son fils, vivent dans un village durement touché par la famine. Shambhu décide donc de se rendre à Calcutta afin de trouver un emploi. Son jeune fils l'accompagne. Shambhu devient tireur de pousse-pousse et son fils cireur de chaussures. Après que Shambhu ait été victime d'un accident, son fils se lie avec un jeune voleur."
   },
   "runtime_minutes": 142,
@@ -222,6 +223,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

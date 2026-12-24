@@ -43,6 +43,7 @@
     "sv": "I skuggan av ett tecken är en amerikansk film från 1944 i regi av Fritz Lang. Filmen bygger på boken The Ministry of Fear av Graham Greene."
   },
   "premise": {
+    "en": "During the London Blitz, a man just released from a psychiatric hospital, where he was held for helping his wife to die without suffering, wanders into a funfair. There he happens to say a phrase that is a code meant for Nazi spies, and wins a cake with a microfilm hidden inside. Hunted by the Nazis, whose network he sets out to trace, he is helped by a young Austrian refugee and has great difficulty convincing Scotland Yard of his innocence.",
     "fr": "Durant le Blitz à Londres, un homme, sorti d'un asile psychiatrique pour avoir aidé son épouse à mourir sans souffrances, arrive dans une fête foraine. Il y prononce par hasard une phrase qui est un code destiné à des espions nazis et remporte un gâteau dans lequel est caché un microfilm. Pourchassé par les nazis dont il va remonter le réseau il reçoit l'aide d'une jeune réfugiée autrichienne et a bien du mal à convaincre Scotland Yard de son innocence."
   },
   "release_dates": [
@@ -295,6 +296,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

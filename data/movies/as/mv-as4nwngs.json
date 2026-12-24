@@ -47,6 +47,7 @@
     "zh": "《智能囚屋》（英語：Tau）是一部2018年的科幻驚悚電影，由 Federico D'Alessandro 執導，Noga Landau 编劇，瑪嘉·夢露，艾德華·斯克林和加利·奧文主演。"
   },
   "premise": {
+    "en": "Kidnapped by an inventor who has made her a guinea pig for perfecting his AI, a resourceful young woman tries to escape from her high-tech prison.",
     "fr": "Kidnappée par un inventeur qui a fait d'elle un cobaye pour perfectionner son IA, une jeune femme débrouillarde essaie de s'échapper de sa prison high-tech."
   },
   "runtime_minutes": 97,
@@ -237,6 +238,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

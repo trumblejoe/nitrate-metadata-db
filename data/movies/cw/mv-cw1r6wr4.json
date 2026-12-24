@@ -47,6 +47,7 @@
     "zh": "《國家元首》（英語：Heads of State）是一部2025年美國動作喜劇電影，由伊利亞·奈舒勒執導，伊卓瑞斯·艾巴、約翰·希南及琵豔卡·喬普拉主演。電影講述英國首相與美國總統遭大敵盯上，被迫踏上跨國逃亡之旅並攜手合作。"
   },
   "premise": {
+    "en": "A joint CIA and MI6 operation, led by British agent Noel Bisset and aimed at capturing arms dealer Viktor Gradov in Spain, ends in disaster. The team is wiped out in an ambush, and Gradov's accomplices manage to download the confidential databases of Western intelligence. Only Noel makes it out alive.",
     "es": "Durante la celebración de La Tomatina en Buñol, España, un operativo conjunto entre agentes del MI6 y la CIA busca capturar al traficante de armas ruso Viktor Gradov. Sin embargo, el criminal logra escapar y hacerse con acceso a ECHELON, un sistema de vigilancia global.",
     "fr": "Une opération conjointe de la CIA et du MI6 — menée par l'agente britannique Noel Bisset et visant à capturer le trafiquant d'armes Viktor Gradov en Espagne — tourne au désastre : l'équipe est exterminée dans une embuscade et les complices de Gradov parviennent à télécharger les bases de données confidentielles du renseignement occidental ; seule Noel parvient à s'en sortir vivante."
   },
@@ -334,6 +335,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

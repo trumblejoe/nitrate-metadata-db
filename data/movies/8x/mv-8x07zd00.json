@@ -52,6 +52,7 @@
     "zh": "《天皇》（英語：Emperor；日語：終戦のエンペラー）是一部2012年由美国和日本的製片公司聯合製作的电影；由彼得·韦柏执导，马修·福克斯、汤米·李·琼斯主演。劇情探討昭和天皇於日本挑起第二次世界大戰、戰敗投降等關鍵決策中扮演的角色，及其應負的戰爭責任。"
   },
   "premise": {
+    "en": "In August 1945, General Bonner Fellers is tasked by General MacArthur with deciding whether Emperor Hirohito should be tried as a war criminal. He finds that the imperial army did indeed commit such crimes and that the emperor could not have been entirely unaware of them. But the imperial cult is still very much alive, and he fears that this devastated country will collapse without its age-old symbol. The fate of Japan is at stake.",
     "fr": "En août 1945, le général Bonner Fellers est chargé par le général MacArthur de décider si l'empereur Hirohito doit être jugé comme criminel de guerre. Il constate que l'armée impériale a bien commis ces crimes et que l'empereur ne pouvait totalement l'ignorer. Mais le culte impérial est encore très vivace et il craint que ce pays dévasté sombre sans son symbole séculaire. Le destin du Japon est en jeu.",
     "pt": "Ambientado durante a ocupação do Japão, o Brigadeiro General Bonner Fellers é encarregado pelo Comandante Supremo das Forças Aliadas, general de Exército Douglas MacArthur para investigar o papel do imperador Hiroíto na Segunda Guerra Mundial, a fim de determinar se ele deveria ser julgado como um criminoso de guerra."
   },
@@ -294,6 +295,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

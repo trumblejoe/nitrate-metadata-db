@@ -60,6 +60,7 @@
     "sv": "Abba – the Movie är en svensk semidokumentärfilm i regi av Lasse Hallström från 1977."
   },
   "premise": {
+    "en": "The boss of a local radio station wants to make the most of ABBA's tour of Australia by producing a big special with exclusive insights into the singers' private lives. To get the story, he sends Ashley Wallace (Robert Hughes), a radio presenter who knows nothing about the group. Ashley thinks it will be easy, but he soon realizes that ABBA's popularity will make his task far more complicated.",
     "fr": "Vive ABBA est un docu-fiction qui mélange des images d'ABBA en concert et le scénario d'un journaliste qui tente de les interviewer. Naturellement, il multiplie les maladresses, échoue dans ses tentatives et les poursuit à travers l'Australie.",
     "pt": "O empresário de uma rádio local deseja aproveitar a turnê do grupo ABBA pela Austrália para fazer um grande especial, que trará notícias exclusivas sobre a intimidade dos cantores. Para obter a matéria ele envia Ashley Wallace (Robert Hughes), um radialista que nada sabe sobre o grupo. Ele acredita que será fácil obter a matéria, mas logo percebe que a popularidade do ABBA tornará sua tarefa bem mais complicada."
   },
@@ -444,6 +445,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

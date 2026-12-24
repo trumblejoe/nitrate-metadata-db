@@ -62,6 +62,7 @@
     "tr": "İsviçreli Robinson Ailesi, 1960 ABD yapımı macera filmidir. Özgün adı Swiss Family Robinson'dır."
   },
   "premise": {
+    "en": "A family sailing to New Guinea is chased by pirates into a storm. The captain and crew abandon ship, leaving the family shipwrecked on an uninhabited island. The father and his two eldest sons, Fritz and Ernst, salvage everything they can from the wreck, including livestock, tools and even an organ. The three Robinson men then set about building a house in a tree.",
     "fr": "Une famille naviguant vers la Nouvelle-Guinée est poursuivie par des pirates dans une tempête. Le capitaine et l'équipage abandonnent le bateau laissant la famille naufragée sur une île inhabitée. Le père et ses deux fils aînés, Fritz et Ernest, récupèrent tout ce qu'ils peuvent de l'épave dont le bétail, des outils et même un orgue. Les trois hommes de la famille Robinson entament alors la construction d'une maison dans un arbre."
   },
   "release_dates": [
@@ -326,6 +327,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

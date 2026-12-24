@@ -54,6 +54,7 @@
     "vi": "Sáng tạo (tiếng Anh: Creation) là bộ phim điện ảnh Mỹ, kể về cuộc đời của nhà khoa học Charles Darwin, mối quan hệ giữa ông với vợ và con gái khi ông đang cố gắng viết Nguồn gốc của các loài. Đây là một chuyển thể của các nhà làm phim với cuốn sách bán chạy của Randal Keynes: Box của Annie: Charles Darwin, con gái của ông và sự tiến hóa của loài người. Phim cho thấy mâu thuẫn của nhà khoa học tin tưởng vào tư duy của mình với người vợ sùng đạo, trước bệnh tật và sau đó là cái chết của cô con gái. Phim do Jon Amiel đạo diễn, có sự tham gia của Paul Bettany, Jennifer Connelly, tham gia Liên hoan phim quốc tế Toronto (chiếu ra mắt ngày 10.9.2009), và Liên hoan phim quốc tế Tokyo. Phim liên quan vấn đề tôn giáo, và gây ra nhiều tranh luận."
   },
   "premise": {
+    "en": "Charles Darwin is torn between his research into the theory of evolution and his relationship with his wife, Emma, a deeply religious woman who is therefore opposed to her husband's work.",
     "fr": "Charles Darwin est tiraillé entre ses recherches sur la théorie de l'évolution et sa relation avec sa femme Emma. Très religieuse, cette dernière est donc en opposition avec le travail de son mari."
   },
   "runtime_minutes": 108,
@@ -316,6 +317,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

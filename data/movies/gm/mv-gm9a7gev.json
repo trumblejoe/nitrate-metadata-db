@@ -56,6 +56,7 @@
     "sv": "I… comme Icare är en fransk thrillerfilm från 1979 i regi av Henri Verneuil."
   },
   "premise": {
+    "en": "Marc Jary is the sitting president of a fictional Western country. Fresh from a triumphant re-election, he is due at the capital's congress building to take the oath of office for his second term.\n\nThe weather is glorious, and it is decided that the journey will take the form of a parade, with the president riding alone in an open-topped car. Jubilant crowds gather in great numbers along the route. Suddenly, an elated group of supporters blocks the way in front of the car. Marc Jary has noticed the national television cameras close by, and he savors the adulation of the crowd. On his orders, the black sedan remains at a standstill.",
     "fr": "Marc Jary est le président en exercice d'un pays occidental fictif. Il vient d'être triomphalement réélu. Il doit se rendre au bâtiment des Congrès de la capitale afin d'y prêter serment pour entamer son second mandat.\n\nLe temps est splendide. Il est décidé pour le trajet de permettre une parade en véhicule décapotable avec le Président seul à bord. Le peuple est en liesse et s'amasse en grand nombre sur le parcours. Un groupe exalté de partisans fait soudain barrage devant la voiture. Marc Jary a remarqué la présence toute proche des caméras de la télévision nationale et il apprécie ce bain de foule à sa gloire. La berline noire reste immobile sur son ordre."
   },
   "release_dates": [
@@ -298,6 +299,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -54,6 +54,7 @@
     "uk": "«Дикі кішки» (англ. Wildcats) — спортивна кінокомедія з Голді Гоун, Джеймсом Кічем і Свузі Керц у головних ролях."
   },
   "premise": {
+    "en": "A female football coach realizes that whipping her high school team into shape is going to be harder than she expected.",
     "fr": "Une entraîneuse de football se rend compte que remettre sur pied les membres de son équipe de lycée va s'avérer plus ardu que prévu."
   },
   "runtime_minutes": 106,
@@ -304,6 +305,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

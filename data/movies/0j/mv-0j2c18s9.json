@@ -79,6 +79,7 @@
     "sv": "In Good Company är en amerikansk film från 2004 i regi av Paul Weitz, som också skrivit filmens manus."
   },
   "premise": {
+    "en": "Dan Foreman is an advertising executive at a magazine. After a hostile takeover of the company, he finds himself working for a new boss, Carter Duryea, who is half his age. Things get more complicated when Carter falls in love with Dan's daughter Alex, an 18-year-old college student.",
     "fr": "Dan Foreman (Dennis Quaid) est un cadre de la publicité pour une publication périodique. À la suite du rachat brutal de l'entreprise, Dan est placé sous les ordres d'un nouveau patron, Carter Duryea (Topher Grace), qui a la moitié de son âge. La situation se complique quand Carter tombe amoureux d'Alex (Scarlett Johansson), la fille de Dan, une étudiante de 18 ans."
   },
   "release_dates": [
@@ -389,6 +390,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

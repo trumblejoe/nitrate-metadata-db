@@ -58,6 +58,7 @@
     "uk": "«Шампанське» (англ. Champagne) — англійська німа кінокомедія режисера Альфреда Хічкока, знята у 1928 році за оповіданням англійського письменника і критика Волтера Майкрофта."
   },
   "premise": {
+    "en": "In the British version, a young woman used to luxury has to find a job after her billionaire father leads her to believe that he has lost all his money.\n\nIn the Austrian version, Jenny, a dishwasher in a fashionable restaurant, is secretly in love with Jean, the waiter, who only has eyes for the beautiful dancer Lola.",
     "fr": "Version britannique\n\nUne jeune femme, habituée au luxe, doit trouver du travail après que son père milliardaire lui fait croire qu'il a perdu tout son argent.\n\nVersion autrichienne\n\nJenny, plongeuse dans un restaurant à la mode est secrètement amoureuse de Jean, le serveur, qui n'a d'yeux que pour la belle danseuse Lola."
   },
   "release_dates": [
@@ -303,6 +304,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

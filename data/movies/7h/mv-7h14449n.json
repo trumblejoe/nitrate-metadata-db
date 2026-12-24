@@ -48,6 +48,7 @@
     "zh": "《異國情緣》（英語：The White Countess）是一部由詹姆士·艾佛利執導的2005年劇情片，石黑一雄為此片編劇，劇本聚焦於一群生活在二十世紀三十年代末期上海的外國流亡者。此片也是伊斯曼·墨詮的最後遺作。"
   },
   "premise": {
+    "en": "In the Shanghai of the 1930s, with its evenings in the clubs and a Japanese invasion looming in the background, an English diplomat who has lost his sight forms a relationship with a White Russian countess who gets by on odd jobs and prostitution to support her in-laws.",
     "fr": "Dans le Shanghai des années 1930 et ses soirées dans les clubs, avec en arrière-plan l’invasion imminente des Japonais, les relations entre un diplomate anglais ayant perdu la vue et une comtesse russe blanche survivant entre petits boulots et prostitution pour soutenir financièrement les membres de sa belle-famille."
   },
   "runtime_minutes": 135,
@@ -258,6 +259,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

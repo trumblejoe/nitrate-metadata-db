@@ -53,6 +53,7 @@
     "uk": "«Марія Шотландська» (англ. Mary of Scotland) — кінофільм режисера Джона Форда, що вийшов на екрани в 1936 році. Стрічка основана на однойменній п'єсі Максвела Андерсона. Фільм отримав спеціальну згадку на Венеційському кінофестивалі."
   },
   "premise": {
+    "en": "Mary Stuart arrives in Scotland to reign, to the displeasure of Elizabeth of England, who sees her as a rival. Mary chooses Lord Darnley as her husband. A palace coup leads to civil war and to Mary's imprisonment. She escapes and flees to England, where a worse fate awaits her.",
     "fr": "Le film présente l'histoire de Marie Stuart à partir de son retour en Écosse.",
     "pt": "Mary Stuart chega à Escócia para reinar, para desgosto de Elizabeth da Inglaterra, que a considera uma rival. Stuart escolhe o Lord Darnley para seu marido. Um golpe no palácio leva à guerra civil e a conseqüente prisão de Mary. Ela escapa fugindo para a Inglaterra, onde um destino pior aguarda por ela."
   },
@@ -333,6 +334,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

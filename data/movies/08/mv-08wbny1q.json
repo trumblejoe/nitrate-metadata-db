@@ -43,6 +43,7 @@
     "sv": "Outside the Law, som TV-serie Utanför lagen (originaltitel: Hors-la-loi) är en dramafilm från 2010 regisserad av Rachid Bouchareb, med skådespelare som Jamel Debbouze, Roschdy Zem och Sami Bouajila. Historien äger rum mellan 1945 och 1962 och fokuserar på tre algeriska bröders liv i Frankrike, utspelat mot bakgrund av den algeriska frihetsrörelsen och Algerietrevolten."
   },
   "premise": {
+    "en": "As the Second World War ends on the Western Front, demonstrations for independence grow ever more frequent in Algeria, leading to the massacres of Sétif, Guelma and Kherrata, in the Constantine region, from May 8, 1945. The final scenes evoke the massacre of October 17, 1961, in Paris.",
     "fr": "À l'issue de la Seconde Guerre mondiale, sur le front de l'Ouest, les manifestations pour l'indépendance deviennent de plus en plus fréquentes en Algérie, jusqu'aux massacres de Sétif, Guelma et Kherrata, dans le Constantinois, à partir du 8 mai 1945. Les scènes finales évoquent le massacre du 17 octobre 1961 à Paris."
   },
   "runtime_minutes": 140,
@@ -291,6 +292,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

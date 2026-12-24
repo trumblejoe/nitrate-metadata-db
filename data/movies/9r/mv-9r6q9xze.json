@@ -50,6 +50,7 @@
     "uk": "«Ялинки» (рос. Ёлки) — російський фільм 2010 року. Фільм складається з шести новел шести режисерів, дія яких відбувається в різних містах Росії. Фільм вийшов у широкий прокат в Росії та Україні 16 грудня 2010 року."
   },
   "premise": {
+    "en": "Russia is the largest country in the world, and for New Year President Dmitry Medvedev delivers his greetings to his fellow citizens nine times.",
     "fr": "La Russie est le plus grand pays du monde, et, pour le Nouvel An, le président Dmitri Medvedev présente neuf fois ses vœux à ses compatriotes."
   },
   "release_dates": [
@@ -306,6 +307,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -63,6 +63,7 @@
     "uk": "«Це прийшло з моря» (англ. It Came from Beneath the Sea, дослівно «Воно прийшло з-під моря») — американський науково-фантастичний фільм про гігантських монстрів 1955 року, зрежисований Робертом Ґордоном та спродюсований Чарльзом Х. Шніром за сценарієм Хела Сміта та Джорджа Уортінга Єйтса та зі спеціальними ефектами Рея Гаррігаузена. У фільмі знімались Кеннет Тобі, Фейт Домергуе та Дональд Кертіс. Він був вироблений кінокомпанією Clover Productions, а розповсюджений Columbia Pictures."
   },
   "premise": {
+    "en": "A monstrous radioactive octopus is loose in the sea, attacking ships. The captain of an atomic submarine and two scientists hunt for the monster, despite the Navy's skepticism. The octopus eventually attacks the city of San Francisco, bringing terror and panic to its people.",
     "pt": "Um monstruoso polvo radioativo está à solta no mar atacando embarcações. O capitão de um submarino atômico acompanhado de dois cientistas procuram pelo monstro, apesar do ceticismo da marinha. O polvo acaba por atacar a cidade de São Francisco trazendo terror e pânico à população."
   },
   "runtime_minutes": 79,
@@ -256,6 +257,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

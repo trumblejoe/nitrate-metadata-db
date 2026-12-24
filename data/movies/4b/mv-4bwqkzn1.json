@@ -53,6 +53,7 @@
     "uk": "«Оскар» (фр. Oscar) — французька кінокомедія 1967 року режисера Едуара Молінаро з Луї де Фюнесом у головній ролі. Фільм є екранізацією успішної п'єси Клода Мане, поставленої в театрі за участю Луї де Фюнеса чотири рази — у 1959, 1961, 1971 та 1972 роках."
   },
   "premise": {
+    "en": "Christian Martin, a humble accountant at a large company headed by property developer Bertrand Barnier, surprises his boss one morning just as he is getting out of bed to ask him for a raise. Martin wants to get married, and he doesn't want to propose to the young lady on a mere clerk's salary.\n\nAfter some hemming and hawing, Barnier gives in and grants him his raise. Martin then announces that it's Barnier's daughter he intends to marry.",
     "fr": "Christian Martin, modeste comptable dans une grande société présidée par le promoteur immobilier Bertrand Barnier, surprend un matin son patron au saut du lit, afin de lui demander une augmentation. Martin veut épouser une jeune fille et il ne veut pas faire sa demande de mariage avec un simple salaire d'employé.\n\nAprès quelques tergiversations, Barnier cède et lui accorde son augmentation. Martin lui annonce alors que c'est sa fille qu'il compte épouser."
   },
   "runtime_minutes": 85,
@@ -241,6 +242,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

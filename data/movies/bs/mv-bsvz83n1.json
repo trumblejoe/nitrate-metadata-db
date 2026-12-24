@@ -68,6 +68,7 @@
     "sv": "Hasard (engelska: Force of Evil) är en amerikansk film noir från 1948 regisserad av Abraham Polonsky. Polonsky och Ira Wolfert skrev manuset baserat på Wolferts roman Tucker's People från 1943."
   },
   "premise": {
+    "en": "Joe Morse, a young and ambitious lawyer, manages the affairs of Ben Tucker, a powerful New York gangster who controls the betting rackets. He is trying to unite the different family branches of the underworld into one sprawling organisation, and to that end devises a vast scheme whose victims will include his own brother, Leo, a ruined small-time crook. Consumed by hatred and remorse, Joe then decides to take revenge and testifies against the mob.",
     "fr": "Joe Morse, jeune et ambitieux avocat, gère les affaires de Ben Tucker, puissant gangster new-yorkais contrôlant les paris. Il cherche à réunir, en une organisation tentaculaire, les différentes branches familiales de la pègre. À cette fin, il échafaude une vaste machination dont sera victime son propre frère Léo, petit malfrat ruiné. Dévoré par la haine et les remords, Joe Morse décide alors de se venger et témoigne contre la mafia."
   },
   "runtime_minutes": 79,
@@ -339,6 +340,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

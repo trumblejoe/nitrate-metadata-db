@@ -58,6 +58,7 @@
     "sv": "Tom och Jerry – Den magiska ringen (Tom and Jerry: The Magic Ring) är en direkt-till-video animerad film från 2001."
   },
   "premise": {
+    "en": "In a dilapidated mansion, Chip, a young wizard, has to leave home for a while. He puts his magic ring in the care of his cat Tom, but Jerry the mouse inadvertently gets it on his head like a hat and runs off. A chase between cat and mouse ensues, lasting all night long...",
     "fr": "Dans un manoir délabré, Chip, un jeune sorcier doit s'absenter de chez lui. Il place son anneau magique sous la surveillance de son chat Tom mais la souris Jerry va par mégarde la mettre sur sa tête comme un chapeau et s'enfuir. S'ensuit alors une course poursuite entre le chat et la souris pendant toute la nuit…"
   },
   "runtime_minutes": 62,
@@ -251,6 +252,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

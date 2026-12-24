@@ -49,6 +49,7 @@
     "tr": "Sylvia, yönetmenliğini Christine Jeffs'in üstlendiği başrollerinde Gwyneth Paltrow ve Daniel Craig'in yer aldığı 2003 çıkışlı ABD-Birleşik Krallık ortak yapımı sinema filmi."
   },
   "premise": {
+    "en": "The true story of the American writer Sylvia Plath and her husband, the English poet Ted Hughes. The film begins with their meeting in Cambridge in 1956 and ends with Plath's suicide in 1963.",
     "fr": "L'histoire réelle de Sylvia Plath, une écrivaine américaine et son mari Ted Hughes, un poète anglais. Le film commence par leur rencontre à Cambridge en 1956 et se termine avec le suicide de Sylvia Plath en 1963."
   },
   "release_dates": [
@@ -296,6 +297,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

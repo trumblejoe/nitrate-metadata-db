@@ -46,6 +46,7 @@
     "sv": "Salvatore Guiliano - banditen (italienska: Salvatore Giuliano) är en italiensk dramadokumentär från 1962 i regi av Francesco Rosi."
   },
   "premise": {
+    "en": "July 1950. The body of the Sicilian bandit Salvatore Giuliano is found in the courtyard of a house in Castelvetrano. A police inspector draws up a brief report on the scene while journalists gather a few details. Later his body is laid out in Montelepre, his home town, where crowds come to pay their respects and his mother weeps over him...",
     "fr": "Juillet 1950. Le cadavre du bandit sicilien Salvatore Giuliano est découvert dans la cour d'une maison de Castelvetrano. Un commissaire y dresse un bref constat, des journalistes recueillent quelques renseignements. Plus tard, son corps est exposé à Montelepre, sa commune natale ; la foule vient s'y recueillir, sa mère le pleure..."
   },
   "runtime_minutes": 123,
@@ -256,6 +257,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

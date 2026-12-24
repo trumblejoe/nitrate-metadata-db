@@ -68,6 +68,7 @@
     "vi": "Tham chiến chỉ toàn \"những ông già\" (tiếng Nga: В бой идут одни «старики») là một bộ phim về đời sống của những chiến sĩ phòng không - không quân trong cuộc Chiến tranh Vệ quốc vĩ đại của đạo diễn Leonid Bykov, ra mắt lần đầu năm 1974."
   },
   "premise": {
+    "en": "During the Second World War, a veteran pilot takes charge of a group of new recruits.",
     "fr": "Pendant la Seconde Guerre mondiale, un pilote vétéran prend en charge de nouvelles recrues."
   },
   "runtime_minutes": 92,
@@ -237,6 +238,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"
