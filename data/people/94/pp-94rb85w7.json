@@ -1,0 +1,69 @@
+{
+  "id": "pp-94rb85w7",
+  "name": {
+    "en": "Mark Sweet"
+  },
+  "gender": "male",
+  "birth_date": "1951-09-20",
+  "birth_place": "Detroit",
+  "biography": {
+    "en": "Mark Sweet is an American hypnotherapist, comedian, magician and host."
+  },
+  "images": [
+    {
+      "kind": "photo",
+      "file": "MarkSweetPortrait.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Melancie",
+      "width": 2095,
+      "height": 3000
+    }
+  ],
+  "external_ids": {
+    "imdb": "nm2374402",
+    "wikidata": "Q16150632"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q16150632",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "source": "wikimedia-commons",
+      "id": "File:MarkSweetPortrait.jpg",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Mark Sweet",
+      "retrieved": "2026-12-24"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "images": {
+      "source": "wikimedia-commons"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
