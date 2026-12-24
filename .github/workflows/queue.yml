@@ -4,7 +4,9 @@ name: Queue
 # - by title: names separated by semicolons ("The Shannara Chronicles; Merlin"), or Wikidata items
 #   (Q123); each is found on Wikidata as the best-known TV series (or film) of that name;
 # - by genre: a word or two ("fantasy", "science fiction"), giving the best-known series or films
-#   of that genre on Wikidata, by how many Wikipedias have an article on them.
+#   of that genre on Wikidata, by how many Wikipedias have an article on them;
+# - by country: a Wikidata item (Q30 is the United States), giving its best-known series or films
+#   the same way, for shows well known at home that Discover's bar (15 Wikipedias) leaves out.
 # Anything already in the database or already on an import list is left out (the run's summary
 # says which), so nothing is queued twice. New entries go on a list in imports/ and get a line in
 # imports/queue.txt, and the Import workflow is started to work through them.
@@ -25,12 +27,16 @@ on:
         description: Genre, like fantasy or science fiction (instead of titles)
         required: false
         default: ""
+      country:
+        description: Country as a Wikidata item, like Q30 for the United States (instead of titles or a genre)
+        required: false
+        default: ""
       limit:
-        description: For a genre, how many to add at most
+        description: For a genre or country, how many to add at most
         required: false
         default: "100"
       min_wikipedias:
-        description: For a genre, only those on at least this many Wikipedias
+        description: For a genre or country, only those on at least this many Wikipedias
         required: false
         default: "5"
 
@@ -58,6 +64,7 @@ jobs:
           KIND: ${{ inputs.kind }}
           TITLES: ${{ inputs.titles }}
           GENRE: ${{ inputs.genre }}
+          COUNTRY: ${{ inputs.country }}
           LIMIT: ${{ inputs.limit }}
           MIN_WIKIPEDIAS: ${{ inputs.min_wikipedias }}
           NMDB_USER_AGENT: ${{ vars.NMDB_USER_AGENT || secrets.NMDB_USER_AGENT }}
@@ -67,7 +74,8 @@ jobs:
           case "$KIND" in series|movie) ;; *) echo "::error::Unknown kind"; exit 1 ;; esac
           if [ -n "$TITLES" ]; then what="--titles=$TITLES"
           elif [ -n "$GENRE" ]; then what="--genre=$GENRE"
-          else echo "::error::Give titles or a genre."; exit 1; fi
+          elif [ -n "$COUNTRY" ]; then what="--country=$COUNTRY"
+          else echo "::error::Give titles, a genre or a country."; exit 1; fi
           [[ "$LIMIT" =~ ^[0-9]+$ && "$MIN_WIKIPEDIAS" =~ ^[0-9]+$ ]] || { echo "::error::Limit and Wikipedias are numbers."; exit 1; }
           ./gradlew -q :tools:installDist
           git config user.name "github-actions[bot]"

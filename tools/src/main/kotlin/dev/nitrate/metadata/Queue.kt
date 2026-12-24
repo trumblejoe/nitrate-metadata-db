@@ -13,7 +13,7 @@ import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.jsonPrimitive
 
 // Filling the import queue without naming every show by hand: by title (Wikidata's search), or by
-// genre (Wikidata's best-known series or films of a genre). Either way an item already in data/ or
+// genre or country (Wikidata's best-known series or films of it). Either way an item already in data/ or
 // already on an import list is left out, so nothing is queued twice, and the list gets a line in
 // imports/queue.txt from its first new entry, which the Import workflow then works through.
 
@@ -96,6 +96,27 @@ internal fun genreQuery(kind: QueueKind, genre: String, minWikipedias: Int, limi
       ?en schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> .
     } ORDER BY DESC(?links) LIMIT $limit
 """.trimIndent()
+
+/** The best-known [kind]s from [country], a Wikidata item such as Q30 (country of origin, P495), with an English article. */
+internal fun countryQuery(kind: QueueKind, country: String, minWikipedias: Int, limit: Int) = """
+    SELECT DISTINCT ?item ?links WHERE {
+      VALUES ?class { ${kind.classes.joinToString(" ") { "wd:$it" }} }
+      ?item wdt:P31 ?class ; wdt:P495 wd:$country ; wikibase:sitelinks ?links .
+      FILTER(?links >= $minWikipedias)
+      ?en schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> .
+    } ORDER BY DESC(?links) LIMIT $limit
+""".trimIndent()
+
+/** A country as a Wikidata item safe to put into a query (Q30), or null. */
+internal fun safeCountry(item: String): String? = item.trim().uppercase().takeIf { Regex("^Q[1-9][0-9]*$").matches(it) }
+
+/** The best-known [kind]s from [country] (a Wikidata item), by Wikipedia editions, leaving out [known]. */
+internal fun suggestByCountry(wikidata: Wikidata, kind: QueueKind, country: String, limit: Int, minWikipedias: Int, known: Set<String>): List<QueueItem> {
+    val item = safeCountry(country) ?: error("a country is a Wikidata item, like Q30 for the United States")
+    val found = wikidata.query(countryQuery(kind, item, minWikipedias, limit * 2 + known.size)).filter { it !in known }
+    return accepted(wikidata, kind, found, limit).map { (id, e) -> QueueItem(kind, id, e.label() ?: id, editions(e), "from $item") }
+        .sortedByDescending { it.editions }
+}
 
 private fun editions(e: WdEntity) = e.sitelinks.keys.count { it.endsWith("wiki") && it != "commonswiki" && it != "specieswiki" }
 

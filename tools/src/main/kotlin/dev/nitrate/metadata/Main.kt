@@ -286,13 +286,14 @@ private fun runCoverage(args: List<String>): Int {
 }
 
 /**
- * `queue series|movie --titles="A; B; Q123"` or `--genre=fantasy [--limit=100] [--min-wikipedias=5]`,
+ * `queue series|movie --titles="A; B; Q123"` or `--genre=fantasy` or
+ * `--country=Q30` (a Wikidata item) `[--limit=100] [--min-wikipedias=5]`,
  * with `--list=imports/<file>.txt` to choose the list: adds what isn't in the database or on a list
  * yet and queues it for the Import workflow.
  */
 private fun runQueue(args: List<String>): Int {
     val kind = QueueKind.entries.firstOrNull { it.word == args.firstOrNull() } ?: run {
-        println("queue series|movie --titles=\"A; B; Q123\" | --genre=fantasy | --anime [--limit=100] [--min-wikipedias=5] [--list=imports/x.txt]")
+        println("queue series|movie --titles=\"A; B; Q123\" | --genre=fantasy | --country=Q30 | --anime [--limit=100] [--min-wikipedias=5] [--list=imports/x.txt]")
         return 2
     }
     fun opt(name: String) = args.firstOrNull { it.startsWith("--$name=") }?.substringAfter('=')
@@ -322,13 +323,20 @@ private fun runQueue(args: List<String>): Int {
             Triple(suggestByGenre(wikidata, kind, word, limit, min, known.keys), opt("list") ?: "imports/$slug-${kind.word}.txt",
                 "${word.replaceFirstChar { it.uppercase() }} ${if (kind == QueueKind.SERIES) "series" else "films"} on Wikidata, best known first (on at least $min Wikipedias).")
         }
+        opt("country") != null -> {
+            val country = safeCountry(opt("country")!!) ?: run { println("a country is a Wikidata item, like Q30 for the United States"); return 2 }
+            val limit = opt("limit")?.toIntOrNull()?.coerceIn(1, 2000) ?: 100
+            val min = opt("min-wikipedias")?.toIntOrNull()?.coerceIn(1, 300) ?: 5
+            Triple(suggestByCountry(wikidata, kind, country, limit, min, known.keys), opt("list") ?: "imports/country-${country.lowercase()}-${kind.word}.txt",
+                "${if (kind == QueueKind.SERIES) "Series" else "Films"} from one country ($country on Wikidata), best known first (on at least $min Wikipedias).")
+        }
         "--anime" in args -> {
             val limit = opt("limit")?.toIntOrNull()?.coerceIn(1, 5000) ?: 2000
             val min = opt("min-wikipedias")?.toIntOrNull()?.coerceIn(1, 300) ?: 1
             Triple(suggestAnime(wikidata, kind, limit, min, known.keys), opt("list") ?: "imports/anime-${kind.word}.txt",
                 "Anime ${if (kind == QueueKind.SERIES) "series" else "films"} on Wikidata with an English Wikipedia article, best known first.")
         }
-        else -> { println("queue needs --titles, --genre or --anime"); return 2 }
+        else -> { println("queue needs --titles, --genre, --country or --anime"); return 2 }
     }
     if (!Regex("^imports/[A-Za-z0-9._-]+\\.txt$").matches(list) || list == "imports/queue.txt") { println("not an import list: $list"); return 2 }
     addToList(root.resolve(list), root.resolve("imports/queue.txt"), items, header).forEach { println("queued: ${it.item} ${it.name} (${it.editions} Wikipedias)") }
