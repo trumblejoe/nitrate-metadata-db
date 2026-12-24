@@ -27,6 +27,15 @@ class QueueTest {
     }
 
     @Test
+    fun `a country is a Wikidata item before it goes into a query`() {
+        assertEquals("Q30", safeCountry(" q30 "))
+        assertNull(safeCountry("United States"))
+        assertNull(safeCountry("Q30 . } DELETE"))
+        val q = countryQuery(QueueKind.SERIES, "Q30", 8, 10)
+        assertTrue("wdt:P495 wd:Q30 " in q && "wd:Q5398426" in q && ">= 8" in q && "en.wikipedia.org" in q && "LIMIT 10" in q)
+    }
+
+    @Test
     fun `anime is found by its Wikidata class, and anime films count as films`() {
         assertTrue("wd:$ANIME_SERIES" in animeQuery(QueueKind.SERIES, 1, 50))
         assertTrue("wd:$ANIME_FILM" in animeQuery(QueueKind.MOVIE, 1, 50))

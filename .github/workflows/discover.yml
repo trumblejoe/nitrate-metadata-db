@@ -29,11 +29,11 @@ on:
       series_backfill:
         description: Older series to add
         required: true
-        default: "40"
+        default: "100"
       movie_backfill:
         description: Older films to add
         required: true
-        default: "700"
+        default: "500"
       airing:
         description: Refresh the series still running
         type: boolean
@@ -69,8 +69,8 @@ jobs:
       - name: Discover
         env:
           NEW: ${{ inputs.new || '200' }}
-          SERIES_BACKFILL: ${{ inputs.series_backfill || '40' }}
-          MOVIE_BACKFILL: ${{ inputs.movie_backfill || '700' }}
+          SERIES_BACKFILL: ${{ inputs.series_backfill || '100' }}
+          MOVIE_BACKFILL: ${{ inputs.movie_backfill || '500' }}
           AIRING: ${{ inputs.airing && 'true' || 'false' }}
           FULL: ${{ inputs.full && 'true' || 'false' }}
           FULL_BACKFILL: ${{ inputs.full_backfill || '500' }}
