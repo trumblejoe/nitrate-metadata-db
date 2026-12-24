@@ -1,0 +1,51 @@
+{
+  "id": "pp-wv17qj60",
+  "name": {
+    "en": "Susan Cinoman"
+  },
+  "gender": "female",
+  "birth_date": "1960",
+  "biography": {
+    "en": "Susan Cinoman (born 1960) is an American playwright and screenwriter from Philadelphia, Pennsylvania."
+  },
+  "external_ids": {
+    "imdb": "nm3090866",
+    "tmdb": "2382838",
+    "wikidata": "Q7647674"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q7647674",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Susan Cinoman",
+      "retrieved": "2026-12-24"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
