@@ -7,7 +7,6 @@
     "de": "Clint Eastwood",
     "el": "Κλιντ Ίστγουντ",
     "en": "Clint Eastwood",
-    "es": "Clint Eastwood",
     "fi": "Clint Eastwood",
     "fr": "Clint Eastwood",
     "he": "קלינט איסטווד",
@@ -20,8 +19,6 @@
     "nb": "Clint Eastwood",
     "nl": "Clint Eastwood",
     "pl": "Clint Eastwood",
-    "pt": "Clint Eastwood",
-    "pt-BR": "Clint Eastwood",
     "ru": "Клинт Иствуд",
     "sv": "Clint Eastwood",
     "th": "คลินต์ อีสต์วุด",
@@ -35,35 +32,11 @@
   "other_names": [
     {
       "lang": "en",
-      "name": "Clinton Eastwood Jr."
-    },
-    {
-      "lang": "en",
-      "name": "Clinton Eastwood"
-    },
-    {
-      "lang": "en",
       "name": "Clinton \"Clint\" Eastwood, Jr."
     },
     {
       "lang": "en",
       "name": "Clinton Eastwood, Jr."
-    },
-    {
-      "lang": "es",
-      "name": "Clint Eastwood Jr"
-    },
-    {
-      "lang": "es",
-      "name": "Clinton Eastwood Jr"
-    },
-    {
-      "lang": "es",
-      "name": "Clint Eastwood Jr."
-    },
-    {
-      "lang": "es",
-      "name": "Eastwood"
     },
     {
       "lang": "fr",
@@ -72,13 +45,38 @@
     {
       "lang": "sv",
       "name": "Clintan"
+    },
+    {
+      "lang": "nb",
+      "name": "Clint"
+    },
+    {
+      "lang": "nb",
+      "name": "Clintern"
+    },
+    {
+      "lang": "el",
+      "name": "Κλιντ Ήστγουντ"
+    },
+    {
+      "lang": "ru",
+      "name": "Иствуд К."
+    },
+    {
+      "lang": "ru",
+      "name": "Иствуд Клинт"
+    },
+    {
+      "lang": "ru",
+      "name": "Иствуд, Клинт"
     }
   ],
   "gender": "male",
   "birth_date": "1930-05-31",
+  "death_date": "2026-12-22",
   "birth_place": "UCSF Health Saint Francis Hospital",
   "biography": {
-    "en": "Clinton Eastwood Jr. (born May 31, 1930) is an American retired actor and filmmaker. After achieving success in the Western TV series Rawhide, Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone's Dollars Trilogy of spaghetti Westerns during the mid-1960s and as antihero cop Harry Callahan in the five Dirty Harry films throughout the 1970s and 1980s. These roles, among others, have made Eastwood an enduring cultural icon of masculinity. Elected in 1986, Eastwood served for two years as the mayor of Carmel-by-the-Sea, California."
+    "en": "Clinton Eastwood Jr. (May 31, 1930 – December 22, 2026) was an American actor and filmmaker. After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone's Dollars Trilogy of spaghetti Westerns during the mid-1960s, and as antihero cop Harry Callahan in the five Dirty Harry films throughout the 1970s and 1980s. These roles, among others, made Eastwood an enduring cultural icon of masculinity. Eastwood also served as the mayor of Carmel-by-the-Sea, California from 1986 to 1988."
   },
   "images": [
     {
@@ -99,7 +97,7 @@
     {
       "source": "wikidata",
       "id": "Q43203",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-24"
     },
     {
       "source": "wikimedia-commons",
@@ -109,7 +107,7 @@
     {
       "source": "wikipedia:en",
       "id": "Clint Eastwood",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-24"
     }
   ],
   "provenance": {
@@ -120,6 +118,9 @@
       "source": "wikidata"
     },
     "birth_place": {
+      "source": "wikidata"
+    },
+    "death_date": {
       "source": "wikidata"
     },
     "external_ids.imdb": {
@@ -153,9 +154,6 @@
       "source": "wikidata"
     },
     "name.en": {
-      "source": "wikidata"
-    },
-    "name.es": {
       "source": "wikidata"
     },
     "name.fi": {
@@ -192,12 +190,6 @@
       "source": "wikidata"
     },
     "name.pl": {
-      "source": "wikidata"
-    },
-    "name.pt": {
-      "source": "wikidata"
-    },
-    "name.pt-BR": {
       "source": "wikidata"
     },
     "name.ru": {
