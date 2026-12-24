@@ -6,6 +6,7 @@
     "ru": "Раамла Мохамед"
   },
   "gender": "female",
+  "birth_place": "Los Angeles",
   "biography": {
     "en": "Raamla Mohamed is an American television writer known for her work on Little Fires Everywhere and Scandal. She is the creator and showrunner of the Hulu legal drama Reasonable Doubt."
   },
@@ -18,7 +19,7 @@
     {
       "source": "wikidata",
       "id": "Q108793467",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-24"
     },
     {
       "source": "wikipedia:en",
@@ -29,6 +30,9 @@
   "provenance": {
     "biography.en": {
       "source": "wikipedia:en"
+    },
+    "birth_place": {
+      "source": "wikidata"
     },
     "external_ids.imdb": {
       "source": "wikidata"
