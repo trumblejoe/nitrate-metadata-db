@@ -1,0 +1,40 @@
+{
+  "id": "pp-e591zjbp",
+  "name": {
+    "en": "Tom Trbovich"
+  },
+  "gender": "male",
+  "birth_date": "1942-10-17",
+  "external_ids": {
+    "imdb": "nm0871541",
+    "tmdb": "1215868",
+    "wikidata": "Q17432047"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q17432047",
+      "retrieved": "2026-12-24"
+    }
+  ],
+  "provenance": {
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}

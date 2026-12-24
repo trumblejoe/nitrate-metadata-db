@@ -1,0 +1,51 @@
+{
+  "id": "pp-yc33ajk9",
+  "name": {
+    "en": "Paul Chitlik"
+  },
+  "gender": "male",
+  "birth_date": "1947-12-24",
+  "biography": {
+    "en": "Paul Chitlik is an American screenwriter, author, television, producer, and director. He was born in Cleveland, Ohio."
+  },
+  "external_ids": {
+    "imdb": "nm0158328",
+    "tmdb": "85815",
+    "wikidata": "Q7149827"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q7149827",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Paul Chitlik",
+      "retrieved": "2026-12-24"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
