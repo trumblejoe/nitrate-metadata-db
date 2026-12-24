@@ -1,0 +1,40 @@
+{
+  "id": "pp-bhg8njgn",
+  "name": {
+    "en": "Jules Latimer"
+  },
+  "gender": "female",
+  "birth_date": "1993-09-16",
+  "external_ids": {
+    "imdb": "nm11682818",
+    "tmdb": "3218451",
+    "wikidata": "Q114708560"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q114708560",
+      "retrieved": "2026-12-24"
+    }
+  ],
+  "provenance": {
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    }
+  }
+}
