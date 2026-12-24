@@ -1,0 +1,55 @@
+{
+  "id": "pp-9bngh1n1",
+  "name": {
+    "es": "Isabella Briggs"
+  },
+  "gender": "female",
+  "birth_date": "2000-06-05",
+  "birth_place": "Los Angeles",
+  "biography": {
+    "en": "Isabella Briggs is an American actress. She is best known for playing Denise Russo in season 3 of the Prime Video series The Summer I Turned Pretty (2025)."
+  },
+  "external_ids": {
+    "imdb": "nm4554743",
+    "tmdb": "4662082",
+    "wikidata": "Q136172248"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q136172248",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "source": "wikipedia:en",
+      "id": "Isabella Briggs",
+      "retrieved": "2026-12-24"
+    }
+  ],
+  "provenance": {
+    "biography.en": {
+      "source": "wikipedia:en"
+    },
+    "birth_date": {
+      "source": "wikidata"
+    },
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.es": {
+      "source": "wikidata"
+    }
+  }
+}
