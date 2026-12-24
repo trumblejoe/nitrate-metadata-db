@@ -1,0 +1,40 @@
+{
+  "id": "pp-1c5t57fp",
+  "name": {
+    "ru": "Дженнифер Батлер"
+  },
+  "gender": "female",
+  "birth_place": "Philadelphia metropolitan area",
+  "external_ids": {
+    "imdb": "nm2592686",
+    "tmdb": "118941",
+    "wikidata": "Q107746685"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q107746685",
+      "retrieved": "2026-12-24"
+    }
+  ],
+  "provenance": {
+    "birth_place": {
+      "source": "wikidata"
+    },
+    "external_ids.imdb": {
+      "source": "wikidata"
+    },
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "gender": {
+      "source": "wikidata"
+    },
+    "name.ru": {
+      "source": "wikidata"
+    }
+  }
+}
