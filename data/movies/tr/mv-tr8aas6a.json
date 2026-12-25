@@ -58,6 +58,7 @@
     "uk": "«Вікінг» (рос. «Викинг») — російський художній фільм режисера Андрія Кравчука, що оповідає про прихід до влади князя Володимира Святославича. Сюжет розгортається навколо історії князя Володимира, з моменту його втечі в Новгород і закінчується Хрещенням Русі."
   },
   "premise": {
+    "en": "In Kievan Rus' at the end of the tenth century, the sons of the ruler Sviatoslav I fight over the succession. After Oleg's death, Yaropolk and Vladimir face off. In his struggle, Vladimir can count on the help of Varangian mercenaries.",
     "fr": "Dans la Rus' de Kiev à la fin du Xe siècle, les fils du souverain Sviatoslav Ier luttent pour la succession. Après la mort d'Oleg, Iaropolk et Vladimir s'affrontent. Dans son combat, Vladimir peut compter sur l'aide de mercenaires varègues."
   },
   "release_dates": [
@@ -361,6 +362,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

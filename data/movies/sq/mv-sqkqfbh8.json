@@ -120,6 +120,7 @@
     "zh": "《給康城的情書》（法語：Chacun son cinéma，英語：To Each His Own Cinema）是一部以「電影院」為題，將每位導演拍攝3分鐘的短片串連而成的電影，由36位來自25個國家的著名電影導演合作，共拍攝了34部電影（其中有2對是兄弟檔），以慶祝坎城影展60週年。"
   },
   "premise": {
+    "en": "The film is made up of 33 short films, each 3 minutes long, on the theme of the movie theater, made by directors from 25 different countries. There are 35 directors in all, since one of the 33 films is directed by the Coen brothers and another by the Dardenne brothers. An additional introductory short was made by David Lynch and shown at the opening of the festival. As an epilogue, an excerpt from René Clair's film Le silence est d'or is screened.",
     "fr": "Le film est composé de 33 courts-métrages de 3 minutes, sur le thème de la salle de cinéma, réalisés par des réalisateurs venant de 25 pays différents. Ce sont 35 réalisateurs puisque l'un de ces 33 films est réalisé par les frères Coen, et un autre par les frères Dardenne. Un court-métrage supplémentaire d'introduction a été réalisé par David Lynch et présenté en ouverture du festival. En épilogue est projeté un extrait du film Le silence est d'or de René Clair."
   },
   "release_dates": [
@@ -489,6 +490,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

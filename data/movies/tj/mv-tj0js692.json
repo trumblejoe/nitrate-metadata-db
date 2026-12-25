@@ -91,6 +91,7 @@
     "zh": "《化身博士》（英語：Dr. Jekyll and Mr. Hyde）是一部1931年的美國「前法典」恐怖電影，由鲁宾·马莫利安執導，佛德烈·馬區主演。馬區在片中飾演一位被附身的醫生，他測試自己的新配方，這種配方可以釋放人們內心的惡魔。這部電影改編自羅伯特·路易斯·史蒂文森1886年的故事《化身博士》，講述了一個男人服用了一種藥劑，使他從一個溫文爾雅的科學家變成了一個殺氣騰騰的瘋子。這部電影上映後獲得了評論和商業上的成功。電影獲得了三項奥斯卡金像奖提名，馬區憑藉此片與《拳師父子》的華理士·勃利共同獲得了最佳男主角奖。"
   },
   "premise": {
+    "en": "London, the end of the nineteenth century. Henry Jekyll is a brilliant and charismatic young man, a doctor whose iconoclastic theories fascinate his students, even if his older colleagues (first among them his friend Dr. Lanyon) deplore his eccentricities. So it is that he causes a sensation the day he announces, during a lecture at the university, that he has discovered how to separate the two opposing tendencies present in every human being: the one that draws them toward the noblest and highest aspirations, and the one that drives them to satisfy the basest and most earthly urges.",
     "fr": "Londres, fin du XIXe siècle. Henry Jekyll est un jeune homme brillant et charismatique, médecin dont les théories iconoclastes fascinent ses étudiants, même si ses confrères plus âgés (au premier rang desquels son ami le docteur Lanyon) déplorent ses excentricités. C'est ainsi qu'il fait sensation le jour où il annonce, au cours d'une conférence à l'université, qu'il a découvert le moyen de séparer l'une de l'autre les deux tendances antagonistes présentes en tout être humain : celle qui l'attire vers les aspirations les plus nobles et les plus élevées, et celle qui le pousse à satisfaire les pulsions les plus basses et les plus terrestres.",
     "pt": "A clássica história baseada no romance de Robert Louis Stevenson. Dr. Jekyll, um renomado médico, estuda a possibilidade de separação do lado \"bom\" e do lado \"mau\" das pessoas. Numa de suas experiências, deixa seu lado sombrio tomar conta e acaba transformando-se em um monstro, o que lhe trará terríveis consequências."
   },
@@ -405,6 +406,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

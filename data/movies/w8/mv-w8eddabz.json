@@ -104,6 +104,7 @@
     "tr": "Aşk Hocası, 1963 ABD yapımı bilimkurgu komedi filmidir. Özgün adı The Nutty Professor (İng: Çatlak Profesör) olan film Türkiye'de Mayıs 1965'te sinemalarda gösterildikten sonra 1972 yılının Mart ayında da Türk Sinematek Derneği'nde \"Jerry Lewis Toplu Gösterisi\" kapsamında Türkçe altyazılı olarak gösterilmiştir."
   },
   "premise": {
+    "en": "Julius Kelp is a shy chemistry professor, physically unprepossessing but intellectually brilliant. After an argument with one of his students, he ends up stuck on a shelf in his classroom closet. Rescued by Stella, a student he is secretly in love with, he tries to acquire a more attractive physique by taking bodybuilding classes.\n\nAlas, success does not follow. So he decides to use his knowledge of chemistry to invent an elixir that will turn him into a handsome man. He succeeds beyond his wildest hopes and is transformed into Buddy Love, a seductive playboy who is also self-centered, cynical and macho.",
     "fr": "Julius Kelp est un timide professeur de chimie, au physique peu avantageux mais aux brillantes capacités intellectuelles. À la suite d'une dispute avec l'un de ses élèves, il se retrouve coincé sur une étagère dans le placard de sa classe. Secouru par Stella, une étudiante dont il est secrètement amoureux, il va tenter d'acquérir un physique plus avantageux en suivant des cours de musculation.\n\nHélas, le succès n'est pas au rendez-vous. Aussi décide-t-il de faire appel à ses connaissances en chimie pour inventer un élixir qui le transformera en homme séduisant. Il réussit au-delà de toute espérance et se métamorphose en Mister Love, un playboy séducteur mais égocentrique, cynique et macho.",
     "pt": "Julius Kelp é um professor universitário nerd, trapalhão, tímido, introvertido e sem vida social. Frequentemente ele é ameaçado de demissão da universidade, por contínuamente destruir o laboratório com suas experiências. Depois de ser humilhado por alguns alunos, o professor resolve testar em si mesmo uma fórmula que o transformará por completo. A experiência é aparentemente um sucesso e a universidade vê surgir uma nova pessoa: elegante, charmosa, inteligente, bem falante, com dons de cantor e pianista. É o misterioso Buddy Love, a versão transformada e secreta do professor Kelp."
   },
@@ -419,6 +420,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

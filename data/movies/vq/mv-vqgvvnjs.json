@@ -100,6 +100,7 @@
     "uk": "Пароплавний Білл (англ. Steamboat Bill, Jr.) — американська кінокомедія, робота великого коміка і неперевершеного трюкача Бастера Кітона 1928 року випуску."
   },
   "premise": {
+    "en": "Young William Canfield, back from the city where he has been studying, is reunited with his father, a boatman on the Mississippi who owns an old tub called the Steamboat Bill. William falls in love with Kitty, the daughter of the rich owner of the rival shipping company, much to his father's despair.",
     "fr": "Le jeune William Canfield, de retour de la ville où il a fait ses études, retrouve son père marinier sur le Mississippi. Celui-ci possède un vieux rafiot, le Steamboat Bill. William tombe amoureux de Kitty, la fille du riche propriétaire de la compagnie de navigation concurrente, au grand désespoir de son père.",
     "pt": "Dois barqueiros disputam passageiros em River Junction: o capitão William Canfield e o poderoso John James King. Um dia o filho de William chega à cidade e apaixona-se logo por quem? Marion King, a filha do rival."
   },
@@ -369,6 +370,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

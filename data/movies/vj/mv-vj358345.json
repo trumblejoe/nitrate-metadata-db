@@ -75,6 +75,7 @@
     "uk": "«Мушкетер» (англ. The Musketeer) — американська пригодницька драма 2001 року режисера Пітера Хаямса, знятий за мотивами роману Олександра Дюма «Три мушкетери»."
   },
   "premise": {
+    "en": "In 1625, Louis XIII reigns over the Kingdom of France. Cardinal Richelieu is using his influence over the king to gradually seize power. With the support of Febre, his Machiavellian henchman, he ousts Louis XIII's musketeers and has them replaced by his own personal guard. But D'Artagnan, a young Gascon newly arrived in Paris, fully intends to stop him from carrying out his dark plans. With the help of Athos, Porthos, Aramis and his old friend Planchet, the intrepid musketeer throws himself into a merciless struggle to save the French crown.",
     "fr": "En 1625, Louis XIII règne sur le Royaume de France. Le cardinal-duc de Richelieu profite de son influence sur le roi pour s'emparer progressivement du pouvoir. Avec l'appui de Fèbre, son machiavélique homme de main, il évince les mousquetaires de Louis XIII et les fait remplacer par sa garde personnelle. Mais D'Artagnan, un jeune Gascon fraîchement arrivé à Paris, compte bien l'empêcher d'accomplir ses sombres projets. Avec l'aide d'Athos, Porthos, Aramis et de son vieil ami Planchet, l'intrépide mousquetaire s'engage dans une lutte sans merci pour sauver la Couronne de France."
   },
   "release_dates": [
@@ -401,6 +402,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

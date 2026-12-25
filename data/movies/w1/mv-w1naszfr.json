@@ -68,6 +68,7 @@
     "uk": "«Одіссея» (італ. Ulisse) — італійський пеплум 1954 року режисерів Маріо Камеріні та Маріо Бава. Назва фільму в оригіналі пов'язана з латинізованим ім'ям Улісс (Ulisse), героя епічної поеми Гомера — Одіссея."
   },
   "premise": {
+    "en": "Ulysses, king of the island of Ithaca, left with the Greeks to besiege Troy ten years ago. He finally brings the siege to an end with the ruse of the Trojan Horse, and the Greeks capture Troy and plunder the city. But Ulysses incurs the wrath of mighty Poseidon, god of the sea, by desecrating his temple. Hounded by Poseidon's anger, he will take ten years to return to Ithaca. This is the Odyssey.",
     "fr": "Ulysse, roi de l'île d'Ithaque, est parti assiéger Troie avec les Grecs depuis dix ans déjà. Il parvient à mettre fin au siège de Troie grâce à la ruse du cheval de Troie. Les Grecs s'emparent alors de Troie et pillent la ville. Mais Ulysse s'attire la colère du puissant Poséidon, dieu de la mer, en profanant son temple. Ulysse mettra dix années à rentrer à Ithaque, poursuivi par la colère de Poséidon. C'est l'odyssée.",
     "pt": "Com o fim da Guerra de Troia, o engenhoso guerreiro Ulisses retorna para sua amada Penélope, na ilha de Ítaca. No caminho, entre outros perigos, ele enfrenta ciclopes, é tentado por sereias e encontra a bruxa Circe, que transforma metade de seus homens em porcos. Somente dez anos depois, Ulisses chega a seu destino, porém ainda tem de se haver com os pretendentes que assediam sua esposa."
   },
@@ -412,6 +413,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

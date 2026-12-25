@@ -108,6 +108,7 @@
     "uk": "«Чи горить Париж?» (фр. Paris brûle-t-il?, англ. Is Paris Burning?) — франко-американський військовий фільм 1966 року про Другу світову війну режисера Рене Клемана, що зібрав для його зйомок акторський склад з найбільш популярних акторів світового кінематографу того часу. Сценарій фільму заснований на однойменній книзі Домініка Лап'єрра і Ларрі Коллінза про звільнення столиці Франції у серпні 1944 року від німецької окупації."
   },
   "premise": {
+    "en": "In August 1944, acts of the Resistance and military operations lead to the liberation of Paris and the surrender of General Dietrich von Choltitz, commander of the military garrison of Greater Paris.\n\nThe American general George Patton takes part in the operation, as do the young Resistance leader Jacques Chaban-Delmas and General Leclerc, commander of the 2nd Armored Division... As the Nazis withdraw, a rivalry emerges within the Resistance between the communists and the Gaullists, for whoever controls Paris should be able to control the whole of France.",
     "fr": "En août 1944, des faits de Résistance et les actions militaires conduisent à la libération de Paris et à la reddition du général Dietrich von Choltitz, commandant de la garnison militaire du Groß Paris.\n\nLe général américain George Patton participe à l'opération, tout comme le jeune cadre de la Résistance Jacques Chaban-Delmas, le général Leclerc commandant la 2e division blindée... Alors que les nazis se retirent, une concurrence va naître au sein de la Résistance entre les communistes et les gaullistes. En effet, celui qui va contrôler Paris devrait pouvoir contrôler toute la France."
   },
   "runtime_minutes": 175,
@@ -416,6 +417,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

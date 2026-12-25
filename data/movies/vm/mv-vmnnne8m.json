@@ -75,6 +75,7 @@
     "zh": "《生死谍变》（韓語：쉬리，英語：Swiri，台湾译《鱼》）是一部1999年上映的韓國動作劇情片，深刻描繪南北韓政治情勢。該片由《隔世琴緣》的導演姜帝圭執導，韓石圭、崔岷植、宋康昊及金允珍主演，影片於1999年2月13日在韓國上映。"
   },
   "premise": {
+    "en": "Ryu, a South Korean secret service agent, is investigating a terrorist conspiracy organized by activists from North Korea. Their apparent aim is to start a war by setting off a bomb at the stadium in Seoul while the presidents of both countries are attending a match between North and South.",
     "fr": "Ryu, un agent des services secrets de la Corée du Sud, enquête sur une conspiration terroriste organisée par des activistes de la Corée du Nord. Celle-ci souhaiterait déclencher une guerre en faisant exploser une bombe au stade de Séoul, pendant que les Présidents des deux pays assisteront à un match opposant le Nord au Sud."
   },
   "runtime_minutes": 125,
@@ -286,6 +287,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

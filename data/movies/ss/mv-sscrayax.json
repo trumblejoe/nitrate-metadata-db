@@ -86,6 +86,7 @@
     "uk": "«Рекрут» (англ. The Recruit) — американський драматичний бойовик режисера Роджера Дональдсона, що вийшов 2003 року. У головних ролях Аль Пачіно і Колін Фаррелл."
   },
   "premise": {
+    "en": "James Clayton's greatest dream is to be a CIA agent. When he is tested, he proves to be the most promising recruit, standing out as much for his conduct as for his intelligence. He soon gains the support of Walter Burke, a veteran agent and instructor of new recruits, who begins to oversee his training and give him tips on how to rise ever faster in the secret world of the CIA. Rule No. 1 is don't get caught, and the training is built on that rule.",
     "fr": "James Clayton est un brillant programmeur du MIT. C'est sur lui que s'est porté le choix de Walter Burke, un recruteur de la CIA. En acceptant sa proposition, Clayton espère secrètement découvrir si son père faisait lui aussi partie de l'agence.\n\nIl commence alors à suivre un entraînement sévère à « La Ferme », le centre de formation de la CIA de Camp Peary. Tout en se familiarisant avec les règles du métier, il va s'éprendre de Layla Moore, une autre recrue.",
     "pt": "O maior sonho de James Clayton (Colin Farrell) é ser um agente da CIA. Ao ser testado, mostra-se o mais promissor recruta, se destacando tanto pelo seu comportamento quanto por sua inteligência. Logo passa a receber o auxílio de Walter Burke (Al Pacino), um agente veterano, instrutor de novos recrutas, que passa a acompanhar seu treinamento e lhe dar dicas para subir cada vez mais rápido no mundo secreto da CIA. A regra Nº 1 não seja pego, o treinamento se dão baseado nessa regra."
   },
@@ -379,6 +380,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

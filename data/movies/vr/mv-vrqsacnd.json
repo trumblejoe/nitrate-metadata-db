@@ -69,6 +69,7 @@
     "vi": "Solomon và Sheba (tiếng Anh: Solomon and Sheba) là một bộ phim sử thi lãng mạn của đạo diễn King Vidor, được trình chiếu lần đầu vào năm 1959."
   },
   "premise": {
+    "en": "In the tenth century BC, David, the 70-year-old king of the Land of Israel, must hand power to one of his sons: Prince Adonijah is a great warlord, while Prince Solomon is a wise and peaceable man. In a dream, God tells David that his kingdom will be more prosperous and happier through peace than through war, and so he names Solomon as his successor.",
     "fr": "Au Xe siècle av. J.-C., David, âgé de 70 ans, roi de la Terre d'Israël, doit passer le pouvoir à l’un de ses fils : le prince Adonias est un grand chef de guerre et le prince Salomon est un homme sage et pacifique. David fait un rêve où Dieu lui dit que son royaume sera plus prospère et heureux par la paix que par la guerre. Il désigne donc Salomon comme son successeur."
   },
   "runtime_minutes": 140,
@@ -379,6 +380,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

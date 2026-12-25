@@ -39,6 +39,7 @@
     "uk": "Блакула (англ. Blacula) — блексплуатаційний горрор, режисера Вільяма Крейна. У головній ролі Вільям Маршалл, який зіграв африканського принца XVII століття на ім'я Мамувальде, якого граф Дракула перетворив на вампіра та згодом замкнув у труні у своєму замку в Трансильванії в 1780 році після того, як Дракула відмовився допомогти Мамувальде припинити торгівлю рабами."
   },
   "premise": {
+    "en": "In 1780, the African prince Mamuwalde travels to Transylvania to ask for Count Dracula's help in suppressing the slave trade. Dracula refuses, however, and insults Mamuwalde by making a pass at his wife, Luva. After a scuffle with Dracula's henchmen, Mamuwalde is bitten by Dracula and turned into a vampire. Dracula then curses him with the name \"Blacula\" and imprisons him in a sealed coffin in a crypt hidden beneath the castle, leaving Luva to die in the chamber with Blacula.",
     "fr": "En 1780, le prince africain Mamuwalde se rend en Transylvanie pour demander l'aide du comte Dracula pour réprimer la traite des esclaves. Dracula refuse cependant et insulte Mamuwalde en faisant une passe à sa femme, Luva. Après une bagarre avec les sbires de Dracula, Mamuwalde est mordu par Dracula et transformé en vampire. Dracula le maudit alors avec le nom \"Blacula\" et l'emprisonne dans un cercueil scellé dans une crypte cachée sous le château tout en laissant Luva mourir dans la chambre avec Blacula.",
     "pt": "O Conde Drácula morde o príncipe africano Manuwalde e o prende em um caixão. Séculos depois, Manuwalde sai do caixão, com um novo nome (Blacula) e espalha um rastro de sangue e pânico na cidade. De modo similar à história de Drácula, escrita por Bram Stoker, em Blacula o vampiro procura pela reencarnação de sua falecida esposa, Luva."
   },
@@ -265,6 +266,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

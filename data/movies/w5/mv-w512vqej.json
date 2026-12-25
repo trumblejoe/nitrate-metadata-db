@@ -62,6 +62,7 @@
     "sv": "Absolut gisslan (engelska: The Ref) är en amerikansk långfilm från 1994 i regi av Ted Demme, med Denis Leary, Judy Davis, Kevin Spacey och Robert J. Steinmiller Jr. i rollerna."
   },
   "premise": {
+    "en": "On Christmas Eve, a thief finds himself forced to take a dysfunctional family hostage.",
     "es": "Este largometraje trata acerca de un ladrón que se ve forzado a tomar como rehén a una familia conflictiva, esta situación sucede durante la Nochebuena.",
     "fr": "Un cambrioleur se retrouve le soir de Noël confronté à une famille de fous."
   },
@@ -317,6 +318,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

@@ -44,6 +44,7 @@
     "th": "บาซีกัร (อังกฤษ: Baazigar; ฮินดี: बाज़ीगर; อูรดู: بازیگر; แปลว่า นักเดิมพัน) เป็นภาพยนตร์ระทึกขวัญอาชญากรรมภาษาฮินดีของอินเดียปี ค.ศ. 1993 กำกับโดย อับบาส–มัสตาน และผลิตโดย วีนัส มูฟวี่ส์ นำแสดงโดย ชาห์รุข ข่าน, กาโจล, ศิลปา เศฏฏี, ทลีป ตาหิล และ ราขี เพลงประกอบโดย อนุ มะลิก ภาพยนตร์เรื่องนี้เล่าเรื่องราวของชายหนุ่ม (รับบทโดย ชาห์รุข ข่าน) ที่ต้องการแก้แค้นให้กับการล่มสลายของครอบครัวด้วยการตามฆ่าผู้คนที่ขวางทางล้างแค้นเขา"
   },
   "premise": {
+    "en": "While still a child, Ajay Sharma witnesses his father's ruin at the hands of an unscrupulous rival, Madan Chopra. Following this reversal of fortune, his father kills himself, his little sister dies and his mother sinks into madness. A few years later, now a modest but charming young man, he meets and seduces Seema Chopra. As the two young people are about to marry in secret, Ajay throws Seema off the top of a high-rise and makes it look like suicide.",
     "fr": "Alors qu'il est encore un enfant, Ajay Sharma assiste à la ruine de son père provoquée par un concurrent déloyal, Madan Chopra. À la suite de ce revers de fortune, son père se suicide, sa jeune sœur meurt et sa mère s'enfonce dans la folie. Quelques années plus tard, jeune homme modeste mais charmant, il rencontre et séduit Seema Chopra. Alors que les deux jeunes gens s'apprêtent à se marier secrètement, Ajay précipite Seema du haut d'un building en faisant croire à un suicide."
   },
   "runtime_minutes": 181,
@@ -257,6 +258,10 @@
     },
     "overview.th": {
       "source": "wikipedia:th"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

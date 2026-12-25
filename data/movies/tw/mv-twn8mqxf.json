@@ -93,6 +93,7 @@
     "uk": "«Гламурний бізнес» (англ. Like a Boss, «Як бос») — американська кінокомедія режисера Мігеля Артети за сценарієм Сема Пітмана і Адама Коула-Келлі. Головні ролі у фільмі виконують Тіффані Геддіш, Роуз Бірн і Сальма Гаєк."
   },
   "premise": {
+    "en": "Two friends with very different ideals decide to start a beauty company together. One is more practical, while the other wants to make her fortune and live a lavish lifestyle. Things get worse when their benefactress starts stealing from them.",
     "fr": "Deux amies aux idéaux très différents décident de créer ensemble une entreprise de beauté. L'une est plus pratique, tandis que l'autre veut gagner sa fortune et vivre un style de vie somptueux. Les choses empirent lorsque leur bienfaitrice commence à les voler.",
     "pt": "Duas amigas com ideais muito diferentes decidem fundar juntas uma empresa de beleza. Uma é mais prática, enquanto a outra quer ganhar a sua fortuna e viver um estilo de vida pródigo. As coisas pioram quando a sua benfeitora começa a roubar-lhes."
   },
@@ -340,6 +341,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

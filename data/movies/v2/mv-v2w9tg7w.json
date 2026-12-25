@@ -51,6 +51,7 @@
     "uk": "Дракула (англ. Dracula) — англо-американський фільм 1979 року."
   },
   "premise": {
+    "en": "Around the 1920s, the ship Demeter is wrecked in a storm off the coast of Whitby, England. The only passenger found alive is Count Dracula of Transylvania, who is helped by Mina Van Helsing, a frail woman visiting her friend Lucy Seward, the daughter of the doctor at a local asylum. Soon afterwards, the Count is invited to dine with Mina and her friends, Lucy and Lucy's father, Dr. Jack Seward, at the mansion that houses the asylum. Over dinner the Count makes an impression on Lucy, arousing the jealousy of her boyfriend, Jonathan Harker, Dracula's solicitor, who had helped him purchase the Carfax Abbey estate.",
     "fr": "À Whitby (Angleterre) en 1913, un navire fait naufrage. Le seul survivant est le comte Dracula, venu de Transylvanie avec pour seuls bagages des caisses emplies de sa terre natale. À Carfax Abbey où il réside, il fait la connaissance du directeur de l'asile le Dr Seward et de sa fille Lucy.",
     "pt": "Durante uma tempestade, o navio Demeter sofre um naufrágio no litoral de Whitby, Inglaterra, por volta dos anos de 1920. Apenas o passageiro Conde Drácula, da Transilvânia, é encontrado vivo, ajudado por Mina Van Helsing, uma frágil mulher que visitava sua amiga Lucy Seward, filha do médico de um manicômio local. Logo depois o Conde é convidado para jantar com Mina e seus amigos, Lucy e o pai dela, Dr. Jack Seward, na mansão que serve de manicômio. Durante o jantar, o Conde impressiona Lucy, provocando os ciúmes de seu namorado, Jonathan Harker, o procurador de Drácula e que o auxiliara na compra da propriedade da Abadia de Carfax."
   },
@@ -411,6 +412,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -63,6 +63,7 @@
     "zh": "《告密者》（英語：The Whistleblower）是一部2010年的惊悚电影，由拉尔沙·康达基执导并与艾丽丝·基尔万共同编剧，蕾切尔·薇兹在片中扮演內布拉斯加州警官凯瑟琳·波克瓦克（Kathryn Bolkovac），她于1999年获戴阳国际聘请成为波斯尼亚和黑塞哥维那的战后维和人员。波克瓦克发现戴阳国际在当地贩卖人口（或为其提供便利），她试图加以阻止，但却遭到解雇并被驱逐出境。波克瓦克接下来前往英格兰，把事件内幕透露给了BBC新闻，之后在起诉戴阳非法解雇的诉讼中取胜。"
   },
   "premise": {
+    "en": "Kathryn Bolkovac, a police officer, risks her job to break up a prostitution ring involving the United Nations in Bosnia and Herzegovina.",
     "fr": "Une policière, Kathryn Bolkovac, risque sa place pour démanteler un réseau de prostitution impliquant les Nations unies en Bosnie-Herzégovine."
   },
   "release_dates": [
@@ -413,6 +414,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -75,6 +75,7 @@
     "zh": "《紅鬍子》（日語：赤ひげ、あかひげ）乃日本著名電影導演黑澤明根據小說家山本周五郎長篇小說《紅鬍子診療譚（赤ひげ診療譚）》改編拍攝。雖然男主角三船敏郎因本片拿下1965年度威尼斯影展最佳男主角獎，可惜自此不再與黑澤明合作。"
   },
   "premise": {
+    "en": "In the Koishikawa district of Edo in the nineteenth century, the Koishikawa Yojosho is a clinic for the poor and a training center, a public institution founded about a century earlier, in 1722. The young doctor Noboru Yasumoto has studied at a Dutch medical school in Nagasaki, thanks to a recommendation from the shogun's physician, a friend of his father's. On his return, and at his father's request, he visits the clinic, which is run by Dr. Kyojō Niide, nicknamed Red Beard because of his vaguely reddish beard. One of his assistants describes Dr. Niide as a very strict man, even harsher with his assistants than with his patients. The visit turns out in fact to be a posting, a far cry from the hopes of Yasumoto, who had already pictured himself as a physician to the shogunate and can't understand what is happening to him. What's more, the director seems to be interested only in Yasumoto's medical books. Yasumoto decides to rebel, refusing to work and flouting every rule in the hope of being dismissed.",
     "es": "La trama transcurre en Koishikawa, un barrio de Edo (el nombre antiguo de la ciudad de Tokio), en el siglo XIX. El joven doctor Noboru Yasumoto (Yuzo Kayama) es el protagonista de la película. Formado en Nagasaki, siguiendo las doctrinas de la escuela médica holandesa, el arrogante Yasumoto aspira a la condición de médico personal del shogun, una posición que se encuentra en manos de un pariente cercano. Además su padre dispone de una posición bien establecida debido a su cualificación como un médico altamente competente.",
     "fr": "L'histoire se passe à Koishikawa, quartier d'Edo, au dispensaire pour indigents et centre de formation de Koishikawa Yojosho, au XIXe siècle, soit environ un siècle après la fondation de cet établissement public, qui eut lieu en 1722. Le jeune docteur Noboru Yasumoto (Yūzō Kayama), a étudié dans une école de médecine hollandaise à Nagasaki, grâce à une recommandation du médecin du shogun, ami de son père. De retour, et à la demande de son père, il visite le dispensaire dirigé par le docteur Kyojō Niide (Toshirō Mifune), surnommé Barberousse (赤ひげ, Akahige), à cause de sa barbe vaguement roussâtre. Le docteur Niide est décrit par un de ses assistants comme un homme très strict, plus sévère encore avec ses assistants qu'avec ses patients. La visite s'avère en fait être une affectation, bien loin des espérances de Yasumoto qui ne comprend ce qui lui arrive alors qu'il se voyait déjà devenir médecin du shogunat. De plus, le directeur ne semble avoir d'intérêt que pour les livres de médecine de Yasumoto. Celui-ci décide alors de se rebeller en refusant de travailler et en bravant tous les interdits, dans l'espoir d'être renvoyé.",
     "pt": "O jovem médico Noboru Yasumoto, recém-formado numa escola de medicina holandesa em Nagasaki, é ambicioso e arrogante. Aspirando a tornar-se médico pessoal do xogunato, cargo ocupado por um parente próximo, espera construir uma carreira prestigiada no serviço médico oficial. Contudo, em vez da colocação desejada, é enviado para completar a sua formação numa clínica destinada ao atendimento dos mais pobres, sob a supervisão do doutor Kyojō Niide, conhecido como Akahige («Barba-Ruiva»). Apesar da sua aparência austera e temperamento severo, Niide revela-se um médico profundamente compassivo, íntegro e sábio."
@@ -401,6 +402,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

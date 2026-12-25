@@ -93,6 +93,7 @@
     "uk": "«Знедолені» (фр. Les Misérables) — кінофільм данського кінорежисера Білле Аугуста 1998 року — екранізація однойменного роману Віктора Гюго."
   },
   "premise": {
+    "en": "After nineteen years of hard labor for stealing bread, Jean Valjean is released on parole in 1815. Nine years later, under a false identity, he runs a small factory in the town of Vigau, where he has become mayor. Loved by all for his kindness and fairness, he has made his peace with humankind. But his past soon catches up with him in the shape of Inspector Javert, who was once his jailer.",
     "fr": "Après avoir passé dix-neuf ans de travaux forcés pour avoir volé du pain, Jean Valjean est libéré sur parole en 1815. Neuf ans plus tard, il dirige, sous une fausse identité, une petite fabrique dans la ville de Vigau dont il est devenu le maire. Apprécié de tous pour sa bonté et sa justice, il retrouve une vie en paix avec le genre humain. Mais son passé ne tarde pas à le rattraper sous les traits de l'inspecteur Javert, qui fut autrefois son geôlier."
   },
   "release_dates": [
@@ -423,6 +424,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

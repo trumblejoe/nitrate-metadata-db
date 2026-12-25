@@ -43,6 +43,7 @@
     "sv": "Moonlight Mile är en amerikansk film från 2002 i regi av Brad Silberling. Filmen utspelar sig 1973, och är delvis baserad på verkliga händelser i manusförfattaren och regissören Brad Silberlings liv."
   },
   "premise": {
+    "en": "The film is about a young couple who are about to be married, but the bride is shot dead 3 days after the groom arrives in her town for the ceremony. In the aftermath, the groom and the bride's parents must cope with her unexpected death and get on with their lives. There are brief scenes of the killer's trial, but the plot deals above all with the relationship between the bereaved groom and the people who were to be his in-laws, and with his relationship with a young woman he meets at the town's post office shortly after the funeral.",
     "pt": "O filme é sobre um casal jovem que está com casamento marcado, mas a noiva é assassinada a tiros 3 dias depois que o noivo chega à sua cidade para a cerimônia. Na seqüência, o noivo e os pais da noiva devem lidar com a questão da morte inesperada e continuar a vida. Aparecem breves cenas do julgamento do assassino. Contudo, a trama trata especialmente do relacionamento entre o noivo-viúvo e seus futuros sogros, bem como dele com uma jovem que encontra na agência dos correios da cidade logo após o funeral."
   },
   "release_dates": [
@@ -303,6 +304,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

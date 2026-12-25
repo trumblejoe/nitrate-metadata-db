@@ -63,6 +63,7 @@
     "zh": "《神秘拼图》（英語：The Bone Collector，香港译《骨中罪》，新加坡、台湾译《人骨拼图》）是一部在1999年上映的美國電影，由菲利普·诺伊斯執導，改編自傑佛瑞·迪佛於1997年撰寫的同名小說。主要演員有丹佐·華盛頓、安潔莉娜·裘莉、皇后·拉蒂法。"
   },
   "premise": {
+    "en": "Lincoln Rhyme, a quadriplegic former forensics expert, teams up with a rookie policewoman, Amelia Donaghy, to investigate the crimes of a serial killer who always leaves his signature: he removes bones from his victims' skeletons. Rhyme is confined to a bed and cared for by a nurse, but he communicates with Amelia by telephone while she examines the various crime scenes, looking for clues and traces that she collects and reports to her partner.",
     "fr": "Lincoln Rhyme est un célèbre expert en criminologie de la police new-yorkaise. Lors d'une intervention sur le lieu d'un crime, il a un grave accident neurologique. Devenu tétraplégique et épileptique, il est confiné à son domicile sur un lit médicalisé spécial, et entouré d'aides électroniques.",
     "pt": "O tetraplégico e ex-perito criminalista Lincoln Rhyme se une a uma policial novata, Amelia Donaghy, para investigar os crimes de um assassino serial que deixa sempre sua assinatura: remove ossos dos esqueletos de suas vítimas. Rhyme está imobilizado em uma cama e assistido por uma enfermeira, mas se comunica com Amelia por telefone enquanto ela examina os vários locais dos crimes, em busca de pistas e rastros que coleta e relata a seu parceiro."
   },
@@ -380,6 +381,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

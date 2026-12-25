@@ -67,6 +67,7 @@
     "zh": "《我是谁：没有绝对安全的系统》（德語：Who Am I – Kein System ist sicher）是一部2014年德国惊悚电影，由巴伦·博·欧达尔编剧并执导，汤姆·希林主演。主要讲述了柏林四人駭客组织“CLAY”在不断成长下逐渐受到全球关注的故事。"
   },
   "premise": {
+    "en": "Benjamin Engel, a hacker from Berlin, is sitting in an interrogation room. The officer in charge tells Hanne Lindberg, head of Europol's cyber division, that Benjamin asked to be questioned. Benjamin claims to have information on FRI3NDS, a notorious group of four hackers connected to the Russian cyber mafia, and on MRX, a famous figure on the darknet. He demands Hanne's attention before he will reveal what he knows.",
     "fr": "Benjamin Engel, un pirate informatique de Berlin, est assis dans une salle d'interrogatoire. L'officier en charge dit à Hanne Lindberg, chef de la division Cyber d’Europol, que Benjamin avait demandé à subir l’interrogatoire. Benjamin affirme avoir des informations sur FRI3NDS, un groupe de pirate informatique notoire de quatre membres connecté à la cyber-mafia russe, et sur MRX, une figure célèbre sur le Darknet. II réclame l'attention de Hanne avant de dévoiler ses informations."
   },
   "release_dates": [
@@ -326,6 +327,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

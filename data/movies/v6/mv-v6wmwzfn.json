@@ -52,6 +52,7 @@
     "zh": "《呆头鹅》（英语：Play It Again, Sam）是伍迪·艾伦编剧并主演的一部1972年美国喜剧电影，改编自他1969年的同名百老汇舞台剧。该片由赫伯特·罗斯执导，而非通常执导自己作品的艾伦本人。"
   },
   "premise": {
+    "en": "Set in San Francisco, Play It Again, Sam opens with the final scenes of Casablanca, starring Humphrey Bogart and Ingrid Bergman. The main character, Allan Felix, is seen watching the film in a movie theater, open-mouthed. He leaves the theater regretting that he will never be like Rick.",
     "fr": "Situé à San Francisco, Play It Again, Sam commence par les scènes finales de Casablanca, avec Humphrey Bogart et Ingrid Bergman. Le personnage principal, Allan Felix, est vu en train de regarder le film dans un cinéma, bouche bée. Il quitte le cinéma en regrettant de ne jamais être comme Rick."
   },
   "release_dates": [
@@ -420,6 +421,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

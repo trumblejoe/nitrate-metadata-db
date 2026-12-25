@@ -49,6 +49,7 @@
     "sv": "The Harder They Come är en jamaicansk gangsterfilm från 1972, regisserad av Perry Henzell och med reggaemusikern Jimmy Cliff i huvudrollen. Trots att den är en uppdiktad spelfilm ligger den nära sanningen när det gäller Jamaica, urbaniseringen, musikbranschen och kriminaliteten åren 1965 – 1975. En fattig grabb från landet, Ivanhoe \"Ivan\" Martin, söker sin lycka i landets huvudstad Kingston, men kan inte hitta något arbete eller något lagligt sätt att försörja sig på, utan tvingas göra småjobb åt etablerade gangstrar. Som många andra vid denna tidpunkt vänder sig Martin till musikbranschen med förhoppningen om att få spela in en låt och tjäna pengar den vägen. Han får en nationell hit med sin låt – The Harder They Come – men medan musikproducenterna och skivbolaget håvar in en stor vinst får den unge sångaren bara några få jamaicanska dollar."
   },
   "premise": {
+    "en": "Ivan, a young man from the country, visits his mother in Kingston and wants to become a singer. His mother, who is very poor, advises him to go and see a preacher to find work instead. Driven by hunger, he resigns himself to it, but he doesn't give up, and lands an audition with Hilton, a big producer, who has him record the famous The Harder They Come, a splendid song by Jimmy Cliff, who is seen actually recording the track in one take, the first. Refusing, as he has just sung so defiantly, to give up his rights for a few dollars, Ivan won't sign the contract, and his record isn't released.",
     "fr": "Ivan, un provincial rend visite à sa mère à Kingston et veut devenir chanteur. Sa mère, très pauvre, lui conseille d'aller plutôt voir un curé pour trouver du travail. Poussé par la faim, il s'y résigne, mais ne renonce pas et obtient une audition chez Hilton, un gros producteur qui lui fait enregistrer le fameux The Harder They Come, splendide composition de Jimmy Cliff que l'on voit réellement enregistrer ce titre en une prise, la première. Refusant, comme il vient de le chanter avec défiance, d'abandonner ses droits pour quelques dollars, Ivan refuse de signer le contrat et son disque ne sort pas."
   },
   "runtime_minutes": 120,
@@ -264,6 +265,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

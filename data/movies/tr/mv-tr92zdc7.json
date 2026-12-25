@@ -69,6 +69,7 @@
     "tr": "Operadaki Hayalet, 1943 ABD yapımı melodramatik korku ve gerilim filmdir. Özgün adı Phantom of the Opera'dır."
   },
   "premise": {
+    "en": "Erik, a violinist in the Paris Opera orchestra, falls in love with Christine, a chorus girl. She has little talent, however, and he anonymously pays for her singing lessons. Although he earns good money in the orchestra, he lives modestly, spending all his savings on the best teacher for Christine. Little by little, Erik loses his ability to play the violin, becomes a mediocre musician and is dismissed from the orchestra. He then turns to the composition he has devoted his life to creating. But his song is stolen, and while trying to recover his sheet music, he has an accident with acid that leaves his face completely disfigured. The musician goes into hiding in the theater, where he starts to mastermind a plan to win Christine over and show his talent to the world. Along the way he commits several murders, kidnaps Christine and ends up being killed by a cave-in beneath the theater.",
     "fr": "Erique Claudin vient d'être licencié de son emploi de premier violon de l'Opéra de Paris. Cette situation l'affecte beaucoup car elle va l'empêcher de continuer à payer secrètement les leçons de chant de Christine, la doublure de la diva Biancarolli, dont il est amoureux. Claudin tente alors de vendre la partition d'un concerto qu'il a composé à un éditeur de musique mais, alors qu'il le soupçonne de lui voler sa musique, le tue, se faisant défigurer par de l'acide durant la dispute. Recherché par la police, il se cache dans les sous-sols de l'Opéra et drogue la diva afin de permettre à Christine de chanter à sa place.",
     "pt": "Erik, um violinista da orquestra da ópera de Paris se apaixona por Christine, uma corista. Ela porém tem pouco talento, e ele anonimanente paga por aulas de canto para ela. Mesmo ganhando bem na orquestra o músico vive modestamente, pois gasta todas as suas economias pagando o melhor professor para Christine. Aos poucos, Erik vai perdendo sua capacidade de tocar violino, tornando-se um músico mediano e é despedido da orquestra. Então ele se volta para sua o trabalho de composição que havia dedicado sua vida a criar. Mas sua canção é roubada, e enquanto tenta recuperar suas partituras, sofre um acidente com ácido, tendo o rosto totalmente deformado. Assim, o músico se esconde no teatro, de onde começa a orquestrar um plano para conquistar Christine e mostrar seu talento para o mundo, no caminho comete alguns assassinatos, sequestra Christine e acaba sendo morto por um desabamento no subsolo do teatro."
   },
@@ -328,6 +329,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

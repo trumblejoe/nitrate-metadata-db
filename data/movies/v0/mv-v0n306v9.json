@@ -63,6 +63,7 @@
     "uk": "Король джазу (англ. King of Jazz) — американський музичний фільм режисера Джона Мюррея Андерсона 1930 року."
   },
   "premise": {
+    "en": "King of Jazz is a revue. There is no narrative continuity, just a series of musical numbers alternating with comedy sketches and other short introductory or linking segments.\n\nThe musical numbers are in a variety of styles, to appeal to a family audience. They are aimed in turn at the young, the elderly and the middle-aged.",
     "fr": "King of Jazz est une revue. Il n'y a pas de continuité narrative, simplement une série de numéros musicaux alternant avec des sketches comiques et d'autres courts segments d'introduction ou de liaison.\n\nLes numéros musicaux sont de styles variés, pour plaire à un public familial. Ils s'adressent tour à tour aux jeunes, aux personnes âgées et aux personnes d'âge moyen.",
     "pt": "O filme não possui continuidade narrativa, ele se resume em várias apresentações de dança, esquetes de humor e clipes musicais de músicas orquestradas por Paul Whiteman, dividas com introduções entre elas."
   },
@@ -320,6 +321,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

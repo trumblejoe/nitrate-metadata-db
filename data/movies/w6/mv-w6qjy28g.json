@@ -56,6 +56,7 @@
     "uk": "«Газета» (англ. The Paper) — американський кінофільм 1994 року. Фільм описує 24 години з життя редактора нью-йоркської газети."
   },
   "premise": {
+    "en": "Henry Hackett, an editor at the New York Sun, has to juggle his pregnant wife Martha, a former journalist, problems with his colleagues and his psychopath of an editor-in-chief. Out of the blue, he is offered a job at a rival and, what's more, highly respectable paper, the New York Sentinel. But he could never have suspected that taking the post would mean confronting a mysterious murder case.",
     "fr": "Rédacteur du journal New York Sun, Henry Hackett doit jongler entre sa femme Martha enceinte et ancienne journaliste, les problèmes avec ses collègues et sa psychopathe de rédactrice. Soudainement, on lui fait une proposition dans un journal concurrent et qui est de plus, très respectable, New York Sentinel. Seulement, jamais il ne se serait douté qu'il aurait à affronter une mystérieuse affaire de meurtre en prenant le poste.",
     "pt": "O pano de fundo é a rotina do Sun, um tabloide de Nova Iorque, com os problemas pessoais e particulares das pessoas que trabalham neste órgão. Em meio a isso, a trama gira em torno de dois brancos assassinados e dois jovens negros que são acusados de terem cometido o crime e a tentativa de alguns repórteres de mostrarem que os jovens acusados são inocentes."
   },
@@ -341,6 +342,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

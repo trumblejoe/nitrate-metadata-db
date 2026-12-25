@@ -88,6 +88,7 @@
     "zh": "《希特勒回来了》（德語：Er ist wieder da，英語：Look Who's Back）是由大衛·溫德执导的2015年德国喜剧电影。该电影改编自提莫·魏穆斯的同名讽刺小说。故事讲述希特勒從1945年的納粹德國穿越時空來到2014年的德意志联邦共和国，並從當代社會中再次發現崛起機會的諷刺性寓言。"
   },
   "premise": {
+    "en": "In 2014, Adolf Hitler wakes up in the Berlin park where his bunker used to stand, with no knowledge of what has happened since 1945. Homeless and helpless, Hitler interprets modern situations from a Nazi point of view, and although everyone recognizes him, nobody believes that he is Hitler himself, taking him instead for a comedian or a method actor. As a result, his violent videos become a huge hit on YouTube, and Hitler achieves modern celebrity status as a performer, turning the situation to his advantage and using his popularity to get back into politics.",
     "fr": "Adolf Hitler se réveille dans un parc où se trouvait autrefois son Führerbunker, lieu de son suicide. Alors qu'il erre, désorienté, à travers la ville, il interprète les situations et les choses modernes du point de vue de la guerre. Tous ceux qu'il rencontre supposent qu'il est un acteur imitant Hitler. Tentant de demander des instructions à la Chancellerie du Reich, Hitler se dispute avec un mime et se fait asperger de poivre par une jeune mère terrifiée. En arrivant dans un kiosque à journaux et en apprenant qu'il est en 2014, il s'évanouit.",
     "pt": "Em 2014, Adolf Hitler acorda no parquem de Berlim onde antes ficava seu bunker, sem saber o que aconteceu após o ano de 1945. Desabrigado e desamparado, Hitler interpreta situações modernas a partir de uma perspetiva nazi e, apesar de toda a gente reconhecê-lo, ninguém acredita que ele é o próprio Hitler, e sim um comediante, ou um ator de método. Como resultado, os seus vídeos violentos tornam-se um enorme sucesso no YouTube, e Hitler alcança o estatuto de celebridade moderna como um artista, onde tira proveito da situação, usando sua popularidade para voltar à política."
   },
@@ -448,6 +449,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

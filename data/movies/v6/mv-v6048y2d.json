@@ -90,6 +90,7 @@
     "tr": "Educating Rita 1983 yapımı film. Willy Russell'ın aynı isimli oyunundan uyarlanmıştır. Filmi Lewis Gilbert yönetmiş ve başrolünde Julie Walters ile Michael Caine yer almıştır."
   },
   "premise": {
+    "en": "Rita, a girl from a working-class background, wants to \"better herself\" by studying literature and signs up for evening classes. Her professor, an alcoholic, voices doubts about her ability to succeed in the academic world.",
     "fr": "Rita, une fille d'origine prolétaire, veut « s'améliorer » par l'étude de la littérature en s'inscrivant en cours de soir. Son professeur, alcoolique, exprime des doutes quant à ses capacités de réussir dans le milieu universitaire.",
     "pt": "Conta a história de Frank (Michael Caine), um professor universitário desencantado com a vida e grande apreciador de uísque. Por sua vez, Rita (Julie Walters) é uma cabeleireira simplória que está se empenhando em aprender."
   },
@@ -346,6 +347,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

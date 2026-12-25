@@ -75,6 +75,7 @@
     "sv": "Hot Rod är en amerikansk komedi från 2007."
   },
   "premise": {
+    "en": "A young man in a small American town dreams of becoming a stuntman and earning his stepfather's respect. He has a chance to fulfill both ambitions when he decides to pull off an impossible stunt to raise the money needed for his stepfather's heart transplant.",
     "fr": "Un jeune homme dans une petite bourgade des États-Unis rêve d'être cascadeur et de recevoir le respect de son beau-père. Ses deux ambitions peuvent être satisfaites lorsqu'il décide de réaliser une figure impossible afin de récolter l'argent nécessaire pour greffer un cœur à son beau-père."
   },
   "release_dates": [
@@ -376,6 +377,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

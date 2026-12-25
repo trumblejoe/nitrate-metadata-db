@@ -53,6 +53,7 @@
     "vi": "Ted Bundy là bộ phim tội phạm Mỹ ra mắt năm 2002, do Matthew Bright đạo diễn và đồng biên kịch. Tác phẩm kịch tính hóa tội ác của kẻ giết người hàng loạt Ted Bundy, có sự tham gia diễn xuất của Michael Reilly Burke trong vai Bundy và Boti Bliss trong vai Lee, bạn gái của Bundy (nhân vật dựa trên Elizabeth Kloepfer, bạn gái đời thực của Ted Bundy vào thời điểm anh thực hiện các vụ giết người)."
   },
   "premise": {
+    "en": "Based on the true story of the most terrible serial killer in the United States, this shocking film recounts the life of Ted Bundy, an attractive college student who killed dozens of women to satisfy his sexual fantasies and twice managed to escape from prison.",
     "pt": "Baseado na história real do mais terrível assassino em série dos Estados Unidos, este chocante filme fala da vida de Ted Bundy, um universitário atraente que matou dezenas de mulheres para satisfazer suas fantasias sexuais, tendo conseguido fugir por duas vezes da prisão."
   },
   "runtime_minutes": 95,
@@ -291,6 +292,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

@@ -107,6 +107,7 @@
     "uk": "«Рятувальний човен» (англ. Lifeboat) — американський фільм режисера Альфреда Гічкока, знятий у 1944 році, за мотивами оповідання Джона Стейнбека, який брав участь у написанні сценарію."
   },
   "premise": {
+    "en": "American and British survivors gather in a rowboat just after the ship they were traveling on is sunk by torpedoes during World War II. The German U-boat that attacked them has been sunk at the same time. They pull one last survivor from the water, a German named Willi, who says he was a crewman on the submarine but was in fact its captain. The Allied castaways don't trust him and see through his lies, but they end up having to submit to the leadership of the enemy, who proves to be the one best able to guide them to a nearly impossible rescue. But the survivors don't know the price they will have to pay for that decision.",
     "fr": "Neuf personnes se retrouvent sur un canot de sauvetage après le torpillage de leur paquebot par un sous-marin allemand dans l'océan Atlantique nord.\n\nIssus de milieux sociaux différents, ils font l'expérience d'une survie en communauté. Après le sauvetage d'un naufragé, les tensions apparaissent.",
     "pt": "Sobreviventes estadunidenses e britânicos se reúnem em um barco a remo, logo após o navio em que viajavam ter sido afundado por torpedos durante a II Guerra Mundial. O submarino alemão U-boat, que os atacara, também foi afundado na mesma hora. Eles resgatam da água um último sobrevivente, um alemão chamado Willi, que se dizia tripulante do submarino, mas na verdade era o capitão. Os náufragos aliados não confiam nele e descobrem suas mentiras, mas acabam tendo que se submeter à liderança do inimigo que demonstra ser o mais capacitado para guiá-los à quase impossível salvação. Mas os sobreviventes não sabem o preço que terão de pagar por essa decisão."
   },
@@ -393,6 +394,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -80,6 +80,7 @@
     "zh": "《黑暗弥漫》（波兰语：W ciemności）是阿格涅丝卡·霍兰执导的一部电影。影片根据真实事件改编，讲述了利奥波德·索查——一个纳粹占领下波兰城市利沃夫下水道工人的故事，他利用自己对城市的下水道系统了解，在波兰的大屠杀期间庇护了许多犹太人。"
   },
   "premise": {
+    "en": "During the Second World War, Leopold Socha, a municipal worker in charge of maintaining the sewers in the city of Lviv, finds himself exploiting and then protecting a group of the city's Jews.",
     "fr": "Durant la Seconde Guerre mondiale, Leopold Socha, employé municipal de la ville de Lviv chargé de l'entretien du réseau d'égouts, va être amené à exploiter puis protéger un groupe de juifs de la ville."
   },
   "release_dates": [
@@ -440,6 +441,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

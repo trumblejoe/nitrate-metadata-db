@@ -70,6 +70,7 @@
     "zh": "《秘密客》（英語：Mimic）是一部於1997年上映的美國科幻驚悚電影，由吉勒摩·戴托羅執導，蜜拉·索維諾、傑瑞米·諾森、查爾斯·達頓主演，全球票房收入總計達2500萬美元。改編自唐纳德·A·沃尔海姆的同名短篇小說。故事講述昆蟲學家蘇珊夫婦為了消滅肆虐於紐約市、由蟑螂引起的傳染病，而研發出「猶大種」昆蟲，但三年他們發現「猶大種」已進化成一種變種的怪物，於紐約市地下水道中繁殖，並計畫取代人類。"
   },
   "premise": {
+    "en": "In Manhattan, cockroaches are spreading \"Strickler's disease,\" which is killing hundreds of the city's children. Dr. Peter Mann, deputy director of the CDC (Centers for Disease Control and Prevention), recruits Dr. Susan Tyler, an entomologist, who uses genetic engineering to create what she calls the Judas Breed, a large insect capable of releasing an enzyme that speeds up the cockroaches' metabolism, causing them to starve to death. The disease is thus eradicated, and Peter and Susan end up getting married.",
     "fr": "À Manhattan, les cafards propagent la « maladie de Strickler » qui fait des centaines de morts parmi les enfants de la ville. Le Docteur Peter Mann, directeur adjoint du CDC (Centres pour le contrôle et la prévention des maladies), recrute le docteur Susan Tyler, entomologiste, qui utilise le génie génétique pour créer ce qu'elle appelle la race Judas, un gros insecte qui a la capacité de libérer une enzyme qui accélère le métabolisme des cafards, les faisant ainsi mourir de faim. La maladie parvient donc à être éradiquée, et Peter et Susan finissent par se marier."
   },
   "release_dates": [
@@ -415,6 +416,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

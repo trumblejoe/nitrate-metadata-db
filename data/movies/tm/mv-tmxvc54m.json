@@ -52,6 +52,7 @@
     "zh": "《愛情萬人迷》（英語：200 Cigarettes）是一部1999年美國喜剧電影，由麗莎·布雷蒙·賈西亞（Risa Bramon Garcia）執導，莎娜·拉森（Shana Larsen）編劇。電影以群戲演出，主演包括班·艾佛列克、凱西·艾佛列克、戴夫·查普爾、安琪拉·費德史東、寇特妮·洛芙、傑·摩爾、玛莎·普林顿、姬絲汀娜·莉芝以及保羅·路德。講述一群二十多歲的年輕人試圖應對人際關係、孤獨、慾望和他們個人的神經質。"
   },
   "premise": {
+    "en": "In New York in the early 1980s, a dozen young people make their way to a New Year's Eve party, carrying their existential problems with them.",
     "fr": "À New York au début des années 1980, une douzaine de jeunes se rendent à la fête du Nouvel An, transportant avec eux leurs problèmes existentiels."
   },
   "runtime_minutes": 97,
@@ -321,6 +322,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

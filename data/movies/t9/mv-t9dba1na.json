@@ -67,6 +67,7 @@
     "uk": "«Санта-Клаус підкорює марсіан» — американська науково-фантастична комедія 1964 року режисера Ніколаса Вебстера, продюсера та сценариста Пола Л. Джейкобсона, заснована на історії Гленвіла Марета, у якій Джон Колл грає Санта-Клауса. У ньому також зображена десятирічна Піа Задора в ролі Гірмара, одного з марсіанських дітей."
   },
   "premise": {
+    "en": "The story involves the inhabitants of the planet Mars, including Momar and Kimar, the \"King Martian,\" who are worried that their children Girmar and Bomar are watching too much television from Earth, in particular the interview that Santa Claus gave to the channel KID live from his toy factory at the North Pole.\n\nWhen they consult their ancient sage, Chochem, they are warned that the future of the children of Mars is at risk because of the planet's rigid social structure: from infancy, their education is fed directly into their brains by machines, and they are not allowed to practice individualism or freedom of expression.",
     "fr": "Alors que les enfants martiens sont fascinés par des images venues de la télévision terrienne, où l'on voit particulièrement le père Noël, les adultes martiens décident d'aller kidnapper ce drôle de personnage et le ramènent sur Mars. Lors du voyage, l'un des Martiens cherche à tuer le père Noël. Arrivé sur la planète rouge, il deviendra une véritable star.",
     "pt": "A história envolve os habitantes do planeta Marte, incluindo Momar e Kimar, o \"Rei Marciano\", que estão preocupados com o fato de que seus filhos Girmar e Bomar estejam vendo muita televisão da Terra, em especial à entrevista que Papai Noel concedeu ao canal KID direto de sua fábrica de brinquedos no Polo Norte.\n\nAo consultar seu sábio ancião Chochem, eles são alertados de que as crianças de Marte estão com seu futuro em risco graças à rígida estrutura social do planeta; desde a infância, a educação deles é recebida diretamente no cérebro através de máquinas, e elas não têm permissão para praticar o individualismo ou a liberdade de expressão."
   },
@@ -299,6 +300,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

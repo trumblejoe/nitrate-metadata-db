@@ -43,6 +43,7 @@
     "zh": "《可愛的動物》（英語：Animals are Beautiful People）是一部1974年由南非導演傑米·烏亞斯（Jamie Uys）編劇、製作、執導、攝影與剪輯的自然紀錄片，講述南部非洲的野生動物生活，並以幽默風趣的手法呈現。影片拍攝地包括納米布沙漠、卡拉哈里沙漠、奧卡萬戈河及奧卡萬戈三角洲。該片榮獲1974年金球獎最佳紀錄片獎。"
   },
   "premise": {
+    "en": "Set in the Kalahari, this is a humorous documentary about wildlife.",
     "fr": "Kalahari est un documentaire humoristique sur la faune sauvage."
   },
   "release_dates": [
@@ -242,6 +243,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

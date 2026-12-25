@@ -73,6 +73,7 @@
     "zh": "《入侵腦細胞》（英語：The Cell）是一部2000年美德合拍的科幻心理恐怖片，講述一名聯邦調查局探員說服一名精通新實驗技術的社工進入昏迷連環殺手的腦海，以了解對方將最新的受害者綁在何方。電影為塔森·辛的導演處女作，馬克·普羅塞維奇編劇，主演包括珍妮佛·羅培茲、文斯·范恩、文森·唐諾佛利歐、瑪麗安娜·瓊-巴普蒂斯特、傑克·韋伯與迪倫·貝克。"
   },
   "premise": {
+    "en": "Child psychologist Catherine Deane is hired to carry out an experimental virtual reality treatment for coma patients: using a \"Neurological Cartography and Synaptic Transfer System\" device managed by doctors Henry West and Miriam Kent, she enters a comatose mind and tries to coax the patient back to consciousness. The technology is funded by the parents of her patient, Edward Baines, a boy left in a coma by a viral infection that causes an unusual form of schizophrenia. Despite Deane's lack of progress, West and Kent reject her suggestion to reverse the feed and bring Baines into her own mind, fearing the consequences of his experiencing an unfamiliar world.",
     "fr": "Carl Rudolph Stargher (Vincent D'Onofrio) est un tueur en série particulièrement vicieux. Arrêté, il sombre dans le coma à la suite d'une crise de schizophrénie, sans révéler le lieu où se trouve sa dernière proie, qu'une mort atroce attend.\n\nAfin de la sauver, Catherine Deane (Jennifer Lopez), psychologue pour enfants, doit littéralement entrer dans les pensées de l'assassin, à l'aide d'une technologie expérimentale. Le cerveau de Stargher n'est pas seulement un endroit effrayant, c'est aussi un piège pour Catherine.",
     "pt": "A psicóloga infantil Catherine Deane (Jennifer Lopez) é contratada para realizar um tratamento experimental de realidade virtual para pacientes em coma: um dispositivo \"Sistema de Cartografia Neurológica e Sistema de Transferência Sináptica\" gerenciado pelos médicos Henry West e Miriam Kent (Dylan Baker e Marianne Jean-Baptiste) para ela entrar em uma mente em coma e tentar persuadi-los a ter consciência. A tecnologia é financiada pelos pais de seu paciente, Edward Baines (Colton James), um garoto deixado em coma por uma infecção viral que causa uma forma incomum de esquizofrenia. Apesar da falta de progresso de Deane, West e Kent rejeitam a sugestão de Deane de reverter o feed para trazer Baines à sua mente, temendo as consequências de ele experimentar um mundo desconhecido."
   },
@@ -411,6 +412,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

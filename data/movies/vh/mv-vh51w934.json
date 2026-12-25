@@ -104,6 +104,7 @@
     "uk": "«Дияволиця» («She-Devil») — американська кінокомедія 1989 року, знята режисером Сьюзен Сейдельман, з Меріл Стріп і Розанною Барр у головних ролях."
   },
   "premise": {
+    "en": "Ruth leads a pitiful life. She is clumsy and unattractive, and no longer gets any consideration from her husband, who is cheating on her with Mary Fisher, a seductive novelist who lives in a sumptuous mansion. To take revenge for his infidelity and indifference, she will try everything to strip her arrogant husband of his house, his children, his career and his freedom, which until then were the notable things in his life.",
     "fr": "Ruth mène une vie pitoyable, elle est maladroite, disgracieuse et n'a plus aucune considération de son mari qui la trompe avec Mary Fisher, une séduisante romancière qui vit dans une somptueuse demeure. Pour se venger de son infidélité et de son désintérêt, elle va tout tenter pour priver son mari arrogant de sa maison, ses enfants, sa carrière et sa liberté, qui étaient jusque-là, les choses notables de son existence."
   },
   "runtime_minutes": 96,
@@ -387,6 +388,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

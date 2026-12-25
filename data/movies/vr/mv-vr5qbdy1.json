@@ -98,6 +98,7 @@
     "vi": "Ngày chủ nhật sôi động (tên phim gốc tiếng Pháp: Vivement dimanche!), là phim Pháp công chiếu năm 1983, dựa theo tiểu thuyết The Long Saturday Night của nhà văn Mỹ Charles Williams. Phim do François Truffaut đạo diễn và cũng là phim cuối cùng của đạo diễn tài danh này. Ông mất năm sau do khối u não, hưởng dương 52 tuổi."
   },
   "premise": {
+    "en": "Julien Vercel is a real estate agent in Hyères, where he lives with his wife, Marie-Christine.\n\nWhile out duck hunting by a lake, Julien hears a gunshot that kills another hunter.\n\nAs he leaves the lake, he notices a car parked nearby with its headlights on and a door open, and he sees to both.\n\nBack at his office, he is questioned by the police and learns that the hunter was named Massoulier and that the hastily parked car was his. Massoulier's death looks very much like murder, and Julien is the prime suspect, since his fingerprints are on the dead man's car.",
     "fr": "Julien Vercel (joué par Jean-Louis Trintignant), est agent immobilier. Il habite avec sa femme Marie-Christine (Caroline Silhol) à Hyères, où il exerce.\n\nAlors qu'il chasse le canard près d'un lac, Julien Vercel entend un coup de fusil qui tue un autre chasseur.\n\nAu moment de quitter le lac, il note qu'une voiture garée à côté a ses phares allumés et une portière ouverte. Il y met bon ordre.\n\nDe retour à son bureau, il y est interrogé par la police et comprend ainsi que le chasseur s'appelait Massoulier, que la voiture garée en hâte était celle de Massoulier, dont la mort paraît bien être un meurtre, et que lui, Julien, en est le principal suspect, puisque la voiture du mort porte ses empreinte.",
     "pt": "Em Paris, Julien Vercel (Jean-Louis Trintignant) trabalha como agente imobiliário. Apesar de ser enfadonho e não lhe acontecerem problemas, a sua vida sofre uma mudança brusca quando Claude Massoulier é assassinado com um tiro de espingarda. Acontece que a vítima era amante de Marie-Christine Vercel (Caroline Sihol), a mulher de Julien, e quando ela é também morta ele torna-se o principal suspeito de ambas as mortes."
   },
@@ -359,6 +360,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

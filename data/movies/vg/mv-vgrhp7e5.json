@@ -47,6 +47,7 @@
     "uk": "«The Song Remains the Same» — фільм-концерт англійського рок-гурту Led Zeppelin. У фільм увійшов відеоматеріал, який був відзнятий під час трьох концертів гурту в «Медісон Сквер Гарден» у Нью-Йорку, що пройшли у рамках їхнього гастрольного туру по США в 1973 році. Прем'єра фільму в США відбулася 21 жовтня 1976 року у нью-йоркському кінотеатрі Cinema I і через два тижні в Лондоні. Був також виданий саундтрек альбому. DVD з фільмом вийшов 31 грудня 1999-го."
   },
   "premise": {
+    "en": "The film captures three Led Zeppelin concerts at Madison Square Garden in the summer of 1973.",
     "fr": "Le film reprend trois concerts de Led Zeppelin au Madison Square Garden lors de l'été 1973."
   },
   "release_dates": [
@@ -321,6 +322,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

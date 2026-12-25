@@ -76,6 +76,7 @@
     "uk": "«Ресторан пана Септіма» (або «Гранд-ресторан», фр. Le Grand Restaurant) — французька кінокомедія 1966 року режисера Жака Бенара з Луї де Фюнесом і Бернаром Бліє в головних ролях. Луї де Фюнес також є одним зі співавторів сценарію."
   },
   "premise": {
+    "en": "Monsieur Septime runs the famous restaurant Chez Septime, a temple of French gastronomy, with an iron fist. But while he treats his customers like royalty, he makes his employees' lives hell. One day a South American head of state is kidnapped in his restaurant, and Monsieur Septime's life is turned completely upside down.",
     "pt": "Monsieur Septime dirige com mão de ferro o famoso restaurante Chez Septime, um templo da gastronomia francesa. Mas se, por um lado, trata dos clientes como se fossem reis, por outro inferniza a vida dos empregados. Um dia um chefe de estado sul-americano é sequestrado no seu restaurante e a vida de Monsieur Septime é completamente abalada."
   },
   "runtime_minutes": 83,
@@ -353,6 +354,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

@@ -67,6 +67,7 @@
     "uk": "«Еліс» — кінофільм режисера Вуді Аллена, що вийшов на екрани в 1990 році."
   },
   "premise": {
+    "en": "Alice lives in New York and has been married for 15 years to Doug, a rich and discreetly unfaithful senior executive, with whom she has two young children. Deep down, her life does not fulfill her, as shown by her unexpected fascination with the work of Mother Teresa and her desire to share it with her children. She spends her time overseeing the running of her home and her children's upbringing, and doing the rounds of shops and beauty salons, where she meets up with her \"friends\", who are just as rich as she is and love to gossip.",
     "es": "Alice Tate (Mia Farrow) es una católica casada con un próspero hombre de negocios y cuya vida acomodada se reduce a las visitas al salón de belleza. Un día, al recoger en la escuela a sus hijos, se encuentra con un hombre extraño del que se enamora, pero no le habla. Sufre dolores de espalda, y visita a un famoso acupunturista, el Dr. Yang, quien le receta hierbas que le dan poderes sobrenaturales con los que podrá iniciar una nueva vida.",
     "fr": "Vivant à New York et mariée depuis 15 ans à Doug, cadre supérieur riche et discrètement infidèle, dont elle a deux jeunes enfants, Alice mène une vie qui, en son for intérieur, ne la comble pas comme en témoigne sa fascination inattendue pour l'œuvre de Mère Teresa et son désir de la faire connaître à ses enfants. Elle passe son temps à superviser la marche de sa maison et l'éducation de ses enfants, et à courir les magasins et les instituts de beauté, où elle retrouve ses « amies » tout aussi riches qu'elle et friandes de commérages."
   },
@@ -401,6 +402,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

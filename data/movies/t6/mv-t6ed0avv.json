@@ -82,6 +82,7 @@
     "zh": "《生人勿近》（英語：Dawn of the Dead）是一部1978年的丧尸恐怖电影，由喬治·A·羅梅羅编剧、导演并剪辑，理查德·P·鲁宾斯坦（Richard P. Rubinstein）担任制片。这是一部美意国际合拍片，是罗梅罗丧尸电影系列的第二部。本片虽然没有前一部电影《活死人之夜》（1968）的角色或背景，但是展示了丧尸大灾难对社会的更大规模影响。在影片中，不明来源的现象导致死者复活，他们以人类肉体为食。大卫·埃姆吉（David Emge）、肯·福瑞（Ken Foree）、斯科特·雷尼格（Scott Reiniger）和盖伦·罗斯（Gaylen Ross）在片中饰演在大规模恐慌中把自己封锁在郊区购物中心的幸存者。"
   },
   "premise": {
+    "en": "During a worldwide zombie attack, a group of people take refuge in a shopping mall and use the merchandise as weapons.",
     "pt": "Durante um ataque mundial de zumbis, um grupo de pessoas se refugia num shopping center e usa as mercadorias como armas."
   },
   "release_dates": [
@@ -435,6 +436,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

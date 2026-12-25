@@ -72,6 +72,7 @@
     "uk": "Робін Гуд (англ. Robin Hood) — американська пригодницька мелодрама режисера Аллана Дуона 1922 року."
   },
   "premise": {
+    "en": "An English nobleman stripped of his rights takes on the identity of Robin Hood to defend the people against Prince John.",
     "fr": "Un noble anglais, déchu de ses droits, prend l'identité de Robin des Bois afin de défendre le peuple contre le prince Jean."
   },
   "release_dates": [
@@ -358,6 +359,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

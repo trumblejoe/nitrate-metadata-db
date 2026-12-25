@@ -72,6 +72,7 @@
     "uk": "«Містер Робертс» (англ. Mister Roberts) — американська комедія 1955 року за мотивами однойменного оповідання 1946 року Томаса Геггена та театральної постановки 1948 року Томаса Геггена та Джошуа Логана."
   },
   "premise": {
+    "en": "In the spring of 1945, in the middle of the Pacific, the supply ship Reluctant is under the command of an ambitious and authoritarian captain. In the tropical heat, the men work under his constant bullying. The ship's first officer, Lieutenant Roberts, shares the life of the crew and wants to get them some well-earned shore leave to restore their team spirit.\n\nHe can only give the crew what they want by striking a bargain with the captain, which obliges him never again to request a transfer to another ship and to carry out his orders without fail.",
     "fr": "Au printemps 1945, au milieu du Pacifique, un cargo ravitailleur le Rafiot abrite un commandant ambitieux et autoritaire. Dans une atmosphère tropicale, les hommes travaillent sous les brimades du commandant. Le second du navire, le lieutenant Roberts, partage la vie de l'équipage et souhaite leur avoir une permission bien méritée, afin de redonner de la cohésion au sein des marins.\n\nIl ne peut satisfaire l'équipage que contre un marché avec le commandant, l'obligeant à ne plus jamais demander sa mutation sur un autre navire et à exécuter ses ordres sans faillir.",
     "pt": "O eficiente imediato tenente Roberts mantém as coisas sob controle em um velho cargueiro militar estadunidense durante a II Guerra Mundial. Roberts deseja ser transferido para a frota naval que está no Pacífico lutando contra os japoneses, mas seu superior, o excêntrico Capitão Morton, impede que ele deixe o barco. Dentre os amigos de Roberts estão o médico \"Doc\" e o oficial Pulver, um neurótico que sofre de verdadeiro terror do Capitão, que por sua vez não percebe e o tem em boa conta."
   },
@@ -418,6 +419,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

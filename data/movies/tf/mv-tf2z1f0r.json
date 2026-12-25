@@ -99,6 +99,7 @@
     "zh": "《鷹狼傳奇》（英語：Ladyhawke）是一部1985年首映的美國奇幻片，由李察·當納執導，馬修·波特歷、路格·海華及米雪·菲花主演。故事以中世紀的法國為背景，描述一名小偷怎樣幫助一對被當地主教咀咒的情侶解除咒語，讓他們能有情人終成眷屬。"
   },
   "premise": {
+    "en": "In thirteenth-century Europe, Philippe Gaston is a young thief imprisoned in the dungeon of Aquila, in the Abruzzi. After escaping from the cells, he is caught by the guards sent after him, only to be saved at the last moment by Etienne of Navarre, Aquila's former captain of the guard. As the lover of Isabeau of Anjou, Navarre once aroused the jealousy of the Bishop of Aquila, who was also in love with her. Unable to resist this all-consuming passion, the clergyman drove the couple from the region and condemned them by making a pact with the Devil. Now victims of a curse, the lovers are doomed to be forever together and yet always apart: by day, Isabeau turns into a hawk, and by night, Navarre becomes a wolf. As one's transformation ends just when the other's begins, they can never be in human form at the same time.",
     "fr": "En Europe, au XIIIe siècle, Philippe Gaston (Matthew Broderick) est un jeune voleur emprisonné dans le donjon de L'Aquila dans les Abruzzes. Après s'être échappé des cachots, il est rattrapé par la garde lancée à sa poursuite. Il est sauvé in extremis par Étienne de Navarre (Rutger Hauer), ancien chef de la garde de L'Aquila. Amant d'Isabeau d'Anjou (Michelle Pfeiffer), Navarre provoqua par le passé la jalousie de l'évêque d'Aquila (John Wood), également amoureux d'elle. Incapable de résister à cette passion dévorante, l'ecclésiastique chassa le couple de la région et les condamna en pactisant avec le Diable. Désormais victimes d'une malédiction, les amants sont forcés d'être éternellement ensemble et pourtant toujours séparés : pendant la journée, Isabeau se transforme en faucon, et la nuit, Navarre devient un loup. La transformation de l'un se terminant au commencement de celle de l'autre (et inversement), ils sont donc incapables d'occuper une forme humaine simultanément.",
     "pt": "Na Itália do século XII, Phillipe Gaston, \"O Rato\" (Matthew Broderick), é um ladrão condenado a execução que escapa das masmorras de Áquila, através dos esgotos, e foge para o campo. O Bispo de Áquila (John Wood) envia o seu Capitão da Guarda Marquet (Ken Hutchison) para caçar Phillipe; ele e seus soldados encontram Phillipe, mas são frustrados por um misterioso cavaleiro negro que revela ser seu ex-capitão, Etienne de Navarre (Rutger Hauer), viajando com um falcão belo e dedicado. Marquet avisa ao Bispo sobre o retorno de Navarre, que entre outras coisas solicita a convocação de Cezar (Alfred Molina), o caçador de lobos."
   },
@@ -477,6 +478,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

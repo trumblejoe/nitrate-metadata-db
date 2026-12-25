@@ -52,6 +52,7 @@
     "tr": "Günaydın Hüzün (Orj: Bonjour tristesse) Otto Preminger'in yönettiği 1958 ABD yapımı film. Françoise Sagan'ın aynı adlı romanından uyarlanan filmin senaryosunu Arthur Laurents yazdı. Deborah Kerr, David Niven, Jean Seberg, Mylène Demongeot ve Geoffrey Horne filmin başrollerinde yer alır. Film renkli ve siyah beyaz sekanslar içermektedir. 1950'ler için sıra dışı sayılabilecek bu durum sessiz filmlerde ve ilk sesli filmlerde yoğun olarak kullanılıyordu."
   },
   "premise": {
+    "en": "Cécile, 17, lives in Paris with her father, Raymond, a hugely wealthy and attractive widower in his forties who places no constraints on her, not even when it comes to her studies. Following her father's example, Cécile seems to live a life of pure frivolity: one nightclub after another, one flirtation after another. That is because something broke inside her during their last holiday on the Côte d'Azur. Since then, Cécile has known sadness, and she remembers.",
     "fr": "Cécile, 17 ans, vit à Paris avec son père Raymond, un richissime et séduisant veuf quadragénaire, qui ne lui impose aucune contrainte, pas même celle de ses études. À l'exemple de son père, la vie de Cécile ne semble être que futilités : suites de sorties en boîtes avec flirts successifs. C'est parce que quelque chose s'est brisé en elle durant leurs dernières vacances sur la côte d’Azur. Depuis lors, Cécile connaît la tristesse et elle se souvient."
   },
   "runtime_minutes": 90,
@@ -339,6 +340,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

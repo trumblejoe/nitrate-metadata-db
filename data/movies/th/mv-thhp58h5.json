@@ -54,6 +54,7 @@
     "sv": "Youngblood är en amerikansk film från 1986, regisserad av Peter Markle."
   },
   "premise": {
+    "en": "Young hockey player Dean Youngblood gets his first taste of high-level ice hockey, one step below the National Hockey League. Dean is 17 years old, and when he's on skates, he fears no one. Determined to make it to the National Hockey League, he joins a Canadian team, the Hamilton Mustangs, convinced that his skill on the ice will earn him the admiration of the crowds. But Dean soon discovers that his speed and agility are no match for the energy and aggression of the Thunder Bay Bombers. With advice from Derek Sutton, the Mustangs' captain, Dean learns that speed isn't enough and that being the best comes at a price.",
     "fr": "Le jeune hockeyeur Dean Youngblood découvre le hockey sur glace de haut niveau dans l'antichambre de la Ligue nationale de hockey. Dean Youngblood a 17 ans et quand il est sur des patins à glace, il ne craint personne. Bien décidé à intégrer la ligue Nationale de Hockey, il rejoint l'équipe canadienne des Mustangs de Hamilton, persuadé que son adresse sur une patinoire lui vaudra l'admiration des foules. Mais Dean découvre rapidement que la vitesse et l'agilité de son jeu ne font pas le poids face à l'énergie et la hargne de l'équipe des Bombers de Thunder Bay. Grâce aux conseils de Derek Sutton le capitaine des Mustangs, Dean va apprendre que la vitesse ne suffit pas et qu'être le meilleur a un prix.",
     "pt": "Em busca de melhores oportunidades, jovem e habilidoso jogador de hóquei no gelo deixa sua cidade no interior e parte para Toronto, onde não só terá uma grande chance mas também encontrará um grande amor — só que ela é filha do técnico. Além disso, ele enfrentará as regras cruéis do mundo esportivo nos grandes centros, que envolve muito dinheiro e poder."
   },
@@ -291,6 +292,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"
