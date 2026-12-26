@@ -68,6 +68,7 @@
     "zh": "《火星任务》（英語：Mission to Mars）是一部2000年的美国科幻電影。由布萊恩·狄帕瑪執導，Jim Thomas、Graham Yost及John Thomas編劇。演員有加利·仙尼斯、添·羅賓斯、當·卓度、康妮·尼爾森、傑瑞·奧康內爾和基姆·迪蘭尼。"
   },
   "premise": {
+    "en": "In 2020, the Mars I mission is launched to the planet Mars under the command of Luke Graham. On arrival, the team discovers a bright white formation in the Cydonia region, which they suspect is an extrusion from an underground geothermal column of water, useful for future human colonization. After reporting it to the World Space Station in Earth orbit, they set out to investigate the formation and begin to hear a low sound on their communications system. Radar initially indicates that the formation is metallic, but when the radar's power is increased, a great vortex appears and kills everyone but Luke. After the vortex vanishes, the formation is revealed to be part of a large humanoid face.",
     "fr": "En 2020, la mission Mars I est lancée vers la planète Mars, sous le commandement de Luke Graham. À leur arrivée, l'équipe découvre une formation blanche brillante dans la région de Cydonia, qu'ils soupçonnent être une extrusion d'une colonne d'eau géothermique souterraine, utile pour la future colonisation humaine. Après avoir signalé cela à la Station spatiale mondiale en orbite terrestre, ils partent enquêter sur la formation et commencent à entendre un son bas sur leur système de communication. Le radar rapporte initialement que la formation est métallique, mais lorsque la puissance du radar est augmentée, un grand tourbillon apparaît et tue tout le monde sauf Luke. Après la disparition du tourbillon, il est révélé que la formation fait partie d'un grand visage humanoïde."
   },
   "release_dates": [
@@ -416,6 +417,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

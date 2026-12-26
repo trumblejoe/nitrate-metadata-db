@@ -61,6 +61,7 @@
     "uk": "«Кафе „Донс Плам“» (англ. Don's Plum) — незалежний чорно-білий драматичний фільм 2001 року, знятий режисером Р. Д. Роббом з Леонардо Ді Капріо, Тобі Магвайром і Кевіном Конноллі в головних ролях. Фільм знятий у 1995—1996 роках, сценарій написав сам Робб разом із Бетані Ештон Волф, Таудом Бекманом, Девідом Статманом і Дейлом Вітлі. Дія фільму розгортається протягом однієї ночі, коли група молодих людей в кафе обговорює життя."
   },
   "premise": {
+    "en": "A group of Los Angeles teenagers get together in a diner to tell each other about their lives.",
     "fr": "Des adolescents de Los Angeles se retrouvent dans un diner pour se raconter leurs vies."
   },
   "release_dates": [
@@ -334,6 +335,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

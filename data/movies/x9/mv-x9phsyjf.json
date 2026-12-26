@@ -41,6 +41,7 @@
     "uk": "«Операція „Арбалет“» («Operation Crossbow») — британський шпигунський художній фільм-драма 1965 року про реальні події часів Другої світової війни. Режисер Майкл Андерсон."
   },
   "premise": {
+    "en": "In December 1942, the British secret service receives reports that the Germans are developing devastating new weapons (the V-1). Professor Lindemann, Winston Churchill's scientific adviser, is highly skeptical of the information, and the Allies conclude a little too hastily that it is a deception. Yet scientists under the command of General Ziemann are indeed testing new flying bombs at the secret base of Peenemünde, on the shores of the Baltic Sea.",
     "es": "Durante la Segunda Guerra Mundial, un grupo de agentes británicos con identidades alemanas suplantadas, son infiltrados en territorio alemán con la misión de desbaratar los planes y la construcción de las bombas volantes V1 y los cohetes V2. Sin saberlo, entre ellos va un doble agente alemán que hará todo lo posible para hacer fracasar la misión; y dos agentes cuya identidad corresponde a personas buscadas por la justicia alemana.",
     "fr": "En décembre 1942, les services secrets anglais reçoivent des rapports faisant état de la mise au point par les Allemands de nouvelles armes dévastatrices (V1). Le professeur Lindemann, conseiller scientifique de Winston Churchill, se montre des plus sceptiques quant à la réalité de l'information et les Alliés concluent un peu trop hâtivement à une manœuvre d'intoxication. Des savants, placés sous les ordres du général Ziemann, se livrent pourtant bel et bien à des essais de nouvelles bombes volantes dans la base secrète de Peenemünde, sur les bords de la mer Baltique.",
     "pt": "Londres, 1943. Winston Churchill ordena um estudo sob a possibilidade dos nazistas estarem planejando lançar sobre a cidade bombas voadoras, pois destruindo Londres impediria o ataque aliado na França no ano seguinte. Quando se conclui que esta possibilidade é concreta os agentes John Curtis, Robert Henshaw e Phil Bradley planejam se infiltrar numa base de lançamento de bombas voadoras, para criarem condições da R.A.F. localizar o local e destruí-lo."
@@ -333,6 +334,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

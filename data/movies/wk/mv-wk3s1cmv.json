@@ -49,6 +49,7 @@
     "sv": "Adam är en amerikansk romantisk dramafilm från 2009 i regi av Max Mayer. Medverkar gör bland andra Hugh Dancy, Rose Byrne och Amy Irving."
   },
   "premise": {
+    "en": "Adam is a brilliant young man with a passion for astronomy. But he has Asperger's syndrome, a form of autism, which keeps him from having a social life and compels him to lead an existence ordered down to the smallest detail. So when his father, with whom he lived, dies, his whole daily life is turned upside down. As he tries to adapt to his new circumstances, he meets his new neighbor, the lovely Beth.",
     "es": "Adam, un hombre solitario con Síndrome de Asperger, desarrolla una relación con su vecina de arriba, Beth.",
     "fr": "Adam (Hugh Dancy) est un jeune homme brillant, passionné d'astronomie. Il est néanmoins atteint du Syndrome d'Asperger, une forme d'autisme, qui l'empêche d'avoir une vie sociale et le force à mener une existence réglée dans les moindres détails. Aussi, quand son père, avec qui il vivait, décède, c'est tout son quotidien qui se retrouve chamboulé. Tandis qu'il essaye de s'adapter à sa nouvelle existence, il fait la connaissance de sa nouvelle voisine, la jolie Beth (Rose Byrne)."
   },
@@ -295,6 +296,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

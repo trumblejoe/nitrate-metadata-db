@@ -65,6 +65,7 @@
     "zh": "《玩命鈔劫》（英語：Wrath of Man）是一部2021年美英合拍的動作犯罪驚悚片，由蓋·瑞奇自編自導，翻拍自尼古拉斯·布克瑞夫的2004年法國電影《運鈔車》，講述一位犯罪首腦在執行一次任務時失去了兒子，使他為了找出真兇而臥底成運鈔車保安，就此踏上復仇之路。主演包括傑森·史塔森、赫特·麥卡藍、傑佛瑞·唐納文、拉茲·阿隆索、史考特·伊斯威特和喬許·哈奈特。"
   },
   "premise": {
+    "en": "In Los Angeles, an armored truck is attacked. During the robbery, four people, two of them bystanders, are shot.",
     "fr": "À Los Angeles, un camion blindé est attaqué. Durant le braquage, quatre personnes, dont deux passants, se font tirer dessus."
   },
   "release_dates": [
@@ -421,6 +422,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

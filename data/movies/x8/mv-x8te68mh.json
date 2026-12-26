@@ -44,6 +44,7 @@
     "zh": "《曼德拉：漫漫自由路》（英語：Mandela: Long Walk to Freedom）是一部贾斯汀·查德威克执导的传记片，威廉·尼克森编剧。根据南非反种族隔离运动领导人、前南非总统纳尔逊·曼德拉1994年的自传《漫漫自由路》改编而成。電影由伊德瑞斯·艾尔巴、娜奥米·哈里斯主演，於2013年9月的第38届多伦多国际电影节首映。"
   },
   "premise": {
+    "en": "Born and raised among the Thembu people, Nelson Mandela leaves his native countryside for Johannesburg. There he opens the very first Black law firm, then becomes one of the leaders of the African National Congress.\n\nAfter his arrest, he can count on the unlimited support of his wife, Winnie.",
     "fr": "Né et élevé au sein du peuple Thembu, Nelson Mandela quitte sa campagne natale pour Johannesbourg. Il y ouvre le tout premier cabinet d'avocats noirs puis devient l'un des leaders du Congrès national africain.\n\nAprès son arrestation, il peut compter sur le soutien sans limite de son épouse Winnie.",
     "pt": "Conta a vida de Nelson Mandela, sua educação e os 27 anos de prisão antes de se tornar presidente da África do Sul e trabalhar para reconstruir a sociedade segregada do país."
   },
@@ -412,6 +413,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

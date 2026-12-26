@@ -76,6 +76,7 @@
     "sv": "The Great Raid är en amerikansk krigsfilm från 2005 i regi av John Dahl."
   },
   "premise": {
+    "en": "In the winter of 1944, World War II is drawing to a close. The Japanese are holding some of the American prisoners who survived the Bataan Death March in a notorious prisoner-of-war camp at Cabanatuan, where they subject them to harsh treatment; many of the prisoners are stricken with malaria. At the time of the raid, the camp will hold around five hundred prisoners.",
     "fr": "Durant l'hiver 1944, la Seconde Guerre mondiale arrive à sa fin. Les Japonais retiennent certains des prisonniers américains qui avaient survécu à la Marche de la mort de Bataan dans un camp de prisonniers de guerre notoire à Cabanatuan et les soumettent à un dur traitement ; beaucoup de prisonniers sont frappés de malaria. Au moment de l'incursion, le camp contiendra environ cinq cents prisonniers."
   },
   "release_dates": [
@@ -369,6 +370,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

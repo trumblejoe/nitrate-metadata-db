@@ -67,6 +67,7 @@
     "zh": "《赤色黎明》（英語：Red Dawn，香港译《追击赤色风暴》，台湾译《红潮入侵》）是由丹·布拉德利执导的一部2012年美国動作战争片。剧本由卡尔·埃尔斯沃斯和杰里米·帕斯（Jeremy Passmore）改编重拍自1984年同名电影。演员阵容有克里斯·海姆斯沃斯、乔希·佩克、乔什·哈切森、阿德琳妮·帕里奇、伊莎贝尔·卢卡斯、康纳·克鲁斯和杰弗里·迪恩·摩根。影片聚焦于一群帮助家乡抵御朝鲜入侵的年轻人。"
   },
   "premise": {
+    "en": "The global financial crisis of 2007-2008 has taken its toll on the member countries of the European Union, leading to the weakening of NATO. At the same time, cooperative ties exist between an increasingly militant North Korea, now led by the young Kim Jong Un, and a Russia dominated by ultranationalists. The increased deployment of American troops abroad leaves the mainland vulnerable, and American infrastructure is more and more exposed to the threat of a cyberattack.",
     "fr": "La crise financière mondiale de 2007-2008 a eu des conséquences sur les pays membres de l'Union européenne, provoquant l'affaiblissement de l'OTAN. Parallèlement, des relations de collaboration existent entre une Corée du Nord progressivement militante, désormais dirigée par le jeune Kim Jong Un, et une Russie dominée par les ultranationalistes. Le déploiement accru de troupes américaines à l'étranger rend le continent vulnérable et les infrastructures américaines sont de plus en plus vulnérables à la menace d'une cyberattaque."
   },
   "release_dates": [
@@ -388,6 +389,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

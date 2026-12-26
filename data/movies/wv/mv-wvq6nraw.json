@@ -67,6 +67,7 @@
     "uk": "Мін і Білл (англ. Min and Bill) — американська кінокомедія режисера Джорджа У. Хілла 1930 року."
   },
   "premise": {
+    "en": "Min is the owner of a waterfront hotel that is home to Bill, the captain of a coastal boat. Also living and working at the hotel is Nancy, a young woman Min took in years ago when she was an abandoned child.",
     "es": "Mins es la propietaria de un hotel costero donde vive Bill, el capitán de un barco costero. También vive y trabaja en el hotel Nancy, una joven que Min recogió años atrás cuando era una niña abandonada."
   },
   "release_dates": [
@@ -297,6 +298,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

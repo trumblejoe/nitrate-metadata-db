@@ -53,6 +53,7 @@
     "zh": "《居里夫人》（英語：Madame Curie），是一部美国传记电影，1943年由米高梅公司制作。导演为茂文·李洛埃，制片人为悉尼·富兰克林。本片题材内容是波兰裔法国科学家玛丽·居里的故事，主要根据艾芙·居里写的居里夫人传记改编而成。"
   },
   "premise": {
+    "en": "The story of the French-Polish physicist Marie Skłodowska-Curie in Paris in the 1890s, as she begins working in the laboratory of her future husband, Pierre Curie.",
     "fr": "L'histoire de la physicienne franco-polonaise Marie Skłodowska-Curie dans les années 1890, à Paris, alors qu'elle commence à travailler dans le laboratoire de son futur mari, Pierre Curie."
   },
   "runtime_minutes": 124,
@@ -364,6 +365,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

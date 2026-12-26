@@ -79,6 +79,7 @@
     "uk": "«Битва біля Ла-Плати» (англ. The Battle of the River Plate) — англійський фільм 1956 року. Центром сюжету є Битва біля Ла-Плати, що сталася 13 грудня 1939 року."
   },
   "premise": {
+    "en": "December 13, 1939 marks the start of the Battle of the River Plate, in which the Royal Navy locates and damages the Admiral Graf Spee, a powerful German pocket battleship that has been threatening British supply convoys. Trapped in the port of Montevideo for repairs, the ship is nevertheless forced to leave for political reasons. Threatened with being sunk by a hypothetical British fleet off the mouth of the River Plate, the Graf Spee finally chooses to scuttle itself.",
     "fr": "Le 13 décembre 1939 commence la Bataille du Rio de la Plata, dans laquelle la Royal Navy localisa et endommagea le puissant cuirassé de poche allemand (panzerschiffe), l'Admiral Graf Spee, qui menaçait les convois de ravitaillement anglais. Coincé dans le port de Montevideo pour réparer ses avaries, il doit cependant quitter le port pour des raisons politiques. Menacé d'être coulé par une hypothétique flotte anglaise au large de l'embouchure du Río de la Plata, le Graf Spee choisit finalement de se saborder."
   },
   "release_dates": [
@@ -358,6 +359,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

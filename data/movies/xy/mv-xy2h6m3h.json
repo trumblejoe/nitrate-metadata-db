@@ -60,6 +60,7 @@
     "zh": "《巴黎圣母院》（法語：Notre-Dame de Paris）是1956年根据雨果小说《鐘樓駝俠》改编的电影。"
   },
   "premise": {
+    "en": "In Paris during the reign of Louis XI, the beautiful Gypsy Esmeralda, who dances in the square in front of Notre-Dame Cathedral, turns the head of every man: Claude Frollo, a tormented archdeacon; Quasimodo, a deformed hunchback whom Frollo has made the cathedral's bell ringer (which has left him deaf); Pierre Gringoire, a somewhat naive poet; and Phoebus, the handsome captain of the archers.\n\nAfter a brief relationship with Phoebus, Esmeralda is touched by the tender feelings of Quasimodo, who is in love with her. But the hunchback's desperate attempts to keep her by his side will be the undoing of them both, and Frollo will fall victim to the fate he has set in motion.",
     "fr": "À Paris sous le règne de Louis XI, la belle Bohémienne Esméralda qui danse sur le parvis de la cathédrale Notre-Dame, fait tourner la tête de tous les hommes : Claude Frollo, un archidiacre tourmenté ; Quasimodo, un être difforme et bossu que Frollo a fait sonneur de cloches de la cathédrale (ce qui l'a rendu sourd) ; Pierre Gringoire, un poète un peu naïf ; Phœbus, le beau capitaine des archers.\n\nAprès une courte relation avec ce dernier, Esmeralda est touchée par les sentiments délicats de Quasimodo, épris d'elle. Mais les tentatives désespérées du bossu pour la garder auprès de lui les perdront tous deux. Et Frollo sera victime de la fatalité qu'il a déclenchée."
   },
   "release_dates": [
@@ -358,6 +359,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

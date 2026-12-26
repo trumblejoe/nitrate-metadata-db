@@ -62,6 +62,7 @@
     "tr": "Revolution Robert Dillon'ın yazdığı, başrolünü Al Pacino, Donald Sutherland ve Nastassja Kinski oynadığı ve Hugh Hudson'un yönettiği bir 1985 yapımı Amerikan filmi olduğunu."
   },
   "premise": {
+    "en": "Against his will, trapper Tom Dobb takes part in the American Revolutionary War after his son joins the army as a drummer boy. Later, his son is captured by the British and taken to the camp of Sergeant Major Peasy to replace the British drummer boys who have been killed. In his attempt to rescue him, Dobb becomes convinced that he must support the Thirteen Colonies' fight for independence, alongside the idealistic aristocrat Daisy McConnahay.",
     "es": "En contra de su voluntad, el trampero Tom Dobb participa en la guerra de Independencia de los Estados Unidos después de que su hijo se una al ejército como tamborilero. Más tarde, su hijo es capturado por los ingleses y llevado al campamento del sargento mayor Peasy para reemplazar a los tamborileros ingleses muertos. En su intento de rescatarlo, Dobb se convence de que debe apoyar la lucha por la independencia de las Trece Colonias, junto a la idealista aristócrata Daisy McConnahay.",
     "fr": "En 1776, Tom Dobb, un émigrant écossais, arrive à New York en pleine révolution contre l'Empire Britannique. Il ne se sent pas concerné par cette lutte enragée et seul le sort de son fils enlevé par les Anglais l'inquiète."
   },
@@ -389,6 +390,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

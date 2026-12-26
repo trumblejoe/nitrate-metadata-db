@@ -43,6 +43,7 @@
     "ru": "«Джихад за любовь» (англ. A Jihad for Love) — документальный фильм режиссёра Парвеза Шармы об отношении ислама к гомосексуальности. Премьера картины состоялась на Международном кинофестивале в Торонто в сентябре 2007 года."
   },
   "premise": {
+    "en": "The film explores the lives of LGBT people in the Muslim world.",
     "fr": "Le film s'intéresse aux personnes LGBT dans le monde musulman."
   },
   "release_dates": [
@@ -221,6 +222,10 @@
     },
     "overview.ru": {
       "source": "wikipedia:ru"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -103,6 +103,7 @@
     "sv": "Den spanska lägenheten (franska: L'auberge espagnole) är en fransk-spansk långfilm från 2002 i regi av Cédric Klapisch, med Romain Duris, Judith Godrèche, Audrey Tautou och Cécile De France i rollerna."
   },
   "premise": {
+    "en": "Xavier, an economics student, dreams of being a writer. The dream stays buried, however, as the young man has the prospect of a job at the Ministry of Finance. Jean-Charles Perrin, a friend of his father's, nevertheless advises him to work abroad, since being bilingual will improve his chances of being hired. So Xavier leaves to spend a year in Barcelona through the Erasmus program, to the incomprehension of his girlfriend, Martine.",
     "fr": "Xavier, étudiant en sciences économiques, rêve d'être écrivain. Ce rêve demeure cependant enfoui puisque le jeune homme a une embauche possible au ministère des Finances. Jean-Charles Perrin, un ami de son père, lui conseille cependant de travailler à l'étranger, parce que le bilinguisme lui apportera davantage de chances d'être embauché. Xavier part donc vivre une année à Barcelone via le programme Erasmus, malgré l'incompréhension de sa petite-amie Martine."
   },
   "release_dates": [
@@ -417,6 +418,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

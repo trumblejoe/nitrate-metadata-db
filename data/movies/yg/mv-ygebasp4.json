@@ -65,6 +65,7 @@
     "zh": "《人兽杂交》（英語：Splice，香港译《接种》，台湾译《人工进化》）是一部2009年由加拿大與法國合拍的科學虛構驚悚電影，由文森佐·納塔利執導，安德林·布洛迪與莎拉·波莉主演，內容是一對科學家情侶將人的DNA加入他們的動物基因拼接工作中，并创造出一个可以在水中呼吸的杂交生物的故事。"
   },
   "premise": {
+    "en": "Clive Nicoli and Elsa Kast, a couple who work as researchers, have succeeded in combining the DNA of different animals to create new hybrids. Their first creation is a pair of worms, Ginger and Fred, the size of a dog. Newstead Pharmaceutical, the company funding the research, hopes to extract from them an innovative protein that could be used as a veterinary drug. Clive and Elsa now want to introduce human DNA into their model, but Newstead Pharmaceutical prefers to stop at the current hybrids and move on to production. Clive and Elsa then decide to conduct their own experiment in secret, adding the DNA of a young woman to the model, regardless of the ethical and legal limits their company has set them.",
     "fr": "Clive Nicoli et Elsa Kast, couple de chercheurs, ont réussi à assembler l'ADN de différents animaux afin de créer de nouveaux hybrides. Leur première création est un couple de vers, Ginger et Fred, de la taille d'un chien. Newstead Pharmaceutical, la compagnie qui finance les recherches, espère en extraire une protéine innovante pouvant servir de médicament vétérinaire. Clive et Elsa veulent désormais introduire l'ADN humain dans leur modèle, mais Newstead Pharmaceutical préfère en rester à l'étape des hybrides actuels et passer à l'étape de production. Clive et Elsa décident alors de mener en secret leur propre expérience en ajoutant au modèle l'ADN d'une jeune femme, sans tenir compte des limites éthiques et juridiques que leur avait fixé leur société."
   },
   "release_dates": [
@@ -363,6 +364,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

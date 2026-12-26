@@ -54,6 +54,7 @@
     "uk": "«Алібі» (англ. Alibi) — чорно-білий художній фільм, кримінальний трилер режисера Роланда Веста, що вийшов в 1929 році. У головних ролях задіяні Честер Морріс і Мей Буш. Екранізація бродвейської п'єси «Дубинка поліцейського» (1927)."
   },
   "premise": {
+    "en": "Gangster Chick Williams gets out of prison and reunites with his partners in crime. During a robbery, a police officer is killed and suspicion falls on Chick. He then uses the daughter of another policeman, with whom he becomes involved, to support his alibi.",
     "pt": "O gângster Chick Williams deixa a prisão e reencontra seus companheiros de crime. Durante um roubo, um agente policial é morto e as suspeitas recaem sobre Chick. Ele, então, usa a filha de outro policial, com quem se envolve, para sustentar seu álibi."
   },
   "runtime_minutes": 90,
@@ -275,6 +276,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

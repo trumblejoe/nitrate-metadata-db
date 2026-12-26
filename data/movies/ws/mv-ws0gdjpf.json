@@ -123,6 +123,7 @@
     "uk": "«Дракула: Мертвий і задоволений цим» (англ. Dracula: Dead and Loving It) — американсько-французький комедійний фільм жаху 1995 р. режисера Мела Брукса. Сценарій Руді Де Люка пародіює відомий роман «Дракула», написаний Бремом Стокером."
   },
   "premise": {
+    "en": "Thomas Renfield is a London lawyer who travels to Transylvania to sell the castle of the dreaded Count Dracula. What he doesn't expect is to find Dracula himself there, who hypnotizes him and makes him his personal slave. Dracula's plan is to go to England and, with all his charm and elegance, obtain fresh blood. But Dr. Van Helsing discovers the vampire's plans and resolves to stop him.",
     "pt": "Thomas Renfield é um advogado de Londres que vai para a Transilvânia, afim de vender o castelo do temido Conde Drácula. Ele só não esperava encontrar por lá, o próprio Drácula, que o hipnotiza e o transforma em seu escravo pessoal. O plano de Drácula é ir para a Inglaterra, e com todo o seu charme e elegância, obter sangue novo. No entanto, o dr. Van Helsing descobre os planos do vampirão e resolve impedi-lo."
   },
   "runtime_minutes": 88,
@@ -447,6 +448,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

@@ -85,6 +85,7 @@
     "zh": "《最后的倒计时》（英語：The Final Countdown）是一部1980年上映的美國科幻电影。讲述的是尼米兹号航空母舰穿越至珍珠港事件前一天所发生的一系列故事。"
   },
   "premise": {
+    "en": "In 1980, the nuclear aircraft carrier USS Nimitz is on exercises in the Pacific Ocean. It takes aboard Warren Lasky, a civilian sent by the Department of the Navy to observe working methods and set down his observations and suggestions when the Nimitz returns.",
     "fr": "En 1980, le porte-avions nucléaire USS Nimitz est en exercice dans l'océan Pacifique. Il accueille à son bord Warren Lasky, un civil envoyé par le département de la Marine afin d'observer les méthodes de travail et consigner ses observations et suggestions au retour du Nimitz."
   },
   "release_dates": [
@@ -389,6 +390,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

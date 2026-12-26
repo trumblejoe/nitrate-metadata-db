@@ -30,6 +30,7 @@
     "vi": "Hero làm một phim điện ảnh hành động lãng mạn năm 1983 của Ấn Độ do Subhash Ghai đạo diễn. Jackie Shroff tham gia phim với vai diễn chính Jackie, và cũng nhờ bộ phim này anh mới được công chúng biết tới. Nữ diễn viên Meenakshi Sheshadri, Hoa hậu Ấn Độ của năm 1981 tham gia phim với vai nữ chính."
   },
   "premise": {
+    "en": "Pasha (Amrish Puri) is taken prisoner. To try to resolve his situation, he writes a letter to Jackie (Jackie Shroff). Jackie goes to Shrikanth Mathur (Shammi Kapoor) and warns him about the situation, then kidnaps Shrikanth's daughter, Radha (Meenakshi Sheshadri). Jackie lies to her, telling her that he is a police officer, but she soon discovers the deception. Even so, the two begin to fall in love.",
     "es": "Pasha (Amrish Puri) es tomado como prisionero. Para tratar de solucionar su situación, escribe una carta a Jackie (Jackie Shroff). Jackie se dirige a Shrikanth Mathur (Shammi Kapoor) y le advierte la situación. Luego secuestra a la hija de Shrikanth, Radha (Meenakshi Sheshadri). Jackie le miente, diciéndole que es un oficial de policía, pero pronto ella descubre el engaño. Sin embargo, ambos empiezan a enamorarse."
   },
   "runtime_minutes": 173,
@@ -199,6 +200,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

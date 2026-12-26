@@ -45,6 +45,7 @@
     "tr": "The Stanford Prison Experiment, yönetmenliği Kyle Patrick Alvarez tarafından gerçekleştirilen, başrollerinde Billy Crudup, Michael Angarano, Ezra Miller, Tye Sheridan, Olivia Thirlby ve Nelsan Ellis'ın yer aldığı 2015 çıkışlı Amerikan yapımı sinema filmi."
   },
   "premise": {
+    "en": "The chronicle of the ill-fated Stanford experiment, a scientific simulation organized by the American university in 1971 in an attempt to explore the effects of incarceration on prisoners and their jailers...",
     "fr": "La chronique de la funeste \"Expérience de Stanford\", une simulation scientifique organisée par l'université américaine en 1971 pour tenter d'explorer les effets de l'enfermement carcéral sur les prisonniers et leurs geôliers..."
   },
   "runtime_minutes": 122,
@@ -318,6 +319,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

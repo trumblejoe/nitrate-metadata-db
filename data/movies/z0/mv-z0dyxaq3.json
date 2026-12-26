@@ -73,6 +73,7 @@
     "zh": "《战争与和平》（英語：War and Peace）是美国的一部电影，于1956年上映，在题材上属于战争片。电影的主演是奥黛丽·赫本和梅尔·费勒，导演则是金·维多。这部电影也是《战争与和平》的首部翻拍电影，1967年苏联曾拍过一次。"
   },
   "premise": {
+    "en": "In 1805, Europe stands on the eve of the Battle of Austerlitz, one of Napoleon's many military campaigns against the European empires. In this battle, the coalition formed by Austria and Russia is defeated by the French, forcing the Russians to sign a peace treaty in 1807.",
     "fr": "En 1805 à Moscou les défilés militaires, les fêtes et les bals se succèdent à la cour de Russie du Tsar Alexandre Ier de Russie, bien que les 200 000 hommes de la grande armée dominatrice de l'empereur Napoléon Ier aient envahi toute l'Europe et s'approchent chaque jour un peu plus de la capitale.",
     "pt": "A ação do filme se inicia em 1805, na época que antecede a Batalha de Austerlitz, uma das muitas campanhas militares de Napoleão contra os impérios europeus. Nesta batalha, a coligação formada pela Áustria e Rússia foi derrotada pelos franceses, forçando os russos a assinarem um tratado de paz em 1807."
   },
@@ -477,6 +478,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

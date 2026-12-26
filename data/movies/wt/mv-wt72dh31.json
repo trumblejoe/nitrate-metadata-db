@@ -69,6 +69,7 @@
     "vi": "Titanic II (còn có tựa đề là Titanic 2) là một bộ phim thảm họa chính kịch năm 2010 do Shane Van Dyke viết kịch bản, đạo diễn và đóng vai chính và được phân phối bởi The Asylum. Mặc dù có tiêu đề là Titanic II, song đây không phải là phần tiếp theo của bộ phim năm 1997, mà chỉ là một bản mô phỏng của bộ phim đó. Titanic II được phát hành trực tiếp trên TV ở Úc vào ngày 7 tháng 8 năm 2010. Tác phẩm được công chiếu lần đầu trên Syfy, trên Sky ở Anh và Ireland vào ngày 9 tháng 8, trước khi ra rạp vào ngày 25 tháng 8 tại Hoa Kỳ. Bộ phim lấy bối cảnh trên một con tàu bản sao hư cấu của Titanic, nơi nó đã thực hiện chuyến hành trình trên tuyến đường ngược với những gì mà con tàu nguyên bản đã đi. Chuyến hành trình bắt đầu đúng 100 năm sau chuyến đi đầu tiên của con tàu RMS Titanic, nhưng sự nóng lên toàn cầu và các tác động của tự nhiên đã khiến lịch sử lặp lại vào đúng đêm định mệnh, nhưng thảm khốc và chết chóc hơn."
   },
   "premise": {
+    "en": "In April 2012, one hundred years after the sinking of the RMS Titanic, a new luxury cruise liner named the SS Titanic II is christened. The ship sets out on its maiden transatlantic voyage, following the same route the Titanic took in 1912 but in the opposite direction, from the United States to the United Kingdom.",
     "fr": "En avril 2012, cent ans après le naufrage du RMS Titanic, un nouveau paquebot de croisière de luxe nommé SS Titanic II est baptisé. Le navire se lance dans son voyage transatlantique inaugural, par la même route que celle empruntée par le Titanic en 1912 mais en sens inverse, c'est-à-dire des États-Unis vers le Royaume-Uni."
   },
   "runtime_minutes": 90,
@@ -333,6 +334,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

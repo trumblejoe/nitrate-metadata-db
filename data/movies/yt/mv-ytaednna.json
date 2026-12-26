@@ -64,6 +64,7 @@
     "zh": "《末日侵袭》（英語：Doomsday，新加坡译《终结末日》，香港译《灭绝生还者》，台湾译《决战末世代》）是一部2008年英國和美國合拍的科幻動作片，由尼爾·馬歇爾執導和編劇。故事敘述在苏格兰爆發了致命的病毒，使得該地遭到隔離。當在倫敦發現病毒時，政治領導人派出一支由艾汀·辛克萊（蘿娜·米莎 飾演）領導的小組到蘇格蘭尋找可能的治療方法；她的團隊分為兩種類型的倖存者，分別為掠奪者和中世紀騎士。"
   },
   "premise": {
+    "en": "In 2008, a terrible virus kills 90% of the population of Scotland. To contain the epidemic, the British government builds an impassable wall around the territory. In 2035, when the same virus reappears in the heart of London, a commando unit led by Major Eden Sinclair is sent into Scotland to search for a possible vaccine among the survivors. There they are confronted with a barbaric and cruel world.",
     "fr": "En 2008, un terrible virus tue 90 % des habitants de l'Écosse. Pour endiguer l'épidémie, le gouvernement britannique construit un mur infranchissable autour du territoire. En 2035, lorsque le même virus réapparaît au cœur de Londres, un commando dirigé par le major Eden Sinclair est envoyé en mission en Écosse pour rechercher un éventuel vaccin parmi les survivants. Ils seront alors confrontés à un monde barbare et cruel.",
     "pt": "Quando um vírus terrível é descoberto em Londres, uma equipe viaja à Escócia — país já em quarentena por causa desse vírus — em busca de uma possível cura."
   },
@@ -385,6 +386,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

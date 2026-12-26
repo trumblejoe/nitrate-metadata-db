@@ -60,6 +60,7 @@
     "zh": "《超速快感》（英語：Fair Game）是1995年由安德鲁·西佩斯（Andrew Sipes）執導的美國動作片。本部片由辛蒂·克勞馥飾演民法律師凱特·麥昆（Kate McQuean）， 威廉·鮑德溫飾演佛羅里達州警察麥克斯·柯克帕特里克。麥奎因為經手的離婚案件，想要追討一艘由古巴男子所有的一艘船，因而被前克格勃成員鎖定意圖殺害，柯克·帕特里克最终為保護麥奎因而一起逃亡。"
   },
   "premise": {
+    "en": "Kate McQuean, a lawyer trying to recover a boat for one of her clients, is pursued by the Russian mafia.\n\nPolice detective Max Kirkpatrick finds himself having to protect the beautiful lawyer, in spite of himself, and to foil the many traps set by their pursuers.",
     "fr": "Une avocate Kate McQuean (Cindy Crawford) voulant récupérer un bateau pour un de ses clients est poursuivie par la mafia russe.\n\nL'inspecteur de police Max Kirkpatrick (William Baldwin) va malgré lui devoir protéger cette ravissante avocate et déjouer les nombreux pièges tendus par leurs poursuivants.",
     "pt": "A advogada Kate McQuean pleiteia a posse de um barco para cobrir pensão não paga num caso de divórcio. O barco, porém, é usado por criminosos. Depois de sofrer um atentado, Kate passa a contar com a proteção do policial Max Kilpatric."
   },
@@ -350,6 +351,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

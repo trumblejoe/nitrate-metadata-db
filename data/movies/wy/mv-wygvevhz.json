@@ -65,6 +65,7 @@
     "zh": "《無赦》（英語：The Unforgivable）是一部2021年美德合拍的劇情片，改編自薩莉·溫賴特編寫的2009年英國迷你劇《不可饒恕》。電影由諾拉·芬沙伊德執導，彼得·克萊格、希拉里·賽茲（Hillary Seitz）和寇特妮·邁爾斯（Courtenay Miles）編寫劇本。主演珊卓·布拉克在片中詮釋因暴力罪行入獄後，有意重建生活的女性。其他演員包括文森·唐諾佛利歐、強·柏恩瑟、理查·托馬斯、琳達·伊蒙、艾琳·佛朗西絲、羅伯·摩根以及薇拉·戴維絲。"
   },
   "premise": {
+    "en": "Ruth Slater gets out of prison after serving a twenty-year sentence for the murder of a sheriff. She tries to rebuild her life, but her criminal past makes it hard to reintegrate into society. Above all, she wants to find her younger sister Katherine, known as Katie, whom she had to leave behind when she was imprisoned. Katie was placed with an adoptive family and has only vague memories of her sister. The letters Ruth sent her from prison never reached her.",
     "fr": "Ruth Slater sort de prison après avoir purgé une peine de vingt ans pour le meurtre d'un shérif. À sa libération, elle tente de reconstruire sa vie, mais son passé criminel complique sa réinsertion. Elle cherche surtout à retrouver sa jeune sœur Katherine, dite Katie, qu'elle a dû abandonner lors de son incarcération. Katie a été placée dans une famille adoptive et ne garde que de vagues souvenirs de sa sœur. Les lettres que Ruth lui a envoyées depuis la prison ne lui sont jamais parvenues."
   },
   "runtime_minutes": 112,
@@ -398,6 +399,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

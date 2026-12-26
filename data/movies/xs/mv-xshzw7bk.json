@@ -65,6 +65,7 @@
     "zh": "《知无涯者》（英語：The Man Who Knew Infinity，香港译《数造传奇》，台湾译《天才无限家》）是一部於2015年上映的英國劇情傳記電影，改編自由罗伯特·卡尼格尔所著的1991年同名書籍。戴夫·帕托飾演一位數學家斯里尼瓦瑟·拉馬努金，而傑瑞米·艾恩斯則詮釋他的導師G·H·哈代。"
   },
   "premise": {
+    "en": "Srinivasa Ramanujan is one of the greatest mathematicians of our time. Raised in Madras, India, he enters the prestigious University of Cambridge in England during the First World War, where he develops numerous mathematical theories under the guidance of his professor, G. H. Hardy.",
     "fr": "Srinivasa Ramanujan est l'un des plus grands mathématiciens de notre temps. Élevé à Madras en Inde, il intègre la prestigieuse université de Cambridge en Angleterre pendant la Première Guerre mondiale et y développe de nombreuses théories mathématiques sous l'égide de son professeur G.H. Hardy."
   },
   "release_dates": [
@@ -381,6 +382,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

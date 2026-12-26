@@ -54,6 +54,7 @@
     "tr": "Jefferson in Paris, yönetmenliğini James Ivory'nin üstlendiği başrollerinde Nick Nolte ve Greta Scacchi'nin yer aldığı 1995 çıkışlı Fransa-ABD ortak yapımı sinema filmi."
   },
   "premise": {
+    "en": "A portrait of the life of Thomas Jefferson, the United States ambassador to the French court between 1785 and 1789. He is 41 when, in 1784, he arrives from Virginia with his eldest daughter, Patsy, and one of his slaves, James Hemings. His wife died two years earlier, and it is eight years since he drafted and signed the Declaration of Independence.",
     "fr": "Évocation de la vie de Thomas Jefferson, ambassadeur des États-Unis à la cour de France entre 1785 et 1789. Il a 41 ans quand, en 1784, il arrive de Virginie accompagné de sa fille aînée Patsy et d'un de ses esclaves, James Hemings. Sa femme est morte deux ans plus tôt, et huit ans auparavant il a rédigé et signé la Déclaration d'indépendance."
   },
   "release_dates": [
@@ -379,6 +380,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -49,6 +49,7 @@
     "sv": "Big Jake är en amerikansk westernfilm från 1971 i regi av George Sherman, med John Wayne, Richard Boone, Patrick Wayne och Christopher Mitchum i rollerna."
   },
   "premise": {
+    "en": "In Texas in 1909, John Fain's gang breaks into the McCandles estate and kidnaps Martha's grandson, Jake, for ransom. Sensing that the lawmen sent after the gang will fail, Martha calls for help from her husband, Jacob, from whom she has been separated for almost 10 years.",
     "fr": "En 1909, au Texas, le gang de John Fain s'introduit sur le domaine des McCandles et kidnappe contre rançon Jake, le petit-fils de Martha. Celle-ci, pressentant un échec des forces de police lancées à la poursuite du gang, appelle à l'aide son mari, Jacob, dont elle est séparée depuis presque 10 ans.",
     "pt": "O oeste selvagem já não é mais o mesmo, pois no ano de 1909 as incríveis máquinas, com seus motores, e as pistolas automáticas dividem trilhas e coldres com os cavalos e os velhos revólveres de tambor, porém, os bandidos agem da mesma maneira, matando e raptando inocentes."
   },
@@ -319,6 +320,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

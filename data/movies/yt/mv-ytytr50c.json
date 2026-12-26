@@ -56,6 +56,7 @@
     "sv": "Mysteriet Agatha (engelska: Agatha) är en brittisk dramafilm från 1979 i regi av Michael Apted. Filmen handlar om händelserna kring författaren Agatha Christies försvinnande 1926. I huvudrollerna ses Vanessa Redgrave, Dustin Hoffman och Timothy Dalton. Filmen hade premiär den 9 februari 1979 och fick överlag positiva recensioner från kritiker, som berömde produktionens värden och prestationer."
   },
   "premise": {
+    "en": "For 11 days in December 1926, Agatha Christie suddenly vanishes without a trace...",
     "fr": "Durant 11 jours en décembre 1926, Agatha Christie disparait soudainement sans laisser de traces..."
   },
   "release_dates": [
@@ -314,6 +315,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

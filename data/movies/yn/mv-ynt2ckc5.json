@@ -53,6 +53,7 @@
     "zh": "《KIMI》（英語：Kimi，星馬译《不义之城》，香港译《冷感酷女孩》，台湾译《声控》）是2022年上映的美国惊悚片，由史蒂文·索德伯格执导，大衛·柯普编剧、制片，佐伊·克拉维茨、麗塔·威爾遜主演。故事講述科技公司「杏仁核」的在家上班工作者安琪拉·柴尔玆，专门负责监视兼修正公司開發的智能音箱Kimi设备获得的数据流，但在某天意外被捲入一起暴力袭击事件，她必須設法將危及自己生命的犯人繩之以法。"
   },
   "premise": {
+    "en": "Angela Childs, a young woman with agoraphobia, has the job of analyzing data streams from the voice-controlled server KIMI during the Covid-19 pandemic. Her daily life is upended the day she learns of a violent crime, and she decides to confront her phobia to do what she believes is necessary.",
     "fr": "Une jeune femme atteinte d'agoraphobie, Angela Childs, a pour tâche d'analyser les flux de données du serveur à commande vocale KIMI durant la pandémie de Covid-19. Son quotidien est chamboulé le jour où elle prend connaissance d'un crime violent et va se décider à affronter sa phobie pour faire ce qu'elle juge nécessaire."
   },
   "countries": [
@@ -328,6 +329,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

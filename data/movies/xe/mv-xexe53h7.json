@@ -48,6 +48,7 @@
     "zh": "《终极面试》（英語：Exam，香港译《血聘》，台湾译《残酷考》）是一部2009年英国心理惊悚電影，由Simon Garrity與史都華·海澤丁編劇。本片导演是史都華·海澤丁，主演是科林·薩爾蒙、Chris Carey、吉米·米斯垂、路克·馬柏利、陳靜、Chuk Iwuji、John Lloyd Fillingham、寶莉安娜·麥金托許、Adar Beck和娜坦麗·考克斯。"
   },
   "premise": {
+    "en": "The candidates for an important position at one of the biggest companies in the world gather in a room to take a final exam. The test is simple, but at the same time confusing. Tension begins to rise as the candidates try to work out what to do.",
     "fr": "Des candidats soignent leur apparence pour passer un examen pour être embauché par une importante société. Un seul poste est proposé.",
     "pt": "Os candidatos para um cargo importante numa das maiores empresas do mundo se encontram uma sala para a realização de um exame final. O teste é simples, mas ao mesmo tempo confuso. Tensão começa a surgir enquanto os candidatos tentam descobrir o que fazer."
   },
@@ -270,6 +271,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

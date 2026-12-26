@@ -72,6 +72,7 @@
     "uk": "Оскар (англ. Oscar) — американський комедійний фільм 1991 року."
   },
   "premise": {
+    "en": "In New York in 1931, the gangster Angelo \"Snaps\" Provolone tries to go straight, but those around him have other ideas.",
     "fr": "À New York, en 1931, le gangster Angelo « Snaps » Provolone essaye de se ranger pour retrouver le bon chemin, mais son entourage ne l'entend pas de cette oreille."
   },
   "release_dates": [
@@ -411,6 +412,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

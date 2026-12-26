@@ -57,6 +57,7 @@
     "tr": "Ghosts of Mississippi, Rob Reiner tarafından yönetilen ve Alec Baldwin, Whoopi Goldberg ve James Woods'un oynadığı 1996 ABD yapımı biyografik hukuk drama filmidir. Hikâye, 1963 yılında sivil haklar aktivisti Medgar Evers'a suikast düzenlemekle suçlanan beyaz üstünlükçü Byron De La Beckwith'in 1994'teki davasının gerçek hikâyesine dayanıyor."
   },
   "premise": {
+    "en": "On June 12, 1963, Medgar Evers, a Black activist leader, is murdered outside his home by Byron De La Beckwith, a member of the Ku Klux Klan. Tried twice by all-white juries, De La Beckwith walks free. Twenty-five years later, the victim's widow, Myrlie Evers, is still fighting for justice and asks for the case to be reopened. Assistant prosecutor Bobby DeLaughter joins her cause and takes up the investigation again, despite the racism all around him.",
     "fr": "Le 12 juin 1963, Medgar Evers, leader activiste noir, est assassiné devant chez lui par un membre du Ku Klux Klan, Byron De La Beckwith. Jugé à deux reprises par des jurys blancs, ce dernier est acquitté. Vingt-cinq ans plus tard, la veuve de la victime, Myrlie Evers, lutte toujours pour que justice soit faite et demande la réouverture du dossier. L'assistant du procureur, Bobby DeLaughter, s'engage à ses côtés et reprend l'enquête malgré le racisme ambiant.",
     "pt": "Bobby DeLaughter, um jovem advogado, de posse de novas provas, tenta levar a julgamento Byron De La Beckwith, suspeito de ter assassinado o ativista negro Medgar Evers em 1963. Byron já fora levado às barras do tribunal por duas vezes, mas fora absolvido por júris compostos apenas por brancos. Agora, Bobby recebe a ajuda de Myrlie, viúva de Medgar."
   },
@@ -377,6 +378,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

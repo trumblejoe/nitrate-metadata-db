@@ -53,6 +53,7 @@
     "zh": "《壯志凌雲》（英語：The Spirit of St. Louis），1957年上映的美國電影。該片是查爾斯·林白的傳記電影，由比利·懷德執導，詹姆斯·史都華主演，片名取自林白挑戰飛越大西洋時所駕駛的座機──聖路易精神號──之名。"
   },
   "premise": {
+    "en": "Charles Lindbergh, a 25-year-old pilot, crosses the Atlantic Ocean alone on May 20 and 21, 1927.\n\nIt is the first nonstop flight from New York City, on the Atlantic coast of the United States, to Paris, France, and it lasts a total of 33 hours and 30 minutes in a single-engine plane. When the journey begins, the great majority of those who have heard of the venture do not believe it can succeed, as six pilots have already died attempting the crossing.",
     "fr": "Le 19 mai 1927, après une semaine d’attente en raison des pluies persistantes sur Long Island, le pilote Charles A. \"Slim\" Lindbergh tente de dormir dans un hôtel proche de Roosevelt Field, en vue de son vol transatlantique entre New York et Paris. Son ami Frank Mahoney garde la porte de sa chambre pour éloigner les journalistes. Incapable de trouver le sommeil, Lindbergh se remémore ses expériences passées comme pilote de courrier aérien.",
     "pt": "Este filme trata da travessia do oceano Atlântico, ocorrida entre os dias 20 e 21 de maio de 1927, por Charles Lindberg, um piloto de 25 anos, que realizou essa travessia sozinho.\n\nTendo este sido o primeiro voo sem escalas desde a cidade de Nova Iorque, na costa atlântica do Estados Unidos até Paris, na França. Esta viagem durou um total de 33 horas e 30 minutos. O avião utilizado foi um monomotor. Quando a viagem foi iniciada, a grande maioria das pessoas que tomaram conhecimento desta aventura não acreditavam no êxito da mesma, visto que seis pilotos já haviam morrido ao tentarem esta travessia."
   },
@@ -333,6 +334,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

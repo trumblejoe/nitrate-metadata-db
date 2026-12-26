@@ -37,6 +37,7 @@
     "sv": "Duplicate är en indisk actionkomedi från 1998."
   },
   "premise": {
+    "en": "Bablu is a young cook looking for a job when chance brings him to Sonia, the banquet manager at a grand hotel. She hires him, and a new life begins for Bablu, all the more so as he is far from indifferent to Sonia's charms.",
     "fr": "Bablu est un jeune cuisinier à la recherche d’un emploi, le hasard le met sur la route de Sonia la responsable des banquets dans un grand hôtel. Elle l’engage et c'est là que commence une nouvelle vie pour Bablu, d’autant que Sonia ne le laisse pas insensible."
   },
   "release_dates": [
@@ -261,6 +262,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

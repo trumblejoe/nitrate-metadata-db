@@ -134,6 +134,7 @@
     "zh": "《生死時速續集》（英語：Speed 2: Cruise Control）是1997年上映的美國驚險動作類電影，導演是简·德·邦特，由珊卓·布拉克和祖遜·柏積主演。"
   },
   "premise": {
+    "en": "Annie Porter is now engaged to another police officer, Alex Shaw. The couple decide to take a romantic Caribbean cruise aboard the liner Seabourn Legend. As luck would have it, the ship falls into the hands of a computer genius who reprograms its autopilot. Alex sets out to foil the hijacker's plans and get the passengers out of danger.",
     "fr": "Annie Potter est désormais fiancée à un autre policier, Alex Shaw. Ils décident de faire une croisière romantique dans les Caraïbes sur le paquebot Seabourn Legend. Pas de chance, le navire tombe aux mains d'un génie informatique qui modifie la programmation du pilote automatique. Alex tente alors de déjouer les plans du pirate et de mettre les passagers hors de danger."
   },
   "runtime_minutes": 121,
@@ -468,6 +469,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

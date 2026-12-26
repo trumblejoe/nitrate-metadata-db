@@ -71,6 +71,7 @@
     "zh": "《母亲》(俄語：Мать，英語：Mat或Mother)，1926年苏联电影，片长90分钟，俄语黑白无声片，导演伏塞沃洛德·普多夫金，由尼古拉·巴塔洛夫主演。"
   },
   "premise": {
+    "en": "In the winter of 1905, during the Russian Revolution, a woman, the Mother, is forced to take sides in a strike. She must choose between her loyalty to her husband, bribed by the bosses for his support, and her beloved son, a worker who sympathizes with the strikers' cause.",
     "fr": "Durant l'hiver 1905, lors de la Révolution russe, une femme — la Mère —, forcée de prendre parti lors d'une grève, doit choisir entre la fidélité qu'elle éprouve pour son mari, corrompu par les patrons afin d'obtenir son soutien, et son fils bien-aimé, un travailleur qui sympathise pour la cause des grévistes."
   },
   "runtime_minutes": 88,
@@ -327,6 +328,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -85,6 +85,7 @@
     "uk": "«Гіркі сльози Петри фон Кант» (нім. Die bitteren Tränen der Petra von Kant) — німецький фільм-драма 1972 року, поставлений режисером Райнером Вернером Фассбіндером за його сценарієм, написаним на основі власної п'єси. Прем'єра стрічки відбулася 22 липня 1972 року на 22-му Берлінському міжнародну кінофестивалі, де вона брала участь в основній конкурсній програмі та змагалася за головний приз — «Золотого ведмедя»."
   },
   "premise": {
+    "en": "Petra von Kant is a famous fashion designer. Widowed by her first husband and divorced from her second, Petra lives with Marlene, a designer and assistant whom she delights in mistreating and humiliating like a slave. She then falls for Karin, a beautiful young woman of humbler origins, whom she invites to share her apartment and benefit from her connections to launch a modeling career.",
     "fr": "Petra von Kant est une célèbre créatrice de mode. Veuve de son premier mari et divorcée du deuxième, Petra habite avec Marlene, styliste et assistante qu'elle se plaît à maltraiter et humilier comme son esclave. Elle s'éprend alors de Karin, une belle jeune femme d'origine plus modeste à qui elle propose de partager son appartement et de bénéficier de ses appuis pour se lancer dans le mannequinat."
   },
   "runtime_minutes": 124,
@@ -320,6 +321,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

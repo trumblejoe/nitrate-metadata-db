@@ -72,6 +72,7 @@
     "zh": "《异种》（英語：Species），1995年在美国上映的科幻电影，由罗杰·唐纳森导演，班·金斯利、佛瑞斯·惠特克、娜塔莎·韓絲翠和麥可·麥德森等人主演。"
   },
   "premise": {
+    "en": "As part of the SETI program, scientists on Earth send out signals such as the Arecibo message, containing information about the planet and its inhabitants, in the hope of discovering life beyond our world. After receiving signals of extraterrestrial origin explaining how to create an inexhaustible fuel, along with a sample of alien DNA and instructions for combining it with that of humans, the scientists conclude that these aliens are friendly.",
     "fr": "Dans le cadre du programme SETI, les scientifiques terrestres envoient des signaux, tels que le message d’Arecibo, contenant des informations sur la Terre et ses habitants, dans l’espoir de découvrir des formes de vie au-delà de notre planète. Après avoir reçu des signaux d’origine extraterrestre expliquant comment créer un carburant inépuisable, ainsi qu’un échantillon d’ADN extraterrestre accompagné d’instructions pour le combiner avec celui des humains, les scientifiques en concluent que ces extraterrestres sont bienveillants.",
     "pt": "Cientistas enviam mensagens para o espaço e recebem de volta uma sequência de DNA e instruções sobre como devem combiná-la com a genética humana. Eles então criam um ser alienígena, que aparenta ser uma menina, e que se desenvolve rapidamente. Quando os cientistas recebem uma ordem para matar a criança, ela foge do laboratório e se transforma numa bela mulher que deseja acasalar rapidamente para proliferar a sua espécie."
   },
@@ -390,6 +391,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

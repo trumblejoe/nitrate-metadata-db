@@ -47,6 +47,7 @@
     "sv": "Alice i Underlandet (engelska: Alice's Adventures in Wonderland) är en brittisk musikalfilm från 1972 i regi av William Sterling. Filmen är baserad på Lewis Carrolls böcker Alice i Underlandet (1865) och Alice i Spegellandet (1871). I rollerna märks bland andra Michael Hordern, Roy Kinnear, Spike Milligan, Dudley Moore, Ralph Richardson, Peter Sellers och huvudrollen Alice spelas av Fiona Fullerton. Filmen erhöll två BAFTA Awards, för bästa foto och bästa kostym."
   },
   "premise": {
+    "en": "Alice is out boating with her two sisters and her two friends. At one point, while everyone is resting in a meadow, she catches sight of a white rabbit.",
     "fr": "Alice est sortie en barque avec ses deux sœurs et ses deux amis. À un moment, alors que tout le monde se repose dans une prairie, elle aperçoit un lapin blanc."
   },
   "runtime_minutes": 101,
@@ -269,6 +270,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

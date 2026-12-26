@@ -79,6 +79,7 @@
     "sv": "De färdas om natten är en amerikansk film från 1940 i regi av Raoul Walsh."
   },
   "premise": {
+    "en": "Brothers Joe and Paul are independent truck drivers who haul fruit and vegetables to the city's markets. Paul, frustrated at being unable to find a decent job to support his wife Pearl, keeps working alongside his brother in the hope of starting a business of their own. Lana Carlsen, the wife of the owner of a fleet of trucks, has been in love with Joe for years. To be with him, Lana kills her husband by carbon monoxide poisoning, but she is rejected, as Joe falls in love with Cassie Hartley, a waitress. Lana then tries to pin her husband's murder on Joe.",
     "fr": "Joe et Paul Fabrini, deux frères, sont des routiers indépendants qui travaillent dans la région de San Francisco. Ils ont du mal à payer leurs créanciers mais Joe ne veut pas abandonner, alors que Paul voudrait rester plus souvent avec sa femme Pearl. Lorsqu'Ed Carlsen, propriétaire d'une compagnie de transport, offre du travail à Joe, celui-ci refuse et Paul en fait autant par loyauté envers son frère. Une nuit, alors qu'ils sont sur le point d'avoir fini de payer leur camion, Paul tombe de sommeil au volant.",
     "pt": "Os irmãos Joe (George Raft) e Paul (Humphrey Bogart) são motoristas de caminhão independentes que transportam frutas e legumes para os mercados da cidade. Paul, frustrado por não estar conseguindo arrumar um emprego decente para sustentar sua esposa Pearl (Gale Page), continua trabalhando ao lado de seu irmão, na esperança de abrir um negócio próprio. Lana Carlsen (Ida Lupino), a mulher do proprietário de uma frota de caminhões, é apaixonada por Joe há anos. Para conseguir ficar com o caminhoneiro, Lana mata o marido por envenenamento por monóxido de carbono, mas é rejeitada, pois Joe se apaixona por Cassie Hartley (Ann Sheridan), uma garçonete. Lana, então, tenta acusar Joe pelo assassinato do marido."
   },
@@ -354,6 +355,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

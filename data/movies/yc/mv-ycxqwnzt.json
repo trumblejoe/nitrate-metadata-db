@@ -110,6 +110,7 @@
     "sv": "Hämndens timme (engelska: The Gunfighter) är en amerikansk västernfilm från 1950 i regi av Henry King, med Gregory Peck, Helen Westcott, Millard Mitchell och Jean Parker i rollerna."
   },
   "premise": {
+    "en": "The famous pistol shooter Jimmy Ringo is trying, at 35, to escape the problems that come with his reputation as the fastest gun in the West. However, when the brash Eddie deliberately provokes an incident and tries to shoot him, Ringo has no choice but to kill him. Ringo is advised to leave town, because the dead man has three brothers who will surely seek revenge. The brothers pursue him, but he takes them by surprise, disarms them and drives off their horses.",
     "fr": "Fameux tireur au pistolet Jimmy Ringo (Gregory Peck) tente, à 35 ans, d'échapper aux problèmes qui vont avec sa réputation de plus rapide tireur de l'Ouest. Cependant, quand l'outrecuidant Eddie (Richard Jaeckel) crée délibérément un incident et tente de lui tirer dessus, Ringo n'a pas d'autre choix que de le tuer. Ringo est avisé de quitter la ville car le mort a trois frères qui à coup sûr chercheront à se venger. Les frères le poursuivent mais il les prend par surprise, les désarme et fait fuir leurs chevaux.",
     "pt": "Jimmy Ringo é um famoso pistoleiro com fama de \"rápido no gatilho\". Em 1880 ele pára em Cayene, uma pequena cidade do Oeste, para ver o filho e a mãe dele. Ringo conhecia o delegado da cidade, que o protege dos locais, mas logo um homem vingativo e competidores ao topo de \"Gatilho mais rápido do Oeste\", lhe armam emboscadas e o desafiam constantemente para duelos."
   },
@@ -390,6 +391,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

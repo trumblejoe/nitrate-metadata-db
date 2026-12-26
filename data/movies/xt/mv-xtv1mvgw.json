@@ -45,6 +45,7 @@
     "sv": "Luther är en tysk långfilm från 2003 i regi av Eric Till, med Joseph Fiennes, Alfred Molina, Jonathan Firth och Claire Cox i rollerna."
   },
   "premise": {
+    "en": "Caught in a terrible storm and trying to escape it, Martin Luther promises to become a monk if God lets him survive. As a monk, he goes to Rome to deliver a priest's letters and sees how corrupt the city has become. He buys an indulgence for his grandfather, Hendrick Luther, and is told: \"Hendrick will be freed from purgatory and enter the gates of heaven.\" Realizing that things shouldn't be this way, he returns to Germany to talk to the priest, who sends him to Wittenberg to earn a doctorate in theology, believing that there Martin will be able to \"change minds and open eyes\". Martin goes to confession often and constantly questions himself. He leads people to see things differently, such as the burial of a child who died by suicide outside consecrated ground, and he preaches in a church, telling everyone how his views of God have changed.",
     "fr": "Martin Luther essaie d'échapper à une terrible tempête. Il promet de devenir moine si Dieu le laisse survivre. Le moine se rend à Rome pour livrer les lettres d'un prêtre et voit comment la Rome corrompue est devenue. Il achète une indulgence pour son grand-père Hendrick Luther. On lui dit : « Hendrick sera libéré du purgatoire et entrera dans les portes du ciel ». Il se rend compte que les choses ne devraient pas être ainsi et retourne en Allemagne pour parler au prêtre. Le prêtre l'envoie à Wittenberg pour faire un doctorat en théologie. Le prêtre croit que Martin sera capable de «changer d'avis et d'ouvrir les yeux» à Wittenberg. Martin va souvent à la confession et se remet en question perpétuellement. Il rend la société à percevoir les choses différemment, comme l'enterrement d'un enfant suicidaire en dehors des terres sacrées et il prêche dans une église et raconte à chacun comment ses vues envers Dieu ont changé.",
     "pt": "Martinho Lutero, ainda jovem, vive uma experiência transformadora ao enfrentar uma violenta tempestade durante uma visita à casa de seus pais. Aterrorizado pelos raios, ajoelha-se e pede a Santa’ana por proteção, fazendo a promessa de dedicar a sua vida a Deus como padre. Cumprindo seu voto, ingressa na vida religiosa e inicia sua formação como padre. No entanto, sua trajetória o conduz muito além de sua intenção inicial: profundamente inquieto com práticas da igreja Católica que julga incompatíveis com as Escrituras, Lutero passa a questionar abertamente a venda de indulgências e outras formas de corrupção clerical. Esses conflitos, fundamentados em sua interpretação bíblica, desencadeiam uma nova era de fé,  surgindo portanto a Reforma Protestante, no século XVI, ao qual Martinho Lutero rompe com a Igreja Católica e passa a lutar por uma instituição mais voltada para Deus, com menos poder e livre da corrupção."
   },
@@ -327,6 +328,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

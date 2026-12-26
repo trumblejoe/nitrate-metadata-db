@@ -76,6 +76,7 @@
     "zh": "《最后的兵团》（英語：The Last Legion），2007年4月6日在英国上映的古装史诗片，导演道格·莱夫，电影讲述了皇帝奥古斯都在罗马卫队统帅奥勒留等人和第九军团的帮助下，由罗马转战大不列颠的一段传奇。"
   },
   "premise": {
+    "en": "In 476 AD, the Western Roman Empire is on the verge of collapse, threatened by the arrival of the Goths from the East. In an empire consumed by war, Orestes, the last master of Rome, has his son Romulus Augustus crowned. The ten-year-old boy is placed under the protection of the commander Aurelius, but he and his men are powerless against the attack of Odoacer, chief of the Goths. Rome is defeated and the young emperor is captured.",
     "fr": "En 476 après Jésus-Christ, à l'aube de la chute de l'Empire romain d'Occident, menacé par l'arrivée des Goths venus de l'Est. Dans un empire en pleine guerre, Oreste, dernier maître de Rome, fait couronner son fils, Romulus Augustus. Celui-ci, âgé de dix ans, est placé sous la protection du commandant Aurelius, mais lui et ses hommes ne peuvent rien contre l'attaque d'Odoacre, chef des Goths. Rome est vaincue et le jeune empereur est capturé."
   },
   "release_dates": [
@@ -455,6 +456,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

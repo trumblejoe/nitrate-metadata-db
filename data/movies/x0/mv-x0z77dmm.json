@@ -55,6 +55,7 @@
     "vi": "Pharaoh (tiếng Ba Lan: Faraon) là bộ phim lịch sử Ai Cập cổ của Ba Lan, do Jerzy Kawalerowicz đạo diễn, quay từ 1962 cả ở châu Âu, Á và Phi, và công chiếu năm 1966, dựa theo tiểu thuyết nổi tiếng của Bolesław Prus. Phim được đề cử giải Oscar phim tiếng nước ngoài hay nhất, và công chiếu tại Liên hoan phim Cannes- đề cử giải Cành cọ vàng, và giành giải thưởng nhà nước Ba Lan. Phim thu hút hơn 9,4 triệu lượt người xem năm 1966 tại Ba Lan, bộ phim ăn khách nhất năm."
   },
   "premise": {
+    "en": "The film depicts the scheming of conservative priests and high priests against the new monarch, Ramses XIII, who is too progressive for their liking, and whom they will eventually eliminate by playing on the credulity of the people.",
     "fr": "Ce film décrit les manipulations de prêtres et hauts-prêtres conservateurs à l'encontre du nouveau monarque Ramsès XIII, trop progressiste à leurs yeux, et qu'ils finiront par éliminer en jouant de la crédulité populaire."
   },
   "runtime_minutes": 180,
@@ -337,6 +338,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

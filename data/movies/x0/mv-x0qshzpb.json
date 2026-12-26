@@ -67,6 +67,7 @@
     "zh": "《科学怪人大战狼人》（英語：Frankenstein Meets the Wolf Man）是1943年由环球影业发行的一部恐怖片，小朗·钱尼饰演狼人， 贝拉·卢戈西饰演弗兰肯斯坦的怪物。"
   },
   "premise": {
+    "en": "Larry Talbot, a werewolf, frees Frankenstein's monster from a block of ice.",
     "fr": "Larry Talbot, un loup garou délivre le monstre de Frankenstein dans un bloc de glace."
   },
   "release_dates": [
@@ -340,6 +341,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

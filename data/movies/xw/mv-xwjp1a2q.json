@@ -59,6 +59,7 @@
     "uk": "Флінстоуни (англ. The Flintstones) — американський сімейний кінофільм за мотивами однойменного мультсеріалу."
   },
   "premise": {
+    "en": "The trials and tribulations of Fred and Wilma Flintstone and Barney and Betty Rubble, two couples who are friends and neighbors in a prehistoric suburb.",
     "fr": "Les tribulations de Fred et Wilma Pierrafeu et de Barney et Betty Laroche, deux couples d'amis voisins qui vivent dans une banlieue au temps de la préhistoire."
   },
   "release_dates": [
@@ -500,6 +501,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

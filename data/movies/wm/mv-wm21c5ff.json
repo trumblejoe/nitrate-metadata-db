@@ -71,6 +71,7 @@
     "zh": "《活火熔城》（英語：Volcano）是美國一部災難電影，由二十世紀福斯製作，於1997年公映。"
   },
   "premise": {
+    "en": "An earthquake strikes Los Angeles. Mike Roark, director of the city's Office of Emergency Management, insists on returning to work, even though he promised his ex-wife he would take time off while their thirteen-year-old daughter Kelly visits him. His deputy, Emmit Reese, notes that the quake has caused no major damage, although seven utility workers have been burned to death in an underground storm drain in MacArthur Park. Public works officials insist it was merely a freak accident, but Mike wants to shut down the subway's Red Line. Construction foreman Stan Olber, who sees no threat to the trains, disregards Mike's decision. Mike then heads into the drains with Gator Harris to investigate, and the two are nearly burned to death when gas suddenly floods the pipe. Geologist Amy Barnes of CIGS believes a volcano may be forming beneath the city, but Mike cannot take action without proof.",
     "es": "Un desastre de inimaginables proporciones amenaza la ciudad de Los Ángeles. Un terremoto y un intenso calor que emana del subsuelo anuncian, sin lugar a dudas, la erupción de un volcán, lo que causaría una situación de caos sin precedentes en la ciudad. Mike Roark, director de la oficina de gestión de emergencias, con la ayuda de una geóloga, la doctora Amy Barnes, intentará controlar la situación para evitar que el pánico se extienda.",
     "fr": "Un séisme frappe Los Angeles. Mike Roark, directeur du Bureau d'administration d'urgence de la ville de Los Angeles, tient à revenir au travail, bien qu'il ait promis à son ex-femme qu'il prendrait des vacances pendant que sa fille Kelly de treize ans lui rend visite. Son adjoint, Emmit Reese, note que le tremblement de terre n'a provoqué aucun dommage important, bien que sept ouvriers souterrains aient été brûlés à mort dans une canalisation souterraine à MacArthur Park. En dépit de l'insistance des travaux publics qu'il s'agissait juste d'un accident exceptionnel, Mike veut arrêter le métro de la ligne rouge. Le contremaître de chantiers, Stan Olber, sentant qu'il n'y a aucune menace pour les trains, ne tient pas compte de la décision de Mike. Ce dernier part alors avec Gator Harris dans les canalisations pour enquêter. C'est alors qu'ils sont presque brûlés à mort quand le gaz inonde subitement la canalisation. La géologue Amy Barnes, de CIGS, croit qu'un volcan peut se former sous la ville, mais Mike ne peut pas prendre des mesures sans preuve."
   },
@@ -427,6 +428,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

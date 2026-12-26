@@ -96,6 +96,7 @@
     "uk": "Хіба що небеса знають, містер Еллісон (англ. Heaven Knows, Mr. Allison) — воєнний фільм 1957 року, знятий з використанням технологій DeLuxe Color та CinemaScope, про двох людей, які під час Другої світової війни опинилися на окупованому японцями острові в Тихому океані ."
   },
   "premise": {
+    "en": "In the South Pacific in 1944, during World War II, U.S. Marine Corporal Allison is aboard a submarine when the Japanese attack, leaving him unconscious and adrift at sea in a life raft. He reaches an uninhabited island 500 km north of Fiji. Coming upon a village in ruins, he meets a nun, Sister Angela, who has been there for four days after fleeing a Japanese invasion. The two become friends and start building a raft, but their work is interrupted by the arrival of Japanese troops. They hide in a cave until the Japanese leave for a naval battle nearby. Allison hopes that the Allies have won the fight and waits for his comrades to land, but they never come. Frustrated and angry, he frightens Angela by telling her that they could be there for years.",
     "fr": "Pendant la Deuxième Guerre mondiale, rescapé du naufrage de son sous-marin, le caporal Allison, un marine, échoue en canot de sauvetage sur une île du Pacifique où ne reste que sœur Angela, seule survivante d’une congrégation religieuse. Leur relation va évoluer au fil des événements, notamment lors de leur promiscuité dans une grotte, contraints d’y demeurer cachés lorsque les Japonais prennent possession de l’île après l’avoir bombardée.",
     "pt": "No sul do Pacífico em 1944, durante a Segunda Guerra Mundial, o fuzileiro naval dos Estados Unidos cabo Allison era tripulante de um submarino quando houve um ataque dos japoneses, o que o deixou desacordado e perdido no mar dentro de um bote salva-vidas. Ele chega a uma ilha desabitada a 500 km ao norte das Fiji. Ao encontrar uma aldeia em ruínas ele conhece a freira irmã Angela, que estava ali havia quatro dias, fugindo de uma invasão japonesa. Os dois ficam amigos e iniciam a construção de uma jangada, mas o trabalho é interrompido pela chegada de tropas japonesas. Se escondem numa caverna até que os japoneses partem para uma batalha naval perto dali. Allison espera que a luta tenha sido vencida pelos aliados e aguarda o desembarque dos companheiros mas isso não acontece, deixando-o frustrado e em sua raiva assusta Angela ao dizer que poderão ficar ali durante anos."
   },
@@ -320,6 +321,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

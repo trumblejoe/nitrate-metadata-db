@@ -76,6 +76,7 @@
     "zh": "《關鍵公敵》（英語：Mercy）是一部2026年美國科幻驚悚片，由提默·貝克曼比托夫執導，馬可·范貝爾（Marco van Belle）編劇，克里斯·普瑞特、蕾貝卡·弗格森和安娜貝爾·瓦莉絲主演；貝克曼比托夫也與查爾斯·羅文共同擔任監製。電影背景設定於未來社會，講述一名警探因涉嫌謀殺妻子而接受審判，有90分鐘的時間向先進人工智慧法官證明自己的清白，否則人工智慧法官將決定他的命運。"
   },
   "premise": {
+    "en": "In the near future, faced with a surge in crime, the city of Los Angeles has adopted a new justice system based on artificial intelligence, known as Mercy. Under this system, every defendant is presumed guilty and has 90 minutes to prove their innocence, with access during that time to a vast amount of information: evidence, audio and video recordings, computer files and other material stored on the city's cloud. Those who fail are sentenced to death and executed on the spot.",
     "es": "En Los Ángeles de 2029, el detective Chris Raven (Chris Pratt) es juzgado por el asesinato de su esposa. Tiene 90 minutos para demostrar su inocencia ante la juez de inteligencia artificial avanzado que una vez defendió, antes de que esta determine su destino.",
     "fr": "Dans un futur proche, face à une recrudescence de la criminalité, la ville de Los Angeles s'est dotée d'un nouveau système judiciaire basé sur l'intelligence artificielle, dénommé Mercy. Dans le cadre de ce système, chaque prévenu est présumé coupable, et dispose de 90 minutes pour prouver son innocence, ayant durant ce laps de temps accès à un grand nombre d'informations, pièces à convictions, enregistrements audio et vidéo, fichiers informatiques et autres éléments stockés sur le cloud informatique de la ville. En cas d'échec, le prévenu est condamné à mort et exécuté sur-le-champ.",
     "pt": "Ambientado em um futuro próximo, um detetive acusado de assassinar sua esposa tem 90 minutos para provar sua inocência a um juiz de IA avançado."
@@ -389,6 +390,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"
