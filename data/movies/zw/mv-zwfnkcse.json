@@ -72,6 +72,7 @@
     "zh": "《套利交易》（英語：Arbitrage，香港译《收购风云》，台湾译《情欲华尔街》）是一部2012年尼古拉斯·杰雷基导演的美国驚悚电影，主演有李察·基爾、蘇珊·莎朗頓、添·羅夫和布里特·马灵。"
   },
   "premise": {
+    "en": "Robert Miller (Richard Gere) is a millionaire on the verge of selling his company to a big bank, and he wants to do it as fast as possible to keep a fraud of his from being exposed. At the same time, he divides his attention between his \"perfect family\" and his mistress (Laetitia Casta). When he falls asleep at the wheel and crashes his car, Miller finds himself in an unexpected situation. His mistress, who was with him, dies, and he ends up leaving the scene of the accident.",
     "fr": "Robert Miller, sexagénaire magnat de la finance, gère un fonds d'arbitrage avec sa fille Brooke. Il est sur le point de vendre afin d'en tirer un bon bénéfice. L'acheteur potentiel a demandé l'avis d'un cabinet d'audit. Miller, sachant que l'on risque de découvrir un énorme trou dans sa comptabilité, s'est fait prêter cette somme le temps que l'audit ait rendu son verdict.",
     "pt": "Robert Miller (Richard Gere) é um milionário que está prestes e vender sua companhia para um grande banco e deseja fazer isso da forma mais rápida possível, para evitar que uma fraude sua seja revelada. Ao mesmo tempo, divide suas atenções entre sua \"família perfeita\" e sua amante (Laetitia Casta). Ao sofrer um acidente de carro após dormir ao volante, Miller se vê em uma situação inesperada. A amante, que lhe acompanhava, morre e ele acaba abandonando o local do acidente."
   },
@@ -420,6 +421,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

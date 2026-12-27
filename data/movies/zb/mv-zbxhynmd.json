@@ -63,6 +63,7 @@
     "zh": "《迫在眉梢》（英語：John Q.）是一部於2002年上映的美國電影。丹泽尔·华盛顿主演。電影場景是在多倫多和哈密尔顿取景拍攝，故事背景发生在芝加哥。"
   },
   "premise": {
+    "en": "John Quincy Archibald is a devoted father and husband. One day his son, Mike, is suddenly taken ill during a baseball game and rushed to the hospital, where he is diagnosed with an enlarged heart. The only treatment would be a heart transplant, but John and his wife discover that their health insurance, an HMO plan, doesn't cover the procedure. In desperation, the family does everything it can to raise the money for the operation, but despite many donations from friends and acquaintances, and selling a good part of their belongings, the amount isn't enough to put Mike's name on the recipient list.",
     "fr": "John Quincy Archibald a toujours veillé sur sa femme et Michael, son fils de 9 ans. Le jour où ce dernier est emmené d'urgence à l'hôpital à la suite d'un malaise, tout l'univers de John bascule. Pour avoir une chance de survivre, l'enfant doit subir une transplantation cardiaque et l'assurance ne couvrira pas les frais de l'opération. Désespéré, John décide de prendre l'hôpital en otage.",
     "pt": "John Quincy Archibald (Denzel Washington) é um pai e marido dedicado. Um dia seu filho, Mike, tem um mal súbito durante um jogo de baseball e é levado às pressas ao hospital onde é diagnosticado com cardiomegalia. O único tratamento seria um transplante de coração, porém John e sua esposa descobrem que seu seguro de saúde (do tipo HMO) não cobre o procedimento. Em desespero, a família faz tudo que pode para conseguir o dinheiro para a cirurgia, mas apesar de várias doações de amigos e conhecidos e de vender boa parte de seus pertences, a quantia não é suficiente para incluir o nome de Mike na lista de receptores."
   },
@@ -409,6 +410,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

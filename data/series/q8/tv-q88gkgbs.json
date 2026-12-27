@@ -54,6 +54,7 @@
     "tr": "Afacan Dennis (Özgün adı: Dennis the Menace), küçük yaştaki Dennis Mitchell yorulmak bilmez yardım sever bir karakterdir. Komşuları Bay Wilson'ı çok sever ve en yakın yakın arkadaşı olarak görür, ama sakarlığı yüzünden Bay Wilson'ın başına kötü olaylar gelir. Türkiye'de başta Fox Kids olmak üzere birçok farklı kanalda yayınlanmıştır."
   },
   "premise": {
+    "en": "Dennis, an extremely mischievous little boy of about ten, spends his time getting into trouble. His neighbour, Mr. Wilson, is his favourite victim. Each episode contains three stories.",
     "fr": "Denis, un garçonnet extrêmement malicieux d'une dizaine d'années, passe son temps à faire des bêtises. Son voisin, Monsieur Wilson (Martin dans la version française), est sa victime favorite. Chaque épisode contient trois histoires."
   },
   "type": "scripted",
@@ -1556,6 +1557,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -60,6 +60,7 @@
     "uk": "«Вартові галактики» (англ. Guardians of the Galaxy) — американський анімаційний телесеріал, заснований на однойменній команді коміксів Marvel та спродюсований Marvel Television і Marvel Animation. Прем'єра телесеріалу відбудеться 26 вересня 2015 року на каналі Disney XD як частина блоку всесвіту Marvel."
   },
   "premise": {
+    "en": "Peter Quill (alias Star-Lord), Rocket, Gamora, Groot and Drax the Destroyer are the Guardians of the Galaxy. They discover the existence of a powerful artifact, the Cosmic Seed, a fearsome weapon that can create a new universe. Its immense power is coveted by many, including the evil Thanos. The map to the Cosmic Seed is hidden in an object called the Spartax CryptoCube. To protect the galaxy, they must find the artifact while keeping it out of the hands of numerous enemies such as Thanos, Ronan the Accuser, Nebula, Yondu's Ravagers, Korath the Pursuer and others.",
     "fr": "Peter Quill (alias Star-Lord), Rocket, Gamora, Groot et Drax le Destructeur forment les Gardiens de la Galaxie. Ils découvrent l'existence d'un puissant artéfact, la graine cosmique, une arme redoutable qui peut créer un nouvel univers. Son immense pouvoir est convoité par de nombreuses personnes, dont le maléfique Thanos. La carte de la Graine Cosmique est cachée dans un objet nommé le CryptoCube de Spartax. Pour protéger la galaxie, Ils vont devoir trouver cet artefact tout en empêchant de nombreux ennemis tels que Thanos, Ronan l'Accusateur, Nébula, les Ravageurs de Yondu ou Korath le Poursuiveur et d'autres de s'en emparer."
   },
   "type": "scripted",
@@ -3793,6 +3794,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

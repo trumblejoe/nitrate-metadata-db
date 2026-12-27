@@ -48,6 +48,7 @@
     "zh": "《謀殺犯的形成》（英語：Making a Murderer）是由 Laura Ricciardi 和 Moira Demos 編導的美國真實犯罪紀錄片影集，於2015年12月18日在 Netflix 播出。"
   },
   "premise": {
+    "en": "Filmed over ten years, this documentary thriller follows the story of Steven Avery, an American who spent 18 years in prison for sexual assault before being cleared by a DNA test, and who was then accused of killing Teresa Halbach two years after his release. His defence at the second trial pointed in particular to the obvious, and acknowledged, conflict of interest of the county police department that led the investigation, against which Avery was taking legal action for misconduct in the first case.\n\nThe documentary also follows the story of Brendan Dassey, accused and found guilty of being an accomplice to the murder.",
     "fr": "Filmé sur dix ans, ce thriller documentaire suit l'histoire de Steven Avery, citoyen américain qui a passé 18 ans en prison pour agression sexuelle (avant d'être innocenté par un test ADN), avant d'être accusé d'avoir tué Teresa Halbach deux ans après sa sortie de prison. Sa défense lors du second procès a notamment invoqué le conflit d'intérêts évident (et reconnu) dans lequel se trouvait le département de police du comté ayant mené l'enquête, département qui était poursuivi pénalement par Avery pour mauvaise conduite dans la première affaire.\n\nLe documentaire suit également l'histoire de Brendan Dassey, accusé et reconnu coupable d'être complice du meurtre."
   },
   "type": "documentary",
@@ -1253,6 +1254,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

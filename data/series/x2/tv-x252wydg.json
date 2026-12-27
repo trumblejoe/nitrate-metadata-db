@@ -33,6 +33,7 @@
     "uk": "Інспектор Деррік (нім. Derrick) — культовий німецький детективний телесеріал з Горстом Таппером та Фріцом Веппером в головних ролях. Транслювався більш ніж в ста країнах світу. Перший показ на батьківщині відбувався з 1974 по 1978 по неділях, а з 1978 по 1998 — по п'ятницях."
   },
   "premise": {
+    "en": "This crime series follows the investigations of Inspector Stephan Derrick and his assistant Harry Klein in the city of Munich. They take on various types of cases, notably deaths by murder and conspiracies.",
     "fr": "Cette série policière met en scène les enquêtes de l'inspecteur Stephan Derrick et de son adjoint Harry Klein dans la ville de Munich. Divers types d'enquêtes y sont entrepris, notamment des cas de mort par assassinat ou encore de complot."
   },
   "type": "scripted",
@@ -33431,6 +33432,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

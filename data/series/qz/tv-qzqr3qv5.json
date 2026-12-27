@@ -45,6 +45,7 @@
     "sv": "Flipper är en amerikansk äventyrs-TV-serie som handlar om delfinen Flipper (ett öresvin), samt parkväktaren Ranger Porter Ricks och hans två söner Sandy 15 år och Bud 10 år. Serien utspelar sig på Miami Seaquarium i Florida."
   },
   "premise": {
+    "en": "The adventures of the Ricks family: the father, Porter, who is in charge of the Coral Key marine park in Florida, and his two sons, Sandy and Bud. But the real hero of the series is Flipper, a bottlenose dolphin tamed by Bud, who comes to the aid of swimmers in trouble and people lost at sea.",
     "fr": "Les aventures de la famille Ricks : le père, Porter, responsable du parc aquatique Coral Key en Floride et ses deux fils, Sandy et Bud. Mais le véritable héros de la série est Flipper, un grand dauphin apprivoisé par Bud, qui vient en aide aux nageurs en difficulté ou aux naufragés."
   },
   "type": "scripted",
@@ -4470,6 +4471,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

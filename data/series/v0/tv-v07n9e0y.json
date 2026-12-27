@@ -82,6 +82,7 @@
     "zh": "《从地球到月球》（英語：From the Earth to the Moon）是美国HBO公司制作的十二集电视短剧，由朗·霍华德（Ron Howard）、布赖恩·格雷泽（Brian Grazer）、汤姆·汉克斯（Tom Hanks）和迈克尔·博斯蒂克（Michael Bostick）制片。本剧讲述了上世纪60年代至70年代初美国国家航空航天局的阿波罗计划，以其高度的真实性和出色的特技而广受好评。"
   },
   "premise": {
+    "en": "From the Earth to the Moon recounts the key events of the Apollo space programme during the 1960s and early 1970s.",
     "fr": "De la Terre à la Lune retrace les événements marquants du programme spatial Apollo pendant les années 1960 et le début des années 1970."
   },
   "type": "miniseries",
@@ -649,6 +650,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

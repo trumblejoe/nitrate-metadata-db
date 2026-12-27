@@ -71,6 +71,7 @@
     "uk": "Галактичний футбол (англ. Galactik Football) — французький анімаційний серіал."
   },
   "premise": {
+    "en": "In the distant future, the peoples of the galaxy have acquired the ability to use energies known as \"Flux\", which give them devastating powers. After a conflict over control of the Flux, its use was banned in every field but one: a sporting competition called Galactik Football, which became the most spectacular sport of all. But 15 years before the events of the series, the planet Akillian suffered a catastrophe that cost it its Flux, known as \"the Breath\".",
     "fr": "Dans un futur lointain, les peuples de la galaxie ont acquis la capacité d'utiliser des énergies appelées « Fluides », qui leur donnent des pouvoirs dévastateurs. Après un conflit pour la maîtrise de ces Fluides, leur utilisation fut interdite dans tous les domaines, sauf un : une compétition sportive appelée le Galactik Football, qui devint le sport le plus spectaculaire de tous. Mais 15 ans avant les évènements de la série, la planète Akillian subit une catastrophe qui lui fit perdre son Fluide, appelé « Souffle »."
   },
   "type": "scripted",
@@ -2561,6 +2562,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

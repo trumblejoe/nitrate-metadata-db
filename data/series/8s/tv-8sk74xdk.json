@@ -68,6 +68,7 @@
     "tr": "John Adams, HBO yapımı bir mini dizidir. Kirk Ellis tarafından Amerikalı tarihçi David McCullough'un John Adams isimli kitabından uyarlanmıştır. İlk kez 16 Mart 2008'de HBO'da gösterilmiş, 20 Nisan 2008'de ise ekranlara veda etmiştir."
   },
   "premise": {
+    "en": "The family life and political career of John Adams, from his legal involvement in the trial that follows the Boston Massacre, through his part in American independence, notably in the drafting of the Declaration of Independence, to his work as an American ambassador in Europe, and then his becoming vice president and, finally, president of the United States.",
     "fr": "La vie familiale et la carrière politique de John Adams, à partir de son implication juridique lors du procès qui suit le massacre de Boston, en passant par sa participation à l'Indépendance des États-Unis, notamment par la rédaction de la Déclaration d'indépendance des États-Unis, jusqu'à ses actions en tant qu'ambassadeur américain en Europe, puis sa nomination comme vice-président et, enfin, président des États-Unis."
   },
   "type": "miniseries",
@@ -678,6 +679,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

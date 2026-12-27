@@ -98,6 +98,7 @@
     "tr": "Freakazoid!, bir Amerikalı animasyon televizyon dizisidir. Yönetmeni Steven Spielberg'dir. İki sezon boyunca Kids' WB! kanalında yayınlanmıştır. 8 Mart 2003 tarihinden sonra Cartoon Network'te yayınlanmıştır."
   },
   "premise": {
+    "en": "Dexter Douglas is a sixteen-year-old boy with a passion for computers. One day, a computer bug gives him powers: the information on the Internet, strength, stamina, agility and the instincts of a criminal.\n\nHe can now transform into a superhero, Freakazoid, in the same vein as characters like Peter Parker.",
     "fr": "Dexter Douglas est un garçon de seize ans passionné d'informatique. Un jour, un bogue de son ordinateur lui confère des pouvoirs : l'information sur Internet, la force, l'endurance, l'agilité et l'instinct d'un criminel.\n\nIl est désormais capable de se transformer en un super-héros, Freakazoid, à l'instar de personnages comme Peter Parker."
   },
   "type": "scripted",
@@ -1444,6 +1445,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

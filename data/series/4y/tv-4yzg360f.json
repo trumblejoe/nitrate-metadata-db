@@ -46,6 +46,7 @@
     "zh": "《请讲普通话》（英語：Mind Your Language）是1977年在英国播出的情景喜剧，首播于英国独立电视台（ITV）。在1977年至1979年间共播出3季，1986年由原班人马制作第4季。"
   },
   "premise": {
+    "en": "The daily life of an evening class in which teacher Jeremy Brown does his best to teach English to a group of foreigners.",
     "fr": "Le quotidien d'un cours du soir où le professeur Jeremy Brown s'efforce tant bien que mal d'apprendre la langue anglaise à un groupe d’étrangers."
   },
   "type": "scripted",
@@ -1524,6 +1525,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -72,6 +72,7 @@
     "vi": "Jane Eyre là một bộ phim lãng mạn của Anh sản xuất năm 2011, đạo diễn bởi Cary Fukunaga cùng diễn xuất của Mia Wasikowska và Michael Fassbender. Kịch bản được viết bởi Moira Buffini dựa trên cuốn tiểu thuyết cùng tên xuất bản năm 1847 của nữ văn sĩ Charlotte Brontë. Phim được công chiếu vào ngày 11 tháng 3 năm 2011 ở Hoa Kỳ và ngày 9 tháng Chín ở Anh và Ireland."
   },
   "premise": {
+    "en": "Jane Eyre (Mia Wasikowska) flees Thornfield House, where she works as a governess for the wealthy Edward Rochester (Michael Fassbender). The imposing, isolated mansion and Mr. Rochester's coldness test the endurance and strength of the young woman, who was raised in an orphanage. But as she reflects on her past and recovers her natural curiosity, Jane will return to Thornfield House and to the terrible secret Mr. Rochester is hiding.",
     "es": "Jane Eyre (Mia Wasikowska) huye de Thornfield House, donde trabaja como institutriz contratada por el acomodado Edward Rochester (Michael Fassbender). La aislada e impresionante mansión, así como la frialdad del Sr. Rochester ponen a prueba la resistencia y fortaleza de la joven, educada en un orfanato. Pero al reflexionar sobre su pasado y recuperar su curiosidad natural, Jane regresará a Thornfield House y al terrible secreto que esconde el Sr. Rochester.",
     "fr": "Le spectateur découvre une jeune femme fuyant sur une lande oppressante. A bout de forces, elle va être recueillie par un jeune pasteur et ses deux sœurs. La jeune femme prétend s'appeler Jane Eliott, elle semble hantée par son passé. Le pasteur St John Rivers et ses sœurs respectent son secret ; le pasteur va l'aider en lui trouvant un travail d'institutrice."
   },
@@ -403,6 +404,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

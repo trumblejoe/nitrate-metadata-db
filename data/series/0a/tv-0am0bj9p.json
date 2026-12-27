@@ -55,6 +55,7 @@
     "uk": "Легенда про Vox Machina, також відомий як Легенда про Голос Машини (англ. The Legend of Vox Machina) — американський анімаційний фентезійний серіал для дорослих, створений Critical Role Productions, Titmouse, Inc. та Amazon Studios, прем’єра якого відбулася на Amazon Prime Video. Він заснований на першій кампанії гри Dungeons & Dragons вебсеріалу Critical Role. У серіалі зіграли Метью Мерсер, Ешлі Джонсон, Тревіс Віллінгем, Лора Бейлі, Ліам О'Браєн, Талієсін Яффе, Маріша Рей і Сем Ріґель, які повторюють свої ролі з кампанії."
   },
   "premise": {
+    "en": "The series is set in Exandria, a world created by Matthew Mercer in 2012 for his Dungeons & Dragons campaign. Most of the story takes place on the continent of Tal'Dorei, in places such as the city of Emon and the city-state of Whitestone.",
     "fr": "La série se déroule en Exandria, un monde créé par Matthew Mercer en 2012 pour sa campagne de Donjons & Dragons. La plupart de l'histoire se déroule sur le continent de Tal'Dorei, dans des endroits tels que la ville d'Emon et la cité-état de Whitestone."
   },
   "type": "scripted",
@@ -2729,6 +2730,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -109,6 +109,7 @@
     "vi": "La Vérité (dịch nghĩa: \"Sự thật\") là một phim điện ảnh Pháp-Ý của đạo diễn Henri-Georges Clouzot. Phim được công chiếu tại Pháp vào tháng 11 năm 1960 và tại Ý vào tháng 1 năm 1961."
   },
   "premise": {
+    "en": "Dominique Marceau, an alluring young woman, is on trial for the murder of her former lover, Gilbert Tellier. Their story is told as a narrative puzzle made up of flashbacks and scenes from the trial.",
     "fr": "Dominique Marceau (Brigitte Bardot), une séduisante jeune femme, est jugée en cour d'assises pour le meurtre de son ancien amant, Gilbert Tellier (Sami Frey). Leur histoire est racontée sous forme d'un puzzle narratif constitué de flashbacks et de scènes du procès.",
     "pt": "Dominique Marceau (Bardot) é julgada pela morte de seu amante Gilbert Tellier (Frey), e, durante o processo, todos os lados da personalidade da ré vão surgindo, conforme o ponto de vista de cada testemunha."
   },
@@ -397,6 +398,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

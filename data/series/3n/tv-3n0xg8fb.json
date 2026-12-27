@@ -65,6 +65,7 @@
     "zh": "《變形金剛：領袖的挑戰》(Transformers: Robot In Disguise)是一部美國製作的電腦動畫，由孩之寶(Hasbro)旗下的變形金剛系列為基礎創作，由美國孩之寶工作室(Hasbro Studio)、卡通頻道附屬之Darpy Pop Production、日本的Polygon Picture多方合作製作。本作品屬於孩之寶的聯合宇宙世界觀(Aligned continuity)中的其中一部份，是在2010年播放到2013年的《變形金剛：領袖之證》(Transformers Prime)的續作。"
   },
   "premise": {
+    "en": "The story takes place many years after Transformers: Prime.\n\nEarth no longer even remembers the conflict between the Autobots and the Decepticons, as visits from Cybertron have ceased.\n\nBut Bumblebee has a vision of Optimus Prime, who orders him to return to Earth and face a new threat.\n\nWith the help of Sideswipe (a rebel) and Strongarm (his partner, from the Elite Guard), Bumblebee discovers that Decepticon prisoners have escaped. The trio must find them and capture them again.",
     "fr": "L'histoire se déroule de nombreuses années après Transformers: Prime.\n\nLa Terre ne se souvient même plus du conflit entre les Autobots et les Decepticons, n'ayant plus de visites de Cybertron.\n\nMais une vision d'Optimus Prime s'impose à Bumblebee, lui intimant de repartir sur Terre pour faire face à une nouvelle menace.\n\nAidé de Sideswipe (un rebelle) et Strongarm (son partenaire, Garde d'élite), Bumblebee découvre que des Decepticons prisonniers se sont échappés. Le trio doit donc les retrouver et les capturer de nouveau."
   },
   "type": "scripted",
@@ -2215,6 +2216,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

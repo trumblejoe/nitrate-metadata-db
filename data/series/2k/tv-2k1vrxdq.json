@@ -42,6 +42,7 @@
     "zh": "波達克是英国BBC公司在2015年开始播出电视剧，该剧根据英国小说家温斯顿·格瑞艾姆所写的系列小說改編而成，這是BBC在1975年后第二次拍攝這部小说集。"
   },
   "premise": {
+    "en": "In Cornwall, a county in the far southwest of the United Kingdom, at the end of the eighteenth century, Ross Poldark returns from the American War of Independence to be reunited with his sweetheart, only to find his world in ruins: his father is dead, the family mine has closed and the woman he longed for before the war is engaged to his cousin. In town, Ross meets a young woman named Demelza Carne, dressed as a boy. After learning that her father beats her, he offers her work as a kitchen maid, and eventually decides to marry her. He then fights to help his father's workers and the villagers while running the copper mine he has inherited, hounded by the arrogant and greedy George Warleggan.",
     "fr": "En Cornouailles (comté de l'extrême sud-ouest du Royaume-Uni), à la fin du XVIIIe siècle, Ross Poldark revient de la guerre d'Indépendance américaine pour retrouver sa bien-aimée, mais il ne trouve qu'un monde en ruine : son père est mort, la mine familiale a fermé et la femme qu'il convoitait avant la guerre est fiancée à son cousin. En ville, Ross rencontre une jeune femme nommée Demelza Carne, habillée en garçon. Après avoir appris que son père la battait, Poldark lui propose de l'engager comme aide cuisinière, et décide finalement de l'épouser. Il lutte ensuite pour aider les ouvriers de son père et les villageois tout en dirigeant la mine de cuivre dont il a hérité, poursuivi par l'arrogant et avide George Warleggan."
   },
   "type": "scripted",
@@ -1405,6 +1406,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

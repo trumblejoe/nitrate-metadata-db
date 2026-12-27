@@ -55,6 +55,7 @@
     "zh": "《泛美之旅》（又译：泛美航空、摩登空姐，英語：Pan Am）是一部由Jack Orman创造的美国电视剧，于2011年9月25日至2012年2月19日在美国广播公司播出。"
   },
   "premise": {
+    "en": "The series is set against the backdrop of the iconic airline Pan American World Airways in its golden age, the 1960s. It centers on four stewardesses, Maggie, Laura, Kate and Colette, and two pilots, Ted and Dean. The series travels to various capitals and major cities, including New York (home of Pan Am's headquarters), London, Paris, Monte Carlo and Rome.",
     "fr": "La série a pour toile de fond l'emblématique compagnie aérienne Pan American World Airways au cours de son âge d'or, c'est-à-dire les années 1960. Elle est plus particulièrement centrée sur quatre hôtesses de l'air : Maggie, Laura, Kate, Colette et deux pilotes : Ted et Dean. La série nous emmène dans diverses capitales et grandes villes comme New York (où se situe le siège de Pan Am), Londres, Paris, Monte-Carlo, Rome..."
   },
   "type": "scripted",
@@ -810,6 +811,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

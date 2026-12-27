@@ -71,6 +71,7 @@
     "zh": "《勇者逆襲》（英語：Strike Back）是一部於天空第一台和Cinemax播出的英美合拍電視劇，改編自小說家和前空降特勤隊（SAS）士兵克里斯·萊恩的同名小說。該劇主要描述於英國國防情報組（DI）的「第20小隊」部門，該部門常在全球各地執行各種高風險任務。"
   },
   "premise": {
+    "en": "The series follows the agents of MI6's Section 20, who must protect the United Kingdom from the dangers that threaten it.",
     "fr": "La série met en scène les agents de la Section 20 du MI-6, qui doivent protéger le Royaume-Uni contre les dangers qui le menacent…"
   },
   "type": "scripted",
@@ -2239,6 +2240,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -43,6 +43,7 @@
     "zh": "《安迪·格里菲斯秀》（英語：The Andy Griffith Show）是一部美国情景喜剧和电视连续剧，于1960年10月3日至 1968年4月1日在哥伦比亚广播公司播出，共八季，共 249 集，每集半小时，其中 159集为黑白剧，90集为彩色剧。"
   },
   "premise": {
+    "en": "The Andy Griffith Show follows the adventures of Andy Taylor, sheriff of Mayberry, a small fictional town in the state of North Carolina. The sheriff, played by Andy Griffith, is joined by his deputy, Barney Fife (Don Knotts), whose many blunders make him more trouble than help; his housekeeper, Aunt Bee (Frances Bavier); and his little boy, Opie (Ron Howard). The series moves between his work as sheriff, his dealings with the residents and shopkeepers of Mayberry, and his home life with Aunt Bee and his son Opie.",
     "fr": "The Andy Griffith Show suit les aventures d'Andy Taylor, shérif de Mayberry, petit bourg imaginaire de l'État de Caroline du Nord. Le shérif, incarné par l'acteur Andy Griffith, est accompagné de son shérif-adjoint Barney Fife (Don Knotts), qui lui cause plus de problèmes qu'autre chose du fait de ses nombreuses gaffes, de sa maîtresse de maison tante Bee (Frances Bavier), et de son petit garçon Opie (Ron Howard). La série est rythmée par son travail de shérif, ses interactions avec les habitants et commerçants de Mayberry, et sa vie à la maison en compagnie de tante Bee et de son fils Opie."
   },
   "type": "scripted",
@@ -11326,6 +11327,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

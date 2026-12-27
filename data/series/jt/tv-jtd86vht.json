@@ -48,6 +48,7 @@
     "zh": "追蹤者（英語：The Finder）是一部美國電視劇。于2012年1月12日開始在福克斯電視台播出。是识骨寻踪的衍生劇集。2012年5月9日FOX官方宣布取消本剧。"
   },
   "premise": {
+    "en": "Walter Sherman is a former major in the military police who was the sole survivor among seven men when their Humvee was blown up in a criminal attack during the second Gulf War. The brain damage he suffered has left him with obsessive and paranoid disorders, but also with the extraordinary, compulsive ability that has made his reputation: once he has made the irrevocable decision to look for any object or living being, he can find it, whatever the circumstances, by detecting better than anyone the links that connect it to events and drawing the most relevant conclusions from them.",
     "fr": "Walter Sherman est un ancien major de la police militaire qui, lors d'une explosion criminelle de leur Humvee provoquée durant la seconde Guerre du Golfe et dont il fut le seul rescapé parmi sept hommes, a subi des dommages cérébraux dont les séquelles lui provoquent des troubles obsessionnels et paranoïaques, mais lui offrent également la capacité inouïe et compulsive qui fait sa réputation, de retrouver n'importe quel objet ou être vivant quelles que soient les circonstances, dès lors qu'il a pris la décision irréversible de le chercher, en décelant mieux que quiconque les liens qui les relient aux événements pour en tirer les conclusions les plus pertinentes."
   },
   "type": "scripted",
@@ -970,6 +971,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

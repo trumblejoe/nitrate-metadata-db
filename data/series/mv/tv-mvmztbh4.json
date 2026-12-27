@@ -57,6 +57,7 @@
     "uk": "Принц драконів (англ. The Dragon Prince, в іншому перекладі «Принц-дракон») — американський телевізійний мультсеріал, створений Аароном Ехазом, Джастіном Ричмондом і який вийшов на студії Wonderstorm для трансляції на Netflix. Його прем'єра відбулася 14 вересня 2018 року. Сюжет оповідає про підлітків, які направляються до країни магії та магічних створінь — Ксадії, щоб доставити туди яйце дракона — спадкоємця короля драконів, оскільки це може запобігти прийдешній війні між людьми і ельфами."
   },
   "premise": {
+    "en": "The series takes place in a fantasy world, on the continent of Xadia, which is rich in magic derived from six primal sources: the Sun, the Moon, the Stars, the Earth, the Sky and the Ocean. Humans, however, who could not use primal magic, discovered how to use dark magic, which is fuelled by the life essence of animals and magical creatures. After this monstrous discovery, they were driven out of Xadia by the dragons and elves and exiled to the other end of the continent, where they founded the five human kingdoms of the Pentarchy. The border of lava between the two halves of the continent was guarded by Thunder, the King of the Dragons.",
     "fr": "La série se déroule dans un monde fantastique sur le continent de Xadia, qui est riche en magie dérivée de six sources primaires : le Soleil, la Lune, les Étoiles, la Terre, le Ciel et l'Océan. Cependant, les humains - qui ne pouvaient pas utiliser la magie primitive - ont découvert l'utilisation de la magie noire, qui est alimentée par l'essence vitale des animaux et des créatures magiques. À la suite de cette monstrueuse découverte, ils furent chassés de Xadia par les dragons et les elfes et exilés à l'autre extrémité du continent, où ils ont fondé les cinq royaumes humains de la Pentarchie. La frontière de lave entre les deux moitiés du continent était gardée par Tonnerre, le roi des dragons."
   },
   "type": "scripted",
@@ -2169,6 +2170,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

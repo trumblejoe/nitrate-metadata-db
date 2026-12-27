@@ -58,6 +58,7 @@
     "sv": "Remington Steele är en amerikansk deckarserie som sändes mellan 1982 och 1987 på det amerikanska nätverket NBC."
   },
   "premise": {
+    "en": "Laura Holt is a private detective, but being a woman costs her a certain number of clients. So she comes up with the idea of inventing a boss: Remington Steele. Then one day she meets a charming thief who has assumed the identity of Remington Steele to escape from murderers. Why not keep that identity and team up?\n\nFor five years, Laura and Steele face dangers and mysteries, between arguments and flirtation.",
     "fr": "Laura Holt est détective privée mais le fait d'être une femme lui fait perdre un certain nombre de clients. Elle a donc l'idée de s'inventer un patron : Remington Steele. Mais un jour, elle rencontre un charmant voleur qui a endossé l'identité de Remington Steele afin d'échapper à des meurtriers. Pourquoi ne pas conserver cette identité et s'associer ?\n\nPendant cinq ans, Laura et Steele vont affronter dangers et mystères, de disputes en flirts."
   },
   "type": "scripted",
@@ -4413,6 +4414,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

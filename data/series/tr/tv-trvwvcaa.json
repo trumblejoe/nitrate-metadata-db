@@ -88,6 +88,7 @@
     "sv": "Förintelsen (engelska: Holocaust) är en amerikansk miniserie i fyra delar från 1978 av Marvin J. Chomsky med Meryl Streep, James Woods och Michael Moriarty i huvudrollerna. Förintelsen handlar om den judiska läkarfamiljen Weiss som lever i Berlin under nazistregimen. TV-serien tar upp historiska händelser som Kristallnatten, skapandet av getton samt förintelselägren."
   },
   "premise": {
+    "en": "Holocaust tells the story of the Holocaust from the perspective of the Weiss family, who are German Jews, and from the point of view of a young member of the SS who gradually becomes a ruthless and bloodthirsty war criminal. It depicts several important events that took place on the eve of and during World War II, such as Kristallnacht, the creation of Jewish ghettos and, later, the use of gas chambers. At heart, the series seeks to show viewers the atrocity of this genocide.",
     "pt": "Holocausto conta a história do Holocausto pela perspectiva da família Weiss, de judeus alemães, e do ponto de vista de um jovem membro da SS, que gradualmente se torna um impiedoso e sanguessuga criminoso de guerra. Holocausto ilustrou vários eventos importantes que ocorreram às vésperas e durante a II Guerra Mundial, tais como a Noite dos cristais, a criação de guetos judeus e posteriormente, o uso das câmaras de gás. A série basicamente tentou retratar aos espectadores a atrocidade deste genocídio."
   },
   "type": "miniseries",
@@ -564,6 +565,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.pt": {
       "source": "wikipedia:pt"

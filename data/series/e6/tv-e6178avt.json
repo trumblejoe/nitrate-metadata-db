@@ -54,6 +54,7 @@
     "sv": "Jämna plågor (engelska: My Family) är en brittisk sitcom som sändes på BBC One från 2000 till 2011. Serien är skapad av amerikanen Fred Barron. Serien handlar om den fiktiva medelklassfamiljen Harper, som bor i västra London."
   },
   "premise": {
+    "en": "The series follows the daily life of the Harper family in the London neighborhood of Chiswick.",
     "fr": "Cette série met en scène le quotidien de la famille Harper dans le quartier londonien de Chiswick."
   },
   "type": "scripted",
@@ -3859,6 +3860,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

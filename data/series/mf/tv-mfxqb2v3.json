@@ -53,6 +53,7 @@
     "zh": "《聖經故事》（英語：The Bible）是一部根據《聖經》原著改編的美国电视迷你影集，于美國歷史頻道播出。本片由Diogo Morgado、Roma Downey、Darwin Shaw等人主演。电影《上帝之子》是從這電視劇重新剪輯而成。"
   },
   "premise": {
+    "en": "The series recounts the events of the Bible, from Genesis to Revelation. It includes episodes from the Old and New Testaments, such as Noah's Ark, the Exodus, and the birth, death and Resurrection of Jesus Christ.",
     "fr": "La série relate les événements de La Bible, de la Genèse a l'Apocalypse. Elle inclut les épisodes de l'Ancien et du Nouveau Testament, tels que : l'arche de Noé : l'Exode ; la naissance, mort et Résurrection de Jésus-Christ."
   },
   "type": "miniseries",
@@ -691,6 +692,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

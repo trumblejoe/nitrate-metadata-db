@@ -84,6 +84,7 @@
     "zh": "《三军统帅》（英語：Commander in Chief，台译：《白宫女总统》，港译：《最高统帅》）是一齣背景在華府的美國電視影集。故事是關於美國副總統麥肯絲·艾倫（吉娜·戴維斯飾）在總統腦出血過世後接任其職位，成為第一位女性總統。"
   },
   "premise": {
+    "en": "Mackenzie Allen already has a very busy schedule: married with three children, she is president of the University of Richmond when Teddy Bridges asks her to support his bid for the presidency and be his running mate. Once Bridges wins the election, she becomes vice president of the United States, but her status as an independent, so useful during the campaign, suddenly proves very difficult to bear within a Republican administration.",
     "fr": "Mackenzie Allen a un emploi du temps déjà bien chargé, mariée et mère de trois enfants, elle est présidente de l’université de Richmond avant d’être sollicitée par Teddy Bridges pour le soutenir dans sa candidature à l’investiture suprême et d'être sa colistière. Une fois l’élection remportée par Bridges, elle devient vice-présidente des États-Unis, mais son étiquette d’indépendante, si utile durant la campagne électorale, s’avère être soudain très difficile à porter au sein d’un gouvernement républicain."
   },
   "type": "scripted",
@@ -925,6 +926,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

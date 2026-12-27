@@ -67,6 +67,7 @@
     "sv": "Silkesstrumpan är en amerikansk långfilm och musikal från 1957 i regi av Rouben Mamoulian."
   },
   "premise": {
+    "en": "Film producer Steve Canfield wants Russian composer and pianist Peter Illyich Boroff to write songs for his next movie, a version of War and Peace to be filmed in Paris. Boroff is reluctant, as he has just learned that three Soviet commissars are on their way to take him back to Moscow. So Canfield sets about corrupting the newly arrived trio, Brankov, Bibinski and Ivanov, offering them every kind of luxury and amusement that Parisian life affords. The three put off Boroff's return, which displeases their superior, who decides to send another commissar to find out what is going on. He entrusts the mission to the fervent communist Ninotchka Yoschenko, who sets off for Paris.",
     "fr": "Après l'échec de trois agents soviétiques maladroits dans une opération de rapatriement d'un compositeur, Ninotchka, agent très efficace, est envoyée à Paris afin de réussir là où ses associés maladroits ont échoué. Elle commence par faire le procès d'un Occident décadent avant de tomber sous le charme d'un producteur de films qui, bon gré mal gré, la poussera à réviser son jugement…",
     "pt": "O produtor cinematográfico Steve Canfield quer que o compositor e pianista russo Peter Illyich Boroff escreva canções para o seu próximo filme, uma versão de Guerra e Paz, a ser filmado em Paris. Boroff resiste pois acaba de saber que chegarão três comissários soviéticos com a missão de levá-lo de volta a Moscou. Canfield então passa a corromper o recém-chegado trio de comissários, Brankov, Bibinski e Ivanov, oferecendo-lhes toda sorte de luxo e divertimentos da vida parisiense. Os três adiam a volta de Boroff, o que desagrada seu superior, que então resolve enviar outro comissário para saber o que está acontecendo. Ele encarrega para essa missão a fervorosa comunista Ninotchka Yoschenko, que vai até Paris."
   },
@@ -316,6 +317,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

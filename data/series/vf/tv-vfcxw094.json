@@ -84,6 +84,7 @@
     "zh": "占领区（挪威語：Okkupert），是2015年挪威上演的政治惊悚电视剧，整部戏带有反俄色彩。"
   },
   "premise": {
+    "en": "In the near future, with the United States having left NATO, Norway elects an environmentalist government and stops all its oil and gas production, while a serious energy crisis hits the European Union. The EU asks for the support of Russia, which, in a matter of minutes, abducts the prime minister just after he has opened a thorium power plant. He is forced to accept that oil and gas production will resume under Russian control.",
     "fr": "Dans un avenir proche, alors que les États-Unis ont quitté l'OTAN, la Norvège élit un gouvernement écologiste et cesse l'ensemble de sa production pétrolière et gazière, tandis qu'une grave crise énergétique touche l'Union européenne. Cette dernière demande l'appui de la Russie qui, en quelques minutes, enlève le Premier ministre alors qu'il venait d'inaugurer une usine de production énergétique au thorium. Il est forcé d'accepter que la production d'hydrocarbures reprenne sous le contrôle russe."
   },
   "type": "scripted",
@@ -919,6 +920,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

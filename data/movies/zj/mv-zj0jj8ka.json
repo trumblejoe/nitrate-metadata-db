@@ -76,6 +76,7 @@
     "zh": "《中央车站》（葡萄牙語：Central do Brasil）是一部1998年摄制的巴西电影。劇情描述替文盲寫信的中年婦女為一個小男孩尋找他父親的過程。电影真挚感人，并获得了金球奖和英国电影和电视艺术学院最佳外语影片的奖项和获得奥斯卡最佳外语片的提名。"
   },
   "premise": {
+    "en": "Dora is a retired schoolteacher who has fallen on hard times and grown bitter. To make ends meet, she works at Rio de Janeiro's central station, writing letters for illiterate customers. She can be impatient with her clients and treat them roughly, and often she doesn't mail the letters she writes, putting them away in a drawer or even tearing them up.",
     "fr": "Dora est une enseignante à la retraite devenue précaire et aigrie. Elle travaille à la gare centrale de Rio de Janeiro, écrivant des lettres pour des clients analphabètes afin de joindre les deux bouts. Elle peut être impatiente avec ses clients et les malmener, et souvent ne poste pas les lettres qu’elle écrit, les mettant dans un tiroir voire les déchirant."
   },
   "release_dates": [
@@ -406,6 +407,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

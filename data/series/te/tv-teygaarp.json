@@ -41,6 +41,7 @@
     "zh": "《双螺旋》（英語：Helix）是美国电视频道Syfy于2014年1月10日至2015年4月10日播出的科幻惊悚电视连续剧。该剧讲述了一组来自美国疾控中心的科学家在北极的一处研究所调查一种神秘的变异病毒。在那里，他们发现自己陷入了可能决定人类未来存亡的局面中。"
   },
   "premise": {
+    "en": "Season 1: A dark thriller about the adventures of a team of scientists at a base in the Arctic.\n\nThey investigate the possible outbreak of an epidemic that would be catastrophic for humanity, and find themselves fighting for their own survival.\n\nSeason 2: About a year and a half later, the characters from season 1 must now battle a new epidemic that can affect all humans. The day counter is reset to 1.\n\nThe title Helix is said to be a reference to the double helix of DNA.",
     "fr": "Saison 1 : C'est un dark thriller racontant les aventures d'une équipe de scientifiques dans une base de l'Arctique.\n\nIls enquêtent sur la possible éruption d'une épidémie catastrophique pour l'humanité et se retrouvent eux-mêmes à se battre pour leur survie.\n\nSaison 2 : Environ un an et demi après, les personnages de la saison 1 doivent désormais se battre contre une nouvelle épidémie qui peut toucher tous les humains. Note : le compteur de jour est remis à 1.\n\nHelix serait une référence à la double hélice de l'ADN."
   },
   "type": "scripted",
@@ -1064,6 +1065,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

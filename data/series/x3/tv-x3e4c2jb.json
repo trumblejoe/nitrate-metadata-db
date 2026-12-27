@@ -41,6 +41,7 @@
     "sv": "Versailles är en dramaserie som hade premiär 2015 och som utspelar sig under uppförandet av Slottet i Versailles, under Ludvig XIV:s regeringstid."
   },
   "premise": {
+    "en": "Palace of Versailles, 1667. Haunted by the trauma of the Fronde, when the nobles of his court begin to rebel against the monarchy, the 28-year-old King Louis XIV of France and Navarre (George Blagden) makes a Machiavellian political move: he decides to force the nobility into submission by permanently moving the court from Paris to Versailles, his father's old hunting lodge. Drawn in by the king's \"invitation\", the nobles of Paris gradually come to see the palace as a gilded prison, and soon even the humblest of the king's courtiers begin to show their cruelty, as intrigues and secrets, political manoeuvres and wars unfold to reveal Versailles in all its glory and brutality.",
     "fr": "Le roi de France, Louis XIV, a 28 ans. Il souhaite soumettre la noblesse française à l'autorité du pouvoir royal. Pour s'éloigner de Paris et des événements de la Fronde qui le hantent encore à ce jour, il décide de déménager son gouvernement dans l'ancien pavillon de chasse de son père. Afin d'attirer les nobles à sa Cour et ainsi les garder sous contrôle, il lance la construction du plus somptueux des châteaux : Versailles. Cette entreprise démesurée et coûteuse va attiser mécontentements et discordes. Dans une Cour gangrenée par les complots, comment Louis XIV pourra-t-il imposer son pouvoir, vivre ses passions amoureuses et mériter son titre de Roi Soleil ?",
     "pt": "Palácio de Versalhes, 1667. Assombrada pelo trauma da Fronda, quando os nobres de sua corte começam a se revelar contra a monarquia, o rei Luís XIV, de 28 anos, da França e Navarra (George Blagden), em um movimento político maquiavélico, decide fazer a nobreza se submeter impondo uma mudança definitiva da corte de Paris para Versalhes, o antigo alojamento de caça de seu pai. Atraídos pelo \"convite\" do rei, os nobres de Paris, gradualmente, veem o castelo como uma prisão dourada, e logo até os mais humildes cortesãos do rei começam a mostrar sua crueldade à medida que as intrigas e segredos, manobras políticas e guerras se desenrolam para revelar Versalhes em toda a sua glória e brutalidade."
   },
@@ -1218,6 +1219,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

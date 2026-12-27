@@ -90,6 +90,7 @@
     "zh": "《死亡實驗》（德語：Das Experiment），2001年的德國電影，故事改編自马里奥·佐丹奴於1999年出版的小說《黑盒》，而小說則根據1971年美国斯坦福大學監獄實驗寫成。"
   },
   "premise": {
+    "en": "Twenty men are selected for an experiment as part of a behavioral study. Eight of them take on the role of prison guards and twelve that of prisoners. The prisoners are assigned numbers that replace their names for the duration of the experiment. No one in the prison may call a prisoner by name, and the prisoners must address one another by number. For two weeks, the experimenters study their behavior through security cameras.",
     "es": "Mediante un anuncio en el periódico se buscan veinte voluntarios varones para realizar un experimento. Tarek Fahd (Moritz Bleibtreu) es un taxista que decide empezar una investigación sobre este extraño experimento para retomar su trabajo como periodista.",
     "fr": "Dans le cadre d'une étude comportementale, vingt hommes sont sélectionnés pour une expérience. Huit d'entre eux acquièrent la fonction de gardiens de prison et douze celle de prisonniers. Les prisonniers se voient attribuer des numéros qui remplacent leur nom durant l'expérience. Personne ne peut, dans la prison, appeler un prisonnier par son nom, les prisonniers doivent se parler avec leur numéro. Pendant deux semaines, les expérimentateurs étudient les comportements à l'aide de caméras de sécurité.",
     "pt": "Tarek Fahd (Moritz Bleibtreu) participa com outros 19 candidatos em uma simulação em uma prisão (experimento) por duas semanas, anunciada num jornal. Os candidatos são selecionados pelo computador para ser prisioneiro ou guarda. O experimento começa tranquilo, mas rapidamente corrompe os guardas, em particular Berus (Justus von Dohnanyi), que desenvolve tendências megalomaníacas. Prof. Klaus Thon (Edgar Selge), que já previa todas essas reações desde o começo, não acaba com o experimento."
@@ -440,6 +441,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

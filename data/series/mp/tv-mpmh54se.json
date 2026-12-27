@@ -48,6 +48,7 @@
     "zh": "《白公主》是一部2017年上映的电视剧，根据菲利帕·格里高利写的历史小说《白公主》改编。"
   },
   "premise": {
+    "en": "In 1485, Henry Tudor becomes king as Henry VII, founding the Tudor dynasty. Princess Elizabeth of York marries the king, uniting the two royal houses of Lancaster and York, and Henry takes as his emblem the Tudor rose, which merges the other two, in the hope of ending the Wars of the Roses that are tearing the country apart. England is now united, but the marriage is soon endangered by the couple's families, each of which tries to seize power for itself.",
     "fr": "En 1485, Henri Tudor devient roi sous le nom d'Henri VII, fondant la dynastie des Tudor. La princesse Élisabeth d'York épouse le roi Henri VII et réunit ainsi les deux maisons royales de Lancastre et d'York, il choisit également pour emblème la rose Tudor, qui fusionne les deux autres, dans l'espoir de mettre un terme à la guerre des Deux-Roses qui déchire le pays. L'Angleterre est alors unifiée, mais le mariage est rapidement mis en péril par les familles des deux époux qui tentent chacune de s'attribuer le pouvoir."
   },
   "type": "scripted",
@@ -612,6 +613,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

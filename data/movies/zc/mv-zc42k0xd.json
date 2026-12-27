@@ -35,6 +35,7 @@
     "sv": "Banana Joe är en italiensk-västtysk film från 1982."
   },
   "premise": {
+    "en": "Banana Joe lives in a small tropical village. Far from the corruption and problems of modern society, he grows bananas and provides for the whole village. But a businessman wants to take over the land to develop a banana industry. To keep his crops and his trade, Joe must obtain a license. As he has no surname, he has to go to the city to deal with the paperwork. Returning from an eventful trip, he discovers that a casino has been built on his land, shattering the villagers' peace.",
     "fr": "Banana Joe vit dans un petit village tropical. Loin de la corruption et des problèmes de la société moderne, il cultive des bananes et fait vivre tout le village. Mais un homme d'affaires veut s'approprier le terrain pour développer une industrie de la banane. Pour conserver ses cultures et son commerce, Joe doit obtenir une patente. N'ayant aucun patronyme, il doit se rendre à la ville pour effectuer les démarches administratives. De retour d'un voyage mouvementé, il découvre qu'un casino a été construit sur ses terres ce qui brise la tranquillité des villageois."
   },
   "release_dates": [
@@ -272,6 +273,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

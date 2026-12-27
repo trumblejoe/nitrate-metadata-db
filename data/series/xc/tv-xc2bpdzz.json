@@ -49,6 +49,7 @@
     "sv": "Static Shock är en amerikansk animerad TV-serie."
   },
   "premise": {
+    "en": "This series follows the adventures of Virgil, an African-American boy who finds himself caught up in a gang war. The young gang members break open barrels containing a chemical, and the gas that escapes causes mutations in everyone nearby, giving them superpowers. Virgil gains electromagnetic powers and becomes the defender of the weak and helpless against the mutants. He is helped in his task by his loyal friend Richie, who is hooked on technology.",
     "fr": "Cette série met en scène les aventures de Virgil, un jeune garçon afro-américain, qui se retrouve impliqué dans une guerre de gangs. Ces jeunes cassent des barils contenant un produit chimique et le gaz s'en échappant provoque des mutations sur toutes les personnes aux environs, leur donnant des super-pouvoirs. Virgil gagne des pouvoirs électromagnétiques et devient ainsi le défenseur de la veuve et l'orphelin contre les mutants. Dans sa tâche, il est aidé de son fidèle ami Richie, accro à la technologie."
   },
   "type": "scripted",
@@ -2624,6 +2625,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

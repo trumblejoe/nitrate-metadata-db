@@ -53,6 +53,7 @@
     "sv": "Du levande är en svensk film skriven och regisserad av Roy Andersson."
   },
   "premise": {
+    "en": "All human beings have moments of greatness and of misery. We take a different attitude depending on what life brings us, but we always need others in order to live. This is a tragic comedy about humankind in its purest state: its behavior in society, its thoughts, its worries, and its desire to love and be loved. A gallery of recurring characters passes through everyday, sometimes surreal situations to show us their particular philosophy of life.",
     "es": "Todos los seres humanos tenemos momentos de grandeza y de miseria. En función de lo que nos va llegando tomamos una actitud diferente, pero siempre necesitamos a los demás para vivir. Esta es una comedia trágica sobre el hombre en estado puro, sus comportamientos en sociedad, sus pensamientos, sus preocupaciones, y sus deseos de amar y ser amado. Una galería de personajes recurrentes desfila por situaciones cotidianas, a veces surrealistas, para mostrarnos su particular filosofía ante la vida.",
     "fr": "Nous, les vivants décrit la vie tourmentée d'un ensemble d'individus, leurs espoirs et leurs déceptions, leurs joies et leurs peines."
   },
@@ -331,6 +332,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

@@ -39,6 +39,7 @@
     "ru": "«Секре́ты и ложь» (англ. Secrets & Lies) — американский детективный телесериал-антология, который транслировался на канале ABC с 1 марта 2015 года по 4 декабря 2016 года. Сериал основан на одноименном австралийском телесериале и разработан для американского телевидения Барби Клигман."
   },
   "premise": {
+    "en": "The series follows Detective Andrea Cornell's investigations into complex murders.",
     "fr": "La série raconte les enquêtes de l'inspecteur Andrea Cornell sur des meurtres complexes."
   },
   "type": "scripted",
@@ -1231,6 +1232,10 @@
     },
     "overview.ru": {
       "source": "wikipedia:ru"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

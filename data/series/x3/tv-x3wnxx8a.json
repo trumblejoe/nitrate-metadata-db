@@ -62,6 +62,7 @@
     "vi": "Il était une fois... l'Homme là bộ phim hoạt hình khoa học dành cho thiếu nhi của Pháp, một phần trong loạt phim hoạt hình Il était une fois... do hãng Procidis thực hiện và Albert Barillé làm đạo diễn. Tác phẩm đã phát sóng lần đầu trong năm 1978 trên kênh FR3. Với 26 tập, bộ hoạt hình này tập trung kể về lịch sử loài người từ khi còn là một tế bào cho đến những nền văn minh cổ đại đã từng tồn tại và vươn đến tương lai, cùng với đó là các vấn đề mà các nhân vật hay dân tộc phải đương đầu để sinh tồn và phát triển trong nhưng những thời kỳ đó."
   },
   "premise": {
+    "en": "Once Upon a Time... Man tells the story of humanity, from the origins of life to the end of the 20th century. The main stages of history are explored through a family unit, blending the major points of history with what they meant in everyday life. Besides the voice-over narration, an anthropomorphic clock with eyes and arms, animated in a style similar to that of the Looney Tunes, appears on screen to help viewers find their place in the chronology of human history by showing the date of the events described.",
     "fr": "Il était une fois… l'Homme raconte l'histoire de l'humanité, des origines de la vie jusqu'à la fin du XXe siècle. Les principales étapes historiques sont abordées en mettant en scène une cellule familiale et en mélangeant les grands points de l'histoire avec ce que cela signifiait dans la vie quotidienne. Outre les commentaires hors-champ, une horloge anthropomorphe (elle a des yeux et des bras), animée d'une manière similaire à celle des Looney Tunes, est affichée à l'écran, qui permet de se repérer dans la chronologie de l'histoire humaine en indiquant la date correspondant aux événements évoqués."
   },
   "type": "scripted",
@@ -1160,6 +1161,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

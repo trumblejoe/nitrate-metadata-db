@@ -89,6 +89,7 @@
     "tr": "Amazing Stories, Steven Spielberg tarafından oluşturulan fantezi, korku ve bilimkurgu televizyon antoloji dizisi. Amerika Birleşik Devletleri'nde NBC kanalında 1985-1987 yıllarında yayınlandı."
   },
   "premise": {
+    "en": "Amazing Stories is an anthology of short fantasy films overseen by Steven Spielberg.",
     "fr": "Histoires fantastiques est une anthologie de courts-métrages fantastiques encadrée par Steven Spielberg."
   },
   "type": "scripted",
@@ -1655,6 +1656,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

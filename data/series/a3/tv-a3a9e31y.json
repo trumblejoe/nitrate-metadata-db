@@ -65,6 +65,7 @@
     "vi": "Đường tới Avonlea (tiếng Anh: Road to Avonlea) là một bộ phim truyền hình phát sóng lần đầu tại Canada từ ngày 7 tháng 1 năm 1990 đến ngày 31 tháng 3 năm 1996."
   },
   "premise": {
+    "en": "In Montreal at the beginning of the twentieth century, the orphan Sara Stanley is sent by her father, who has fallen on hard times, to live with her aunts Hetty and Olivia in the small town of Avonlea on Prince Edward Island.",
     "fr": "À Montréal, au début du XXe siècle, l'orpheline Sara Stanley est envoyée par son père, qui est tombé dans les problèmes économiques, à ses tantes Hetty et Olivia, dans la petite ville d'Avonlea sur l'Île-du-Prince-Édouard."
   },
   "type": "scripted",
@@ -3061,6 +3062,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

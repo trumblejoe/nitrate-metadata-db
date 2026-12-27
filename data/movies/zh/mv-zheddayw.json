@@ -57,6 +57,7 @@
     "sv": "Nói albinói är en isländsk film från 2003 skriven och regisserad av Dagur Kári."
   },
   "premise": {
+    "en": "Nói Kristmundsson is a 17-year-old who lives with his grandmother, Lina (Anna Fridriksdottir), in a small fishing village in northwestern Iceland. His father, Kiddi (Þröstur Leó Gunnarsson), an alcoholic taxi driver, also lives in the village, but Nói's relationship with him is rather distant. Because he has alopecia, he looks very different from the other villagers. He spends much of his time wandering the deserted town, visiting the bookshop, or in a hidden cellar in his grandmother's house, where he hides away as lonely children do and which serves as his sanctuary. The town is a kind of purgatory for Nói, surrounded by mountains and reachable only by boat in winter, when the roads over the mountain passes are deep in snow. Nói is very intelligent but utterly indifferent to school. He often skips class to go to the local gas station, where he rigs the slot machine to win a small jackpot that buys him a malt beer. The gloomy village seems to offer little prospect of a future.",
     "fr": "Nói Kristmundsson est un adolescent de 17 ans qui habite dans un petit village de pêche au nord-ouest de l'Islande avec sa grand-mère (Lina Anna Fridriksdottir ). Son père (Kiddi Þröstur Leó Gunnarsson ), un chauffeur de taxi alcoolique, vit aussi dans le village, mais Nói a une relation assez distante avec lui. Atteint d'alopécie, son apparence est très différente des autres habitants du village. Une grande partie de son temps est consacré à errer soit dans la ville déserte, à la librairie, ou dans une cave cachée dans la maison de sa grand-mère, dans lequel il se cache à la manière des enfants esseulés et qui lui sert de sanctuaire. La ville est une sorte de purgatoire pour Noi, entouré de montagnes et accessible seulement par bateau durant l'hiver, quand les routes à travers les cols de montagne sont très enneigées. Noi est très intelligent, mais il est totalement indifférent à l'école. Il sèche souvent les cours pour aller à la station-service locale, où il traficote la machine à sous pour gagner un petit jackpot qui lui sert à acheter une bière de malt. Le village sombre semble offrir peu de perspectives pour l'avenir."
   },
   "release_dates": [
@@ -309,6 +310,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

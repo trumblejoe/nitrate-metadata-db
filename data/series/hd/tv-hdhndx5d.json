@@ -54,6 +54,7 @@
     "zh": "《超能机械猿》是一部由Ciro Nieli创作的动画电视系列。本作由华特迪士尼电视动画公司（Walt Disney Television Animation）和日本The Answer Studi聯合製作，因此風格上带有些“日本动画”风格。"
   },
   "premise": {
+    "en": "With the help of five valiant robot monkeys, Chiro Takashi, a young teenager with superpowers, has the mission of protecting the planet Shuggazoom from the danger posed by the Skeleton King and his monsters.",
     "fr": "Avec l'aide de cinq valeureux singes robots, Chiro Takashi, un jeune adolescent doté de super pouvoirs, a pour mission de protéger la planète Shuggazoom face au danger que représentent le Seigneur Karkass et ses monstres."
   },
   "type": "scripted",
@@ -1795,6 +1796,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

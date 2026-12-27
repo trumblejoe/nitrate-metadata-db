@@ -56,6 +56,7 @@
     "vi": "Priest là một bộ phim truyền hình Anh năm 1994 do Antonia Bird đạo diễn trong tác phẩm đầu tay của cô. Kịch bản của Jimmy McGocate tập trung vào một linh mục Công giáo La Mã (Linus Roache) khi anh đấu tranh với hai vấn đề gây ra khủng hoảng đức tin."
   },
   "premise": {
+    "en": "Father Greg Pilkington is a young priest newly assigned to the parish of St. Mary's in inner-city Liverpool. He is surprised to discover that Father Matthew Thomas, whom he has come to assist, is in a sexual relationship with the rectory housekeeper, Maria Kerrigan. Father Thomas is also a left-wing radical and an outspoken supporter of liberation theology. This leads to constant clashes and quarrels with the bishop, who nevertheless appreciates his abilities.",
     "fr": "Le père Greg Pilkington est un jeune prêtre nouvellement affecté à la paroisse de St. Mary dans le centre-ville de Liverpool. Il est surpris de découvrir que le Père Matthew Thomas, qu'il est venu assister, est engagé dans une relation sexuelle avec la gouvernante du presbytère, Maria Kerrigan. En outre, le Père Thomas est un radical de gauche et un partisan affiché de la théologie de la libération. Cela le conduit à des affrontements constants et des querelles avec l'évêque, qui cependant apprécie ses capacités.",
     "pt": "O padre Greg Pilkington, recém-designado para a Paróquia de Santa Maria no centro de Liverpool, fica surpreso ao descobrir que o padre Matthew Thomas está envolvido em um relacionamento sexual com a governanta Maria Kerrigan. Além disso, o padre Thomas é um radical de esquerda e defensor franco da Teologia da Libertação, levando-o a constantes confrontos e brigas com o bispo - que, no entanto, aprecia suas habilidades."
   },
@@ -321,6 +322,10 @@
     },
     "overview.vi": {
       "source": "wikipedia:vi"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -73,6 +73,7 @@
     "zh": "《天堂之路》（Highway to Heaven）是美国国家广播公司（NBC）在1984年到1989年间播映的一部电视剧。"
   },
   "premise": {
+    "en": "Jonathan Smith is an angel sent to Earth by God with a mission to bring love and compassion into the lives of people in misfortune. On one assignment, Jonathan meets Mark Gordon, a former police officer who becomes his best friend. Together, they travel the country to help all sorts of people.",
     "fr": "Jonathan Smith est un ange envoyé sur Terre par Dieu avec pour mission d'amener de l'amour et de la compassion dans la vie des gens dans le malheur. Lors d'une mission, Jonathan rencontre Mark Gordon, ex-policier qui deviendra son meilleur ami. Ensemble, ils parcourent le pays afin de venir en aide à différents personnages."
   },
   "type": "scripted",
@@ -6664,6 +6665,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

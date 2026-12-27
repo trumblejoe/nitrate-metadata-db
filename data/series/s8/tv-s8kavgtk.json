@@ -73,6 +73,7 @@
     "sv": "Fame är en amerikansk dramaserie från 1982-1987, baserad på filmen med samma namn från 1980."
   },
   "premise": {
+    "en": "This series follows the daily lives of the students at a New York school, the School of Performing Arts. It has its origins in the film of the same name, directed by Alan Parker in 1980, and evokes the American dream: young people from the most diverse backgrounds, but all of them talented, join the school to become dancers, singers, musicians, actors and more. Several characters from the film return: Leroy and Coco, in the dance department; Doris and Montgomery, who study drama; and Bruno, the pianist. There are also two new students: Danny, an aspiring comedian, and Julie, a shy cellist.",
     "fr": "Cette série raconte le quotidien des élèves d'une école new-yorkaise, la School of Performing Arts (École des arts du spectacle). Elle trouve son origine dans le film du même nom (Fame), réalisé par Alan Parker en 1980, et évoque le rêve américain : des jeunes gens, aux origines les plus diverses mais tous talentueux, intègrent cette école afin de devenir danseurs, chanteurs, musiciens, acteurs… On retrouve plusieurs personnages du film : Leroy et Coco, en section danse, Doris et Montgomery, inscrits en comédie,Bruno, le pianiste et deux nouveaux élèves, Danny, un apprenti comique et Julie, une violoncelliste timide."
   },
   "type": "scripted",
@@ -6332,6 +6333,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

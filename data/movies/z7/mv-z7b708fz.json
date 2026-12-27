@@ -96,6 +96,7 @@
     "tr": "Sıkıyönetim (Fransızca özgün adıyla État de siège), Costa-Gavras'ın yönettiği, Yves Montand ve Renato Salvatori'nin oynadığı 1972 yılı yapımı Fransız filmidir."
   },
   "premise": {
+    "en": "In Montevideo, Philip Michael Santore, an American official with the agency AID, is kidnapped by a far-left urban guerrilla group calling itself the Tupamaros. Two more officials are abducted the same day: Campos, the Brazilian consul, and an employee of the United States embassy, who manages to escape. Interrogated by his hooded captors, Santore claims to be a simple technician, but he is confronted with evidence that his real mission is to instruct police officers from several South American countries in questionable methods such as torture, intimidation and killing without trial, leading to the formation of \"death squads\" shielded by the authorities. While Santore is held captive, the kidnappers negotiate with the government to exchange the hostages for political prisoners, causing a serious institutional crisis and bringing the country's president close to resigning.",
     "es": "En Uruguay, en el año 1970, un funcionario ligado a la CIA perteneciente a una agencia gubernamental estadounidense orientada al entrenamiento de fuerzas policiales extranjeras, Daniel Anthony Mitrione (Yves Montand), es secuestrado por la guerrilla urbana uruguaya. Luego de interrogarlo, se condiciona su libertad ante el gobierno, a cambio de la liberación de 150 guerrilleros encarcelados. Esta situación desencadena una crisis política",
     "fr": "À Montevideo (le scénario et le film ne parlent que « d'un pays d'Amérique du sud », mais laissent apparaître plusieurs références à Montevideo et à l'Uruguay), les rebelles d'extrême gauche du Mouvement de libération nationale (Tupamaros) enlèvent Philippe Michael Santore, officiellement fonctionnaire de l'AID - Agency for International Development.\n\nAlors qu'il se dit conseiller technique, expert en communication et gestion de la circulation, ses geôliers lui exposent les preuves qui, recueillies par eux, démontrent qu'il agit au nom du gouvernement des États-Unis en tant que conseiller pour la répression et la torture auprès des forces de sécurité du pays.",
     "pt": "Em Montevidéu, Philip Michael Santore (Montand), um funcionário americano da entidade AID, é raptado por um grupo de guerrilha urbana de extrema-esquerda autodenominado Tupamaros. Mais duas autoridades são raptadas no mesmo dia, o cônsul Campos, do Brasil, e um outro, funcionário da embaixada dos Estados Unidos, sendo que esse consegue escapar. Durante o interrogatório pelos captores encapuzados, Santore se diz um simples técnico mas é confrontado com evidências de que sua missão real é instruir policiais de vários países sul-americanos, ensinando métodos questionáveis tais como tortura, intimidação e assassinatos sem julgamento, o que levaria a formação de \"Esquadrões da Morte\", acobertados pelas autoridades. Enquanto Santore é mantido cativo, os sequestradores negociam com o governo a troca dos reféns por prisioneiros políticos, causando uma grave crise institucional e a quase renúncia do presidente do país."
@@ -363,6 +364,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:pt",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

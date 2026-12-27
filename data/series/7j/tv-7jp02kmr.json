@@ -84,6 +84,7 @@
     "tr": "Atom Karınca (İngilizce: Atom Ant) William Hanna ve Joseph Barbera tarafından 1965 yılında yaratılan çizgi film karakteri ve aynı adlı serinin adı. Atom Karınca şehir halinde bir karınca kolonisinde yaşamakta ve kötülerle mücadele ederken uçabilmektedir. Süper hızlı ve süper güçlüdür. Atom Karınca, şehrin polisi ile iş birliği içindedir."
   },
   "premise": {
+    "en": "While experimenting in his anthill, Atom Ant invents telescopic glasses that give him superhuman strength and the power to fly. He decides to put his new powers at the service of justice. Whenever a crime is about to be committed, the super-ant steps in by landing on the villains' noses to persuade them to give up. From now on, no bad guy will be safe, not even the nasty Ferocious Flea or Mr. Muto, the dangerous karate ant.",
     "fr": "En faisant des expériences dans sa fourmilière, la fourmi Atomas invente des lunettes astronomiques qui lui donnent une force surhumaine et le pouvoir de voler. Atomas décide de mettre ses nouveaux pouvoirs au service de la justice. Chaque fois que des méfaits sont sur le point d'être commis, la super-fourmi intervient en se posant sur le nez des malfaiteurs pour les convaincre de renoncer. Désormais, plus aucun méchant ne sera en sécurité, pas même Férocius, la vilaine mouche ni Monsieur Moto, la dangereuse fourmi karatéka..."
   },
   "type": "scripted",
@@ -1039,6 +1040,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

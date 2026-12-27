@@ -78,6 +78,7 @@
     "tr": "Analia (özgün adı: El Rostro de Analia), 20 Ekim 2008 - 16 Temmuz 2009 arasında NBC'de yayınlanan dizi. David Posada ve Danny Gavidia tarafından yönetilen dizinin senaristliğini Humberto \"Kiko\" Olivieri, yapımcılığını ise Jairo Arcila yapmıştır. Olayların tamamı New York,New York, Miami, Florida, Los Angeles ve Kaliforniya'da geçmektedir."
   },
   "premise": {
+    "en": "Mariana Andrade de Montiel is the beautiful young president of ANGEL'S, the executive airline founded by her father. Mariana is a very skilled, astute and shrewd businesswoman, but her love life is another matter entirely, for she has failed to protect what she loves most in the world: her own marriage.\n\nFrom the moment she met Daniel Montiel, she fell madly in love with the handsome and brilliant architect. Their passionate romance resulted in the beautiful Adrianita, a baby neither of them was expecting and the reason for hastening a marriage that would safeguard the name of the prestigious Andrade family.",
     "es": "Mariana Andrade de Montiel es la joven y hermosa presidenta de ANGEL'S, la aerolínea para ejecutivos fundada por su padre. Mariana es una empresaria muy hábil, astuta y sagaz, pero su vida sentimental es completamente distinta, pues no ha sabido proteger lo que más quiere en el mundo: su propio matrimonio.\n\nDesde que conoció a Daniel Montiel, se enamoró perdidamente del apuesto y brillante arquitecto, con quien sostuvo un apasionado noviazgo que dio como resultado a la hermosa Adrianita, una bebé que ninguno de los dos esperaba y la razón para acelerar un matrimonio que salvaguardara el apellido de la prestigiosa familia Andrade."
   },
   "type": "scripted",
@@ -247,6 +248,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

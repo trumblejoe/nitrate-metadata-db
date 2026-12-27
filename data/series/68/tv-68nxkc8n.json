@@ -84,6 +84,7 @@
     "zh": "《驚世》（英語：The Event）是一部美國電視劇、糅合了科幻、動作、政治等要素。于2010年9月20日在NBC首播。該劇的第一季已經播畢，NBC表示不會續訂這部劇集。但仍有可能在Syfy頻道上以短劇形式播出。"
   },
   "premise": {
+    "en": "Toward the end of World War II, a ship crashed in the mountains of the Brooks Range in northern Alaska. It was determined that its occupants, despite their human appearance, were not of terrestrial origin. Analysis of their DNA revealed a difference of a little less than 1% from human DNA. Their life expectancy is also far longer than that of humans, because they do not age.",
     "fr": "Vers la fin de la Seconde Guerre mondiale, un vaisseau s'est écrasé sur les montagnes de Brooks Range au nord de l'Alaska. Il a été déterminé que les occupants de ce vaisseau, malgré leur apparence humaine, n'étaient pas d'origine terrestre. L'analyse de leur ADN a permis de mettre en évidence une différence d'un peu moins de 1 % par rapport à l'ADN des humains. Par ailleurs, leur espérance de vie est beaucoup plus élevée que celle des humains, car ils ne vieillissent pas."
   },
   "type": "scripted",
@@ -992,6 +993,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

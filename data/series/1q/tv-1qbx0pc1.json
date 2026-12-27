@@ -57,6 +57,7 @@
     "zh": "《瑜伽熊秀》（英語：The Yogi Bear Show），是一套由1961年1月至1962年1月間，於美國播放的動畫。由汉纳-巴伯拉制片公司所創作。瑜伽熊系列第一作。"
   },
   "premise": {
+    "en": "Life is pretty simple for Yogi Bear: he looks for food! A resident of Jellystone Park, under the government's protection, our hero is a great lover of sandwiches, chocolate cakes and the like, which is rather unconventional.\n\nYogi's little world extends to Boo-Boo, something of a miniature version of our hero and his good conscience (though he often helps him steal the park visitors' provisions), Ranger Smith, who is in charge of the park, and Cindy Bear, his girlfriend.",
     "fr": "La vie de l’ours Yogi est assez simple : il recherche de la nourriture ! Résidant dans le parc Jellystone, sous couvert du gouvernement, notre héros est grand amateur de sandwichs et autres gâteaux au chocolat, ce qui est peu conventionnel.\n\nLe petit monde de Yogi s’étend à Boubou, qui est un peu une miniature de notre héros et sa bonne conscience (mais qui l’aide souvent à dérober les provisions des visiteurs du parc), à M. Smith, qui a la garde du Parc et à Cindy Bear, sa petite amie."
   },
   "type": "scripted",
@@ -1753,6 +1754,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

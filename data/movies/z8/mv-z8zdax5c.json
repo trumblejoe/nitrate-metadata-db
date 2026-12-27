@@ -62,6 +62,7 @@
     "zh": "《宮廷秘史》（英語：Nicholas and Alexandra）是一部1971年的英國傳記片，由法蘭克林·沙夫納導演，詹姆士·哥德曼編劇，根據羅伯特·K·馬西的同名傳記改編。講述末代沙皇尼古拉二世與皇后亞歷山德拉的晚期生平故事。"
   },
   "premise": {
+    "en": "In 1904, Nicholas II, who has just had a son, is preoccupied with the Russo-Japanese War, which has only just begun, and with the increasingly insistent demands of his people, who want a representative government. Count Witte and Grand Duke Nicholas advise him to end the war as quickly as possible and to liberalize his regime somewhat, but the tsar wants to remain true to the autocracy handed down to him by his father.",
     "fr": "En 1904, Nicolas II, qui vient d'avoir un fils, est préoccupé par la guerre russo-japonaise, qui vient de commencer, et par les réclamations de plus en plus insistantes de son peuple qui désire un gouvernement représentatif. Le comte Witte et le grand-duc Nicolas lui conseillent de terminer la guerre dans les plus brefs délais et de libéraliser quelque peu son régime, mais le tsar veut rester fidèle à l'autocratie léguée par son père."
   },
   "release_dates": [
@@ -439,6 +440,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

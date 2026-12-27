@@ -55,6 +55,7 @@
     "zh": "《彼得潘》（英語：Peter Pan）是一部1924年的美国无声冒險電影，是J·M·巴里的同名剧作的首个电影改编版本。本片由赫伯特·布列侬导演，贝蒂·布隆森饰演彼得·潘，还突破性地选用了华裔演员黄柳霜饰演美國原住民虎蓮公主。"
   },
   "premise": {
+    "en": "Mrs. Darling is worried because she has seen a boy's face at the nursery window and found a shadow on the floor, but she reluctantly goes to a party with her husband. Because Mr. Darling is so strict, the family can't have a nanny, so the three children are left in the care of the dog, Nana.",
     "es": "Como se describe en una reseña en una revista de cine, la señora Darling estaba preocupada porque había visto la cara de un niño en la ventana de la guardería y encontró una sombra en el piso, pero de mala gana va a una fiesta con su esposo. Debido a que el señor Darling es muy estricto, la familia no puede tener una niñera, por lo que los tres niños quedan a cargo de la perra Nana."
   },
   "runtime_minutes": 105,
@@ -337,6 +338,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:es",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

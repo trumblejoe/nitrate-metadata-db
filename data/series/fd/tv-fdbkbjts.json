@@ -41,6 +41,7 @@
     "uk": "«Космічні хрестоносці» (англ. Crusade) — спін-офф (англ. spin-off — «дочірній» серіал, побічний продукт) науково-фантастичного телевізійного серіалу «Вавилон-5», створений і спродюсований Джозефом Майклом Стражинським."
   },
   "premise": {
+    "en": "This spin-off of Babylon 5 follows the adventures of the crew of the Excalibur, flagship of Earth's space fleet, whose mission, vital to the future of the human race, is to find a cure for the virus spread on Earth by a hostile alien race, the Drakh. In five years, this genetically modified virus is programmed to activate and destroy humanity. Captain Matthew Gideon and his handpicked crew have only that long to scour the universe for a cure.",
     "fr": "Cette série, dérivée de Babylon 5, met en scène les aventures de l'équipage du vaisseau Excalibur, fleuron de la flotte spatiale terrienne, dont la mission, vitale pour l'avenir de l'espèce humaine, est de découvrir un remède au virus disséminé sur Terre par une race extra-terrestre hostile, les Drakhs. D'ici cinq ans, ce virus génétiquement modifié est programmé pour s'activer et détruire l'humanité. Le capitaine Matthew Gideon et son équipage trié sur le volet ne disposent que de ce délai pour parcourir l'univers afin de découvrir un remède."
   },
   "type": "scripted",
@@ -826,6 +827,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

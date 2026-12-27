@@ -123,6 +123,7 @@
     "uk": "«Морські пригоди» (англ. «seaQuest DSV») — американський науково-фантастичний телесеріал каналу NBC 1993—1996 років. У фінальному сезоні перейменований в «seaQuest 2032». Сюжет описує пригоди екіпажу високотехнологічного підводного човна «seaQuest DSV», покликаного підтримувати порядок у підводних просторах Землі майбутнього."
   },
   "premise": {
+    "en": "In 2018, with humanity having used up nearly all of Earth's natural resources, colonies have been established on the ocean floor. Several nations and corporations covet these colonies, and a conflict is only narrowly avoided. To keep one from breaking out, the seaQuest, a highly sophisticated submarine commanded by Nathan Bridger, is given the task of protecting them.",
     "fr": "En 2018, alors que les hommes ont pratiquement épuisé toutes les ressources naturelles de la Terre, des colonies ont été établies au fond des océans. Ces colonies étant un objet de convoitise de la part de plusieurs nations et corporations, un conflit est évité de justesse. Pour éviter cela, le SeaQuest, un sous-marin hyper-sophistiqué, commandé par Nathan Bridger, est chargé de les protéger."
   },
   "type": "scripted",
@@ -3109,6 +3110,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

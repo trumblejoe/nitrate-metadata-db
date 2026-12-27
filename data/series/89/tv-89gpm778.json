@@ -87,6 +87,7 @@
     "sv": "Lilla Djungelboken (engelska: Jungle Cubs) är en amerikansk animerad TV-serie från Disney. Seriens 21 avsnitt visades ursprungligen under perioden 5 oktober 1996-10 januari 1998, och bygger på persongalleriet från Disneyfilmen Djungelboken. Vi får möta Baloo, Bagheera, kung Louie, överste Hathi, Kaa och Shere Khan som barn och följa deras äventyr i djungeln."
   },
   "premise": {
+    "en": "Baloo the bear, Bagheera the panther, Shere Khan the tiger, King Louie, the king of the apes, Colonel Hathi the elephant and Kaa the snake look back on the adventures they had in their youth.",
     "fr": "L'ours Baloo, la panthère Bagheera, le tigre Shere Khan, le roi des singes : le Roi Louie, l'éléphant Colonel Hathi et le serpent Kaa se remémorent les aventures qu'ils ont vécues durant leur jeunesse."
   },
   "type": "scripted",
@@ -855,6 +856,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

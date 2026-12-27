@@ -99,6 +99,7 @@
     "zh": "《泰星來客》（Earth: Final Conflict）是一部加拿大科幻電視連續劇集，由美國著名科幻作家吉恩·罗登伯里編劇。"
   },
   "premise": {
+    "en": "At the beginning of the twenty-first century, a race of aliens called the Taelons, or Companions, arrives on Earth. They offer humans technologies that can curb disease and famine, solve pollution problems and put an end to conflicts. In return, they ask to be allowed to live on Earth.\n\nBut a group of humans who doubt the Taelons' benevolence organizes a resistance movement to expose their true intentions.\n\nA link between the two species is then discovered, and it gradually becomes clear that each will need the other to survive.",
     "fr": "Au début du XXIe siècle, une race d'extraterrestres appelés les Taelons ou Compagnons arrive sur Terre. Ils offrent aux Terriens des technologies permettant d'endiguer maladies et famines, de régler les problèmes de pollution et de mettre un terme aux conflits. En échange, ils demandent qu'on les laisse vivre sur Terre.\n\nMais un groupe de Terriens qui doute de la bienveillance des Taelons organise un mouvement de résistance afin de démasquer leurs véritables intentions.\n\nOn découvre alors un lien entre les deux espèces et on comprend peu à peu que chacune va avoir besoin de l'autre pour survivre."
   },
   "type": "scripted",
@@ -3613,6 +3614,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

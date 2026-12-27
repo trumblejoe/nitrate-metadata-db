@@ -56,6 +56,7 @@
     "sv": "Peyton Place var en amerikanska såpopera som sändes från 1964 till 1968 på ABC. Det var den första såpoperan som visades på kvällstid och den bygger på karaktärerna i böckerna med samma namn av Grace Metalious. Den utspelar sig i en liten konservativ småstad och följer skvallret och skandalerna i den lilla orten. Såpoperan ledde till att ordet \"Peyton place\" letade sig in i amerikanska lexikon som ett ord för skandalösa hemligheter i små grupper eller småstäder."
   },
   "premise": {
+    "en": "The loves and secrets of a small town in Massachusetts, New England.",
     "fr": "Les amours et les secrets d'une petite ville du Massachusetts, en Nouvelle-Angleterre."
   },
   "type": "scripted",
@@ -14175,6 +14176,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -56,6 +56,7 @@
     "uk": "Грошовий поїзд (англ. Money Train) — трилер 1995 року."
   },
   "premise": {
+    "en": "John Powell and Charlie Robinson are brothers who grew up in the same foster family. Now they are officers of the New York City Transit Police, responsible for the safety of the New York subway, and they work undercover to catch pickpockets. While chasing a suspect through a tunnel, John and Charlie are furious to see one of the young thieves shot dead by the officers guarding the \"money train,\" which carries the subway system's takings. A brawl breaks out between the two forces. Afterwards, their captain, the hot-tempered Donald Patterson, blames the two brothers for delaying the train.",
     "fr": "John Powell et Charlie Robinson sont deux frères ayant grandi dans la même famille d'accueil. Ils sont aujourd'hui des policiers de la New York City Transit Police, chargée de la sécurité du métro de New York. Sous couverture, ils tentent d'appréhender des pickpockets. Alors qu'ils poursuivent un suspect dans un tunnel, John et Charlie sont furieux de voir l'un des jeunes voleurs abattu par des agents chargés de surveiller le « Métrodollar » (Money Train en VO), un convoi ferroviaire transportant les recettes du réseau. Une bagarre éclate en les deux services. Leur capitaine, le colérique Donald Patterson, reproche ensuite aux deux frères d'avoir retardé le passage du convoi.",
     "pt": "John e Charlie são dois irmãos de criação e policiais de Nova Iorque. Eles trabalham disfarçados nas estações do metrô, atraindo assaltantes e outros criminosos para pegá-los em flagrante. Os dois tem atritos com o chefe, o obsessivo Donald Peterson. Charlie também tem problemas com bebida e dívida de jogos e isso o leva a ser demitido da polícia. Ele então resolve assaltar o trem coletor do metrô na véspera do ano novo e John tenta impedi-lo."
   },
@@ -401,6 +402,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

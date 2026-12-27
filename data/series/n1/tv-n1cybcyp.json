@@ -64,6 +64,7 @@
     "zh": "粉紅豹（Pink Panther and Pals）是美國2010年動畫影集，是對1960年代經典的粉紅豹以2010年代生活而改編。該節目是由Desert Panther Production和Rubicon Studios與Mirisch–Geoffrey–DePatie–Freleng和米高梅電視公司聯合為卡通頻道製作的。"
   },
   "premise": {
+    "en": "Each episode is made up of 3 segments of 7 minutes each: two featuring the Pink Panther, on either side of one with the Ant and the Aardvark.",
     "fr": "Chaque épisode est composé de 3 segments de 7 minutes chacun, deux mettant en scène la Panthère rose encadrant celui avec Tamanoir et Fourmi rouge."
   },
   "type": "scripted",
@@ -2862,6 +2863,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

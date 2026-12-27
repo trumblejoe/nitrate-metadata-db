@@ -125,6 +125,7 @@
     "zh": "《阿拉伯的劳伦斯》（英語：Lawrence of Arabia），1962年電影，英國導演大衛·連執导，並獲得多項奥斯卡金像奖。影片松散地依据湯瑪斯·愛德華·勞倫斯1926年出版的自傳《智慧的七柱》改编，彼得·奧圖饰演主角，制片人为山姆·史匹格（1957年大衛·連和史匹格刚完成受称赞的影片《桂河橋》）。莫里斯·賈爾的配樂和法瑞迪·楊的電影攝影特别受贊賞。"
   },
   "premise": {
+    "en": "In the United Kingdom in 1935, Thomas Edward Lawrence dies in a motorcycle accident. As people leave his funeral at St. Paul's Cathedral in London, a journalist questions several of them to learn more about his life. It soon becomes clear that few people really seem to have known him, and that several of them didn't like him.",
     "fr": "En 1935, au Royaume-Uni, Thomas Edward Lawrence meurt sur sa motocyclette à la suite d'un accident de la route. À la sortie de ses funérailles, à la cathédrale Saint-Paul de Londres, un journaliste interroge plusieurs personnes pour en savoir plus sur sa vie. Il apparaît rapidement que peu de personnes semblaient réellement le connaître, et que plusieurs ne l'appréciaient pas."
   },
   "release_dates": [
@@ -609,6 +610,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

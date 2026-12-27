@@ -62,6 +62,7 @@
     "zh": "《漫威蜘蛛人》（英語：Marvel's Spider-Man）或簡稱《蜘蛛人》（Spider-Man），是一個基於在漫威漫畫上出版的蜘蛛人漫畫改編的美國電視動畫影集。用於頂替先前完結的《終極蜘蛛人》，2017年8月19日在迪士尼XD首映。"
   },
   "premise": {
+    "en": "Peter Parker is a young student. On a school trip to Oscorp Industries, he is bitten by an escaped laboratory spider. He gains superpowers, which he hides and tries to control. On his way to a wrestling match against a big wrestler to test his powers, he sees a thief running from two police officers but pays no attention. He then learns that his uncle Ben has been killed, and that the murderer was the very thief he let get away. He catches him, then vows to protect people with his powers.",
     "fr": "Peter Parker est un jeune étudiant. En sortie scolaire à Oscorp Industries, il est mordu par une araignée de laboratoire qui s'enfuit. Il obtient des super-pouvoirs qu'il va cacher et essayer de contrôler. Alors qu'il va faire un match de catch contre un grand catcheur pour tester ses pouvoirs, il aperçoit un voleur qui court suivi par deux policiers mais il n'y prête pas attention. Il apprend ensuite que son oncle Ben a été tué et que son assassin était ce voleur qu'il avait laissé filer. Il l'attrapera puis se promettra de protéger les gens grâce à ses pouvoirs."
   },
   "type": "scripted",
@@ -1986,6 +1987,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

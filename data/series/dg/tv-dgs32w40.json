@@ -51,6 +51,7 @@
     "zh": "《犯罪心理：嫌犯动机》（英語：Criminal Minds: Suspect Behavior）是由美国哥伦比亚广播公司播出的警探类电视剧。该剧于2011年作为大受欢迎的电视剧《犯罪心理》的衍生剧播出。该剧讲述了另一支为联邦调查局行为分析部门（BAU）工作的侧写团队。在2010年4月播出的《犯罪心理》名为“The Fight”的一集中，该剧的成员被正式引入。"
   },
   "premise": {
+    "en": "Special Agent Sam Cooper leads another team from the FBI's Behavioral Analysis Unit (BAU). It is made up of profilers who investigate criminal behavior and the most violent crimes. The team is a \"Red Cell\" that operates outside the usual hierarchy of the FBI's bureaucracy and answers only to the director of the FBI.",
     "fr": "L'agent spécial Sam Cooper dirige une autre équipe du département des sciences du comportement (BAU Behavioral Analysis Unit) du FBI. Elle est composée de profileurs, menant des enquêtes sur le comportement criminel et les crimes les plus violents. C'est une « Red Cell » (trad. cellule rouge) qui opère en dehors de la hiérarchie classique de la bureaucratie du FBI et répond uniquement au directeur du FBI."
   },
   "type": "scripted",
@@ -666,6 +667,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

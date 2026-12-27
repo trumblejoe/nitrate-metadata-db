@@ -52,6 +52,7 @@
     "sv": "The Corner är en Emmy-belönad HBO-miniserie från år 2000. Serien är baserad på Simon och Ed Burns bok ”The Corner: A Year in the Life of an Inner-City Neighborhood”."
   },
   "premise": {
+    "en": "The series portrays the daily lives of the residents of Fayette Street in Baltimore, a deprived neighborhood ravaged by violence and by drugs sold in broad daylight. DeAndre McCullough, fifteen years old, lives with his mother, Fran, and his father, Gary, both of whom are drug addicts. The series is adapted from an investigative book by David Simon and Edward Burns, and uses a mock-documentary style to convey the harshness of its subject.",
     "fr": "La série raconte la vie quotidienne des habitants de LaFayette Street à Baltimore, un quartier défavorisé rongé par la drogue qu'on vend en plein jour et la violence. DeAndre McCullough, âgé de quinze ans, vit avec sa mère Fran et son père Gary, qui sont tous deux toxicomanes. La série a été adaptée d'un livre enquête écrit par David Simon et Edward Burns et adopte le procédé du faux documentaire pour rendre compte de la dureté du propos."
   },
   "type": "miniseries",
@@ -389,6 +390,10 @@
     },
     "overview.sv": {
       "source": "wikipedia:sv"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

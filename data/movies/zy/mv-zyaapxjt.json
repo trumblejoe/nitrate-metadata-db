@@ -49,6 +49,7 @@
     "zh": "《電幻國度》（英語：The Electric State）是一部2025年美國科幻冒險片，改編自瑞典漫畫作家賽門·史塔倫哈格的同名圖像小說。電影由羅素兄弟執導，克里斯多佛·馬庫斯與史蒂芬·麥費利合作改編劇本；米莉·芭比·布朗擔任主演，其他演出陣容包括克里斯·普瑞特、關繼威、伍迪·哈里森、傑森·亞歷山大、安東尼·麥凱、布萊恩·考克斯、珍妮·斯蕾特、吉安卡洛·伊坡托和史丹利·圖奇。劇情講述一名小女孩獲得一台機器人，之後便逃家踏上尋找弟弟的冒險旅程。"
   },
   "premise": {
+    "en": "In 1990, a war between humans and robots plunged the world into chaos. With the help of Ethan Skate, CEO of Sentre, who developed the Neurocaster technology that allows humans to transfer their minds into robotic drones, humanity won the war, and the robots were banished. But the success of the technology has led many people to live out virtual lives in a semi-vegetative state while the drones do most of the work.",
     "fr": "En 1990, une guerre entre humains et robots a plongé le monde dans le chaos. Grâce à l'aide d'Ethan Skate, PDG de Sentre, qui a développé la technologie Neurocaster permettant aux humains de transférer leur esprit dans des drones robotisés, l'Humanité a remporté la guerre, tandis que les robots étaient bannis. Cependant, le succès de cette technologie a poussé de nombreuses personnes à vivre leur vie virtuelle dans un état semi-végétatif, tandis que les drones effectuaient l'essentiel du travail.",
     "pt": "Em uma realidade alternativa dos anos 1990, a tecnologia ganha vida e se volta contra os seres humanos, causando uma guerra devastadora. A humanidade só consegue vencer com a ajuda de um magnata, que cria trajes mecânicos para equilibrar as forças e garantir a derrota dos robôs. Após a vitória, as máquinas derrotadas são exiladas em uma região desolada nos Estados Unidos, onde ficam confinadas a um mundo primitivo e abandonado."
   },
@@ -346,6 +347,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

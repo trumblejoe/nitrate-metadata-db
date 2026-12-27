@@ -68,6 +68,7 @@
     "uk": "«Згадуючи «Титанів» (англ. Remember the Titans) — американська молодіжна спортивна драма 2000 року режисера Боаза Якіна. Сценарій фільму заснований на реальній історії тренера Германа Буна і його досвіді поєднання афроамериканців і білих в одній шкільній команді з американського футболу в 1971 році."
   },
   "premise": {
+    "en": "In 1971, Black students are integrated into T. C. Williams High School in Alexandria, Virginia, until then reserved for whites. The decision inflames the racial tensions that already exist in the community, especially when the football team's white coach, Bill Yoast, realizes that he will have to work under Herman Boone, an African American. Yet the two men learn to respect each other, despite their very different temperaments. They do the same for the team's players, instilling in them values that make them respected champions.",
     "fr": "En 1971, dans le T. C. Williams High School d'Alexandria en Virginie, des étudiants noirs sont intégrés dans l'établissement scolaire jusqu'alors réservé aux blancs. Cette décision a pour effet d’exacerber les tensions raciales déjà existantes dans la communauté, surtout lorsque l’entraîneur blanc de l’équipe de football américain, Bill Yoast, comprend qu’il devra œuvrer sous la supervision de Herman Boone, un afro-américain. Les deux hommes apprennent pourtant à se respecter, malgré leurs tempéraments fort différents. Ils font de même pour les joueurs de l'équipe et leur inculquent des valeurs qui font d’eux des champions respectés."
   },
   "release_dates": [
@@ -457,6 +458,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

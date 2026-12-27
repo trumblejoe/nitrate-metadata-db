@@ -77,6 +77,7 @@
     "tr": "Tarzan Efsanesi (Özgün ad: The Legend of Tarzan), Disney yapımı çizgi dizidir."
   },
   "premise": {
+    "en": "Jane, her father and Tarzan live in the hostile jungle with Tarzan's best friends, Tantor the elephant and Terk the gorilla. Tarzan and his friends face the problems of the jungle, from gorilla brawls to fights against panthers and poachers.",
     "fr": "Jane, son père et Tarzan vivent dans la jungle hostile en compagnie de l'éléphant Tantor et de Tok la gorille, les meilleurs amis de Tarzan. Tarzan et ses amis font face aux problèmes de la jungle : entre les bagarres de gorilles, les combats contre les panthères et ceux contre les braconniers…"
   },
   "type": "scripted",
@@ -1462,6 +1463,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

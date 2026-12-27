@@ -57,6 +57,7 @@
     "uk": "«Простий хлопець» — американський комедійно-драматичний телесеріал, який вийшов на Netflix 6 листопада 2015 року."
   },
   "premise": {
+    "en": "The story follows the ordinary daily life of Dev, a thirtysomething actor in commercials living in New York, through his love affairs and the progress of his film career. The series tackles social issues such as immigration, the elderly, diversity in film, racism, and romantic and sexual relationships.",
     "fr": "L'histoire raconte le quotidien banal de Dev, un acteur pour publicités, trentenaire, vivant à New York. On y suit ses histoires d’amour et l'évolution de sa carrière cinématographique. La série aborde des sujets de société, comme l’immigration, les personnes âgées, la diversité dans le cinéma, le racisme et les relations amoureuses/sexuelles."
   },
   "type": "scripted",
@@ -2210,6 +2211,10 @@
     },
     "overview.uk": {
       "source": "wikipedia:uk"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -54,6 +54,7 @@
     "ru": "«Жил-был дурак» («То был дурак»; англ. A Fool There Was) — немой фильм, снятый режиссёром Фрэнком Пауэллом в 1915 году. Это один из первых фильмов, где использовался образ женщины-вамп. Одна из немногих сохранившихся лент с участием Теды Бары."
   },
   "premise": {
+    "en": "John Schuyler, a wealthy diplomat, is a devoted husband and father. He is sent to England on a diplomatic mission without his wife and daughter. On the ship he meets the \"Vampire,\" a woman who seduces men and abandons them once she has ruined their lives.\n\nCompletely under her spell, he loses his job and deserts his family. Every attempt by those close to him to bring him back to the straight and narrow fails, and the life of the \"fool\" sinks lower and lower.",
     "fr": "John Schuyler, riche diplomate, est un époux et un père de famille dévoué. Il est envoyé en Angleterre afin d'effectuer une mission diplomatique sans sa femme et sa fille. Sur le bateau il rencontre le « Vampire », une femme séduisant les hommes et les abandonnant après avoir ruiné leur existence.\n\nComplètement sous l'emprise de cette femme, il perd son emploi et abandonne sa famille. Toutes les tentatives déployées par ses proches pour le faire revenir dans le droit chemin échouent. Et la vie de l'« idiot » se dégrade de plus en plus."
   },
   "runtime_minutes": 67,
@@ -239,6 +240,10 @@
     },
     "overview.ru": {
       "source": "wikipedia:ru"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

@@ -70,6 +70,7 @@
     "zh": "《鬼使神差》（英語：The Messengers）是一部2007年的超自然恐怖电影，由彭氏兄弟执导，山姆·雷米担任制片人。主演有克莉絲汀·史都華、約翰·科貝特、威廉·B·戴维斯（William B. Davis）、迪倫·麥狄蒙、卡特·科尔贝克（Carter Kolbeck）和佩内洛普·安·米勒（Penelope Ann Miller）。电影讲述了在北达科他州一个看似宁静的向日葵农场上，一股不祥的黑暗力量入侵，导致农场主人所罗门一家陷入猜疑、混乱和謀殺之中。"
   },
   "premise": {
+    "en": "One night, Mary Rolins and her children, Lindsay and Michael, are slaughtered by something diabolical.",
     "fr": "Durant une nuit, Mary Rolins et ses enfants Lindsay et Michael furent massacrés par quelque chose de diabolique."
   },
   "runtime_minutes": 90,
@@ -368,6 +369,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"

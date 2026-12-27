@@ -74,6 +74,7 @@
     "tr": "The Hospital, Arthur Hiller tarafından yönetilen ve George C. Scott'ın Dr. Herbert Bock olarak oynadığı 1971 ABD yapımı hiciv filmidir. Çalışmasıyla 1972'de En İyi Orijinal Senaryo Akademi Ödülü'ne layık görülen Paddy Chayefsky tarafından yazılmıştır. Chayefsky ayrıca filmde anlatıcıydı ve yapımcılardan biriydi; filmin oyuncu seçimi ve içeriği üzerinde tam kontrole sahipti."
   },
   "premise": {
+    "en": "The film shows life in a Manhattan teaching hospital and focuses on Dr. Bock (George C. Scott), its medical director, whose life has become chaos: his wife has left him, his children don't speak to him, and the hospital that was once so dear to him is falling apart.\n\nOn top of all this, the hospital sees a number of strange deaths, among the doctors as well as the hospital staff, and it all ends up driving Dr. Bock to the brink of madness.",
     "es": "En un hospital universitario de Manhattan, la vida del Dr. Bock, el jefe de medicina, es un caos: ha dejado a su esposa, sus hijos no le hablan y su otrora amado hospital universitario se está desmoronando.\n\nEl hospital está lidiando con la muerte repentina de dos médicos y una enfermera. Estos se atribuyen a fallas coincidentes o inevitables para brindar un tratamiento preciso.",
     "fr": "Le film nous montre la vie dans un CHU de Manhattan et s'attache au Dr Bock (George C. Scott), le directeur médical, dont la vie est devenue un chaos : sa femme l'a quitté, ses enfants ne lui parlent pas et le CHU qui lui était si cher est en train de partir en morceaux.\n\nAvec tout cela, le CHU voit un certain nombre de morts étranges, aussi bien parmi les médecins que parmi le personnel de l'hôpital, et tout cela finit par conduire le Dr Bock au bord de la folie.",
     "pt": "Em um hospital onde pacientes morrem devido a medicamentos errados e negligência generalizada, o Doutor Herbert Bock, abandonado pela esposa e pelos filhos, pensa seriamente em suicídio. Quem o salva, inclusive da impotência, é Barbara, por quem ele se apaixona. Barbara deseja levar o pai Edmund, internado ali, de volta para uma aldeia indígena onde possuem uma clínica. Enquanto isso, um misterioso matador anda eliminando membros do corpo docente..."
@@ -405,6 +406,10 @@
     },
     "overview.tr": {
       "source": "wikipedia:tr"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.es": {
       "source": "wikipedia:es"

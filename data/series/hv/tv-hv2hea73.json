@@ -44,6 +44,7 @@
     "zh": "《蜘蛛人和他的驚奇朋友》（英語：Spider-Man and His Amazing Friends）是1981至1983年間播出由Marvel公司製作的蜘蛛人電視動畫。劇中蜘蛛人有兩位拍檔：冰人（Iceman）和原創角色火焰星（Firestar）。香港版本於麗的電視（亞洲電視前身）中文台（黃金台前身，現稱本港台）播出。"
   },
   "premise": {
+    "en": "Peter Parker (Spider-Man), Bobby Drake (Iceman) and Angelica Jones (Firestar) are three students at Empire State University. In the first episode they fight the Beetle and, after their victory, decide to form a team called the Spider-Friends. They live together at the home of Peter's Aunt May. Together, they battle numerous supervillains.",
     "fr": "Peter Parker (Spider-Man), Bobby Drake (Iceberg) et Angelica Jones (Firestar) sont trois étudiants à l’Empire State University. Ils combattent dans le premier épisode le Scarabée et, après leur victoire, ils décident de former une équipe nommée les « Spider-Friends ». Ils vivent ensemble chez May la tante de Peter. Ensemble, ils combattent de nombreux super-vilains."
   },
   "type": "scripted",
@@ -1376,6 +1377,10 @@
     },
     "overview.zh": {
       "source": "wikipedia:zh"
+    },
+    "premise.en": {
+      "source": "wikipedia:fr",
+      "ai_generated": true
     },
     "premise.fr": {
       "source": "wikipedia:fr"
