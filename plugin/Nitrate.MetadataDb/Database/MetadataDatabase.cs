@@ -142,16 +142,61 @@ public sealed partial class MetadataDatabase
     });
 
     /// <summary>Every collection, by id.</summary>
-    public IReadOnlyList<CollectionDetails> Collections() => Read(c =>
+    public IReadOnlyList<CollectionDetails> Collections() => Read(c => !HasCollections(c) ? [] :
         Strings(c, "SELECT id FROM collections WHERE $id = '' ORDER BY id", string.Empty).Select(id => Collection(c, id)).OfType<CollectionDetails>().ToList()) ?? [];
 
     /// <summary>A collection, or null.</summary>
-    public CollectionDetails? Collection(string id) => Read(c => Collection(c, id));
+    public CollectionDetails? Collection(string id) => Read(c => HasCollections(c) ? Collection(c, id) : null);
 
     /// <summary>The collections a movie, series or collection is directly in, by id.</summary>
-    public IReadOnlyList<CollectionDetails> CollectionsOf(string id) => Read(c =>
+    public IReadOnlyList<CollectionDetails> CollectionsOf(string id) => Read(c => !HasCollections(c) ? [] :
         Strings(c, "SELECT DISTINCT collection_id FROM collection_items WHERE item_id = $id ORDER BY collection_id", id)
             .Select(collection => Collection(c, collection)).OfType<CollectionDetails>().ToList()) ?? [];
+
+    /// <summary>Every movie and series in a collection, by id: its titles, when it came out, and its outside ids.</summary>
+    public IReadOnlyDictionary<string, CollectedTitle> CollectedTitles() => Read(c =>
+    {
+        const string Collected = "(SELECT item_id FROM collection_items WHERE item_id IS NOT NULL AND type <> 'collection')";
+        var titles = new Dictionary<string, Dictionary<string, string>>(StringComparer.Ordinal);
+        var ids = new Dictionary<string, Dictionary<string, string>>(StringComparer.Ordinal);
+        void Fill(string sql, Dictionary<string, Dictionary<string, string>> into)
+        {
+            using var command = Command(c, sql);
+            using var r = command.ExecuteReader();
+            while (r.Read())
+            {
+                if (!into.TryGetValue(r.GetString(0), out var values))
+                {
+                    into[r.GetString(0)] = values = new Dictionary<string, string>(StringComparer.Ordinal);
+                }
+
+                values[r.GetString(1)] = r.GetString(2);
+            }
+        }
+
+        Fill($"SELECT entity_id, lang, value FROM texts WHERE field = 'title' AND entity_id IN {Collected}", titles);
+        Fill($"SELECT entity_id, source, value FROM external_ids WHERE entity_id IN {Collected}", ids);
+        var released = new Dictionary<string, string>(StringComparer.Ordinal);
+        using (var command = Command(c, $"""
+            SELECT m.id, coalesce(min(d.date), CAST(m.year AS TEXT)) FROM movies m LEFT JOIN release_dates d ON d.movie_id = m.id WHERE m.id IN {Collected} GROUP BY m.id
+            UNION ALL SELECT id, coalesce(first_aired, CAST(year AS TEXT)) FROM series WHERE id IN {Collected}
+            """))
+        using (var r = command.ExecuteReader())
+        {
+            while (r.Read())
+            {
+                if (StringOrNull(r, 1) is { } date)
+                {
+                    released[r.GetString(0)] = date;
+                }
+            }
+        }
+
+        return (IReadOnlyDictionary<string, CollectedTitle>)titles.ToDictionary(
+            t => t.Key,
+            t => new CollectedTitle(new Localized(t.Value), released.GetValueOrDefault(t.Key), ids.GetValueOrDefault(t.Key) ?? []),
+            StringComparer.Ordinal);
+    }) ?? new Dictionary<string, CollectedTitle>();
 
     private static CollectionDetails? Collection(SqliteConnection c, string id)
     {
@@ -646,6 +691,11 @@ public sealed partial class MetadataDatabase
     /// </summary>
     private static CollectionRecord? FiledUnder(SqliteConnection c, string movie)
     {
+        if (!HasCollections(c))
+        {
+            return null;
+        }
+
         var id = Strings(
             c,
             """
@@ -659,6 +709,13 @@ public sealed partial class MetadataDatabase
             ? new CollectionRecord(id, name, ExternalIds(c, id).GetValueOrDefault("tmdb"))
             : null;
     }
+
+    /// <summary>
+    /// Whether the database has collections as records of their own (schema 13). One from before stays in
+    /// use after a plugin update until the next is downloaded, and everything else in it still reads.
+    /// </summary>
+    private static bool HasCollections(SqliteConnection c) =>
+        Scalar(c, "SELECT 1 FROM sqlite_master WHERE name = 'collection_items'") is not null;
 
     private static List<string> Strings(SqliteConnection c, string sql, string id)
     {

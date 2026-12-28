@@ -64,6 +64,8 @@ All routes need a signed-in user: the review routes a metadata editor or server 
 | `POST /NitrateMetadataDb/GitHub/SignIn` | Starts signing in; the answer has the code to enter and where. |
 | `POST /NitrateMetadataDb/GitHub/SignOut` | Signs out. |
 
+The Nitrate Companion reads the collections inside the server, with `Plugin.CollectionsJson(language)` (found by name: never rename it): the same collections as JSON (`Api/CollectionFeed`), each title with its name, date and outside ids. Raise `CollectionFeed.CurrentContract` when an older Companion would misread it.
+
 The GitHub token never leaves the server: the apps ask the plugin, and the plugin talks to GitHub.
 
 ## Review for metadata editors

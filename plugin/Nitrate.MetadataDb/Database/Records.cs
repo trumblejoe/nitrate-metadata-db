@@ -163,6 +163,9 @@ public sealed record CollectionDetails(
 /// </summary>
 public sealed record CollectionItemRecord(string? Id, string Type, string? Title, string? Released, IReadOnlyDictionary<string, string> ExternalIds);
 
+/// <summary>A movie or series that is in a collection: its titles, first release (a date or a year) and outside ids.</summary>
+public sealed record CollectedTitle(Localized Title, string? Released, IReadOnlyDictionary<string, string> ExternalIds);
+
 /// <summary>An order of a collection's titles other than release order.</summary>
 public sealed record CollectionOrderRecord(Localized Name, IReadOnlyList<string> Items);
 

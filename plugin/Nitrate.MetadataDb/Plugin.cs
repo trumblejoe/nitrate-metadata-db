@@ -25,6 +25,19 @@ public class Plugin : BasePlugin<PluginConfiguration>, IHasWebPages
     /// <summary>Gets the running plugin, once the server has loaded it.</summary>
     public static Plugin? Instance { get; private set; }
 
+    /// <summary>Gets or sets the database, once the server has made its services.</summary>
+    internal static Database.MetadataDatabase? Database { get; set; }
+
+    /// <summary>
+    /// Every collection as JSON (<see cref="Api.CollectionFeed"/>), or null without a database. The
+    /// Nitrate Companion finds this method by name, so its name, parameter and result never change.
+    /// </summary>
+    /// <param name="language">The language for names, such as <c>de</c>; null for English.</param>
+    /// <returns>The JSON, or null.</returns>
+#pragma warning disable CA1822 // called on the plugin the server has loaded
+    public string? CollectionsJson(string? language) => Database is { } db ? Api.CollectionFeed.Json(db, language) : null;
+#pragma warning restore CA1822
+
     /// <inheritdoc />
     public override string Name => Names.Provider;
 

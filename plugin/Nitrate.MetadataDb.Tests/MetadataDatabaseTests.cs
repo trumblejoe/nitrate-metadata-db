@@ -182,4 +182,58 @@ public class MetadataDatabaseTests
         Assert.Equal(["co-2n4p6r8t"], _db.CollectionsOf(Example.Movie).Select(c => c.Id));
         Assert.Null(_db.Collection("co-00000000"));
     }
+
+    [Fact]
+    public void TheCompanionGetsEveryCollectionWithItsTitlesNamedAndDated()
+    {
+        using var json = System.Text.Json.JsonDocument.Parse(Nitrate.MetadataDb.Api.CollectionFeed.Json(_db, "xx")!);
+        Assert.Equal(1, json.RootElement.GetProperty("Contract").GetInt32());
+        var films = json.RootElement.GetProperty("Collections").EnumerateArray().Single(c => c.GetProperty("Id").GetString() == "co-2n4p6r8t");
+        var items = films.GetProperty("Items").EnumerateArray().ToList();
+        // Here: by its id, with its name, date and ids. Not here: by name, date and ids alone.
+        Assert.Equal(Example.Movie, items[0].GetProperty("Id").GetString());
+        Assert.False(string.IsNullOrEmpty(items[0].GetProperty("Title").GetString()));
+        Assert.StartsWith("20", items[0].GetProperty("Released").GetString(), StringComparison.Ordinal);
+        Assert.True(items[0].GetProperty("ExternalIds").TryGetProperty("tmdb", out _));
+        Assert.Equal(System.Text.Json.JsonValueKind.Null, items[1].GetProperty("Id").ValueKind);
+        Assert.Equal("The Lighthouse Keepers: Landfall", items[1].GetProperty("Title").GetString());
+
+        Assert.Null(Nitrate.MetadataDb.Api.CollectionFeed.Json(new MetadataDatabase("/nowhere.sqlite"), null));
+
+        // Names come in whatever language there is; a description only in the one asked for, or English.
+        var texts = new Localized(new Dictionary<string, string> { ["ja"] = "x" });
+        Assert.Equal("x", Nitrate.MetadataDb.Api.CollectionFeed.NameIn(texts, "en"));
+        Assert.Null(Nitrate.MetadataDb.Api.CollectionFeed.OverviewIn(texts, "en"));
+        Assert.Equal("x", Nitrate.MetadataDb.Api.CollectionFeed.OverviewIn(texts, "ja"));
+        var method = typeof(Plugin).GetMethod("CollectionsJson", [typeof(string)]);
+        Assert.Equal(typeof(string), method?.ReturnType);
+    }
+
+    [Fact]
+    public void ADatabaseFromBeforeCollectionsStillReads()
+    {
+        var old = Path.Combine(Path.GetTempPath(), Guid.NewGuid().ToString("N") + ".sqlite");
+        File.Copy(Example.Fixture("nitrate-metadata.sqlite"), old);
+        try
+        {
+            using (var c = new Microsoft.Data.Sqlite.SqliteConnection("Data Source=" + old + ";Pooling=False"))
+            {
+                c.Open();
+                using var command = c.CreateCommand();
+                command.CommandText = "DROP TABLE collection_items; DROP TABLE collections; CREATE TABLE collections (id TEXT, name TEXT)";
+                command.ExecuteNonQuery();
+            }
+
+            var db = new MetadataDatabase(old);
+            Assert.NotNull(db.Movie(Example.Movie));
+            Assert.Null(db.Movie(Example.Movie)!.Collection);
+            Assert.Empty(db.Collections());
+            Assert.Empty(db.CollectionsOf(Example.Movie));
+            Assert.Null(Nitrate.MetadataDb.Api.CollectionFeed.Json(db, "en"));
+        }
+        finally
+        {
+            File.Delete(old);
+        }
+    }
 }
