@@ -43,7 +43,7 @@ Language codes are read in every common form: two-letter (ISO 639-1), three-lett
 
 ## The admin API
 
-All routes need a signed-in user: the review routes a metadata editor or server admin, `Me` and editions anyone, the rest a server admin. The review routes answer in camelCase JSON.
+All routes need a signed-in user: the review routes a metadata editor or server admin, `Me`, editions, specials and collections anyone, the rest a server admin. The review routes answer in camelCase JSON.
 
 | Route | |
 | --- | --- |
@@ -59,6 +59,7 @@ All routes need a signed-in user: the review routes a metadata editor or server 
 | `GET /NitrateMetadataDb/Series/{id}/Orderings` | A series' orderings (by its `NitrateDb` id): key, type, default, name, description, who made it, version, release and episode count, for choosing one. |
 | `GET /NitrateMetadataDb/Series/{id}/Specials?ordering=` | A series' specials (season 0) in an ordering, its aired one by default: number, title, air date, running time, `kind`, whether it is bonus material (recap, behind the scenes, deleted scenes), the parts a combined special joins, the episode an extended version is a cut of, and where it falls among the episodes. Any signed-in user. |
 | `GET /NitrateMetadataDb/Entries/{id}/Editions` | A series' or movie's home-video editions (by its `NitrateDb` id), best first: rank, format, country, regions, release, resolution, HDR formats, best audio, disc count, running time, the ordering a series' discs follow, and the cut's name and description. An empty list when it has none. |
+| `GET /NitrateMetadataDb/Collections?of=` | Every collection, or those a title or collection is directly in: kind (`franchise`, `series`, `list`), names, overviews, external ids, what it holds in release order (by `NitrateDb` id, or by name, date and outside ids for titles the database doesn't have) and its other orders. |
 | `POST /NitrateMetadataDb/Database/Update` | Checks for a newer database now. |
 | `POST /NitrateMetadataDb/GitHub/SignIn` | Starts signing in; the answer has the code to enter and where. |
 | `POST /NitrateMetadataDb/GitHub/SignOut` | Signs out. |
@@ -69,7 +70,7 @@ The GitHub token never leaves the server: the apps ask the plugin, and the plugi
 
 Jellyfin has no permission for editing metadata, so the plugin's page has a **Metadata editors** list: tick the users who may review entries (administrators always may). The review routes above are for the plugin's page (its **Review** tab) and for client apps such as Nitrate. Each review and coverage request is logged, at Information level, with the user's name and the id asked for. Editing itself, sending changes back to the repository, isn't built yet.
 
-**Text safety.** The repository rejects markup in its data, but as a second line of defence everything the plugin hands to Jellyfin (titles, overviews, taglines, biographies, names, tag names, characters, networks, studios) is cleaned by `TextSafety.cs`: anything that looks like an HTML tag, control characters other than newlines, bidirectional overrides and isolates, zero-width spaces and byte order marks are removed. The dashboard page builds everything from data with `textContent`, never as HTML. Official websites are handed on only if they're plain `http`/`https` addresses with no user name or password, and trailers are built from YouTube video ids the plugin checks itself; the database holds no other links. Movies in a film series get Jellyfin's collection name and TMDB collection id, so Jellyfin's automatic box sets group them.
+**Text safety.** The repository rejects markup in its data, but as a second line of defence everything the plugin hands to Jellyfin (titles, overviews, taglines, biographies, names, tag names, characters, networks, studios) is cleaned by `TextSafety.cs`: anything that looks like an HTML tag, control characters other than newlines, bidirectional overrides and isolates, zero-width spaces and byte order marks are removed. The dashboard page builds everything from data with `textContent`, never as HTML. Official websites are handed on only if they're plain `http`/`https` addresses with no user name or password, and trailers are built from YouTube video ids the plugin checks itself; the database holds no other links. Movies in a film series (or, failing that, a franchise; never a list) get Jellyfin's collection name and TMDB collection id, so Jellyfin's automatic box sets group them.
 
 ## Setting up GitHub sign-in
 

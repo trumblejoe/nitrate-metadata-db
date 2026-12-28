@@ -339,6 +339,7 @@ class Importer(
             freshEntries[fresh.id] = encode(Series.serializer(), fresh)
             return
         }
+        imported(e, KnownTitle(fresh.id, TitleType.SERIES, fresh.externalIds, fresh.firstAired))
         val merged = merge(old?.let { encode(Series.serializer(), it) }, encode(Series.serializer(), fresh), isSeries = true, what = "$item ($name)")
         save(pathFor(fresh.id), Series.serializer(), merged)
     }
@@ -350,7 +351,7 @@ class Importer(
         val p = Recorder(today).also { it.record(WIKIDATA, item) }
         val name = e.label() ?: item
         println("Movie $item, $name")
-        prefetchReferences(listOf(e), listOf("P136", "P272", "P495", "P364", "P161", "P57", "P58", "P86", "P162", "P179"))
+        prefetchReferences(listOf(e), listOf("P136", "P272", "P495", "P364", "P161", "P57", "P58", "P86", "P162"))
         prefetchSummaries(listOf(e))
         val releaseCountries = e.statements("P577").mapNotNull { (it.qualifier("P291") as? WdValue.Item)?.id }
         wikidata.entities(releaseCountries)
@@ -387,7 +388,6 @@ class Importer(
             trailers = trailers(e, p),
             contentRatings = ratingsOf(e).also { r -> r.keys.forEach { p.wd("content_ratings.$it") } },
             images = images(e, p, TITLE_IMAGES),
-            collection = collection(e, p),
             externalIds = externalIds(e, Kind.MOVIE, mapOf("tmdb" to "P4947", "imdb" to "P345"), p),
             credits = credits(e, p, cast = true, guests = false, "P57" to Role.DIRECTOR, "P58" to Role.WRITER, "P86" to Role.COMPOSER, "P162" to Role.PRODUCER),
         ).let { it.copy(sources = p.records, provenance = p.provenance) }.let { m ->
@@ -399,8 +399,44 @@ class Importer(
             freshEntries[fresh.id] = encode(Movie.serializer(), fresh)
             return
         }
+        imported(e, KnownTitle(fresh.id, TitleType.MOVIE, fresh.externalIds, released(fresh)))
         val merged = merge(old?.let { encode(Movie.serializer(), it) }, encode(Movie.serializer(), fresh), isSeries = false, what = "$item ($name)")
         save(pathFor(fresh.id), Movie.serializer(), merged)
+    }
+
+    /** The titles this run imported, and the Wikidata items of the collections they're in, or were. */
+    private val importedTitles = linkedMapOf<String, KnownTitle>()
+    private val collectionsToUpdate = linkedSetOf<String>()
+
+    private fun imported(e: WdEntity, title: KnownTitle) {
+        importedTitles[title.id] = title
+        collectionsToUpdate += e.items("P179") + e.items("P8345")
+        existing.collections.values.filter { c -> c.contains.any { it.id == title.id } }.mapNotNullTo(collectionsToUpdate) { it.externalIds[WIKIDATA] }
+    }
+
+    /**
+     * Makes or updates the collections the imported titles are in (Collections.kt), or [only] those of
+     * the Wikidata items given, or [all] that anything here is in. Titles' own import never fails for
+     * it: what couldn't be read is noted, and the next import tries again.
+     */
+    fun collections(all: Boolean = false, only: Collection<String> = emptyList()) {
+        val known = existing.movies.values.map { KnownTitle(it.id, TitleType.MOVIE, it.externalIds, released(it)) } +
+            existing.series.values.map { KnownTitle(it.id, TitleType.SERIES, it.externalIds, it.firstAired) }
+        val collections = CollectionImporter(root, wikidata, wikipedia, editions, existing.collections, existing.governance.lockedIds, known.associateBy { it.id }.plus(importedTitles).values)
+        try {
+            val wanted = if (all) collections.collectionsOf() + existing.collections.values.mapNotNull { it.externalIds[WIKIDATA] } else collectionsToUpdate + only
+            if (wanted.isEmpty()) return
+            println("Collections: ${wanted.size}")
+            val report = collections.update(wanted)
+            written += report.written + report.deleted
+            report.notes.forEach(::note)
+        } catch (e: IllegalStateException) {
+            if (all || only.isNotEmpty()) throw e
+            note("collections not updated: ${e.message}")
+        } catch (e: java.io.IOException) {
+            if (all || only.isNotEmpty()) throw e
+            note("collections not updated: ${e.message}")
+        }
     }
 
     /** Imports (or updates) everyone the imported series and movies credit; call after them. */
@@ -902,22 +938,6 @@ class Importer(
             .mapNotNull { (it.value as? WdValue.Str)?.value?.trim() }.filter { YOUTUBE_ID.matches(it) }.distinct().take(5)
             .map { Trailer(VideoSite.YOUTUBE, it) }.also { if (it.isNotEmpty()) p.wd("trailers") }
 
-    /** Film series named so far, by Wikidata item: those in data/, and those this run named, so every movie of one names it the same. */
-    private val collectionNames = existing.movies.values.mapNotNull { m -> m.collection?.let { c -> c.externalIds["wikidata"]?.let { it to c } } }.toMap().toMutableMap()
-
-    /** The film series the movie is part of (P179), with its TMDB collection id (P11805) for media servers' box sets. */
-    private fun collection(e: WdEntity, p: Recorder): MovieCollection? {
-        val item = e.items("P179").firstOrNull() ?: return null
-        val c = collectionNames[item] ?: run {
-            val entity = wikidata.entity(item) ?: return null
-            val name = labels(entity).ifEmpty { return null }
-            val tmdb = entity.strings("P11805").firstOrNull { Regex("^[1-9][0-9]*$").matches(it) }
-            MovieCollection(name, buildMap { put(WIKIDATA, item); tmdb?.let { put("tmdb", it) } }).also { collectionNames[item] = it }
-        }
-        p.wd("collection")
-        return c
-    }
-
     private fun aliases(e: WdEntity, titles: Map<String, String>): List<Alias> =
         LABEL_LANGUAGES.flatMap { (code, tag) -> e.aliases[code].orEmpty().take(3).map { Alias(tag, it.trim()) } }
             .filter { it.title.isNotEmpty() && titles[it.lang] != it.title }.distinct()
@@ -1094,7 +1114,7 @@ class Importer(
 }
 
 /** Collects an entry's provenance and its records in the sources. */
-private class Recorder(private val today: String) {
+internal class Recorder(private val today: String) {
     val provenance = sortedMapOf<String, Provenance>()
     private val recorded = mutableListOf<EntrySource>()
 

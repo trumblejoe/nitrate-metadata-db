@@ -52,6 +52,16 @@ The import prints notes such as:
 
 These are the places a person should check, add or correct.
 
+## Collections
+
+Every import also makes or updates the collections the imported titles are in (`Collections.kt`), and `--args="import collections --all"` does it for everything here (or name the Wikidata items: `import collections Q462`).
+
+- They come from Wikidata's "part of the series" and "media franchise". A media franchise becomes a `franchise`, a film series or trilogy a `series`, and an item that is a list article a `list`. A series its own films name as their franchise (The X-Files) becomes a franchise holding it and them. Anything else, such as a television time slot, is left out with a note.
+- Wikidata is asked for everything in each collection that has a TMDB id, so it also names released titles the database doesn't have, if at least 2 Wikipedias do.
+- A series inside a franchise is put inside it: because Wikidata says so, or because all of its titles are in the franchise. A trilogy whose films are all in a longer series goes inside that series the same way. Each title is then named once, in the innermost collection. Lists hold titles directly and are never inside anything.
+- A collection needs two titles; one that drops below that is deleted, unless a contributor put something in it.
+- What contributors added stays, what they excluded isn't put back, a `kind` or name they corrected is kept, and a title named in an order stays even if Wikidata drops it.
+
 ## Choosing what to import
 
 ```bash

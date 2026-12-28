@@ -11,7 +11,7 @@ Anyone can propose changes; these keep the data trustworthy, and record who chan
 | The Import workflow | What it imported (values credited to Wikidata or Wikipedia), never locked entries |
 | Everyone else | Unlocked entries, through pull requests |
 
-**Locks.** A series or movie considered complete and accurate can be locked (`./gradlew :tools:run --args="lock tv-… --reason=\"…\""`, listed in `governance/locks.json`). After that only the owner and trusted people can change it, and imports skip it. `unlock`, `trust <GitHub login>` and `untrust` do the rest. Only the owner may change `governance/`.
+**Locks.** A series, movie or collection considered complete and accurate can be locked (`./gradlew :tools:run --args="lock tv-… --reason=\"…\""`, listed in `governance/locks.json`). After that only the owner and trusted people can change it, and imports skip it. `unlock`, `trust <GitHub login>` and `untrust` do the rest. Only the owner may change `governance/`.
 
 ## The checks
 

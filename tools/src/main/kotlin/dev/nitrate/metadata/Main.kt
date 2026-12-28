@@ -34,7 +34,7 @@ private val USAGE = """Nitrate Metadata DB tools
   nmdb patch <previous> <out> [--full]
                              the update file from the previous release's database to the
                              one build wrote into out, named in its manifest
-  nmdb new-id tv|mv|pp|ep    print a new id, and where its file goes
+  nmdb new-id tv|mv|pp|co|ep print a new id, and where its file goes
   nmdb import series|movie <Wikidata item>...
                              import or update entries from Wikidata and Wikipedia, with the
                              people they credit (run from the repository)
@@ -43,12 +43,16 @@ private val USAGE = """Nitrate Metadata DB tools
                              --full puts new series and movies in full/ rather than data/ (core)
                              --wikipedia=en,es,fr takes summaries from only these editions
                              (faster; default: all ${WIKIPEDIA_EDITIONS.size})
+  nmdb import collections [--all] [Q…]
+                             make or update the collections (franchises and film series) the titles
+                             here belong to, from Wikidata: every one with --all, else the ones named
+                             (imports of titles do this for their own as they go)
   nmdb wikipedia-download    one pass over Wikimedia's download of English Wikipedia (27 GB,
                              fetched a piece at a time, nothing big kept), saving the articles
                              with episode tables into .cache/; imports then read them from there
                              instead of asking Wikipedia's API. Stops and resumes safely.
   nmdb lock <tv-…|mv-…> --reason="…" [--by=<GitHub login>]
-                             mark a series or movie complete and accurate: only the owner and
+                             mark a series, movie or collection complete and accurate: only the owner and
                              trusted people may change it after that, and imports skip it
   nmdb unlock <id>           take a lock off
   nmdb trust <GitHub login> [--note="…"] / nmdb untrust <GitHub login>
@@ -136,7 +140,7 @@ private fun runValidate(root: Path): Int {
     }
     val db = result.database
     val counts = "${db.series.size} series (${db.series.values.sumOf { it.episodes.size }} episodes), " +
-        "${db.movies.size} movies, ${db.people.size} people, ${db.genres.size} genres, ${db.tags.size} tags"
+        "${db.movies.size} movies, ${db.people.size} people, ${db.collections.size} collections, ${db.genres.size} genres, ${db.tags.size} tags"
     return if (result.problems.isEmpty()) {
         println("OK: $counts")
         0
@@ -157,7 +161,7 @@ private fun runBuild(root: Path, out: Path, tier: Tier, allLanguages: Boolean = 
     val manifest = build(result.database, out, commit, tier, allLanguages)
     println("Built ${tier.word}: $out/${tier.databaseFile} (${manifest.databaseSize} bytes, sha256 ${manifest.databaseSha256})")
     println("      $out/${tier.archiveFile} (${manifest.size} bytes) and $out/${tier.manifestFile}")
-    with(manifest.counts) { println("$series series ($episodes episodes), $movies movies, $people people") }
+    with(manifest.counts) { println("$series series ($episodes episodes), $movies movies, $people people, $collections collections") }
     return 0
 }
 
@@ -181,6 +185,7 @@ private fun runFormat(root: Path): Int {
             relative.startsWith("series/") -> Series.serializer()
             relative.startsWith("movies/") -> Movie.serializer()
             relative.startsWith("people/") -> Person.serializer()
+            relative.startsWith("collections/") -> TitleCollection.serializer()
             else -> return@forEach
         }
         val text = path.readText()
@@ -406,6 +411,16 @@ private fun runImport(all: List<String>): Int {
         return 2
     }
     val args = all.filter { !it.startsWith("--") }
+    if (args.firstOrNull() == "collections") {
+        val items = args.drop(1)
+        if (("--all" in all) == items.isNotEmpty() || items.any { !Regex("^Q[1-9][0-9]*$").matches(it) }) {
+            println("import collections needs --all, or the Wikidata items of series and franchises (Q462)")
+            return 2
+        }
+        val importer = Importer(root, editions = editionsArg ?: WIKIPEDIA_EDITIONS.keys)
+        importer.collections(all = "--all" in all, only = items)
+        return finishImport(importer, root)
+    }
     var requests: List<Pair<String, String>> = when (args.firstOrNull()) {
         "series", "movie" -> args.drop(1).map { args[0] to it }
         "list" -> {
@@ -442,6 +457,12 @@ private fun runImport(all: List<String>): Int {
     store?.close()
     importer.people()
     importer.placePeople()
+    importer.collections()
+    return finishImport(importer, root)
+}
+
+/** Says what an import wrote and what a person should look at, then checks everything. */
+private fun finishImport(importer: Importer, root: Path): Int {
     val report = importer.report()
     println()
     println("${report.written.size} file(s) written.")
@@ -505,7 +526,7 @@ private fun runMove(args: List<String>): Int {
     val fromFile = args.firstOrNull { it.startsWith("--ids=") }?.substringAfter('=')?.let { Path(it) }
     val ids = args.drop(1).filter { !it.startsWith("--") } +
         fromFile?.readText()?.lines()?.map { it.substringBefore('#').trim() }?.filter { it.isNotEmpty() }.orEmpty()
-    val bad = ids.filter { id -> Kind.ofPrefix(id.substringBefore('-'))?.folder == null || !isId(id, Kind.ofPrefix(id.substringBefore('-'))!!) }
+    val bad = ids.filter { id -> Kind.ofPrefix(id.substringBefore('-')).let { it?.folder == null || it == Kind.COLLECTION } || !isId(id, Kind.ofPrefix(id.substringBefore('-'))!!) }
     if (ids.isEmpty() || bad.isNotEmpty()) {
         bad.forEach { println("not a series, movie or person id: $it") }
         println("move needs core or full, then series, movie or person ids")
@@ -534,7 +555,7 @@ private fun runRemoveSource(source: String?, root: Path): Int {
 private fun runNewId(prefix: String?): Int {
     val kind = prefix?.let { Kind.ofPrefix(it) }
     if (kind == null) {
-        println("new-id needs a kind: tv (series), mv (movie), pp (person) or ep (episode)")
+        println("new-id needs a kind: tv (series), mv (movie), pp (person), co (collection) or ep (episode)")
         return 2
     }
     val id = newId(kind)

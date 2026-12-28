@@ -20,7 +20,7 @@ import kotlinx.serialization.Serializable
 // The build is deterministic: the same data gives the same bytes (rows go in sorted, nothing
 // time- or machine-dependent is stored), so a release is only needed when the hash changes.
 
-const val SCHEMA_VERSION = 12
+const val SCHEMA_VERSION = 13
 /** Core's files ([Tier.CORE]): the ones the plugin downloads. */
 const val DATABASE_FILE = "nitrate-metadata.sqlite"
 const val ARCHIVE_FILE = "$DATABASE_FILE.gz"
@@ -72,10 +72,14 @@ fun usedSources(db: Database): Set<String> = buildSet {
     }
     db.movies.values.forEach { add(it.sources, it.tags) }
     db.people.values.forEach { add(it.sources, emptyList()) }
+    db.collections.values.forEach { c ->
+        add(c.sources, emptyList())
+        c.contains.forEach { i -> i.source?.let { add(sourceBase(it)) } }
+    }
 }
 
 @Serializable
-data class Counts(val series: Int, val episodes: Int, val movies: Int, val people: Int)
+data class Counts(val series: Int, val episodes: Int, val movies: Int, val people: Int, val collections: Int)
 
 /**
  * What goes into [tier]'s database: everything for full; for core, only the entries in data/
@@ -84,8 +88,26 @@ data class Counts(val series: Int, val episodes: Int, val movies: Int, val peopl
 fun forTier(db: Database, tier: Tier): Database = if (tier == Tier.FULL) db else Database(
     db.genres, db.tags, db.sources,
     db.series.filterKeys { it !in db.full }, db.movies.filterKeys { it !in db.full }, db.people.filterKeys { it !in db.full },
+    // A title only full has is one core doesn't have yet: listed by name, so it still shows as missing.
+    db.collections.mapValues { (_, c) -> c.copy(contains = c.contains.map { if (it.id in db.full) unlisted(it, db) else it }) },
     Governance(db.governance.trust, db.governance.locks.filter { it.entry !in db.full }),
 )
+
+/** The date a title came out first: a movie's earliest release, a series' first episode. */
+internal fun released(m: Movie): String? = m.releaseDates.minOfOrNull { it.date }
+
+/** [item], a title of [db], as one the database doesn't have. */
+private fun unlisted(item: CollectionItem, db: Database): CollectionItem {
+    val movie = db.movies[item.id]
+    val series = db.series[item.id]
+    return CollectionItem(
+        type = if (movie != null) TitleType.MOVIE else TitleType.SERIES,
+        title = movie?.title ?: series!!.title,
+        released = movie?.let(::released) ?: series?.firstAired,
+        externalIds = movie?.externalIds ?: series!!.externalIds,
+        source = item.source,
+    )
+}
 
 /**
  * Writes [tier]'s database, its archive and its manifest ([Tier.databaseFile]…) into [out].
@@ -120,7 +142,7 @@ fun build(db: Database, out: Path, sourceCommit: String?, tier: Tier = Tier.CORE
         contentSha256 = content,
         sourceCommit = sourceCommit,
         tier = tier.word,
-        counts = Counts(db.series.size, db.series.values.sumOf { it.episodes.size }, db.movies.size, db.people.size),
+        counts = Counts(db.series.size, db.series.values.sumOf { it.episodes.size }, db.movies.size, db.people.size, db.collections.size),
         license = LICENSE_ID,
         credit = CREDIT,
         tdmReservation = TDM_RESERVATION,
@@ -160,12 +182,30 @@ private val SCHEMA = """
         id TEXT PRIMARY KEY, original_language TEXT NOT NULL, type TEXT, status TEXT,
         first_aired TEXT, last_aired TEXT, year INTEGER, runtime_minutes INTEGER, homepage TEXT
     ) WITHOUT ROWID;
-    -- collection is the film series' Wikidata item, in collections.
     CREATE TABLE movies (
-        id TEXT PRIMARY KEY, original_language TEXT NOT NULL, year INTEGER, runtime_minutes INTEGER, homepage TEXT, collection TEXT
+        id TEXT PRIMARY KEY, original_language TEXT NOT NULL, year INTEGER, runtime_minutes INTEGER, homepage TEXT
     ) WITHOUT ROWID;
-    -- Film series, by Wikidata item. Their names are in texts (field name) under the same id.
-    CREATE TABLE collections (id TEXT PRIMARY KEY, tmdb TEXT) WITHOUT ROWID;
+    -- Titles that belong together. kind is franchise, series or list. Names and overviews are in
+    -- texts (fields name and overview), the Wikidata item and TMDB collection in external_ids.
+    CREATE TABLE collections (id TEXT PRIMARY KEY, kind TEXT NOT NULL) WITHOUT ROWID;
+    -- What each collection holds, in release order. type is movie, series or collection. A title the
+    -- database doesn't have has no item_id, but a title, a date (a day, month or year) and outside ids.
+    CREATE TABLE collection_items (
+        collection_id TEXT NOT NULL, position INTEGER NOT NULL, item_id TEXT, type TEXT NOT NULL,
+        title TEXT, released TEXT, wikidata TEXT, tmdb TEXT, imdb TEXT, tvdb TEXT,
+        PRIMARY KEY (collection_id, position)
+    ) WITHOUT ROWID;
+    CREATE INDEX collection_items_by_item ON collection_items (item_id) WHERE item_id IS NOT NULL;
+    -- Orders other than release order (story). item is a title's id, or the Wikidata item of one the
+    -- database doesn't have, from this collection or one inside it.
+    CREATE TABLE collection_orders (
+        collection_id TEXT NOT NULL, ordering TEXT NOT NULL, position INTEGER NOT NULL, item TEXT NOT NULL,
+        PRIMARY KEY (collection_id, ordering, position)
+    ) WITHOUT ROWID;
+    CREATE TABLE collection_order_names (
+        collection_id TEXT NOT NULL, ordering TEXT NOT NULL, lang TEXT NOT NULL, value TEXT NOT NULL,
+        PRIMARY KEY (collection_id, ordering, lang)
+    ) WITHOUT ROWID;
     -- gender is female, male or non_binary.
     CREATE TABLE people (
         id TEXT PRIMARY KEY, birth_date TEXT, death_date TEXT, birth_place TEXT, gender TEXT
@@ -357,12 +397,7 @@ private class SqliteWriter(private val connection: Connection, private val keep:
         }
         db.series.values.sortedBy { it.id }.forEach(::series)
         db.movies.values.sortedBy { it.id }.forEach(::movie)
-        // Each film series once (the validator makes sure every movie of one names it the same).
-        db.movies.values.mapNotNull { it.collection }.filter { "wikidata" in it.externalIds }.associateBy { it.externalIds.getValue("wikidata") }
-            .toSortedMap().forEach { (item, c) ->
-                insert("collections", item, c.externalIds["tmdb"])
-                names(item, "name", c.name, null)
-            }
+        collections(db)
         db.governance.locks.sortedBy { it.entry }.forEach { insert("locks", it.entry, it.locked, it.reason) }
         db.people.values.sortedBy { it.id }.forEach(::person)
         statements.values.forEach { it.close() }
@@ -418,8 +453,8 @@ private class SqliteWriter(private val connection: Connection, private val keep:
 
     private fun movie(m: Movie) {
         // The year is the earliest release anywhere, which is what file names usually carry.
-        val year = m.releaseDates.minOfOrNull { it.date }?.take(4)?.toInt()
-        insert("movies", m.id, m.originalLanguage, year, m.runtimeMinutes, m.homepage, m.collection?.externalIds?.get("wikidata"))
+        val year = released(m)?.take(4)?.toInt()
+        insert("movies", m.id, m.originalLanguage, year, m.runtimeMinutes, m.homepage)
         names(m.id, "title", m.title, m.originalLanguage)
         texts(m.id, "overview", m.overview)
         texts(m.id, "premise", m.premise)
@@ -436,6 +471,47 @@ private class SqliteWriter(private val connection: Connection, private val keep:
         provenance(m.id, m.sources, m.provenance)
         m.releaseDates.forEachIndexed { i, r -> insert("release_dates", m.id, i, r.country, r.date, r.type.name.lowercase()) }
         common(m.id, m.contentRatings, m.externalIds, m.credits)
+    }
+
+    private fun collections(db: Database) {
+        // A title listed by its outside ids that has since been added is that entry.
+        val known = hashMapOf<Triple<TitleType, String, String>, String>()
+        db.movies.values.forEach { m -> m.externalIds.forEach { (s, v) -> known[Triple(TitleType.MOVIE, s, v)] = m.id } }
+        db.series.values.forEach { t -> t.externalIds.forEach { (s, v) -> known[Triple(TitleType.SERIES, s, v)] = t.id } }
+        fun idOf(i: CollectionItem) = i.id ?: i.type?.let { type -> i.externalIds.toSortedMap().firstNotNullOfOrNull { (s, v) -> known[Triple(type, s, v)] } }
+        fun date(i: CollectionItem, id: String?, seen: Set<String> = emptySet()): String? = when {
+            id == null -> i.released
+            id in db.movies -> released(db.movies.getValue(id))
+            id in db.series -> db.series.getValue(id).firstAired
+            id in seen -> null
+            else -> db.collections[id]?.contains.orEmpty().mapNotNull { date(it, idOf(it), seen + id) }.minOrNull()
+        }
+        db.collections.values.sortedBy { it.id }.forEach { c ->
+            insert("collections", c.id, wire(CollectionKind.serializer().descriptor, c.kind.ordinal))
+            names(c.id, "name", c.name, null)
+            texts(c.id, "overview", c.overview)
+            c.externalIds.toSortedMap().forEach { (source, value) -> insert("external_ids", c.id, source, value) }
+            provenance(c.id, c.sources, c.provenance)
+            val items = c.contains.map { it to idOf(it) }.distinctBy { (i, id) -> id ?: i.key() }
+                .sortedWith(compareBy({ (i, id) -> date(i, id) ?: "9999" }, { (i, id) -> id ?: i.key() }))
+            items.forEachIndexed { position, (i, id) ->
+                if (id != null) {
+                    val type = when { isId(id, Kind.MOVIE) -> "movie"; isId(id, Kind.SERIES) -> "series"; else -> "collection" }
+                    insert("collection_items", c.id, position, id, type, null, null, null, null, null, null)
+                } else {
+                    val title = i.title["en"] ?: i.title.toSortedMap().values.first()
+                    val ids = i.externalIds
+                    insert("collection_items", c.id, position, null, wire(TitleType.serializer().descriptor, i.type!!.ordinal), title, i.released, ids["wikidata"], ids["tmdb"], ids["imdb"], ids["tvdb"])
+                }
+            }
+            c.orders.toSortedMap().forEach { (key, order) ->
+                order.items.forEachIndexed { i, item ->
+                    val now = known[Triple(TitleType.MOVIE, "wikidata", item)] ?: known[Triple(TitleType.SERIES, "wikidata", item)] ?: item
+                    insert("collection_orders", c.id, key, i, now)
+                }
+                kept(order.name).forEach { (lang, text) -> insert("collection_order_names", c.id, key, lang, text) }
+            }
+        }
     }
 
     private fun person(p: Person) {

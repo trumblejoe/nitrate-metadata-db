@@ -1,6 +1,6 @@
 # Data format
 
-The data is plain JSON files under `data/`, one per series, movie and person. Entries in the full database only are under `full/`, in the same format and layout (`series/`, `movies/`, `people/`; no genres, tags or sources of their own), and an entry is in one of the two, never both (`database.md`, "Core and full"). The Kotlin models in `tools/src/main/kotlin/dev/nitrate/metadata/Model.kt` define them, and `validate` enforces every rule below.
+The data is plain JSON files under `data/`, one per series, movie, person and collection. Entries in the full database only are under `full/`, in the same format and layout (`series/`, `movies/`, `people/`; no collections, genres, tags or sources of their own), and an entry is in one of the two, never both (`database.md`, "Core and full"). The Kotlin models in `tools/src/main/kotlin/dev/nitrate/metadata/Model.kt` define them, and `validate` enforces every rule below.
 
 ## Layout and ids
 
@@ -12,9 +12,10 @@ data/
   series/3k/tv-3k9x2m7q.json
   movies/8f/mv-8f2h4j6k.json
   people/a1/pp-a1b2c3d4.json
+  collections/2n/co-2n4p6r8t.json
 ```
 
-- Ids are a prefix and 8 random characters (lower-case Crockford base32: digits and letters without i, l, o, u): `tv-` series, `mv-` movies, `pp-` people, `ep-` episodes. They never change once merged; the Jellyfin plugin stores them as the item's `NitrateDb` id.
+- Ids are a prefix and 8 random characters (lower-case Crockford base32: digits and letters without i, l, o, u): `tv-` series, `mv-` movies, `pp-` people, `co-` collections, `ep-` episodes. They never change once merged; the Jellyfin plugin stores them as the item's `NitrateDb` id.
 - Ids are random so that two pull requests never take the same one. Get one with `./gradlew :tools:run --args="new-id tv"`.
 - A file lives at `<folder>/<characters 1–2 of the id>/<id>.json`, so no folder grows too large.
 - Episodes live inside their series' file, but their ids are unique across the whole database.
@@ -45,6 +46,7 @@ Unknown fields are errors, so a typo never silently loses data.
 | Episode | `tvdb`, `tmdb`, `imdb` (`tt…`), `wikidata` (`Q…`), `tvmaze` |
 | Movie | `tmdb`, `imdb` (`tt…`), `wikidata` (`Q…`), `tvdb`, `anidb` |
 | Person | `tmdb`, `imdb` (`nm…`), `wikidata` (`Q…`), `tvdb` |
+| Collection | `wikidata` (`Q…`), `tmdb` (the TMDB collection) |
 
 Each external id can belong to only one entry of a kind, which catches duplicate entries.
 
@@ -321,9 +323,9 @@ Example (a made-up series):
 
 ## Movie
 
-Fields, in order: `id`, `title`, `original_language`, `aliases`, `overview`, `premise`, `tagline`, `release_dates`, `runtime_minutes`, `countries`, `studios`, `genres`, `tags`, `homepage`, `trailers`, `images`, `collection`, `content_ratings`, `external_ids`, `credits`, `editions` (see [Editions](#editions)), `sources`, `provenance`. A release date has a `country`, a `date` and a `type`: `premiere`, `theatrical`, `digital`, `physical` or `tv`. `homepage`, `trailers` and `images` are as for series.
+Fields, in order: `id`, `title`, `original_language`, `aliases`, `overview`, `premise`, `tagline`, `release_dates`, `runtime_minutes`, `countries`, `studios`, `genres`, `tags`, `homepage`, `trailers`, `images`, `content_ratings`, `external_ids`, `credits`, `editions` (see [Editions](#editions)), `sources`, `provenance`. A release date has a `country`, a `date` and a `type`: `premiere`, `theatrical`, `digital`, `physical` or `tv`. `homepage`, `trailers` and `images` are as for series.
 
-`collection` is the film series the movie belongs to, from which media servers make box sets: `{"name": {"en": "Star Wars"}, "external_ids": {"wikidata": "Q22092344", "tmdb": "10"}}`. The Wikidata item is required, so every movie of a series names the same one, and every movie naming it must give it the same name (imports reuse the name already in the data). `tmdb` is the TMDB collection id, taken from Wikidata, for Jellyfin's automatic box sets.
+A movie or series says nothing about the collections it's in: a collection names its titles (see [Collection](#collection)).
 
 ```json
 {
@@ -438,7 +440,63 @@ On a series, episode, movie or person:
 - `provenance` says where each value came from, keyed by the field (`first_aired`, `genres`, `credits`), or for text and maps the field and its key (`overview.en`, `external_ids.imdb`, `orderings.aired`). Each must name a value the entry has and a source it lists in `sources`.
 - **A value without provenance was added by a contributor.** When you correct an imported value, remove its provenance entry: it's yours now, and imports will leave it alone.
 - `ai_generated: true` marks text an AI wrote, condensed or translated from its `source`. Only `overview`, `premise`, `tagline` and `biography` may be AI-written.
-- Episodes have their own `sources` and `provenance`. Tags carry their source themselves.
+- Episodes have their own `sources` and `provenance`. Tags, and what a collection contains, carry their source themselves.
+
+## Collection
+
+A franchise, a film series or a list, as a record of its own that names what's in it. A title can be in several, films and series mix, and none of the titles' own files change.
+
+Fields, in order: `id`, `kind`, `name`, `overview`, `contains`, `excluded`, `orders`, `external_ids`, `sources`, `provenance`.
+
+- `kind`: `franchise` (everything of one story or world: Star Wars), `series` (films, or series, that follow one another: The Dark Knight trilogy) or `list` (titles put together for another reason: a studio's films, a critics' poll). Media servers make box sets from the first two, never from lists.
+- `contains`: each item is one of
+  - a title or a collection here: `{"id": "mv-8f2h4j6k"}`;
+  - a title the database doesn't have yet, by `type` (`movie` or `series`), `title`, `released` (a day, month or year) and at least one external id. Apps show it as missing. Once the title is added it counts as that entry, and the next import names it by its id.
+
+  `source` says which source put an item there; one without it is a contributor's, and imports never take it out.
+- **Collections inside collections**: "The Skywalker Saga" is inside "Star Wars", and its films are named only there. Nothing can be inside itself, however deep.
+- `excluded`: ids, or Wikidata items, that imports must not put (back) in. **When you take out a title an import added, add it here**, or the next import adds it again (the review says so).
+- `orders`: orders other than release order, by key: `story`, or a name such as `machete`, each with an optional `name` and its `items`: ids of titles in the collection or in those inside it, or the Wikidata item of one not here. Release order has none: it's worked out from the titles' dates.
+- Collections live in `data/` only. One may name titles in `full/`; core's database lists those by name, as titles it doesn't have.
+
+```json
+{
+  "id": "co-5s7v9x1z",
+  "kind": "franchise",
+  "name": {
+    "en": "The Island Stories"
+  },
+  "overview": {
+    "en": "Every story set on the island."
+  },
+  "contains": [
+    {
+      "id": "co-2n4p6r8t"
+    },
+    {
+      "id": "tv-3k9x2m7q"
+    }
+  ],
+  "excluded": [
+    "mv-yfj8k60k"
+  ],
+  "orders": {
+    "story": {
+      "name": {
+        "en": "Story order"
+      },
+      "items": [
+        "mv-8f2h4j6k",
+        "tv-3k9x2m7q",
+        "Q999000004"
+      ]
+    }
+  },
+  "external_ids": {
+    "wikidata": "Q999000005"
+  }
+}
+```
 
 ## Editions
 

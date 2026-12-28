@@ -13,7 +13,7 @@ namespace Nitrate.MetadataDb.Database;
 public sealed partial class MetadataDatabase
 {
     /// <summary>The schema versions this plugin reads.</summary>
-    public const int SupportedSchemaVersion = 12;
+    public const int SupportedSchemaVersion = 13;
 
     private readonly string _path;
 
@@ -117,7 +117,7 @@ public sealed partial class MetadataDatabase
     /// <summary>A movie, or null.</summary>
     public MovieRecord? Movie(string id) => Read(c =>
     {
-        using var command = Command(c, "SELECT original_language, year, runtime_minutes, homepage, collection FROM movies WHERE id = $id", ("$id", id));
+        using var command = Command(c, "SELECT original_language, year, runtime_minutes, homepage FROM movies WHERE id = $id", ("$id", id));
         using var r = command.ExecuteReader();
         if (!r.Read())
         {
@@ -138,8 +138,71 @@ public sealed partial class MetadataDatabase
             id, r.GetString(0), IntOrNull(r, 1), IntOrNull(r, 2), Texts(c, id), ExternalIds(c, id), Genres(c, id),
             Values(c, id, "studio"), Values(c, id, "country"),
             Pairs(c, "SELECT country, rating FROM content_ratings WHERE entity_id = $id", id), releases, Credits(c, id), Tags(c, id),
-            TextSafety.SafeUrl(StringOrNull(r, 3)), Trailers(c, id), StringOrNull(r, 4) is { } collection ? Collection(c, collection) : null);
+            TextSafety.SafeUrl(StringOrNull(r, 3)), Trailers(c, id), FiledUnder(c, id));
     });
+
+    /// <summary>Every collection, by id.</summary>
+    public IReadOnlyList<CollectionDetails> Collections() => Read(c =>
+        Strings(c, "SELECT id FROM collections WHERE $id = '' ORDER BY id", string.Empty).Select(id => Collection(c, id)).OfType<CollectionDetails>().ToList()) ?? [];
+
+    /// <summary>A collection, or null.</summary>
+    public CollectionDetails? Collection(string id) => Read(c => Collection(c, id));
+
+    /// <summary>The collections a movie, series or collection is directly in, by id.</summary>
+    public IReadOnlyList<CollectionDetails> CollectionsOf(string id) => Read(c =>
+        Strings(c, "SELECT DISTINCT collection_id FROM collection_items WHERE item_id = $id ORDER BY collection_id", id)
+            .Select(collection => Collection(c, collection)).OfType<CollectionDetails>().ToList()) ?? [];
+
+    private static CollectionDetails? Collection(SqliteConnection c, string id)
+    {
+        if (Scalar(c, "SELECT kind FROM collections WHERE id = $id", ("$id", id)) is not { } kind)
+        {
+            return null;
+        }
+
+        var items = new List<CollectionItemRecord>();
+        using (var command = Command(c, "SELECT item_id, type, title, released, wikidata, tmdb, imdb, tvdb FROM collection_items WHERE collection_id = $id ORDER BY position", ("$id", id)))
+        using (var r = command.ExecuteReader())
+        {
+            while (r.Read())
+            {
+                var ids = new Dictionary<string, string>(StringComparer.Ordinal);
+                for (var i = 4; i < r.FieldCount; i++)
+                {
+                    if (StringOrNull(r, i) is { } value)
+                    {
+                        ids[r.GetName(i)] = value;
+                    }
+                }
+
+                items.Add(new CollectionItemRecord(StringOrNull(r, 0), r.GetString(1), TextSafety.Clean(StringOrNull(r, 2)), StringOrNull(r, 3), ids));
+            }
+        }
+
+        var orders = new Dictionary<string, CollectionOrderRecord>(StringComparer.Ordinal);
+        foreach (var key in Strings(c, "SELECT DISTINCT ordering FROM collection_orders WHERE collection_id = $id ORDER BY ordering", id))
+        {
+            using var names = Command(c, "SELECT lang, value FROM collection_order_names WHERE collection_id = $id AND ordering = $key", ("$id", id), ("$key", key));
+            using var nr = names.ExecuteReader();
+            var name = new Dictionary<string, string>(StringComparer.Ordinal);
+            while (nr.Read())
+            {
+                name[nr.GetString(0)] = TextSafety.Clean(nr.GetString(1)) ?? string.Empty;
+            }
+
+            using var listed = Command(c, "SELECT item FROM collection_orders WHERE collection_id = $id AND ordering = $key ORDER BY position", ("$id", id), ("$key", key));
+            using var lr = listed.ExecuteReader();
+            var order = new List<string>();
+            while (lr.Read())
+            {
+                order.Add(lr.GetString(0));
+            }
+
+            orders[key] = new CollectionOrderRecord(new Localized(name), order);
+        }
+
+        return new CollectionDetails(id, kind, Texts(c, id), ExternalIds(c, id), items, orders);
+    }
 
     /// <summary>A person, or null.</summary>
     public PersonRecord? Person(string id) => Read(c =>
@@ -528,6 +591,7 @@ public sealed partial class MetadataDatabase
         "mv-" => "movies",
         "pp-" => "people",
         "ep-" => "episodes",
+        "co-" => "collections",
         _ => null,
     } : null;
 
@@ -576,11 +640,24 @@ public sealed partial class MetadataDatabase
         Strings(c, "SELECT key FROM trailers WHERE entity_id = $id AND site = 'youtube' ORDER BY position", id)
             .Select(TextSafety.YouTubeUrl).OfType<string>().ToList();
 
-    private static CollectionRecord? Collection(SqliteConnection c, string item)
+    /// <summary>
+    /// The collection to file a movie under in Jellyfin, which knows only one: a film series before a
+    /// franchise, one TMDB has before one it doesn't, and never a list (a studio's films, a poll).
+    /// </summary>
+    private static CollectionRecord? FiledUnder(SqliteConnection c, string movie)
     {
-        var tmdb = Strings(c, "SELECT tmdb FROM collections WHERE id = $id AND tmdb IS NOT NULL", item).FirstOrDefault();
-        var name = Texts(c, item).GetValueOrDefault("name");
-        return name is null ? null : new CollectionRecord(item, name, tmdb);
+        var id = Strings(
+            c,
+            """
+            SELECT c.id FROM collection_items i JOIN collections c ON c.id = i.collection_id
+            LEFT JOIN external_ids e ON e.entity_id = c.id AND e.source = 'tmdb'
+            WHERE i.item_id = $id AND c.kind IN ('series', 'franchise')
+            ORDER BY c.kind = 'series' DESC, e.value IS NOT NULL DESC, c.id LIMIT 1
+            """,
+            movie).FirstOrDefault();
+        return id is not null && Texts(c, id).GetValueOrDefault("name") is { } name
+            ? new CollectionRecord(id, name, ExternalIds(c, id).GetValueOrDefault("tmdb"))
+            : null;
     }
 
     private static List<string> Strings(SqliteConnection c, string sql, string id)

@@ -7,6 +7,7 @@ enum class Kind(val prefix: String, val folder: String?) {
     SERIES("tv", "series"),
     MOVIE("mv", "movies"),
     PERSON("pp", "people"),
+    COLLECTION("co", "collections"),
     EPISODE("ep", null), // Episodes live in their series' file.
     ;
 
@@ -19,7 +20,7 @@ enum class Kind(val prefix: String, val folder: String?) {
 private const val ALPHABET = "0123456789abcdefghjkmnpqrstvwxyz"
 private const val ID_LENGTH = 8
 
-private val ID = Regex("^(tv|mv|pp|ep)-[${ALPHABET}]{$ID_LENGTH}$")
+private val ID = Regex("^(tv|mv|pp|co|ep)-[${ALPHABET}]{$ID_LENGTH}$")
 
 fun isId(id: String, kind: Kind) = ID.matches(id) && id.startsWith("${kind.prefix}-")
 

@@ -168,7 +168,13 @@ internal fun values(entry: JsonObject?): Map<String, Pair<JsonElement, String?>>
                     val o = ep as? JsonObject ?: return@forEach
                     add("${prefix}episodes.${o["id"]?.string()}.", o)
                 }
-                value is JsonObject && field in setOf("title", "overview", "premise", "tagline", "biography", "name", "content_ratings", "external_ids", "orderings") ->
+                field == "contains" && value is JsonArray -> value.forEach { i ->
+                    val item = i as? JsonObject ?: return@forEach
+                    val ids = item["external_ids"].orEmptyObject()
+                    val key = item["id"]?.string() ?: ids["wikidata"]?.string() ?: ids.entries.firstOrNull()?.let { "${it.key} ${it.value.string()}" }
+                    result["${prefix}contains.$key"] = JsonObject(item - "source") to item["source"]?.string()
+                }
+                value is JsonObject && field in setOf("title", "overview", "premise", "tagline", "biography", "name", "content_ratings", "external_ids", "orderings", "orders") ->
                     value.forEach { (k, v) -> result["$prefix$field.$k"] = v to source("$field.$k") }
                 else -> result["$prefix$field"] = value to source(field)
             }
@@ -245,6 +251,11 @@ private fun reviewEntry(
         }
     }
     for (key in removed) {
+        // An import puts back what Wikidata says is in a collection, unless the record says not to.
+        val item = key.removePrefix("contains.")
+        if (human && item != key && status != "deleted" && isImportSource(before.getValue(key).second) && item !in new?.get("excluded").orEmptyArray().mapNotNull { it.string() }) {
+            findings += Finding(Severity.WARN, file, "$key: taken out by $actor, but the next import would put it back; add it to excluded")
+        }
         if (key.contains("external_ids.")) findings += Finding(if (mayOverride) Severity.INFO else Severity.WARN, file, "$key: removed by $actor")
         if (key.startsWith("orderings.") && !key.contains("episodes.")) findings += Finding(Severity.WARN, file, "$key: ordering removed; libraries may have it chosen")
     }
@@ -312,7 +323,7 @@ fun ReviewReport.markdown(): String = buildString {
     )
     append("\n\n")
     val entries = files.filter { it.entry != null }
-    listOf("series" to "Series", "movies" to "Movies", "people" to "People").forEach { (folder, heading) ->
+    listOf("series" to "Series", "movies" to "Movies", "people" to "People", "collections" to "Collections").forEach { (folder, heading) ->
         val names = entries.filter { it.file.substringAfter('/').startsWith("$folder/") }.map { escapeMarkdown(it.name ?: it.entry!!) }.sorted()
         if (names.isNotEmpty()) append("**$heading (${names.size}):** ${listed(names)}\n\n")
     }

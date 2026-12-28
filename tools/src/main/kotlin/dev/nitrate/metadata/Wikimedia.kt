@@ -40,13 +40,13 @@ internal class Pace(private val base: Long, private val max: Long = 8_000) {
     }
 }
 
-class Http(private val pause: Duration = Duration.ofMillis(500)) {
+open class Http(private val pause: Duration = Duration.ofMillis(500)) {
     private val client = HttpClient.newBuilder().followRedirects(HttpClient.Redirect.NORMAL).connectTimeout(Duration.ofSeconds(30)).build()
     private val last = hashMapOf<String, Long>()
     private val paces = hashMapOf<String, Pace>()
 
     /** The body of [url], or null if it doesn't exist (404). */
-    fun get(url: String, accept: String = "application/json"): String? {
+    open fun get(url: String, accept: String = "application/json"): String? {
         val host = URI(url).host
         val pace = paces.getOrPut(host) { Pace(pause.toMillis()) }
         repeat(8) { attempt ->
@@ -183,13 +183,53 @@ class Wikidata(private val http: Http, private val languages: Collection<String>
         return ids.mapNotNull { id -> cache[id]?.let { id to it } }.toMap()
     }
 
+    /**
+     * Only what's asked of [ids]: names, Wikipedia articles, and the values of [items] and [strings]
+     * (properties whose values are items, or text). From the query service, so a few light requests
+     * where [entities] would fetch every whole record.
+     */
+    fun summaries(ids: Collection<String>, items: Collection<String>, strings: Collection<String>): Map<String, WdEntity> =
+        ids.distinct().sorted().chunked(60).flatMap { batch ->
+            rows(
+                """
+                SELECT ?item ?key ?value WHERE {
+                  VALUES ?item { ${batch.joinToString(" ") { "wd:$it" }} }
+                  {
+                    VALUES ?property { ${(items + strings).joinToString(" ") { "wdt:$it" }} }
+                    ?item ?property ?value BIND(STR(?property) AS ?key)
+                  } UNION {
+                    ?item rdfs:label ?value BIND(CONCAT("label/", LANG(?value)) AS ?key)
+                    FILTER(LANG(?value) IN (${(languages + "mul").joinToString { "\"$it\"" }}))
+                  } UNION {
+                    ?article schema:about ?item ; schema:isPartOf ?site ; schema:name ?value BIND(STR(?site) AS ?key)
+                    FILTER(CONTAINS(?key, ".wikipedia.org"))
+                  }
+                }
+                """.trimIndent(),
+            )
+        }.groupBy { it.getValue("item").substringAfterLast('/') }.mapValues { (id, rows) ->
+            val byKey = rows.groupBy({ it.getValue("key") }, { it.getValue("value") }).toSortedMap()
+            fun values(property: String) = byKey["http://www.wikidata.org/prop/direct/$property"].orEmpty().distinct().sorted()
+            WdEntity(
+                id,
+                labels = byKey.filterKeys { it.startsWith("label/") }.mapNotNull { (k, v) -> plainText(v.first())?.let { k.removePrefix("label/") to it } }.toMap(),
+                aliases = emptyMap(),
+                claims = items.associateWith { p -> values(p).map { Statement(WdValue.Item(it.substringAfterLast('/')), emptyMap()) } } +
+                    strings.associateWith { p -> values(p).map { Statement(WdValue.Str(it), emptyMap()) } },
+                sitelinks = byKey.mapNotNull { (k, v) -> Regex("^https://([a-z-]+)\\.wikipedia\\.org/$").find(k)?.let { "${it.groupValues[1]}wiki" to v.first() } }.toMap(),
+            )
+        }
+
     /** The items a SPARQL query's `?item` finds. */
-    fun query(sparql: String): List<String> {
+    fun query(sparql: String): List<String> = rows(sparql).mapNotNull { it["item"]?.substringAfterLast('/') }.distinct()
+
+    /** A SPARQL query's rows: each variable's value as text (items as their addresses). */
+    fun rows(sparql: String): List<Map<String, String>> {
         val url = "https://query.wikidata.org/sparql?format=json&query=" + URLEncoder.encode(sparql, Charsets.UTF_8)
         val body = http.get(url, "application/sparql-results+json") ?: return emptyList()
-        return DataJson.parseToJsonElement(body).jsonObject.getValue("results").jsonObject.getValue("bindings").jsonArray.mapNotNull { row ->
-            row.jsonObject["item"]?.jsonObject?.get("value")?.jsonPrimitive?.content?.substringAfterLast('/')
-        }.distinct()
+        return DataJson.parseToJsonElement(body).jsonObject.getValue("results").jsonObject.getValue("bindings").jsonArray.map { row ->
+            row.jsonObject.mapValues { (_, v) -> v.jsonObject.getValue("value").jsonPrimitive.content }
+        }
     }
 }
 

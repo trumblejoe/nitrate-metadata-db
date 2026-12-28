@@ -49,7 +49,8 @@ Lookup should also work from ids the library already has (TVDB, TMDB, IMDb ids i
 
 - **Series**: titles and aliases per language, overview (encyclopedic) and premise (the story's setup), status, first/last aired, networks, genres, content ratings by country, runtime, original language/country.
 - **Seasons and episodes** with multiple **orderings**: aired, DVD, absolute, alternate/story, and specials placed relative to regular episodes (airs-before/after season/episode). This is TheTVDB's core strength and the main thing to get right.
-- **Movies**: titles, overview, premise, tagline, release dates per country, collections, ratings, runtime, studios.
+- **Movies**: titles, overview, premise, tagline, release dates per country, ratings, runtime, studios.
+- **Collections**: franchises, film series and lists, films and series together, as records of their own that name their titles (and other collections), with orders such as story order.
 - **People and credits**: cast with character names and order, crew with jobs, per series/episode/movie.
 - **Artwork**: typed, language-tagged, with size, uploader and vote/score.
 - **Tags**: themes, moods, settings, eras, styles and content notes, each marked with its source and whether an AI suggested it.
@@ -102,4 +103,8 @@ Jellyfin installs and updates plugins only from public catalogs, and the reposit
 
 ## Decided: fields added in schemas 6 and 7 (2026-12)
 
-From Wikidata, which every import already fetches: series type (scripted, miniseries, reality, documentary, talk show, news, game show, from its classes and genres), official websites, production companies of series, trailers (only YouTube videos Wikidata marks as trailers, stored as video ids, never links), movies' film series (with the TMDB collection id Wikidata gives, for Jellyfin's box sets), people's other names and gender. Episode types (premieres, mid-season and season finales, series finales) aren't in Wikipedia's episode lists as labels, so the build works them out from where each episode falls in the aired order and from its air date. A spoken-languages field was considered and dropped: Nitrate's subtitle scanning tells what each file's tracks hold more reliably than any field could.
+From Wikidata, which every import already fetches: series type (scripted, miniseries, reality, documentary, talk show, news, game show, from its classes and genres), official websites, production companies of series, trailers (only YouTube videos Wikidata marks as trailers, stored as video ids, never links), movies' film series (with the TMDB collection id Wikidata gives, for Jellyfin's box sets; records of their own since schema 13, below), people's other names and gender. Episode types (premieres, mid-season and season finales, series finales) aren't in Wikipedia's episode lists as labels, so the build works them out from where each episode falls in the aired order and from its air date. A spoken-languages field was considered and dropped: Nitrate's subtitle scanning tells what each file's tracks hold more reliably than any field could.
+
+## Decided: collections are records (schema 13, 2026-12)
+
+A film's `collection` field could name only one film series, couldn't hold a television series, and repeated the name in every film. A collection is now a record that names its titles: films and series mix, a title can be in several, a series sits inside its franchise so its films are named once, and titles the database doesn't have can be named so apps can show what's missing. Titles don't list their collections; the built database answers that by a lookup. What a person takes out is remembered (`excluded`), since otherwise every import would put it back. Lists (a studio's films, a critics' poll) are kept but marked, so media servers don't file films under them.

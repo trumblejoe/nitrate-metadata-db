@@ -4,7 +4,7 @@ import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertTrue
 
-/** Official websites, trailers, production companies, film series, people's other names and gender, episode types. */
+/** Official websites, trailers, production companies, people's other names and gender, episode types. */
 class NewFieldsTest {
     private fun problems(root: java.nio.file.Path) = validate(root).problems.map { it.message }
 
@@ -13,13 +13,11 @@ class NewFieldsTest {
         assertTrue(found.any { fragment in it }, "expected a problem containing \"$fragment\", got $found")
     }
 
-    private val starWars = MovieCollection(mapOf("en" to "Star Wars"), mapOf("wikidata" to "Q22092344", "tmdb" to "10"))
-
     @Test
     fun `the new fields are accepted when right`() {
         val root = repo(
             series = listOf(EXAMPLE_SERIES.copy(homepage = "https://www.example.org/show?id=1", studios = listOf("Example Studios"), trailers = listOf(Trailer(VideoSite.YOUTUBE, "dQw4w9WgXcQ")))),
-            movies = listOf(movie.copy(homepage = "http://example.com", collection = starWars)),
+            movies = listOf(movie.copy(homepage = "http://example.com")),
             people = listOf(alice.copy(otherNames = listOf(OtherName("en", "Alice E.")), gender = Gender.NON_BINARY), bruno),
         )
         assertEquals(emptyList(), problems(root))
@@ -41,14 +39,6 @@ class NewFieldsTest {
         assertProblem(repo(series = listOf(EXAMPLE_SERIES.copy(trailers = listOf(Trailer(VideoSite.YOUTUBE, "https://youtu.be/x"))))), "not a YouTube video id")
         val t = Trailer(VideoSite.YOUTUBE, "dQw4w9WgXcQ")
         assertProblem(repo(series = listOf(EXAMPLE_SERIES.copy(trailers = listOf(t, t)))), "listed twice")
-    }
-
-    @Test
-    fun `a film series needs its Wikidata item, and every movie of it names it the same`() {
-        assertProblem(repo(movies = listOf(movie.copy(collection = MovieCollection(mapOf("en" to "Star Wars"))))), "needs external_ids.wikidata")
-        assertProblem(repo(movies = listOf(movie.copy(collection = starWars.copy(externalIds = mapOf("wikidata" to "Q1", "imdb" to "tt1234567"))))), "only wikidata and tmdb")
-        val other = movie.copy(id = "mv-8f2h4j6m", externalIds = emptyMap(), collection = starWars.copy(name = mapOf("en" to "Star Wars saga")))
-        assertProblem(repo(movies = listOf(movie.copy(collection = starWars), other)), "named differently")
     }
 
     @Test

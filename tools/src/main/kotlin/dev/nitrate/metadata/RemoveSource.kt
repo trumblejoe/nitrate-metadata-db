@@ -36,10 +36,12 @@ fun removeSource(root: Path, source: String): RemovalReport {
         if (folder.exists()) folder.walk().filter { it.isRegularFile() && it.toString().endsWith(".json") }.sorted().map { kind to it }.toList() else emptyList()
     }
 
+    val deletedTitles = hashSetOf<String>()
+
     fun relative(path: Path) = root.relativize(path).toString().replace('\\', '/')
 
     // People first, so credits to deleted people can be dropped from everything else.
-    for ((kind, path) in files.sortedBy { if (it.first == Kind.PERSON) 0 else 1 }) {
+    for ((kind, path) in files.filter { it.first != Kind.COLLECTION }.sortedBy { if (it.first == Kind.PERSON) 0 else 1 }) {
         val entry = DataJson.parseToJsonElement(path.readText()).jsonObject.toMutableMap()
         var count = strip(entry, source)
         if (kind == Kind.SERIES) count += stripEpisodes(entry, source)
@@ -48,7 +50,7 @@ fun removeSource(root: Path, source: String): RemovalReport {
         if ((entry[required] as? JsonObject).isNullOrEmpty()) {
             path.deleteExisting()
             deleted += relative(path)
-            if (kind == Kind.PERSON) deletedPeople += (entry["id"] as JsonPrimitive).content
+            (if (kind == Kind.PERSON) deletedPeople else deletedTitles) += (entry["id"] as JsonPrimitive).content
             removed += count
             continue
         }
@@ -58,13 +60,42 @@ fun removeSource(root: Path, source: String): RemovalReport {
             removed += count
         }
     }
-    return RemovalReport(changed, deleted, removed)
+
+    // Collections last, and again while any goes: one left without a name or anything in it is deleted,
+    // and taken out of those that contain it.
+    var left = files.filter { it.first == Kind.COLLECTION }.map { it.second }
+    do {
+        val before = left.size
+        left = left.filter { path ->
+            val entry = DataJson.parseToJsonElement(path.readText()).jsonObject.toMutableMap()
+            var count = strip(entry, source)
+            fun drop(map: MutableMap<String, JsonElement>, list: String, keep: (JsonElement) -> Boolean) = map.filterList(list) { i -> keep(i).also { if (!it) count++ } }
+            drop(entry, "contains") { i ->
+                i.jsonObject["source"]?.jsonPrimitive?.contentOrNull?.let { sourceMatches(it, source) } != true &&
+                    i.jsonObject["id"]?.jsonPrimitive?.contentOrNull !in deletedTitles
+            }
+            removed += count
+            if ((entry["name"] as? JsonObject).isNullOrEmpty() || (entry["contains"] as? JsonArray).isNullOrEmpty()) {
+                path.deleteExisting()
+                deleted += relative(path)
+                deletedTitles += (entry["id"] as JsonPrimitive).content
+                return@filter false
+            }
+            if (count > 0) {
+                path.writeText(reformat(serializerFor(Kind.COLLECTION), DataJson.encodeToString(JsonObject.serializer(), JsonObject(entry))))
+                changed += relative(path)
+            }
+            true
+        }
+    } while (left.size < before)
+    return RemovalReport(changed.distinct() - deleted.toSet(), deleted, removed)
 }
 
 private fun serializerFor(kind: Kind) = when (kind) {
     Kind.SERIES -> Series.serializer()
     Kind.MOVIE -> Movie.serializer()
     Kind.PERSON -> Person.serializer()
+    Kind.COLLECTION -> TitleCollection.serializer()
     Kind.EPISODE -> error("episodes live in their series")
 }
 

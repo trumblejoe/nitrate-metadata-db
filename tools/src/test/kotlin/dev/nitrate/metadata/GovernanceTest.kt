@@ -48,7 +48,7 @@ class GovernanceTest {
     fun `bad governance files are reported`() {
         fun problems(root: Path) = validate(root).problems.map { it.message }
         assertTrue(problems(governed(locks = "[\n  {\n    \"entry\": \"tv-zzzzzzzz\",\n    \"locked\": \"2026-12-06\",\n    \"by\": \"owner-login\",\n    \"reason\": \"x\"\n  }\n]\n")).any { "no such entry" in it })
-        assertTrue(problems(governed(locks = "[\n  {\n    \"entry\": \"$ALICE\",\n    \"locked\": \"2026-12-06\",\n    \"by\": \"owner-login\",\n    \"reason\": \"x\"\n  }\n]\n")).any { "only series and movies" in it })
+        assertTrue(problems(governed(locks = "[\n  {\n    \"entry\": \"$ALICE\",\n    \"locked\": \"2026-12-06\",\n    \"by\": \"owner-login\",\n    \"reason\": \"x\"\n  }\n]\n")).any { "only series, movies and collections" in it })
         assertTrue(problems(governed(trust = "{\n  \"owner\": \"not a login!\"\n}\n")).any { "not a GitHub login" in it })
     }
 

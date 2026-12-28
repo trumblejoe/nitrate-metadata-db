@@ -26,6 +26,7 @@ class Database(
     val series: Map<String, Series>,
     val movies: Map<String, Movie>,
     val people: Map<String, Person>,
+    val collections: Map<String, TitleCollection> = emptyMap(),
     /** Locks and trusted people (governance/). */
     val governance: Governance = Governance.NONE,
     /** The ids of the series, movies and people in full/: in the full database only (Editions.kt). */
@@ -74,14 +75,33 @@ internal val EXTERNAL_IDS: Map<Kind, Map<String, Regex>> = run {
         Kind.SERIES to mapOf("tvdb" to number, "tmdb" to number, "imdb" to imdbTitle, "wikidata" to wikidata, "anidb" to number, "tvmaze" to number),
         Kind.EPISODE to mapOf("tvdb" to number, "tmdb" to number, "imdb" to imdbTitle, "wikidata" to wikidata, "tvmaze" to number),
         Kind.MOVIE to mapOf("tmdb" to number, "imdb" to imdbTitle, "wikidata" to wikidata, "tvdb" to number, "anidb" to number),
+        Kind.COLLECTION to mapOf("tmdb" to number, "wikidata" to wikidata),
         Kind.PERSON to mapOf("tmdb" to number, "imdb" to Regex("^nm[0-9]{7,}$"), "wikidata" to wikidata, "tvdb" to number),
     )
 }
+
+private val WIKIDATA_ITEM = Regex("^Q[1-9][0-9]*$")
+
+internal fun isTitleOrCollection(id: String) = isId(id, Kind.MOVIE) || isId(id, Kind.SERIES) || isId(id, Kind.COLLECTION)
+
+/** What tells one item of a collection from another: its id, else an outside id. */
+internal fun CollectionItem.key(): String =
+    id ?: externalIds["wikidata"] ?: externalIds.entries.firstOrNull()?.let { "${it.key} ${it.value}" } ?: title.values.firstOrNull() ?: "(nothing)"
 
 /** The name a value has in the data files. */
 internal fun TagCategory.serialName(): String = TagCategory.serializer().descriptor.getElementName(ordinal)
 
 internal fun OrderingType.serialName(): String = OrderingType.serializer().descriptor.getElementName(ordinal)
+
+/** The ids of every collection inside [c], however deep ([c]'s own too, when they go round in a circle). */
+internal fun collectionsInside(c: TitleCollection, all: Map<String, TitleCollection>): Set<String> {
+    val found = linkedSetOf<String>()
+    val left = ArrayDeque(listOf(c))
+    while (left.isNotEmpty()) {
+        left.removeFirst().contains.mapNotNull { all[it.id] }.forEach { if (found.add(it.id)) left += it }
+    }
+    return found
+}
 
 /** Checks the whole of `data/` and `full/` under [root], the repository. */
 fun validate(root: Path): Result = Validator(root).run()
@@ -102,8 +122,7 @@ private class Validator(private val root: Path) {
     private val idFiles = hashMapOf<String, String>()
     private val externalIdFiles = hashMapOf<Triple<Kind, String, String>, String>()
 
-    /** Each film series' name, by its Wikidata item, and the file that first named it. */
-    private val collections = hashMapOf<String, Pair<Map<String, String>, String>>()
+    private val collections = linkedMapOf<String, TitleCollection>()
 
     /** Credits to check once every person is known: file, context, person id. */
     private val personRefs = mutableListOf<Triple<String, String, String>>()
@@ -122,9 +141,10 @@ private class Validator(private val root: Path) {
             folder = root.resolve(Tier.FULL.folder)
             if (folder.exists()) folder.walk().filter { it.isRegularFile() }.sortedBy { it.toString() }.forEach(::load)
             checkReferences()
+            checkCollections()
         }
-        val governance = loadGovernance(root, series.keys + movies.keys, problems)
-        return Result(Database(genres, tags, sources, series, movies, people, governance, full), problems)
+        val governance = loadGovernance(root, series.keys + movies.keys + collections.keys, problems)
+        return Result(Database(genres, tags, sources, series, movies, people, collections, governance, full), problems)
     }
 
     private fun fileName(path: Path) = path.relativeTo(root).invariantSeparatorsPathString
@@ -198,13 +218,15 @@ private class Validator(private val root: Path) {
         val kind = Kind.entries.firstOrNull { it.folder == kindFolder && relative.contains('/') }
         val inFull = folder != data
         when {
+            inFull && kind == Kind.COLLECTION -> problems += Problem(fileName(path), "collections live in data/ only (they may name titles in full/)")
             (if (inFull) relative == "README.md" else relative in ALLOWED_OTHER_FILES) -> Unit
             kind == null || !relative.endsWith(".json") -> problems += Problem(fileName(path),
                 if (inFull) "unexpected file: full/ holds only series/, movies/, people/ (JSON files) and README.md"
-                else "unexpected file: data/ holds only series/, movies/, people/ (JSON files), $GENRES, $TAGS, $SOURCES and README.md")
+                else "unexpected file: data/ holds only series/, movies/, people/, collections/ (JSON files), $GENRES, $TAGS, $SOURCES and README.md")
             kind == Kind.SERIES -> decode(path, Series.serializer())?.let { checkEntry(path, relative, it.id, kind) { c -> c.series(it) }; series[it.id] = it }
             kind == Kind.MOVIE -> decode(path, Movie.serializer())?.let { checkEntry(path, relative, it.id, kind) { c -> c.movie(it) }; movies[it.id] = it }
             kind == Kind.PERSON -> decode(path, Person.serializer())?.let { checkEntry(path, relative, it.id, kind) { c -> c.person(it) }; people[it.id] = it }
+            kind == Kind.COLLECTION -> decode(path, TitleCollection.serializer())?.let { checkEntry(path, relative, it.id, kind) { c -> c.collection(it) }; collections[it.id] = it }
         }
     }
 
@@ -248,6 +270,23 @@ private class Validator(private val root: Path) {
                 // Core is built from data/ alone, so the people a core entry credits are there too.
                 id in full && file.startsWith("data/") ->
                     problems += Problem(file, "$at: $id is in full/people, but the people a core entry credits are in data/people (nmdb move core $id)")
+            }
+        }
+    }
+
+    /** What each collection names is there, nothing contains itself through others, and orders name only what's in it. */
+    private fun checkCollections() {
+        collections.values.forEach { c ->
+            val file = "data/${pathFor(c.id)}"
+            c.contains.mapNotNull { it.id }.filter { isTitleOrCollection(it) && it !in series && it !in movies && it !in collections }
+                .forEach { problems += Problem(file, "contains $it: no such entry") }
+            val inside = collectionsInside(c, collections)
+            if (c.id in inside) problems += Problem(file, "contains: it's inside itself, through ${inside.filter { it != c.id }.joinToString()}")
+            val within = (inside + c.id).mapNotNull { collections[it] }.flatMap { it.contains }
+                // A title listed by name that has since been added may still be named by its Wikidata item.
+                .flatMap { listOfNotNull(it.id, it.externalIds["wikidata"], movies[it.id]?.externalIds?.get("wikidata"), series[it.id]?.externalIds?.get("wikidata")) }.toSet()
+            c.orders.forEach { (key, o) ->
+                o.items.filter { it !in within || isId(it, Kind.COLLECTION) }.forEach { problems += Problem(file, "orders.$key: $it isn't a title in this collection") }
             }
         }
     }
@@ -434,7 +473,6 @@ private class Validator(private val root: Path) {
             m.homepage?.let { homepage("homepage", it) }
             trailers(m.trailers)
             images(m.images, setOf(ImageKind.POSTER, ImageKind.LOGO))
-            m.collection?.let { collection(it) }
             genres("genres", m.genres)
             tags("tags", m.tags)
             contentRatings(m.contentRatings)
@@ -620,18 +658,46 @@ private class Validator(private val root: Path) {
 
         private fun t(site: VideoSite) = VideoSite.serializer().descriptor.getElementName(site.ordinal)
 
-        private fun collection(c: MovieCollection) {
-            localized("collection: name", c.name, required = true)
-            c.externalIds.forEach { (source, value) ->
-                when (source) {
-                    "wikidata" -> if (!Regex("^Q[1-9][0-9]*$").matches(value)) fail("collection: external_ids.wikidata: $value isn't a Wikidata item")
-                    "tmdb" -> if (!Regex("^[1-9][0-9]*$").matches(value)) fail("collection: external_ids.tmdb: $value isn't a number")
-                    else -> fail("collection: external_ids.$source: only wikidata and tmdb")
-                }
+        fun collection(c: TitleCollection) {
+            localized("name", c.name, required = true)
+            localized("overview", c.overview)
+            if (c.contains.isEmpty()) fail("contains: nothing in it")
+            c.contains.forEach { collectionItem(c, it) }
+            duplicates("contains", c.contains.map { it.key() })
+            c.excluded.forEach { e ->
+                if (!isTitleOrCollection(e) && !WIKIDATA_ITEM.matches(e)) fail("excluded $e: not a movie, series or collection id, nor a Wikidata item")
+                if (c.contains.any { it.id == e || it.externalIds["wikidata"] == e }) fail("excluded $e: contained as well; take it out of one of them")
             }
-            val item = c.externalIds["wikidata"] ?: return fail("collection: needs external_ids.wikidata, so every movie of the series names the same one")
-            val earlier = collections.putIfAbsent(item, c.name to file)
-            if (earlier != null && earlier.first != c.name) fail("collection: $item is named differently in ${earlier.second}; movies of one series give it the same name")
+            duplicates("excluded", c.excluded)
+            c.orders.forEach { (key, o) ->
+                val at = "orders.$key"
+                if (!ORDERING_KEY.matches(key) || key.length > 40) fail("$at: keys are lower case words joined by hyphens, like story")
+                if (key == "release") fail("$at: release order is worked out from the titles' dates")
+                localized("$at: name", o.name)
+                if (o.items.isEmpty()) fail("$at: no items")
+                duplicates(at, o.items)
+            }
+            externalIds("external_ids", Kind.COLLECTION, c.externalIds)
+            provenance("", TitleCollection.serializer(), c, c.sources, c.provenance)
+        }
+
+        private fun collectionItem(c: TitleCollection, item: CollectionItem) {
+            val at = "contains ${item.key()}"
+            item.source?.let { source("$at: source", it) }
+            if (item.id != null) {
+                if (!isTitleOrCollection(item.id)) fail("$at: not a movie, series or collection id")
+                if (item.id == c.id) fail("$at: a collection can't contain itself")
+                if (item.type != null || item.title.isNotEmpty() || item.released != null || item.externalIds.isNotEmpty()) fail("$at: an id says everything; type, title, released and external_ids are for titles not in the database")
+                return
+            }
+            localized("$at: title", item.title, required = true)
+            item.released?.let { partialDate("$at: released", it) }
+            if (item.externalIds.isEmpty()) fail("$at: needs an external id, so the title can be matched")
+            val allowed = EXTERNAL_IDS.getValue(if (item.type == TitleType.SERIES) Kind.SERIES else Kind.MOVIE)
+            if (item.type == null) fail("$at: needs a type (movie or series)")
+            else item.externalIds.forEach { (source, value) ->
+                if (allowed[source]?.matches(value) != true) fail("$at: external_ids.$source: $value doesn't look like a ${item.type.name.lowercase()}'s $source id")
+            }
         }
 
         private fun aliases(aliases: List<Alias>, titles: Map<String, String>) {

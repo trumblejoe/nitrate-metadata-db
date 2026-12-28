@@ -211,8 +211,6 @@ data class Movie(
     val trailers: List<Trailer> = emptyList(),
     /** Freely licensed pictures on Wikimedia Commons (poster, logo): linked, never copied. */
     val images: List<Image> = emptyList(),
-    /** The film series it belongs to (Star Wars, Harry Potter), from which media servers make box sets. */
-    val collection: MovieCollection? = null,
     val contentRatings: SortedMap<String> = emptyMap(),
     val externalIds: SortedMap<String> = emptyMap(),
     val credits: List<Credit> = emptyList(),
@@ -337,14 +335,6 @@ enum class ImageKind {
     @SerialName("logo") LOGO,
     @SerialName("photo") PHOTO,
 }
-
-/** A film series, named in each movie of it; movies of one series all give the same. */
-@Serializable
-data class MovieCollection(
-    val name: Localized,
-    /** `wikidata` (required, so the series is the same one in every movie) and `tmdb`. */
-    val externalIds: SortedMap<String> = emptyMap(),
-)
 
 @Serializable
 data class ReleaseDate(
@@ -521,3 +511,69 @@ class SortedMapSerializer<K : Comparable<K>, V>(
     override fun serialize(encoder: Encoder, value: Map<K, V>) = delegate.serialize(encoder, value.toSortedMap())
     override fun deserialize(decoder: Decoder): Map<K, V> = delegate.deserialize(decoder)
 }
+
+/**
+ * Titles that belong together: a franchise, a film series, or a list. A record of its own, naming
+ * what's in it; films and series say nothing about collections, so one can be in several without
+ * its own file changing. `data/collections/`.
+ */
+@Serializable
+data class TitleCollection(
+    val id: String,
+    val kind: CollectionKind,
+    val name: Localized,
+    val overview: Localized = emptyMap(),
+    /**
+     * Films, series and other collections. A title of a collection inside this one is left to that
+     * one ("The Skywalker Saga" inside "Star Wars"). In no order that means anything: release order
+     * is worked out from the titles' dates, and any other is in [orders].
+     */
+    val contains: List<CollectionItem>,
+    /** What imports must not put back: ids, or Wikidata items (of titles not in the database). */
+    val excluded: List<String> = emptyList(),
+    /** Orders other than release order, by key: `story`, or a name such as `machete`. */
+    val orders: SortedMap<CollectionOrder> = emptyMap(),
+    /** `wikidata`, and `tmdb` (the TMDB collection, for media servers' box sets). */
+    val externalIds: SortedMap<String> = emptyMap(),
+    val sources: List<EntrySource> = emptyList(),
+    val provenance: SortedMap<Provenance> = emptyMap(),
+)
+
+@Serializable
+enum class CollectionKind {
+    /** Everything made of one story or world, films and series together (Star Wars). */
+    @SerialName("franchise") FRANCHISE,
+    /** Films (or series) that follow one another (The Dark Knight trilogy). */
+    @SerialName("series") SERIES,
+    /** Titles put together for another reason: a studio's films, or a critics' poll. */
+    @SerialName("list") LIST,
+}
+
+/**
+ * One thing in a collection: an [id] (a film, series or other collection here), or a title the
+ * database doesn't have yet, by [type], [title] and an outside id.
+ */
+@Serializable
+data class CollectionItem(
+    val id: String? = null,
+    val type: TitleType? = null,
+    val title: Localized = emptyMap(),
+    /** A day, month or year. */
+    val released: String? = null,
+    val externalIds: SortedMap<String> = emptyMap(),
+    /** Where it came from; left out for what contributors add, which imports never take out. */
+    val source: String? = null,
+)
+
+@Serializable
+enum class TitleType {
+    @SerialName("movie") MOVIE,
+    @SerialName("series") SERIES,
+}
+
+@Serializable
+data class CollectionOrder(
+    val name: Localized = emptyMap(),
+    /** Ids of titles in the collection or the ones inside it, or the Wikidata items of titles not in the database. */
+    val items: List<String>,
+)

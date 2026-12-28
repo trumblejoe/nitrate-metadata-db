@@ -141,8 +141,30 @@ public sealed record MovieRecord(
     CollectionRecord? Collection = null)
     : Entry(Id, Texts, ExternalIds);
 
-/// <summary>The film series a movie belongs to: its names, Wikidata item and TMDB collection id.</summary>
+/// <summary>The collection a movie is filed under for Jellyfin: its id (<c>co-</c>), names and TMDB collection id.</summary>
 public sealed record CollectionRecord(string Id, Localized Name, string? Tmdb);
+
+/// <summary>
+/// A collection: a franchise, a film series or a list (<paramref name="Kind"/>), what's in it in
+/// release order, and its other orders by key (<c>story</c>), each as ids or Wikidata items.
+/// </summary>
+public sealed record CollectionDetails(
+    string Id,
+    string Kind,
+    IReadOnlyDictionary<string, Localized> Texts,
+    IReadOnlyDictionary<string, string> ExternalIds,
+    IReadOnlyList<CollectionItemRecord> Items,
+    IReadOnlyDictionary<string, CollectionOrderRecord> Orders)
+    : Entry(Id, Texts, ExternalIds);
+
+/// <summary>
+/// One thing in a collection: a movie, series or other collection (<paramref name="Type"/>) by
+/// <paramref name="Id"/>, or, with no id, a title the database doesn't have, by its title, date and outside ids.
+/// </summary>
+public sealed record CollectionItemRecord(string? Id, string Type, string? Title, string? Released, IReadOnlyDictionary<string, string> ExternalIds);
+
+/// <summary>An order of a collection's titles other than release order.</summary>
+public sealed record CollectionOrderRecord(Localized Name, IReadOnlyList<string> Items);
 
 /// <summary>
 /// A picture on Wikimedia Commons, linked and never copied: a series' or movie's poster or logo, a

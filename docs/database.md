@@ -15,6 +15,8 @@ Two databases are built from this repository (`tools/.../Tiers.kt`):
 
 **Languages in core:** text in English and Japanese only (Japanese for anime). A title or name with neither keeps its original language (else its first), so nothing shows without a name. The title search keeps titles, aliases and names in every language, so a file named in its original language still finds its entry. The data files keep every language: they are full's text, and the sources the English premises are written from (`docs/premise-pass.md`).
 
+**Collections** (`data/collections/`) are in both, always kept in `data/`; core's copy lists by name the titles only full has.
+
 **Where entries live:** an entry is in `data/` or `full/`, never both, in the same format and at the same path. The people a core entry credits are in `data/` too, so core stands on its own (the validator checks it). Moving an entry between them, `nmdb move core|full <id>...`, takes people along: someone only full entries credit moves to `full/`, someone a core entry credits to `data/`. Imports keep entries where they are; new ones go where their list says (`imports/full/` lists to `full/`), and a person goes to `data/` whenever a core entry credits them. Review treats a move as a move, not a deletion and an addition.
 
 When the first entries moved (2026-12-15), almost everything already here met core's rules: below 15 Wikipedias it was anime or recent. Two titles moved to full, with the 20 people only they credit. Big Brother (the American series, 2000) stays in core by hand: it's on few Wikipedias only because each country's version has its own article.
@@ -50,7 +52,7 @@ The database changes a little with nearly every release, several times a day, so
 
 ```json
 {
-  "schema_version": 12, "from": "<contents hash before>", "to": "<contents hash after>",
+  "schema_version": 13, "from": "<contents hash before>", "to": "<contents hash after>",
   "tables": [
     { "name": "texts", "columns": ["entity_id", "field", "lang", "value"], "key": ["entity_id", "field", "lang"],
       "delete": [["tv-…", "overview", "en"]], "insert": [["tv-…", "overview", "en", "…"]] },
@@ -64,9 +66,9 @@ Only tables with changes are listed. An ordinary table's rows are deleted by pri
 
 Release downloads need the repository to be public.
 
-## Schema (version 12)
+## Schema (version 13)
 
-Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. Ids are the ones from the data files; an id's prefix (`tv-`, `ep-`, `mv-`, `pp-`) says what it names. Dates are ISO text (`2019-03-08`; people's dates can be `1956` or `1956-03`).
+Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. Ids are the ones from the data files; an id's prefix (`tv-`, `ep-`, `mv-`, `pp-`, `co-`) says what it names. Dates are ISO text (`2019-03-08`; people's dates can be `1956` or `1956-03`).
 
 | Table | Rows |
 | --- | --- |
@@ -75,8 +77,11 @@ Bump `SCHEMA_VERSION` in `Build.kt` for any change a plugin has to know about. I
 | `tags` | `id`, `category` (`theme`, `mood`, `setting`, `time_period`, `style`, `content_note`) |
 | `tag_texts` | `tag`, `field` (`name`, `description`), `lang`, `value` |
 | `series` | `id`, `original_language`, `type` (`scripted`, `miniseries`, `reality`, `documentary`, `talk_show`, `news`, `game_show`), `status`, `first_aired`, `last_aired`, `year`, `runtime_minutes`, `homepage` |
-| `movies` | `id`, `original_language`, `year` (earliest release), `runtime_minutes`, `homepage`, `collection` (the film series' Wikidata item, in `collections`) |
-| `collections` | Film series: `id` (Wikidata item), `tmdb` (TMDB collection id, for Jellyfin's box sets); names in `texts` (field `name`) |
+| `movies` | `id`, `original_language`, `year` (earliest release), `runtime_minutes`, `homepage` |
+| `collections` | Franchises, film series and lists: `id`, `kind` (`franchise`, `series`, `list`); names and overviews in `texts` (fields `name`, `overview`), the Wikidata item and TMDB collection in `external_ids` |
+| `collection_items` | What each holds, in release order: `collection_id`, `position`, `item_id`, `type` (`movie`, `series`, `collection`). A title the database doesn't have has no `item_id`, but `title`, `released` (a day, month or year), `wikidata`, `tmdb`, `imdb`, `tvdb`. "Which collections is this film in" is a lookup by `item_id` (indexed), then the same for each collection found, for the ones around it |
+| `collection_orders` | Orders other than release order: `collection_id`, `ordering` (`story`), `position`, `item` (a title's id, or the Wikidata item of one the database doesn't have), from the collection or those inside it |
+| `collection_order_names` | `collection_id`, `ordering`, `lang`, `value` |
 | `people` | `id`, `birth_date`, `death_date`, `birth_place`, `gender` (`female`, `male`, `non_binary`) |
 | `trailers` | `entity_id` (series or movie), `position`, `site` (`youtube`), `key` (the site's video id) |
 | `images` | Pictures on Wikimedia Commons, linked and never copied: `entity_id` (series, movie or person), `position` (best first), `kind` (`poster`, `logo`, `photo`), `file` (the Commons file name without `File:`), `license` (`CC0`, `Public domain`, `CC BY 4.0`, `CC BY-SA 3.0`…), `author` (whom to credit; null for some CC0 and public-domain files), `width`, `height`. The plugin fetches them from `https://commons.wikimedia.org/wiki/Special:FilePath/<file>`. |

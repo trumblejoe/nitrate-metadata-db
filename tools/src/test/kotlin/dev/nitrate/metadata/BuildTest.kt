@@ -114,7 +114,7 @@ class BuildTest {
         assertEquals(listOf(LICENSE_ID), strings(out, "SELECT value FROM meta WHERE key = 'license'"))
         assertEquals(listOf(TDM_RESERVATION), strings(out, "SELECT value FROM meta WHERE key = 'tdm_reservation'"))
         assertEquals(listOf(SCHEMA_VERSION.toString()), strings(out, "SELECT value FROM meta WHERE key = 'schema_version'"))
-        assertEquals(Counts(series = 1, episodes = 5, movies = 1, people = 2), manifest.counts)
+        assertEquals(Counts(series = 1, episodes = 5, movies = 1, people = 2, collections = 0), manifest.counts)
         assertEquals(manifest, DataJson.decodeFromString(Manifest.serializer(), out.resolve(MANIFEST_FILE).readText()))
         val written = out.resolve(MANIFEST_FILE).readText()
         listOf("\"license\"", "\"credit\"", "\"tdm_reservation\"").forEach { assertTrue(it in written, "$it missing from $written") }

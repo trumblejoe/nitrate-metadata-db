@@ -34,7 +34,7 @@ data class Trust(
     val trusted: List<TrustedPerson> = emptyList(),
 )
 
-/** A locked series or movie. */
+/** A locked series, movie or collection. */
 @Serializable
 data class Lock(
     val entry: String,
@@ -105,7 +105,7 @@ internal fun loadGovernance(root: Path, entries: Set<String>?, problems: Mutable
         val seen = hashSetOf<String>()
         list.forEach { l ->
             val at = "lock ${l.entry}"
-            if (!isId(l.entry, Kind.SERIES) && !isId(l.entry, Kind.MOVIE)) fail(LOCKS_FILE, "$at: only series and movies are locked")
+            if (!isId(l.entry, Kind.SERIES) && !isId(l.entry, Kind.MOVIE) && !isId(l.entry, Kind.COLLECTION)) fail(LOCKS_FILE, "$at: only series, movies and collections are locked")
             else if (entries != null && l.entry !in entries) fail(LOCKS_FILE, "$at: no such entry in data/")
             if (!seen.add(l.entry)) fail(LOCKS_FILE, "$at: listed twice")
             if (!isGitHubLogin(l.by)) fail(LOCKS_FILE, "$at: by: not a GitHub login")
@@ -121,7 +121,7 @@ internal fun loadGovernance(root: Path, entries: Set<String>?, problems: Mutable
 fun lockEntry(root: Path, entry: String, by: String, reason: String): String {
     val problems = mutableListOf<Problem>()
     val db = validate(root).database
-    require(entry in db.series || entry in db.movies) { "no series or movie $entry in data/" }
+    require(entry in db.series || entry in db.movies || entry in db.collections) { "no series, movie or collection $entry in data/" }
     val gov = loadGovernance(root, null, problems)
     require(problems.isEmpty()) { problems.joinToString("\n") }
     require(isGitHubLogin(by)) { "not a GitHub login: $by" }

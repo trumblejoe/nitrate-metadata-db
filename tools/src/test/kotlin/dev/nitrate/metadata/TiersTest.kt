@@ -82,7 +82,7 @@ class TiersTest {
         val (core, coreManifest) = built(root, Tier.CORE)
         assertEquals(emptyList(), strings(core.resolve(Tier.CORE.databaseFile), "SELECT id FROM movies"))
         assertEquals(listOf(ALICE, BRUNO), strings(core.resolve(Tier.CORE.databaseFile), "SELECT id FROM people ORDER BY id"))
-        assertEquals(Counts(series = 1, episodes = 5, movies = 0, people = 2), coreManifest.counts)
+        assertEquals(Counts(series = 1, episodes = 5, movies = 0, people = 2, collections = 0), coreManifest.counts)
         val (full) = built(root, Tier.FULL)
         assertEquals(listOf(MOVIE), strings(full.resolve(Tier.FULL.databaseFile), "SELECT id FROM movies"))
         assertEquals(listOf(ALICE, carla, BRUNO), strings(full.resolve(Tier.FULL.databaseFile), "SELECT id FROM people ORDER BY id"))

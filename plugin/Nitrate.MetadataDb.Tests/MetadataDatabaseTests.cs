@@ -163,4 +163,23 @@ public class MetadataDatabaseTests
         Assert.Equal(("霧中", "zh-Hant"), text.Pick("zh", null));
         Assert.Null(Localized.Empty.Pick("en", "en"));
     }
+
+    [Fact]
+    public void CollectionsHoldTitlesInReleaseOrderAndNameTheOnesNotHere()
+    {
+        var films = _db.Collection("co-2n4p6r8t")!;
+        Assert.Equal("series", films.Kind);
+        Assert.Equal("999003", films.ExternalIds["tmdb"]);
+        Assert.Equal([Example.Movie, null], films.Items.Select(i => i.Id));
+        Assert.Equal("The Lighthouse Keepers: Landfall", films.Items[1].Title);
+        Assert.Equal("999004", films.Items[1].ExternalIds["tmdb"]);
+
+        var franchise = _db.Collection("co-5s7v9x1z")!;
+        Assert.Equal(["tv", "co"], franchise.Items.Select(i => i.Id![..2]));
+        Assert.Equal([Example.Movie, Example.Series, "Q999000004"], franchise.Orders["story"].Items);
+        Assert.Equal("Story order", franchise.Orders["story"].Name.All["en"]);
+        Assert.Equal(["co-2n4p6r8t", "co-5s7v9x1z"], _db.Collections().Select(c => c.Id));
+        Assert.Equal(["co-2n4p6r8t"], _db.CollectionsOf(Example.Movie).Select(c => c.Id));
+        Assert.Null(_db.Collection("co-00000000"));
+    }
 }

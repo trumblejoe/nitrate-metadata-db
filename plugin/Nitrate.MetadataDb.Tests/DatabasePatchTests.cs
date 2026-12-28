@@ -76,7 +76,7 @@ public sealed class DatabasePatchTests : IDisposable
             new JsonObject
             {
                 ["name"] = "movies",
-                ["columns"] = Names("id", "original_language", "year", "runtime_minutes", "homepage", "collection"),
+                ["columns"] = Names("id", "original_language", "year", "runtime_minutes", "homepage"),
                 ["key"] = Names("id"),
                 ["delete"] = new JsonArray(Names(Movie)),
                 ["insert"] = Rows($"SELECT * FROM movies WHERE id = '{Movie}'"),

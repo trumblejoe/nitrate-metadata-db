@@ -91,6 +91,7 @@ fun repo(
     series: List<Series> = listOf(EXAMPLE_SERIES),
     movies: List<Movie> = listOf(movie),
     people: List<Person> = listOf(alice, bruno),
+    collections: List<TitleCollection> = emptyList(),
 ): Path {
     val root = Files.createTempDirectory("nmdb")
     write(root, "genres.json", ListSerializer(Genre.serializer()), genres)
@@ -99,6 +100,7 @@ fun repo(
     series.forEach { write(root, pathFor(it.id), Series.serializer(), it) }
     movies.forEach { write(root, pathFor(it.id), Movie.serializer(), it) }
     people.forEach { write(root, pathFor(it.id), Person.serializer(), it) }
+    collections.forEach { write(root, pathFor(it.id), TitleCollection.serializer(), it) }
     return root
 }
 

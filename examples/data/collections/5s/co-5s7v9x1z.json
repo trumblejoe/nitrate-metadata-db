@@ -1,0 +1,36 @@
+{
+  "id": "co-5s7v9x1z",
+  "kind": "franchise",
+  "name": {
+    "en": "The Island Stories"
+  },
+  "overview": {
+    "en": "Every story set on the island."
+  },
+  "contains": [
+    {
+      "id": "co-2n4p6r8t"
+    },
+    {
+      "id": "tv-3k9x2m7q"
+    }
+  ],
+  "excluded": [
+    "mv-yfj8k60k"
+  ],
+  "orders": {
+    "story": {
+      "name": {
+        "en": "Story order"
+      },
+      "items": [
+        "mv-8f2h4j6k",
+        "tv-3k9x2m7q",
+        "Q999000004"
+      ]
+    }
+  },
+  "external_ids": {
+    "wikidata": "Q999000005"
+  }
+}

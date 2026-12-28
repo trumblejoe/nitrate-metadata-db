@@ -379,7 +379,7 @@ public sealed class DatabaseUpdater : IDisposable
     }
 
     private static string Describe(Manifest manifest) =>
-        $"It has {manifest.Counts.Series} series ({manifest.Counts.Episodes} episodes), {manifest.Counts.Movies} movies and {manifest.Counts.People} people.";
+        $"It has {manifest.Counts.Series} series ({manifest.Counts.Episodes} episodes), {manifest.Counts.Movies} movies, {manifest.Counts.People} people and {manifest.Counts.Collections} collections.";
 
     private Task<HttpResponseMessage> Send(string url, string? token, string accept, CancellationToken cancellationToken) =>
         GitHubApi.SendAsync(_http, url, token, accept, cancellationToken);

@@ -38,7 +38,8 @@ public sealed record ManifestCounts(
     [property: JsonPropertyName("series")] int Series,
     [property: JsonPropertyName("episodes")] int Episodes,
     [property: JsonPropertyName("movies")] int Movies,
-    [property: JsonPropertyName("people")] int People);
+    [property: JsonPropertyName("people")] int People,
+    [property: JsonPropertyName("collections")] int Collections = 0);
 
 /// <summary>A release's update file: from the database whose contents hash to <see cref="From"/> to the release's.</summary>
 public sealed record ManifestPatch(

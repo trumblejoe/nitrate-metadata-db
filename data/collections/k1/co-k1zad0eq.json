@@ -1,0 +1,58 @@
+{
+  "id": "co-k1zad0eq",
+  "kind": "series",
+  "name": {
+    "en": "Cats & Dogs",
+    "hi": "कैट्स एंड डॉग्स",
+    "ru": "Кошки против собак"
+  },
+  "contains": [
+    {
+      "id": "mv-ksc7wjf4",
+      "source": "wikidata"
+    },
+    {
+      "id": "mv-3dh8z3tz",
+      "source": "wikidata"
+    },
+    {
+      "type": "movie",
+      "title": {
+        "en": "Cats & Dogs 3: Paws Unite!"
+      },
+      "released": "2020-11-12",
+      "external_ids": {
+        "tmdb": "726739",
+        "wikidata": "Q100249617"
+      },
+      "source": "wikidata"
+    }
+  ],
+  "external_ids": {
+    "wikidata": "Q106936187"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q106936187",
+      "retrieved": "2026-12-28"
+    }
+  ],
+  "provenance": {
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "kind": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.hi": {
+      "source": "wikidata"
+    },
+    "name.ru": {
+      "source": "wikidata"
+    }
+  }
+}

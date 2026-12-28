@@ -70,6 +70,28 @@ public sealed record SpecialInfo(
     int? AirsAfterSeason);
 
 /// <summary>
+/// A collection, for Nitrate's Companion to build Jellyfin's from: <see cref="Kind"/> is franchise,
+/// series or list; <see cref="Items"/> is in release order; <see cref="Orders"/> holds the others.
+/// </summary>
+public sealed record CollectionInfo(
+    string Id,
+    string Kind,
+    IReadOnlyDictionary<string, string> Name,
+    IReadOnlyDictionary<string, string> Overview,
+    IReadOnlyDictionary<string, string> ExternalIds,
+    IReadOnlyList<CollectionItemInfo> Items,
+    IReadOnlyDictionary<string, CollectionOrderInfo> Orders);
+
+/// <summary>
+/// One thing in a collection: a movie, series or collection by its <c>NitrateDb</c> id, or, with
+/// none, a title the database doesn't have, by name, date and outside ids.
+/// </summary>
+public sealed record CollectionItemInfo(string? Id, string Type, string? Title, string? Released, IReadOnlyDictionary<string, string> ExternalIds);
+
+/// <summary>An order of a collection's titles: ids, or the Wikidata items of titles the database doesn't have.</summary>
+public sealed record CollectionOrderInfo(IReadOnlyDictionary<string, string> Name, IReadOnlyList<string> Items);
+
+/// <summary>
 /// The database and the GitHub sign-in, for server admins only (editions excepted): from the
 /// plugin's dashboard page, and from Nitrate's admin tools. The GitHub token itself never leaves the server.
 /// </summary>
@@ -156,6 +178,15 @@ public class MetadataDbController : ControllerBase
             e.Id, e.Number, e.Text("title").All, e.Aired, e.RuntimeMinutes, e.Kind, e.IsBonus, e.Parts ?? [], e.CutOf,
             e.Placement?.AirsBeforeSeason, e.Placement?.AirsBeforeEpisode, e.Placement?.AirsAfterSeason)).ToList();
     }
+
+    /// <summary>Every collection, or with <paramref name="of"/> only those a title (by its <c>NitrateDb</c> id) is directly in. Open data, so any signed-in user may read it.</summary>
+    [HttpGet("Collections")]
+    [ProducesResponseType(StatusCodes.Status200OK)]
+    public ActionResult<IReadOnlyList<CollectionInfo>> Collections([FromQuery] string? of = null) =>
+        (of is null ? _db.Collections() : _db.CollectionsOf(of)).Select(c => new CollectionInfo(
+            c.Id, c.Kind, c.Text("name").All, c.Text("overview").All, c.ExternalIds,
+            c.Items.Select(i => new CollectionItemInfo(i.Id, i.Type, i.Title, i.Released, i.ExternalIds)).ToList(),
+            c.Orders.ToDictionary(o => o.Key, o => new CollectionOrderInfo(o.Value.Name.All, o.Value.Items), StringComparer.Ordinal))).ToList();
 
     /// <summary>Checks for a newer plugin and a newer database now, and installs them (the plugin runs after a restart).</summary>
     [HttpPost("Database/Update")]

@@ -1,17 +1,18 @@
 {
-  "schema_version": 12,
+  "schema_version": 13,
   "file": "nitrate-metadata.sqlite.gz",
-  "size": 9117,
-  "sha256": "8ac6b05e16f6fea466843873dcc894b31ec2933c1eb41d080a4884ed9a62507f",
-  "database_size": 196608,
-  "database_sha256": "1f7e5db08d5b7388b1b476041669a96fa97005d14e824c1cd902bade4ba44bd9",
-  "content_sha256": "4c1b1066064129e06dcbc490145458e1ca4f71c9d06d19b2b82237d1fa495c8a",
+  "size": 9663,
+  "sha256": "bc1e18f158aaa26da9361d7ea68dde250f77bf9eb49c5fcce0a4a20b71e61ac0",
+  "database_size": 212992,
+  "database_sha256": "0f66b834087cfce489383a0934ecab4adfece79863b8c97c6d801f2397c502ef",
+  "content_sha256": "3ef43de59eef6d7a5afd41d685ab865c93961b2df444b90e3b3daf897f0be9ef",
   "tier": "core",
   "counts": {
     "series": 1,
     "episodes": 4,
     "movies": 2,
-    "people": 2
+    "people": 2,
+    "collections": 2
   },
   "license": "CC-BY-SA-4.0",
   "credit": "Nitrate Metadata DB contributors, CC BY-SA 4.0, https://github.com/trumblejoe/nitrate-metadata-db",

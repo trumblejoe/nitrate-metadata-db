@@ -1,0 +1,74 @@
+{
+  "id": "co-czv6eby2",
+  "kind": "series",
+  "name": {
+    "en": "Amazing Spider-Man",
+    "hi": "अमेज़िंग स्पाइडर-मैन",
+    "ja": "アメイジング・スパイダーマン",
+    "ru": "классическая трилогия о Человеке-пауке"
+  },
+  "contains": [
+    {
+      "id": "mv-bpxwte23",
+      "source": "wikidata"
+    },
+    {
+      "type": "movie",
+      "title": {
+        "en": "Spider-Man Strikes Back"
+      },
+      "released": "1978-05-08",
+      "external_ids": {
+        "tmdb": "225925",
+        "wikidata": "Q2395231"
+      },
+      "source": "wikidata"
+    },
+    {
+      "type": "movie",
+      "title": {
+        "en": "Spider-Man: The Dragon's Challenge"
+      },
+      "released": "1979-07-06",
+      "external_ids": {
+        "tmdb": "225938",
+        "wikidata": "Q8882774"
+      },
+      "source": "wikidata"
+    }
+  ],
+  "external_ids": {
+    "tmdb": "225941",
+    "wikidata": "Q65996315"
+  },
+  "sources": [
+    {
+      "source": "wikidata",
+      "id": "Q65996315",
+      "retrieved": "2026-12-28"
+    }
+  ],
+  "provenance": {
+    "external_ids.tmdb": {
+      "source": "wikidata"
+    },
+    "external_ids.wikidata": {
+      "source": "wikidata"
+    },
+    "kind": {
+      "source": "wikidata"
+    },
+    "name.en": {
+      "source": "wikidata"
+    },
+    "name.hi": {
+      "source": "wikidata"
+    },
+    "name.ja": {
+      "source": "wikidata"
+    },
+    "name.ru": {
+      "source": "wikidata"
+    }
+  }
+}

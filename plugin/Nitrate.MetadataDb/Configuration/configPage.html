@@ -215,8 +215,8 @@
             function showDatabase(d) {
                 var m = d.Installed;
                 q('DatabaseInstalled').textContent = m
-                    ? 'In use: ' + m.counts.series + ' series (' + m.counts.episodes + ' episodes), ' + m.counts.movies + ' movies and '
-                        + m.counts.people + ' people' + (m.source_commit ? ', from commit ' + m.source_commit.substring(0, 7) : '') + '.'
+                    ? 'In use: ' + m.counts.series + ' series (' + m.counts.episodes + ' episodes), ' + m.counts.movies + ' movies, '
+                        + m.counts.people + ' people and ' + (m.counts.collections || 0) + ' collections' + (m.source_commit ? ', from commit ' + m.source_commit.substring(0, 7) : '') + '.'
                     : 'No database has been downloaded yet.';
                 q('DatabaseLastCheck').textContent = d.Updating
                     ? 'Checking for an update…'

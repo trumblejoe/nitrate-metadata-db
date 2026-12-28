@@ -148,4 +148,20 @@ class ReviewTest {
         assertEquals("Ann Example", name("""{"name":{"en":"Ann Example"}}"""))
         assertEquals(null, displayName(null))
     }
+
+    @Test
+    fun `a title taken out of a collection is excluded too, and what's put in isn't credited to an import`() {
+        val root = base(locked = false)
+        val c = TitleCollection("co-00000001", CollectionKind.FRANCHISE, mapOf("en" to "Keepers"), contains = listOf(CollectionItem(SERIES, source = "wikidata"), CollectionItem(MOVIE, source = "wikidata")))
+        fun save(c: TitleCollection) = write(root, pathFor(c.id), TitleCollection.serializer(), c)
+        save(c)
+        git(root, "add", "-A")
+        git(root, "commit", "-q", "-m", "collection")
+        save(c.copy(contains = c.contains.take(1)))
+        assertTrue(messages(review(root, "HEAD", null, "stranger"), Severity.WARN).any { MOVIE in it && "add it to excluded" in it })
+        save(c.copy(contains = c.contains.take(1), excluded = listOf(MOVIE)))
+        assertEquals(emptyList(), messages(review(root, "HEAD", null, "stranger"), Severity.WARN))
+        save(c.copy(contains = c.contains + CollectionItem("mv-00000009", source = "wikidata")))
+        assertTrue(messages(review(root, "HEAD", null, "stranger"), Severity.BLOCK).any { "credited to wikidata" in it })
+    }
 }
