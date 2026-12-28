@@ -5,6 +5,8 @@ name: Discover
 #   share of the best-known older ones (backfill, best known first, working down over time to core's
 #   bar, 15 Wikipedias: CORE_MIN_WIKIPEDIAS in tools/.../Discover.kt), onto
 #   imports/discovered-series.txt and imports/discovered-movie.txt, for core (data/);
+# - every day, 50 of the titles the collections here name but the database doesn't have, best known
+#   first, down to 5 Wikipedias (imports/discovered-franchises.txt), for core;
 # - only when asked (Run workflow with "Also queue titles for full"): older titles below core's bar,
 #   onto imports/full/discovered-<kind>.txt, imported into full/ (the full database only,
 #   docs/database.md). The daily run never does this: only core is published for now.
@@ -34,6 +36,10 @@ on:
         description: Older films to add
         required: true
         default: "500"
+      franchises:
+        description: Titles missing from collections to add
+        required: true
+        default: "50"
       airing:
         description: Refresh the series still running
         type: boolean
@@ -71,6 +77,7 @@ jobs:
           NEW: ${{ inputs.new || '200' }}
           SERIES_BACKFILL: ${{ inputs.series_backfill || '100' }}
           MOVIE_BACKFILL: ${{ inputs.movie_backfill || '500' }}
+          FRANCHISES: ${{ inputs.franchises || '50' }}
           AIRING: ${{ inputs.airing && 'true' || 'false' }}
           FULL: ${{ inputs.full && 'true' || 'false' }}
           FULL_BACKFILL: ${{ inputs.full_backfill || '500' }}
@@ -78,7 +85,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -o pipefail
-          [[ "$NEW" =~ ^[0-9]+$ && "$SERIES_BACKFILL" =~ ^[0-9]+$ && "$MOVIE_BACKFILL" =~ ^[0-9]+$ && "$FULL_BACKFILL" =~ ^[0-9]+$ ]] || { echo "::error::The numbers must be numbers."; exit 1; }
+          [[ "$NEW" =~ ^[0-9]+$ && "$SERIES_BACKFILL" =~ ^[0-9]+$ && "$MOVIE_BACKFILL" =~ ^[0-9]+$ && "$FRANCHISES" =~ ^[0-9]+$ && "$FULL_BACKFILL" =~ ^[0-9]+$ ]] || { echo "::error::The numbers must be numbers."; exit 1; }
           [ "$(date -u +%u)" = 1 ] && AIRING=true
           ./gradlew -q :tools:installDist
           nmdb=tools/build/install/nmdb/bin/nmdb
@@ -91,6 +98,7 @@ jobs:
             : > "$out"
             $nmdb discover series "--new=$NEW" "--backfill=$SERIES_BACKFILL" | tee -a "$out"
             $nmdb discover movie "--new=$NEW" "--backfill=$MOVIE_BACKFILL" | tee -a "$out"
+            $nmdb discover franchises "--limit=$FRANCHISES" | tee -a "$out"
             if [ "$FULL" = true ]; then
               $nmdb discover series --full "--backfill=$FULL_BACKFILL" | tee -a "$out"
               $nmdb discover movie --full "--backfill=$FULL_BACKFILL" | tee -a "$out"

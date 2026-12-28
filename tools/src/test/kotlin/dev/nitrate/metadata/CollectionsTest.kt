@@ -176,7 +176,7 @@ class CollectionsTest {
             }
             val rows = titles.filterKeys { "wd:$it " in asked }.flatMap { (c, items) -> items.map { it.split('|') }.map { (item, prop, id, title, date) ->
                 fun v(name: String, value: String) = """"$name":{"value":"$value"}"""
-                "{${listOf(v("in", "http://x/$c"), v("item", "http://x/$item"), v(prop, id), v("links", "9"), v("title", title), v("day", "${date}T00:00:00Z")).joinToString()}}"
+                "{${listOf(v("in", "http://x/$c"), v("item", "http://x/$item"), v(prop, id), v("links", "9"), v("title", title), v("part", "${title.startsWith("Episode")}"), v("day", "${date}T00:00:00Z")).joinToString()}}"
             } }
             return """{"results":{"bindings":[${rows.joinToString()}]}}"""
         }
@@ -184,6 +184,8 @@ class CollectionsTest {
 
     private val film = "Q101|movie|999002|The Film|2021-10-01"
     private val other = "Q102|movie|77|Landfall|2024-01-01"
+    /** TMDB has it as a film, so it comes back with a film's id: not listed all the same. */
+    private val episode = "Q104|movie|78|Episode in two parts|2020-01-01"
     private val tv = "Q103|show|12|The Lighthouse Keepers|2019-03-01"
 
     private fun import(root: Path, titles: Map<String, List<String>>): List<TitleCollection> {
@@ -197,7 +199,7 @@ class CollectionsTest {
 
     @Test
     fun `an import makes the series a title is in, and the franchise around it, with each title once`() {
-        val (outer, inner) = import(wikidataRepo(), mapOf("Q1" to listOf(film, tv), "Q2" to listOf(film, other)))
+        val (outer, inner) = import(wikidataRepo(), mapOf("Q1" to listOf(film, tv, episode), "Q2" to listOf(film, other, episode)))
         assertEquals(listOf(inner.id, SERIES), outer.contains.map { it.id })
         assertEquals(CollectionKind.FRANCHISE to CollectionKind.SERIES, outer.kind to inner.kind)
         assertEquals(listOf(MOVIE, "Q102"), inner.contains.map { it.key() })

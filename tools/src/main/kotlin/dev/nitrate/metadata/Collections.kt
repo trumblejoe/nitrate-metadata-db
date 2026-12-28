@@ -93,6 +93,8 @@ internal data class WikidataTitle(
     val tmdb: String,
     /** How many Wikipedias (and sister sites) have it. */
     val editions: Int,
+    /** An episode or season: not listed when it isn't here. */
+    val part: Boolean = false,
 )
 
 /** A film or series of the database, as collections need it. */
@@ -206,7 +208,7 @@ internal class CollectionImporter(
         val rows = collections.sorted().chunked(60).flatMap { batch ->
             wikidata.rows(
                 """
-                SELECT ?in ?item ?movie ?show ?links ?title (MIN(?date) AS ?day) WHERE {
+                SELECT ?in ?item ?movie ?show ?links ?title ?part (MIN(?date) AS ?day) WHERE {
                   VALUES ?in { ${batch.joinToString(" ") { "wd:$it" }} }
                   ?item wdt:P179|wdt:P8345 ?in ; wikibase:sitelinks ?links .
                   OPTIONAL { ?item wdt:P4947 ?movie } OPTIONAL { ?item wdt:P4983 ?show }
@@ -215,7 +217,8 @@ internal class CollectionImporter(
                   OPTIONAL { ?item rdfs:label ?en FILTER(LANG(?en) = "en") }
                   OPTIONAL { ?item rdfs:label ?mul FILTER(LANG(?mul) = "mul") }
                   BIND(COALESCE(?en, ?mul) AS ?title)
-                } GROUP BY ?in ?item ?movie ?show ?links ?title
+                  BIND(EXISTS { VALUES ?class { ${PART_OF_SERIES_CLASSES.joinToString(" ") { "wd:$it" }} } ?item wdt:P31 ?class } AS ?part)
+                } GROUP BY ?in ?item ?movie ?show ?links ?title ?part
                 """.trimIndent(),
             )
         }
@@ -224,7 +227,7 @@ internal class CollectionImporter(
             WikidataTitle(
                 r.getValue("item").substringAfterLast('/'), if (movie != null) TitleType.MOVIE else TitleType.SERIES,
                 r["title"]?.let(::plainText), r["day"]?.take(10)?.takeIf { Regex("^[0-9]{4}-[0-9]{2}-[0-9]{2}$").matches(it) },
-                movie ?: r.getValue("show"), r["links"]?.toIntOrNull() ?: 0,
+                movie ?: r.getValue("show"), r["links"]?.toIntOrNull() ?: 0, part = r["part"] == "true",
             )
         }.mapValues { (_, list) -> list.sortedWith(compareBy({ it.item }, { it.tmdb.length }, { it.tmdb })).distinctBy { it.item } }
     }
@@ -235,7 +238,7 @@ internal class CollectionImporter(
     private fun item(t: WikidataTitle): CollectionItem? {
         (byItem[t.item] ?: byOutsideId[Triple(t.type, "tmdb", t.tmdb)])?.let { return titleItem(it) }
         val released = t.released ?: return null
-        if (t.title == null || t.editions < MIN_EDITIONS || released > today || !EXTERNAL_IDS.getValue(Kind.MOVIE).getValue("tmdb").matches(t.tmdb)) return null
+        if (t.title == null || t.part || t.editions < MIN_EDITIONS || released > today || !EXTERNAL_IDS.getValue(Kind.MOVIE).getValue("tmdb").matches(t.tmdb)) return null
         return CollectionItem(
             type = t.type, title = mapOf("en" to t.title),
             // Wikidata writes a date known only to the year as its first of January.

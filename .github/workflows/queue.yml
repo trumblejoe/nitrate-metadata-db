@@ -7,6 +7,8 @@ name: Queue
 #   of that genre on Wikidata, by how many Wikipedias have an article on them;
 # - by country: a Wikidata item (Q30 is the United States), giving its best-known series or films
 #   the same way, for shows well known at home that Discover's bar (15 Wikipedias) leaves out.
+# - by franchise: names separated by semicolons ("Star Trek; Harry Potter"), or Wikidata items:
+#   every film and series of each that isn't here yet, both kinds together.
 # Anything already in the database or already on an import list is left out (the run's summary
 # says which), so nothing is queued twice. New entries go on a list in imports/ and get a line in
 # imports/queue.txt, and the Import workflow is started to work through them.
@@ -15,7 +17,7 @@ on:
   workflow_dispatch:
     inputs:
       kind:
-        description: Series or movies
+        description: Series or movies (a franchise gives both)
         type: choice
         options: [series, movie]
         default: series
@@ -29,6 +31,10 @@ on:
         default: ""
       country:
         description: Country as a Wikidata item, like Q30 for the United States (instead of titles or a genre)
+        required: false
+        default: ""
+      franchise:
+        description: Franchises, separated by semicolons, like Star Trek (instead of titles, a genre or a country)
         required: false
         default: ""
       limit:
@@ -65,6 +71,7 @@ jobs:
           TITLES: ${{ inputs.titles }}
           GENRE: ${{ inputs.genre }}
           COUNTRY: ${{ inputs.country }}
+          FRANCHISE: ${{ inputs.franchise }}
           LIMIT: ${{ inputs.limit }}
           MIN_WIKIPEDIAS: ${{ inputs.min_wikipedias }}
           NMDB_USER_AGENT: ${{ vars.NMDB_USER_AGENT || secrets.NMDB_USER_AGENT }}
@@ -72,10 +79,12 @@ jobs:
         run: |
           set -o pipefail
           case "$KIND" in series|movie) ;; *) echo "::error::Unknown kind"; exit 1 ;; esac
-          if [ -n "$TITLES" ]; then what="--titles=$TITLES"
+          extra=("--limit=$LIMIT" "--min-wikipedias=$MIN_WIKIPEDIAS")
+          if [ -n "$FRANCHISE" ]; then KIND=franchise; what="--titles=$FRANCHISE"; extra=()
+          elif [ -n "$TITLES" ]; then what="--titles=$TITLES"
           elif [ -n "$GENRE" ]; then what="--genre=$GENRE"
           elif [ -n "$COUNTRY" ]; then what="--country=$COUNTRY"
-          else echo "::error::Give titles, a genre or a country."; exit 1; fi
+          else echo "::error::Give titles, a genre, a country or a franchise."; exit 1; fi
           [[ "$LIMIT" =~ ^[0-9]+$ && "$MIN_WIKIPEDIAS" =~ ^[0-9]+$ ]] || { echo "::error::Limit and Wikipedias are numbers."; exit 1; }
           ./gradlew -q :tools:installDist
           git config user.name "github-actions[bot]"
@@ -83,7 +92,7 @@ jobs:
           # Done again from main as it is if an import changed the queue meanwhile.
           for attempt in 1 2 3; do
             git fetch -q origin main && git reset -q --hard origin/main
-            tools/build/install/nmdb/bin/nmdb queue "$KIND" "$what" "--limit=$LIMIT" "--min-wikipedias=$MIN_WIKIPEDIAS" | tee "$RUNNER_TEMP/out.txt"
+            tools/build/install/nmdb/bin/nmdb queue "$KIND" "$what" "${extra[@]}" | tee "$RUNNER_TEMP/out.txt"
             git add imports
             git commit -q -m "Queue: $(tail -n 1 "$RUNNER_TEMP/out.txt")" || { echo "Nothing new to queue."; break; }
             if git push -q origin HEAD:main; then

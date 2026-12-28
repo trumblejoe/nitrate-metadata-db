@@ -78,6 +78,12 @@ private val USAGE = """Nitrate Metadata DB tools
                              the best-known titles of any year down to core's bar
                              (imports/discovered-<kind>.txt); with --full, only titles below
                              that bar, for full/ (imports/full/discovered-<kind>.txt)
+  nmdb discover franchises [--limit=50] [--min-wikipedias=5]
+                             queue titles the collections here name but the database doesn't
+                             have, best known first (imports/discovered-franchises.txt)
+  nmdb queue franchise --titles="Star Trek; Q462" [--limit=500] [--min-wikipedias=1]
+                             queue every film and series of a franchise that isn't here yet
+                             (imports/franchises.txt)
   nmdb discover airing       queue the series here that are still running to be imported again
                              (imports/airing.txt, with update), unless the last refresh is queued
   nmdb discover refresh [--series=100] [--movies=200]
@@ -297,6 +303,7 @@ private fun runCoverage(args: List<String>): Int {
  * yet and queues it for the Import workflow.
  */
 private fun runQueue(args: List<String>): Int {
+    if (args.firstOrNull() == "franchise") return runQueueFranchise(args.drop(1))
     val kind = QueueKind.entries.firstOrNull { it.word == args.firstOrNull() } ?: run {
         println("queue series|movie --titles=\"A; B; Q123\" | --genre=fantasy | --country=Q30 | --anime [--limit=100] [--min-wikipedias=5] [--list=imports/x.txt]")
         return 2
@@ -350,6 +357,37 @@ private fun runQueue(args: List<String>): Int {
 }
 
 /**
+ * `queue franchise --titles="Star Trek; Q22092344" [--limit=500] [--min-wikipedias=1]
+ * [--list=imports/franchises.txt]`: queues the films and series of each franchise that aren't here yet.
+ */
+private fun runQueueFranchise(args: List<String>): Int {
+    val names = option(args, "titles")?.split(';', '\n')?.map { it.trim() }?.filter { it.isNotEmpty() }.orEmpty()
+    val list = option(args, "list") ?: "imports/franchises.txt"
+    if (names.isEmpty()) { println("queue franchise needs --titles=\"Star Trek; Harry Potter\" (names or Wikidata items)"); return 2 }
+    if (!Regex("^imports/[A-Za-z0-9._-]+\\.txt$").matches(list) || list == "imports/queue.txt") { println("not an import list: $list"); return 2 }
+    val limit = option(args, "limit")?.toIntOrNull()?.coerceIn(1, 2000) ?: 500
+    val min = option(args, "min-wikipedias")?.toIntOrNull()?.coerceIn(1, 300) ?: 1
+    val root = Path(".")
+    val db = validate(root).database
+    val collections = db.collections
+    val known = whereKnown(root, db).keys.toMutableSet()
+    val http = Http()
+    val wikidata = Wikidata(http, listOf("en"))
+    val items = names.flatMap { name ->
+        val franchise = findFranchise(http, wikidata, collections.values, name)
+        if (franchise == null) { println("not found as a franchise or film series on Wikidata: $name"); return@flatMap emptyList() }
+        suggestByFranchise(wikidata, franchise, collections, limit, min, known).also { found ->
+            known += found.map { it.item }
+            println("${franchise.name} (${franchise.item}): ${found.size} not here yet")
+        }
+    }
+    addToList(root.resolve(list), root.resolve("imports/queue.txt"), items, "Films and series of franchises asked for by name.")
+        .forEach { println("queued: ${it.kind.word} ${it.item} ${it.name} (${it.editions} Wikipedias)") }
+    println("${items.size} added to $list")
+    return 0
+}
+
+/**
  * `discover series|movie [--days=60] [--new=200] [--min-wikipedias=2] [--backfill=50]` or
  * `discover airing`: what the Discover workflow queues each day (Discover.kt).
  */
@@ -370,6 +408,16 @@ private fun runDiscover(args: List<String>): Int {
         val stale = refreshSlice(validate(root).database, today, opt("series", 100, 0..2000), opt("movies", 200, 0..5000))
         val queued = queueRefresh(root.resolve("imports/refresh.txt"), queue, stale)
         println(if (queued) "${stale.size} older entries queued to be imported again" else "refresh: nothing queued (the last slice is still queued)")
+        return 0
+    }
+    if (args.firstOrNull() == "franchises") {
+        val list = "imports/discovered-franchises.txt"
+        val db = validate(root).database
+        val missing = missingFromCollections(db.collections.values, whereKnown(root, db).keys)
+        val items = discoverMissing(Wikidata(Http(), listOf("en")), missing, opt("limit", 50, 0..2000), opt("min-wikipedias", 5, 1..300))
+        addToList(root.resolve(list), queue, items, "Titles the collections here name but the database doesn't have, found by the Discover workflow, best known first.")
+            .forEach { println("queued: ${it.kind.word} ${it.item} ${it.name} (${it.editions} Wikipedias)") }
+        println("${items.size} missing franchise entries added to $list")
         return 0
     }
     val kind = QueueKind.entries.firstOrNull { it.word == args.firstOrNull() } ?: run {

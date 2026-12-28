@@ -35,6 +35,16 @@ internal val EVENT_CLASSES = listOf(
     "Q1955280", "Q106594041", "Q60723717", "Q62584801", "Q16510064", "Q18608583",
 )
 
+/**
+ * Parts of a series that Wikidata may also call films: episodes (of one part, two or five, Star
+ * Trek's, Doctor Who's serials, an animated series', a finale) and seasons. They come with their
+ * series and are never titles of their own, whatever TMDB lists them as. Kept as a list, since
+ * Wikidata's subclasses of an episode take in real specials too ("Halloween episode").
+ */
+internal val PART_OF_SERIES_CLASSES = setOf(
+    "Q21191270", "Q21664088", "Q99079902", "Q61220733", "Q28225717", "Q116048824", "Q125359117", "Q3252662", "Q3464665", "Q100269041",
+)
+
 /** Anime on Wikidata (instance of): anime television series, anime films. */
 internal const val ANIME_SERIES = "Q63952888"
 internal const val ANIME_FILM = "Q20650540"
@@ -47,16 +57,19 @@ internal enum class QueueKind(val word: String, val classes: List<String>) {
 /**
  * Whether a title Wikidata's class matched is one to import, checked on the item itself rather than
  * in the query (which would come too near Wikidata's time limit): a television programme needs a
- * number of seasons or episodes and none of [EVENT_CLASSES]; a television film that is part of a
+ * number of seasons or episodes; nothing in [EVENT_CLASSES] or [PART_OF_SERIES_CLASSES] is a title; a television film that is part of a
  * series is imported with the series, as a special, not as a movie.
  */
-internal fun QueueKind.accepts(e: WdEntity, wikidata: Wikidata): Boolean {
+internal fun QueueKind.accepts(e: WdEntity, wikidata: Wikidata): Boolean = accepts(e) { wikidata.entities(it) }
+
+/** The same, with what a title is part of read by [read]. */
+internal fun QueueKind.accepts(e: WdEntity, read: (List<String>) -> Map<String, WdEntity>): Boolean {
     val classes = e.items("P31")
-    if (classes.any { it in EVENT_CLASSES }) return false
+    if (classes.any { it in EVENT_CLASSES || it in PART_OF_SERIES_CLASSES }) return false
     return when (this) {
         QueueKind.SERIES -> classes.any { it in SERIES_CLASSES } || e.statements("P2437").isNotEmpty() || e.statements("P1113").isNotEmpty()
         QueueKind.MOVIE -> classes.any { it != TELEVISION_FILM && it in FILM_CLASSES_FOR_QUEUE } ||
-            e.items("P179").let { parts -> parts.isEmpty() || wikidata.entities(parts).values.none { p -> p.items("P31").any { it in SERIES_CLASSES } } }
+            e.items("P179").let { parts -> parts.isEmpty() || read(parts).values.none { p -> p.items("P31").any { it in SERIES_CLASSES } } }
     }
 }
 
@@ -118,7 +131,7 @@ internal fun suggestByCountry(wikidata: Wikidata, kind: QueueKind, country: Stri
         .sortedByDescending { it.editions }
 }
 
-private fun editions(e: WdEntity) = e.sitelinks.keys.count { it.endsWith("wiki") && it != "commonswiki" && it != "specieswiki" }
+internal fun editions(e: WdEntity) = e.sitelinks.keys.count { it.endsWith("wiki") && it != "commonswiki" && it != "specieswiki" }
 
 /** Every anime series or film (by Wikidata class) with an English Wikipedia article, best known first. */
 internal fun animeQuery(kind: QueueKind, minWikipedias: Int, limit: Int) = """
@@ -192,8 +205,7 @@ internal fun importsPath(list: Path): String =
     if (list.parent?.fileName?.toString() == Tier.FULL.word) "imports/${Tier.FULL.word}/${list.name}" else "imports/${list.name}"
 
 /** Where an item already is: in data/ or full/, or on an import list (full's too), by Wikidata item. */
-internal fun whereKnown(root: Path): Map<String, String> {
-    val db = validate(root).database
+internal fun whereKnown(root: Path, db: Database = validate(root).database): Map<String, String> {
     val inData = (db.series.values.mapNotNull { it.externalIds[WIKIDATA] } + db.movies.values.mapNotNull { it.externalIds[WIKIDATA] }).associateWith { "already in the database" }
     val listed = listOf(root.resolve("imports"), root.resolve("imports").resolve(Tier.FULL.word)).filter { it.exists() }
         .flatMap { folder -> folder.listDirectoryEntries("*.txt").filter { it.name != "queue.txt" } }
