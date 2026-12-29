@@ -21,16 +21,16 @@ public class UpdateDatabaseTask : IScheduledTask
     }
 
     /// <inheritdoc />
-    public string Name => "Update the Nitrate Metadata DB";
+    public string Name => "Update the Raven Metadata DB";
 
     /// <inheritdoc />
     public string Key => "NitrateMetadataDbUpdate";
 
     /// <inheritdoc />
-    public string Description => "Installs a newer version of this plugin when there is one (it runs after a restart), and downloads the latest release of the Nitrate Metadata DB when it has changed.";
+    public string Description => "Installs a newer version of this plugin when there is one (it runs after a restart), and downloads the latest release of the Raven Metadata DB when it has changed.";
 
     /// <inheritdoc />
-    public string Category => Names.Provider;
+    public string Category => Names.Shown;
 
     /// <inheritdoc />
     public async Task ExecuteAsync(IProgress<double> progress, CancellationToken cancellationToken)

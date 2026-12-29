@@ -27,7 +27,7 @@ const val ARCHIVE_FILE = "$DATABASE_FILE.gz"
 const val MANIFEST_FILE = "nitrate-metadata.json"
 
 const val LICENSE_ID = "CC-BY-SA-4.0"
-const val CREDIT = "Nitrate Metadata DB contributors, CC BY-SA 4.0, https://github.com/trumblejoe/nitrate-metadata-db"
+const val CREDIT = "Raven Metadata DB contributors, CC BY-SA 4.0, https://github.com/trumblejoe/nitrate-metadata-db"
 const val TDM_RESERVATION =
     "Text and data mining rights, including training of AI models, are reserved under Article 4(3) of " +
         "Directive (EU) 2019/790. This data may be mined or used for training only under the terms of CC BY-SA 4.0."

@@ -75,8 +75,8 @@ jobs:
           jq -n --arg version "$version" --arg time "$(date -u +%Y-%m-%dT%H:%M:%SZ)" '{
             guid: "86cf5789-82f2-482f-b482-5a017e2e420b",
             name: "Nitrate Metadata DB",
-            description: "Series, episode, movie and person metadata from the open Nitrate Metadata DB.",
-            overview: "Metadata from the Nitrate Metadata DB",
+            description: "Series, episode, movie and person metadata from the open Raven Metadata DB.",
+            overview: "Metadata from the Raven Metadata DB",
             owner: "trumblejoe",
             category: "Metadata",
             version: $version,
@@ -119,7 +119,7 @@ jobs:
             # A pre-release, so it is never the "latest" release the database is read from.
             gh release create plugin --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false \
               --title "Plugin (latest build)" \
-              --notes "The latest build of the Nitrate Metadata DB plugin. Installed plugins update themselves from here; to install by hand, unzip nitrate-metadata-db-plugin.zip into a folder in Jellyfin's plugins folder and restart."
+              --notes "The latest build of the Raven Metadata DB plugin. Installed plugins update themselves from here; to install by hand, unzip nitrate-metadata-db-plugin.zip into a folder in Jellyfin's plugins folder and restart."
           fi
           if gh release download plugin --repo "$GITHUB_REPOSITORY" --pattern plugin.json --dir current 2>/dev/null \
             && [ "$(jq -r .source_hash current/plugin.json)" = "$source_hash" ]; then

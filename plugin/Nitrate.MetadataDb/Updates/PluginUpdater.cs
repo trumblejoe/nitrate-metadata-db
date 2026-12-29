@@ -118,7 +118,7 @@ public sealed class PluginUpdater : IDisposable
             }
             catch (Exception e) when (e is HttpRequestException or IOException or JsonException or InvalidDataException or UnauthorizedAccessException)
             {
-                _log.LogWarning(e, "Could not update the Nitrate Metadata DB plugin");
+                _log.LogWarning(e, "Could not update the Raven Metadata DB plugin");
                 result = new PluginUpdateResult(PluginUpdateOutcome.Failed, "The plugin could not be updated: " + e.Message);
             }
 

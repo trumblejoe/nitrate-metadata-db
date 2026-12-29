@@ -7,7 +7,7 @@ using Nitrate.MetadataDb.Configuration;
 namespace Nitrate.MetadataDb;
 
 /// <summary>
-/// Nitrate Metadata DB: series, episode, movie and person metadata from the Nitrate Metadata DB,
+/// Raven Metadata DB: series, episode, movie and person metadata from the Raven Metadata DB,
 /// read from a local copy of the database that the plugin keeps up to date.
 /// </summary>
 public class Plugin : BasePlugin<PluginConfiguration>, IHasWebPages
@@ -45,7 +45,7 @@ public class Plugin : BasePlugin<PluginConfiguration>, IHasWebPages
     public override Guid Id => PluginId;
 
     /// <inheritdoc />
-    public override string Description => "Series, episode, movie and person metadata from the open Nitrate Metadata DB.";
+    public override string Description => "Series, episode, movie and person metadata from the open Raven Metadata DB.";
 
     /// <inheritdoc />
     public IEnumerable<PluginPageInfo> GetPages() => new[]

@@ -6,16 +6,16 @@ Give Jellyfin servers a dependable, free metadata source for TV and movies, matc
 
 ## Decisions
 
-- **Stack:** Kotlin for tooling (same as Nitrate's core). The Jellyfin plugin is C# (Jellyfin plugins must be .NET).
+- **Stack:** Kotlin for tooling (same as Raven's core). The Jellyfin plugin is C# (Jellyfin plugins must be .NET).
 - **Storage:** no database server. Plain files in git are the source of truth, and CI builds a SQLite file from them (see below).
-- **Plugin:** a separate plugin in this repo, not part of Nitrate Companion.
+- **Plugin:** a separate plugin in this repo, not part of Raven Companion.
 - **Licenses:** data under CC BY-SA 4.0, so no one can take it and lock it up again; GPL-3.0 for the plugin (it builds on Jellyfin's libraries); AGPL-3.0 for tooling and any service code. See `LICENSE.md`.
 - **AI training:** text and data mining rights are reserved under EU law (Article 4(3) of Directive 2019/790), so the CC BY-SA terms are the only permission to mine or train on the data. The reservation must also be machine-readable: put it in the SQLite file's metadata table, the release manifest and the data dumps, and, if there is ever a website, in `robots.txt` (blocking AI crawlers) and `/.well-known/tdmrep.json`.
 - **Hosting:** none. GitHub Actions builds and publishes, and the plugin queries a local copy of the database. The repo is public (since 2026-12-12): anyone can read it and download releases without signing in, and anyone can open a pull request, which waits for the owner or a trusted person unless its author is a collaborator.
 - **Smart tags:** series, episodes and movies carry tags from a shared list (`data/tags.json`): themes, moods, settings, eras, styles and content notes. An AI may suggest tags, but only from the openly licensed data we pulled, never from memory, and each suggestion is marked `ai_generated` with its source so people can confirm or remove it, and admins can leave AI tags out.
 - **AI-written text:** an AI may condense, fill out or translate summaries, using only facts in our openly licensed sources. Such text stays CC BY-SA, credits its source, and is marked as AI-written (`ai_generated`). No summaries are written from an AI's memory: it may misremember, and it can't show its text isn't drawn from TheTVDB or TMDB. A translation into English aims at natural English, not a literal rendering: it uses the names English-speaking viewers know a work by (Hiccup and Berk, not the French release's Harold and Beurk; Ash, not Sacha), but adds no story, cast or facts its source doesn't give.
 - **Sources:** only openly licensed sources listed in `data/sources.json`, each checked before it's added. Every imported value carries its provenance; values without one are contributors'. Imports update only their own values.
-- **Editing:** in Nitrate, next to its existing *Manage* metadata screen. Nitrate sends edits to the plugin on the server, and the plugin, signed in to GitHub (device flow), opens the pull request, which CI then validates. All GitHub access stays in the plugin: Nitrate never holds a GitHub token.
+- **Editing:** in Raven, next to its existing *Manage* metadata screen. Raven sends edits to the plugin on the server, and the plugin, signed in to GitHub (device flow), opens the pull request, which CI then validates. All GitHub access stays in the plugin: Raven never holds a GitHub token.
 
 ## Pieces
 
@@ -93,17 +93,17 @@ Indexing every title Wikidata knows (about 113,000 films and 19,000 series with 
 
 ## Decided: the plugin updates itself (2026-12)
 
-Jellyfin installs and updates plugins only from public catalogs, and the repository is private, so the plugin updates itself through its own GitHub sign-in: the Build workflow publishes each changed, tested build to a fixed `plugin` release, and the plugin checks it with every database update, verifies the download and unpacks it beside the running copy for the next restart. Publishing the plugin through the Nitrate Companion's public catalog was the alternative, but would make the plugin downloadable by anyone while the repository is private. The repository is public now (2026-12-12), so a catalog can take over (`backlog.md`).
+Jellyfin installs and updates plugins only from public catalogs, and the repository is private, so the plugin updates itself through its own GitHub sign-in: the Build workflow publishes each changed, tested build to a fixed `plugin` release, and the plugin checks it with every database update, verifies the download and unpacks it beside the running copy for the next restart. Publishing the plugin through the Raven Companion's public catalog was the alternative, but would make the plugin downloadable by anyone while the repository is private. The repository is public now (2026-12-12), so a catalog can take over (`backlog.md`).
 
 ## Open questions
 
 1. **Artwork:** decided in part (schema 12): the database links to freely licensed pictures where they live, on Wikimedia Commons (posters, logos, people's photos that Wikidata names), with each file's license and author, and the plugin fetches them from Commons; nothing is copied into git or the releases. Commons has few posters of recent titles (most are fair use, which Commons doesn't take), so contributors' own artwork remains open: images are too big for git and GitHub Releases, and uploads would need their own license terms.
-2. **Copied text from Nitrate:** Jellyfin's existing metadata mostly came from TheTVDB and TMDB, so Nitrate must send only what the contributor wrote or checked themselves, never fields filled in by those providers.
+2. **Copied text from Raven:** Jellyfin's existing metadata mostly came from TheTVDB and TMDB, so Raven must send only what the contributor wrote or checked themselves, never fields filled in by those providers.
 3. **Review:** collaborators on a personal account's repo can all push to `main`. Decided: no branch protection (the owner can't approve in time, and it's settings to maintain outside the repo). The Merge workflow merges clean pull requests from collaborators, holds everyone else's for a person (the repo is public, so anyone can open one), and the Audit workflow puts back blocked pushes; write access goes only to people trusted with the workflows themselves.
 
 ## Decided: fields added in schemas 6 and 7 (2026-12)
 
-From Wikidata, which every import already fetches: series type (scripted, miniseries, reality, documentary, talk show, news, game show, from its classes and genres), official websites, production companies of series, trailers (only YouTube videos Wikidata marks as trailers, stored as video ids, never links), movies' film series (with the TMDB collection id Wikidata gives, for Jellyfin's box sets; records of their own since schema 13, below), people's other names and gender. Episode types (premieres, mid-season and season finales, series finales) aren't in Wikipedia's episode lists as labels, so the build works them out from where each episode falls in the aired order and from its air date. A spoken-languages field was considered and dropped: Nitrate's subtitle scanning tells what each file's tracks hold more reliably than any field could.
+From Wikidata, which every import already fetches: series type (scripted, miniseries, reality, documentary, talk show, news, game show, from its classes and genres), official websites, production companies of series, trailers (only YouTube videos Wikidata marks as trailers, stored as video ids, never links), movies' film series (with the TMDB collection id Wikidata gives, for Jellyfin's box sets; records of their own since schema 13, below), people's other names and gender. Episode types (premieres, mid-season and season finales, series finales) aren't in Wikipedia's episode lists as labels, so the build works them out from where each episode falls in the aired order and from its air date. A spoken-languages field was considered and dropped: Raven's subtitle scanning tells what each file's tracks hold more reliably than any field could.
 
 ## Decided: collections are records (schema 13, 2026-12)
 

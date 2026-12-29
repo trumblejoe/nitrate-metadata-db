@@ -11,7 +11,7 @@ namespace Nitrate.MetadataDb.Providers;
 public class SeriesExternalId : IExternalId
 {
     /// <inheritdoc />
-    public string ProviderName => Names.Provider;
+    public string ProviderName => Names.Shown;
 
     /// <inheritdoc />
     public string Key => Names.ProviderIdKey;
@@ -30,7 +30,7 @@ public class SeriesExternalId : IExternalId
 public class SeriesOrderingExternalId : IExternalId
 {
     /// <inheritdoc />
-    public string ProviderName => Names.Provider + " episode order";
+    public string ProviderName => Names.Shown + " episode order";
 
     /// <inheritdoc />
     public string Key => Names.OrderingKey;
@@ -46,7 +46,7 @@ public class SeriesOrderingExternalId : IExternalId
 public class EpisodeExternalId : IExternalId
 {
     /// <inheritdoc />
-    public string ProviderName => Names.Provider;
+    public string ProviderName => Names.Shown;
 
     /// <inheritdoc />
     public string Key => Names.ProviderIdKey;
@@ -62,7 +62,7 @@ public class EpisodeExternalId : IExternalId
 public class MovieExternalId : IExternalId
 {
     /// <inheritdoc />
-    public string ProviderName => Names.Provider;
+    public string ProviderName => Names.Shown;
 
     /// <inheritdoc />
     public string Key => Names.ProviderIdKey;
@@ -78,7 +78,7 @@ public class MovieExternalId : IExternalId
 public class PersonExternalId : IExternalId
 {
     /// <inheritdoc />
-    public string ProviderName => Names.Provider;
+    public string ProviderName => Names.Shown;
 
     /// <inheritdoc />
     public string Key => Names.ProviderIdKey;
@@ -94,7 +94,7 @@ public class PersonExternalId : IExternalId
 public class EntryUrlProvider : IExternalUrlProvider
 {
     /// <inheritdoc />
-    public string Name => Names.Provider;
+    public string Name => Names.Shown;
 
     /// <inheritdoc />
     public IEnumerable<string> GetExternalUrls(BaseItem item)

@@ -190,12 +190,12 @@ public class ReviewController : ControllerBase
         var valid = Review.IsId(id);
 
         // Only a well-formed id goes into the log, so nothing a client sends can forge log lines.
-        _logger.LogInformation("Nitrate Metadata DB: {User} reviewed {Id}", user.Username, valid ? id : "(an invalid id)");
+        _logger.LogInformation("Raven Metadata DB: {User} reviewed {Id}", user.Username, valid ? id : "(an invalid id)");
         if (!valid || id.StartsWith("ep-", StringComparison.Ordinal))
         {
             return Error(StatusCodes.Status400BadRequest, valid
                 ? "Episodes are reviewed with their series."
-                : "Not a NitrateDb id: ids look like tv-3k9x2m7q (tv, mv or pp, a hyphen and 8 characters).");
+                : "Not a Raven Metadata DB ID: ids look like tv-3k9x2m7q (tv, mv or pp, a hyphen and 8 characters).");
         }
 
         return Review.Build(_db, id) is { } review ? Ok(review) : Error(StatusCodes.Status404NotFound, "No entry has this id.");
@@ -216,7 +216,7 @@ public class ReviewController : ControllerBase
         }
 
         limit = Math.Clamp(limit, 1, MaxCoverageLimit);
-        _logger.LogInformation("Nitrate Metadata DB: {User} viewed coverage (up to {Limit} entries)", user.Username, limit);
+        _logger.LogInformation("Raven Metadata DB: {User} viewed coverage (up to {Limit} entries)", user.Username, limit);
 
         // Jellyfin's query can filter by a provider id's value but not by its key alone, so the
         // series and movies are listed and those with a NitrateDb id picked out here.

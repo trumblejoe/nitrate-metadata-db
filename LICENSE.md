@@ -8,7 +8,7 @@ This repository holds parts under different licenses. The full texts are in [`LI
 | Jellyfin plugin | `plugin/` | [GPL-3.0](LICENSES/GPL-3.0-only.txt) (it builds on Jellyfin's libraries) |
 | Tooling and any service code | everything else | [AGPL-3.0](LICENSES/AGPL-3.0-only.txt) |
 
-Credit the data as: **"Nitrate Metadata DB contributors, CC BY-SA 4.0"**, with a link to this repository.
+Credit the data as: **"Raven Metadata DB contributors, CC BY-SA 4.0"**, with a link to this repository.
 
 ## Data from other sources
 
