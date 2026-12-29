@@ -347,6 +347,20 @@ public sealed partial class MetadataDatabase
     public int EpisodeCount(string seriesId, string ordering) =>
         IntOrNull(Read(c => Scalar(c, "SELECT count(*) FROM episode_numbers WHERE series_id = $s AND ordering = $o", ("$s", seriesId), ("$o", ordering)))) ?? 0;
 
+    /// <summary>How many episodes each season of an ordering has, by season number (0: specials).</summary>
+    public IReadOnlyList<SeasonCount> SeasonCounts(string seriesId, string ordering) => Read(c =>
+    {
+        using var command = Command(c, "SELECT season, count(*) FROM episode_numbers WHERE series_id = $s AND ordering = $o GROUP BY season ORDER BY season", ("$s", seriesId), ("$o", ordering));
+        using var r = command.ExecuteReader();
+        var seasons = new List<SeasonCount>();
+        while (r.Read())
+        {
+            seasons.Add(new SeasonCount(r.GetInt32(0), r.GetInt32(1)));
+        }
+
+        return seasons;
+    }) ?? [];
+
     /// <summary>The episode at a season and number in an ordering, or null.</summary>
     public EpisodeRecord? EpisodeByNumber(string seriesId, string ordering, int season, int number)
     {

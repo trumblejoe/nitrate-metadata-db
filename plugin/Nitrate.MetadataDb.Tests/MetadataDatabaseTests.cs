@@ -98,6 +98,14 @@ public class MetadataDatabaseTests
     }
 
     [Fact]
+    public void CountsEachSeasonsEpisodesInAnOrdering()
+    {
+        Assert.Equal([new SeasonCount(0, 1), new SeasonCount(1, 2), new SeasonCount(2, 1)], _db.SeasonCounts(Example.Series, "aired"));
+        Assert.Equal([new SeasonCount(1, 4)], _db.SeasonCounts(Example.Series, "dvd"));
+        Assert.Empty(_db.SeasonCounts(Example.Series, "no-such-ordering"));
+    }
+
+    [Fact]
     public void ReadsEachOrderingsTypeDefaultAndMaker()
     {
         var orderings = _db.Orderings(Example.Series).ToDictionary(o => o.Key);
