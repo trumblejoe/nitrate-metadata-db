@@ -175,7 +175,8 @@ internal static class Lookup
             : null;
     }
 
-    private static string? Get(IReadOnlyDictionary<string, string>? providerIds, string key) =>
+    /// <summary>An id by its key, whatever its case, or null.</summary>
+    internal static string? Get(IReadOnlyDictionary<string, string>? providerIds, string key) =>
         providerIds?.FirstOrDefault(p => string.Equals(p.Key, key, StringComparison.OrdinalIgnoreCase)).Value is { Length: > 0 } v ? v.Trim() : null;
 
     /// <summary>The type of ordering Jellyfin's display order asks for (unknown ones read as aired).</summary>

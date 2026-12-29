@@ -28,7 +28,7 @@ public class EpisodeProvider : IRemoteMetadataProvider<Episode, EpisodeInfo>
     /// <inheritdoc />
     public Task<IEnumerable<RemoteSearchResult>> GetSearchResults(EpisodeInfo searchInfo, CancellationToken cancellationToken)
     {
-        var found = Find(searchInfo);
+        var found = Find(_db, searchInfo);
         if (found.Count == 0)
         {
             return Task.FromResult(Enumerable.Empty<RemoteSearchResult>());
@@ -54,7 +54,7 @@ public class EpisodeProvider : IRemoteMetadataProvider<Episode, EpisodeInfo>
     public Task<MetadataResult<Episode>> GetMetadata(EpisodeInfo info, CancellationToken cancellationToken)
     {
         var result = new MetadataResult<Episode>();
-        var episodes = Find(info);
+        var episodes = Find(_db, info);
         if (episodes.Count == 0)
         {
             return Task.FromResult(result);
@@ -73,6 +73,10 @@ public class EpisodeProvider : IRemoteMetadataProvider<Episode, EpisodeInfo>
             OriginalTitle = original is null ? null
                 : string.Join(" / ", episodes.Select(e => e.Text("title").All.GetValueOrDefault(original)).OfType<string>()) is { Length: > 0 } originalTitle ? originalTitle : null,
             Overview = string.Join("\n\n", episodes.Select(e => e.Text("overview").Prose(lang)).OfType<string>()) is { Length: > 0 } o ? o : null,
+            // The numbers it was found by: a refresh that replaces everything clears those no provider gives back.
+            ParentIndexNumber = info.ParentIndexNumber,
+            IndexNumber = info.IndexNumber,
+            IndexNumberEnd = info.IndexNumberEnd,
             PremiereDate = Lookup.Date(first.Aired),
             ProductionYear = Lookup.Date(first.Aired)?.Year,
             RunTimeTicks = episodes.Sum(e => e.RuntimeMinutes ?? 0) is > 0 and var minutes ? Lookup.Ticks(minutes) : null,
@@ -98,19 +102,19 @@ public class EpisodeProvider : IRemoteMetadataProvider<Episode, EpisodeInfo>
     public Task<HttpResponseMessage> GetImageResponse(string url, CancellationToken cancellationToken) => Lookup.NoImage();
 
     /// <summary>The episodes an item is: one, or several for a file like S01E01-E02; none if unknown.</summary>
-    private List<EpisodeRecord> Find(EpisodeInfo info)
+    internal static List<EpisodeRecord> Find(MetadataDatabase db, EpisodeInfo info)
     {
-        if (Lookup.ById(_db, "tv", info.SeriesProviderIds) is not { } seriesId)
+        if (Lookup.ById(db, "tv", info.SeriesProviderIds) is not { } seriesId)
         {
             return [];
         }
 
-        var ordering = Lookup.OrderingFor(_db, seriesId, info.SeriesDisplayOrder, info.SeriesProviderIds);
+        var ordering = Lookup.OrderingFor(db, seriesId, info.SeriesDisplayOrder, info.SeriesProviderIds);
         if (info.ParentIndexNumber is { } season && info.IndexNumber is { } number)
         {
             var last = info.IndexNumberEnd is { } end && end > number ? Math.Min(end, number + 20) : number;
             var episodes = Enumerable.Range(number, last - number + 1)
-                .Select(n => _db.EpisodeByNumber(seriesId, ordering, season, n))
+                .Select(n => db.EpisodeByNumber(seriesId, ordering, season, n))
                 .OfType<EpisodeRecord>()
                 .ToList();
             if (episodes.Count > 0)
@@ -120,12 +124,12 @@ public class EpisodeProvider : IRemoteMetadataProvider<Episode, EpisodeInfo>
         }
 
         if (info.ProviderIds.TryGetValue(Names.ProviderIdKey, out var own) && own.StartsWith("ep-", StringComparison.Ordinal)
-            && _db.Episode(own, ordering) is { } byOwnId && byOwnId.SeriesId == seriesId)
+            && db.Episode(own, ordering) is { } byOwnId && byOwnId.SeriesId == seriesId)
         {
             return [byOwnId];
         }
 
-        if (info.PremiereDate is { } aired && _db.EpisodeByAirDate(seriesId, DateOnly.FromDateTime(aired), ordering) is { } byDate)
+        if (info.PremiereDate is { } aired && db.EpisodeByAirDate(seriesId, DateOnly.FromDateTime(aired), ordering) is { } byDate)
         {
             return [byDate];
         }

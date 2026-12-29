@@ -31,6 +31,10 @@ public sealed partial class MetadataDatabase
         Read(c => Scalar(c, "SELECT entity_id FROM external_ids WHERE source = $source AND value = $value AND entity_id LIKE $kind ORDER BY entity_id LIMIT 1",
             ("$source", source), ("$value", value), ("$kind", kind + "-%")));
 
+    /// <summary>The series an episode belongs to, or null if there's no such episode.</summary>
+    public string? SeriesOf(string episodeId) =>
+        Read(c => Scalar(c, "SELECT series_id FROM episodes WHERE id = $id", ("$id", episodeId)));
+
     /// <summary>Gets a value indicating whether an entry with this id exists.</summary>
     public bool Contains(string id)
     {
@@ -342,6 +346,20 @@ public sealed partial class MetadataDatabase
     /// <summary>How many episodes an ordering of a series numbers.</summary>
     public int EpisodeCount(string seriesId, string ordering) =>
         IntOrNull(Read(c => Scalar(c, "SELECT count(*) FROM episode_numbers WHERE series_id = $s AND ordering = $o", ("$s", seriesId), ("$o", ordering)))) ?? 0;
+
+    /// <summary>How many episodes each season of an ordering has, by season number (0: specials).</summary>
+    public IReadOnlyList<SeasonCount> SeasonCounts(string seriesId, string ordering) => Read(c =>
+    {
+        using var command = Command(c, "SELECT season, count(*) FROM episode_numbers WHERE series_id = $s AND ordering = $o GROUP BY season ORDER BY season", ("$s", seriesId), ("$o", ordering));
+        using var r = command.ExecuteReader();
+        var seasons = new List<SeasonCount>();
+        while (r.Read())
+        {
+            seasons.Add(new SeasonCount(r.GetInt32(0), r.GetInt32(1)));
+        }
+
+        return seasons;
+    }) ?? [];
 
     /// <summary>The episode at a season and number in an ordering, or null.</summary>
     public EpisodeRecord? EpisodeByNumber(string seriesId, string ordering, int season, int number)

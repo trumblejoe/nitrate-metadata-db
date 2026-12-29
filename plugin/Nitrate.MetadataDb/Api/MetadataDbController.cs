@@ -26,7 +26,8 @@ public sealed record OrderingInfo(
     string? Version,
     string? Replaces,
     string? Released,
-    int Episodes);
+    int Episodes,
+    IReadOnlyList<SeasonCount> Seasons);
 
 /// <summary>
 /// One home-video edition of a series or movie, for Nitrate's details pages: rank 1 is the best
@@ -145,7 +146,7 @@ public class MetadataDbController : ControllerBase
         return _db.Orderings(id).Select(o => new OrderingInfo(
             o.Key, o.Type, o.IsDefault, o.Name.All, o.Description.All,
             o.MadeBy.Select(m => TextSafety.Clean(m.Name) ?? m.PersonName.Text(null, null) ?? m.PersonId ?? string.Empty).ToList(),
-            o.Version, o.Replaces, o.Released, _db.EpisodeCount(id, o.Key))).ToList();
+            o.Version, o.Replaces, o.Released, _db.EpisodeCount(id, o.Key), _db.SeasonCounts(id, o.Key))).ToList();
     }
 
     /// <summary>

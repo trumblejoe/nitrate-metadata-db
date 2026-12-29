@@ -252,6 +252,9 @@ public sealed record OrderingRecord(
     string? Replaces,
     string? Released);
 
+/// <summary>How many episodes a season has in an ordering.</summary>
+public sealed record SeasonCount(int Number, int Episodes);
+
 /// <summary>
 /// A home-video release of a series or movie (Blu-ray, DVD): what is on the discs, and its place
 /// among the entry's editions (rank 1 is the best there is).
