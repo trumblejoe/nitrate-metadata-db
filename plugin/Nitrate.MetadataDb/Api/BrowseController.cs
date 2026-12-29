@@ -117,7 +117,7 @@ public class BrowseController : ControllerBase
     }
 
     /// <summary>
-    /// What Nitrate Metadata DB would fill for a library item on a refresh, and where each value came
+    /// What Raven Metadata DB would fill for a library item on a refresh, and where each value came
     /// from, so an app can mark the item's values that are the database's. Its <c>entryId</c> is null
     /// when the item matches no entry. 404 when the user can't see the item.
     /// </summary>

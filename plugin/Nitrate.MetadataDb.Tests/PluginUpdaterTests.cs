@@ -53,11 +53,13 @@ public sealed class PluginUpdaterTests : IDisposable
         var result = await _updater.UpdateAsync(asked: false, default);
 
         Assert.Equal(PluginUpdateOutcome.Installed, result.Outcome);
-        var installed = Path.Combine(_plugins, "Nitrate Metadata DB_0.1.0.45");
+        var installed = Path.Combine(_plugins, "Raven Metadata DB_0.1.0.45");
         Assert.True(File.Exists(Path.Combine(installed, "Nitrate.MetadataDb.dll")));
         Assert.True(File.Exists(Path.Combine(_plugins, "Nitrate Metadata DB", "meta.json")), "the running copy stays until Jellyfin restarts");
-        Assert.Equal(["Nitrate Metadata DB", "Nitrate Metadata DB_0.1.0.45"], Directory.GetDirectories(_plugins).Select(Path.GetFileName).Order());
+        Assert.Equal(["Nitrate Metadata DB", "Raven Metadata DB_0.1.0.45"], Directory.GetDirectories(_plugins).Select(Path.GetFileName).Order());
         Assert.Empty(Directory.GetFiles(_plugins));
+        // Named as the running copy, so that Jellyfin keeps only the newer at the next start.
+        Assert.Contains("\"name\":\"Raven Metadata DB\"", File.ReadAllText(Path.Combine(installed, "meta.json")), StringComparison.Ordinal);
         Assert.Equal(1, _restartNotices);
         Assert.Equal("0.1.0.45", _updater.Status().Waiting);
 
@@ -133,7 +135,7 @@ public sealed class PluginUpdaterTests : IDisposable
 
     private PluginUpdater Updater() => new(
         _setup.Http, _setup.Auth, () => _setup.Config,
-        new PluginHost(_plugins, _running, new Version(12, 4, 0, 0), () => _autoUpdate, () => _restartNotices++),
+        new PluginHost(_plugins, _running, new Version(12, 4, 0, 0), () => _autoUpdate, () => _restartNotices++, () => "Raven Metadata DB"),
         NullLogger<PluginUpdater>.Instance, _setup.Time);
 
     private static string Meta(string version, Guid? guid = null) =>

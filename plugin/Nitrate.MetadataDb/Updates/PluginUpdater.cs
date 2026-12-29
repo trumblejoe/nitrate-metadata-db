@@ -3,6 +3,7 @@ using System.Net;
 using System.Net.Http.Json;
 using System.Security.Cryptography;
 using System.Text.Json;
+using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 using Microsoft.Extensions.Logging;
 using Nitrate.MetadataDb.Configuration;
@@ -56,7 +57,8 @@ public sealed record PluginRelease(
 /// <param name="Server">The server's version.</param>
 /// <param name="AutoUpdate">Whether automatic updates are on for this plugin (its page under My Plugins).</param>
 /// <param name="NotifyRestart">Tells the server a restart is needed (the dashboard then offers one).</param>
-public sealed record PluginHost(string PluginsFolder, Version Running, Version Server, Func<bool> AutoUpdate, Action NotifyRestart);
+/// <param name="InstalledName">The name the server has the running copy under (its <c>meta.json</c>).</param>
+public sealed record PluginHost(string PluginsFolder, Version Running, Version Server, Func<bool> AutoUpdate, Action NotifyRestart, Func<string?> InstalledName);
 
 /// <summary>
 /// Keeps the plugin itself up to date while the repository is private, where Jellyfin's catalogs
@@ -236,6 +238,7 @@ public sealed class PluginUpdater : IDisposable
                 return new PluginUpdateResult(PluginUpdateOutcome.Failed, $"The download of version {version} isn't this plugin. Nothing was installed.");
             }
 
+            ShareName(unpacking);
             if (Directory.Exists(target))
             {
                 Directory.Delete(target, recursive: true);
@@ -252,6 +255,20 @@ public sealed class PluginUpdater : IDisposable
             {
                 Directory.Delete(unpacking, recursive: true);
             }
+        }
+    }
+
+    /// <summary>
+    /// Gives the unpacked version the running copy's name, so that Jellyfin takes the two for versions of
+    /// one plugin at the next start, and keeps only the newer (<see cref="Names.First"/>).
+    /// </summary>
+    private void ShareName(string folder)
+    {
+        var path = Path.Combine(folder, "meta.json");
+        if (_host.InstalledName() is { Length: > 0 } name && JsonNode.Parse(File.ReadAllText(path)) is JsonObject meta)
+        {
+            meta["name"] = name;
+            File.WriteAllText(path, meta.ToJsonString());
         }
     }
 

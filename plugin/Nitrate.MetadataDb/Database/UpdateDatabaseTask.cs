@@ -30,7 +30,7 @@ public class UpdateDatabaseTask : IScheduledTask
     public string Description => "Installs a newer version of this plugin when there is one (it runs after a restart), and downloads the latest release of the Raven Metadata DB when it has changed.";
 
     /// <inheritdoc />
-    public string Category => Names.Shown;
+    public string Category => Names.Provider;
 
     /// <inheritdoc />
     public async Task ExecuteAsync(IProgress<double> progress, CancellationToken cancellationToken)

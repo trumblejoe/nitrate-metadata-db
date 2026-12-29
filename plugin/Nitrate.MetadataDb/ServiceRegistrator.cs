@@ -23,6 +23,7 @@ public class ServiceRegistrator : IPluginServiceRegistrator
     {
         serviceCollection.AddSingleton(sp => new PluginFiles(Path.Combine(sp.GetRequiredService<IApplicationPaths>().DataPath, "nitrate-metadata-db")));
         serviceCollection.AddSingleton(sp => new MetadataDatabase(sp.GetRequiredService<PluginFiles>().DatabasePath));
+        serviceCollection.AddHostedService<ProviderRenamed>();
         serviceCollection.AddHostedService<DatabaseForOthers>();
         serviceCollection.AddSingleton(sp => new IdNotes(sp.GetRequiredService<PluginFiles>().IdNotesPath));
         serviceCollection.AddSingleton(sp => new Api.LibraryItems(
@@ -51,7 +52,8 @@ public class ServiceRegistrator : IPluginServiceRegistrator
                 typeof(Plugin).Assembly.GetName().Version ?? new Version(0, 0),
                 applicationHost.ApplicationVersion,
                 () => sp.GetRequiredService<IPluginManager>().GetPlugin(Plugin.PluginId)?.Manifest.AutoUpdate ?? true,
-                applicationHost.NotifyPendingRestart),
+                applicationHost.NotifyPendingRestart,
+                () => sp.GetRequiredService<IPluginManager>().GetPlugin(Plugin.PluginId)?.Name),
             sp.GetRequiredService<ILogger<PluginUpdater>>(),
             TimeProvider.System));
     }

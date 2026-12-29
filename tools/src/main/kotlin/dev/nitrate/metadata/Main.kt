@@ -12,7 +12,7 @@ import kotlin.system.exitProcess
 import kotlinx.serialization.KSerializer
 import kotlinx.serialization.builtins.ListSerializer
 
-private val USAGE = """Nitrate Metadata DB tools
+private val USAGE = """Raven Metadata DB tools
 
   nmdb validate [repo]       check everything under data/
   nmdb format [repo]         rewrite every data file in its canonical form

@@ -72,6 +72,8 @@ jobs:
           dotnet publish plugin/Nitrate.MetadataDb --configuration Release -p:Version="$version" --output out
           mkdir package
           cp out/Nitrate.MetadataDb.dll package/
+          # "name" stays the plugin's first name (Names.First): Jellyfin 12.4 deletes the copy an update
+          # replaces only when both have the same name here. The plugin's own name replaces it at its first start.
           jq -n --arg version "$version" --arg time "$(date -u +%Y-%m-%dT%H:%M:%SZ)" '{
             guid: "86cf5789-82f2-482f-b482-5a017e2e420b",
             name: "Nitrate Metadata DB",

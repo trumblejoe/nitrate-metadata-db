@@ -12,7 +12,7 @@ namespace Nitrate.MetadataDb.Api;
 public sealed record FieldSource(string Source, bool AiGenerated);
 
 /// <summary>
-/// What Nitrate Metadata DB would fill for a library item on a refresh, worked out by running the
+/// What Raven Metadata DB would fill for a library item on a refresh, worked out by running the
 /// plugin's own provider for it, so an app can mark which of the item's values are the database's
 /// and offer the database's where they differ. <see cref="EntryId"/> is null when the item matches
 /// no entry (then every value is null). Field names are those of Jellyfin's item JSON in camelCase;
