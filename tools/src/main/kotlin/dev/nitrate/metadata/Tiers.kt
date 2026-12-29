@@ -13,8 +13,8 @@ import kotlin.io.path.exists
 
 /** One of the two databases, the folder its own entries live in, and the stem of its release files. */
 enum class Tier(val word: String, val folder: String, val fileStem: String) {
-    CORE("core", "data", "nitrate-metadata"),
-    FULL("full", "full", "nitrate-metadata-full"),
+    CORE("core", "data", "raven-metadata"),
+    FULL("full", "full", "raven-metadata-full"),
     ;
 
     val databaseFile get() = "$fileStem.sqlite"

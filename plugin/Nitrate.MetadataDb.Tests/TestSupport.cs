@@ -25,7 +25,7 @@ internal static class Example
 
     public static string Fixture(string name) => Path.Combine(AppContext.BaseDirectory, "Fixtures", name);
 
-    public static MetadataDatabase Database() => new(Fixture("nitrate-metadata.sqlite"));
+    public static MetadataDatabase Database() => new(Fixture("raven-metadata.sqlite"));
 }
 
 /// <summary>A temporary folder, deleted afterwards.</summary>

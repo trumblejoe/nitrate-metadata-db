@@ -2,7 +2,7 @@
 
 Called Nitrate Metadata DB until December 2026, as Raven was Nitrate: everything a person reads says Raven, in new work too. Kept because installs, updates and saved settings go by them: the repository, packages, file names, `/NitrateMetadataDb` routes, the keys below, and the `name` in a package's `meta.json` (`Names.First`: Jellyfin 12.4 deletes the version an update replaces only when both have the same one there; the plugin's own name replaces it at its first start). `ProviderRenamed` carries the libraries' choices over to the new name; keep it.
 
-Open metadata database for TV and movies, feeding Jellyfin servers through a Jellyfin metadata provider plugin. Sister project of Raven (github.com/trumblejoe/nitrate), the Jellyfin client.
+Open metadata database for TV and movies, feeding Jellyfin servers through a Jellyfin metadata provider plugin. Sister project of Raven (github.com/trumblejoe/raven), the Jellyfin client.
 
 - Design and open questions: `docs/design.md`. Keep it up to date when decisions are made. Open work: `docs/backlog.md` (one item per entry, removed when done).
 - Never copy data from TheTVDB, TMDB, IMDb or other sources whose terms forbid it; store their ids only for matching, and take those ids from Wikidata or TVmaze, never from their APIs.

@@ -259,8 +259,8 @@ public sealed class ReviewTests : IDisposable
     /// <summary>A copy of the example database, with provenance and source records added to the series as an import would.</summary>
     private static MetadataDatabase ExampleWithSources(string folder)
     {
-        var path = Path.Combine(folder, "nitrate-metadata.sqlite");
-        File.Copy(Example.Fixture("nitrate-metadata.sqlite"), path);
+        var path = Path.Combine(folder, "raven-metadata.sqlite");
+        File.Copy(Example.Fixture("raven-metadata.sqlite"), path);
         var s = ("$s", (object)Example.Series);
         Execute(path, "INSERT INTO provenance VALUES ($s, 'title.en', 'wikidata', 0), ($s, 'overview.en', 'wikipedia:en', 1), ($s, 'first_aired', 'wikidata', 0)", s);
         Execute(path, "INSERT INTO entity_sources VALUES ($s, 'wikidata', 'Q999001', '2026-11-01'), ($s, 'wikipedia:en', 'The Lighthouse Keepers (TV series)', '2026-11-01'), ($s, 'zz-other', 'x', '2026-11-01')", s);
@@ -268,7 +268,7 @@ public sealed class ReviewTests : IDisposable
     }
 
     private static void Execute(TempFolder folder, string sql, params (string Name, object Value)[] args) =>
-        Execute(Path.Combine(folder.Path, "nitrate-metadata.sqlite"), sql, args);
+        Execute(Path.Combine(folder.Path, "raven-metadata.sqlite"), sql, args);
 
     private static void Execute(string path, string sql, params (string Name, object Value)[] args)
     {

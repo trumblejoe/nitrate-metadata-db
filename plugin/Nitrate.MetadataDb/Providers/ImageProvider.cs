@@ -21,8 +21,8 @@ public class ImageProvider : IRemoteImageProvider
     /// <summary>The user agent Wikimedia asks automated clients for: what it is and where to find out more, nothing about the server or its users.</summary>
     internal static readonly ProductInfoHeaderValue[] UserAgent =
     [
-        new("Nitrate-Metadata-DB-Plugin", typeof(ImageProvider).Assembly.GetName().Version?.ToString(3) ?? "0"),
-        new("(+https://github.com/trumblejoe/nitrate-metadata-db)"),
+        new("Raven-Metadata-DB-Plugin", typeof(ImageProvider).Assembly.GetName().Version?.ToString(3) ?? "0"),
+        new("(+https://github.com/trumblejoe/raven-metadata-db)"),
     ];
 
     private readonly MetadataDatabase _db;

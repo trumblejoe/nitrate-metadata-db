@@ -560,7 +560,7 @@ private fun runFillPremises(args: List<String>): Int {
 
 private fun runPatch(previous: String?, out: String?, tier: Tier): Int {
     if (previous == null || out == null || !Path(previous).exists()) {
-        println("patch needs the previous release's database and the folder build wrote: patch previous/nitrate-metadata.sqlite build/release")
+        println("patch needs the previous release's database and the folder build wrote: patch previous/raven-metadata.sqlite build/release")
         return 2
     }
     return when (val outcome = writePatch(Path(previous), Path(out), tier)) {

@@ -153,7 +153,7 @@
             var page = document.querySelector('#NitrateMetadataDbConfigPage');
             var timer = null;
             var editorsLoaded = false;
-            var tabKey = 'nitrate-metadata-db-tab';
+            var tabKey = 'raven-metadata-db-tab';
 
             function q(id) { return page.querySelector('#' + id); }
             function api(type, path) { return ApiClient.ajax({ type: type, url: ApiClient.getUrl('NitrateMetadataDb/' + path), dataType: 'json' }); }

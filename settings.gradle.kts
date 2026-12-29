@@ -11,6 +11,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "nitrate-metadata-db"
+rootProject.name = "raven-metadata-db"
 
 include(":tools")

@@ -8,7 +8,7 @@ Two databases are built from this repository (`tools/.../Tiers.kt`):
 | --- | --- | --- |
 | Entries | `data/` only | `data/` and `full/` |
 | Text (titles, overviews, premises, names…) | English and Japanese only | Every language |
-| Files | `nitrate-metadata.*` | `nitrate-metadata-full.*` |
+| Files | `raven-metadata.*` | `raven-metadata-full.*` |
 | Published | On every change, by the Release workflow; this is what the plugin downloads | Only by hand, by the Release full workflow (`full-*` releases, never marked latest) |
 
 **What's in core:** the titles most libraries have. A title imported from Discover's backfill must be on at least 15 Wikipedias (`CORE_MIN_WIKIPEDIAS`, `Discover.kt`). New titles (out in the last 60 days) go to core on fewer, since they haven't been written about everywhere yet, and so do the anime lists, anything asked for by name (`queue`, `imports/requested.txt`, `imports/franchises.txt`), and titles missing from the collections here that are on at least 5. Everything else goes to `full/`: Discover's backfill below that bar is queued for full only when asked (`docs/importing.md`).
@@ -27,16 +27,16 @@ When the first entries moved (2026-12-15), almost everything already here met co
 
 | File | What |
 | --- | --- |
-| `nitrate-metadata.sqlite` | The database. |
-| `nitrate-metadata.sqlite.gz` | The same, compressed: this is what releases publish. |
-| `nitrate-metadata.patch.json.gz` | The update file: what changed since the release before (see [Update files](#update-files)). Not in the first release, nor when the schema changed or the change is large. |
-| `nitrate-metadata.json` | The manifest: which database it is (`tier`: `core` or `full`), schema version, sizes and SHA-256 of both files, the contents hash (`content_sha256`), the update file (`patch`: its file, size, SHA-256 and the contents hash it updates `from`), counts, the commit it was built from, license, credit, the text and data mining reservation, and the sources the data includes, each with its license and the credit it needs. |
+| `raven-metadata.sqlite` | The database. |
+| `raven-metadata.sqlite.gz` | The same, compressed: this is what releases publish. |
+| `raven-metadata.patch.json.gz` | The update file: what changed since the release before (see [Update files](#update-files)). Not in the first release, nor when the schema changed or the change is large. |
+| `raven-metadata.json` | The manifest: which database it is (`tier`: `core` or `full`), schema version, sizes and SHA-256 of both files, the contents hash (`content_sha256`), the update file (`patch`: its file, size, SHA-256 and the contents hash it updates `from`), counts, the commit it was built from, license, credit, the text and data mining reservation, and the sources the data includes, each with its license and the credit it needs. |
 
 The build is **deterministic**: the same data and tools give byte-identical files. The release workflow (`.github/workflows/release.yml`) relies on that: on each push to `main` it builds, compares the database hash with the latest release's manifest, and publishes a new release only when the data changed. Releases are tagged `data-YYYY.MM.DD-<commit>`. Data releases older than 30 days are removed with their tags, always keeping the latest 50, so a server that has fallen a few dozen releases behind can still follow the update files; one further behind downloads the whole database.
 
 ## How the plugin gets updates
 
-1. Fetch `https://github.com/trumblejoe/nitrate-metadata-db/releases/latest/download/nitrate-metadata.json`.
+1. Fetch `https://github.com/trumblejoe/raven-metadata-db/releases/latest/download/raven-metadata.json`.
 2. If the plugin doesn't support the new `schema_version`, keep the database it has and tell the admin to update the plugin.
 3. If the local copy's contents hash equals `content_sha256`, it's up to date.
 4. Otherwise follow the update files back: this release's `patch.from`, then the release before's (whose `content_sha256` must equal it), and so on until one starts from the local copy's contents (at most 40, and together at most half the size of the whole database). Download them, check each one's size and SHA-256, apply them oldest first to a copy, and swap the copy in only if its contents hash is `content_sha256`.

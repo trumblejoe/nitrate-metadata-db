@@ -69,8 +69,8 @@ class TiersTest {
         val db = out.resolve(Tier.FULL.databaseFile)
         assertEquals(listOf("en", "fr", "ja"), strings(db, "SELECT lang FROM texts WHERE entity_id = ? AND field = 'title' ORDER BY lang", SERIES))
         assertEquals("full", manifest.tier)
-        assertEquals("nitrate-metadata-full.sqlite.gz", manifest.file)
-        assertTrue(out.resolve("nitrate-metadata-full.json").exists())
+        assertEquals("raven-metadata-full.sqlite.gz", manifest.file)
+        assertTrue(out.resolve("raven-metadata-full.json").exists())
         assertFalse(out.resolve(MANIFEST_FILE).exists())
     }
 

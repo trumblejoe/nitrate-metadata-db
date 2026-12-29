@@ -41,7 +41,10 @@ public sealed record DatabaseStatus(Manifest? Installed, DateTimeOffset? LastChe
 /// </summary>
 public sealed class DatabaseUpdater : IDisposable
 {
-    private const string ManifestAsset = "nitrate-metadata.json";
+    private const string ManifestAsset = "raven-metadata.json";
+
+    /// <summary>The manifest's name in releases from before the database was called Raven Metadata DB.</summary>
+    private const string FirstManifestAsset = "nitrate-metadata.json";
 
     /// <summary>At most this many update files in a row; a server further behind downloads the whole database.</summary>
     private const int MaxPatches = 40;
@@ -134,7 +137,7 @@ public sealed class DatabaseUpdater : IDisposable
             release = await response.Content.ReadFromJsonAsync<Release>(cancellationToken).ConfigureAwait(false);
         }
 
-        var manifestAsset = release?.Assets.FirstOrDefault(a => a.Name == ManifestAsset);
+        var manifestAsset = release is null ? null : ManifestOf(release);
         if (manifestAsset is null)
         {
             return new UpdateResult(UpdateOutcome.Failed, $"The latest release of {repository} has no {ManifestAsset}.");
@@ -289,7 +292,7 @@ public sealed class DatabaseUpdater : IDisposable
             }
 
             var at = releases.FindIndex(r => r.Id == currentRelease.Id);
-            if (at < 0 || at + 1 >= releases.Count || releases[at + 1].Assets.FirstOrDefault(a => a.Name == ManifestAsset) is not { } manifestAsset)
+            if (at < 0 || at + 1 >= releases.Count || ManifestOf(releases[at + 1]) is not { } manifestAsset)
             {
                 return null;
             }
@@ -377,6 +380,9 @@ public sealed class DatabaseUpdater : IDisposable
             return null;
         }
     }
+
+    private static Asset? ManifestOf(Release release) =>
+        release.Assets.FirstOrDefault(a => a.Name == ManifestAsset) ?? release.Assets.FirstOrDefault(a => a.Name == FirstManifestAsset);
 
     private static string Describe(Manifest manifest) =>
         $"It has {manifest.Counts.Series} series ({manifest.Counts.Episodes} episodes), {manifest.Counts.Movies} movies, {manifest.Counts.People} people and {manifest.Counts.Collections} collections.";

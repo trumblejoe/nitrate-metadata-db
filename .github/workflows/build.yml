@@ -88,7 +88,7 @@ jobs:
           }' > package/meta.json
       - uses: actions/upload-artifact@v5
         with:
-          name: nitrate-metadata-db-plugin
+          name: raven-metadata-db-plugin
           path: package/
 
   publish-plugin:
@@ -106,7 +106,7 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/download-artifact@v5
         with:
-          name: nitrate-metadata-db-plugin
+          name: raven-metadata-db-plugin
           path: package
       - name: Publish the plugin when it changed
         env:
@@ -121,23 +121,23 @@ jobs:
             # A pre-release, so it is never the "latest" release the database is read from.
             gh release create plugin --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false \
               --title "Plugin (latest build)" \
-              --notes "The latest build of the Raven Metadata DB plugin. Installed plugins update themselves from here; to install by hand, unzip nitrate-metadata-db-plugin.zip into a folder in Jellyfin's plugins folder and restart."
+              --notes "The latest build of the Raven Metadata DB plugin. Installed plugins update themselves from here; to install by hand, unzip raven-metadata-db-plugin.zip into a folder in Jellyfin's plugins folder and restart."
           fi
           if gh release download plugin --repo "$GITHUB_REPOSITORY" --pattern plugin.json --dir current 2>/dev/null \
             && [ "$(jq -r .source_hash current/plugin.json)" = "$source_hash" ]; then
             echo "The plugin is unchanged since the published build."
             exit 0
           fi
-          (cd package && zip -q -X -r ../nitrate-metadata-db-plugin.zip .)
+          (cd package && zip -q -X -r ../raven-metadata-db-plugin.zip .)
           jq -n \
             --arg version "$(jq -r .version package/meta.json)" \
             --arg target_abi "$(jq -r .targetAbi package/meta.json)" \
-            --arg sha256 "$(sha256sum nitrate-metadata-db-plugin.zip | cut -d' ' -f1)" \
-            --argjson size "$(stat -c %s nitrate-metadata-db-plugin.zip)" \
+            --arg sha256 "$(sha256sum raven-metadata-db-plugin.zip | cut -d' ' -f1)" \
+            --argjson size "$(stat -c %s raven-metadata-db-plugin.zip)" \
             --arg source_hash "$source_hash" \
             --arg commit "$GITHUB_SHA" \
-            '{version: $version, file: "nitrate-metadata-db-plugin.zip", size: $size, sha256: $sha256, target_abi: $target_abi, source_hash: $source_hash, commit: $commit}' > plugin.json
+            '{version: $version, file: "raven-metadata-db-plugin.zip", size: $size, sha256: $sha256, target_abi: $target_abi, source_hash: $source_hash, commit: $commit}' > plugin.json
           # The package first: a plugin reading plugin.json in between finds a mismatch and tries again later.
-          gh release upload plugin --repo "$GITHUB_REPOSITORY" --clobber nitrate-metadata-db-plugin.zip
+          gh release upload plugin --repo "$GITHUB_REPOSITORY" --clobber raven-metadata-db-plugin.zip
           gh release upload plugin --repo "$GITHUB_REPOSITORY" --clobber plugin.json
           echo "Published plugin version $(jq -r .version plugin.json)."

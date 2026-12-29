@@ -21,7 +21,7 @@ import kotlinx.serialization.json.JsonPrimitive
 // same rows as a fresh build but not the same bytes, so both sides compare a hash of the contents
 // ([contentSha256]) instead of the file's.
 
-const val PATCH_FILE = "nitrate-metadata.patch.json.gz"
+const val PATCH_FILE = "raven-metadata.patch.json.gz"
 
 /** An update file is published only while it's no bigger than this share of the whole download. */
 private const val MAX_PATCH_SHARE = 0.5

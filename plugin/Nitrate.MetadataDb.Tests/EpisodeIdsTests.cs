@@ -16,7 +16,7 @@ public sealed class EpisodeIdsTests : IDisposable
     {
         // The example's aired S01E01 (Arrival) and S02E01 (Return) known to IMDb; Winter Night, S01E03 on the US discs, to nobody.
         var path = Path.Combine(_folder.Path, "db.sqlite");
-        File.Copy(Example.Fixture("nitrate-metadata.sqlite"), path);
+        File.Copy(Example.Fixture("raven-metadata.sqlite"), path);
         using (var c = new SqliteConnection($"Data Source={path};Pooling=False"))
         {
             c.Open();

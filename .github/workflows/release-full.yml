@@ -3,8 +3,8 @@ name: Release full
 # Builds the full database (data/ and full/ together, text in every language: docs/database.md,
 # "Core and full") and publishes it as a GitHub Release tagged full-YYYY.MM.DD-<commit>, never
 # marked latest, so the core releases the plugin follows (release.yml) are untouched:
-#   nitrate-metadata-full.sqlite.gz, nitrate-metadata-full.json (its manifest, "tier": "full")
-#   and, when there's an earlier full release, nitrate-metadata-full.patch.json.gz (what changed).
+#   raven-metadata-full.sqlite.gz, raven-metadata-full.json (its manifest, "tier": "full")
+#   and, when there's an earlier full release, raven-metadata-full.patch.json.gz (what changed).
 #
 # Run by hand only, for now: only core is published to servers, and the plugin can't use full yet.
 # Publishes only when the full database changed since the last full release. Full releases older
@@ -40,12 +40,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          new=build/full/nitrate-metadata-full.json
+          new=build/full/raven-metadata-full.json
           previous=$(gh release list --repo "$GITHUB_REPOSITORY" --limit 1000 --json tagName,createdAt \
             | jq -r '[.[] | select(.tagName | startswith("full-"))] | sort_by(.createdAt) | reverse | .[0].tagName // empty')
           echo "previous=$previous" >> "$GITHUB_OUTPUT"
-          if [ -n "$previous" ] && gh release download "$previous" --repo "$GITHUB_REPOSITORY" --pattern nitrate-metadata-full.json --dir previous; then
-            if [ "$(jq -r '.database_sha256 + " " + (.schema_version|tostring)' previous/nitrate-metadata-full.json)" = "$(jq -r '.database_sha256 + " " + (.schema_version|tostring)' "$new")" ]; then
+          if [ -n "$previous" ] && gh release download "$previous" --repo "$GITHUB_REPOSITORY" --pattern '*-metadata-full.json' --dir previous; then
+            # (nitrate-metadata-full.json in releases before the database was called Raven's.)
+            old=$(ls previous/*-metadata-full.json)
+            if [ "$(jq -r '.database_sha256 + " " + (.schema_version|tostring)' "$old")" = "$(jq -r '.database_sha256 + " " + (.schema_version|tostring)' "$new")" ]; then
               echo "The full database is unchanged since $previous."
               echo "publish=false" >> "$GITHUB_OUTPUT"
               exit 0
@@ -58,9 +60,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           PREVIOUS: ${{ steps.decide.outputs.previous }}
         run: |
-          gh release download "$PREVIOUS" --repo "$GITHUB_REPOSITORY" --pattern nitrate-metadata-full.sqlite.gz --dir previous --clobber
-          gunzip -f previous/nitrate-metadata-full.sqlite.gz
-          ./gradlew :tools:run --args="patch previous/nitrate-metadata-full.sqlite build/full --full"
+          gh release download "$PREVIOUS" --repo "$GITHUB_REPOSITORY" --pattern '*-metadata-full.sqlite.gz' --dir previous --clobber
+          gunzip -f previous/*-metadata-full.sqlite.gz
+          ./gradlew :tools:run --args="patch $(ls previous/*-metadata-full.sqlite) build/full --full"
       - name: Publish
         if: steps.decide.outputs.publish == 'true'
         env:
@@ -68,10 +70,10 @@ jobs:
           # token when it creates a release (HTTP 403).
           GH_TOKEN: ${{ secrets.RELEASE_TOKEN }}
         run: |
-          manifest=build/full/nitrate-metadata-full.json
-          files=(build/full/nitrate-metadata-full.sqlite.gz "$manifest")
-          if [ -f build/full/nitrate-metadata-full.patch.json.gz ]; then
-            files+=(build/full/nitrate-metadata-full.patch.json.gz)
+          manifest=build/full/raven-metadata-full.json
+          files=(build/full/raven-metadata-full.sqlite.gz "$manifest")
+          if [ -f build/full/raven-metadata-full.patch.json.gz ]; then
+            files+=(build/full/raven-metadata-full.patch.json.gz)
           fi
           tag="full-$(date -u +%Y.%m.%d)-${GITHUB_SHA::7}"
           {

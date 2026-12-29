@@ -34,9 +34,9 @@ public sealed class PluginUpdaterTests : IDisposable
         _zip = Package(_version);
         _updater = Updater();
         _setup.Http
-            .OnJson(HttpMethod.Get, Release, """{"assets":[{"name":"plugin.json","url":"https://api.test/repos/owner/repo/releases/assets/11"},{"name":"nitrate-metadata-db-plugin.zip","url":"https://api.test/repos/owner/repo/releases/assets/12"}]}""")
+            .OnJson(HttpMethod.Get, Release, """{"assets":[{"name":"plugin.json","url":"https://api.test/repos/owner/repo/releases/assets/11"},{"name":"raven-metadata-db-plugin.zip","url":"https://api.test/repos/owner/repo/releases/assets/12"}]}""")
             .On(HttpMethod.Get, ManifestUrl, (_, _) => FakeHttp.Json(
-                $$"""{"version":"{{_version}}","file":"nitrate-metadata-db-plugin.zip","size":{{_zip.Length}},"sha256":"{{_sha ?? Convert.ToHexStringLower(SHA256.HashData(_zip))}}","target_abi":"{{_targetAbi}}"}"""))
+                $$"""{"version":"{{_version}}","file":"raven-metadata-db-plugin.zip","size":{{_zip.Length}},"sha256":"{{_sha ?? Convert.ToHexStringLower(SHA256.HashData(_zip))}}","target_abi":"{{_targetAbi}}"}"""))
             .On(HttpMethod.Get, ZipUrl, (_, _) => FakeHttp.Bytes(_zip));
     }
 

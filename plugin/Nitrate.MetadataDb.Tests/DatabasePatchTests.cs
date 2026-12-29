@@ -18,8 +18,8 @@ public sealed class DatabasePatchTests : IDisposable
     private const string PatchUrl = "https://api.test/repos/owner/repo/releases/assets/3";
 
     private readonly TempFolder _folder = new();
-    private readonly string _release = Example.Fixture("nitrate-metadata.sqlite");
-    private readonly string _manifest = File.ReadAllText(Example.Fixture("nitrate-metadata.json"));
+    private readonly string _release = Example.Fixture("raven-metadata.sqlite");
+    private readonly string _manifest = File.ReadAllText(Example.Fixture("raven-metadata.json"));
 
     public void Dispose() => _folder.Dispose();
 
@@ -197,16 +197,16 @@ public sealed class DatabasePatchTests : IDisposable
         var latest = JsonNode.Parse(_manifest)!;
         latest["patch"] = new JsonObject
         {
-            ["file"] = "nitrate-metadata.patch.json.gz",
+            ["file"] = "raven-metadata.patch.json.gz",
             ["size"] = patch.Length,
             ["sha256"] = Convert.ToHexStringLower(SHA256.HashData(patch)),
             ["from"] = olderContent,
         };
         var manifest = latest.ToJsonString();
         server.Setup.Http
-            .OnJson(HttpMethod.Get, Latest, """{"id":7,"assets":[{"name":"nitrate-metadata.json","url":"https://api.test/repos/owner/repo/releases/assets/1"},{"name":"nitrate-metadata.sqlite.gz","url":"https://api.test/repos/owner/repo/releases/assets/2"},{"name":"nitrate-metadata.patch.json.gz","url":"https://api.test/repos/owner/repo/releases/assets/3"}]}""")
+            .OnJson(HttpMethod.Get, Latest, """{"id":7,"assets":[{"name":"raven-metadata.json","url":"https://api.test/repos/owner/repo/releases/assets/1"},{"name":"raven-metadata.sqlite.gz","url":"https://api.test/repos/owner/repo/releases/assets/2"},{"name":"raven-metadata.patch.json.gz","url":"https://api.test/repos/owner/repo/releases/assets/3"}]}""")
             .On(HttpMethod.Get, "https://api.test/repos/owner/repo/releases/assets/1", (_, _) => FakeHttp.Json(manifest))
-            .On(HttpMethod.Get, ArchiveUrl, (_, _) => FakeHttp.Bytes(File.ReadAllBytes(Example.Fixture("nitrate-metadata.sqlite.gz"))))
+            .On(HttpMethod.Get, ArchiveUrl, (_, _) => FakeHttp.Bytes(File.ReadAllBytes(Example.Fixture("raven-metadata.sqlite.gz"))))
             .On(HttpMethod.Get, PatchUrl, (_, _) => FakeHttp.Bytes(patch));
         return server;
     }

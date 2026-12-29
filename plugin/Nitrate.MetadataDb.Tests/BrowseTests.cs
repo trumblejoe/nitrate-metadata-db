@@ -187,8 +187,8 @@ public class BrowseTests
     public async Task ItemValuesAreWhatARefreshWouldFillAndWhereEachCameFrom()
     {
         using var folder = new TempFolder();
-        var path = Path.Combine(folder.Path, "nitrate-metadata.sqlite");
-        File.Copy(Example.Fixture("nitrate-metadata.sqlite"), path);
+        var path = Path.Combine(folder.Path, "raven-metadata.sqlite");
+        File.Copy(Example.Fixture("raven-metadata.sqlite"), path);
         using (var connection = new Microsoft.Data.Sqlite.SqliteConnection(new Microsoft.Data.Sqlite.SqliteConnectionStringBuilder { DataSource = path, Pooling = false }.ToString()))
         {
             connection.Open();

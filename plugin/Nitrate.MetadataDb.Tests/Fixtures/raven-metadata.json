@@ -1,11 +1,11 @@
 {
   "schema_version": 13,
-  "file": "nitrate-metadata.sqlite.gz",
-  "size": 9663,
-  "sha256": "8f2173fc5c2a92573588505341aff183d6c4be9a50ef7c5857cd7fb0d1ec671f",
+  "file": "raven-metadata.sqlite.gz",
+  "size": 9661,
+  "sha256": "bf1485479c4f6684078804ff3447b7ac185bd9824a2583d3f4de574b504fe3ec",
   "database_size": 212992,
-  "database_sha256": "ad88e43f907481311e38eb9120cddcef56173f5d8b51136c7b7463de5f1d1281",
-  "content_sha256": "3725c6601341563cd1826f9f8496cfaa771be9638a1842152179556f7459c92b",
+  "database_sha256": "f6a85246d4b2b6ab939db801a9c4326da84d22097d89707dcba64b72ec69bda5",
+  "content_sha256": "5a6d7ea110395f398b2d422767d57ff7a0c1affd845cd9c985a75cf20dd8eb4b",
   "tier": "core",
   "counts": {
     "series": 1,
@@ -15,7 +15,7 @@
     "collections": 2
   },
   "license": "CC-BY-SA-4.0",
-  "credit": "Raven Metadata DB contributors, CC BY-SA 4.0, https://github.com/trumblejoe/nitrate-metadata-db",
+  "credit": "Raven Metadata DB contributors, CC BY-SA 4.0, https://github.com/trumblejoe/raven-metadata-db",
   "tdm_reservation": "Text and data mining rights, including training of AI models, are reserved under Article 4(3) of Directive (EU) 2019/790. This data may be mined or used for training only under the terms of CC BY-SA 4.0.",
   "sources": [
     {

@@ -142,7 +142,7 @@ public class MetadataDatabaseTests
         var p = _db.Person(Example.Alice)!;
         Assert.Equal("1980-05", p.BirthDate);
         Assert.Equal("CC-BY-SA-4.0", _db.Meta()["license"]);
-        Assert.Equal(MetadataDatabase.SupportedSchemaVersion, MetadataDatabase.SchemaVersionOf(Example.Fixture("nitrate-metadata.sqlite")));
+        Assert.Equal(MetadataDatabase.SupportedSchemaVersion, MetadataDatabase.SchemaVersionOf(Example.Fixture("raven-metadata.sqlite")));
     }
 
     [Fact]
@@ -221,7 +221,7 @@ public class MetadataDatabaseTests
     public void ADatabaseFromBeforeCollectionsStillReads()
     {
         var old = Path.Combine(Path.GetTempPath(), Guid.NewGuid().ToString("N") + ".sqlite");
-        File.Copy(Example.Fixture("nitrate-metadata.sqlite"), old);
+        File.Copy(Example.Fixture("raven-metadata.sqlite"), old);
         try
         {
             using (var c = new Microsoft.Data.Sqlite.SqliteConnection("Data Source=" + old + ";Pooling=False"))

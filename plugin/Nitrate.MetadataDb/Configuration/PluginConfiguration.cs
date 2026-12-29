@@ -5,8 +5,19 @@ namespace Nitrate.MetadataDb.Configuration;
 /// <summary>The plugin's settings. The GitHub sign-in is kept apart, in its own file (<see cref="GitHub.TokenStore"/>), so it never appears in this configuration.</summary>
 public class PluginConfiguration : BasePluginConfiguration
 {
-    /// <summary>Gets or sets the GitHub repository the database is released from, as <c>owner/name</c>.</summary>
-    public string Repository { get; set; } = "trumblejoe/nitrate-metadata-db";
+    private const string Home = "trumblejoe/raven-metadata-db";
+
+    private string _repository = Home;
+
+    /// <summary>
+    /// Gets or sets the GitHub repository the database is released from, as <c>owner/name</c>. One saved
+    /// before the repository was renamed (December 2026) reads as its name now.
+    /// </summary>
+    public string Repository
+    {
+        get => _repository;
+        set => _repository = value == "trumblejoe/nitrate-metadata-db" ? Home : value;
+    }
 
     /// <summary>
     /// Gets or sets the client id of the GitHub App used to sign in (device flow). Public, not a secret.
