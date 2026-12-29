@@ -17,7 +17,7 @@ Two databases are built from this repository (`tools/.../Tiers.kt`):
 
 **Collections** (`data/collections/`) are in both, always kept in `data/`; core's copy lists by name the titles only full has.
 
-**Where entries live:** an entry is in `data/` or `full/`, never both, in the same format and at the same path. The people a core entry credits are in `data/` too, so core stands on its own (the validator checks it). Moving an entry between them, `nmdb move core|full <id>...`, takes people along: someone only full entries credit moves to `full/`, someone a core entry credits to `data/`. Imports keep entries where they are; new ones go where their list says (`imports/full/` lists to `full/`), and a person goes to `data/` whenever a core entry credits them. Review treats a move as a move, not a deletion and an addition.
+**Where entries live:** an entry is in `data/` or `full/`, never both, in the same format and at the same path. The people a core entry credits are in `data/` too, so core stands on its own (the validator checks it). Moving an entry between them, `rmdb move core|full <id>...`, takes people along: someone only full entries credit moves to `full/`, someone a core entry credits to `data/`. Imports keep entries where they are; new ones go where their list says (`imports/full/` lists to `full/`), and a person goes to `data/` whenever a core entry credits them. Review treats a move as a move, not a deletion and an addition.
 
 When the first entries moved (2026-12-15), almost everything already here met core's rules: below 15 Wikipedias it was anime or recent. Two titles moved to full, with the 20 people only they credit. Big Brother (the American series, 2000) stays in core by hand: it's on few Wikipedias only because each country's version has its own article.
 
@@ -121,7 +121,7 @@ SELECT DISTINCT s.entity_id, coalesce(se.year, m.year) AS year
 FROM search s LEFT JOIN series se ON se.id = s.entity_id LEFT JOIN movies m ON m.id = s.entity_id
 WHERE search MATCH 'lighthouse keepers' AND s.entity_id LIKE 'tv-%';
 
--- The ordering to use: the series' chosen key (its NitrateDbOrder), else the default of the
+-- The ordering to use: the series' chosen key (its RavenDbOrder), else the default of the
 -- type Jellyfin's episode order asks for, else aired:
 SELECT ordering FROM orderings WHERE series_id = ? AND type = 'digital' AND is_default = 1;
 

@@ -27,8 +27,8 @@ dependencies {
 }
 
 application {
-    applicationName = "nmdb"
-    mainClass.set("dev.nitrate.metadata.MainKt")
+    applicationName = "rmdb"
+    mainClass.set("dev.raven.metadata.MainKt")
     // Print titles in every language correctly, whatever the terminal's locale.
     applicationDefaultJvmArgs = listOf("-Dstdout.encoding=UTF-8", "-Dstderr.encoding=UTF-8")
 }

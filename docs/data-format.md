@@ -1,6 +1,6 @@
 # Data format
 
-The data is plain JSON files under `data/`, one per series, movie, person and collection. Entries in the full database only are under `full/`, in the same format and layout (`series/`, `movies/`, `people/`; no collections, genres, tags or sources of their own), and an entry is in one of the two, never both (`database.md`, "Core and full"). The Kotlin models in `tools/src/main/kotlin/dev/nitrate/metadata/Model.kt` define them, and `validate` enforces every rule below.
+The data is plain JSON files under `data/`, one per series, movie, person and collection. Entries in the full database only are under `full/`, in the same format and layout (`series/`, `movies/`, `people/`; no collections, genres, tags or sources of their own), and an entry is in one of the two, never both (`database.md`, "Core and full"). The Kotlin models in `tools/src/main/kotlin/dev/raven/metadata/Model.kt` define them, and `validate` enforces every rule below.
 
 ## Layout and ids
 
@@ -15,7 +15,7 @@ data/
   collections/2n/co-2n4p6r8t.json
 ```
 
-- Ids are a prefix and 8 random characters (lower-case Crockford base32: digits and letters without i, l, o, u): `tv-` series, `mv-` movies, `pp-` people, `co-` collections, `ep-` episodes. They never change once merged; the Jellyfin plugin stores them as the item's `NitrateDb` id.
+- Ids are a prefix and 8 random characters (lower-case Crockford base32: digits and letters without i, l, o, u): `tv-` series, `mv-` movies, `pp-` people, `co-` collections, `ep-` episodes. They never change once merged; the Jellyfin plugin stores them as the item's `RavenDb` id.
 - Ids are random so that two pull requests never take the same one. Get one with `./gradlew :tools:run --args="new-id tv"`.
 - A file lives at `<folder>/<characters 1–2 of the id>/<id>.json`, so no folder grows too large.
 - Episodes live inside their series' file, but their ids are unique across the whole database.
@@ -552,7 +552,7 @@ The best edition isn't stored: the database ranks each entry's editions by resol
 - `trusted.json`: `owner`, the repository owner's GitHub login, who may always change everything, and `trusted`, the people (`github`, `added`, optional `note`) the owner trusts to change locked entries.
 - `locks.json`: series and movies considered complete and accurate (`entry`, `locked`, `by`, `reason`). Only the owner and trusted people may change a locked entry; imports leave it alone.
 
-`nmdb lock <id> --reason="…"`, `nmdb unlock <id>`, `nmdb trust <login>` and `nmdb untrust <login>` edit them. The Review workflow enforces them on every pull request and the Audit workflow on every change to `main`.
+`rmdb lock <id> --reason="…"`, `rmdb unlock <id>`, `rmdb trust <login>` and `rmdb untrust <login>` edit them. The Review workflow enforces them on every pull request and the Audit workflow on every change to `main`.
 
 ## Plain text
 

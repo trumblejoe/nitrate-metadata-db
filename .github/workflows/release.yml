@@ -82,7 +82,7 @@ jobs:
       - name: Publish
         if: steps.decide.outputs.publish == 'true'
         env:
-          # The owner's fine-grained token (this repository's contents only), as in Nitrate's release:
+          # The owner's fine-grained token (this repository's contents only), as in Raven's release:
           # GitHub has refused a workflow's own token when it creates a release (HTTP 403).
           GH_TOKEN: ${{ secrets.RELEASE_TOKEN }}
         run: |
@@ -108,7 +108,7 @@ jobs:
       - name: Remove data releases older than 30 days
         if: steps.decide.outputs.publish == 'true'
         env:
-          # The owner's fine-grained token (this repository's contents only), as in Nitrate's release:
+          # The owner's fine-grained token (this repository's contents only), as in Raven's release:
           # GitHub has refused a workflow's own token when it creates a release (HTTP 403).
           GH_TOKEN: ${{ secrets.RELEASE_TOKEN }}
         run: |

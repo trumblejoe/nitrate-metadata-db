@@ -1,7 +1,7 @@
 name: Audit
 
 # Logs every change to main and raises an alert when one looks wrong. For each push (and each
-# commit the Import workflow made), `nmdb review` records who changed which entries and fields,
+# commit the Import workflow made), `rmdb review` records who changed which entries and fields,
 # with its findings, as a line in audit/<year>-<month>.jsonl, committed back to main. Git's
 # history keeps the log itself tamper-evident, and the review blocks anyone else from editing it.
 # A change with problems or warnings opens an issue labelled "audit-alert", which GitHub notifies
@@ -50,7 +50,7 @@ jobs:
           AFTER: ${{ github.sha }}
           PUSHER: ${{ github.actor }}
           IMPORT_START: ${{ github.event.workflow_run.head_sha }}
-          NMDB_USER_AGENT: ${{ vars.NMDB_USER_AGENT || secrets.NMDB_USER_AGENT }} # AI-written text is checked against Wikipedia
+          RMDB_USER_AGENT: ${{ vars.RMDB_USER_AGENT || secrets.RMDB_USER_AGENT || vars.NMDB_USER_AGENT || secrets.NMDB_USER_AGENT }} # AI-written text is checked against Wikipedia
         run: |
           ./gradlew -q :tools:installDist
           : > "$RUNNER_TEMP/ranges.txt"
@@ -68,7 +68,7 @@ jobs:
           alert=0
           while read -r base head actor event; do
             out="$RUNNER_TEMP/one.md"; : > "$out"; blocked="$RUNNER_TEMP/blocked-one.txt"; : > "$blocked"
-            tools/build/install/nmdb/bin/nmdb review "$base" "$head" --actor="$actor" --event="$event" --audit=audit --summary="$out" --blocked="$blocked" > /dev/null || alert=1
+            tools/build/install/rmdb/bin/rmdb review "$base" "$head" --actor="$actor" --event="$event" --audit=audit --summary="$out" --blocked="$blocked" > /dev/null || alert=1
             # Each blocked file with the commit to put it back to (the earliest, for several ranges).
             while read -r file; do
               [ -n "$file" ] && ! awk -v f="$file" '$2 == f { found = 1 } END { exit !found }' "$RUNNER_TEMP/restore.txt" && echo "$(git rev-parse "$base") $file" >> "$RUNNER_TEMP/restore.txt"

@@ -15,7 +15,7 @@ Anyone can propose changes; these keep the data trustworthy, and record who chan
 
 ## The checks
 
-`nmdb review` looks at a change field by field and reports:
+`rmdb review` looks at a change field by field and reports:
 
 | Severity | What |
 | --- | --- |

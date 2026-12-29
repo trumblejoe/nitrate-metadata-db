@@ -1,6 +1,6 @@
 name: Review
 
-# Reviews every pull request field by field (`nmdb review`): locked entries, governance, workflows
+# Reviews every pull request field by field (`rmdb review`): locked entries, governance, workflows
 # and tools, false credits to Wikidata or Wikipedia, code in text, mass deletions, changed matching
 # ids. Problems fail the check, and the findings are shown on the pull request.
 #
@@ -45,7 +45,7 @@ jobs:
           status=0
           # Both the pull request's author and whoever triggered this run must be allowed.
           for actor in $(printf '%s\n%s\n' "$AUTHOR" "$PUSHER" | sort -u); do
-            tools/build/install/nmdb/bin/nmdb review "$BASE" "$HEAD" --actor="$actor" --event=pull_request --summary="$RUNNER_TEMP/review.md" || status=$?
+            tools/build/install/rmdb/bin/rmdb review "$BASE" "$HEAD" --actor="$actor" --event=pull_request --summary="$RUNNER_TEMP/review.md" || status=$?
           done
           cat "$RUNNER_TEMP/review.md" >> "$GITHUB_STEP_SUMMARY"
           echo "status=$status" >> "$GITHUB_OUTPUT"

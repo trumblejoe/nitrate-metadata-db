@@ -1,6 +1,6 @@
 name: Queue
 
-# Adds shows or films to the import queue without listing them by hand (`nmdb queue`):
+# Adds shows or films to the import queue without listing them by hand (`rmdb queue`):
 # - by title: names separated by semicolons ("The Shannara Chronicles; Merlin"), or Wikidata items
 #   (Q123); each is found on Wikidata as the best-known TV series (or film) of that name;
 # - by genre: a word or two ("fantasy", "science fiction"), giving the best-known series or films
@@ -74,7 +74,7 @@ jobs:
           FRANCHISE: ${{ inputs.franchise }}
           LIMIT: ${{ inputs.limit }}
           MIN_WIKIPEDIAS: ${{ inputs.min_wikipedias }}
-          NMDB_USER_AGENT: ${{ vars.NMDB_USER_AGENT || secrets.NMDB_USER_AGENT }}
+          RMDB_USER_AGENT: ${{ vars.RMDB_USER_AGENT || secrets.RMDB_USER_AGENT || vars.NMDB_USER_AGENT || secrets.NMDB_USER_AGENT }}
           GH_TOKEN: ${{ github.token }}
         run: |
           set -o pipefail
@@ -92,7 +92,7 @@ jobs:
           # Done again from main as it is if an import changed the queue meanwhile.
           for attempt in 1 2 3; do
             git fetch -q origin main && git reset -q --hard origin/main
-            tools/build/install/nmdb/bin/nmdb queue "$KIND" "$what" "${extra[@]}" | tee "$RUNNER_TEMP/out.txt"
+            tools/build/install/rmdb/bin/rmdb queue "$KIND" "$what" "${extra[@]}" | tee "$RUNNER_TEMP/out.txt"
             git add imports
             git commit -q -m "Queue: $(tail -n 1 "$RUNNER_TEMP/out.txt")" || { echo "Nothing new to queue."; break; }
             if git push -q origin HEAD:main; then

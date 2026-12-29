@@ -11,7 +11,7 @@ An open, community-maintained metadata database for TV shows and movies, built t
 ```
 
 1. **The data**: plain files in this repo, reviewed through pull requests. GitHub Actions validates them and publishes a SQLite database with each release.
-2. **A Jellyfin metadata provider plugin**: shows up next to TheTVDB and TheMovieDb in a library's *Metadata downloaders*. It downloads the database, keeps it up to date, and answers lookups locally. It identifies items, fetches series/season/episode/movie/person metadata, and adds a `NitrateDb` external id.
+2. **A Jellyfin metadata provider plugin**: shows up next to TheTVDB and TheMovieDb in a library's *Metadata downloaders*. It downloads the database, keeps it up to date, and answers lookups locally. It identifies items, fetches series/season/episode/movie/person metadata, and adds a `RavenDb` external id.
 
 Because the data goes in through the server, every Jellyfin client benefits, Raven included.
 

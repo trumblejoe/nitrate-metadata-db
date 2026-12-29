@@ -1,6 +1,6 @@
 name: Import
 
-# Imports Wikidata items (imports/<list>.txt, as `nmdb suggest-series` writes them) from Wikidata
+# Imports Wikidata items (imports/<list>.txt, as `rmdb suggest-series` writes them) from Wikidata
 # and Wikipedia, ten to a batch, each batch validated and committed to main on its own
 # (.github/scripts/import.sh). A batch that fails validation is dropped and reported; the import
 # notes (things a person should check) are in each run's summary. Release then publishes the database.
@@ -82,9 +82,9 @@ jobs:
           FIRST: ${{ inputs.first }}
           UPDATE: ${{ inputs.update }}
           BUDGET_MINUTES: "290"
-          NMDB_USER_AGENT: ${{ vars.NMDB_USER_AGENT || secrets.NMDB_USER_AGENT }}
+          RMDB_USER_AGENT: ${{ vars.RMDB_USER_AGENT || secrets.RMDB_USER_AGENT || vars.NMDB_USER_AGENT || secrets.NMDB_USER_AGENT }}
         run: |
-          [ -n "$NMDB_USER_AGENT" ] || echo "::warning::NMDB_USER_AGENT isn't set (Settings > Secrets and variables > Actions > Variables), so Wikimedia allows far fewer requests."
+          [ -n "$RMDB_USER_AGENT" ] || echo "::warning::RMDB_USER_AGENT isn't set (Settings > Secrets and variables > Actions > Variables), so Wikimedia allows far fewer requests."
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           .github/scripts/import.sh

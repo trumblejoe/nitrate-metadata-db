@@ -6,7 +6,7 @@ name: Merge
 # main's tools and only reading the pull request's files:
 #  - it changes only data/ and full/;
 #  - the data validates (format, references, plain text);
-#  - `nmdb review` finds nothing blocked and nothing to look at, for its author and for whoever
+#  - `rmdb review` finds nothing blocked and nothing to look at, for its author and for whoever
 #    last pushed to it;
 #  - its author is the owner or a collaborator on the repository. The repository is public, so
 #    anyone can open a pull request; a newcomer's waits for a person, however clean it is.
@@ -76,13 +76,13 @@ jobs:
           base=$(git merge-base origin/main pr/head)
           echo "base=$base" >> "$GITHUB_OUTPUT"
           ./gradlew -q :tools:installDist
-          nmdb=tools/build/install/nmdb/bin/nmdb
+          rmdb=tools/build/install/rmdb/bin/rmdb
           report="$RUNNER_TEMP/report.md"; verdicts="$RUNNER_TEMP/verdicts.txt"; : > "$report"; : > "$verdicts"
           for actor in $(printf '%s\n%s\n' "$AUTHOR" "$TRIGGERED_BY" | sort -u); do
-            "$nmdb" review "$base" pr/head --actor="$actor" --event=pull_request --summary="$report" --verdict="$verdicts" > /dev/null || echo blocked >> "$verdicts"
+            "$rmdb" review "$base" pr/head --actor="$actor" --event=pull_request --summary="$report" --verdict="$verdicts" > /dev/null || echo blocked >> "$verdicts"
           done
           git worktree add -q "$RUNNER_TEMP/pr" pr/head
-          if ! "$nmdb" validate "$RUNNER_TEMP/pr" > "$RUNNER_TEMP/validate.txt" 2>&1; then
+          if ! "$rmdb" validate "$RUNNER_TEMP/pr" > "$RUNNER_TEMP/validate.txt" 2>&1; then
             echo blocked >> "$verdicts"
             { echo "## Validation"; echo; echo '```'; head -n 60 "$RUNNER_TEMP/validate.txt"; echo '```'; } >> "$report"
           fi
@@ -115,7 +115,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git pull -q origin main
-          tools/build/install/nmdb/bin/nmdb review "$before" HEAD --actor="$AUTHOR" --event=merge --audit=audit > /dev/null || true
+          tools/build/install/rmdb/bin/rmdb review "$before" HEAD --actor="$AUTHOR" --event=merge --audit=audit > /dev/null || true
           git add audit
           git commit -q -m "Audit log for pull request #$NUMBER" || exit 0
           for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i * 5)); done

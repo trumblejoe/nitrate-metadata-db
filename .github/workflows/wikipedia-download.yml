@@ -1,7 +1,7 @@
 name: Wikipedia download
 
 # Twice a month, after Wikimedia publishes a new download of English Wikipedia (dumps start on the
-# 1st and the 20th and take a few days), makes one pass over it (`nmdb wikipedia-download`) and
+# 1st and the 20th and take a few days), makes one pass over it (`rmdb wikipedia-download`) and
 # keeps the articles with episode tables as an asset of the "wikipedia-cache" release, which the
 # Import workflow fetches. That release is a pre-release and never "latest", so the Jellyfin plugin
 # never takes it for the database. A pass that runs out of time is saved too, and the next run
@@ -48,7 +48,7 @@ jobs:
       - name: Pass over the newest download
         timeout-minutes: 300
         env:
-          NMDB_USER_AGENT: ${{ vars.NMDB_USER_AGENT || secrets.NMDB_USER_AGENT }}
+          RMDB_USER_AGENT: ${{ vars.RMDB_USER_AGENT || secrets.RMDB_USER_AGENT || vars.NMDB_USER_AGENT || secrets.NMDB_USER_AGENT }}
         run: ./gradlew :tools:run --args="wikipedia-download"
       - name: Save it
         if: ${{ !cancelled() }}

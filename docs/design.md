@@ -22,7 +22,7 @@ Give Jellyfin servers a dependable, free metadata source for TV and movies, matc
 ### 1. Data, as files in git
 
 - One file per series (with its seasons and episodes) and one per movie and per person, at `data/<folder>/<2 characters of the id>/<id>.json` (format: `data-format.md`). Metadata rarely changes, so git's history is the edit history, and pull requests are the review and moderation step.
-- **CI** checks every pull request (`nmdb validate`: canonical form, ids, references to people and genres, duplicate external ids, episode orderings and specials placement). On each push to `main`, the release workflow builds `raven-metadata.sqlite` and publishes it as a GitHub Release with a manifest the plugin checks for updates, but only when the data changed (`database.md`).
+- **CI** checks every pull request (`rmdb validate`: canonical form, ids, references to people and genres, duplicate external ids, episode orderings and specials placement). On each push to `main`, the release workflow builds `raven-metadata.sqlite` and publishes it as a GitHub Release with a manifest the plugin checks for updates, but only when the data changed (`database.md`).
 - Later, if needed: smaller delta files between releases, a website editor that opens pull requests for people without git, and a hosted read API for anyone who wants one.
 
 ### 2. Jellyfin provider plugin
@@ -37,7 +37,7 @@ Implements Jellyfin's provider interfaces:
 | `IRemoteMetadataProvider<Movie, MovieInfo>` | Movies |
 | `IRemoteMetadataProvider<Person, PersonLookupInfo>` | People |
 | `IRemoteImageProvider` | Posters, backdrops, logos, banners, thumbs, episode stills |
-| `IExternalId` | The `NitrateDb` id, plus links on item pages |
+| `IExternalId` | The `RavenDb` id, plus links on item pages |
 
 The plugin downloads the SQLite release, keeps it up to date in the background, and answers every lookup locally: no API calls per item, no rate limits, and it works offline.
 
@@ -59,7 +59,7 @@ Lookup should also work from ids the library already has (TVDB, TMDB, IMDb ids i
 
 ## Where the data comes from
 
-- **Wikidata** (CC0, so it can go into a CC BY-SA database) to seed series, movies, people, episode lists and cross-ids, and **Wikipedia** (CC BY-SA 4.0) for summaries and its episode lists, which number seasons Wikidata has incomplete and check Wikidata's episode counts and air dates (read through Wikipedia's API, or for big imports from one pass over Wikimedia's twice-monthly download, never by scraping other sites), through `nmdb import` (see `docs/importing.md`). Every value records its source, so imports never overwrite contributors' work and a source can be taken out again (`nmdb remove-source`).
+- **Wikidata** (CC0, so it can go into a CC BY-SA database) to seed series, movies, people, episode lists and cross-ids, and **Wikipedia** (CC BY-SA 4.0) for summaries and its episode lists, which number seasons Wikidata has incomplete and check Wikidata's episode counts and air dates (read through Wikipedia's API, or for big imports from one pass over Wikimedia's twice-monthly download, never by scraping other sites), through `rmdb import` (see `docs/importing.md`). Every value records its source, so imports never overwrite contributors' work and a source can be taken out again (`rmdb remove-source`).
 - **TVmaze** (CC BY-SA 4.0) would fill the episode lists Wikidata lacks (reality and panel shows). Not added yet: the owner wants to start with sources run by non-profits; adding it is one entry in `data/sources.json` and an importer for its API.
 - **Community contributions** for everything else, episode data and artwork above all.
 - **User libraries**: an opt-in way for Jellyfin admins to submit corrections they made locally.
