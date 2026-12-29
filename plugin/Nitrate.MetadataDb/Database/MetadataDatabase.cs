@@ -31,6 +31,10 @@ public sealed partial class MetadataDatabase
         Read(c => Scalar(c, "SELECT entity_id FROM external_ids WHERE source = $source AND value = $value AND entity_id LIKE $kind ORDER BY entity_id LIMIT 1",
             ("$source", source), ("$value", value), ("$kind", kind + "-%")));
 
+    /// <summary>The series an episode belongs to, or null if there's no such episode.</summary>
+    public string? SeriesOf(string episodeId) =>
+        Read(c => Scalar(c, "SELECT series_id FROM episodes WHERE id = $id", ("$id", episodeId)));
+
     /// <summary>Gets a value indicating whether an entry with this id exists.</summary>
     public bool Contains(string id)
     {

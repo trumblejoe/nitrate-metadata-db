@@ -23,13 +23,20 @@ dotnet test plugin/Nitrate.MetadataDb.Tests
 
 **Matching.** An item is matched by its `NitrateDb` id, else by the TheTVDB, TMDB, IMDb, TVmaze, AniDB and Wikidata ids it already has, else by title. Every one of those ids the database knows must point to the same entry: when they point to different entries the item is not matched at all (not even by title), and is listed under **Provider ID problems** on the plugin's page as *Conflicting IDs*; *Identify* then offers every entry they point to (for films IMDb's first, then TMDB's; for series TheTVDB's, then TVmaze's), and choosing one settles it. Ids the database doesn't know don't count. A title match is used automatically only when it is exact and the year is within one; otherwise *Identify* lists the candidates. People are matched by id (the same rule) or by a name only one person has.
 
-**Provider ids are only added, never replaced.** A matched item gets its `NitrateDb` id and every outside id the database has that the item doesn't have yet. An id the item already has with another value (set by another provider or an admin) is left as it is and listed as *Different IDs*, with the database's value and the entry the item's value points to, if any: remove the item's id in the metadata editor and refresh if it's wrong, or correct the entry if ours is. The notes (`id-notes.json` in the plugin's folder, the newest 500) go when the item next matches cleanly, or with **Clear the list**.
+**Provider ids are only added, never replaced** (but see episodes below). A matched item gets its `NitrateDb` id and every outside id the database has that the item doesn't have yet. An id the item already has with another value (set by another provider or an admin) is left as it is and listed as *Different IDs*, with the database's value and the entry the item's value points to, if any: remove the item's id in the metadata editor and refresh if it's wrong, or correct the entry if ours is. The notes (`id-notes.json` in the plugin's folder, the newest 500) go when the item next matches cleanly, or with **Clear the list**.
 
 **Episodes** are found by season and number in the series' ordering, else by their own id, else by air date. The ordering is:
 
 1. the one chosen for the series in Jellyfin's metadata editor, in the **Nitrate Metadata DB episode order** field (an ordering's key, such as `netflix` or `fan-condensed-v2`; fan cuts are chosen only this way);
 2. else the default ordering of the type the series' **episode order** setting names (Aired, DVD, Absolute, Digital, TV, Alternate or Regional);
 3. else the aired ordering. Specials get Jellyfin's *airs before/after* fields. A file holding several episodes gets all their names.
+
+**An episode's ids follow its episode order** (`Providers/EpisodeIds.cs`). Jellyfin never takes an id away by itself, so an episode that becomes another one (the series is set to a version cut differently, and S01E01 is now a different episode) would keep the old one's IMDb id, and other providers would look it up by that. In libraries that use this plugin for episodes:
+
+- before a refresh that replaces everything (as Jellyfin does itself when a series' episode order setting is changed), an item about to become another episode of its series loses the TheTVDB, TMDB, IMDb, TVmaze, AniDB and Wikidata ids it has, unless they are the new episode's;
+- after any refresh, an id the database has on another episode of the series goes again, as when a provider that knows only the broadcast numbering has put it back. Only where the database has none of its own for that source: where it has, the item's stays and is listed as *Different IDs*.
+
+An id the database doesn't know can't be recognised in the second step, so TMDB's own id for the broadcast episode returns when TMDB is also among the library's episode downloaders. Locked items are left alone. Episodes also give back the season and episode numbers they were found by, which that kind of refresh would otherwise clear.
 
 **Tags.** Series, episodes and movies get the database's tags as Jellyfin tags, in the library's language where a tag has it. On the plugin's page, admins can turn tags off, leave out content notes, or leave out tags an AI suggested.
 

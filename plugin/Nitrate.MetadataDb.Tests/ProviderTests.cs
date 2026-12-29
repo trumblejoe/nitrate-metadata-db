@@ -112,6 +112,16 @@ public class ProviderTests
     }
 
     [Fact]
+    public async Task AnEpisodeKeepsTheNumbersItWasFoundBy()
+    {
+        // Jellyfin replaces an item's numbers with the providers' when it replaces all metadata.
+        var info = new EpisodeInfo { SeriesProviderIds = SeriesIds, SeriesDisplayOrder = "dvd", ParentIndexNumber = 1, IndexNumber = 3, IndexNumberEnd = 4 };
+        var item = (await new EpisodeProvider(Example.Database()).GetMetadata(info, default)).Item;
+
+        Assert.Equal((1, 3, 4), (item.ParentIndexNumber, item.IndexNumber, item.IndexNumberEnd));
+    }
+
+    [Fact]
     public async Task ASeriesCanBeSetToAnyOfItsOrderingsIncludingFanCuts()
     {
         var provider = new EpisodeProvider(Example.Database());
